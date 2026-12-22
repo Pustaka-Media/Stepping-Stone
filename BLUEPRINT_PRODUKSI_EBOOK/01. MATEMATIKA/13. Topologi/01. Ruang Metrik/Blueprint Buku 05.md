@@ -1,2426 +1,1465 @@
 <h1>Metrik Ekuivalen, Ruang Bagian, dan Ruang Euclidean</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 01. Matematika | Cabang 13. Topologi | Rumpun 01. Ruang Metrik | Berkas: Blueprint Buku 05.md | Level: Sarjana Awal | Struktur: 18 Bab, 92 Subbab (variasi 5–6 subbab per bab).</p>
-
-<p><strong>Tujuan Umum Buku:</strong> Membekali pembaca dengan penguasaan menyeluruh atas ekuivalensi metrik (kuat/bi-Lipschitz, seragam, dan topologis), perbandingan metrik di bidang (d₁, d₂, d_∞, pos Prancis, sungai) dan dimensi n umum, metrik hasil-batas (min(1, d) dan d/(1+d)), subruang metrik beserta sifat keterbukaan dan kelengkapan relatifnya, runtuhnya ekuivalensi norma di dimensi tak hingga (C[0, 1], ℓ¹, ℓ²), serta metrik produk pada ruang barisan R^ω.</p>
-
-<p><strong>Batas Cakupan:</strong> Berfokus pada ekuivalensi metrik, subruang metrik, ruang Euclidean Rⁿ, dan transisi menuju topologi abstrak. Definisi aksioma ruang topologi umum, basis, dan subbasis diserahkan ke Buku 06; konstruksi produk/kuosien umum ke Buku 08; serta teori ruang Banach/Hilbert lengkap ke cabang Analisis Fungsional.</p>
-
 <h2>Daftar Bab Buku 05</h2>
-<ol>
-  <li>Bab 1: Gagasan metrik ekuivalen (5 subbab)</li>
-  <li>Bab 2: Kesetaraan kuat dan lemah (6 subbab)</li>
-  <li>Bab 3: Membandingkan metrik pada bidang (5 subbab)</li>
-  <li>Bab 4: Bukti kesetaraan metrik (6 subbab)</li>
-  <li>Bab 5: Metrik hasil-batas (5 subbab)</li>
-  <li>Bab 6: Sifat ruang bagian metrik (5 subbab)</li>
-  <li>Bab 7: Jarak standar Euclidean (5 subbab)</li>
-  <li>Bab 8: Bola pada dimensi berbeda (5 subbab)</li>
-  <li>Bab 9: Contoh berdimensi tak hingga (5 subbab)</li>
-  <li>Bab 10: Metrik padanan pada ruang barisan (5 subbab)</li>
-  <li>Bab 11: Tabel metrik dan topologinya (5 subbab)</li>
-  <li>Bab 12: Kesalahan umum metrik ekuivalen (5 subbab)</li>
-  <li>Bab 13: Latihan kesetaraan (5 subbab)</li>
-  <li>Bab 14: Latihan ruang bagian (5 subbab)</li>
-  <li>Bab 15: Soal cerita pemilihan ukuran jarak kota (5 subbab)</li>
-  <li>Bab 16: Menaksir jarak hasil-batas (5 subbab)</li>
-  <li>Bab 17: Metrik dan pemodelan jarak (5 subbab)</li>
-  <li>Bab 18: Kajian kasus tiga metrik pada bidang yang sama (5 subbab)</li>
-</ol>
+
+<p><strong>Batas Cakupan:</strong> kesetaraan metrik yang menghasilkan topologi sama, metrik hasil-batas pada ruang bagian, serta jarak standar ruang Euclidean beserta contoh berdimensi-tak-hingga; kalkulus serta geometri vektor pada R^n menjadi milik cabang Calculus Buku 15 dan cabang Geometri Buku 17.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan metrik ekuivalen</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan alasan dua fungsi jarak berbeda pada himpunan X yang sama dapat menghasilkan himpunan terbuka, kekonvergenan, dan kekontinuan yang identik.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan kapan dua fungsi jarak berbeda pada himpunan X yang sama tetap menghasilkan himpunan terbuka dan topologi yang identik.</p>
+
   <details>
-  <summary><h3>A. Motivasi membandingkan dua fungsi jarak berbeda pada X</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana satu himpunan X dapat diberi beberapa metrik berbeda yang perilaku kedekatannya sama atau bertolak belakang.</p>
+  <summary><h3>A. Dua metrik memberi topologi sama</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.1 — Dua metrik memberi topologi sama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana satu himpunan X dapat diberi beberapa metrik berbeda yang perilaku kedekatannya sama atau bertolak belakang.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konsep ruang metrik (X, d₁) dan (X, d₂)</li>
-    <li>Pertanyaan inti: apakah himpunan terbuka yang dihasilkan sama?</li>
-    <li>Contoh kontras metrik Euclidean vs diskrit di R</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua metrik d₁ dan d₂ pada himpunan X disebut ekuivalen secara topologis bila menghasilkan koleksi himpunan terbuka yang sama: τ(d₁) = τ(d₂) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan dua metrik d₁, d₂ pada X. 2. Bandingkan bola terbuka B_{d₁}(x, r) dan B_{d₂}(x, s) di sekitar titik x. 3. Periksa apakah setiap bola satu metrik selalu memuat bola metrik lainnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R², metrik Euclidean d₂ dan metrik taksi d₁ menghasilkan himpunan terbuka yang sama; sebaliknya pada R, metrik Euclidean d₂ dan metrik diskrit d_disc berbeda karena {0} terbuka di d_disc tetapi tidak di d₂. Latihan: jelaskan mengapa himpunan (0, 1) tetap terbuka pada d₂ dan d_disc, namun {0} tidak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan umum aksioma topologi tanpa metrik ditunda ke Buku 06.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan definisi ruang metrik (Buku 01–04); menjadi landasan kesetaraan kuat dan lemah pada Bab 2 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dua metrik yang memberikan angka jarak berbeda pasti memiliki himpunan terbuka berbeda.</p>
+  <h4>Tujuan</h4><p>Merumuskan kesetaraan topologis dua metrik d₁ dan d₂ pada himpunan X.</p>
+  <h4>Poin bahasan</h4><p>Kesamaan keluarga himpunan terbuka; peran bola terbuka bersarang; makna τ(d₁) = τ(d₂).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua metrik d₁ dan d₂ pada X disebut ekuivalen secara topologis jika menghasilkan topologi yang sama: setiap bola terbuka d₁ memuat bola terbuka d₂ berpusat sama, dan sebaliknya (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap x ∈ X dan ε lebih dari 0, tunjukkan ada δ₁ lebih dari 0 sehingga B_(d₂)(x, δ₁) ⊆ B_(d₁)(x, ε) serta ada δ₂ lebih dari 0 sehingga B_(d₁)(x, δ₂) ⊆ B_(d₂)(x, ε).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ², bola d_∞ (persegi) sisi 2ε memuat bola Euclidean d₂ berjari-jari ε, dan bola d₂ berjari-jari ε memuat bola d_∞ setengah-sisi ε/√2. Latihan: Tentukan jari-jari bola persegi terbesar yang muat di dalam bola Euclidean B₂((0,0), 5).</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup kesetaraan topologis metrik pada himpunan X yang sama.</p>
+  <h4>Keterkaitan</h4><p>Pembuka seluruh kajian Buku 05 sebelum membedakan kesetaraan kuat dan lemah di Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua metrik ekuivalen harus menghasilkan nilai jarak d₁(x, y) = d₂(x, y) yang sama.</p>
   </details>
+
   <details>
-  <summary><h3>B. Definisi ekuivalensi topologis melalui himpunan terbuka</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan τ(d₁) = τ(d₂) menggunakan penyertaan bola terbuka timbal-balik di setiap titik x ∈ X.</p>
+  <summary><h3>B. Contoh kasus pada garis bilangan ℝ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.2 — Contoh kasus pada garis bilangan ℝ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merumuskan τ(d₁) = τ(d₂) menggunakan penyertaan bola terbuka timbal-balik di setiap titik x ∈ X.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kondisi ∀ x ∈ X, ∀ ε > 0, ∃ δ > 0 sehingga B_{d₁}(x, δ) ⊆ B_{d₂}(x, ε)</li>
-    <li>Kondisi sebaliknya B_{d₂}(x, δ') ⊆ B_{d₁}(x, ε')</li>
-    <li>Peran δ yang boleh bergantung pada x dan ε</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>d₁ ~ d₂ secara topologis ⇔ peta identitas id : (X, d₁) → (X, d₂) adalah homeomorfisme (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil titik x dan jari-jari ε > 0 sebarang. 2. Cari δ > 0 sehingga d₁(x, y) < δ ⇒ d₂(x, y) < ε. 3. Ulangi arah sebaliknya dari d₂ ke d₁.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk d₂ dan d_∞ di R²: jika d_∞(x, y) < ε/√2, maka d₂(x, y) ≤ √2·d_∞(x, y) < ε; dan sebaliknya jika d₂(x, y) < ε, maka d_∞(x, y) ≤ d₂(x, y) < ε. Latihan: tuliskan penyertaan bola terbuka antara d₁ dan d_∞ di R².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum membedakan sifat kelengkapan (completeness) dan ketertatasan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan langsung pada uji ekuivalensi Bab 2–4 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuntut satu nilai δ yang sama untuk semua x ∈ X (itu adalah kesetaraan seragam, bukan sekadar topologis).</p>
+  <h4>Tujuan</h4><p>Membandingkan metrik baku d(x, y) = |x − y| dengan metrik terpotong d*(x, y) = min(|x − y|, 1).</p>
+  <h4>Poin bahasan</h4><p>Definisi metrik terpotong; perbandingan bola kecil berjari-jari kurang dari 1; keidentikan himpunan terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metrik terpotong d*(x, y) = min(d(x, y), 1) selalu memenuhi aksioma metrik dan menghasilkan topologi yang identik dengan d (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil ε&#x27; = min(ε, 1): bila x, y ∈ ℝ maka B_(d*)(x, ε&#x27;) = B_d(x, ε&#x27;). Untuk ε = 0,4 kurang dari 1, kedua bola identik berupa (x − 0,4; x + 0,4).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk d(2, 5) = 3 sedangkan d*(2, 5) = 1 (nilai jarak berbeda!), namun pada ε = 0,25 keduanya memberi selang terbuka tepat (1,75; 2,25). Latihan: Tentukan himpunan B_(d*)(3, 1) dan bandingkan dengan B_(d*)(3, 0,5).</p>
+  <h4>Batas Cakupan</h4><p>Contoh utama metrik terbatas yang tetap ekuivalen topologis dengan metrik tak terbatas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi contoh penyangkal penting pada Bab 2 (tidak ekuivalen secara kuat/Lipschitz).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan d* tidak ekuivalen dengan d hanya karena d*(0, 100) = 1 ≠ 100.</p>
   </details>
+
   <details>
-  <summary><h3>C. Ekuivalensi lewat kekonvergenan barisan</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa dalam ruang metrik, τ(d₁) = τ(d₂) tepat setara dengan kesamaan semua barisan konvergen beserta limitnya.</p>
+  <summary><h3>C. Memeriksa hasil kesetaraan melalui barisan konvergen</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.3 — Memeriksa hasil kesetaraan melalui barisan konvergen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa dalam ruang metrik, τ(d₁) = τ(d₂) tepat setara dengan kesamaan semua barisan konvergen beserta limitnya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>x_n → x di d₁ ⇔ d₁(x_n, x) → 0</li>
-    <li>Kesetaraan x_n → x di d₁ ⇔ x_n → x di d₂</li>
-    <li>Mengapa barisan cukup untuk menguji topologi ruang metrik</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada ruang metrik, d₁ dan d₂ ekuivalen secara topologis ⇔ untuk setiap barisan (x_n) dan titik x, berlaku d₁(x_n, x) → 0 ⇔ d₂(x_n, x) → 0 (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk membuktikan ekuivalensi, tunjukkan d₁(x_n, x) → 0 memaksa d₂(x_n, x) → 0 dan sebaliknya. 2. Untuk menyangkal, cukup cari satu barisan yang konvergen di satu metrik tetapi tidak di metrik lain.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan x_n = 1/n di R konvergen ke 0 dalam metrik Euclidean d₂, tetapi TIDAK konvergen dalam metrik diskrit (jaraknya selalu 1 untuk semua n!). Jadi d₂ dan d_disc tidak ekuivalen. Latihan: periksa apakah d(x, y) = |e^x − e^y| dan |x − y| pada R ekuivalen secara topologis (karena x ↦ e^x adalah homeomorfisma dari R ke (0, ∞), keduanya ekuivalen secara topologis, tetapi tidak ekuivalen secara Lipschitz).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penggantian barisan oleh jaring/filter pada ruang non-metris tidak dibahas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sangat berguna pada contoh tandingan Bab 12 dan latihan Bab 13 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ekuivalensi topologis juga menyamakan semua barisan Cauchy.</p>
+  <h4>Tujuan</h4><p>Menggunakan kekonvergenan barisan sebagai uji praktis kesetaraan dua metrik.</p>
+  <h4>Poin bahasan</h4><p>Syarat perlu dan cukup barisan; kesamaan titik limit; pencegahan salah simpulan dari satu barisan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ruang metrik, τ(d₁) = τ(d₂) jika dan hanya jika setiap barisan (xₙ) konvergen ke x di d₁ tepat saat ia konvergen ke x di d₂ (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buktikan d₁(xₙ, x) → 0 ⇒ d₂(xₙ, x) → 0 dan arah sebaliknya d₂(xₙ, x) → 0 ⇒ d₁(xₙ, x) → 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ, barisan xₙ = 1/n menuju 0 pada d(x, y) = |x − y| maupun d*(x, y) = min(|x − y|, 1). Sebaliknya pada metrik diskrit d₀, d₀(1/n, 0) = 1 tidak menuju 0 sehingga d₀ tidak ekuivalen dengan d. Latihan: Uji apakah xₙ = 1/n konvergen ke 0 pada metrik d₃(x, y) = |x³ − y³|.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku khusus pada ruang metrik (ruang topologi umum memerlukan jaring/filter).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kriteria inklusi bola subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Menguji hanya satu barisan konvergen lalu langsung mengklaim kedua metrik ekuivalen.</p>
   </details>
+
   <details>
-  <summary><h3>D. Sifat relasi ekuivalensi: refleksif, simetris, dan transitif</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa relasi ekuivalensi metrik mempartisi seluruh koleksi metrik pada X menjadi kelas-kelas ekuivalensi.</p>
+  <summary><h3>D. Menyimpulkan ketidaksetaraan lewat satu himpunan terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.4 — Menyimpulkan ketidaksetaraan lewat satu himpunan terbuka.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa relasi ekuivalensi metrik mempartisi seluruh koleksi metrik pada X menjadi kelas-kelas ekuivalensi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>d ~ d (refleksif)</li>
-    <li>d₁ ~ d₂ ⇒ d₂ ~ d₁ (simetris)</li>
-    <li>d₁ ~ d₂ dan d₂ ~ d₃ ⇒ d₁ ~ d₃ (transitif)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Relasi kesetaraan topologis ~ adalah relasi ekuivalensi pada himpunan semua metrik di X (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Refleksif: pilih δ = ε. 2. Simetris: tukar peran d₁ dan d₂. 3. Transitif: komposisi dua penyertaan bola terbuka.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Karena d₁ ~ d₂ dan d₂ ~ d_∞ di R², maka otomatis d₁ ~ d_∞ tanpa perlu bukti terpisah! Latihan: susun rantai transitivitas untuk d₁, d₂, d_∞, dan 5·d₂ pada R³.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku sama untuk kesetaraan kuat (Lipschitz).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghemat banyak pembuktian pada Bab 3 dan 4 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membuktikan d₁ ~ d_∞ dari nol dengan konstanta salah meski sudah memiliki dua rantai.</p>
+  <h4>Tujuan</h4><p>Menolak kesetaraan dua metrik dengan menunjukkan satu himpunan yang terbuka di satu metrik tetapi tidak di metrik lain.</p>
+  <h4>Poin bahasan</h4><p>Strategi contoh tandingan; analisis titik tunggal {x}; sifat keterbukaan metrik diskrit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cukup temukan satu himpunan U ⊆ X sehingga U ∈ τ(d₁) tetapi U ∉ τ(d₂) (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil bola kecil B_(d₁)(x, r) lalu periksa apakah ada δ lebih dari 0 sehingga B_(d₂)(x, δ) ⊆ B_(d₁)(x, r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ, himpunan singleton {0} terbuka di metrik diskrit d₀ (sebab B_(d₀)(0, 1/2) = {0}), namun tidak terbuka di metrik baku |x − y| karena setiap selang (−δ, δ) memuat titik selain 0. Latihan: Buktikan metrik diskrit di ℝ² tidak ekuivalen dengan metrik Euclidean.</p>
+  <h4>Batas Cakupan</h4><p>Alat penolakan cepat dua metrik tak ekuivalen.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kekeliruan Bab 12.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua metrik yang sama-sama memenuhi aksioma metrik otomatis memberi topologi sama.</p>
   </details>
+
   <details>
-  <summary><h3>E. Sifat yang diawetkan dan yang TIDAK diawetkan</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan sifat topologis (terbuka, tertutup, kontinu, kompak, terhubung) dari sifat metris (kelengkapan, keterbatasan, isometri).</p>
+  <summary><h3>E. Latihan membandingkan metrik penskalaan c·d</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.5 — Latihan membandingkan metrik penskalaan c·d.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan sifat topologis (terbuka, tertutup, kontinu, kompak, terhubung) dari sifat metris (kelengkapan, keterbatasan, isometri).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat topologis: selalu sama di kedua metrik</li>
-    <li>Sifat metris: bisa berubah drastis (misal R lengkap di |x−y|, tapi TIDAK lengkap di |arctan x − arctan y|)</li>
-    <li>Pentingnya memilih metrik tepat sesuai tujuan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ekuivalensi topologis mengawetkan himpunan terbuka, limit, kekontinuan, dan kekompakan, tetapi TIDAK mengawetkan keterbatasan atau kelengkapan Cauchy (Munkres, 2000, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kelompokkan sifat ke topologis vs metris. 2. Pastikan d₁ ~ d₂ sebelum menyimpulkan kesamaan sifat topologis. 3. Beri contoh penyangkal bila menyangkut kelengkapan/keterbatasan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, d₁(x, y) = |x − y| tidak terbatas &amp; lengkap; d₂(x, y) = |arctan x − arctan y| terbatas (< π) &amp; TIDAK lengkap (barisan x_n = n Cauchy di d₂ karena arctan n → π/2, tetapi tidak konvergen di R!), namun d₁ ~ d₂ secara topologis! Latihan: uji keterbatasan dan kelengkapan d(x, y) = |x − y|/(1 + |x − y|) pada R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konsep ruang metris lengkap secara mendalam merujuk ke Buku 03–04.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pengingat penting sepanjang Bab 2–5 dan Bab 12 (Munkres, 2000, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan suatu metrik lengkap hanya karena ekuivalen secara topologis dengan metrik lengkap.</p>
+  <h4>Tujuan</h4><p>Memeriksa bahwa mengalikan metrik dengan konstanta positif c selalu mempertahankan topologi.</p>
+  <h4>Poin bahasan</h4><p>Penskalaan konstan; sifat B_(c·d)(x, r) = B_d(x, r/c); contoh konversi satuan meter ke sentimeter.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap c lebih dari 0, fungsi d&#x27;(x, y) = c·d(x, y) adalah metrik yang ekuivalen dengan d (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan relasi c·d(x, y) kurang dari ε ⇔ d(x, y) kurang dari ε/c untuk mencocokkan bola terbuka kedua metrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila jarak diukur dalam meter (d) dan sentimeter (d&#x27; = 100·d), bola B_(d&#x27;)(0, 200) persis sama dengan B_d(0, 2). Latihan: Tentukan nilai δ sehingga B_(5d)(x, δ) ⊆ B_d(x, 3).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada konstanta positif c lebih dari 0 (c = 0 bukan metrik).</p>
+  <h4>Keterkaitan</h4><p>Pengantar langsung menuju kesetaraan kuat Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira c negatif atau nol tetap menghasilkan metrik valid.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa pelestarian ruang bagian saat metrik diganti</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.6 — Memeriksa pelestarian ruang bagian saat metrik diganti.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa dua metrik ekuivalen pada X tetap ekuivalen bila dibatasi ke himpunan bagian A ⊆ X.</p>
+  <h4>Poin bahasan</h4><p>Pembatasan metrik ke A; interseksi bola dengan A; kestabilan kesetaraan topologis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika d₁ ~ d₂ pada X, maka batasan d₁|_A dan d₂|_A otomatis ekuivalen pada A untuk setiap A ⊆ X (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Iris kedua sisi inklusi bola B_(d₂)(x, δ) ⊆ B_(d₁)(x, ε) dengan himpunan A untuk setiap x ∈ A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran satuan S¹ ⊂ ℝ², metrik Euclidean d₂ dan metrik Manhattan d₁ tetap memberi topologi lingkaran yang sama persis meski jarak tali berbeda. Latihan: Mengapa inklusi B_(d₂)(x, δ) ∩ A ⊆ B_(d₁)(x, ε) ∩ A selalu langsung berlaku?</p>
+  <h4>Batas Cakupan</h4><p>Jembatan awal menuju metrik hasil-batas Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 sebelum klasifikasi kuat vs lemah di Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membatasi pusat bola x harus berasal dari A saat memeriksa ruang bagian.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 2: Kesetaraan kuat dan lemah</h2></summary>
-<p><strong>Catatan:</strong> Membedakan ekuivalensi kuat (Lipschitz: c·d₁ ≤ d₂ ≤ C·d₁), ekuivalensi seragam, dan ekuivalensi topologis biasa (lemah) beserta contoh pemisahnya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan kesetaraan kuat (bi-Lipschitz: c·d₁ ≤ d₂ ≤ C·d₁) dari kesetaraan lemah (topologis) beserta contoh pemisahnya.</p>
+
   <details>
-  <summary><h3>A. Definisi ekuivalensi kuat (Lipschitz / bi-Lipschitz)</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan eksistensi dua konstanta positif c, C > 0 sehingga c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y) untuk semua x, y ∈ X.</p>
+  <summary><h3>A. Definisi kesetaraan kuat (bi-Lipschitz)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.1 — Definisi kesetaraan kuat (bi-Lipschitz).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merumuskan eksistensi dua konstanta positif c, C > 0 sehingga c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y) untuk semua x, y ∈ X.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konstanta bebas titik x, y: c, C > 0</li>
-    <li>Bola dalam bola global: B_{d₁}(x, ε/C) ⊆ B_{d₂}(x, ε) ⊆ B_{d₁}(x, ε/c)</li>
-    <li>Sifat: mengawetkan barisan Cauchy, kelengkapan, dan keterbatasan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik d₁ dan d₂ ekuivalen kuat jika ∃ c, C > 0 sehingga c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y) ∀ x, y ∈ X (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cari batas bawah c > 0 untuk rasio d₂(x, y)/d₁(x, y) (x ≠ y). 2. Cari batas atas C > 0. 3. Pastikan keduanya berlaku secara global.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R², d_∞(x, y) ≤ d₂(x, y) ≤ √2·d_∞(x, y), sehingga d₂ dan d_∞ ekuivalen kuat dengan c = 1 dan C = √2. Latihan: tentukan konstanta (c, C) terbaik untuk d₁ dan d_∞ pada R³.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pada dimensi tak hingga, norma-norma klasik umumnya TIDAK ekuivalen kuat (Bab 9).</p>
-  <h4>Keterkaitan</h4>
-  <p>Membedakan sifat paling ketat dari ekuivalensi biasa Bab 1 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan konstanta c = 0 atau C = ∞ sebagai bukti kesetaraan kuat.</p>
+  <h4>Tujuan</h4><p>Merumuskan syarat dua konstanta positif c, C sehingga c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y).</p>
+  <h4>Poin bahasan</h4><p>Konstanta pengapit c dan C; sifat pelestarian kelengkapan dan keterbatasan; implikasi satu arah ke topologi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua metrik disebut ekuivalen kuat (Lipschitz ekuivalen) bila ada c, C lebih dari 0 sehingga c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y) untuk semua x, y ∈ X (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan batas bawah c dan batas atas C berlaku serentak secara global bagi seluruh pasangan (x, y) ∈ X × X.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ², metrik d_∞ dan d₂ memenuhi d_∞ ≤ d₂ ≤ √2·d_∞ (c = 1, C = √2), sehingga keduanya ekuivalen kuat! Latihan: Tentukan konstanta c dan C yang mengapit d₂ dan d₁ pada ℝ².</p>
+  <h4>Batas Cakupan</h4><p>Kesetaraan kuat selalu menyiratkan kesetaraan topologis (lemah), tetapi tidak sebaliknya.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan konsep kesetaraan Bab 1 ke bentuk ketaksamaan global.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan konstanta c atau C yang masih bergantung pada titik x atau y.</p>
   </details>
+
   <details>
-  <summary><h3>B. Hierarki implikasi: kuat ⇒ seragam ⇒ topologis</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan arah implikasi satu arah dari ketiga tingkat ekuivalensi metrik.</p>
+  <summary><h3>B. Contoh metrik ekuivalen lemah tetapi tidak kuat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.2 — Contoh metrik ekuivalen lemah tetapi tidak kuat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan arah implikasi satu arah dari ketiga tingkat ekuivalensi metrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kuat (bi-Lipschitz) ⇒ seragam (id dan id⁻¹ kontinu seragam)</li>
-    <li>Seragam ⇒ topologis (id homeomorfisme)</li>
-    <li>Ketiadaan implikasi balik secara umum</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ekuivalensi kuat ⇒ ekuivalensi seragam ⇒ ekuivalensi topologis; kedua arah balik gagal (Willard, 2004, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Dari c·d₁ ≤ d₂ ≤ C·d₁, ambil δ = ε/C (tidak bergantung x!). 2. Jadi id kontinu seragam (begitu pula id⁻¹ dengan δ = cε). 3. Kekontinuan seragam langsung menurunkan kekontinuan biasa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Rantai pemisah pada R: |x − y| dan min(1, |x − y|) ekuivalen seragam tetapi TIDAK kuat; sedangkan |x − y| dan |x³ − y³| ekuivalen topologis tetapi TIDAK seragam! Latihan: jelaskan mengapa |x − y| dan min(1, |x − y|) tidak ekuivalen kuat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengkaji struktur ruang seragam (uniform spaces) secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Peta konseptual inti seluruh Buku 05 (Willard, 2004, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ekuivalensi topologis otomatis mengawetkan sifat kontinu seragam suatu fungsi f : X → R.</p>
+  <h4>Tujuan</h4><p>Membuktikan d(x, y) = |x − y| dan d*(x, y) = min(|x − y|, 1) pada ℝ tidak ekuivalen kuat.</p>
+  <h4>Poin bahasan</h4><p>Ketidaksamaan batas atas vs bawah; uji rasio d/d* menuju tak hingga; perbedaan sifat terbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua metrik yang satu terbatas dan satunya tak terbatas tidak mungkin ekuivalen kuat karena melanggar d ≤ C·d* (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji rasio d(x, y) / d*(x, y) saat |x − y| → ∞.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk x = 0, y = n: d(0, n) = n dan d*(0, n) = 1 sehingga rasio n/1 = n tidak berbatas atas; tidak ada konstanta C yang memenuhi n ≤ C·1 untuk semua n! Latihan: Buktikan d(x, y) = |x − y| dan d_arctan(x, y) = |arctan x − arctan y| ekuivalen lemah namun tidak kuat.</p>
+  <h4>Batas Cakupan</h4><p>Contoh penyangkal utama pemisah kuat vs lemah.</p>
+  <h4>Keterkaitan</h4><p>Menghindari salah kaprah Bab 12.A.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka d* ekuivalen kuat dengan d hanya karena keduanya memberi topologi ℝ yang sama.</p>
   </details>
+
   <details>
-  <summary><h3>C. Contoh tandingan: ekuivalen seragam tapi TIDAK kuat</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis pasangan d(x, y) dan d*(x, y) = min(1, d(x, y)) serta d/(1 + d).</p>
+  <summary><h3>C. Dampak kesetaraan kuat terhadap barisan Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.3 — Dampak kesetaraan kuat terhadap barisan Cauchy.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis pasangan d(x, y) dan d*(x, y) = min(1, d(x, y)) serta d/(1 + d).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keduanya terbatas di atas oleh 1</li>
-    <li>Ketika d → ∞, rasio d*/d → 0 (tidak ada c > 0!)</li>
-    <li>Namun keduanya tetap mengawetkan barisan Cauchy dan kelengkapan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik d*(x, y) = d(x, y)/(1 + d(x, y)) selalu ekuivalen seragam (bahkan mengawetkan kelengkapan) dengan d, namun tidak ekuivalen kuat bila d tak terbatas (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk ε ∈ (0, 1), pilih δ = ε/(1 − ε) sehingga d < δ ⇒ d* < ε. 2. Untuk menyangkal kuat, ambil barisan dengan d(x_n, y_n) → ∞ dan tunjukkan d*/d → 0.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R dengan x_n = n, y_n = 0: d(x_n, y_n) = n, sedangkan d*(x_n, y_n) = n/(1+n) < 1. Rasio = 1/(1+n) → 0, mustahil ≥ c > 0! Latihan: buktikan bahwa barisan (x_n) Cauchy di d ⇔ Cauchy di min(1, d).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada sembarang ruang metrik tak terbatas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan pada konstruksi metrik hasil-batas Bab 5 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan min(1, d) tidak ekuivalen dengan d hanya karena bolanya berbentuk seluruh ruang saat r > 1.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa kesetaraan kuat mempertahankan sifat barisan Cauchy dan ruang metrik lengkap.</p>
+  <h4>Poin bahasan</h4><p>Definisi barisan Cauchy; pelestarian kekonvergenan seragam; contoh kegagalan pada metrik arctan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika d₁ dan d₂ ekuivalen kuat, maka (xₙ) Cauchy di d₁ jika dan hanya jika ia Cauchy di d₂ (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari d₂(xₙ, xₘ) ≤ C·d₁(xₙ, xₘ), pilih N sehingga d₁(xₙ, xₘ) kurang dari ε/C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Barisan xₙ = n pada ℝ bukan Cauchy di d biasa, namun menjadi Cauchy di d_arctan karena |arctan(n) − arctan(m)| → 0 (padahal tak punya limit di ℝ sehingga (ℝ, d_arctan) tidak lengkap!). Latihan: Jelaskan mengapa (ℝ, d*) tetap lengkap meski tidak ekuivalen kuat dengan d.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan manfaat praktis memilih metrik ekuivalen kuat dalam analisis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman kekonvergenan Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ruang metrik lengkap selalu tetap lengkap bila metriknya diganti metrik ekuivalen lemah.</p>
   </details>
+
   <details>
-  <summary><h3>D. Contoh tandingan: ekuivalen topologis tapi TIDAK seragam</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa d₁(x, y) = |x − y| dan d₂(x, y) = |arctan x − arctan y| pada R ekuivalen topologis tetapi tidak seragam.</p>
+  <summary><h3>D. Mencatat perbandingan sifat dalam tabel dua kolom</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.4 — Mencatat perbandingan sifat dalam tabel dua kolom.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa d₁(x, y) = |x − y| dan d₂(x, y) = |arctan x − arctan y| pada R ekuivalen topologis tetapi tidak seragam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat: arctan kontinu ketat dan naik monoton</li>
-    <li>Pada x_n = n dan y_n = n + 1: d₁ = 1, tetapi d₂ → 0!</li>
-    <li>Akibat: d₂ tidak mengawetkan kelengkapan Cauchy</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika f : R → R homeomorfisme (seperti f(x) = x³ atau arctan x), maka d_f(x, y) = |f(x) − f(y)| selalu ekuivalen topologis dengan |x − y| (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tunjukkan d_f ~ d₁ lewat kekontinuan f dan f⁻¹. 2. Uji kekontinuan seragam dengan mencari pasangan x_n, y_n berjarak tetap 1 namun |f(x_n) − f(y_n)| → 0 (atau → ∞).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada d_f(x, y) = |x³ − y³| di R: ambil x_n = n dan y_n = n + 1/n. Jarak d₁ = 1/n → 0, tetapi |y_n³ − x_n³| = 3n + 3/n + 1/n³ → ∞! Jadi tidak ekuivalen seragam. Latihan: uji d(x, y) = |e^x − e^y| pada R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jika X kompak, setiap ekuivalensi topologis otomatis menjadi seragam (Teorema Heine–Cantor).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan kapan celah antar-tiga ekuivalensi menutup (saat X kompak) (Munkres, 2000, Bab 3).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira f(x) = x³ memberi metrik yang identik sifat Cauchy-nya dengan |x − y| di seluruh R.</p>
+  <h4>Tujuan</h4><p>Merangkum ciri mana yang lestari pada kesetaraan kuat vs kesetaraan lemah.</p>
+  <h4>Poin bahasan</h4><p>Sifat topologis (terbuka, tutup, kontinu, kompak, terhubung) vs sifat metrik (terbatas, Cauchy, lengkap).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan daftar cek: sifat topologis lestari pada keduanya; keterbatasan dan kekonvergenan seragam hanya lestari pada kuat (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Klasifikasikan setiap sifat: (1) uji apakah sifat hanya bergantung pada koleksi himpunan terbuka τ(d) (sifat topologis); (2) jika ya, tandai lestari pada ekuivalen kuat maupun lemah; (3) jika bergantung pada jarak atau ε seragam (seperti Cauchy atau keterbatasan), tandai hanya lestari pada kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Buat baris tabel: Himpunan terbuka (kuat: ya, lemah: ya) | Sifat terbatas (kuat: ya, lemah: belum tentu) | Barisan Cauchy (kuat: ya, lemah: belum tentu). Latihan: Tambahkan baris untuk sifat &#x27;kekompakan&#x27; dan &#x27;kontinuitas fungsi&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Peta perbandingan cepat yang sering diuji.</p>
+  <h4>Keterkaitan</h4><p>Dasar pengisian tabel Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengelompokkan sifat &#x27;himpunan terbatas&#x27; sebagai sifat topologis murni.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kasus ruang terbatas atau kompak: kapan kuat = seragam = lemah?</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum kondisi ketika metrik pada himpunan terbatas/kompak menjadi otomatis ekuivalen seragam.</p>
+  <summary><h3>E. Memeriksa pelestarian ketaksamaan kuat pada ruang bagian</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.5 — Memeriksa pelestarian ketaksamaan kuat pada ruang bagian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum kondisi ketika metrik pada himpunan terbatas/kompak menjadi otomatis ekuivalen seragam.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada ruang kompak: kontinu ⇔ kontinu seragam</li>
-    <li>Pada ruang berdimensi hingga: seluruh norma ekuivalen kuat!</li>
-    <li>Pada himpunan hingga: seluruh metrik ekuivalen kuat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap dua metrik pada himpunan berhingga X bersifat ekuivalen kuat (karena rasio d₂/d₁ diambil atas berhingga banyak pasangan tak nol) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pada X hingga (|X| ≥ 2), ambil c = min_{x≠y} d₂(x,y)/d₁(x,y) > 0 dan C = max_{x≠y} d₂(x,y)/d₁(x,y) < ∞. 2. Pada ruang kompak, ekuivalen topologis otomatis menjadi ekuivalen seragam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {a, b, c}, seluruh metrik (apa pun angkanya!) menghasilkan topologi diskrit dan saling ekuivalen kuat. Latihan: berikan contoh dua metrik pada [0, 1] yang ekuivalen seragam tetapi tidak ekuivalen kuat (petunjuk: |x − y| dan √|x − y|).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teorema ekuivalensi semua norma pada Rⁿ dibahas lebih dalam di Bab 8.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pengaman penting sebelum Bab 3–4 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ekuivalen seragam di [0, 1] otomatis berarti ekuivalen kuat (contoh tandingan: √|x − y|!).</p>
+  <h4>Tujuan</h4><p>Memastikan batas c·d₁ ≤ d₂ ≤ C·d₁ di X tetap sah secara langsung bagi setiap subruang A ⊆ X.</p>
+  <h4>Poin bahasan</h4><p>Penurunan konstanta c, C ke A; kemungkinan konstanta lebih tajam pada A terbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika c·d₁ ≤ d₂ ≤ C·d₁ berlaku di semua pasangan X, maka otomatis berlaku di semua pasangan A ⊆ X (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan x, y ∈ A ke ketaksamaan global X tanpa perlu mengubah c dan C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada selang terbatas [0, 1] ⊂ ℝ, metrik d dan d* = min(d, 1) bahkan tepat sama (c = C = 1), sehingga keduanya ekuivalen kuat pada [0, 1]! Latihan: Tentukan nilai konstanta c dan C bagi d dan d* pada selang [0, 4].</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 2 sebelum perbandingan metrik bidang ℝ² di Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas himpunan bagian Bab 5 dengan kesetaraan kuat.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa metrik yang hanya ekuivalen lemah di X bisa berubah menjadi ekuivalen kuat di ruang bagian terbatas A.</p>
   </details>
-  <details>
-  <summary><h3>F. Jarak antara dua himpunan dan diameter di bawah metrik ekuivalen</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa diam(A) dan d(A, B) berubah nilainya meski kedua metrik ekuivalen secara topologis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan mengapa diam(A) dan d(A, B) berubah nilainya meski kedua metrik ekuivalen secara topologis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi diam(A) = sup_{x, y ∈ A} d(x, y)</li>
-    <li>Kaitan dengan ekuivalensi kuat: c·diam₁(A) ≤ diam₂(A) ≤ C·diam₁(A)</li>
-    <li>Perubahan diam(R) dari ∞ menjadi 1 pada d* = min(1, d)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diameter dan keterbatasan bukan invarian topologis, melainkan hanya terawetkan rasio terhingga oleh ekuivalensi kuat (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung diam(A) pada d₁. 2. Hitung diam(A) pada d₂. 3. Bandingkan apakah keterbatasan berubah (∞ vs berhingga).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk persegi satuan A = [0, 1]² di R²: diam_{d_∞}(A) = 1, diam_{d₂}(A) = √2, dan diam_{d₁}(A) = 2 (tepat sesuai rasio 1 : √2 : 2!). Latihan: hitung diameter dari cakram tertutup B_{d₂}(0, 1) pada metrik d₁ dan d_∞.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk himpunan tak kosong A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 2 subbab A–E (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan himpunan tertutup dan berdiameter 1 di d* = min(1, d) pasti kompak (salah: R sendiri berdiameter 1 di d*!).</p>
-  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 3: Membandingkan metrik pada bidang</h2></summary>
-<p><strong>Catatan:</strong> Membandingkan secara visual dan aljabar tiga metrik paling terkenal di R²: Euclidean (d₂), taksi/Manhattan (d₁), dan Chebyshev/supremum (d_∞), plus metrik pos Prancis.</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan tiga metrik klasik pada ℝ²: Euclidean (d₂), Manhattan/taxicab (d₁), dan maksimum/supremum (d_∞).</p>
+
   <details>
-  <summary><h3>A. Bentuk geometris bola satuan pada d₁, d₂, dan d_∞</h3></summary>
-  <p><strong>Catatan:</strong> Menggambarkan dan membandingkan himpunan {x ∈ R² : d(x, 0) < 1} untuk ketiga metrik.</p>
+  <summary><h3>A. Definisi dan hitungan d₂, d₁, dan d_∞ pada ℝ²</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.1 — Definisi dan hitungan d₂, d₁, dan d_∞ pada ℝ².</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggambarkan dan membandingkan himpunan {x ∈ R² : d(x, 0) < 1} untuk ketiga metrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bola d₂: cakram lingkaran x² + y² < 1</li>
-    <li>Bola d₁: belah ketupat terbuka |x| + |y| < 1</li>
-    <li>Bola d_∞: persegi terbuka max(|x|, |y|) < 1</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bola terbuka satuan memenuhi B_{d₁}(0, 1) ⊂ B_{d₂}(0, 1) ⊂ B_{d_∞}(0, 1) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Plot batas d(x, 0) = 1. 2. Periksa urutan inklusi: titik (1,0), (0,1) menyentuh ketiganya; (1/√2, 1/√2) di batas d₂ dan dalam d_∞ tapi luar d₁.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Luas masing-masing bola satuan di R² adalah 2 (d₁), π ≈ 3,14 (d₂), dan 4 (d_∞). Latihan: uji di mana posisi titik (0,6, 0,6) terhadap ketiga bola satuan tersebut (d₁=1,2 luar; d₂≈0,849 dalam; d_∞=0,6 dalam).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk dimensi 2 (dimensi umum n di Bab 8).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi gambaran visual langsung dari ketaksamaan di subbab B (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggambar bola d₁ sebagai persegi sejajar sumbu alih-alih belah ketupat miring 45°.</p>
+  <h4>Tujuan</h4><p>Menghitung ketiga jarak untuk pasangan titik sama guna melihat perbedaannya secara konkret.</p>
+  <h4>Poin bahasan</h4><p>Rumus d₁, d₂, dan d_∞; interpretasi gerak kisi kota vs garis lurus; contoh titik (1, 2) dan (4, 6).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk p = (x₁, y₁) dan q = (x₂, y₂): d₁ = |x₁−x₂| + |y₁−y₂|, d₂ = √((x₁−x₂)² + (y₁−y₂)²), dan d_∞ = max(|x₁−x₂|, |y₁−y₂|) (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih Δx = |x₁ − x₂| dan Δy = |y₁ − y₂|, lalu terapkan ketiga rumus secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Antara p = (1, 2) dan q = (4, 6) (Δx = 3, Δy = 4): d_∞ = 4, d₂ = 5, dan d₁ = 7. Perhatikan selalu d_∞ ≤ d₂ ≤ d₁! Latihan: Hitung d_∞, d₂, dan d₁ antara (−2, 1) dan (3, 13).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada dimensi dua ℝ² sebelum perluasan ℝⁿ di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan konsep perbandingan Bab 1–2 pada bidang.</p>
+  <h4>Kesalahan umum</h4><p>Mengira urutan ukuran selalu acak alih-alih selalu d_∞ ≤ d₂ ≤ d₁.</p>
   </details>
+
   <details>
-  <summary><h3>B. Ketaksamaan tajam: d_∞ ≤ d₂ ≤ d₁ ≤ √2·d₂ ≤ 2·d_∞</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan seluruh rantai ketaksamaan antar ketiga metrik di R² beserta titik-titik di mana kesamaan tercapai.</p>
+  <summary><h3>B. Memeriksa bentuk geometris bola satuan ketiga metrik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.2 — Memeriksa bentuk geometris bola satuan ketiga metrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan seluruh rantai ketaksamaan antar ketiga metrik di R² beserta titik-titik di mana kesamaan tercapai.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>d_∞(u, v) ≤ d₂(u, v) karena max(a², b²) ≤ a² + b²</li>
-    <li>d₂(u, v) ≤ d₁(u, v) karena a² + b² ≤ (|a| + |b|)²</li>
-    <li>d₁(u, v) ≤ √2·d₂(u, v) dari Cauchy–Schwarz</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk semua u, v ∈ R², berlaku d_∞(u, v) ≤ d₂(u, v) ≤ d₁(u, v) ≤ √2·d₂(u, v) ≤ 2·d_∞(u, v) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Misal a = |u₁ − v₁|, b = |u₂ − v₂|. 2. Buktikan tiap ruas memakai sifat kuadrat dan (a − b)² ≥ 0 ⇒ 2ab ≤ a² + b². 3. Ambil akar kuadrat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk u = (0, 0), v = (3, 4): d_∞ = 4, d₂ = 5, d₁ = 7, √2·d₂ ≈ 7,07, 2·d_∞ = 8. Urutan 4 ≤ 5 ≤ 7 ≤ 7,07 ≤ 8 tepat terpenuhi! Latihan: cari pasangan titik di mana d₁ = √2·d₂ = 2·d_∞ (petunjuk: v = (a, a)).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Generalisasi ke Rⁿ dibahas di Bab 8.</p>
-  <h4>Keterkaitan</h4>
-  <p>Langsung membuktikan ekuivalensi kuat ketiga metrik bidang (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengambil akar kuadrat sehingga menulis d₂² ≤ d₁ atau salah menukar posisi d₁ dan d_∞.</p>
+  <h4>Tujuan</h4><p>Menggambar dan membandingkan bentuk lingkaran (d₂), belah ketupat (d₁), dan persegi (d_∞).</p>
+  <h4>Poin bahasan</h4><p>Bola satuan berpusat di (0, 0) berjari-jari 1; persamaan batas masing-masing bentuk; hubungan inklusi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bola d_∞: |x| kurang dari 1 dan |y| kurang dari 1 (persegi); bola d₂: x² + y² kurang dari 1 (cakram); bola d₁: |x| + |y| kurang dari 1 (belah ketupat) (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji empat titik sudut (±1, 0), (0, ±1) serta titik diagonal (±1/√2, ±1/√2) dan (±1/2, ±1/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Titik (0,6; 0,6) berada di dalam bola satuan d_∞ (max = 0,6 kurang dari 1) dan d₂ (√0,72 ≈ 0,85 kurang dari 1), namun di luar bola satuan d₁ (0,6 + 0,6 = 1,2 lebih dari 1)! Latihan: Cek keanggotaan titik (0,8; 0,5) pada ketiga bola satuan.</p>
+  <h4>Batas Cakupan</h4><p>Visualisasi kunci untuk membuktikan inklusi bola bersarang.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua bola metrik wajib berbentuk lingkaran bundar.</p>
   </details>
+
   <details>
-  <summary><h3>C. Metrik p umum (ℓ_p) pada R² untuk 1 ≤ p < ∞</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan d_p(u, v) = (|u₁−v₁|^p + |u₂−v₂|^p)^{1/p} dan transisi mulus bentuk bolanya dari belah ketupat ke persegi.</p>
+  <summary><h3>C. Membuktikan ketaksamaan tajam d_∞ ≤ d₂ ≤ d₁ ≤ 2·d_∞</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.3 — Membuktikan ketaksamaan tajam d_∞ ≤ d₂ ≤ d₁ ≤ 2·d_∞.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan d_p(u, v) = (|u₁−v₁|^p + |u₂−v₂|^p)^{1/p} dan transisi mulus bentuk bolanya dari belah ketupat ke persegi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ketaksamaan Minkowski menjamin ketaksamaan segitiga saat p ≥ 1</li>
-    <li>Kegagalan ketaksamaan segitiga saat 0 < p < 1 (bintang cekung)</li>
-    <li>Limit p → ∞ tepat menghasilkan d_∞</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap 1 ≤ p ≤ ∞, berlaku d_∞(u, v) ≤ d_p(u, v) ≤ 2^{1/p}·d_∞(u, v) di R² (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan p ≥ 1 agar bola satuan cembung. 2. Gunakan sifat a^p + b^p ≤ 2 max(a, b)^p. 3. Ambil akar ke-p untuk memperoleh batas atas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p = 1/2 (bukan metrik!): ambil u=(0,0), w=(1,0), v=(1,1). d_{1/2}(u, v) = (1+1)² = 4 > 1 + 1 = d_{1/2}(u, w) + d_{1/2}(w, v)! Latihan: hitung d₃((0, 0), (3, 4)) dan pastikan berada antara 4 dan 5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti lengkap ketaksamaan Minkowski/Hölder diasumsikan dari analisis real.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas wawasan dari 3 metrik klasik ke keluarga kontinu metrik (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan p = 0,5 sebagai metrik padahal melanggar ketaksamaan segitiga.</p>
+  <h4>Tujuan</h4><p>Menurunkan rantai konstanta pengapit terbaik antara ketiga metrik pada ℝ².</p>
+  <h4>Poin bahasan</h4><p>Batas √2 pada d₂ vs d_∞; batas √2 pada d₁ vs d₂; bukti kesetaraan kuat ketiganya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ℝ² berlaku d_∞ ≤ d₂ ≤ √2·d_∞, d₂ ≤ d₁ ≤ √2·d₂, dan d_∞ ≤ d₁ ≤ 2·d_∞ (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan (a + b)² = a² + b² + 2ab ≤ 2(a² + b²) untuk menurunkan d₁ ≤ √2·d₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Δx = 5, Δy = 5 (kasus batas tajam): d_∞ = 5, d₂ = 5√2 ≈ 7,071, d₁ = 10 = 2·d_∞. Latihan: Tunjukkan pada titik mana ketaksamaan d_∞ = d₂ = d₁ tepat menjadi kesamaan.</p>
+  <h4>Batas Cakupan</h4><p>Menjamin ketiganya ekuivalen kuat dan menghasilkan topologi baku ℝ².</p>
+  <h4>Keterkaitan</h4><p>Menerapkan definisi Bab 2.A secara menyeluruh.</p>
+  <h4>Kesalahan umum</h4><p>Menulis batas terbalik seperti d₂ ≤ d_∞.</p>
   </details>
+
   <details>
-  <summary><h3>D. Metrik pos Prancis (SNCF / jungle river) yang TIDAK ekuivalen</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis metrik non-standar di R² di mana perjalanan antar-titik tak segaris wajib melewati titik asal (0, 0).</p>
+  <summary><h3>D. Mencatat inklusi bola satuan B₁(0, 1) ⊆ B₂(0, 1) ⊆ B_∞(0, 1)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.4 — Mencatat inklusi bola satuan B₁(0, 1) ⊆ B₂(0, 1) ⊆ B_∞(0, 1).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis metrik non-standar di R² di mana perjalanan antar-titik tak segaris wajib melewati titik asal (0, 0).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi: d_F(u, v) = ||u − v||₂ bila u, v, 0 segaris; selain itu ||u||₂ + ||v||₂</li>
-    <li>Perbedaan drastis di luar titik asal: setiap sinar terbuka di luar asal memiliki bola seperti interval 1D!</li>
-    <li>Di sekitar asal: bola d_F(0, r) identik dengan cakram Euclidean</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik pos Prancis d_F pada R² TIDAK ekuivalen dengan d₂ karena lingkaran satuan berpusat di (0, 0) menjadi tertutup-dan-terpisah secara lokal dari titik di luar sinar yang sama (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil titik p = (1, 0) dan jari-jari ε = 0,5. 2. Bola B_{d_F}(p, 0,5) hanya berupa ruas garis terbuka (0,5, 1,5) pada sumbu x! 3. Jelas tidak memuat cakram Euclidean B_{d₂}(p, δ) mana pun.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan p_n = (1, 1/n) konvergen ke (1, 0) di d₂, tetapi di d_F jaraknya d_F(p_n, (1,0)) = √(1 + 1/n²) + 1 ≥ 2 (TIDAK konvergen!). Latihan: buktikan bahwa barisan q_n = (1/n, 1/n²) konvergen ke (0, 0) di kedua metrik d₂ dan d_F.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya sebagai contoh pembanding klasik di R².</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengingatkan bahwa tidak semua metrik geometris di R² ekuivalen dengan Euclidean (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira B_{d_F}((1, 0), 0,5) memuat titik (1, 0,1) (padahal jaraknya ke (1, 0) melewati asal adalah > 2).</p>
+  <h4>Tujuan</h4><p>Memvisualisasikan susunan belah ketupat di dalam lingkaran di dalam persegi.</p>
+  <h4>Poin bahasan</h4><p>Inklusi bersarang B₁ ⊆ B₂ ⊆ B_∞; faktor pengecilan 1/2 untuk membalik arah inklusi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena d_∞ ≤ d₂ ≤ d₁, arah inklusi bola menjadi terbalik: B₁(x, r) ⊆ B₂(x, r) ⊆ B_∞(x, r) ⊆ B₁(x, 2r) (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan bahwa bola metrik yang nilainya lebih besar selalu memiliki ukuran bola yang lebih kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bola belah ketupat B₁(0, 1) pas menyentuh tepi cakram B₂(0, 1) di keempat titik sumbu, sedangkan cakram B₂(0, 1) menyentuh persegi B_∞(0, 1) di titik sama; persegi B_∞(0, 1/2) muat tepat di dalam B₁(0, 1). Latihan: Cek jari-jari maksimum bola d₂ yang muat di dalam B₁(0, 1).</p>
+  <h4>Batas Cakupan</h4><p>Konsep penting arah inklusi terbalik.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kekeliruan saat membuktikan inklusi di Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menulis arah inklusi sama dengan arah ketaksamaan metrik (salah arah!).</p>
   </details>
+
   <details>
-  <summary><h3>E. Metrik kereta api / sungai (river metric) pada R²</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan metrik sungai (dua titik berbeda sumbu x wajib turun ke sumbu x: y=0) dengan d₂.</p>
+  <summary><h3>E. Latihan membandingkan metrik sungai (post-office metric)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — Latihan membandingkan metrik sungai (post-office metric).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan metrik sungai (dua titik berbeda sumbu x wajib turun ke sumbu x: y=0) dengan d₂.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>d_R((x₁, y₁), (x₂, y₂)) = |y₁ − y₂| jika x₁ = x₂; selain itu |y₁| + |x₁ − x₂| + |y₂|</li>
-    <li>Bola kecil di atas sumbu x berbentuk segmen vertikal</li>
-    <li>Bola di sumbu x berbentuk segitiga/berlian kecil</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik sungai d_R lebih halus (strictly finer) daripada d₂: τ(d₂) ⊂ τ(d_R) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek d₂ ≤ d_R selalu berlaku (ketaksamaan segitiga lewat proyeksi ke sumbu x). 2. Jadi setiap himpunan terbuka d₂ tetap terbuka di d_R. 3. Ambil segmen vertikal terbuka {(0, y) : 0,5 < y < 1,5} yang terbuka di d_R tetapi tidak di d₂.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bola B_{d_R}((0, 1), 0,5) adalah segmen {(0, y) : 0,5 < y < 1,5} yang tidak memuat bola Euclidean apa pun. Latihan: uji kekonvergenan barisan (1/n, 1) menuju (0, 1) pada d_R dan d₂.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Digunakan sebagai pembanding metrik non-ekuivalen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi subbab D sebelum teknik bukti Bab 4 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan d_R dan d₂ tidak dapat dibandingkan (faktanya d₂ ≤ d_R membuat τ(d₂) ⊆ τ(d_R)).</p>
+  <h4>Tujuan</h4><p>Mengenal metrik non-standar pada ℝ² yang tidak ekuivalen dengan metrik Euclidean.</p>
+  <h4>Poin bahasan</h4><p>Definisi metrik kantor pos; bola terbuka di luar pusat asal; pembuktian tak ekuivalen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metrik kantor pos d_p(x, y) = 0 jika x = y, dan ‖x‖ + ‖y‖ jika x ≠ y (Steen dan Seebach, 1995, Bagian II).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji keterbukaan titik tunggal x ≠ (0, 0) dengan mengambil bola berjari-jari ‖x‖/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk x = (3, 4) (‖x‖ = 5), setiap titik y ≠ x memiliki d_p(x, y) = 5 + ‖y‖ ≥ 5, sehingga B_(d_p)(x, 1) = {x} (terbuka!). Di Euclidean {x} tidak terbuka, jadi d_p tidak ekuivalen dengan d₂. Latihan: Tentukan apakah titik asal (0, 0) juga terbuka di metrik kantor pos.</p>
+  <h4>Batas Cakupan</h4><p>Contoh penyangkal kontras terhadap tiga metrik ekuivalen sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman ruang bagian dan sifat diskrit.</p>
+  <h4>Kesalahan umum</h4><p>Mengira titik (0, 0) juga menjadi titik terisolasi di metrik kantor pos (padahal bola kecil di (0, 0) tepat berupa bola Euclidean!).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 4: Bukti kesetaraan metrik</h2></summary>
-<p><strong>Catatan:</strong> Menguasai tiga teknik baku membuktikan dua metrik ekuivalen: penyertaan bola bersarang, rasio konstanta Lipschitz, dan perbandingan kekonvergenan barisan.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan template bukti dua arah untuk membuktikan kesetaraan dua metrik menggunakan bola bersarang maupun konstanta Lipschitz.</p>
+
   <details>
-  <summary><h3>A. Teknik 1: penyertaan bola bersarang (bola-dalam-bola)</h3></summary>
-  <p><strong>Catatan:</strong> Menuliskan template bukti formal B_{d₁}(x, δ) ⊆ B_{d₂}(x, ε) secara rapi dan kedap-celah.</p>
+  <summary><h3>A. Strategi bukti dua arah melalui bola bersarang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.1 — Strategi bukti dua arah melalui bola bersarang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menuliskan template bukti formal B_{d₁}(x, δ) ⊆ B_{d₂}(x, ε) secara rapi dan kedap-celah.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: ambil x ∈ X dan ε > 0 sebarang</li>
-    <li>Langkah 2: pilih δ = δ(x, ε) > 0</li>
-    <li>Langkah 3: buktikan y ∈ B_{d₁}(x, δ) ⇒ d₂(x, y) < ε</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>d₁ ~ d₂ jika dan hanya jika ∀ x ∈ X, ∀ ε > 0 terdapat δ₁, δ₂ > 0 sehingga B_{d₁}(x, δ₁) ⊆ B_{d₂}(x, ε) dan B_{d₂}(x, δ₂) ⊆ B_{d₁}(x, ε) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kerjakan satu arah dulu (d₁ ⇒ d₂). 2. Tulis rumus eksplisit δ dalam ε (dan x bila perlu). 3. Ulangi arah sebaliknya (d₂ ⇒ d₁).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Buktikan d_∞ ~ d₁ di R²: diberikan ε > 0, pilih δ = ε/2. Jika d_∞(x, y) < ε/2, maka d₁(x, y) = |x₁−y₁| + |x₂−y₂| < ε/2 + ε/2 = ε. Arah balik: pilih δ' = ε karena d_∞ ≤ d₁. Latihan: tulis bukti bola-dalam-bola penuh untuk d₂ dan d₁ di R³.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada bukti langsung di ruang metrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pola bukti paling fundamental untuk Bab 13 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membuktikan hanya satu arah (B_{d₁} ⊆ B_{d₂}) lalu mengklaim keduanya ekuivalen.</p>
+  <h4>Tujuan</h4><p>Menyusun urutan logis membuktikan τ(d₁) ⊆ τ(d₂) dan τ(d₂) ⊆ τ(d₁).</p>
+  <h4>Poin bahasan</h4><p>Dua arah inklusi; pemilihan δ bergantung pada (x, ε); pembedaan ketaksamaan seragam vs titik demi titik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Arah 1: ambil U ∈ τ(d₁), x ∈ U, cari ε agar B₁(x, ε) ⊆ U, lalu cari δ₁ agar B₂(x, δ₁) ⊆ B₁(x, ε); ulangi untuk arah 2 (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis secara eksplisit rumus δ₁(x, ε) dan buktikan bahwa d₂(x, y) kurang dari δ₁ berimplikasi d₁(x, y) kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ² untuk membuktikan τ(d₂) = τ(d_∞): arah 1 pilih δ₁ = ε/√2; arah 2 pilih δ₂ = ε. Latihan: Tulis kedua pilihan δ untuk membuktikan τ(d₁) = τ(d₂) pada ℝ².</p>
+  <h4>Batas Cakupan</h4><p>Metode paling umum dan paling fleksibel (bekerja untuk kuat maupun lemah).</p>
+  <h4>Keterkaitan</h4><p>Diterapkan langsung pada soal latihan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hanya membuktikan satu arah τ(d₁) ⊆ τ(d₂) lalu langsung menyimpulkan keduanya sama.</p>
   </details>
+
   <details>
-  <summary><h3>B. Teknik 2: ketaksamaan global Lipschitz (c·d₁ ≤ d₂ ≤ C·d₁)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana satu pasang konstanta c, C langsung menyelesaikan kedua arah sekaligus.</p>
+  <summary><h3>B. Memeriksa bukti kesetaraan lewat fungsi identitas kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.2 — Memeriksa bukti kesetaraan lewat fungsi identitas kontinu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana satu pasang konstanta c, C langsung menyelesaikan kedua arah sekaligus.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika d₂ ≤ C·d₁, maka B_{d₁}(x, ε/C) ⊆ B_{d₂}(x, ε)</li>
-    <li>Jika c·d₁ ≤ d₂, maka B_{d₂}(x, cε) ⊆ B_{d₁}(x, ε)</li>
-    <li>Keunggulan: otomatis memberi ekuivalensi kuat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu ketaksamaan ganda c·d₁ ≤ d₂ ≤ C·d₁ (0 < c ≤ C) cukup membuktikan ekuivalensi kuat, seragam, sekaligus topologis (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Carilah batas atas C untuk d₂/d₁. 2. Carilah batas atas K untuk d₁/d₂ (lalu c = 1/K). 3. Simpulkan ekuivalensi kuat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk d₂ dan metrik bobot d_w(x, y) = √(4(x₁−y₁)² + 9(x₂−y₂)²) di R²: langsung terlihat 2·d₂ ≤ d_w ≤ 3·d₂! Latihan: cari (c, C) terbaik untuk d_w(x, y) = 2|x₁−y₁| + 5|x₂−y₂| terhadap d₁.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak berlaku bila salah satu metrik terbatas dan lainnya tak terbatas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai ulang untuk ruang berdimensi hingga Bab 8 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencari batas atas hanya di satu titik uji (bukan secara aljabar untuk seluruh x, y ∈ X).</p>
+  <h4>Tujuan</h4><p>Memandang kesetaraan metrik sebagai kekontinuan dua arah peta identitas id: (X, d₁) ↔ (X, d₂).</p>
+  <h4>Poin bahasan</h4><p>Kriteria kontinuitas ε–δ; ekuivalensi id homeomorfisma; keuntungan memakai teorema komposisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>τ(d₁) = τ(d₂) jika dan hanya jika id: (X, d₁) → (X, d₂) dan id⁻¹: (X, d₂) → (X, d₁) keduanya kontinu (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji definisi ε–δ untuk f(x) = x pada kedua arah domain–kodomain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ, id: (ℝ, |x−y|) → (ℝ, min(|x−y|, 1)) kontinu dengan δ = ε; inversnya kontinu dengan δ = min(ε, 1)/2 (atau langsung δ = ε bila ε ≤ 1, δ = 0,5 bila ε lebih dari 1). Latihan: Tentukan nilai δ untuk kontinuitas id: (ℝ, d) → (ℝ, 3d).</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan konsep metrik ekuivalen dengan bahasa homeomorfisma.</p>
+  <h4>Keterkaitan</h4><p>Memperkaya cara pandang bukti topologis.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar arah domain dan kodomain saat menuliskan δ.</p>
   </details>
+
   <details>
-  <summary><h3>C. Teknik 3: fungsi cekung naik f(d(x, y))</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa jika f : [0, ∞) → [0, ∞) kontinu di 0, f(0) = 0, naik ketat, dan subaditif (f(a+b) ≤ f(a)+f(b)), maka d_f = f ∘ d adalah metrik ekuivalen dengan d.</p>
+  <summary><h3>C. Membuktikan kesetaraan d(x, y) = |x − y| dengan d_k(x, y) = |x³ − y³|</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.3 — Membuktikan kesetaraan d(x, y) = |x − y| dengan d_k(x, y) = |x³ − y³|.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa jika f : [0, ∞) → [0, ∞) kontinu di 0, f(0) = 0, naik ketat, dan subaditif (f(a+b) ≤ f(a)+f(b)), maka d_f = f ∘ d adalah metrik ekuivalen dengan d.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat subaditif untuk ketaksamaan segitiga</li>
-    <li>Contoh klasik: f(t) = √t, f(t) = min(1, t), f(t) = t/(1 + t), f(t) = ln(1 + t)</li>
-    <li>Bukti cepat: d_f(x_n, x) → 0 ⇔ d(x_n, x) → 0</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika f naik ketat, subaditif, f(0) = 0, dan kontinu di 0, maka f ∘ d adalah metrik yang ekuivalen seragam dengan d (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek syarat f(0)=0, f>0 saat t>0, dan f(a+b) ≤ f(a)+f(b). 2. Cek limit f(t_n) → 0 ⇔ t_n → 0. 3. Simpulkan ekuivalensi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk f(t) = ln(1 + t): ln(1 + a + b) ≤ ln((1+a)(1+b)) = ln(1+a) + ln(1+b) (subaditif!). Karena ln(1 + t) → 0 ⇔ t → 0, maka d_ln(x, y) = ln(1 + |x − y|) adalah metrik yang ekuivalen seragam dengan |x − y| di R! Latihan: buktikan syarat yang sama untuk f(t) = √t.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk f(t) = t² syarat subaditif gagal (ketaksamaan segitiga dilanggar).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendasari metrik hasil-batas Bab 5 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan f(t) = t² (seperti |x − y|²) yang bukan metrik karena (1+1)² = 4 > 1² + 1².</p>
+  <h4>Tujuan</h4><p>Membuktikan contoh non-trivial bahwa dua metrik tak sebanding Lipschitz tetap ekuivalen topologis.</p>
+  <h4>Poin bahasan</h4><p>Pemfaktoran x³ − y³; pemilihan δ bergantung pada titik x; analisis sekitar x = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi φ(x) = x³ adalah homeomorfisma ℝ → ℝ sehingga metrik terinduksi d_φ(x, y) = |φ(x) − φ(y)| selalu ekuivalen dengan d (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fakta bahwa untuk tiap x, xₙ³ → x³ ⇔ xₙ → x karena akar pangkat tiga kontinu di seluruh ℝ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x = 0, |y³| kurang dari ε ⇔ |y| kurang dari ∛ε; pada x = 10, jarak 0,01 di d biasa melompat jadi |10,01³ − 10³| ≈ 3,00 di d₃! Latihan: Buktikan tidak ada konstanta C sehingga |x³ − y³| ≤ C|x − y| untuk semua x, y ∈ ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Contoh klasik kesetaraan lemah berbasis homeomorfisma.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan contoh Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membedakan kasus x = 0 (tidak ada batas bawah linear) saat mencari konstanta.</p>
   </details>
+
   <details>
-  <summary><h3>D. Teknik 4: menyangkal ekuivalensi dengan barisan tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun bukti penyangkalan singkat: temukan satu barisan (x_n) dan titik x sehingga d₁(x_n, x) → 0 tetapi d₂(x_n, x) ↛ 0.</p>
+  <summary><h3>D. Mencatat pola bukti langsung dari ketaksamaan bi-Lipschitz</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.4 — Mencatat pola bukti langsung dari ketaksamaan bi-Lipschitz.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun bukti penyangkalan singkat: temukan satu barisan (x_n) dan titik x sehingga d₁(x_n, x) → 0 tetapi d₂(x_n, x) ↛ 0.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Cukup satu arah saja untuk menggugurkan ekuivalensi</li>
-    <li>Pemilihan barisan sederhana (seperti 1/n atau (1, 1/n))</li>
-    <li>Penafsiran geometris bola terbuka yang gagal memuat bola lain</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>d₁ dan d₂ tidak ekuivalen jika terdapat titik x dan barisan (x_n) di X yang konvergen ke x di salah satu metrik tetapi gagal di metrik lain (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Curigai di mana bentuk bola berbeda tajam. 2. Susun barisan (x_n) yang menuju x di metrik A. 3. Buktikan lim d_B(x_n, x) > 0 atau tidak ada.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R, d₁(x, y) = |x − y| dan d₂(x, y) = |x − y| + |sin(x) − sin(y)| ekuivalen secara Lipschitz karena d₁ ≤ d₂ ≤ 2 d₁ (akibat |sin x − sin y| ≤ |x − y|). Sebaliknya dengan d₃(x, y) = |⌊x⌋ − ⌊y⌋| + |x − y| (loncatan di bilangan bulat): ambil x_n = 1 − 1/n → 1 di d₁, tetapi d₃(x_n, 1) = |0 − 1| + 1/n > 1 (tidak konvergen!). Latihan: buktikan d_disc tidak ekuivalen dengan d₁ pada [0, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Cukup membuktikan satu metrik gagal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi alat tercepat dalam menjawab soal benar/salah di Bab 13 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gagalnya ekuivalensi kuat otomatis berarti gagalnya ekuivalensi topologis.</p>
+  <h4>Tujuan</h4><p>Menyederhanakan bukti dua arah saat c·d₁ ≤ d₂ ≤ C·d₁ sudah diketahui.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan seragam δ₁ = c·ε dan δ₂ = ε/C; efisiensi dua baris bukti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y), langsung pilih δ₁ = c·ε (sebab d₂ kurang dari c·ε ⇒ d₁ kurang dari ε) dan δ₂ = ε/C (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan tanda c dan C keduanya positif agar pertidaksamaan tidak berbalik arah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk d_∞ ≤ d₂ ≤ √2·d_∞ pada ℝ²: arah 1 ambil δ₁ = ε (sebab d₂ kurang dari ε ⇒ d_∞ kurang dari ε); arah 2 ambil δ₂ = ε/√2 (sebab d_∞ kurang dari ε/√2 ⇒ d₂ kurang dari ε). Latihan: Tentukan δ₁ dan δ₂ dari 2d₁ ≤ d₂ ≤ 5d₁.</p>
+  <h4>Batas Cakupan</h4><p>Pola bukti tercepat dan paling bersih untuk kesetaraan kuat.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan kunci pada latihan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar menempatkan c dan C sehingga inklusi bola meleset.</p>
   </details>
+
   <details>
-  <summary><h3>E. Ekuivalensi satu arah: topologi lebih halus vs lebih kasar</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan τ(d₁) ⊆ τ(d₂) (d₂ lebih halus) bila setiap bola d₁ memuat suatu bola d₂, tetapi tidak sebaliknya.</p>
+  <summary><h3>E. Latihan membuktikan kesetaraan d₁(x, y) dengan d₂(x, y) = d₁/(1 + d₁)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.5 — Latihan membuktikan kesetaraan d₁(x, y) dengan d₂(x, y) = d₁/(1 + d₁).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mendefinisikan τ(d₁) ⊆ τ(d₂) (d₂ lebih halus) bila setiap bola d₁ memuat suatu bola d₂, tetapi tidak sebaliknya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi: d₁ lebih kasar (coarser), d₂ lebih halus (finer)</li>
-    <li>Contoh: τ(d_ind) ⊂ τ(d₂) ⊂ τ(d_R) ⊂ τ(d_disc)</li>
-    <li>Konsekuensi kekontinuan: id : (X, d₂) → (X, d₁) kontinu</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>τ(d₁) ⊆ τ(d₂) jika dan hanya jika ∀ x ∈ X, ∀ ε > 0, ∃ δ > 0 sehingga B_{d₂}(x, δ) ⊆ B_{d₁}(x, ε) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji arah d₂ ⇒ d₁ (jika benar, τ(d₁) ⊆ τ(d₂)). 2. Uji arah sebaliknya d₁ ⇒ d₂. 3. Jika gagal, tulis penyertaan ketat τ(d₁) ⊊ τ(d₂).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R², metrik Euclidean d₂ lebih kasar dari metrik pos Prancis d_F, karena d₂(u, v) ≤ d_F(u, v) selalu berlaku (ketaksamaan segitiga!). Latihan: buktikan bahwa metrik diskrit d_disc lebih halus dari SETIAP metrik lain pada X.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan umum perbandingan topologi non-metrik dilanjutkan di Buku 06 Bab 4.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan mulus menuju Bab 4 Buku 06 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membalik arah inklusi: mengira d₂ ≤ d₁ berarti τ(d₂) ⊇ τ(d₁) (yang benar justru τ(d₂) ⊆ τ(d₁)!).</p>
+  <h4>Tujuan</h4><p>Mempraktikkan transformasi standar yang membatasi sembarang metrik ke rentang [0, 1).</p>
+  <h4>Poin bahasan</h4><p>Sifat fungsi monoton naik t/(1 + t); ketaksamaan segitiga fungsi cekung; bukti inklusi bola dua arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk sembarang metrik d, fungsi ρ(x, y) = d(x, y) / (1 + d(x, y)) adalah metrik terbatas kurang dari 1 yang ekuivalen topologis dengan d (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan invers t = ρ/(1 − ρ) untuk ε ∈ (0, 1): d kurang dari ε/(1−ε) ⇔ ρ kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika ε = 0,25 pada ρ, maka d kurang dari 0,25/0,75 = 1/3 memberi bola persis sama B_ρ(x, 0,25) = B_d(x, 1/3)! Latihan: Tentukan jari-jari bola d yang tepat sama dengan B_ρ(x, 0,5).</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi penting dalam pembuktian metrisasi ruang produk terbilang.</p>
+  <h4>Keterkaitan</h4><p>Dipakai kembali pada ruang barisan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membatasi ε kurang dari 1 saat menyelesaikan pertidaksamaan ρ kurang dari ε (untuk ε ≥ 1, B_ρ(x, ε) = seluruh X!).</p>
   </details>
+
   <details>
-  <summary><h3>F. Menggunakan peta homeomorfisme untuk menghasilkan metrik baru</h3></summary>
-  <p><strong>Catatan:</strong> Memperlihatkan teknik umum membuat metrik ekuivalen d_f(x, y) = d(f(x), f(y)) dari sembarang bijeksi f yang kontinu timbal-balik.</p>
+  <summary><h3>F. Memeriksa batas berlaku bukti pada ruang bagian tak kosong</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.6 — Memeriksa batas berlaku bukti pada ruang bagian tak kosong.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperlihatkan teknik umum membuat metrik ekuivalen d_f(x, y) = d(f(x), f(y)) dari sembarang bijeksi f yang kontinu timbal-balik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat f : X → Y injektif agar d_f(x, y) = 0 ⇒ x = y</li>
-    <li>Jaminan d_f adalah metrik langsung dari aksioma d pada Y</li>
-    <li>Contoh f(x) = x³, f(x) = e^x, f(x) = arctan x</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika f : X → X adalah homeomorfisme pada ruang metrik (X, d), maka d_f(x, y) = d(f(x), f(y)) selalu menjadi metrik yang ekuivalen topologis dengan d (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan f injektif (untuk identitas tak terbedakan). 2. Cek kekontinuan f dan f⁻¹ terhadap d. 3. Simpulkan d_f ~ d secara topologis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, f(x) = x³ adalah homeomorfisme R → R; maka d_f(x, y) = |x³ − y³| adalah metrik yang ekuivalen topologis dengan |x − y|. Sebaliknya f(x) = x² bukan injektif sehingga |x² − y²| bukan metrik! Latihan: buktikan d_f(x, y) = |sinh(x) − sinh(y)| adalah metrik yang ekuivalen topologis dengan |x − y| di R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menjamin ekuivalensi seragam atau kuat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 4 subbab A–E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba memakai f(x) = x² atau f(x) = cos(x) di seluruh R yang gagal sifat injektif.</p>
+  <h4>Tujuan</h4><p>Memastikan seluruh konstanta dan inklusi tetap berlaku bila domain diperkecil menjadi A ⊆ X.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan domain kuantor ∀x, y ∈ A; larangan memakai titik luar A sebagai saksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat membuktikan kesetaraan di ruang bagian A, pastikan seluruh titik uji dan bola tetap diiris dengan A (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis B_A(x, r) = B_X(x, r) ∩ A secara konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = (0, 1), d(x, y) = |x − y| dan ρ = d/(1+d) bahkan memenuhi ½·d ≤ ρ ≤ d (ekuivalen kuat di A meski hanya lemah di ℝ!). Latihan: Jelaskan mengapa faktor ½ muncul dari 1/(1 + d) saat d ≤ 1.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 4 sebelum membahas metrik hasil-batas Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Pengantar langsung menuju Bab 5 (Metrik hasil-batas).</p>
+  <h4>Kesalahan umum</h4><p>Mengambil titik x di luar A ketika membuat contoh tandingan untuk ruang bagian A.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 5: Metrik hasil-batas</h2></summary>
-<p><strong>Catatan:</strong> Membangun dan menganalisis metrik terbatas standar d*(x, y) = min(1, d(x, y)) dan d_b(x, y) = d(x, y)/(1 + d(x, y)) beserta perannya dalam ruang metrik.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara membatasi metrik d pada himpunan X menjadi metrik d_A pada himpunan bagian A ⊆ X beserta bentuk bola terbukanya.</p>
+
   <details>
-  <summary><h3>A. Konstruksi d*(x, y) = min(1, d(x, y)) dan bukti aksioma metrik</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa pemotongan jarak pada angka 1 (atau konstanta M > 0) tetap memenuhi seluruh aksioma ruang metrik.</p>
+  <summary><h3>A. Pembatasan metrik ke himpunan bagian A ⊆ X</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.1 — Pembatasan metrik ke himpunan bagian A ⊆ X.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa pemotongan jarak pada angka 1 (atau konstanta M > 0) tetap memenuhi seluruh aksioma ruang metrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Non-negatif dan identitas tak terbedakan</li>
-    <li>Simetri d*(x, y) = d*(y, x)</li>
-    <li>Ketaksamaan segitiga dengan pemisahan kasus (≥ 1 vs < 1)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk sembarang ruang metrik (X, d), d*(x, y) = min(1, d(x, y)) adalah metrik terbatas yang ekuivalen seragam dengan d (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bila d(x, z) ≥ 1 atau d(z, y) ≥ 1, ruas kanan ≥ 1 ≥ min(1, d(x, y)). 2. Bila keduanya < 1, min(1, d(x,y)) ≤ d(x,y) ≤ d(x,z)+d(z,y) = d*(x,z)+d*(z,y).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk d(x, y) = |x − y| pada R: d*(0, 0,4) = 0,4, d*(0, 5) = 1, dan d*(0, 100) = 1. Seluruh diameter ruang menjadi 1! Latihan: buktikan bahwa untuk M > 0 sembarang, min(M, d(x, y)) juga metrik terbatas ekuivalen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dapat digeneralisasi untuk batas M > 0.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan langsung untuk metrik ruang produk tak hingga di Bab 9–10 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira max(1, d(x, y)) juga metrik (salah: max(1, d(x, x)) = 1 ≠ 0!).</p>
+  <h4>Tujuan</h4><p>Memverifikasi bahwa batasan d_A(x, y) = d(x, y) untuk x, y ∈ A otomatis memenuhi seluruh aksioma metrik.</p>
+  <h4>Poin bahasan</h4><p>Definisi d_A = d|_(A×A); pewarisan aksioma positif, simetri, dan segitiga; notasi bola B_A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap ruang metrik (X, d) dan himpunan bagian A ⊆ X, fungsi d_A = d|_(A×A) adalah metrik pada A yang disebut metrik hasil-batas (subspace metric) (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak dua titik di A menggunakan rumus d yang sama, namun batasi pusat dan anggota bola hanya dari A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = [0, 1] ⊂ ℝ, bola terbuka B_A(0; 0,3) = (−0,3; 0,3) ∩ [0, 1] = [0, 0,3). Perhatikan himpunan [0, 0,3) terbuka di A meski tidak terbuka di ℝ! Latihan: Tentukan B_A(1; 0,25) untuk A = [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Konsep dasar topologi subruang metrik.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti catatan ruang bagian Bab 1.F dan Bab 4.F.</p>
+  <h4>Kesalahan umum</h4><p>Mengira himpunan terbuka di ruang bagian A selalu harus terbuka di ruang induk X.</p>
   </details>
+
   <details>
-  <summary><h3>B. Konstruksi d_b(x, y) = d(x, y) / (1 + d(x, y))</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan ketaksamaan segitiga memakai sifat naik fungsi t ↦ t/(1 + t) yang selalu < 1.</p>
+  <summary><h3>B. Contoh kasus bola terbuka pada garis dan lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.2 — Contoh kasus bola terbuka pada garis dan lingkaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan ketaksamaan segitiga memakai sifat naik fungsi t ↦ t/(1 + t) yang selalu < 1.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas tegas 0 ≤ d_b(x, y) < 1 (tak pernah mencapai 1)</li>
-    <li>Bukti subaditif: (a+b)/(1+a+b) ≤ a/(1+a) + b/(1+b)</li>
-    <li>Kelebihan: fungsi mulus dan tegas monoton naik (tanpa sudut patah)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>d_b(x, y) = d(x, y)/(1 + d(x, y)) adalah metrik terbatas dengan nilai selalu dalam [0, 1) dan ekuivalen seragam dengan d (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis f(t) = 1 − 1/(1 + t) sehingga langsung tampak f naik ketat. 2. Gunakan ketaksamaan d(x,y) ≤ d(x,z)+d(z,y). 3. Pecah penyebut (a+b)/(1+a+b) = a/(1+a+b) + b/(1+a+b) ≤ a/(1+a) + b/(1+b).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R: d_b(0, 1) = 1/2, d_b(0, 3) = 3/4, d_b(0, 99) = 99/100. Tidak seperti min(1, d), titik 99 tetap lebih jauh daripada titik 3! Latihan: tentukan jarak d_b(x, y) sehingga diperoleh d_b = 4/5 (jawab: d = 4).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengawetkan jarak besar secara linier.</p>
-  <h4>Keterkaitan</h4>
-  <p>Amat sering digunakan pada metrik ruang barisan Bab 10 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa d_b tidak pernah mencapai nilai 1 meskipun diam(X) = 1.</p>
+  <h4>Tujuan</h4><p>Menggambarkan bola terbuka hasil-batas pada himpunan diskrit ℤ dan lingkaran S¹.</p>
+  <h4>Poin bahasan</h4><p>Bola di (ℤ, d) berupa titik tunggal; busur terbuka di (S¹, d₂); perbandingan jari-jari besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bola terbuka di (A, d_A) selalu berbentuk B_A(x, r) = B_X(x, r) ∩ A (Munkres, 2000, Bab 2, §16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Iris bola ruang induk dengan A lalu tentukan apakah titik batas A ikut termuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = ℤ ⊂ ℝ: B_ℤ(3, 0,8) = {3} sehingga topologi subruang ℤ bersifat diskrit! Pada S¹ ⊂ ℝ²: B_(S¹)((1,0), 1) berupa busur terbuka tanpa titik ujung. Latihan: Tentukan B_A(0; 1,5) untuk A = {−2, 0, 1, 3} ⊂ ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Menunjukkan bahwa ruang bagian ruang kontinu bisa bersifat diskrit.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bekal latihan ruang bagian Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memotong bagian bola yang keluar dari lingkaran atau selang A.</p>
   </details>
+
   <details>
-  <summary><h3>C. Perbandingan bola terbuka d, min(1, d), dan d/(1 + d)</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan bagaimana jari-jari bola terbuka r diubah di ketiga metrik tersebut.</p>
+  <summary><h3>C. Memeriksa himpunan terbuka dan tertutup relatif di A</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.3 — Memeriksa himpunan terbuka dan tertutup relatif di A.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memetakan bagaimana jari-jari bola terbuka r diubah di ketiga metrik tersebut.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Untuk r ∈ (0, 1): B_{d*}(x, r) = B_d(x, r)</li>
-    <li>Untuk r ≥ 1: B_{d*}(x, r) = X (seluruh ruang!)</li>
-    <li>Untuk r ∈ (0, 1): B_{d_b}(x, r) = B_d(x, r/(1 − r))</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bola terbuka d_b berjari-jari r ∈ (0, 1) tepat identik dengan bola terbuka d berjari-jari r/(1 − r) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Selesaikan d/(1 + d) < r untuk d ≥ 0. 2. Kalikan silang: d < r + rd ⇒ d(1 − r) < r ⇒ d < r/(1 − r). 3. Perhatikan r = 1 ⇒ seluruh ruang X.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R, B_{d_b}(0, 0,5) = (−1, 1); B_{d_b}(0, 0,8) = (−4, 4); B_{d_b}(0, 0,99) = (−99, 99). Latihan: tentukan selang terbuka di R yang sama dengan B_{d_b}(2, 2/3).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk r > 0.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan latihan penaksiran jarak di Bab 16 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira B_{d_b}(0, 0,5) = (−0,5, 0,5) alih-alih (−1, 1).</p>
+  <h4>Tujuan</h4><p>Menentukan kapan suatu himpunan U ⊆ A terbuka (atau tertutup) di dalam (A, d_A).</p>
+  <h4>Poin bahasan</h4><p>Teorema karakterisasi: U terbuka di A ⇔ U = V ∩ A untuk suatu V terbuka di X.</p>
+  <h4>Definisi &amp; notasi</h4><p>U terbuka relatif di A jika dan hanya jika ada V terbuka di X sehingga U = V ∩ A; hal serupa berlaku bagi himpunan tertutup (Willard, 2004, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari saksi V terbuka di X (biasanya selang atau bola terbuka) lalu periksa V ∩ A = U.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = [0, 1) ∪ {2} ⊂ ℝ, singleton {2} sekaligus terbuka dan tertutup (clopen) di A karena {2} = (1,5; 2,5) ∩ A dan {2} = [2, 3] ∩ A! Latihan: Tunjukkan [0,5; 1) tertutup relatif di A = [0, 1) tetapi tidak tertutup di ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria penting yang terus dipakai pada seluruh topologi umum.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi definisi bola subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut [0, 0,3) &#x27;tidak terbuka karena mengandung titik ujung 0&#x27;.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kelengkapan Cauchy tetap awet pada metrik hasil-batas</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa jika (X, d) lengkap, maka (X, min(1, d)) dan (X, d/(1+d)) juga lengkap.</p>
+  <summary><h3>D. Menyimpulkan pelestarian sifat topologi hasil-batas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.4 — Menyimpulkan pelestarian sifat topologi hasil-batas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa jika (X, d) lengkap, maka (X, min(1, d)) dan (X, d/(1+d)) juga lengkap.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat Cauchy hanya melihat jarak sangat kecil ε → 0</li>
-    <li>Untuk ε < 1/2, d* = d dan d_b ≈ d</li>
-    <li>Bandingkan dengan |arctan x − arctan y| yang merusak kelengkapan!</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Baik d* maupun d_b mengawetkan barisan Cauchy sehingga (X, d) lengkap ⇔ (X, d*) lengkap ⇔ (X, d_b) lengkap (Munkres, 2000, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil ε < 1/2. 2. Untuk d*(x_n, x_m) < ε (< 1), otomatis d(x_n, x_m) = d*(x_n, x_m) < ε. 3. Jadi barisan Cauchy di kedua metrik persis sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Akibat besar: setiap ruang metrik lengkap (seperti R) dapat diubah menjadi ruang metrik lengkap DAN terbatas tanpa mengubah satu pun himpunan terbuka! Latihan: buktikan barisan x_n = n TIDAK Cauchy di d_b(x, y) = |x−y|/(1+|x−y|).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menggarisbawahi perbedaan tajam antara ekuivalensi seragam dan sekadar topologis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Meluruskan kesalahan umum Bab 1.E dan Bab 12 (Munkres, 2000, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira membatasi jarak selalu menghilangkan kelengkapan Cauchy.</p>
+  <h4>Tujuan</h4><p>Memahami bahwa topologi yang diinduksi metrik d_A persis sama dengan topologi subruang dari τ(d).</p>
+  <h4>Poin bahasan</h4><p>Komutativitas konstruksi: τ(d_A) = τ(d)|_A; kesetaraan dua jalur definisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram metrik → topologi dan pembatasan → subruang bersifat komutatif (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buktikan setiap bola B_A(x, r) terbuka di topologi subruang dan setiap V ∩ A terbuka di τ(d_A).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = (0, 2) ⊂ ℝ, baik membatasi metrik dulu maupun mengambil topologi subruang dulu sama-sama menghasilkan himpunan terbuka selang biasa di dalam (0, 2). Latihan: Mengapa hal ini menjamin bahwa jika U terbuka di A dan A terbuka di X, maka U terbuka di X?</p>
+  <h4>Batas Cakupan</h4><p>Menyatukan sudut pandang metrik dan topologi umum.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 05 ke Buku 06 (Ruang Topologi).</p>
+  <h4>Kesalahan umum</h4><p>Mengira topologi subruang dari metrik berbeda dari topologi metrik hasil-batas.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kegunaan metrik hasil-batas pada ruang produk tak hingga</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa deret Σ 2⁻ⁿ d(x_n, y_n) bisa divergen tetapi Σ 2⁻ⁿ d*(x_n, y_n) selalu konvergen.</p>
+  <summary><h3>E. Memeriksa sifat tertutup A terhadap kelengkapan d_A</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.5 — Memeriksa sifat tertutup A terhadap kelengkapan d_A.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan mengapa deret Σ 2⁻ⁿ d(x_n, y_n) bisa divergen tetapi Σ 2⁻ⁿ d*(x_n, y_n) selalu konvergen.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persyaratan konvergensi mutlak deret Σ 2⁻ⁿ · 1 = 1</li>
-    <li>Persiapan langsung menuju metrik ruang barisan R^ω (Bab 9–10)</li>
-    <li>Sifat: batas atas jarak maksimum = 1</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penggantian d oleh d* ≤ 1 menjamin deret Σ_{n=1}^∞ 2⁻ⁿ d*(x_n, y_n) selalu konvergen dan mendefinisikan metrik pada produk tak hingga ∏ X_n (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ganti tiap metrik komponen dengan d*_n = min(1, d_n) atau d_n/(1+d_n). 2. Kalikan bobot peluruh 2⁻ⁿ. 3. Jumlahkan seluruh suku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada x = (0, 0, ...) dan y = (1, 10, 100, 1000, ...) di R^ω: Σ 2⁻ⁿ|x_n − y_n| = Σ 2⁻ⁿ·10ⁿ⁻¹ = ∞ (gagal!), sedangkan Σ 2⁻ⁿ d*(x_n, y_n) = Σ 2⁻ⁿ·1 = 1 (konvergen!). Latihan: hitung Σ 2⁻ⁿ d_b(0, 1) atas seluruh n ≥ 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian sifat topologi produk R^ω dilanjutkan di Bab 9–10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 5 langsung ke Bab 9 dan 10 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menjumlahkan Σ 2⁻ⁿ |x_n − y_n| tanpa membatasi jarak tiap koordinat.</p>
+  <h4>Tujuan</h4><p>Mencatat bahwa sifat ruang metrik lengkap diwariskan ke subruang A jika dan hanya jika A tertutup di X.</p>
+  <h4>Poin bahasan</h4><p>Hubungan subruang lengkap dan himpunan tertutup; contoh tandingan selang terbuka (0, 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila (X, d) lengkap, maka (A, d_A) lengkap ⇔ A tertutup di X (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji dengan barisan Cauchy xₙ di A yang berlimit x ∈ X: apakah x wajib berada di A?</p>
+  <h4>Contoh &amp; latihan</h4><p>A = [0, 1] tertutup di ℝ sehingga lengkap; sebaliknya A = (0, 1) tidak tertutup sehingga barisan Cauchy xₙ = 1/(n+1) menuju 0 ∉ (0, 1) (tidak lengkap!). Latihan: Tentukan apakah ℤ dan ℚ sebagai subruang ℝ bersifat lengkap.</p>
+  <h4>Batas Cakupan</h4><p>Catatan penting perbedaan sifat topologis vs metrik.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 sebelum sifat turunan ruang bagian Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap subruang dari ruang lengkap pasti otomatis lengkap.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 6: Sifat ruang bagian metrik</h2></summary>
-<p><strong>Catatan:</strong> Mendefinisikan subruang metrik (A, d|_A), karakterisasi himpunan terbuka dan tertutup relatif terhadap A, serta perbedaan tajam antara sifat terbuka di A vs terbuka di X.</p>
+<p><strong>Catatan:</strong> Bab ini membahas sifat apa saja yang diwariskan oleh setiap ruang bagian metrik (sifat herediter) serta mana yang tidak.</p>
+
   <details>
-  <summary><h3>A. Definisi ruang bagian metrik (A, d|_A)</h3></summary>
-  <p><strong>Catatan:</strong> Merestriksi metrik d : X × X → [0, ∞) ke himpunan bagian A ⊆ X.</p>
+  <summary><h3>A. Sifat keterpisahan dan Hausdorff pada ruang bagian</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.1 — Sifat keterpisahan dan Hausdorff pada ruang bagian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merestriksi metrik d : X × X → [0, ∞) ke himpunan bagian A ⊆ X.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi d_A = d|_{A×A}</li>
-    <li>Seluruh aksioma metrik otomatis terwarisi ke A</li>
-    <li>Bola terbuka relatif: B_A(a, r) = B_X(a, r) ∩ A</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap A ⊆ X pada ruang metrik (X, d), pasangan (A, d|_{A×A}) adalah ruang metrik dengan bola terbuka B_A(a, r) = B_X(a, r) ∩ A (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil a ∈ A dan r > 0. 2. Bentuk bola di ruang induk X. 3. Iris hasilnya dengan A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = R dan A = [0, 1]: bola relatif B_A(0, 0,3) = (−0,3, 0,3) ∩ [0, 1] = [0, 0,3)! Latihan: tentukan bola terbuka relatif B_A(1, 0,4) dan B_A(0,5, 0,2) pada A = [0, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topologi subruang umum (tanpa metrik) dibahas di Buku 08.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dasar seluruh latihan ruang bagian Bab 14 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap [0, 0,3) bukan himpunan terbuka di A = [0, 1] karena tidak terbuka di R.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa setiap subruang metrik selalu terpisah Hausdorff dan keterbilangan pertama.</p>
+  <h4>Poin bahasan</h4><p>Pewarisan sifat Hausdorff; pemisahan dua titik berbeda dengan bola disjoint; sifat herediter.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua titik berbeda x, y ∈ A, ambil r = d(x, y)/2; maka B_A(x, r) dan B_A(y, r) saling lepas di A (Munkres, 2000, Bab 2, §17).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buktikan B_A(x, r) ∩ B_A(y, r) = ∅ memakai ketaksamaan segitiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = {1/n : n ∈ ℤ⁺} ∪ {0} ⊂ ℝ, titik 1 dan 1/2 berjarak 1/2 sehingga dipisahkan bola berjari-jari 1/4 yang saling lepas. Latihan: Tentukan jari-jari pemisah maksimum untuk titik 0 dan 1/10 di A.</p>
+  <h4>Batas Cakupan</h4><p>Sifat dasar yang selalu lestari di setiap ruang bagian.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 5 ke sifat ruang bagian lebih umum.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi dua jarak d(x, y) sehingga dua bola pemisah masih beririsan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Karakterisasi himpunan terbuka dan tertutup relatif</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa U terbuka di A ⇔ U = V ∩ A untuk suatu V terbuka di X (dan serupa untuk tertutup).</p>
+  <summary><h3>B. Contoh pewarisan ketaksamaan dan diameter himpunan bagian</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.2 — Contoh pewarisan ketaksamaan dan diameter himpunan bagian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa U terbuka di A ⇔ U = V ∩ A untuk suatu V terbuka di X (dan serupa untuk tertutup).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>U terbuka di A ⇔ ∃ V terbuka di X sehingga U = V ∩ A</li>
-    <li>F tertutup di A ⇔ ∃ K tertutup di X sehingga F = K ∩ A</li>
-    <li>Sifat komplementer: A \ U tertutup di A</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suatu himpunan bagian U ⊆ A terbuka pada subruang (A, d|_A) jika dan hanya jika U = V ∩ A untuk suatu himpunan terbuka V di (X, d) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk membuktikan U terbuka di A, cukup sebutkan satu himpunan terbuka V di X lalu tunjukkan U = V ∩ A. 2. Untuk tertutup, cari himpunan tertutup K di X dengan F = K ∩ A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada A = [0, 2) ⊂ R: himpunan [0, 1) terbuka di A karena [0, 1) = (−1, 1) ∩ A; himpunan [1, 2) tertutup di A karena [1, 2) = [1, 3] ∩ A! Latihan: pada A = [0, 1] ∪ [2, 3], buktikan [0, 1] sekaligus terbuka dan tertutup (clopen) di A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sifat relatif bergantung penuh pada pilihan A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penting untuk analisis kekontinuan dan keterhubungan (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira himpunan terbuka di A harus selalu berupa himpunan terbuka di X.</p>
+  <h4>Tujuan</h4><p>Menghitung diameter diam(A) = sup {d(x, y) : x, y ∈ A} dan melihat batas diam(B) ≤ diam(A) untuk B ⊆ A.</p>
+  <h4>Poin bahasan</h4><p>Definisi diameter himpunan; sifat monoton B ⊆ A ⇒ diam(B) ≤ diam(A); kasus tak berbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Himpunan A disebut terbatas jika diam(A) kurang dari ∞ (setara: termuat dalam satu bola B(x₀, R)) (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil supremum jarak seluruh pasangan titik di dalam A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bola satuan cakram B₂(0, 1) di ℝ², diameter tepat 2 (bukan 1!); pada persegi B_∞(0, 1) sisi 2, diameter Euclidean adalah 2√2 ≈ 2,83. Latihan: Hitung diameter Euclidean dan Manhattan dari segmen garis yang menghubungkan (0, 0) ke (3, 4).</p>
+  <h4>Batas Cakupan</h4><p>Menghindari kesalahan umum diameter = jari-jari.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bekal penaksiran jarak Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan diameter bola B(x, r) dengan r (padahal diam ≤ 2r!).</p>
   </details>
+
   <details>
-  <summary><h3>C. Kapan terbuka di A berarti terbuka di X?</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa bila A sendiri adalah himpunan terbuka di X, maka setiap U terbuka di A otomatis terbuka di X (dan analog untuk tertutup).</p>
+  <summary><h3>C. Memeriksa sifat yang tidak diwariskan (keterhubungan &amp; kekompakan)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.3 — Memeriksa sifat yang tidak diwariskan (keterhubungan &amp; kekompakan).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa bila A sendiri adalah himpunan terbuka di X, maka setiap U terbuka di A otomatis terbuka di X (dan analog untuk tertutup).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika A terbuka di X dan U terbuka di A ⇒ U terbuka di X</li>
-    <li>Jika A tertutup di X dan F tertutup di A ⇒ F tertutup di X</li>
-    <li>Contoh penyangkal saat A tidak terbuka</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sifat transitivitas: jika U terbuka di A dan A terbuka di X, maka U terbuka di X (karena U = V ∩ A adalah irisan dua himpunan terbuka di X) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis U = V ∩ A dengan V terbuka di X. 2. Jika A juga terbuka di X, maka irisan V ∩ A terbuka di X. 3. Sebaliknya bila A = [0, 1] tertutup, U = [0, 1/2) tidak terbuka di R.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada A = (0, 2) ⊂ R, setiap U terbuka di A otomatis terbuka di R. Sebaliknya pada A = [0, 2] ⊂ R, himpunan [0, 1) terbuka di A namun TIDAK terbuka di R. Latihan: pada A = Q ⊂ R, tentukan apakah Q ∩ (0, 1) terbuka di R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berupa sifat dasar inklusi subruang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Meluruskan kesalahan umum Bab 12 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan [0, 1] terbuka di R karena [0, 1] terbuka di dalam dirinya sendiri.</p>
+  <h4>Tujuan</h4><p>Memperlihatkan contoh subruang tak terhubung dan tak kompak di dalam ruang induk ℝ atau [0, 1].</p>
+  <h4>Poin bahasan</h4><p>Sifat bukan herediter; contoh tandingan (0, 1) ∪ (2, 3); contoh (0, 1) di dalam [0, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Keterhubungan, kekompakan, dan kelengkapan bukan sifat herediter: ruang bagian dari ruang terhubung/kompak bisa gagal mewarisinya (Willard, 2004, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cukup sajikan satu subruang A ⊆ X yang memecah sifat ruang induk.</p>
+  <h4>Contoh &amp; latihan</h4><p>ℝ terhubung tetapi A = ℝ \ {0} terputus menjadi (−∞, 0) ∪ (0, ∞). Selang [0, 1] kompak tetapi A = (0, 1) tidak kompak. Latihan: Berikan satu subruang dari cakram satuan tertutup ℝ² yang tidak terhubung.</p>
+  <h4>Batas Cakupan</h4><p>Pembedaan penting sifat herediter vs non-herediter.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 5.E.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan subruang dari ruang kompak pasti selalu kompak tanpa mengecek ketertutupan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Penutupan (closure) dan batas relatif pada subruang A</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan rumus cl_A(S) = cl_X(S) ∩ A untuk setiap S ⊆ A.</p>
+  <summary><h3>D. Mencatat hubungan penutup (closure) di ruang bagian</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.4 — Mencatat hubungan penutup (closure) di ruang bagian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan rumus cl_A(S) = cl_X(S) ∩ A untuk setiap S ⊆ A.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rumus eksak cl_A(S) = cl_X(S) ∩ A</li>
-    <li>Contoh: pada A = (0, 1), penutupan (0, 1/2) di A adalah (0, 1/2], bukan [0, 1/2]</li>
-    <li>Bandingkan dengan interior: int_X(S) ⊆ int_A(S) (bisa ketat!)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap S ⊆ A ⊆ X, berlaku cl_A(S) = cl_X(S) ∩ A dan int_X(S) ⊆ int_A(S) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung penutupan S di ruang induk X dulu. 2. Potong (iris) hasilnya dengan A untuk memperoleh cl_A(S). 3. Hati-hati: interior di A tidak selalu sama dengan int_X(S) ∩ A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = R, A = Q, S = Q ∩ (0, 1): cl_R(S) = [0, 1], maka cl_Q(S) = Q ∩ [0, 1]. Sedangkan int_R(S) = ∅, tetapi int_Q(S) = S ≠ ∅! Latihan: hitung cl_A(S) dan int_A(S) untuk X = R, A = [0, 2], S = [0, 1).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dibatasi pada ruang metrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi soal favorit pada Bab 14 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis int_A(S) = int_X(S) ∩ A (salah: contoh tandingan S = Q ∩ (0, 1) di A = Q).</p>
+  <h4>Tujuan</h4><p>Memakai rumus Cl_A(E) = Cl_X(E) ∩ A untuk menghitung penutup himpunan E ⊆ A.</p>
+  <h4>Poin bahasan</h4><p>Rumus penutup relatif; contoh titik batas yang keluar dari A; pembedaan interior.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap E ⊆ A ⊆ X, penutup E di dalam A adalah Cl_A(E) = Cl_X(E) ∩ A (Munkres, 2000, Bab 2, §17).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung penutup E di ruang induk X dahulu, lalu iris hasilnya dengan A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil X = ℝ, A = (0, 1), E = (0, 0,5]: Cl_ℝ(E) = [0, 0,5], sehingga Cl_A(E) = [0, 0,5] ∩ (0, 1) = (0, 0,5]! Latihan: Tentukan Cl_A(E) untuk X = ℝ, A = ℚ, dan E = (0, √2) ∩ ℚ.</p>
+  <h4>Batas Cakupan</h4><p>Rumus cepat yang sering dipakai dalam pembuktian topologi.</p>
+  <h4>Keterkaitan</h4><p>Dipakai kembali pada kajian subruang Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan titik 0 ke dalam Cl_A(E) padahal 0 bukan anggota ruang bagian A.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pewarisan sifat ekuivalensi dan kelengkapan ke subruang</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa jika d₁ ~ d₂ pada X, maka d₁|_A ~ d₂|_A pada setiap A ⊆ X; serta syarat agar kelengkapan terwarisi (A tertutup!).</p>
+  <summary><h3>E. Latihan membandingkan metrik pada ruang bagian tak trivial</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.5 — Latihan membandingkan metrik pada ruang bagian tak trivial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa jika d₁ ~ d₂ pada X, maka d₁|_A ~ d₂|_A pada setiap A ⊆ X; serta syarat agar kelengkapan terwarisi (A tertutup!).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ekuivalensi (kuat, seragam, topologis) selalu terwarisi ke subruang A</li>
-    <li>Kelengkapan: subruang A dari ruang lengkap X lengkap ⇔ A tertutup di X</li>
-    <li>Subruang A dari X tertutup bisa berlainan ukuran</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika (X, d) lengkap dan A ⊆ X, maka (A, d|_A) lengkap jika dan hanya jika A tertutup di X (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jika d₁ ~ d₂ di X, langsung restriksi semua bola dan pertidaksamaan ke A. 2. Untuk kelengkapan, periksa apakah setiap limit titik di X dari barisan dalam A masih berada di dalam A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>R lengkap; (0, 1) tidak tertutup sehingga tidak lengkap; [0, 1] dan Z tertutup sehingga keduanya lengkap! Latihan: tentukan apakah A = {1/n : n ∈ Z⁺} ⊂ R lengkap terhadap metrik Euclidean.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengkaji penyelesaian ruang metrik (completion).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup bagian ruang bagian sebelum memasuki Rⁿ di Bab 7 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua subruang dari ruang lengkap R pasti lengkap.</p>
+  <h4>Tujuan</h4><p>Menguji kesetaraan d₁ dan d₂ saat dibatasi ke himpunan parabola y = x².</p>
+  <h4>Poin bahasan</h4><p>Pembatasan metrik ke kurva; ketaksamaan d_∞ ≤ d₂ ≤ d₁ tetap lestari; contoh jarak pasangan titik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena d_∞ ≤ d₂ ≤ d₁ ≤ 2d_∞ di ℝ², ketiga metrik tetap ekuivalen kuat pada parabola P = {(x, x²) : x ∈ ℝ} (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ketiga jarak antara (0, 0) dan (2, 4) di P lalu cek rantai ketaksamaannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Antara (0, 0) dan (2, 4): d_∞ = 4, d₂ = √20 ≈ 4,47, d₁ = 6 → memenuhi 4 ≤ 4,47 ≤ 6 ≤ 8! Latihan: Hitung ketiga jarak antara (−1, 1) dan (1, 1) di parabola P.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 6 sebelum mendalami ruang Euclidean ℝⁿ di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan kembali Bab 3 ke kurva subruang.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jarak terpendek pada kurva (jarak geodesik) sama dengan metrik hasil-batas Euclidean.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 7: Jarak standar Euclidean</h2></summary>
-<p><strong>Catatan:</strong> Mengkaji ruang Euclidean Rⁿ beserta sifat ketaksamaan Cauchy–Schwarz, ketaksamaan segitiga Euclidean, isometri (rotasi/translasi), dan bola terbuka.</p>
+<p><strong>Catatan:</strong> Bab ini membahas jarak standar Euclidean d₂ pada ℝⁿ untuk dimensi umum n, ketaksamaan Cauchy–Schwarz, dan sifat invarian isometri.</p>
+
   <details>
-  <summary><h3>A. Hasil kali dalam dan norma Euclidean ||x||₂ di Rⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Mendefinisikan ⟨x, y⟩ = Σ x_i y_i dan ||x||₂ = √⟨x, x⟩ pada Rⁿ.</p>
+  <summary><h3>A. Rumus jarak Euclidean pada ℝⁿ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.1 — Rumus jarak Euclidean pada ℝⁿ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mendefinisikan ⟨x, y⟩ = Σ x_i y_i dan ||x||₂ = √⟨x, x⟩ pada Rⁿ.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat hasil kali dalam (bilinier, simetris, definit positif)</li>
-    <li>Hubungan d₂(x, y) = ||x − y||₂</li>
-    <li>Kasus n = 1 (nilai mutlak), n = 2 (Pythagoras), n = 3 (ruang)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang Euclidean (Rⁿ, d₂) memiliki metrik d₂(x, y) = √(Σ_{i=1}^n (x_i − y_i)²) yang diinduksi oleh hasil kali dalam standar (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung selisih koordinat demi koordinat. 2. Kuadratkan dan jumlahkan seluruh n suku. 3. Ambil akar kuadrat tak negatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R⁴, jarak antara x = (1, 0, −2, 3) dan y = (2, 2, 0, 1) adalah √(1 + 4 + 4 + 4) = √13 ≈ 3,606. Latihan: hitung ||x||₂ dan ⟨x, y⟩ untuk x = (1, 2, 2) dan y = (2, −1, 0) di R³.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengkaji ruang hasil kali dalam kompleks (unitary).</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan dimensi umum bagi Bab 8 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengambil akar kuadrat sehingga memperlakukan ||x − y||₂² sebagai metrik.</p>
+  <h4>Tujuan</h4><p>Memperluas rumus Pythagoras dari bidang ℝ² ke ruang berdimensi berhingga n.</p>
+  <h4>Poin bahasan</h4><p>Norma Euclidean ‖x‖₂; fungsi jarak d₂(x, y) = ‖x − y‖₂; syarat positif dan simetri.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk x = (x₁,…,xₙ) dan y = (y₁,…,yₙ) di ℝⁿ, d₂(x, y) = √(Σ (xᵢ − yᵢ)²) untuk i = 1 sampai n (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih tiap koordinat, kuadratkan, jumlahkan seluruhnya, lalu ambil akar kuadrat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ³ antara (1, 0, −1) dan (3, 2, 1): Δ = (2, 2, 2) ⇒ d₂ = √(4 + 4 + 4) = √12 = 2√3 ≈ 3,464. Latihan: Hitung jarak Euclidean di ℝ⁴ antara (1, 2, 0, −1) dan (2, 0, 2, 1).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada sifat metrik dan topologi (kalkulus vektor menjadi milik Calculus Buku 15).</p>
+  <h4>Keterkaitan</h4><p>Memperluas perbandingan Bab 3 ke dimensi umum n.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan komponen negatif sehingga tanda minus terbuang keliru atau masuk ke dalam akar.</p>
   </details>
+
   <details>
-  <summary><h3>B. Bukti Cauchy–Schwarz dan ketaksamaan segitiga</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan |⟨x, y⟩| ≤ ||x||₂ ||y||₂ dan menggunakannya untuk menurunkan ||x + y||₂ ≤ ||x||₂ + ||y||₂.</p>
+  <summary><h3>B. Ketaksamaan Cauchy–Schwarz sebagai kunci ketaksamaan segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.2 — Ketaksamaan Cauchy–Schwarz sebagai kunci ketaksamaan segitiga.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan |⟨x, y⟩| ≤ ||x||₂ ||y||₂ dan menggunakannya untuk menurunkan ||x + y||₂ ≤ ||x||₂ + ||y||₂.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Trik diskriminan kuadrat ||x + ty||₂² ≥ 0 untuk semua t ∈ R</li>
-    <li>Syarat kesamaan: y = c·x (searah/kolinear)</li>
-    <li>Penurunan ketaksamaan segitiga terbalik |||x|| − ||y||| ≤ ||x − y||</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap x, y ∈ Rⁿ berlaku |⟨x, y⟩| ≤ ||x||₂ ||y||₂, yang langsung menurunkan ||x + y||₂ ≤ ||x||₂ + ||y||₂ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk y ≠ 0, ekspansi ||x + ty||₂² = ||x||² + 2t⟨x, y⟩ + t²||y||² ≥ 0. 2. Karena diskriminan ≤ 0, 4⟨x,y⟩² − 4||x||²||y||² ≤ 0. 3. Substitusikan ke ||x + y||² ≤ (||x|| + ||y||)².</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada x = (1, 2) dan y = (3, 4): ⟨x, y⟩ = 11 ≤ √5·√25 = 5√5 ≈ 11,18. Latihan: buktikan bahwa kesamaan pada d₂(x, z) + d₂(z, y) = d₂(x, y) terjadi hanya bila z terletak pada ruas garis dari x ke y.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya di Rⁿ (di d₁ atau d_∞ titik di luar ruas garis bisa mencapai kesamaan!).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara rigor mengapa bola Euclidean bulat mulus (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira titik z harus segaris dengan x dan y untuk mencapai kesamaan segitiga pada d₁ (contoh tandingan: (0,0), (1,0), (1,1) memberi 1+1 = 2 = d₁((0,0),(1,1))!).</p>
+  <h4>Tujuan</h4><p>Membuktikan |⟨x, y⟩| ≤ ‖x‖₂·‖y‖₂ dan menurunkannya ke ketaksamaan segitiga ‖x + y‖₂ ≤ ‖x‖₂ + ‖y‖₂.</p>
+  <h4>Poin bahasan</h4><p>Hasil kali dalam standar; bukti diskriminan kuadrat ≥ 0; penurunan segitiga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dari ‖x + y‖₂² = ‖x‖₂² + 2⟨x, y⟩ + ‖y‖₂² ≤ ‖x‖₂² + 2‖x‖₂‖y‖₂ + ‖y‖₂² = (‖x‖₂ + ‖y‖₂)² diperoleh ‖x + y‖₂ ≤ ‖x‖₂ + ‖y‖₂ (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fakta ‖x + t·y‖₂² ≥ 0 untuk semua t ∈ ℝ guna membuktikan Cauchy–Schwarz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ³ untuk x = (1, 2, 2) (‖x‖=3) dan y = (2, −1, 2) (‖y‖=3): ⟨x, y⟩ = 2 − 2 + 4 = 4 ≤ 3·3 = 9! Latihan: Uji Cauchy–Schwarz untuk x = (1, 1, 1, 1) dan y = (1, −1, 1, −1).</p>
+  <h4>Batas Cakupan</h4><p>Inti pembuktian bahwa d₂ benar-benar metrik untuk semua n ≥ 1.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat rigor aljabar metrik ℝⁿ.</p>
+  <h4>Kesalahan umum</h4><p>Mengira Cauchy–Schwarz hanya berlaku pada dimensi 2 dan 3.</p>
   </details>
+
   <details>
-  <summary><h3>C. Invariansi Euclidean terhadap translasi dan rotasi</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bahwa d₂ tetap sama di bawah pergeseran x ↦ x + a dan transformasi ortogonal x ↦ Qx (Q^T Q = I).</p>
+  <summary><h3>C. Membandingkan d_∞, d₂, dan d₁ pada ℝⁿ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.3 — Membandingkan d_∞, d₂, dan d₁ pada ℝⁿ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bahwa d₂ tetap sama di bawah pergeseran x ↦ x + a dan transformasi ortogonal x ↦ Qx (Q^T Q = I).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat d₂(x + a, y + a) = d₂(x, y) (invarian translasi)</li>
-    <li>Sifat d₂(Qx, Qy) = d₂(x, y) (invarian rotasi/refleksi)</li>
-    <li>Perbandingan: d₁ dan d_∞ TIDAK invarian rotasi!</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Grup isometri Euclidean Rⁿ adalah E(n) = Rⁿ ⋊ O(n) yang mempertahankan d₂ (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek ||(x + a) − (y + a)|| = ||x − y||. 2. Cek ⟨Qx, Qy⟩ = x^T Q^T Q y = x^T y = ⟨x, y⟩. 3. Tunjukkan d₁ berubah bila diputar 45°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Titik (1, 0) berjarak 1 dari asal di d₁, d₂, d_∞. Bila diputar 45° menjadi (1/√2, 1/√2): d₂ tetap 1, tetapi d₁ menjadi √2 ≈ 1,414 dan d_∞ menjadi 1/√2 ≈ 0,707! Latihan: verifikasi rotasi 90° tetap mengawetkan d₁ dan d_∞.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas klasifikasi lengkap grup isometri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pembeda praktis saat memilih model jarak di Bab 15 dan 17 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua transformasi ortogonal mengawetkan jarak Manhattan d₁.</p>
+  <h4>Tujuan</h4><p>Melihat ketergantungan konstanta pengapit pada dimensi n: √n dan n.</p>
+  <h4>Poin bahasan</h4><p>Rantai ketaksamaan d_∞ ≤ d₂ ≤ √n·d_∞ dan d_∞ ≤ d₁ ≤ n·d_∞; kesetaraan kuat setiap n tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap x, y ∈ ℝⁿ tetap, berlaku d_∞ ≤ d₂ ≤ √n·d_∞ dan d₂ ≤ d₁ ≤ √n·d₂ (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan faktor √n terjadi tepat saat seluruh |xᵢ − yᵢ| sama besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ⁴ untuk Δ = (1, 1, 1, 1): d_∞ = 1, d₂ = √4 = 2 = √4·d_∞, d₁ = 4 = 4·d_∞! Latihan: Tentukan nilai d_∞, d₂, dan d₁ untuk Δ = (2, 2, 2, 2, 2, 2, 2, 2, 2) di ℝ⁹.</p>
+  <h4>Batas Cakupan</h4><p>Perhatikan konstanta √n tumbuh tak berbatas saat n → ∞ (petunjuk penting Bab 9!).</p>
+  <h4>Keterkaitan</h4><p>Landasan langsung memahami mengapa kesetaraan bisa pecah di dimensi tak hingga.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan konstanta √2 dari ℝ² untuk ℝⁿ berdimensi tinggi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Basis topologi Euclidean: bola terbuka vs kotak terbuka</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa topologi Euclidean di Rⁿ sama persis dengan topologi yang dibangkitkan oleh produk kotak terbuka ∏ (a_i, b_i).</p>
+  <summary><h3>D. Menyimpulkan sifat invarian translasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.4 — Menyimpulkan sifat invarian translasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa topologi Euclidean di Rⁿ sama persis dengan topologi yang dibangkitkan oleh produk kotak terbuka ∏ (a_i, b_i).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Setiap kotak terbuka ∏ (a_i, b_i) memuat bola d₂ di sekitar setiap titiknya</li>
-    <li>Setiap bola d₂(x, ε) memuat kotak terbuka ∏ (x_i − ε/√n, x_i + ε/√n)</li>
-    <li>Kaitan dengan topologi produk pada Buku 08</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi standar pada Rⁿ yang dibangkitkan d₂ identik dengan topologi produk dari n salinan R (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan rantai ketaksamaan d_∞ ≤ d₂ ≤ √n·d_∞. 2. Amati bahwa bola terbuka d_∞ tepat adalah kubus/kotak terbuka ∏ (x_i − r, x_i + r). 3. Simpulkan kedua basis menghasilkan topologi sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R², bola B_{d₂}((0, 0), 1) memuat persegi (−0,7, 0,7)² karena √(0,49 + 0,49) = √0,98 < 1. Latihan: cari jari-jari sisi s terbesar agar kubus terbuka (−s, s)³ seluruhnya termuat di dalam bola B_{d₂}(0, 1) di R³ (jawab: 1/√3).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk produk tak hingga R^ω, perbandingan box vs product topology dibahas di Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjembatani ruang metrik Rⁿ ke topologi produk Buku 08 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan sisi s = 1/2 tanpa memeriksa √n (di R⁵, √(5/4) > 1 sehingga sudut kubus keluar dari bola!).</p>
+  <h4>Tujuan</h4><p>Memastikan jarak Euclidean tidak berubah jika kedua titik digeser oleh vektor v yang sama.</p>
+  <h4>Poin bahasan</h4><p>Sifat d₂(x + v, y + v) = d₂(x, y); bentuk bola sama di mana pun pusatnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Translasi T_v(x) = x + v adalah isometri sehingga memetakan B(x, r) tepat ke B(x + v, r) (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kurangkan (x + v) − (y + v) = x − y sebelum menghitung norma.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menggeser titik (1, 2) dan (4, 6) dengan v = (100, −50) menghasilkan (101, −48) dan (104, −44) yang tetap berjarak 5. Latihan: Tunjukkan bahwa d₁ dan d_∞ juga invarian terhadap translasi.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada translasi sederhana (rotasi/geometri vektor penuh di Geometri Buku 17).</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan pembuktian topologi bola ke pusat (0, 0).</p>
+  <h4>Kesalahan umum</h4><p>Mengira translasi mengubah jari-jari atau bentuk bola terbuka.</p>
   </details>
+
   <details>
-  <summary><h3>E. Sifat keterpisahan dan kepadatan Qⁿ di dalam Rⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa himpunan titik rasional Qⁿ terhitung dan padat (dense) di dalam (Rⁿ, d₂).</p>
+  <summary><h3>E. Latihan menghitung jarak titik ke himpunan d(x, A)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — Latihan menghitung jarak titik ke himpunan d(x, A).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa himpunan titik rasional Qⁿ terhitung dan padat (dense) di dalam (Rⁿ, d₂).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Himpunan Qⁿ terhitung karena produk berhingga himpunan terhitung</li>
-    <li>Setiap bola terbuka d₂ memuat minimal satu titik Qⁿ</li>
-    <li>Akibat: Rⁿ memiliki basis terhitung (second-countable)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koleksi bola terbuka {B_{d₂}(q, r) | q ∈ Qⁿ, r ∈ Q⁺} adalah basis terhitung untuk topologi Euclidean di Rⁿ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil titik x ∈ Rⁿ dan ε > 0. 2. Untuk tiap koordinat i, pilih bilangan rasional q_i dengan |x_i − q_i| < ε/√n. 3. Pastikan d₂(x, q) < ε.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x = (π, √2) di R² dan ε = 0,1: pilih q_i berjarak < 0,07 dari tiap koordinat, misal q = (3,14, 1,41), sehingga d₂(x, q) ≈ √(0,0016² + 0,0042²) ≈ 0,0045 < 0,1! Latihan: cari titik Q³ berjarak d₂ < 0,2 dari (√2, √3, √5).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kaitan dengan sifat separable &amp; second-countable diperdalam di Buku 15.</p>
-  <h4>Keterkaitan</h4>
-  <p>Persiapan penting menuju Bab 6–7 Buku 06 (basis terhitung) (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira himpunan bola berpusat rasional dan berjari-jari real terhitung (jari-jarinya harus rasional Q⁺!).</p>
+  <h4>Tujuan</h4><p>Memperkenalkan rumus jarak titik ke himpunan d(x, A) = inf {d₂(x, a) : a ∈ A}.</p>
+  <h4>Poin bahasan</h4><p>Definisi infimum jarak; kasus x ∈ A memberi jarak 0; kaitan dengan penutup Cl(A).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk himpunan tak kosong A ⊆ X, berlaku d(x, A) = 0 jika dan hanya jika x ∈ Cl(A) (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari titik a ∈ A terdekat atau hitung limit barisan titik di A yang mendekati x.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ² untuk A = {(t, 0) : t ∈ ℝ} (sumbu-x) dan x = (3, 4), jaraknya adalah inf √((3−t)² + 16) = 4 (dicapai di t = 3). Latihan: Tentukan jarak dari x = 0 ke himpunan terbuka A = (2, 5) di ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Konsep jarak penting sebelum penaksiran jarak Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan jarak metrik dengan definisi penutup Bab 6.D.</p>
+  <h4>Kesalahan umum</h4><p>Menulis &#x27;d(x, A) = 0 ⇒ x ∈ A&#x27; (salah pada himpunan terbuka seperti A = (2, 5) dan x = 2!).</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa batas cakupan terhadap Calculus dan Geometri</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.6 — Memeriksa batas cakupan terhadap Calculus dan Geometri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menegaskan bahwa turunan, gradien, dan geometri vektor penuh di ℝⁿ menjadi milik Calculus Buku 15 dan Geometri Buku 17.</p>
+  <h4>Poin bahasan</h4><p>Fokus Buku 05 terbatas pada sifat metrik dan topologi ruang Euclidean.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tandai setiap analisis di sini berfokus pada bola terbuka, kesetaraan metrik, dan himpunan bagian (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilah setiap masalah: (1) cek apakah hanya memakai fungsi jarak d₂(x, y) dan bola terbuka B₂(x, r); (2) jika membutuhkan turunan parsial atau gradien, alihkan ke Calculus (Buku 15); (3) jika membutuhkan sudut, rotasi, atau hasil kali silang, alihkan ke Geometri (Buku 17).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada ℝ², menentukan apakah (1, 1) berada di dalam bola terbuka B₂((0, 0), 2) cukup dengan menghitung d₂((1, 1), (0, 0)) = √2 &lt; 2 (ranah Buku 05), sedangkan menghitung luas cakram dengan integral lipat atau sudut vektor diserahkan ke Buku 15/17. Latihan: Klasifikasikan mana yang termasuk kajian Buku 05: (a) membuktikan B₂(x, r) terbuka, (b) menghitung ∇f(x, y).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 7 sebelum mengkaji bola pada dimensi berbeda di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjaga disiplin batas cakupan resmi kurikulum.</p>
+  <h4>Kesalahan umum</h4><p>Mencampurkan topik diferensiasi parsial atau determinan matriks ke dalam bab metrik.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 8: Bola pada dimensi berbeda</h2></summary>
-<p><strong>Catatan:</strong> Membandingkan secara menyeluruh ketaksamaan d_∞ ≤ d₂ ≤ d₁ ≤ √n·d₂ ≤ n·d_∞ pada dimensi n = 1, 2, 3, ..., dan memperlihatkan bagaimana faktor √n dan n membesar tanpa batas.</p>
+<p><strong>Catatan:</strong> Bab ini mengamati perubahan volume, diameter, dan geometri bola satuan B₂, B₁, dan B_∞ saat dimensi n naik dari 1 ke 2, 3, dan n besar.</p>
+
   <details>
-  <summary><h3>A. Ketaksamaan penuh tiga metrik di Rⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan d_∞ ≤ d₂ ≤ d₁ ≤ √n·d₂ ≤ n·d_∞ untuk setiap dimensi n ≥ 1.</p>
+  <summary><h3>A. Bola satuan pada ℝ¹, ℝ², dan ℝ³</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.1 — Bola satuan pada ℝ¹, ℝ², dan ℝ³.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan d_∞ ≤ d₂ ≤ d₁ ≤ √n·d₂ ≤ n·d_∞ untuk setiap dimensi n ≥ 1.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konstanta C(d₁, d_∞) = n</li>
-    <li>Konstanta C(d₂, d_∞) = √n</li>
-    <li>Konstanta C(d₁, d₂) = √n</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada Rⁿ, untuk semua u, v ∈ Rⁿ berlaku d_∞(u, v) ≤ d₂(u, v) ≤ d₁(u, v) ≤ √n·d₂(u, v) ≤ n·d_∞(u, v) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil vektor beda z = u − v. 2. Gunakan max|z_i| ≤ √(Σ z_i²) ≤ Σ|z_i|. 3. Gunakan Cauchy–Schwarz pada (1,...,1) dan (|z_1|,...,|z_n|) untuk mendapat Σ|z_i| ≤ √n·||z||₂.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 4, u = (0,0,0,0), v = (1,1,1,1): d_∞ = 1, d₂ = 2, d₁ = 4, √4·d₂ = 4, 4·d_∞ = 4 (seluruh batas atas tercapai bersamaan!). Latihan: hitung kelima nilai tersebut untuk vektor z = (1, 1, 1, 1, 1, 1, 1, 1, 1) di R⁹.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus dimensi hingga n < ∞.</p>
-  <h4>Keterkaitan</h4>
-  <p>Alasan mengapa seluruh norma klasik pada Rⁿ ekuivalen kuat (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan konstanta √2 di R³ atau R⁴ (seharusnya √n).</p>
+  <h4>Tujuan</h4><p>Membandingkan wujud bola terbuka berjari-jari r untuk n = 1, 2, dan 3.</p>
+  <h4>Poin bahasan</h4><p>Selang terbuka di ℝ¹; cakram di ℝ²; bola pejal tanpa kulit di ℝ³; perbedaan bola vs kulit bola.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_2(0, r) = {x ∈ ℝⁿ : Σ xᵢ² kurang dari r²}; batas luarnya adalah sphere Sⁿ⁻¹ = {x : Σ xᵢ² = r²} (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan membedakan tanda &#x27;&lt;&#x27; (bola terbuka), &#x27;≤&#x27; (bola tertutup), dan &#x27;=&#x27; (kulit/sphere).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 1: B(0, 1) = (−1, 1) dan batasnya {−1, 1}. Pada n = 2: cakram x²+y² kurang dari 1 dan batasnya lingkaran S¹. Pada n = 3: bagian dalam bola dan batasnya S². Latihan: Tuliskan persamaan bola terbuka dan batasnya pada n = 4.</p>
+  <h4>Batas Cakupan</h4><p>Visualisasi transisi dimensi rendah.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan sifat ℝⁿ dari Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut himpunan titik x² + y² = 1 sebagai &#x27;bola terbuka&#x27; (itu kulit lingkaran!).</p>
   </details>
+
   <details>
-  <summary><h3>B. Evolusi bentuk bola satuan dari n = 1 ke n = 3</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan interval (n=1), poligon/cakram (n=2), dan oktahedron/bola/kubus (n=3).</p>
+  <summary><h3>B. Membandingkan inklusi sudut bola d_∞ vs bola d₂ saat n membesar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.2 — Membandingkan inklusi sudut bola d_∞ vs bola d₂ saat n membesar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan interval (n=1), poligon/cakram (n=2), dan oktahedron/bola/kubus (n=3).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>n = 1: d₁, d₂, d_∞ semuanya identik menjadi |x − y|!</li>
-    <li>n = 2: belah ketupat ⊂ cakram ⊂ persegi</li>
-    <li>n = 3: oktahedron ⊂ bola ⊂ kubus</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di R¹, ketiga metrik d₁, d₂, dan d_∞ berimpit sempurna; pemisahan bentuk baru mulai muncul pada n ≥ 2 (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Substitusikan n = 1 ke ketiga rumus metrik. 2. Pada n = 3, periksa titik sudut kubus (1,1,1): d_∞ = 1, d₂ = √3 ≈ 1,732, d₁ = 3.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R³, volume bola satuan: oktahedron d₁ = 4/3 ≈ 1,333; bola d₂ = 4π/3 ≈ 4,189; kubus d_∞ = 8. Perhatikan rasio oktahedron terhadap kubus menyusut drastis dari 1/2 (n=2) menjadi 1/6 (n=3)! Latihan: hitung rasio volume bola d₁ terhadap kubus d_∞ di R⁴ (rumus (2ⁿ/n!) / 2ⁿ = 1/n!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengepakan bola.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara geometris mengapa konstanta ekuivalensi membesar saat n → ∞ (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sudut kubus satuan di Rⁿ selalu berada pada jarak Euclidean dekat dengan permukaan bola satuan.</p>
+  <h4>Tujuan</h4><p>Mengamati bahwa sudut kubus satuan (1, 1, …, 1) menjauh sebesar √n dari pusat bola d₂.</p>
+  <h4>Poin bahasan</h4><p>Jarak sudut kubus (1,…,1) ke pusat; penyusutan relatif bola d₂ di dalam kubus [−1, 1]ⁿ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak sudut (1,…,1) ∈ [−1, 1]ⁿ ke pusat adalah √n, sedangkan jari-jari bola dalam terbesar tetap 1 (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio jarak sudut terhadap jari-jari bola dalam: √n / 1 = √n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ²: jarak sudut √2 ≈ 1,41; di ℝ³: √3 ≈ 1,73; di ℝ⁴: √4 = 2,00 (dua kali jari-jari bola!); di ℝ¹⁰⁰: √100 = 10! Latihan: Pada dimensi berapa jarak sudut kubus tepat sama dengan 5 kali jari-jari bola?</p>
+  <h4>Batas Cakupan</h4><p>Intuisi geometris paling mengejutkan di dimensi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara visual alasan konstanta √n di Bab 7.C.</p>
+  <h4>Kesalahan umum</h4><p>Membayangkan bola dalam ℝ¹⁰⁰ tetap mengisi sebagian besar volume kubus pembungkusnya.</p>
   </details>
+
   <details>
-  <summary><h3>C. Ekuivalensi semua norma pada Rⁿ (dimensi hingga)</h3></summary>
-  <p><strong>Catatan:</strong> Menyatakan dan merangkum bukti bahwa setiap dua norma ||·||_a dan ||·||_b pada Rⁿ selalu ekuivalen kuat.</p>
+  <summary><h3>C. Menyimpulkan paradoks volume bola satuan di dimensi tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.3 — Menyimpulkan paradoks volume bola satuan di dimensi tinggi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatakan dan merangkum bukti bahwa setiap dua norma ||·||_a dan ||·||_b pada Rⁿ selalu ekuivalen kuat.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Reduksi cukup ke membuktikan ||x|| ~ ||x||_∞</li>
-    <li>Batas atas lewat ketaksamaan segitiga: ||x|| ≤ (Σ ||e_i||)·||x||_∞</li>
-    <li>Batas bawah lewat nilai minimum positif ||x|| pada bola satuan kompak S^{n−1}</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh norma pada ruang vektor berdimensi hingga Rⁿ saling ekuivalen kuat sehingga menghasilkan topologi yang sama (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Buktikan f(x) = ||x|| kontinu terhadap ||·||_∞. 2. Karena bola satuan S_∞ = {x : ||x||_∞ = 1} kompak dan 0 ∉ S_∞, f mencapai minimum c > 0. 3. Skala x/||x||_∞ menghasilkan c·||x||_∞ ≤ ||x|| ≤ C·||x||_∞.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Akibatnya pada Rⁿ, tidak ada norma "ajaib" yang dapat menghasilkan himpunan terbuka berbeda dari topologi Euclidean! Latihan: cari konstanta C dan c untuk norma ||(x, y)|| = 3|x| + 4|y| terhadap ||·||_∞ di R².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk dimensi hingga (teorema gagal di dimensi tak hingga, lihat Bab 9!).</p>
-  <h4>Keterkaitan</h4>
-  <p>Puncak teoretis perbandingan metrik di Rⁿ (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan teorema ini langsung pada ruang fungsi kontinu C[0, 1] yang berdimensi tak hingga.</p>
+  <h4>Tujuan</h4><p>Melihat bahwa perbandingan volume bola d₂ terhadap volume kubus [−1, 1]ⁿ menyusut menuju 0 saat n → ∞.</p>
+  <h4>Poin bahasan</h4><p>Volume kubus 2ⁿ; volume bola n = 1, 2, 3, 4; rasio V_bola / V_kubus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Volume kubus sisi 2 adalah 2ⁿ; volume bola satuan V₁=2, V₂=π≈3,14, V₃=4π/3≈4,19, V₄=π²/2≈4,93 (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio Vₙ / 2ⁿ untuk n = 1, 2, 3, 4 guna melihat tren penurunan tajam.</p>
+  <h4>Contoh &amp; latihan</h4><p>n=1: 2/2 = 100%; n=2: 3,14/4 = 78,5%; n=3: 4,19/8 = 52,4%; n=4: 4,93/16 = 30,8%! Latihan: Perkirakan apakah rasio pada n = 5 lebih besar atau lebih kecil dari 20%.</p>
+  <h4>Batas Cakupan</h4><p>Pengantar intuitif &#x27;kutukan dimensi&#x27; tanpa fungsi Gamma penuh.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat intuisi geometri ruang dimensi tinggi sebelum Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bola satuan selalu mencakup lebih dari separuh kubus di semua dimensi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Geometri dimensi tinggi: fenomena pemusatan di sudut kubus</h3></summary>
-  <p><strong>Catatan:</strong> Melihat mengapa ketika n membesar, rasio volume bola d₂ terhadap kubus d_∞ menuju nol dan diagonal kubus memanjang sebesar √n.</p>
+  <summary><h3>D. Mencatat hubungan diameter bola di metrik d₁, d₂, dan d_∞</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.4 — Mencatat hubungan diameter bola di metrik d₁, d₂, dan d_∞.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Melihat mengapa ketika n membesar, rasio volume bola d₂ terhadap kubus d_∞ menuju nol dan diagonal kubus memanjang sebesar √n.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jarak pusat ke sudut kubus = √n</li>
-    <li>Rasio Vol(B_2)/Vol(B_∞) = ω_n / 2ⁿ → 0</li>
-    <li>Batas ekuivalensi √n dan n tidak seragam terhadap dimensi n</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konstanta ekuivalensi antara d₁, d₂, d_∞ tumbuh tak terbatas ketika n → ∞ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung ω_n / 2ⁿ untuk n = 2, 3, 4, 10. 2. Amati bahwa di n = 10, bola satuan hanya mengisi ≈ 0,25% dari volume kubus satuan pembungkusnya! 3. Tarik kesimpulan untuk dimensi tak hingga.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 100: jarak sisi kubus ke pusat tetap 1, sedangkan jarak sudut (1, ..., 1) ke pusat adalah √100 = 10! Ini memberi petunjuk kuat mengapa di n = ∞, d_∞ dan d₁ tidak lagi ekuivalen! Latihan: hitung rasio volume d₁/d_∞ = 1/n! untuk n = 3, 4, dan 5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengkaji fenomena concentration of measure probabilistik secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan intuisi tajam menuju Bab 9 (dimensi tak hingga) (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira karena dua metrik ekuivalen di setiap Rⁿ, konstanta pengalinya bisa dipakai juga di R^∞.</p>
+  <h4>Tujuan</h4><p>Membandingkan diameter ketiga bola satuan di ℝⁿ.</p>
+  <h4>Poin bahasan</h4><p>Seluruh bola satuan B(0, 1) berdiameter tepat 2 pada metriknya sendiri, tetapi berbeda jika diukur metrik lain.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ℝⁿ, diam_(d₂)(B_∞(0, 1)) = 2√n, sedangkan diam_(d₂)(B₁(0, 1)) = 2 (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil dua titik diagonal berlawanan (−1,…,−1) dan (1,…,1) untuk kubus B_∞.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ³: kubus B_∞(0, 1) memiliki diameter Euclidean 2√3 ≈ 3,46, sedangkan belah ketupat/oktahedron B₁(0, 1) tetap berdiameter Euclidean 2. Latihan: Hitung diameter Euclidean kubus B_∞(0, 1) pada ℝ⁴.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keterukuran metrik lintas pasangan bola.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi bahasan diameter Bab 6.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira diameter Euclidean dari bola satuan B_∞ selalu sama dengan 2 di semua dimensi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Tabel perbandingan cepat norma ℓ₁, ℓ₂, dan ℓ_∞ di Rⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan ringkasan rumus, bola satuan, konstanta terhadap d_∞, dan contoh aplikasi.</p>
+  <summary><h3>E. Memeriksa bola terbuka yang sama untuk dua dimensi bersarang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.5 — Memeriksa bola terbuka yang sama untuk dua dimensi bersarang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyajikan ringkasan rumus, bola satuan, konstanta terhadap d_∞, dan contoh aplikasi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ringkasan n = 1, 2, 3, dan n umum</li>
-    <li>Kapan memakai d₁ (grid/robust outlier), d₂ (geometri fisik), d_∞ (toleransi maksimal)</li>
-    <li>Pengecekan titik diagonal (1, ..., 1)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di Rⁿ, rasio d₁/d_∞ mencapai maksimum n dan d₂/d_∞ mencapai maksimum √n tepat di vektor sudut (±1, ..., ±1) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan vektor (1, ..., 1) untuk mengecek ketajaman konstanta batas atas. 2. Gunakan vektor basis standar (1, 0, ..., 0) untuk mengecek batas bawah 1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R²⁵: d₁(0, 1⃗) = 25, d₂(0, 1⃗) = 5, d_∞(0, 1⃗) = 1. Latihan: pada R¹⁶, tentukan vektor v tak nol sehingga d₂(0, v) = 4 dan d_∞(0, v) = 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya merangkum 3 metrik klasik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup pembahasan dimensi hingga menuju Bab 9 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memeriksa kedua vektor ekstrem (basis standar dan diagonal utama).</p>
+  <h4>Tujuan</h4><p>Melihat bahwa irisan bola ℝ³ dengan bidang z = 0 tepat menghasilkan bola berjari-jari sama di ℝ².</p>
+  <h4>Poin bahasan</h4><p>Irisan B³((0,0,0), r) ∩ {z = 0} = B²((0,0), r); perwujudan konkret metrik hasil-batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Memandang ℝ² sebagai subruang {(x, y, 0)} ⊂ ℝ³ mengembalikan tepat bola cakram d₂ (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan z = 0 ke x² + y² + z² kurang dari r².</p>
+  <h4>Contoh &amp; latihan</h4><p>Irisan bola berjari-jari 5 dengan bidang z = 3 menghasilkan cakram x² + y² kurang dari 16 berjari-jari √(25 − 9) = 4! Latihan: Tentukan jari-jari cakram irisan B³((0,0,0), 10) dengan bidang z = 6.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 8 sebelum melompat ke dimensi tak hingga di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri dimensi dengan ruang bagian Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangi z² dari r² ketika pusat bola tidak terletak di bidang potong.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 9: Contoh berdimensi tak hingga</h2></summary>
-<p><strong>Catatan:</strong> Memperlihatkan runtuhnya ekuivalensi metrik di ruang berdimensi tak hingga: C[0, 1] dengan metrik supremum vs integral (L¹), serta ruang barisan ℓ¹ vs ℓ² vs ℓ_∞.</p>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan fenomena baru di ruang berdimensi tak hingga (seperti ℓ¹ dan ℓ^∞ atau C[0, 1]): dua metrik yang ekuivalen di ℝⁿ bisa menjadi tidak ekuivalen!</p>
+
   <details>
-  <summary><h3>A. Ruang fungsi kontinu C[0, 1]: metrik d_∞ versus d₁ (integral)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa d_∞(f, g) = sup|f − g| dan d₁(f, g) = ∫₀¹ |f(t) − g(t)| dt TIDAK ekuivalen pada C[0, 1].</p>
+  <summary><h3>A. Ruang fungsi kontinu C[0, 1] dengan metrik sup vs metrik L¹</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.1 — Ruang fungsi kontinu C[0, 1] dengan metrik sup vs metrik L¹.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa d_∞(f, g) = sup|f − g| dan d₁(f, g) = ∫₀¹ |f(t) − g(t)| dt TIDAK ekuivalen pada C[0, 1].</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ketidaksamaan satu arah: d₁(f, g) ≤ d_∞(f, g)</li>
-    <li>Akibat: τ(d₁) ⊆ τ(d_∞) (d_∞ lebih halus)</li>
-    <li>Contoh pemisah: barisan fungsi tenda/segitiga atau f_n(t) = t^n</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada C[0, 1], metrik supremum d_∞ strictly finer daripada metrik integral d₁: d₁(f, g) ≤ d_∞(f, g) namun keduanya tidak ekuivalen (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil f_n(t) = t^n dan g(t) = 0 pada [0, 1]. 2. Hitung d₁(f_n, 0) = ∫₀¹ t^n dt = 1/(n + 1) → 0! 3. Hitung d_∞(f_n, 0) = sup t^n = 1 (tidak menuju 0!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan f_n(t) = t^n, f_n konvergen ke 0 pada metrik integral d₁ (luas di bawah kurva menyusut ke 0), namun GAGAL konvergen pada metrik supremum d_∞ (puncak di t = 1 selalu tetap 1!). Latihan: buktikan hal yang sama memakai d₂(f, g) = √(∫₀¹ (f − g)² dt) (hitung ∫₀¹ t^{2n} dt = 1/(2n+1)).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian bahwa (C[0, 1], d_∞) lengkap dan (C[0, 1], d₁) tidak lengkap merujuk ke Buku 03–04.</p>
-  <h4>Keterkaitan</h4>
-  <p>Contoh tandingan paling terkenal atas runtuhnya Bab 8.C di dimensi tak hingga (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira karena ∫₀¹ |f_n − f| dt → 0 maka f_n(t) → f(t) di setiap titik.</p>
+  <h4>Tujuan</h4><p>Membandingkan d_∞(f, g) = sup |f(x) − g(x)| dan d₁(f, g) = ∫₀¹ |f(x) − g(x)| dx pada C[0, 1].</p>
+  <h4>Poin bahasan</h4><p>Rumus d_∞ dan d₁ pada fungsi; batas satu arah d₁ ≤ d_∞; contoh fungsi puncak segitiga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap f, g ∈ C[0, 1], selalu berlaku d₁(f, g) ≤ d_∞(f, g), sehingga setiap himpunan terbuka di d₁ juga terbuka di d_∞ (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fakta bahwa integral fungsi kontinu kurang dari atau sama dengan maksimumnya pada selang panjang 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk f(x) = x dan g(x) = 0: d_∞(f, g) = 1 dan d₁(f, g) = ∫₀¹ x dx = 1/2 ≤ 1. Latihan: Hitung d_∞(f, 0) dan d₁(f, 0) untuk f(x) = x² pada [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Contoh paling terkenal pemisahan metrik di dimensi tak hingga.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan peringatan konstanta √n Bab 7.C ke ruang fungsi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua metrik standar yang ekuivalen di ℝⁿ tetap ekuivalen di C[0, 1].</p>
   </details>
+
   <details>
-  <summary><h3>B. Perbedaan topologi pada ruang barisan ℓ¹ dan ℓ²</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan d₁(x, y) = Σ|x_k − y_k| dan d₂(x, y) = √(Σ(x_k − y_k)²) pada himpunan ℓ¹.</p>
+  <summary><h3>B. Membuktikan d₁ dan d_∞ tidak ekuivalen di C[0, 1]</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.2 — Membuktikan d₁ dan d_∞ tidak ekuivalen di C[0, 1].</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan d₁(x, y) = Σ|x_k − y_k| dan d₂(x, y) = √(Σ(x_k − y_k)²) pada himpunan ℓ¹.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inklusi ruang: ℓ¹ ⊂ ℓ² ⊂ ℓ_∞</li>
-    <li>Ketaksamaan: d_∞ ≤ d₂ ≤ d₁</li>
-    <li>Barisan pemisah: x⁽ⁿ⁾ = (1/n, ..., 1/n, 0, ...) (n suku pertama)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada ℓ¹, berlaku d₂(x, y) ≤ d₁(x, y), namun tidak ada konstanta C sehingga d₁ ≤ C·d₂; bahkan secara topologis τ(d₂) ⊊ τ(d₁) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil vektor x⁽ⁿ⁾ dengan n suku pertama bernilai 1/n dan sisanya 0. 2. Hitung d₁(x⁽ⁿ⁾, 0) = n·(1/n) = 1 (tidak → 0!). 3. Hitung d₂(x⁽ⁿ⁾, 0) = √(n·1/n²) = 1/√n → 0!</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan x⁽ⁿ⁾ = (1/n, ..., 1/n, 0, ...) konvergen ke 0 dalam metrik ℓ², tetapi memiliki jarak ℓ¹ tetap 1! Ini sekaligus membuktikan ketidakekuivalenan topologisnya. Latihan: gunakan x⁽ⁿ⁾ yang sama untuk membuktikan d_∞ dan d₂ tidak ekuivalen pada ℓ².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teori ruang Banach dan Hilbert dipelajari pada Analisis Fungsional.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas contoh C[0, 1] ke ruang barisan diskrit (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap karena ℓ¹ ⊂ ℓ², kedua metriknya otomatis ekuivalen pada ℓ¹.</p>
+  <h4>Tujuan</h4><p>Memakai barisan fungsi runcing tinggi 1 dan alas menyempit 2/n sebagai contoh tandingan.</p>
+  <h4>Poin bahasan</h4><p>Barisan fungsi tenda fₙ; nilai d₁(fₙ, 0) → 0; nilai d_∞(fₙ, 0) = 1 konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila ada barisan fₙ dengan d₁(fₙ, 0) → 0 tetapi d_∞(fₙ, 0) ↛ 0, maka kedua metrik tidak ekuivalen (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur luas segitiga tinggi 1 dan alas 1/n: luas = 1/(2n) → 0 sementara tinggi puncak tetap 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil fungsi kontinu fₙ(x) = xⁿ pada [0, 1]: d₁(xⁿ, 0) = ∫₀¹ xⁿ dx = 1/(n+1) → 0, tetapi d_∞(xⁿ, 0) = max xⁿ = 1 untuk semua n! Jadi τ(d₁) ⊊ τ(d_∞) (ketat!). Latihan: Jelaskan mengapa bukti ini tidak memerlukan gambar segitiga bercabang.</p>
+  <h4>Batas Cakupan</h4><p>Bukti sangat ringkas dan elegan memakai xⁿ.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kekuatan uji barisan Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira d₁ ≤ d_∞ membuat kedua metrik otomatis ekuivalen.</p>
   </details>
+
   <details>
-  <summary><h3>C. Produk tak hingga R^ω: metrik produk vs topologi kotak (box)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan perbedaan besar antara topologi yang dibangkitkan oleh metrik seragam d_u, metrik produk d_p, dan box topology (yang tak ter-metrisasi).</p>
+  <summary><h3>C. Menyimpulkan hubungan kehalusan topologi τ(d₁) ⊊ τ(d_∞)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.3 — Menyimpulkan hubungan kehalusan topologi τ(d₁) ⊊ τ(d_∞).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan perbedaan besar antara topologi yang dibangkitkan oleh metrik seragam d_u, metrik produk d_p, dan box topology (yang tak ter-metrisasi).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Metrik produk: d_p(x, y) = Σ 2⁻ⁿ min(1, |x_n − y_n|)</li>
-    <li>Metrik seragam: d_u(x, y) = sup_n min(1, |x_n − y_n|)</li>
-    <li>Bukti d_p dan d_u tidak ekuivalen pada R^ω</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R^ω, metrik produk d_p strictly coarser daripada metrik seragam d_u (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil barisan titik e⁽ⁿ⁾ yang bernilai 1 di koordinat ke-n dan 0 di koordinat lain. 2. Hitung d_p(e⁽ⁿ⁾, 0) = 2⁻ⁿ → 0. 3. Hitung d_u(e⁽ⁿ⁾, 0) = 1 (tidak → 0!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan e⁽ⁿ⁾ = (0,...,0,1,0,...) konvergen ke 0 di metrik produk d_p (karena tiap koordinat konvergen ke 0), namun gagal di metrik seragam d_u (jarak selalu 1!). Latihan: periksa apakah x⁽ⁿ⁾ = (1/n, 1/n, ...) konvergen ke 0 di kedua metrik d_p dan d_u.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian lengkap metrik pada R^ω dilanjutkan di Bab 10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 05 ke topik besar topologi produk Buku 08 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan kekonvergenan koordinat-demi-koordinat dengan kekonvergenan seragam.</p>
+  <h4>Tujuan</h4><p>Membedakan topologi lebih halus (d_∞) dari topologi lebih kasar (d₁).</p>
+  <h4>Poin bahasan</h4><p>Inklusi bola B_(d_∞)(0, 1) ⊆ B_(d₁)(0, 1); himpunan terbuka di d_∞ yang gagal di d₁.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena d₁ ≤ d_∞, setiap bola d₁ memuat bola d_∞ sehingga τ(d₁) lebih kasar daripada τ(d_∞) (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan bola B_(d_∞)(0, 1/2) tidak memuat satu pun bola B_(d₁)(0, δ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sembarang δ lebih dari 0, pilih n besar sehingga 1/(n+1) kurang dari δ: fungsi xⁿ berada di B_(d₁)(0, δ) tetapi di luar B_(d_∞)(0, 1/2) sebab d_∞ = 1! Latihan: Tentukan nilai n minimum agar xⁿ ∈ B_(d₁)(0, 0,05).</p>
+  <h4>Batas Cakupan</h4><p>Konsep lebih halus vs lebih kasar yang dilanjutkan di Buku 06.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 05 dengan perbandingan topologi Buku 06 Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menulis τ(d_∞) ⊆ τ(d₁) terbalik dari arah sebenarnya.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kekonvergenan titik-demi-titik vs seragam pada C[0, 1]</h3></summary>
-  <p><strong>Catatan:</strong> Menafsirkan perbedaan d₁ vs d_∞ vs d_pointwise secara geometris dengan menggambar grafik fungsi.</p>
+  <summary><h3>D. Mencatat kegagalan bola tertutup kompak di dimensi tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.4 — Mencatat kegagalan bola tertutup kompak di dimensi tak hingga.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menafsirkan perbedaan d₁ vs d_∞ vs d_pointwise secara geometris dengan menggambar grafik fungsi.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konvergensi d_∞: grafik masuk seluruhnya ke pita [f − ε, f + ε]</li>
-    <li>Konvergensi d₁: luas daerah antara dua grafik menuju nol</li>
-    <li>Mengapa metrik d_∞ jauh lebih ketat dan mengawetkan kekontinuan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kekonvergenan dalam (C[0, 1], d_∞) tepat adalah kekonvergenan seragam (uniform convergence) (Sutherland, 2009, Bab 16).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gambarkan pita selebar 2ε di sekeliling grafik f. 2. Untuk d_∞, seluruh kurva g wajib berada di dalam pita. 3. Untuk d₁, lonjakan tinggi diizinkan asalkan alasnya sangat sempit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi tenda setinggi 100 dengan lebar alas 1/10000 memiliki d_∞ = 100 (jauh!) tetapi d₁ = (1/2)(1/10000)(100) = 0,005 (sangat dekat!). Latihan: hitung tinggi h maksimum fungsi tenda selebar alas 1/n agar d₁ = 1/n².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengkaji konvergensi hampir di mana-mana (Teorema Lebesgue).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan ruang metrik dengan analisis real klasik (Sutherland, 2009, Bab 16).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan fungsi batas dalam (C[0, 1], d₁) pasti tetap kontinu.</p>
+  <h4>Tujuan</h4><p>Mengamati barisan vektor satuan e₁, e₂, e₃, … di ruang barisan ℓ².</p>
+  <h4>Poin bahasan</h4><p>Barisan ortonormal eₙ; jarak antar-titik konstan √2; tiada subbarisan konvergen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Di ruang barisan ℓ² = {x : Σ xᵢ² kurang dari ∞}, vektor satuan baku eₙ memenuhi ‖eₙ‖₂ = 1 dan ‖eₙ − eₘ‖₂ = √2 untuk n ≠ m (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena seluruh jarak berpasangan tetap √2, tidak ada subbarisan Cauchy yang bisa diekstrak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bola tertutup berjari-jari 1 di ℓ² memuat seluruh barisan {eₙ}, sehingga tertutup dan terbatas namun TIDAK kompak! Latihan: Berapa jarak ‖eₙ − eₘ‖ pada metrik sup ℓ^∞ dan metrik ℓ¹?</p>
+  <h4>Batas Cakupan</h4><p>Kontras mencolok terhadap Teorema Heine–Borel di ℝⁿ.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan ruang barisan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira &#x27;tertutup dan terbatas&#x27; selalu berarti kompak di semua ruang metrik.</p>
   </details>
+
   <details>
-  <summary><h3>E. Mengapa dimensi tak hingga merusak kekompakan bola satuan?</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara singkat kaitan antara gagalnya ekuivalensi metrik dan tidak kompaknya bola satuan tertutup (Lema Riesz).</p>
+  <summary><h3>E. Latihan membandingkan metrik pada ruang polinomial</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.5 — Latihan membandingkan metrik pada ruang polinomial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan secara singkat kaitan antara gagalnya ekuivalensi metrik dan tidak kompaknya bola satuan tertutup (Lema Riesz).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Di Rⁿ, bola satuan tertutup kompak (Heine–Borel)</li>
-    <li>Di ℓ², barisan ortonormal e⁽ⁿ⁾ berada di bola satuan tertutup tapi ||e⁽ⁿ⁾ − e⁽ᵐ⁾||₂ = √2!</li>
-    <li>Akibat: tidak ada subbarisan konvergen ⇒ bola satuan tidak kompak</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sebuah ruang bernorma berdimensi tak hingga tidak pernah memiliki bola satuan tertutup yang kompak (Sutherland, 2009, Bab 13).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil vektor basis e⁽¹⁾, e⁽²⁾, ... di bola satuan ℓ². 2. Hitung jarak antar-dua vektor berbeda: √(1² + 1²) = √2. 3. Tidak ada subbarisan Cauchy yang bisa diekstrak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di ℓ², bola satuan tertutup terbatas dan tertutup, namun TIDAK kompak (contoh penyangkal Heine–Borel di dimensi tak hingga!). Latihan: hitung jarak ||e⁽ⁿ⁾ − e⁽ᵐ⁾||₁ di ℓ¹ dan ||e⁽ⁿ⁾ − e⁽ᵐ⁾||_∞ di ℓ_∞.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada intuisi geometris.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengantar ke konsep kekompakan di Buku 11–14 (Sutherland, 2009, Bab 13).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan teorema Heine–Borel (tertutup + terbatas ⇒ kompak) di ruang fungsi C[0, 1].</p>
+  <h4>Tujuan</h4><p>Mengecek perbedaan d_∞ vs d₁ pada polinomial P = ℝ[x] di selang [0, 1].</p>
+  <h4>Poin bahasan</h4><p>Ruang bagian polinomial dari C[0, 1]; pewarisan ketidaksetaraan xⁿ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena contoh tandingan fₙ(x) = xⁿ merupakan polinomial, ketidaksetaraan τ(d₁) ⊊ τ(d_∞) tetap berlaku di ruang polinomial! (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan langsung perhitungan ∫₀¹ xⁿ dx = 1/(n+1) dan sup xⁿ = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ruang polinomial berderajat ≤ 10 (dimensi berhingga!), d₁ dan d_∞ tetap ekuivalen; begitu derajat tak dibatasi (dimensi tak hingga), kesetaraan langsung pecah! Latihan: Mengapa membatasi derajat polinomial ≤ k memulihkan kesetaraan?</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 9 sebelum mengkaji metrik padanan ruang barisan Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan batas tajam antara dimensi berhingga vs tak hingga.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa himpunan polinomial berderajat ≤ k adalah ruang berdimensi k + 1.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 10: Metrik padanan pada ruang barisan</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis dua metrik standar ekuivalen pada ruang barisan R^ω (menggunakan min(1, |x_n − y_n|) vs |x_n − y_n|/(1 + |x_n − y_n|)) dan membuktikan keduanya membangkitkan kekonvergenan koordinat-demi-koordinat.</p>
+<p><strong>Catatan:</strong> Bab ini membahas ruang barisan ℓ¹, ℓ², ℓ^∞ serta metrik produk terbilang D(x, y) = sup min(|xₙ − yₙ|, 1)/n pada ℝ^ω.</p>
+
   <details>
-  <summary><h3>A. Metrik produk standar D₁(x, y) = Σ 2⁻ⁿ min(1, |x_n − y_n|)</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa D₁ merupakan metrik terbatas pada R^ω dengan diameter 1.</p>
+  <summary><h3>A. Ruang barisan ℓ¹, ℓ², dan ℓ^∞</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.1 — Ruang barisan ℓ¹, ℓ², dan ℓ^∞.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa D₁ merupakan metrik terbatas pada R^ω dengan diameter 1.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Konvergensi mutlak deret karena 0 ≤ suku ≤ 2⁻ⁿ</li>
-    <li>Aksioma non-negatif, simetri, dan ketaksamaan segitiga suku demi suku</li>
-    <li>Jaminan diameter(R^ω, D₁) = 1</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>D₁(x, y) = Σ_{n=1}^∞ 2⁻ⁿ min(1, |x_n − y_n|) adalah metrik terbatas pada ruang seluruh barisan real R^ω (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan fakta d* = min(1, |a − b|) adalah metrik di R. 2. Jumlahkan dengan bobot positif 2⁻ⁿ. 3. Verifikasi Σ_{n=1}^∞ 2⁻ⁿ = 1 < ∞.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jarak antara x = (0, 0, ...) dan y = (1, 1, 1, ...) adalah Σ 2⁻ⁿ = 1; sedangkan untuk z = (1/2, 1/2, ...) jaraknya Σ 2⁻ⁿ(1/2) = 1/2. Latihan: hitung D₁((1, 0, 1, 0, ...), (0, 0, 0, ...)).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk produk terhitung R^ω.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 5 subbab E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memulai penjumlahan dari n = 0 dengan bobot 2⁻ⁿ lalu mengklaim diameter = 1 (nilainya jadi 2!).</p>
+  <h4>Tujuan</h4><p>Membedakan tiga norma barisan paling penting dan inklusi himpunannya.</p>
+  <h4>Poin bahasan</h4><p>Syarat kekonvergenan deret; inklusi ketat ℓ¹ ⊂ ℓ² ⊂ ℓ^∞; contoh barisan harmonik 1/n.</p>
+  <h4>Definisi &amp; notasi</h4><p>x = (xₙ) ada di ℓ¹ bila Σ|xₙ| kurang dari ∞; di ℓ² bila Σ xₙ² kurang dari ∞; di ℓ^∞ bila sup|xₙ| kurang dari ∞ (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek konvergensi deret p untuk p = 1 vs p = 2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Barisan xₙ = 1/n berada di ℓ² (sebab Σ 1/n² = π²/6 kurang dari ∞) dan di ℓ^∞ (sup = 1), tetapi TIDAK berada di ℓ¹ (deret harmonik divergen!). Latihan: Tentukan ruang mana saja yang memuat barisan xₙ = 1/n² dan xₙ = (−1)ⁿ.</p>
+  <h4>Batas Cakupan</h4><p>Fondasi analisis fungsional pengantar.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan contoh ℓ² dari Bab 9.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira barisan yang menuju 0 pasti berada di ℓ¹.</p>
   </details>
+
   <details>
-  <summary><h3>B. Metrik alternatif D₂(x, y) = Σ 2⁻ⁿ |x_n − y_n|/(1 + |x_n − y_n|)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan D₁ dan D₂ serta membuktikan keduanya ekuivalen kuat pada seluruh R^ω!</p>
+  <summary><h3>B. Memeriksa ketaksamaan d_∞ ≤ d₂ ≤ d₁ pada ℓ¹</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.2 — Memeriksa ketaksamaan d_∞ ≤ d₂ ≤ d₁ pada ℓ¹.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan D₁ dan D₂ serta membuktikan keduanya ekuivalen kuat pada seluruh R^ω!</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ketaksamaan dasar: (1/2) min(1, t) ≤ t/(1 + t) ≤ min(1, t) untuk semua t ≥ 0!</li>
-    <li>Akibat langsung: (1/2) D₁(x, y) ≤ D₂(x, y) ≤ D₁(x, y)</li>
-    <li>Keduanya menghasilkan topologi produk yang sama persis</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R^ω, berlaku (1/2) D₁(x, y) ≤ D₂(x, y) ≤ D₁(x, y), sehingga D₁ dan D₂ ekuivalen kuat (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek t ≤ 1: t/2 ≤ t/(1+t) ≤ t. 2. Cek t > 1: 1/2 < t/(1+t) < 1. 3. Kalikan tiap suku dengan 2⁻ⁿ lalu jumlahkan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi t = 1: (1/2)(1) = 1/2 ≤ 1/2 ≤ 1; t = 3: (1/2)(1) = 1/2 ≤ 3/4 ≤ 1! Latihan: cari jarak D₂ untuk x = (0, 0, ...) dan y = (1, 1, 1, ...).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bisa digeneralisasi ke bobot c_n > 0 mana pun asalkan Σ c_n < ∞.</p>
-  <h4>Keterkaitan</h4>
-  <p>Contoh klasik ekuivalensi kuat di ruang berdimensi tak hingga (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira dimensi tak hingga melarang adanya dua metrik yang ekuivalen kuat (yang gagal adalah norma-norma berbeda seperti ℓ¹ dan ℓ²!).</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa urutan ketaksamaan tiga metrik klasik tetap bertahan di ℓ¹.</p>
+  <h4>Poin bahasan</h4><p>Bukti ketaksamaan |xₙ| ≤ √(Σ xₖ²) ≤ Σ|xₖ|; tidak adanya konstanta balik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap x, y ∈ ℓ¹, berlaku d_∞(x, y) ≤ d₂(x, y) ≤ d₁(x, y) (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan (Σ |aₖ|)² = Σ aₖ² + 2 Σ_(i&lt;j) |aᵢ||aⱼ| ≥ Σ aₖ².</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk x = (1, 1/2, 1/4, 1/8, …): d_∞ = 1, d₂ = √(4/3) ≈ 1,155, d₁ = 2 — tepat memenuhi 1 ≤ 1,155 ≤ 2! Latihan: Uji ketiga jarak dari 0 ke barisan (1, 1/4, 1/9, …) (tiga suku pertama).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada domain bersama ℓ¹.</p>
+  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 3.C ke barisan tak hingga.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka d₁ ≤ C·d_∞ berlaku di ℓ¹.</p>
   </details>
+
   <details>
-  <summary><h3>C. Metrik ketiga D₃(x, y) = sup_n {min(1, |x_n − y_n|) / n}</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan metrik berbasis supremum berbobot 1/n dari buku Munkres dan membuktikan kesetaraannya dengan topologi produk.</p>
+  <summary><h3>C. Membuktikan ketidaksamaan d_∞, d₂, d₁ tidak ekuivalen di ℓ¹</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.3 — Membuktikan ketidaksamaan d_∞, d₂, d₁ tidak ekuivalen di ℓ¹.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan metrik berbasis supremum berbobot 1/n dari buku Munkres dan membuktikan kesetaraannya dengan topologi produk.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi D₃(x, y) = sup_{n≥1} (d*(x_n, y_n) / n)</li>
-    <li>Faktor peluruh 1/n menekan pengaruh ekor koordinat besar</li>
-    <li>Bukti D₃ juga menginduksi konvergensi koordinat-demi-koordinat</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>D₃(x, y) = sup_{n≥1} {min(1, |x_n − y_n|)/n} adalah metrik yang menginduksi topologi produk pada R^ω (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk membuktikan D₃(x⁽ᵏ⁾, x) → 0 ⇒ x⁽ᵏ⁾_n → x_n, amati |x⁽ᵏ⁾_n − x_n| ≤ n·D₃. 2. Untuk arah sebaliknya, pilih N sehingga 1/N < ε lalu buat N koordinat pertama < ε.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ε = 0,1: cukup perhatikan 10 koordinat pertama (karena untuk n > 10, d*/n ≤ 1/11 < 0,1 otomatis!). Latihan: buktikan bahwa D₃(e⁽ᵏ⁾, 0) = 1/k → 0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berbeda dengan metrik seragam sup_n d*(x_n, y_n) yang tanpa pembagi 1/n!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan konstruksi populer pada Munkres (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa membagi n sehingga kembali menjadi metrik seragam yang lebih halus.</p>
+  <h4>Tujuan</h4><p>Memakai barisan rata-rata n suku pertama vₙ = (1/n, …, 1/n, 0, …) sebagai contoh tandingan.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan norma vₙ; batas nol vs batas konstan 1; pembedaan tiga topologi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Barisan vₙ berpanjang n elemen bernilai 1/n memenuhi d_∞(vₙ, 0) = 1/n → 0, d₂(vₙ, 0) = 1/√n → 0, tetapi d₁(vₙ, 0) = n·(1/n) = 1! (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketiga nilai norma saat n → ∞.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 100: d_∞ = 0,01, d₂ = 0,10, sedangkan d₁ = 1,00! Jadi vₙ → 0 di d_∞ dan d₂ tetapi tidak di d₁. Latihan: Cari barisan wₙ yang menuju 0 di d_∞ tetapi tetap berjarak d₂(wₙ, 0) = 1.</p>
+  <h4>Batas Cakupan</h4><p>Bukti ringkas pembeda ketiga topologi ruang barisan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi contoh xⁿ pada Bab 9.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira konvergensi koordinat demi koordinat (vₙ(k) → 0) memaksa d₁(vₙ, 0) → 0.</p>
   </details>
+
   <details>
-  <summary><h3>D. Bukti D₁, D₂, D₃ mengawetkan konvergensi koordinat-demi-koordinat</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa dalam D₁, D₂, maupun D₃, barisan x⁽ᵏ⁾ → x ⇔ x⁽ᵏ⁾_n → x_n untuk setiap n ∈ Z⁺.</p>
+  <summary><h3>D. Mencatat metrik produk terbilang D(x, y) pada ℝ^ω</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.4 — Mencatat metrik produk terbilang D(x, y) pada ℝ^ω.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa dalam D₁, D₂, maupun D₃, barisan x⁽ᵏ⁾ → x ⇔ x⁽ᵏ⁾_n → x_n untuk setiap n ∈ Z⁺.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Arah (⇒): suku tunggal 2⁻ⁿ d*(x⁽ᵏ⁾_n, x_n) ≤ D₁(x⁽ᵏ⁾, x) → 0</li>
-    <li>Arah (⇐): potong deret pada ekor N dengan Σ_{n>N} 2⁻ⁿ = 2⁻ᴺ < ε/2</li>
-    <li>Kontrol terhingga pada N koordinat pertama</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R^ω, D₁(x⁽ᵏ⁾, x) → 0 jika dan hanya jika ∀ n ≥ 1, |x⁽ᵏ⁾_n − x_n| → 0 (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Diberikan ε > 0, pilih N sehingga 2⁻ᴺ < ε/2. 2. Karena N koordinat pertama masing-masing → 0, pilih K sehingga ∀ k ≥ K, Σ_{n=1}^N 2⁻ⁿ d* < ε/2. 3. Jumlahkan kepala + ekor < ε.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan x⁽ᵏ⁾ = (1/k, 2/k, 3/k, ...) konvergen ke 0 di D₁ meski koordinat ke-k bernilai 1! Cek: setiap koordinat n tetap memenuhi n/k → 0 saat k → ∞. Latihan: pilih nilai N eksplisit untuk ekor D₁ agar < 0,01 (2⁻ᴺ < 0,01 ⇒ N = 7).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak berlaku pada topologi seragam atau kotak (box topology).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan sifat universal metrik produk (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai argumen konvergensi koordinat untuk menyimpulkan D_u(x⁽ᵏ⁾, 0) → 0.</p>
+  <h4>Tujuan</h4><p>Mengenal metrik Munkres yang menginduksi topologi produk (konvergensi titik demi titik) pada semua barisan real ℝ^ω.</p>
+  <h4>Poin bahasan</h4><p>Rumus D(x, y) = sup_n [min(|xₙ − yₙ|, 1) / n]; peran pembobot 1/n.</p>
+  <h4>Definisi &amp; notasi</h4><p>D(x, y) = sup_{n ≥ 1} (d*(xₙ, yₙ) / n) dengan d*(a, b) = min(|a − b|, 1) (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek bahwa D(x⁽ᵏ⁾, x) → 0 jika dan hanya jika untuk setiap indeks n tetap, x⁽ᵏ⁾ₙ → xₙ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk barisan basis eₙ (bernilai 1 di indeks ke-n dan 0 di selainnya): D(eₙ, 0) = 1/n → 0! Sebaliknya di metrik sup seragam d_∞, d_∞(eₙ, 0) = 1 (tidak konvergen). Latihan: Hitung nilai D(x, 0) untuk x = (2, 0, 3, 0, 0, …).</p>
+  <h4>Batas Cakupan</h4><p>Contoh puncak metrik berbobot untuk ruang produk tak hingga.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju konstruksi topologi produk Buku 08.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi dengan n sehingga hasilnya kembali menjadi topologi seragam (bukan produk!).</p>
   </details>
+
   <details>
-  <summary><h3>E. Perbedaan dengan metrik bobot lain yang gagal (misal 2⁻ⁿ diganti 1/n)</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa deret harmonik Σ (1/n) min(1, |x_n − y_n|) DIVERGEN sehingga gagal membentuk metrik.</p>
+  <summary><h3>E. Latihan menghitung jarak berbobot D(x, y) dan ρ(x, y) = Σ 2⁻ⁿ d*(xₙ, yₙ)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.5 — Latihan menghitung jarak berbobot D(x, y) dan ρ(x, y) = Σ 2⁻ⁿ d*(xₙ, yₙ).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa deret harmonik Σ (1/n) min(1, |x_n − y_n|) DIVERGEN sehingga gagal membentuk metrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Syarat wajib bobot w_n > 0 agar Σ w_n < ∞</li>
-    <li>Contoh bobot valid: 2⁻ⁿ, 3⁻ⁿ, 1/n², 1/(n(n+1))</li>
-    <li>Contoh bobot gagal: 1/n, 1/√n</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Deret Σ w_n d*(x_n, y_n) terdefinisi di seluruh R^ω jika dan hanya jika Σ_{n=1}^∞ w_n < ∞ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek kekonvergenan deret positif Σ w_n. 2. Jika konvergen, seluruh metrik produk dengan bobot berbeda tersebut tetap ekuivalen secara topologis (sama-sama topologi produk!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk w_n = 1/n², Σ w_n = π²/6 < ∞ sehingga valid membentuk metrik produk. Sebaliknya w_n = 1/n memberi jarak ∞ antara (0, 0, ...) dan (1, 1, ...). Latihan: uji apakah bobot w_n = 1/(n(n+1)) menghasilkan metrik valid berdiameter 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya untuk bobot positif.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup bagian ruang barisan menuju Tabel Bab 11 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bobot yang berbeda (misal 2⁻ⁿ vs 3⁻ⁿ) menghasilkan topologi berbeda pada R^ω.</p>
+  <h4>Tujuan</h4><p>Membandingkan dua metrik berbeda yang sama-sama menginduksi topologi produk pada ℝ^ω.</p>
+  <h4>Poin bahasan</h4><p>Rumus deret geometris Σ 2⁻ⁿ d*(xₙ, yₙ); batas maksimum 1; kesetaraan topologis dengan D.</p>
+  <h4>Definisi &amp; notasi</h4><p>Baik D(x, y) = sup d*(xₙ, yₙ)/n maupun ρ(x, y) = Σ 2⁻ⁿ d*(xₙ, yₙ) menghasilkan topologi produk yang persis sama pada ℝ^ω (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fakta ekor deret Σ_(n&gt;N) 2⁻ⁿ = 2⁻ᴺ untuk mengecilkan ekor tak hingga kurang dari ε/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk x = (1, 1, 1, …) dan y = (0, 0, 0, …): D(x, y) = max(1/1, 1/2, …) = 1 dan ρ(x, y) = Σ 2⁻ⁿ = 1/2 + 1/4 + … = 1. Untuk e₃: D(e₃, 0) = 1/3 sedangkan ρ(e₃, 0) = 1/8. Latihan: Hitung D(e₄, 0) dan ρ(e₄, 0).</p>
+  <h4>Batas Cakupan</h4><p>Contoh nyata dua metrik sangat berbeda namun ekuivalen topologis di dimensi tak hingga.</p>
+  <h4>Keterkaitan</h4><p>Menutup rangkaian contoh tak hingga sebelum tabel Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka pembobot 1/n dan 2⁻ⁿ menghasilkan topologi yang berbeda pada ℝ^ω.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa batas inklusi ruang bagian ℓ¹ ⊂ ℓ² ⊂ ℓ^∞ ⊂ ℝ^ω</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.6 — Memeriksa batas inklusi ruang bagian ℓ¹ ⊂ ℓ² ⊂ ℓ^∞ ⊂ ℝ^ω.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memastikan sifat metrik hasil-batas saat membatasi D atau d_∞ ke himpunan bagian kecil.</p>
+  <h4>Poin bahasan</h4><p>Hierarki ruang barisan; sifat non-identik metrik hasil-batas vs metrik alami ruang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metrik alami ℓ¹ (d₁) berbeda topologinya dari metrik hasil-batas d_∞ maupun D yang diturunkan dari ℝ^ω (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ingat selalu contoh vₙ Bab 10.C dan eₙ Bab 10.D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada barisan eₙ ∈ ℓ¹: d₁(eₙ, 0) = 1, d_∞(eₙ, 0) = 1, tetapi D(eₙ, 0) = 1/n → 0! Latihan: Mengapa himpunan ℓ¹ tidak tertutup di dalam (ℓ², d₂)?</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 10 sebelum tabel ringkasan Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan perlunya selalu menyebut metrik mana yang sedang dipakai.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan ruang bagian ℓ¹ otomatis memakai metrik d_∞ dari ruang induknya.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel metrik dan topologinya</h2></summary>
-<p><strong>Catatan:</strong> Menyediakan tabel rujukan cepat berbagai pasangan metrik beserta status ekuivalensi kuat, seragam, topologis, kelengkapan, dan keterbatasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun tabel referensi ringkas yang memetakan berbagai pasangan metrik terhadap status kesetaraan kuat, lemah, atau tidak ekuivalen.</p>
+
   <details>
-  <summary><h3>A. Tabel perbandingan metrik pada R dan Rⁿ</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum pasangan metrik di R dan Rⁿ: d₁, d₂, d_∞, d_w, d_p, d_F (pos Prancis), d_R (sungai), d_disc.</p>
+  <summary><h3>A. Merumuskan kolom ruang, pasangan metrik, dan status</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.1 — Merumuskan kolom ruang, pasangan metrik, dan status.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum pasangan metrik di R dan Rⁿ: d₁, d₂, d_∞, d_w, d_p, d_F (pos Prancis), d_R (sungai), d_disc.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Status ekuivalen kuat / seragam / topologis</li>
-    <li>Keterbatasan dan kelengkapan</li>
-    <li>Konstanta perbandingan (c, C)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh metrik norma pada Rⁿ saling ekuivalen kuat, sedangkan d_F, d_R, dan d_disc strictly finer daripada d₂ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan tabel sebagai cek cepat sebelum membuktikan. 2. Perhatikan perbedaan antara 'ekuivalen topologis' dan 'mengawetkan kelengkapan'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan baris kunci: d₁ vs d₂ di Rⁿ → kuat (c=1, C=√n); d₂ vs d_F di R² → tidak ekuivalen (τ(d₂) ⊊ τ(d_F)); d₂ vs d_disc di R → tidak ekuivalen. Latihan: tambahkan satu baris untuk metrik d_b = d₂/(1 + d₂) di R².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Merujuk ke pembuktian Bab 2–4.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan sebagai rujukan cepat Bab 13–14 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencatat 'tidak ekuivalen' ketika sebenarnya ekuivalen topologis (hanya gagal kuat).</p>
+  <h4>Tujuan</h4><p>Menyiapkan struktur tabel acuan yang jelas agar mudah dipindai.</p>
+  <h4>Poin bahasan</h4><p>Kolom inti: ruang X, metrik (d₁, d₂), status kesetaraan, dan konstanta/contoh penyangkal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Susun 4 kolom: Ruang | Pasangan Metrik | Status | Bukti/Konstanta (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun header tabel empat kolom baku: Ruang X, Pasangan Metrik (d₁, d₂), Status Kesetaraan, dan Saksi/Konstanta; syarat minimum setiap baris adalah memuat nilai konstanta pengapit (c, C) atau satu contoh pembeda konkret.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris contoh: ℝ² | (d₂, d_∞) | Ekuivalen Kuat | d_∞ ≤ d₂ ≤ √2·d_∞. Latihan: Rancang header baris untuk kasus ruang bagian terbatas [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Kerangka rujukan satu halaman.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 1 sampai Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menulis status &#x27;ekuivalen&#x27; saja tanpa membedakan kuat vs lemah.</p>
   </details>
+
   <details>
-  <summary><h3>B. Tabel transformasi metrik d ↦ f(d)</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum fungsi f klasik (min(1, t), t/(1+t), √t, ln(1+t), arctan t, t²) beserta status aksioma metrik dan tingkat ekuivalensinya.</p>
+  <summary><h3>B. Menuliskan kolom kesetaraan dengan label tegas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.2 — Menuliskan kolom kesetaraan dengan label tegas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum fungsi f klasik (min(1, t), t/(1+t), √t, ln(1+t), arctan t, t²) beserta status aksioma metrik dan tingkat ekuivalensinya.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mana yang selalu membentuk metrik (subaditif)</li>
-    <li>Mana yang gagal (t²)</li>
-    <li>Status ekuivalensi kuat vs seragam</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh transformasi cekung naik f dengan f(0) = 0 dan kontinu di 0 menghasilkan metrik yang ekuivalen seragam dengan d (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek syarat f(a+b) ≤ f(a) + f(b). 2. Cek apakah f(t)/t terbatas di bawah > 0 (untuk kuat). 3. Catat apakah f terbatas (membuat ruang jadi terbatas).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>f(t) = min(1, t): metrik, terbatas, seragam, tidak kuat. f(t) = 5t: metrik, tak terbatas (bila d tak terbatas), kuat. f(t) = t²: BUKAN metrik. Latihan: klasifikasikan f(t) = t/(2 + t).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus transformasi fungsi real atas nilai jarak d.</p>
-  <h4>Keterkaitan</h4>
-  <p>Rujukan latihan Bab 4.C dan Bab 13 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira f(t) = arctan(t) gagal menjadi metrik (faktanya subaditif dan kontinu naik sehingga metrik terbatas!).</p>
+  <h4>Tujuan</h4><p>Menggunakan tiga label baku: Ekuivalen Kuat, Ekuivalen Lemah (saja), dan Tidak Ekuivalen.</p>
+  <h4>Poin bahasan</h4><p>Hierarki tiga kelas kesetaraan; larangan label ambigu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan label &#x27;Ekuivalen Lemah (bukan kuat)&#x27; jika topologi sama tetapi konstanta bi-Lipschitz tak ada (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan algoritma dua tahap: (1) uji apakah τ(d₁) = τ(d₂); jika tidak, beri label Tidak Ekuivalen; (2) jika ya, periksa apakah sup d₁/d₂ < ∞ dan sup d₂/d₁ < ∞ untuk membedakan Ekuivalen Kuat dari Ekuivalen Lemah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh label: (|x−y|, min(|x−y|, 1)) di ℝ → Ekuivalen Lemah (bukan kuat); (|x−y|, diskrit) di ℝ → Tidak Ekuivalen. Latihan: Berikan label tegas untuk pasangan (d₂, 5d₂) pada ℝ² dan (d₁, d_∞) pada C[0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Standar klasifikasi konsisten.</p>
+  <h4>Keterkaitan</h4><p>Mencegah salah baca di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Melabeli metrik terbatas dan tak terbatas di ℝ sebagai ekuivalen kuat.</p>
   </details>
+
   <details>
-  <summary><h3>C. Tabel perbandingan metrik pada dimensi tak hingga</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum C[0, 1] (d_∞ vs d₁ vs d₂), ℓ¹, ℓ², dan R^ω (D₁, D₂, D₃ vs d_u).</p>
+  <summary><h3>C. Contoh pengisian lima baris utama lintas dimensi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.3 — Contoh pengisian lima baris utama lintas dimensi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum C[0, 1] (d_∞ vs d₁ vs d₂), ℓ¹, ℓ², dan R^ω (D₁, D₂, D₃ vs d_u).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sifat inklusi topologi (lebih halus / lebih kasar)</li>
-    <li>Kelengkapan masing-masing pasangan</li>
-    <li>Barisan pemisah baku</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada dimensi tak hingga, kesamaan himpunan tidak menjamin ekuivalensi metrik (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek arah ketaksamaan antar-metrik. 2. Gunakan barisan pemisah baku (t^n, e⁽ⁿ⁾, (1/n,...,1/n)) untuk memverifikasi ketidakekuivalenan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>C[0, 1]: d_∞ (lengkap, halus) vs d₁ (tidak lengkap, kasar). R^ω: D₁ ~ D₂ (kuat) ~ D₃ (topologis), semuanya strictly coarser daripada d_u. Latihan: sebutkan barisan pemisah antara D₃ dan d_u di R^ω.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ringkasan dari Bab 9–10.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membantu menghindari jebakan dimensi hingga di Bab 12 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar arah inklusi antara τ(d₁) dan τ(d_∞) pada C[0, 1].</p>
+  <h4>Tujuan</h4><p>Menampilkan lima pasangan representatif dari ℝ, ℝ², ℝⁿ, C[0, 1], dan ℝ^ω.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan lintas ruang; peralihan dari kuat → lemah → tidak ekuivalen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi tiap baris terhadap konstanta atau contoh tandingan barisan (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiap baris tabel lintas dimensi dengan memasukkan dua titik uji atau satu barisan uji, menghitung rasio d₂(x, y)/d₁(x, y), dan mencatat batas bawah c serta batas atas C bila ada.</p>
+  <h4>Contoh &amp; latihan</h4><p>1) ℝ: d vs 3d (Kuat); 2) ℝ: d vs d* (Lemah); 3) ℝ²: d₁ vs d₂ (Kuat, √2); 4) C[0,1]: d₁ vs d_∞ (Tidak ekuivalen, xⁿ); 5) ℝ^ω: D vs ρ (Lemah/Topologi Produk). Latihan: Tambahkan baris ke-6 untuk (ℝ, d) vs (ℝ, diskrit).</p>
+  <h4>Batas Cakupan</h4><p>Tabel rujukan utama buku.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan kembali pada kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan konstanta √2 pada baris C[0, 1] (tidak berlaku!).</p>
   </details>
+
   <details>
-  <summary><h3>D. Tabel status sifat topologis vs sifat metris</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan sifat yang invarian di bawah ekuivalensi topologis dari sifat yang bergantung pada metrik.</p>
+  <summary><h3>D. Memeriksa hasil tabel memakai uji simetri dan transitivitas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.4 — Memeriksa hasil tabel memakai uji simetri dan transitivitas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memisahkan sifat yang invarian di bawah ekuivalensi topologis dari sifat yang bergantung pada metrik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Invarian topologis: terbuka, tertutup, limit, kontinu, kompak, terhubung, separable</li>
-    <li>Non-invarian (sifat metris): terbatas, Cauchy, lengkap, kontinu seragam, diameter</li>
-    <li>Sifat yang awet di bawah kuat/seragam</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ekuivalensi seragam mengawetkan barisan Cauchy dan kekontinuan seragam, tetapi tetap belum tentu mengawetkan keterbatasan (Munkres, 2000, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa kolom sifat sebelum menarik kesimpulan dari ekuivalensi. 2. Pastikan memakai tingkat ekuivalensi yang cukup kuat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan A yang terbatas di d₁ belum tentu terbatas di d₂ = |x − y| (jika d₁ = d/(1+d)); namun jika d₁ dan d₂ ekuivalen kuat, keterbatasan pasti sama! Latihan: tentukan sifat mana yang awet di bawah d(x, y) = |arctan x − arctan y| pada R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan daftar taksonomi seluruh sifat topologi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Rangkuman konseptual dari Bab 1.E dan Bab 2.B (Munkres, 2000, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis bahwa diameter atau jarak titik-ke-himpunan adalah sifat topologis.</p>
+  <h4>Tujuan</h4><p>Memastikan bahwa bila d₁ ~ d₂ dan d₂ ~ d₃, maka baris (d₁, d₃) wajib sejalan.</p>
+  <h4>Poin bahasan</h4><p>Sifat relasi ekuivalensi (refleksif, simetris, transitif) untuk kesetaraan kuat maupun lemah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan transitivitas untuk mengisi sel baru tanpa mengulang bukti dari nol (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji sifat simetri dan transitivitas: jika c₁d₁ ≤ d₂ ≤ C₁d₁ dan c₂d₂ ≤ d₃ ≤ C₂d₂, kalikan konstanta pengapit menjadi c₁c₂d₁ ≤ d₃ ≤ C₁C₂d₁; untuk arah balik gunakan (1/C₁)d₂ ≤ d₁ ≤ (1/c₁)d₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena d_∞ ~ d₂ (kuat) dan d₂ ~ d₁ (kuat) di ℝ², langsung disimpulkan d_∞ ~ d₁ (kuat) dengan konstanta 1 dan 2. Latihan: Jika d_a ~ d_b (kuat) dan d_b ~ d_c (lemah), apa status pasti dari (d_a, d_c)?</p>
+  <h4>Batas Cakupan</h4><p>Standar audit konsistensi tabel.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kontradiksi internal antar-baris.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan d₁ ekuivalen dengan d₂ tetapi menolak d₂ ekuivalen dengan d₁.</p>
   </details>
+
   <details>
-  <summary><h3>E. Checklist 4 langkah membandingkan dua metrik baru</h3></summary>
-  <p><strong>Catatan:</strong> Prosedur operasional cepat saat menghadapi pasangan metrik asing di ujian atau soal riset.</p>
+  <summary><h3>E. Memeriksa dampak pembatasan ke ruang bagian pada tabel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.5 — Memeriksa dampak pembatasan ke ruang bagian pada tabel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Prosedur operasional cepat saat menghadapi pasangan metrik asing di ujian atau soal riset.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Langkah 1: verifikasi keduanya benar-benar metrik</li>
-    <li>Langkah 2: bandingkan bentuk bola atau cari ketaksamaan satu arah</li>
-    <li>Langkah 3: coba buktikan kuat (c, C), bila gagal coba seragam, lalu topologis; Langkah 4: jika curiga berbeda, cari 1 barisan pemisah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Urutan pemeriksaan sistematis mencegah upaya sia-sia membuktikan ekuivalensi yang salah (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji contoh titik kecil. 2. Coba buktikan c·d₁ ≤ d₂ ≤ C·d₁. 3. Bila rasio menuju 0/∞, uji d₁(x_n, x) → 0 ⇔ d₂(x_n, x) → 0.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk d₁ = |x − y| dan d₂ = |x − y|/(1 + |x − y|) di R: rasio menuju 0 (bukan kuat), tetapi d₁ < ε ⇒ d₂ < ε dan d₂ < ε ⇒ d₁ < ε/(1−ε) (seragam!). Latihan: terapkan checklist pada |x − y| dan |x − y| + |x² − y²| di R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ringkasan metodologis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup bab referensi menuju Bab 12 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menyerah saat konstanta Lipschitz global gagal tanpa mengecek ekuivalensi topologis.</p>
+  <h4>Tujuan</h4><p>Mencatat baris mana yang dapat naik kelas dari &#x27;Lemah&#x27; menjadi &#x27;Kuat&#x27; saat dibatasi ke himpunan kompak/terbatas.</p>
+  <h4>Poin bahasan</h4><p>Kenaikan kelas pada subruang kompak; contoh [0, 1] pada d vs d*.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek ulang semua baris berlabel &#x27;Lemah&#x27; bila ruang induk diganti himpunan terbatas (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat membatasi ruang ke subhimpunan terbatas/kompak A ⊂ X, hitung ulang inf d₂/d₁ dan sup d₂/d₁ pada pasangan titik berbeda di A untuk mengecek apakah status Lemah naik kelas menjadi Kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada X = ℝ, metrik d(x, y) = |x − y| dan d₃(x, y) = |x³ − y³| hanya Ekuivalen Lemah (rasio x² + xy + y² tak terbatas di ℝ), tetapi saat dibatasi ke A = [1, 2] naik kelas menjadi Ekuivalen Kuat dengan c = 3 dan C = 12. Latihan: Cek konstanta pengapit (c, C) untuk (d, d₃) pada selang [0,5; 1,5].</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 11 sebelum bedah kesalahan umum Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan tabel Bab 11 dengan ruang bagian Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengira status &#x27;Lemah&#x27; di ℝ tak mungkin berubah di subruang [0, 1].</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum metrik ekuivalen</h2></summary>
-<p><strong>Catatan:</strong> Mengumpulkan lima kesalahan konseptual dan pembuktian tersering terkait metrik ekuivalen, subruang, dan dimensi tak hingga.</p>
+<p><strong>Catatan:</strong> Bab ini menghimpun kekeliruan paling sering saat menguji kesetaraan metrik dan ruang bagian beserta langkah perbaikannya.</p>
+
   <details>
-  <summary><h3>A. Mengira 'ekuivalen' selalu berarti sama jarak atau sama kuat</h3></summary>
-  <p><strong>Catatan:</strong> Mengkoreksi kekeliruan menuntut c·d₁ ≤ d₂ ≤ C·d₁ saat soal hanya meminta ekuivalensi topologis.</p>
+  <summary><h3>A. Menganggap nilai jarak harus sama persis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.1 — Menganggap nilai jarak harus sama persis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengkoreksi kekeliruan menuntut c·d₁ ≤ d₂ ≤ C·d₁ saat soal hanya meminta ekuivalensi topologis.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ekuivalensi topologis hanya menuntut τ(d₁) = τ(d₂)</li>
-    <li>Peran δ(x, ε) yang boleh bergantung pada titik x</li>
-    <li>Contoh |x − y| dan |x³ − y³| di R</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika penulis tidak menyebutkan 'kuat' atau 'seragam', istilah 'metrik ekuivalen' dalam topologi umumnya berarti ekuivalen secara topologis (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa dulu definisi yang diminta soal. 2. Bila hanya topologis, biarkan δ bergantung pada x (seperti δ = ε/(3x² + 3|x| + 1)). 3. Jangan membuang jawaban benar hanya karena gagal mencari konstanta global.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kesalahan: "|x − y| dan |x³ − y³| tidak ekuivalen karena rasio |x³−y³|/|x−y| tak terbatas". Benar: keduanya ekuivalen TOPOLOGIS, hanya tidak ekuivalen kuat/seragam! Latihan: cari δ(x, ε) yang menunjukkan |x − y| dan |x³ − y³| ekuivalen topologis di sekitar x = 2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengacu pada Bab 2 subbab B dan D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Meluruskan salah paham paling umum pada Bab 1–4 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan dua metrik memiliki topologi berbeda dari rasio d₂/d₁ yang tak terbatas.</p>
+  <h4>Tujuan</h4><p>Meluruskan salah kaprah bahwa d₁ ~ d₂ menuntut d₁(x, y) = d₂(x, y).</p>
+  <h4>Poin bahasan</h4><p>Perbedaan nilai jarak vs kesamaan himpunan terbuka; contoh penskalaan 5·d.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesetaraan metrik hanya menuntut kesamaan keluarga himpunan terbuka τ(d₁) = τ(d₂), bukan kesamaan angka jarak (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan contoh sederhana d dan 2d: jarak selalu ganda, namun bola B_(2d)(x, 2r) persis sama dengan B_d(x, r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ², jarak (0,0) ke (1,1) adalah 1 (d_∞), √2 (d₂), dan 2 (d₁) — ketiga angkanya berbeda tetapi ketiga topologinya identik! Latihan: Koreksi klaim &#x27;d₁ ≠ d₂ maka ruang topologinya pasti berbeda&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Kesalahan konseptual paling awal dalam Buku 05.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1.A.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kesetaraan topologis dengan isometri (jarak persis sama).</p>
   </details>
+
   <details>
-  <summary><h3>B. Mengklaim himpunan terbuka di subruang A harus terbuka di X</h3></summary>
-  <p><strong>Catatan:</strong> Membedah kesalahan melupakan kata 'relatif terhadap A' pada soal ruang bagian.</p>
+  <summary><h3>B. Menyimpulkan kesetaraan dari satu himpunan uji saja</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.2 — Menyimpulkan kesetaraan dari satu himpunan uji saja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedah kesalahan melupakan kata 'relatif terhadap A' pada soal ruang bagian.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contoh [0, 1/2) terbuka di A = [0, 1] namun tidak terbuka di R</li>
-    <li>Contoh {0} terbuka di Z ⊂ R namun tidak terbuka di R</li>
-    <li>Solusi: selalu tulis B_A(a, r) = B_X(a, r) ∩ A</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keterbukaan adalah sifat relatif terhadap ruang tempatnya tinggal, bukan sifat bawaan himpunan semata (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek ruang induk yang sedang dibicarakan. 2. Bila bekerja di subruang A, selalu iriskan bola terbuka dengan A. 3. Nyatakan statusnya secara lengkap ('terbuka di A', 'tidak terbuka di R').</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan A = [0, 1] selalu terbuka dan tertutup di dalam dirinya sendiri! Latihan: pada A = {0} ∪ [1, 2] ⊂ R, sebutkan dua himpunan yang terbuka di A tetapi tidak terbuka di R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengacu pada Bab 6 subbab B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah kesalahan di Bab 14 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan {0} tertutup tetapi tidak terbuka di subruang Z ⊂ R.</p>
+  <h4>Tujuan</h4><p>Menunjukkan risiko mengklaim τ(d₁) = τ(d₂) hanya karena satu bola terbuka kebetulan sama.</p>
+  <h4>Poin bahasan</h4><p>Kuantor universal ∀x ∀ε; contoh tandingan metrik kantor pos di titik asal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu himpunan terbuka yang sama hanya menguji kasus lokal; bukti wajib berlaku untuk SEMUA pusat x ∈ X dan SEMUA ε lebih dari 0 (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan bola di titik asal (0, 0) vs titik x = (1, 0) ≠ (0, 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Metrik kantor pos dan metrik Euclidean memiliki bola terbuka identik di pusat (0, 0), tetapi di titik (1, 0) bola kecil kantor pos hanya berupa titik tunggal {(1, 0)}! Latihan: Beri satu contoh lain dua metrik berbeda yang kebetulan ber-bola sama di satu titik.</p>
+  <h4>Batas Cakupan</h4><p>Pencegahan generalisasi terburu-buru.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 3.E dan Bab 1.D.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek B_(d₁)(0, 1) = B_(d₂)(0, 1) lalu berhenti.</p>
   </details>
+
   <details>
-  <summary><h3>C. Menerapkan ekuivalensi semua norma pada ruang berdimensi tak hingga</h3></summary>
-  <p><strong>Catatan:</strong> Memperingatkan kegagalan total teorema dimensi hingga pada C[0, 1], ℓ¹, dan ℓ².</p>
+  <summary><h3>C. Lupa memeriksa kedua arah inklusi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.3 — Lupa memeriksa kedua arah inklusi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperingatkan kegagalan total teorema dimensi hingga pada C[0, 1], ℓ¹, dan ℓ².</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Contoh gagal: d₁ vs d_∞ pada C[0, 1]</li>
-    <li>Contoh gagal: d₁ vs d₂ pada ℓ¹</li>
-    <li>Penyebab: bola satuan tertutup tak lagi kompak</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Teorema 'semua norma ekuivalen' hanya berlaku ketika dim(V) < ∞ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa dimensi ruang vektor terlebih dahulu. 2. Bila tak hingga, selalu cek dengan barisan pemisah (t^n, e⁽ⁿ⁾). 3. Jangan pernah mengutip teorema dimensi hingga.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di C[0, 1], d_∞(t^n, 0) = 1 sedangkan d₁(t^n, 0) = 1/(n+1) → 0. Latihan: sebutkan mengapa bukti batas bawah minimum c > 0 di Bab 8.C gagal pada (C[0, 1], d_∞).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengacu pada Bab 8.C dan Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah generalisasi ceroboh di analisis fungsional (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan integral dan supremum memberikan konsep kedekatan yang sama pada fungsi kontinu.</p>
+  <h4>Tujuan</h4><p>Memperlihatkan kasus τ(d₁) ⊆ τ(d₂) benar tetapi τ(d₂) ⊆ τ(d₁) salah.</p>
+  <h4>Poin bahasan</h4><p>Ketidaksamaan satu arah d₁ ≤ d₂; kasus metrik diskrit vs metrik baku; kasus C[0, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Membuktikan τ(d₁) ⊆ τ(d₂) saja baru membuktikan d₂ lebih halus dari d₁, belum membuktikan kesetaraan (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu periksa dua panah terpisah: arah (1) setiap terbuka d₁ terbuka di d₂, arah (2) setiap terbuka d₂ terbuka di d₁.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ, metrik baku d memenuhi τ(d) ⊆ τ(d_diskrit), namun arah sebaliknya gagal karena {0} terbuka di diskrit tetapi tidak di d! Latihan: Tunjukkan arah mana yang benar dan mana yang gagal antara (C[0, 1], d₁) dan (C[0, 1], d_∞).</p>
+  <h4>Batas Cakupan</h4><p>Kesalahan bukti paling sering pada ujian topologi.</p>
+  <h4>Keterkaitan</h4><p>Merujuk kembali ke strategi dua arah Bab 4.A.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti tepat setelah menemukan satu konstanta satu arah d₁ ≤ C·d₂.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menyimpulkan kelengkapan Cauchy dari ekuivalensi topologis</h3></summary>
-  <p><strong>Catatan:</strong> Mengkoreksi anggapan bahwa ruang yang homeomorfik dengan R pasti lengkap.</p>
+  <summary><h3>D. Cara memperbaiki bukti kesetaraan yang cacat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.4 — Cara memperbaiki bukti kesetaraan yang cacat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengkoreksi anggapan bahwa ruang yang homeomorfik dengan R pasti lengkap.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>(0, 1) homeomorfik dengan R (lewat tan(π(x−1/2))), tapi (0, 1) TIDAK lengkap!</li>
-    <li>Barisan 1/n Cauchy di (0, 1) tapi limit 0 ∉ (0, 1)</li>
-    <li>Hanya ekuivalensi seragam yang mengawetkan sifat Cauchy</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kelengkapan adalah sifat metris/seragam, bukan sifat topologis (Munkres, 2000, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pisahkan pertanyaan 'apakah homeomorfik/ekuivalen topologis?' dari 'apakah lengkap?'. 2. Uji kelengkapan langsung dengan barisan Cauchy pada metrik tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R dengan d₂(x, y) = |arctan x − arctan y|, ruangnya tetap ekuivalen topologis dengan R, tetapi x_n = n Cauchy dan tidak konvergen! Latihan: berikan contoh metrik pada (0, ∞) yang ekuivalen topologis dengan Euclidean namun lengkap (petunjuk: |ln x − ln y|).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengacu pada Bab 1.E dan Bab 5.D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sangat krusial untuk analisis real (Munkres, 2000, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'karena d₁ ~ d₂ dan d₁ lengkap, maka d₂ lengkap' tanpa memeriksa kesetaraan seragam.</p>
+  <h4>Tujuan</h4><p>Menjalankan audit tiga langkah: cek kuantor (∀x, ε), cek kedua arah, dan cek ketergantungan konstanta.</p>
+  <h4>Poin bahasan</h4><p>Urutan audit bukti; isolasi baris cacat; perbaikan contoh δ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Periksa apakah δ hanya bergantung pada (x, ε) yang diperbolehkan dan tidak bergantung pada titik y yang sedang diuji (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis ulang δ secara eksplisit lalu substitusikan kembali ke ketaksamaan tujuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bukti salah &#x27;pilih δ = d₁(x, y)/2&#x27;, δ bergantung pada y yang tak bebas (ilegal!). Perbaikan pada kasus bi-Lipschitz: pilih δ = c·ε yang bersih dari y. Latihan: Perbaiki bukti salah kesetaraan d dan 4d yang hanya menulis satu arah.</p>
+  <h4>Batas Cakupan</h4><p>Panduan debugging bukti mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menutup celah error sebelum latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti seluruh bukti tanpa menandai letak kesalahan logis aslinya.</p>
   </details>
+
   <details>
-  <summary><h3>E. Menggunakan bukti satu arah untuk mengklaim ekuivalensi</h3></summary>
-  <p><strong>Catatan:</strong> Memperingatkan bahwa membuktikan B_{d₁}(x, δ) ⊆ B_{d₂}(x, ε) hanya membuktikan τ(d₂) ⊆ τ(d₁), bukan kesamaan.</p>
+  <summary><h3>E. Mencatat kesalahan lupa membedakan kuat vs lemah pada barisan Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.5 — Mencatat kesalahan lupa membedakan kuat vs lemah pada barisan Cauchy.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperingatkan bahwa membuktikan B_{d₁}(x, δ) ⊆ B_{d₂}(x, ε) hanya membuktikan τ(d₂) ⊆ τ(d₁), bukan kesamaan.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Butuh dua arah: d₁ ⇒ d₂ dan d₂ ⇒ d₁</li>
-    <li>Contoh jebakan: d₂ ≤ d_disc selalu benar, tapi kebalikannya salah!</li>
-    <li>Daftar periksa bukti dua arah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembuktian ekuivalensi wajib menyertakan kedua arah inklusi himpunan terbuka (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Beri label jelas 'Arah (⇒)' dan 'Arah (⇐)' pada setiap bukti. 2. Pastikan kedua arah terbukti dengan konstanta δ yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada C[0, 1], d₁ ≤ d_∞ hanya membuktikan bahwa setiap himpunan terbuka d₁ juga terbuka d_∞ (τ(d₁) ⊆ τ(d_∞)), BUKAN bahwa keduanya sama! Latihan: identifikasi arah mana yang gagal saat mencoba membuktikan ekuivalensi antara d₂ dan d_R (metrik sungai) di R².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kasus trivially identical (d₁ = d₂).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga disiplin logika di Bab 13 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti menulis bukti setelah menemukan satu ketaksamaan d₁ ≤ C·d₂.</p>
+  <h4>Tujuan</h4><p>Mengingatkan bahwa barisan Cauchy bisa rusak saat mengganti metrik ke metrik ekuivalen lemah.</p>
+  <h4>Poin bahasan</h4><p>Daftar periksa sifat metrik vs topologis; contoh d vs d_arctan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Periksa apakah soal menanyakan sifat topologis (kontinu, kompak) atau sifat metrik (Cauchy, lengkap) sebelum mengganti metrik (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu tambahkan catatan &#x27;ekuivalen kuat&#x27; bila ingin mempertahankan sifat Cauchy.</p>
+  <h4>Contoh &amp; latihan</h4><p>Barisan xₙ = n di ℝ tidak Cauchy di |x − y| tetapi berubah menjadi Cauchy di |arctan x − arctan y| meski topologinya identik! Latihan: Sebutkan 2 sifat yang aman dan 2 sifat yang rawan berubah di bawah kesetaraan lemah.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 12 sebelum latihan intensif Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan tabel Bab 2.D.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan teorema kelengkapan (X, d₁) untuk menyimpulkan (X, d₂) lengkap hanya dari τ(d₁) = τ(d₂).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan kesetaraan</h2></summary>
-<p><strong>Catatan:</strong> Latihan berjenjang membuktikan atau menyangkal ekuivalensi kuat, seragam, dan topologis pada R, R², Rⁿ, dan ruang fungsi.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan paket latihan terarah membuktikan kesetaraan atau ketidaksetaraan metrik pada garis ℝ, bidang ℝ², dan soal campuran.</p>
+
   <details>
-  <summary><h3>A. Latihan membuktikan ekuivalensi kuat di R² dan R³</h3></summary>
-  <p><strong>Catatan:</strong> Mencari konstanta c, C > 0 terbaik untuk metrik berbobot dan kombinasi linier d₁, d₂, d_∞.</p>
+  <summary><h3>A. Soal metrik pada garis ℝ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.1 — Soal metrik pada garis ℝ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mencari konstanta c, C > 0 terbaik untuk metrik berbobot dan kombinasi linier d₁, d₂, d_∞.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Metrik d_w(x, y) = 3|x₁ − y₁| + |x₂ − y₂|</li>
-    <li>Metrik d_m = d₁ + d_∞</li>
-    <li>Metrik d_s = √(2(x₁−y₁)² + 5(x₂−y₂)² + 3(x₃−y₃)²)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pastikan c·d_ref ≤ d ≤ C·d_ref berlaku untuk semua pasangan titik (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji vektor basis standar untuk batas awal. 2. Buktikan secara aljabar untuk seluruh titik. 3. Periksa kesamaan di kedua ujung batas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk d_m = d₁ + d_∞ terhadap d_∞ di R²: 2·d_∞ ≤ d_m ≤ 3·d_∞ (karena d_∞ ≤ d₁ ≤ 2·d_∞). Latihan: cari (c, C) terbaik untuk (a) 3|x₁−y₁| + |x₂−y₂| vs d₁, (b) d₂ + d_∞ vs d₂ di R³.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang contoh Bab 3.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 2.A dan Bab 4.B (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memeriksa bahwa batas bawah c tercapai ketika salah satu koordinat beda bernilai 0.</p>
+  <h4>Tujuan</h4><p>Menguji kesetaraan |x − y| terhadap 7|x − y|, min(|x − y|, 2), dan |eˣ − eʸ|.</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi kuat vs lemah di ℝ; perhitungan δ eksplisit; uji fungsi monoton eˣ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Buktikan masing-masing memakai definisi bi-Lipschitz atau kriteria homeomorfisma (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada ℝ, uji rasio |f(x) − f(y)|/|x − y| saat x, y → ∞ untuk menguji atau menolak ekuivalen kuat; untuk ekuivalen lemah, buktikan kontinuitas dua arah melalui invers f⁻¹ seperti ln x untuk eˣ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil acuan: 7|x−y| ekuivalen kuat (c=C=7); min(|x−y|, 2) ekuivalen lemah (tak kuat); |eˣ − eʸ| ekuivalen lemah sebab eˣ homeomorfisma ℝ → (0, ∞)! Latihan: Buktikan tidak ada C sehingga |eˣ − eʸ| ≤ C|x − y| untuk semua x, y ∈ ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Rentang satu dimensi ℝ.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 1, 2, dan 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengira |eˣ − eʸ| tidak ekuivalen topologis karena eˣ tidak menyentuh 0 (yang penting eˣ bijektif kontinu dengan invers ln x kontinu pada citranya!).</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan menguji metrik transformasi f(d)</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan apakah d_f adalah metrik dan apakah ekuivalen kuat, seragam, atau topologis dengan d.</p>
+  <summary><h3>B. Soal metrik pada bidang ℝ²</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.2 — Soal metrik pada bidang ℝ².</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan apakah d_f adalah metrik dan apakah ekuivalen kuat, seragam, atau topologis dengan d.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>f(t) = 2t/(1 + t)</li>
-    <li>f(t) = t^{1/3}</li>
-    <li>f(t) = max(t, 1) (jebakan!)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan uji subaditif f(a+b) ≤ f(a)+f(b) dan f(0) = 0 (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa tiga aksioma metrik. 2. Cek rasio f(t)/t saat t → 0 dan t → ∞. 3. Tentukan tingkat ekuivalensi tertinggi yang terpenuhi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f(t) = 2t/(1+t) adalah metrik terbatas (< 2) yang ekuivalen seragam tetapi tidak kuat dengan d (saat t → ∞, f(t)/t → 0). Latihan: uji status (a) d_f = √(d) pada R, (b) d_f = d + min(1, d) pada R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus fungsi kontinu dari nilai jarak d.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 4.C dan Bab 5 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira f(t) = t^{1/3} gagal memenuhi ketaksamaan segitiga (faktanya (a+b)^{1/3} ≤ a^{1/3} + b^{1/3} benar!).</p>
+  <h4>Tujuan</h4><p>Membuktikan kesetaraan metrik berbobot d_w = 2|x₁ − x₂| + 3|y₁ − y₂| terhadap metrik Manhattan d₁.</p>
+  <h4>Poin bahasan</h4><p>Konstanta pengapit bobot positif; penentuan c = min bobot dan C = max bobot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan pertidaksamaan 2·d₁(p, q) ≤ d_w(p, q) ≤ 3·d₁(p, q) (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk metrik berbobot d_w = a|x₁ − x₂| + b|y₁ − y₂| dengan a, b > 0, tetapkan konstanta pengapit c = min(a, b) dan C = max(a, b) sehingga c·d₁ ≤ d_w ≤ C·d₁.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena 2 ≤ 2, 3 ≤ 3, langsung didapat c = 2 dan C = 3 sehingga d_w ekuivalen kuat dengan d₁ (dan otomatis dengan d₂ serta d_∞!). Latihan: Tentukan c dan C untuk d_w&#x27; = 0,5|x₁ − x₂| + 4|y₁ − y₂| terhadap d₁.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada variasi bobot positif di ℝ².</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3.C.</p>
+  <h4>Kesalahan umum</h4><p>Salah memilih c = 3 dan C = 2 terbalik.</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan menyangkal ekuivalensi dengan barisan pemisah</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun satu barisan konkret untuk menggugurkan klaim ekuivalensi pada metrik eksotik.</p>
+  <summary><h3>C. Soal campuran termasuk metrik diskrit dan kantor pos</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.3 — Soal campuran termasuk metrik diskrit dan kantor pos.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun satu barisan konkret untuk menggugurkan klaim ekuivalensi pada metrik eksotik.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Metrik loncatan/diskrit di sebagian titik</li>
-    <li>Metrik pos Prancis di titik (2, 2)</li>
-    <li>C[0, 1] dengan d₁ vs d_∞</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Cukup satu titik x dan satu barisan (x_n) yang konvergen di satu metrik tetapi gagal di metrik lain (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan titik x yang bentuk bolanya berbeda. 2. Konstruksi x_n mendekati x di metrik A. 3. Buktikan d_B(x_n, x) tidak → 0.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada R dengan metrik d(x, y) = 0 jika x=y, 1+|x−y| jika x≠y (isolated diskrit): x_n = 1/n → 0 di d₂, tetapi d(x_n, 0) > 1 (tidak konvergen!). Latihan: buktikan d_F (pos Prancis) dan d₂ tidak ekuivalen di sekitar titik (0, 3).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang contoh Bab 3.D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 4.D (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih titik asal (0, 0) saat menyangkal metrik pos Prancis (di asal, bolanya justru sama dengan d₂!).</p>
+  <h4>Tujuan</h4><p>Membedakan metrik yang ekuivalen kuat, lemah, dan tidak ekuivalen dalam satu paket soal.</p>
+  <h4>Poin bahasan</h4><p>Penyaringan cepat memakai singleton terbuka dan rasio jarak tak terbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mulai dari cek singleton terbuka di titik x ≠ 0, lalu cek keterbatasan rasio (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan penyaringan tiga tahap: (1) periksa apakah singleton {x} terbuka di salah satu metrik; (2) jika tidak, cek keterbatasan rasio d₂/d₁; (3) uji inklusi bola B₁(x, δ) ⊆ B₂(x, ε) untuk kedua arah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ²: (d₁, d_∞) → Kuat; (d₂, min(d₂, 1)) → Lemah; (d₂, diskrit) → Tidak ekuivalen; (d₂, kantor pos) → Tidak ekuivalen. Latihan: Tentukan status pasangan (d_diskrit, d_kantor pos) di ℝ².</p>
+  <h4>Batas Cakupan</h4><p>Latihan pengenalan pola cepat.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan seluruh kriteria Bab 1–4.</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua metrik yang keduanya tidak ekuivalen dengan d₂ (diskrit dan kantor pos) otomatis saling ekuivalen.</p>
   </details>
+
   <details>
-  <summary><h3>D. Latihan membedakan kuat, seragam, dan topologis pada R</h3></summary>
-  <p><strong>Catatan:</strong> Mengklasifikasikan pasangan metrik pada R ke tingkat ekuivalensi yang paling tepat (hanya topologis, seragam non-kuat, atau kuat).</p>
+  <summary><h3>D. Pembahasan dan kunci verifikasi dua arah</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.4 — Pembahasan dan kunci verifikasi dua arah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengklasifikasikan pasangan metrik pada R ke tingkat ekuivalensi yang paling tepat (hanya topologis, seragam non-kuat, atau kuat).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>|x − y| vs |e^x − e^y|</li>
-    <li>|x − y| vs |x − y| + |x² − y²|</li>
-    <li>|x − y| vs 4|x − y|</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selalu uji apakah f dan f⁻¹ kontinu seragam serta apakah |f'(x)| terbatas dari atas dan bawah > 0 (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk d_f(x, y) = |f(x) − f(y)|, gunakan Teorema Nilai Rata-Rata: d_f/d = |f'(c)|. 2. Bila 0 < m ≤ |f'| ≤ M < ∞, kuat! 3. Bila tak terbatas atau → 0, uji seragam dan topologis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: |e^x − e^y| di R: f'(x) = e^x tidak terbatas dari atas dan → 0 saat x → −∞, namun e^x homeomorfisme R → (0, ∞), sehingga hanya ekuivalen TOPOLOGIS (bukan seragam, bukan kuat!). Latihan: klasifikasikan (a) |x − y| vs |sin(x) − sin(y)| pada (−π/2, π/2), (b) |x − y| vs |2x + 3 − (2y + 3)| pada R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan kalkulus dasar pada fungsi mulus f.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan penuh Bab 2 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan |sin x − sin y| adalah metrik di seluruh R (gagal identitas: sin 0 = sin π = 0!).</p>
+  <h4>Tujuan</h4><p>Menyediakan rubrik pemeriksaan jawaban lengkap untuk soal A–C.</p>
+  <h4>Poin bahasan</h4><p>Cek kelengkapan: dua arah inklusi, ketiadaan ketergantungan pada y, serta contoh tandingan konkret.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan setiap klaim &#x27;Tidak ekuivalen&#x27; menyertakan minimal satu himpunan terbuka pembeda (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa tiga butir: (1) kedua arah inklusi bola terbuka tertulis eksplisit; (2) pilihan δ bebas dari titik y saat mengklaim kuat; (3) satu himpunan terbuka atau barisan pembeda diberikan saat menolak ekuivalen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci (d_diskrit, d_kantor pos) di ℝ²: TIDAK ekuivalen karena {(0, 0)} terbuka di diskrit tetapi tidak terbuka di kantor pos! Latihan: Cek ulang apakah ada himpunan pembeda selain {(0, 0)}.</p>
+  <h4>Batas Cakupan</h4><p>Rubrik evaluasi mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menutup evaluasi Bab 13.A–C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis &#x27;tidak ekuivalen&#x27; tanpa menyebutkan himpunan pembedanya.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan membandingkan kehalusan τ(d₁) ⊆ τ(d₂)</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan apakah satu metrik strictly finer, ekuivalen, atau tidak dapat dibandingkan (incomparable).</p>
+  <summary><h3>E. Latihan menyusun metrik baru ekuivalen lemah dari d₂</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.5 — Latihan menyusun metrik baru ekuivalen lemah dari d₂.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan apakah satu metrik strictly finer, ekuivalen, atau tidak dapat dibandingkan (incomparable).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Metrik d_R (sungai) vs d_disc</li>
-    <li>Dua metrik 'pos Prancis' berpusat di titik berbeda: P₁ = (0, 0) dan P₂ = (1, 0)</li>
-    <li>Metrik p-adik vs Euclidean (sekilas)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua metrik tak sebanding bila masing-masing memiliki satu himpunan terbuka yang tidak terbuka di metrik lainnya (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji τ(d₁) ⊆ τ(d₂). 2. Uji τ(d₂) ⊆ τ(d₁). 3. Bila keduanya gagal, nyatakan tak sebanding.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: d_F₁ (berpusat di (0,0)) dan d_F₂ (berpusat di (1,0)) di R²: ruas garis vertikal melalui (0,0) terbuka di d_F₁ tetapi tidak di d_F₂, sedangkan ruas vertikal melalui (1,0) terbuka di d_F₂ tetapi tidak di d_F₁. Jadi keduanya tak sebanding! Latihan: bandingkan kehalusan τ(d₂), τ(d_R), dan τ(d_disc) di R².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas topologi kisi lengkap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan Bab 4 Buku 06 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua pasangan metrik pada X pasti bisa diurutkan salah satunya lebih halus.</p>
+  <h4>Tujuan</h4><p>Membentuk variasi metrik terbatas memakai fungsi logaritma ln(1 + d₂).</p>
+  <h4>Poin bahasan</h4><p>Sifat subaditif ln(1 + a + b) ≤ ln(1 + a) + ln(1 + b); verifikasi kekontinuan dua arah di 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi ρ_log(x, y) = ln(1 + d₂(x, y)) selalu ekuivalen lemah dengan d₂ (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk metrik teredam d_ln = ln(1 + d₂), pecah pertidaksamaan ln(1 + d₂) < ε menjadi d₂ < e^ε − 1 sehingga δ = e^ε − 1; untuk arah balik, dari d₂ < δ diperoleh ln(1 + d₂) < ln(1 + δ) sehingga cukup ambil δ = e^ε − 1 dan ε' = ln(1 + δ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena ln(1 + t) kurang dari ε ⇔ t kurang dari e^ε − 1, bola B_(ρ_log)(x, ε) tepat sama dengan B₂(x, e^ε − 1)! Latihan: Tentukan jari-jari bola Euclidean yang sama dengan B_(ρ_log)(x, ln 3).</p>
+  <h4>Batas Cakupan</h4><p>Pengayaan transformasi metrik monoton cekung.</p>
+  <h4>Keterkaitan</h4><p>Sejajar dengan Bab 4.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ρ_log terbatas (faktanya ln(1 + t) tetap tak terbatas saat t → ∞, namun rasio ln(1+t)/t → 0 sehingga tetap tidak ekuivalen kuat!).</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa ruang bagian pada seluruh soal latihan A–B</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.6 — Memeriksa ruang bagian pada seluruh soal latihan A–B.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mengonfirmasi bahwa pembatasan seluruh pasangan metrik A–B ke cakram tertutup tetap menjaga statusnya.</p>
+  <h4>Poin bahasan</h4><p>Penerapan teorema kestabilan ruang bagian; kemungkinan kenaikan kelas dari lemah ke kuat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Periksa apakah himpunan bagian A terbatas sehingga rasio d₁/d₂ kembali terkendali (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk metrik yang diinduksi fungsi terdiferensial mulus f pada selang tutup [a, b], terapkan Teorema Nilai Rata-Rata |f(x) − f(y)| = |f'(ξ)|·|x − y| untuk memperoleh c = min_{[a,b]} |f'| dan C = max_{[a,b]} |f'|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = [−2, 2] ⊂ ℝ, metrik |eˣ − eʸ| naik kelas menjadi ekuivalen kuat dengan |x − y| dengan c = e⁻² dan C = e² (turunan eˣ pada [−2, 2])! Latihan: Tentukan konstanta c dan C bagi |eˣ − eʸ| pada [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 13 sebelum latihan ruang bagian Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan teori nilai rata-rata dengan konstanta bi-Lipschitz.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan turunan e⁰ = 1 sebagai batas atas di [−2, 2] (seharusnya e²!).</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan ruang bagian</h2></summary>
-<p><strong>Catatan:</strong> Latihan mengidentifikasi bola relatif, himpunan terbuka/tertutup relatif, closure/interior relatif, dan status kelengkapan pada berbagai subruang A ⊆ X.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penentuan bola terbuka, himpunan terbuka relatif, dan penutup relatif pada berbagai subruang garis dan bidang.</p>
+
   <details>
-  <summary><h3>A. Latihan menentukan bola terbuka relatif B_A(a, r)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung dan menggambarkan B_A(a, r) = B_X(a, r) ∩ A untuk subruang interval, lingkaran, dan himpunan diskrit.</p>
+  <summary><h3>A. Soal subruang garis (selang setengah terbuka dan gabungan)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.1 — Soal subruang garis (selang setengah terbuka dan gabungan).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung dan menggambarkan B_A(a, r) = B_X(a, r) ∩ A untuk subruang interval, lingkaran, dan himpunan diskrit.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>A = [0, 1] ∪ {2} ⊂ R</li>
-    <li>A = S¹ (lingkaran satuan) ⊂ R²</li>
-    <li>A = Z² ⊂ R² dengan d₁ dan d₂</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selalu hitung bola di X terlebih dahulu, kemudian ambil irisannya dengan A (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis definisi B_X(a, r). 2. Potong dengan syarat keanggotaan A. 3. Sederhanakan bentuk himpunan akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada A = [0, 1] ∪ {2} ⊂ R: B_A(2, 0,5) = (1,5, 2,5) ∩ A = {2} (titik terisolasi!), sedangkan B_A(2, 1,5) = (0,5, 1] ∪ {2}. Latihan: tentukan B_A(a, r) untuk A = S¹ di R² pada a = (1, 0), r = 1 dan r = 2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya pada metrik standar R dan R².</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 6 subbab A (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan bagian {2} yang muncul kembali saat jari-jari r > 1.</p>
+  <h4>Tujuan</h4><p>Menghitung bola terbuka dan menentukan status terbuka/tertutup relatif pada A = [0, 1) ∪ (2, 3].</p>
+  <h4>Poin bahasan</h4><p>Irisan selang terbuka dengan A; identifikasi himpunan clopen di A; perhitungan Cl_A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tulis U = V ∩ A untuk membuktikan keterbukaan relatif di A (Munkres, 2000, Bab 2, §16).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk subruang garis A ⊂ ℝ, tuliskan bola relatif sebagai B_A(x, r) = (x − r, x + r) ∩ A, lalu periksa apakah titik ujung selang A ikut teriris atau terpotong.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di A = [0, 1) ∪ (2, 3]: komponen [0, 1) = (−1, 1,5) ∩ A terbuka, dan (2, 3] = (1,5; 4) ∩ A juga terbuka! Jadi keduanya clopen di A. Latihan: Tentukan B_A(0; 0,5) dan Cl_A((0, 0,5)).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada subruang satu dimensi tak terhubung.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5 dan Bab 6.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira [0, 1) tertutup di ℝ hanya karena ia tertutup relatif di A.</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan klasifikasi terbuka relatif, tertutup relatif, dan clopen</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan status setiap himpunan bagian U ⊆ A di dalam A maupun di dalam ruang induk X.</p>
+  <summary><h3>B. Soal subruang bidang (lingkaran, sumbu, dan persegi)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.2 — Soal subruang bidang (lingkaran, sumbu, dan persegi).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan status setiap himpunan bagian U ⊆ A di dalam A maupun di dalam ruang induk X.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>U = (0, 1] di dalam A = (0, 2]</li>
-    <li>U = {2} di dalam A = [0, 1] ∪ {2}</li>
-    <li>U = Q ∩ [0, 1] di dalam A = Q</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>U terbuka di A ⇔ ∃ V terbuka di X dengan U = V ∩ A; clopen = terbuka sekaligus tertutup di A (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cari V terbuka di X sehingga U = V ∩ A. 2. Cari K tertutup di X sehingga U = K ∩ A. 3. Bandingkan dengan statusnya di X.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada A = [0, 1] ∪ {2}: {2} clopen di A (terbuka: (1,5, 2,5) ∩ A; tertutup: {2} tertutup di R!), namun di R {2} hanya tertutup dan TIDAK terbuka. Latihan: uji status (a) [1, 2) di A = [0, 2), (b) {1/n : n ≥ 1} di A = {1/n : n ≥ 1} ∪ {0}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang contoh Bab 6.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 6 subbab B–C (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis bahwa himpunan tidak mungkin sekaligus terbuka dan tertutup di A.</p>
+  <h4>Tujuan</h4><p>Menentukan wujud bola terbuka hasil-batas pada sumbu-x dan kuadran pertama tertutup.</p>
+  <h4>Poin bahasan</h4><p>Irisan cakram terbuka dengan sumbu dan kuadran; sifat tepi inklusi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk A = {(x, y) : x ≥ 0, y ≥ 0}, hitung B₂(p, r) ∩ A pada titik sudut (0, 0) dan titik tepi (2, 0) (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk subruang bidang A ⊂ ℝ², bentuk bola penuh B₂(p, r) di ℝ² lalu iris dengan himpunan pertidaksamaan atau persamaan pembentuk A (seperti lingkaran, sumbu, atau persegi).</p>
+  <h4>Contoh &amp; latihan</h4><p>B_A((0, 0), 1) berupa seperempat cakram memuat kedua segmen sumbu [0, 1); B_A((2, 0), 1) berupa setengah cakram memuat segmen (1, 3) pada sumbu-x. Latihan: Gambarkan dan nyatakan B_A((0, 0), 2) untuk A = {(x, y) : y ≥ x}.</p>
+  <h4>Batas Cakupan</h4><p>Visualisasi ruang bagian dua dimensi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi contoh lingkaran Bab 5.B.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan titik tepi (0, 0) saat menulis seperempat cakram terbuka relatif.</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan menghitung cl_A(S) dan int_A(S) relatif</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan penutupan dan interior suatu himpunan S di dalam A versus di ruang induk X.</p>
+  <summary><h3>C. Soal campuran pada subruang bilangan rasional ℚ ⊂ ℝ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.3 — Soal campuran pada subruang bilangan rasional ℚ ⊂ ℝ.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan penutupan dan interior suatu himpunan S di dalam A versus di ruang induk X.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>X = R, A = (0, 2), S = (0, 1]</li>
-    <li>X = R, A = [0, 1] ∪ [2, 3], S = [0, 1]</li>
-    <li>X = R², A = sumbu x, S = {(x, 0) : 0 < x < 1}</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>cl_A(S) = cl_X(S) ∩ A, sedangkan int_A(S) bisa jauh lebih besar dari int_X(S) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung cl_X(S) lalu iris dengan A. 2. Cari titik a ∈ S yang memiliki bola relatif B_A(a, r) ⊆ S untuk mendapatkan int_A(S).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada X = R², A = sumbu x, S = (0, 1) × {0}: int_{R²}(S) = ∅, tetapi int_A(S) = S! Sedangkan cl_{R²}(S) = [0, 1] × {0} = cl_A(S). Latihan: hitung cl_A(S) dan int_A(S) untuk X = R, A = [0, ∞), S = [0, 1).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berfokus pada ketajaman batas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 6 subbab D (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan int_A(S) = ∅ setiap kali int_X(S) = ∅.</p>
+  <h4>Tujuan</h4><p>Mengamati sifat keterbukaan, penutup, dan ketakterhubungan pada ℚ sebagai ruang bagian ℝ.</p>
+  <h4>Poin bahasan</h4><p>Himpunan clopen di ℚ; selang berujung irasional; kepadatan ℚ di ℝ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Himpunan (0, √2) ∩ ℚ sekaligus terbuka dan tertutup di ℚ karena (0, √2) ∩ ℚ = [0, √2] ∩ ℚ (sebab 0 sudah dikecualikan atau gunakan (−∞, √2) ∩ ℚ = (−∞, √2] ∩ ℚ) (Willard, 2004, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada subruang rasional ℚ ⊂ ℝ, pilih dua bilangan irasional a < b yang mengapit x ∈ ℚ sehingga (a, b) ∩ ℚ = [a, b] ∩ ℚ menjadi himpunan sekaligus terbuka dan tertutup relatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena √2 ∉ ℚ, irisan (−∞, √2) ∩ ℚ tepat sama dengan (−∞, √2] ∩ ℚ, sehingga bersifat clopen di ℚ! Latihan: Tunjukkan bahwa {q ∈ ℚ : q² kurang dari 2} adalah himpunan clopen di ℚ.</p>
+  <h4>Batas Cakupan</h4><p>Contoh klasik ruang metrik terputus total.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat herediter Bab 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap selang terbuka di ℚ tidak mungkin sekaligus tertutup relatif di ℚ.</p>
   </details>
+
   <details>
-  <summary><h3>D. Latihan menguji kelengkapan subruang A ⊂ R dan R²</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan apakah subruang A lengkap terhadap metrik Euclidean dengan mengecek ketertutupan A.</p>
+  <summary><h3>D. Pembahasan dan cek balik definisi irisan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.4 — Pembahasan dan cek balik definisi irisan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan apakah subruang A lengkap terhadap metrik Euclidean dengan mengecek ketertutupan A.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>A = Z, Q, R \ Q, [0, ∞), (0, ∞), S¹</li>
-    <li>A = {1/n : n ∈ Z⁺} vs {1/n : n ∈ Z⁺} ∪ {0}</li>
-    <li>A = {(x, 1/x) : x > 0} (hiperbola tertutup di R²!)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena Rⁿ lengkap, subruang A ⊆ Rⁿ lengkap ⇔ A tertutup di Rⁿ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah semua limit barisan konvergen di A tetap berada di A. 2. Bila tidak, tuliskan satu barisan Cauchy eksplisit yang gagal konvergen di A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hiperbola H = {(x, 1/x) : x > 0} TIDAK terbatas di R², namun TERTUTUP di R², sehingga H lengkap! Latihan: tentukan status kelengkapan (a) A = {1/n : n ≥ 1} ∪ {0}, (b) A = Q ∩ [0, 1], (c) A = {(x, y) : xy ≥ 1} di R².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus subruang dari ruang lengkap Rⁿ.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 6 subbab E (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan hiperbola xy = 1 tidak lengkap hanya karena tak terbatas.</p>
+  <h4>Tujuan</h4><p>Memastikan setiap saksi V pada U = V ∩ A benar-benar himpunan terbuka di ruang induk X.</p>
+  <h4>Poin bahasan</h4><p>Cek keabsahan saksi V; verifikasi kesamaan himpunan dua arah U ⊆ V ∩ A dan V ∩ A ⊆ U.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jangan memakai himpunan tertutup atau setengah terbuka di X sebagai saksi keterbukaan V (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi saksi terbuka relatif U ⊆ A dengan dua syarat: (1) V merupakan himpunan terbuka di ruang induk X; (2) irisan V ∩ A tepat sama dengan U.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk U = [0, 0,5) di A = [0, 1): saksi sah adalah V = (−1, 0,5) (terbuka di ℝ), bukan V = [0, 0,5) (bukan terbuka di ℝ). Latihan: Sebutkan saksi terbuka V di ℝ² yang membuktikan [0, 1) × {0} terbuka di [0, 2) × {0}.</p>
+  <h4>Batas Cakupan</h4><p>Rubrik pemeriksaan mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menutup evaluasi Bab 14.A–C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis V = [0, 0,5) sebagai saksi terbuka di ℝ.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan pewarisan ekuivalensi pada subruang khusus</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana dua metrik yang hanya topologis di X bisa naik menjadi ekuivalen kuat pada subruang kompak A.</p>
+  <summary><h3>E. Memeriksa ketertutupan barisan limit pada ruang bagian</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.5 — Memeriksa ketertutupan barisan limit pada ruang bagian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana dua metrik yang hanya topologis di X bisa naik menjadi ekuivalen kuat pada subruang kompak A.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada R: |x − y| vs |x³ − y³| (hanya topologis); di A = [1, 2] menjadi kuat (3 ≤ d₂/d₁ ≤ 12)!</li>
-    <li>Pada R: |x − y| vs |arctan x − arctan y|; di A = [−1, 1] menjadi kuat (1/2 ≤ d₂/d₁ ≤ 1)!</li>
-    <li>Perbandingan saat A tidak kompak (0, 1)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Meskipun tidak kuat secara global di X, metrik bisa menjadi ekuivalen kuat ketika dibatasi pada subruang kompak atau terbatas tertentu (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung batas bawah dan atas turunan |f'(x)| pada subruang A. 2. Pastikan keduanya positif berhingga. 3. Simpulkan ekuivalensi kuat pada A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada A = [−1, 1], turunan arctan adalah 1/(1 + x²) ∈ [1/2, 1], sehingga (1/2)|x − y| ≤ |arctan x − arctan y| ≤ |x − y| (ekuivalen kuat di [−1, 1]!). Latihan: cari konstanta (c, C) terbaik untuk |x − y| vs |e^x − e^y| pada subruang [0, 2].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kaitan langsung dengan Teorema Nilai Rata-Rata.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup latihan ruang bagian menuju aplikasi Bab 15 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira batasan kuat pada [0, 2] tetap berlaku pada seluruh R.</p>
+  <h4>Tujuan</h4><p>Menentukan apakah barisan konvergen di A tetap memiliki limit di dalam A.</p>
+  <h4>Poin bahasan</h4><p>Hubungan limit subruang vs ruang induk; contoh barisan 1/n di A = (0, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika xₙ ∈ A dan xₙ → x di X, maka xₙ konvergen di (A, d_A) jika dan hanya jika x ∈ A (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil barisan Cauchy (x_n) di A, hitung limitnya L = lim_{n→∞} x_n di ruang induk X, lalu periksa apakah L ∈ A untuk menentukan ketertutupan dan kelengkapan ruang bagian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada A = (0, 1], barisan 1/n tidak konvergen di A karena limitnya 0 berada di luar A; sebaliknya pada A = [0, 1], 1/n konvergen ke 0 ∈ A. Latihan: Cek kekonvergenan xₙ = (1 + 1/n) di A = (1, 2].</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 14 sebelum soal cerita pemilihan metrik kota Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan kembali sifat kelengkapan Bab 5.E.</p>
+  <h4>Kesalahan umum</h4><p>Menulis &#x27;limit xₙ = 0 di (0, 1]&#x27; meski 0 tidak ada di dalam ruang tersebut.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita pemilihan ukuran jarak kota</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan pilihan metrik d₁, d₂, d_∞, dan metrik berbobot pada masalah pemodelan nyata: navigasi grid kota, gerakan robot/raja catur, pengiriman drone, dan jarak data.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan perbandingan metrik d₁ (Manhattan), d₂ (Euclidean), dan d_∞ (Chebyshev) pada pemodelan jarak jalan raya, penerbangan, dan pergerakan derek/catur.</p>
+
   <details>
-  <summary><h3>A. Navigasi grid kota Manhattan (d₁) vs rute penerbangan drone (d₂)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan waktu tempuh kurir jalan raya grid kotak (d₁) dengan drone lurus (d₂).</p>
+  <summary><h3>A. Membaca data grid kota dan rute fisik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.1 — Membaca data grid kota dan rute fisik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan waktu tempuh kurir jalan raya grid kotak (d₁) dengan drone lurus (d₂).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rasio jarak maksimum d₁/d₂ = √2 ≈ 1,414 (ekstra 41,4%!)</li>
-    <li>Rute berbeda dengan panjang d₁ yang sama</li>
-    <li>Kapan menggunakan d₂ sebagai batas bawah</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada jaringan jalan persegi sempurna, jarak jalan raya d₁ selalu memenuhi d₂ ≤ d₁ ≤ √2·d₂ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung Δx dan Δy antar-lokasi. 2. Hitung jarak drone √(Δx² + Δy²). 3. Hitung jarak kurir |Δx| + |Δy| dan rasionya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dari (0, 0) ke (3, 4) km: drone menempuh 5 km, kurir menempuh 7 km (+40% lebih jauh!). Untuk (5, 5) km: drone ≈ 7,07 km, kurir 10 km (+41,4%, rasio maksimal!). Latihan: tentukan titik tujuan berjarak drone 10 km yang meminimalkan dan memaksimalkan jarak kurir.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan jalan satu arah atau kemacetan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan makna praktis Bab 3 subbab B (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua titik tujuan di lingkaran d₂ = 5 km berjarak sama bagi kurir kota.</p>
+  <h4>Tujuan</h4><p>Memetakan posisi dua lokasi (blok A ke blok B) menjadi koordinat kartesius (x, y).</p>
+  <h4>Poin bahasan</h4><p>Jarak tempuh kendaraan grid vs garis lurus udara vs gerak diagonal bebas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pilih metrik sesuai kendala gerak: d₁ untuk jalan siku-siku, d₂ untuk udara/drone, d_∞ untuk gerak diagonal+lurus berkecepatan sama (seperti raja catur atau derek gantry) (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih koordinat Δx = |x₁ − x₂| dan Δy = |y₁ − y₂| dari data grid kota, lalu petakan ke d₁ (gerak ortogonal), d₂ (garis lurus), atau d_∞ (gerak diagonal bebas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari depot (2, 1) ke gudang (7, 13) (Δx = 5, Δy = 12): d_∞ = 12 langkah, d₂ = 13 unit, d₁ = 17 blok! Latihan: Tentukan metrik paling tepat untuk masing-masing kurir motor, drone paket, dan kepala printer 2-sumbu.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kesesuaian model fisik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 3.A ke konteks nyata.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus Pythagoras d₂ untuk memperkirakan jarak taksi di kota berpola grid ketat.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pergerakan raja catur dan gantry crane CNC (metrik Chebyshev d_∞)</h3></summary>
-  <p><strong>Catatan:</strong> Memodelkan gerak simultan dua sumbu independen (motor x dan motor y bergerak bersamaan) menggunakan d_∞.</p>
+  <summary><h3>B. Membandingkan efisiensi rute ketiga metrik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.2 — Membandingkan efisiensi rute ketiga metrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan gerak simultan dua sumbu independen (motor x dan motor y bergerak bersamaan) menggunakan d_∞.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Raja catur: 1 langkah boleh diagonal → banyak langkah minimal = max(|Δx|, |Δy|)</li>
-    <li>Mesin CNC/plotter: waktu total ditentukan motor paling lambat</li>
-    <li>Bola radius r = persegi (2r + 1) × (2r + 1) sel</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika dua sumbu bergerak bebas dan simultan dengan kecepatan sama v, waktu tempuh minimal adalah d_∞(p, q) / v (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung Δx dan Δy. 2. Ambil nilai terbesar max(|Δx|, |Δy|). 3. Bagi dengan kecepatan sumbu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Raja catur di (1, 1) menuju (6, 4): Δx = 5, Δy = 3 → tepat 5 langkah (3 diagonal + 2 lurus)! Latihan: hitung perbandingan waktu tempuh mesin CNC dari (0, 0) ke (12, 5) cm bila motor bergerak serentak (d_∞) vs bergantian (d₁).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan percepatan/deselerasi motor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi aplikasi konkret bagi d_∞ (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai jarak d₁ atau d₂ untuk gerak raja catur.</p>
+  <h4>Tujuan</h4><p>Menghitung rasio kelebihan jarak jalan kota d₁ terhadap garis lurus d₂.</p>
+  <h4>Poin bahasan</h4><p>Rasio d₁ / d₂ berada di rentang [1, √2]; kasus terburuk diagonal 45° (+41,4%).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hitung persentase selisih ((d₁ − d₂) / d₂) × 100% untuk menilai biaya tambahan akibat belokan siku-siku (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap pasangan titik rute, hitung rasio efisiensi d₁/d₂ serta persentase selisih ((d₁ − d₂)/d₂) × 100% guna membandingkan jalur jalan raya terhadap garis lurus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada perjalanan (Δx = 5, Δy = 12): selisihnya (17 − 13)/13 = 30,8%; pada diagonal murni (Δx = 10, Δy = 10): d₁ = 20 vs d₂ = 14,14 (+41,4% maksimal!). Latihan: Hitung persentase kelebihan d₁ terhadap d₂ untuk rute (Δx = 6, Δy = 8).</p>
+  <h4>Batas Cakupan</h4><p>Analisis kuantitatif langsung dari ketaksamaan Bab 3.C.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan makna nyata konstanta √2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rute grid selalu 2 kali lebih panjang daripada garis lurus.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pemilihan metrik bobot saat kecepatan sumbu x dan y berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Memodelkan kota dengan jalan raya utara-selatan lebih cepat (kecepatan v_y) daripada timur-barat (v_x).</p>
+  <summary><h3>C. Menyimpulkan kesetaraan topologis meski biaya rute berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.3 — Menyimpulkan kesetaraan topologis meski biaya rute berbeda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan kota dengan jalan raya utara-selatan lebih cepat (kecepatan v_y) daripada timur-barat (v_x).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Waktu tempuh: d_w = |Δx|/v_x + |Δy|/v_y</li>
-    <li>Bentuk bola waktu (isokron) berupa belah ketupat lonjong</li>
-    <li>Ekuivalensi kuat dengan d₁ menggunakan c = 1/max(v_x, v_y), C = 1/min(v_x, v_y)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik berbobot d_w(p, q) = w₁|p₁ − q₁| + w₂|p₂ − q₂| dengan w₁, w₂ > 0 selalu ekuivalen kuat dengan d₁ (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan bobot w₁ = 1/v_x dan w₂ = 1/v_y. 2. Hitung waktu tempuh d_w. 3. Gambarkan daerah jangkauan 10 menit (isokron).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika v_x = 30 km/jam dan v_y = 60 km/jam, dalam 1 jam jangkauan kurir berupa belah ketupat dengan sudut (±30, 0) dan (0, ±60). Latihan: tentukan konstanta (c, C) antara d_w dan d₁.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya pemodelan linier statis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 13.A ke dunia nyata (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai bobot kecepatan v_x langsung alih-alih kebalikannya 1/v_x untuk menghitung waktu.</p>
+  <h4>Tujuan</h4><p>Memahami bahwa konsep &#x27;titik semakin dekat ke target&#x27; tetap identik di ketiga ukuran jarak.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan angka biaya vs kesamaan kekonvergenan; peran kesetaraan kuat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena d_∞ ≤ d₂ ≤ d₁ ≤ 2d_∞, kurir yang mendekati gudang dalam d₁ pasti juga mendekat dalam d₂ dan d_∞ (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila jarak d₁ berkurang menjadi kurang dari 0,1 blok, maka d₂ otomatis juga kurang dari 0,1 unit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tiga tim memakai metrik berbeda tetap sepakat 100% tentang apakah suatu titik lokasi berada &#x27;dalam radius kedekatan&#x27; konvergen menuju gudang. Latihan: Jika sensor drone mendeteksi d₂ kurang dari 50 m, berapa jarak d₁ maksimum yang mungkin ditempuh taksi?</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan teori abstrak ke intuisi operasional.</p>
+  <h4>Keterkaitan</h4><p>Menjawab secara praktis mengapa kesetaraan kuat penting.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan model taksi salah topologi karena angka jaraknya lebih besar.</p>
   </details>
+
   <details>
-  <summary><h3>D. Desain tata letak gudang: mencari titik tengah optimal</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan titik optimal yang meminimalkan jumlah jarak ke beberapa pelanggan di bawah d₁ (median) vs d₂ (geometric median) vs d_∞.</p>
+  <summary><h3>D. Memeriksa kewajaran hasil jarak terhadap batas fisik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.4 — Memeriksa kewajaran hasil jarak terhadap batas fisik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan titik optimal yang meminimalkan jumlah jarak ke beberapa pelanggan di bawah d₁ (median) vs d₂ (geometric median) vs d_∞.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada d₁: meminimalkan Σ d₁ dipenuhi oleh (median x, median y)!</li>
-    <li>Pada d₂²: meminimalkan Σ d₂² dipenuhi oleh rata-rata (mean x, mean y)</li>
-    <li>Dampak langsung pilihan metrik terhadap keputusan lokasi</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penggantian metrik dapat memindahkan lokasi fasilitas optimal secara nyata meskipun data pelanggannya identik (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rata-rata koordinat (optimal d₂²). 2. Urutkan koordinat x dan y lalu ambil median (optimal d₁). 3. Bandingkan total jarak di kedua titik tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pelanggan di (0, 0), (1, 0), (10, 0): rata-rata di (3,67, 0) memberi total d₁ = 3,67 + 2,67 + 6,33 = 12,67; sedangkan median di (1, 0) memberi total d₁ = 1 + 0 + 9 = 10 (lebih hemat!). Latihan: cari titik median optimal d₁ untuk pelanggan (0, 2), (2, 10), (3, 3), (8, 4), (9, 0).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas algoritma Weiszfeld untuk geometric median d₂.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan perbedaan substantif di balik metrik yang ekuivalen secara topologis (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira titik rata-rata meminimalkan jarak Manhattan total.</p>
+  <h4>Tujuan</h4><p>Memastikan jarak rute taksi selalu ≥ garis lurus dan ≤ √2 × garis lurus.</p>
+  <h4>Poin bahasan</h4><p>Audit kewajaran memakai rantai d_∞ ≤ d₂ ≤ d₁ ≤ √2·d₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tolak laporan jarak bila d₁ kurang dari d₂ atau d₁ lebih dari √2·d₂ pada sistem grid murni tanpa hambatan (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kewajaran hasil jarak terhadap ketaksamaan batas fisik pada ℝ²: pastikan d_∞ ≤ d₂ ≤ d₁ dan 1 ≤ d₁/d₂ ≤ √2 ≈ 1,414 untuk semua pasangan titik berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika laporan menyebut jarak udara 10 km tetapi jarak grid murni 18 km (rasio 1,8 lebih dari 1,414), pasti ada salah baca peta atau adanya sungai/jalan satu arah. Latihan: Cek kewajaran klaim d₂ = 10 km, d₁ = 9 km.</p>
+  <h4>Batas Cakupan</h4><p>Prosedur cek cepat pemodelan.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan budaya verifikasi numerik.</p>
+  <h4>Kesalahan umum</h4><p>Menerima angka rute grid lebih pendek dari garis lurus udara.</p>
   </details>
+
   <details>
-  <summary><h3>E. Penggunaan metrik Hamming pada perbandingan kode biner</h3></summary>
-  <p><strong>Catatan:</strong> Memperkenalkan metrik diskrit-jumlah pada {0, 1}ⁿ sebagai variasi d₁ untuk pesan digital.</p>
+  <summary><h3>E. Mencatat keputusan pemilihan metrik dalam ringkasan singkat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.5 — Mencatat keputusan pemilihan metrik dalam ringkasan singkat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan metrik diskrit-jumlah pada {0, 1}ⁿ sebagai variasi d₁ untuk pesan digital.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi d_H(u, v) = banyak posisi berbeda</li>
-    <li>Identik dengan d₁ pada {0, 1}ⁿ</li>
-    <li>Sifat: seluruh himpunan terbatas, topologi diskrit, ekuivalen kuat dengan d_disc</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan hingga {0, 1}ⁿ, metrik Hamming d_H adalah metrik d₁ yang juga ekuivalen kuat dengan metrik diskrit d_disc (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung banyak bit berbeda antara dua string biner. 2. Bandingkan batas 1·d_disc ≤ d_H ≤ n·d_disc. 3. Pahami manfaatnya mengukur jarak galat (bukan sekadar sama/beda).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk u = 10110 dan v = 11100: d_H(u, v) = 2 (berbeda di bit ke-2 dan ke-4). Latihan: hitung batas atas/bawah rasio d_H terhadap d_disc pada string 8-bit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teori pengkodean koreksi galat berada di cabang Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan konsep d₁ ke data diskrit (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa secara topologis {0, 1}ⁿ tetap diskrit meski memakai d_H.</p>
+  <h4>Tujuan</h4><p>Merangkum model terpilih, koordinat, nilai ketiga jarak, dan alasan teknis dalam satu kalimat.</p>
+  <h4>Poin bahasan</h4><p>Catatan keputusan menyebut kendala gerak nyata dan rasio d₁/d₂ (Sutherland, 2009, Bab 2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Format: &#x27;Metrik ... dipilih karena ... dengan jarak ... (pembanding ...).&#x27;</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun ringkasan empat komponen: skenario pergerakan fisik → metrik yang dipilih → nilai jarak terhitung → perbandingan relatif terhadap metrik Euclidean d₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ringkasan: &#x27;Untuk pengiriman grid dari (2,1) ke (7,13), metrik d₁ memberi 17 blok (+30,8% dari d₂ = 13 unit).&#x27; Latihan: Tulis ringkasan serupa untuk lengan robot dua motor independen.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15 sebelum menaksir jarak hasil-batas Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan komunikasi terapan.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mencantumkan satu angka jarak tanpa satuan atau nama metrik.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir jarak hasil-batas</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis hubungan kuantitatif antara jarak asli d dengan jarak terbatas d* = min(1, d) dan d_b = d/(1+d), serta penaksiran ekor deret pada ruang barisan R^ω.</p>
+<p><strong>Catatan:</strong> Bab ini melatih estimasi cepat jarak titik ke himpunan, diameter ruang bagian, dan perbandingan jarak lurus vs jarak tempuh di dalam subruang.</p>
+
   <details>
-  <summary><h3>A. Menaksir nilai d_b = d/(1 + d) untuk d sangat kecil dan sangat besar</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan pendekatan d_b ≈ d saat d ≪ 1 dan d_b ≈ 1 − 1/d saat d ≫ 1.</p>
+  <summary><h3>A. Menaksir jarak titik ke subruang A memakai batas atas dan bawah</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.1 — Menaksir jarak titik ke subruang A memakai batas atas dan bawah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan pendekatan d_b ≈ d saat d ≪ 1 dan d_b ≈ 1 − 1/d saat d ≫ 1.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Saat d = 0,01: d_b = 0,009901 (galat relatif ≈ 1%)</li>
-    <li>Saat d = 100: d_b = 0,9901 (selisih ke 1 adalah 1/101)</li>
-    <li>Batas invers d = d_b / (1 − d_b)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap d ≥ 0, berlaku d − d² ≤ d_b ≤ d serta 1 − 1/d ≤ d_b < 1 (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jika d kecil, gunakan d_b ≈ d. 2. Jika d besar, gunakan d_b ≈ 1 − 1/d. 3. Untuk membalikkan d_b ke d, gunakan d = d_b/(1 − d_b).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk d = 0,05: d_b = 0,05/1,05 ≈ 0,04762 (di antara 0,0475 dan 0,05). Untuk d = 50: d_b = 50/51 ≈ 0,9804. Latihan: taksir lalu hitung eksak d_b untuk d = 0,02 dan d = 200.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengkaji analisis galat titik mengambang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperdalam Bab 5 subbab B (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan d_b ≈ d untuk d = 10.</p>
+  <h4>Tujuan</h4><p>Mengurung d(x, A) di antara dua angka mudah tanpa menghitung kalkulus optimasi.</p>
+  <h4>Poin bahasan</h4><p>Prinsip d(x, A) ≤ d(x, a) untuk sembarang a ∈ A; batas bawah memakai bola kosong di sekitar x.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pilih satu titik a ∈ A untuk batas atas; cari r terbesar sehingga B(x, r) ∩ A = ∅ untuk batas bawah (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Taksir jarak d(x, A) dari dua sisi: pilih satu titik uji a ∈ A untuk batas atas d(x, A) ≤ d(x, a), dan cari r > 0 dengan B(x, r) ∩ A = ∅ untuk batas bawah d(x, A) ≥ r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk x = (0, 0) dan garis A: x + y = 2: titik (1, 1) ∈ A memberi batas atas d ≤ √2 ≈ 1,414; cek tegak lurus ternyata tepat d = √2! Latihan: Taksir lalu hitung eksak jarak (0, 0) ke garis x + y = 6.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi geometris langsung tanpa turunan.</p>
+  <h4>Keterkaitan</h4><p>Mengembangkan konsep d(x, A) Bab 7.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira d(x, a) untuk satu titik sembarang sudah sama dengan nilai infimum.</p>
   </details>
+
   <details>
-  <summary><h3>B. Menaksir ekor deret Σ_{n>N} 2⁻ⁿ d*(x_n, y_n)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung batas atas ketat bagi kontribusi semua koordinat setelah indeks ke-N pada metrik produk R^ω.</p>
+  <summary><h3>B. Memeriksa kewajaran diameter subruang lewat kotak pembungkus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.2 — Memeriksa kewajaran diameter subruang lewat kotak pembungkus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung batas atas ketat bagi kontribusi semua koordinat setelah indeks ke-N pada metrik produk R^ω.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ekor maksimum = Σ_{n=N+1}^∞ 2⁻ⁿ = 2⁻ᴺ</li>
-    <li>Pilihan N untuk toleransi ε: N ≥ ⌈log₂(1/ε)⌉</li>
-    <li>Perbandingan N pada bobot 2⁻ⁿ vs 1/n²</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada D₁(x, y) = Σ 2⁻ⁿ d*(x_n, y_n), memotong deret di suku ke-N menghasilkan galat paling besar 2⁻ᴺ (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan toleransi galat ε > 0. 2. Selesaikan 2⁻ᴺ < ε ⇒ N > log₂(1/ε). 3. Cukup hitung N suku pertama untuk memperoleh hampiran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk toleransi ε = 0,001: 2¹⁰ = 1024 > 1000, sehingga tepat cukup menghitung N = 10 koordinat pertama! Sebaliknya dengan bobot 1/n², ekor ≈ 1/N sehingga butuh N ≈ 1000 koordinat! Latihan: cari N minimal untuk ε = 10⁻⁶ pada bobot 2⁻ⁿ dan 3⁻ⁿ.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus deret berbobot positif.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan keunggulan efisiensi numerik bobot geometris 2⁻ⁿ (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menambahkan +1 saat membulatkan ke atas dari log₂(1/ε).</p>
+  <h4>Tujuan</h4><p>Menaksir batas atas diam(A) menggunakan ukuran persegi/kubus pembungkus [a, b] × [c, d].</p>
+  <h4>Poin bahasan</h4><p>Inklusi A ⊆ R ⇒ diam(A) ≤ diam(R); rumus diagonal kotak √((b−a)² + (d−c)²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurung himpunan A ke dalam kotak pembungkus terkecil lalu hitung diagonalnya (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan nilai ekstrem min x, max x, min y, dan max y dari A guna membentuk kotak pembungkus [a, b] × [c, d], lalu hitung panjang diagonalnya √((b − a)² + (d − c)²) sebagai batas atas diameter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika suatu daerah A termuat di [1, 4] × [2, 6] (lebar 3, tinggi 4), maka dijamin diam₂(A) ≤ √(9 + 16) = 5! Latihan: Tentukan batas atas diam₂ dan diam₁ bagi himpunan A ⊆ [−1, 2] × [0, 4].</p>
+  <h4>Batas Cakupan</h4><p>Cara sangat cepat membuktikan suatu subruang terbatas.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 6.B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap diam(A) tepat sama dengan diagonal kotak meski sudut kotak kosong.</p>
   </details>
+
   <details>
-  <summary><h3>C. Menaksir jumlah koordinat penting untuk toleransi D₃</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan batas sup_{n>N} (1/n) = 1/(N+1) untuk menentukan N pada metrik Munkres D₃.</p>
+  <summary><h3>C. Menyimpulkan perbedaan jarak hasil-batas vs jarak dalam kurva</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.3 — Menyimpulkan perbedaan jarak hasil-batas vs jarak dalam kurva.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan batas sup_{n>N} (1/n) = 1/(N+1) untuk menentukan N pada metrik Munkres D₃.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Jika 1/(N+1) < ε, koordinat n > N tak pernah bisa melebihi ε</li>
-    <li>Pilihan N = ⌊1/ε⌋</li>
-    <li>Perbandingan N pada D₃ (O(1/ε)) vs D₁ (O(log(1/ε)))</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk D₃(x, y) = sup_n {d*(x_n, y_n)/n}, ekor n > N selalu bernilai < 1/N (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil toleransi ε > 0. 2. Tetapkan N = ⌊1/ε⌋. 3. Periksa hanya max_{1≤n≤N} {d*(x_n, y_n)/n}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ε = 0,02: N = 50 (pada D₁ cukup N = 6!). Ini menunjukkan D₁ jauh lebih cepat konvergen saat dihitung manual. Latihan: bandingkan jumlah suku N untuk ε = 0,005 antara D₁ dan D₃.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengubah sifat topologi (keduanya tetap topologi produk!).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 10 subbab C (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira N lebih kecil pada D₁ membuat topologi D₁ berbeda dari D₃.</p>
+  <h4>Tujuan</h4><p>Membandingkan panjang tali busur (d_A hasil-batas) terhadap panjang busur melingkar pada lingkaran satuan S¹.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan d_tali = 2·sin(θ/2) vs d_busur = θ; rasio mendekati 1 saat θ kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada S¹, jarak hasil-batas Euclidean selalu ≤ jarak busur; untuk sudut θ = π (berseberangan), d_tali = 2 sedangkan d_busur = π ≈ 3,14 (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio d_tali / d_busur untuk θ = π/2: √2 / (π/2) ≈ 0,900 (selisih ~10%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk dua titik berdekatan θ = 0,2 rad: d_busur = 0,200 dan d_tali = 2·sin(0,1) ≈ 0,1997 (hampir identik!). Latihan: Bandingkan jarak tali dan jarak busur untuk dua titik berjarak sudut 180° pada lingkaran berjari-jari 5.</p>
+  <h4>Batas Cakupan</h4><p>Pembedaan penting antara metrik terinduksi dan metrik intrinsik.</p>
+  <h4>Keterkaitan</h4><p>Menjawab kebingungan umum dari Bab 6.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kedua metrik S¹ tersebut tidak ekuivalen topologis (faktanya ekuivalen kuat dengan c = 2/π dan C = 1!).</p>
   </details>
+
   <details>
-  <summary><h3>D. Membandingkan perubahan radius bola δ terhadap ε</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung hubungan eksplisit δ(ε) pada metrik d₂, d₁, d_∞, d_b, dan d_ln.</p>
+  <summary><h3>D. Mencatat ketaksamaan Lipschitz |d(x, A) − d(y, A)| ≤ d(x, y)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.4 — Mencatat ketaksamaan Lipschitz |d(x, A) − d(y, A)| ≤ d(x, y).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung hubungan eksplisit δ(ε) pada metrik d₂, d₁, d_∞, d_b, dan d_ln.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada d_b: δ = ε/(1 − ε) (untuk ε < 1)</li>
-    <li>Pada d_ln = ln(1+d): δ = e^ε − 1</li>
-    <li>Pada d_sqrt = √d: δ = ε²</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap metrik transformasi d_f = f(d), bola B_{d_f}(x, ε) sama dengan B_d(x, f⁻¹(ε)) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis f(d) < ε. 2. Terapkan invers f⁻¹ (naik ketat) pada kedua ruas. 3. Peroleh δ = f⁻¹(ε).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ε = 0,1: d_b memberi δ = 0,1/0,9 ≈ 0,111; d_ln memberi δ = e^{0,1} − 1 ≈ 0,105; d_sqrt memberi δ = 0,01! Latihan: hitung δ untuk ε = 0,5 pada ketiga metrik tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya dalam rentang ε di dalam citra fungsi f.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempraktikkan Bab 5 subbab C dan Bab 4 subbab C (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Salah arah menerapkan f(ε) alih-alih f⁻¹(ε) saat mencari δ.</p>
+  <h4>Tujuan</h4><p>Membuktikan bahwa fungsi jarak ke himpunan f(x) = d(x, A) selalu kontinu seragam.</p>
+  <h4>Poin bahasan</h4><p>Ketaksamaan 1-Lipschitz; bukti segitiga satu baris; jaminan kekontinuan otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap x, y ∈ X dan a ∈ A: d(x, A) ≤ d(x, a) ≤ d(x, y) + d(y, a); ambil infimum atas a menghasilkan d(x, A) − d(y, A) ≤ d(x, y) (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tukar peran x dan y untuk memperoleh nilai mutlak |d(x, A) − d(y, A)| ≤ d(x, y).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika jarak titik x ke taman adalah 120 m dan y berjarak 30 m dari x, maka jarak y ke taman pasti berada di rentang [90 m, 150 m]! Latihan: Tentukan rentang jarak yang mungkin bagi y jika d(x, A) = 50 dan d(x, y) = 12.</p>
+  <h4>Batas Cakupan</h4><p>Salah satu sifat paling sering dipakai pada analisis metrik.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan bukti keterpisahan tertutup pada Buku 06–15.</p>
+  <h4>Kesalahan umum</h4><p>Mengira fungsi jarak ke himpunan tidak bisa kontinu di titik batas A.</p>
   </details>
+
   <details>
-  <summary><h3>E. Menaksir rasio jarak terbesar/terkecil pada subruang terbatas</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung batas konstanta (c, C) pada subruang kompak seperti [a, b] untuk metrik d_b atau d_f.</p>
+  <summary><h3>E. Latihan membandingkan taksiran jarak di ruang bagian berlubang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.5 — Latihan membandingkan taksiran jarak di ruang bagian berlubang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung batas konstanta (c, C) pada subruang kompak seperti [a, b] untuk metrik d_b atau d_f.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada [0, M]: t/(1 + M) ≤ t/(1 + t) ≤ t</li>
-    <li>Pada [a, b]: min|f'| ≤ |f(x)−f(y)|/|x−y| ≤ max|f'|</li>
-    <li>Melihat konstanta c memburuk saat M → ∞</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada setiap subruang terbatas berdiameter M, berlaku (1/(1 + M))·d ≤ d_b ≤ d (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan diameter M = diam(A) di metrik d. 2. Substitusikan ke batas bawah c = 1/(1 + M). 3. Batas atas tetap C = 1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada A = [0, 9] (M = 9): 0,1·d ≤ d_b ≤ d (ekuivalen kuat dengan rasio 10). Pada A = [0, 99]: 0,01·d ≤ d_b ≤ d (rasio melebar jadi 100!). Latihan: cari konstanta (c, C) antara d dan d_ln = ln(1 + d) pada [0, 9].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menjelaskan secara kuantitatif hilangnya kesetaraan kuat saat M → ∞.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup bagian penaksiran menuju Bab 17 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan nilai diameter maksimum M pada penyebut 1 + M.</p>
+  <h4>Tujuan</h4><p>Mengevaluasi jarak antara (−1, 0) dan (1, 0) di subruang ℝ² \ B₂(0, 1).</p>
+  <h4>Poin bahasan</h4><p>Jarak hasil-batas tetap 2; jarak jalur menghindari lubang menjadi π ≈ 3,14.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ingat bahwa metrik hasil-batas d_A selalu &#x27;menembus&#x27; lurus ruang induk X tanpa memutar menghindari lubang (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak hasil-batas Euclidean d_A(x, y) = ‖x − y‖ langsung di ℝ², lalu hitung panjang jalur terpendek γ di dalam A yang memutari batas lubang B₂(0, 1) sebagai pembanding fisik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada A = ℝ² \ B₂(0, 1), jarak hasil-batas dari (−1, 0) ke (1, 0) adalah d_A = 2, sedangkan panjang jalur terpendek di dalam A mengelilingi tepi lubang bernilai π ≈ 3,14. Latihan: Hitung jarak hasil-batas Euclidean d_A antara (−2, 0) dan (2, 0) pada A = ℝ² \ B₂(0, 1), lalu bandingkan dengan panjang jalur terpendek di dalam A.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan konsep ruang bagian secara tajam.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi subbab C.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan metrik hasil-batas dengan panjang kurva terpendek.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa kewajaran rasio diameter terhadap jari-jari bola terkecil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.6 — Memeriksa kewajaran rasio diameter terhadap jari-jari bola terkecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memastikan diam(A) ≤ 2·R bila A termuat di dalam bola berjari-jari R.</p>
+  <h4>Poin bahasan</h4><p>Ketaksamaan segitiga d(x, y) ≤ d(x, c) + d(c, y) ≤ R + R = 2R.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan batas 2R sebagai cek cepat anti salah hitung (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan pusat c dan jari-jari R terkecil sehingga A ⊆ B̄(c, R), lalu verifikasi batas diam(A) ≤ 2R memakai ketaksamaan segitiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila semua titik A berjarak ≤ 3 dari pusat, diameter A tak mungkin melebihi 6! Latihan: Cek kewajaran klaim &#x27;A termuat di B(0, 4) dan diam(A) = 9&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 16 sebelum pemodelan jarak Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Disiplin cek kewajaran kuantitatif.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor 2 sehingga mengira diam(A) ≤ R.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 17: Metrik dan pemodelan jarak</h2></summary>
-<p><strong>Catatan:</strong> Merangkum bagaimana konsep metrik ekuivalen menghubungkan ruang metrik (Rumpun 01) ke abstraksi ruang topologi penuh (Buku 06 dan seterusnya).</p>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan metrik yang sesuai di berbagai bidang terapan: klastering data, penyuntingan teks (Hamming), dan pemetaan graf.</p>
+
   <details>
-  <summary><h3>A. Mengapa topologi lahir dari pembebasan ketergantungan metrik?</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan bahwa banyak teorema besar (nilai antara, nilai ekstrem, kekontinuan) hanya membutuhkan himpunan terbuka, bukan angka jarak.</p>
+  <summary><h3>A. Metrik Hamming pada string biner berpanjang sama</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.1 — Metrik Hamming pada string biner berpanjang sama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan bahwa banyak teorema besar (nilai antara, nilai ekstrem, kekontinuan) hanya membutuhkan himpunan terbuka, bukan angka jarak.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Ekuivalensi metrik menunjukkan bahwa angka jarak bisa diganti tanpa mengubah kekontinuan</li>
-    <li>Abstraksi ke aksioma terbuka (τ) di Buku 06</li>
-    <li>Kaitan historis Fréchet (1906) dan Hausdorff (1914)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang topologi menangkap tepat informasi yang invarian di bawah seluruh ekuivalensi metrik (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan d₁, d₂, d_∞ pada R². 2. Catat bahwa himpunan terbuka, kekonvergenan, dan fungsi kontinu semuanya sama. 3. Lepaskan rumus jarak dan simpan hanya koleksi τ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi kontinu f : (R², d₁) → (R, |·|) tepat sama persis dengan f : (R², d₂) → (R, |·|). Jadi kekontinuan bergantung pada topologi τ, bukan pada pilihan metrik! Latihan: sebutkan dua sifat pada R² yang tetap hilang bila kita hanya menyimpan τ tanpa metrik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Transisi konseptual ke Buku 06.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan resmi dari Rumpun 01 (Ruang Metrik) ke Rumpun 02 (Ruang Topologi) (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap ruang topologi pasti berasal dari suatu metrik (metrisabilitas dibahas di Rumpun 04!).</p>
+  <h4>Tujuan</h4><p>Mengenal contoh metrik non-Euclidean untuk mengukur banyak posisi bit yang berbeda.</p>
+  <h4>Poin bahasan</h4><p>Definisi jarak Hamming d_H(u, v); verifikasi tiga aksioma metrik; sifat diskrit ruang berhingga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk u, v ∈ {0, 1}ⁿ, d_H(u, v) = banyak indeks i sehingga uᵢ ≠ vᵢ (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan posisi demi posisi dari kiri ke kanan lalu hitung yang tidak cocok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Antara u = 10110 dan v = 10011, posisi berbeda adalah indeks 3 dan 5 sehingga d_H(u, v) = 2! Latihan: Hitung d_H(010110, 110010).</p>
+  <h4>Batas Cakupan</h4><p>Menunjukkan bahwa konsep metrik melampaui ruang geometris ℝⁿ.</p>
+  <h4>Keterkaitan</h4><p>Perluasan pemodelan jarak sesudah Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jarak Hamming hanya berlaku pada string panjang 2 atau 3.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pemodelan jarak pada ilmu data (d₁, d₂, d_∞, dan d_cos)</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan pilihan metrik secara praktis dengan masalah pengelompokan (clustering) dan pencocokan pola.</p>
+  <summary><h3>B. Memeriksa bahwa semua metrik pada himpunan berhingga ekuivalen</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.2 — Memeriksa bahwa semua metrik pada himpunan berhingga ekuivalen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghubungkan pilihan metrik secara praktis dengan masalah pengelompokan (clustering) dan pencocokan pola.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>d₁ tahan terhadap pencilan (outlier) dibanding d₂²</li>
-    <li>d₂ mengasumsikan simetri rotasi antar-fitur</li>
-    <li>d_∞ memfokuskan pada selisih terburuk satu fitur</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Walaupun seluruh norma di Rⁿ ekuivalen secara topologis, algoritma klasifikasi/optimasi sangat sensitif terhadap pilihan metrik spesifik (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan apakah fitur seimbang dan boleh dirotasi (d₂). 2. Jika ada pencilan ekstrem, pertimbangkan d₁. 3. Jika butuh batas toleransi per dimensi, pilih d_∞.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dua vektor data berbeda hanya di satu fitur oleh angka 10: d₁ = 10, d₂ = 10, d_∞ = 10. Bila berbeda 1 di masing-masing dari 100 fitur: d₁ = 100, d₂ = 10, d_∞ = 1! Latihan: bandingkan dampak pencilan tunggal pada d₁ dan d₂.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada interpretasi matematis (bukan coding ML).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 15 dengan wawasan modern (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira karena d₁ dan d₂ ekuivalen di Rⁿ, hasil k-NN selalu sama.</p>
+  <h4>Tujuan</h4><p>Membuktikan sifat luar biasa: seluruh metrik apa pun pada himpunan berhingga X menghasilkan topologi diskrit yang identik!</p>
+  <h4>Poin bahasan</h4><p>Penentuan jarak minimum m = min d(x, y) untuk x ≠ y; bola kecil B(x, m/2) = {x}.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena X berhingga, nilai minimum m lebih dari 0 selalu ada sehingga setiap {x} terbuka pada setiap metrik (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil m = min {d(x, y) : x, y ∈ X, x ≠ y}; maka B(x, m) = {x}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada {0, 1}ⁿ, baik jarak Hamming maupun jarak Euclidean sama-sama menginduksi topologi diskrit! Latihan: Jelaskan mengapa argumen &#x27;ambil nilai minimum m lebih dari 0&#x27; gagal pada himpunan tak berhingga seperti ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Teorema ringkas dan kuat untuk ruang diskrit berhingga.</p>
+  <h4>Keterkaitan</h4><p>Kontras menarik terhadap dimensi tak hingga Bab 9–10.</p>
+  <h4>Kesalahan umum</h4><p>Mencari dua metrik tak ekuivalen pada himpunan beranggotakan 5 titik (mustahil!).</p>
   </details>
+
   <details>
-  <summary><h3>C. Kapan metrik tak terbatas sebaiknya diganti metrik hasil-batas?</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum situasi pemodelan di mana d* = min(1, d) atau d_b = d/(1+d) wajib dipakai.</p>
+  <summary><h3>C. Menyimpulkan kriteria memilih d₁ vs d₂ vs d_∞ pada data numerik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.3 — Menyimpulkan kriteria memilih d₁ vs d₂ vs d_∞ pada data numerik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum situasi pemodelan di mana d* = min(1, d) atau d_b = d/(1+d) wajib dipakai.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penggabungan banyak koordinat (ruang produk tak hingga)</li>
-    <li>Kebutuhan diameter ruang berhingga (= 1)</li>
-    <li>Tetap menjaga kelengkapan Cauchy</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan d_b = d/(1+d) bila membutuhkan urutan jarak tetap tegas naik sambil membatasi nilai < 1 (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek apakah ada penjumlahan tak hingga atau kebutuhan batas atas 1. 2. Pilih min(1, d) untuk kesederhanaan atau d/(1+d) untuk sifat naik ketat. 3. Verifikasi kelengkapan tetap terjaga.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada perbandingan dua sinyal diskrit tak hingga x, y ∈ R^ω, memakai d_b menjamin kontribusi tiap koordinat tidak meledakkan deret. Latihan: sebutkan satu kerugian praktis menggunakan min(1, d) dibanding d/(1+d).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Ringkasan panduan desain metrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengikat Bab 5 dan Bab 10 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan min(1, d) ketika aplikasi masih perlu membedakan jarak 5 dari jarak 50.</p>
+  <h4>Tujuan</h4><p>Membandingkan kepekaan ketiga metrik terhadap satu fitur yang melenceng jauh (pencilan).</p>
+  <h4>Poin bahasan</h4><p>Pengaruh kuadrat di d₂; pengaruh dominan maksimum di d_∞; kestabilan linear di d₁.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk Δ = (0, 0, 10): d₁ = d₂ = d_∞ = 10; untuk Δ = (1, 1, 1, 1): d_∞ = 1, d₂ = 2, d₁ = 4 (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih d_∞ jika hanya penyimpangan terbesar yang menentukan; pilih d₁ jika galat tiap sumbu dijumlahkan independen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sensor keselamatan 3 parameter, batas &#x27;tiada satu pun parameter menyimpang lebih dari τ&#x27; tepat berupa bola d_∞(target, τ)! Latihan: Metrik mana paling tepat untuk syarat &#x27;total kesalahan semua tes ≤ 5&#x27;?</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan geometri bola Bab 3.B ke keputusan praktis.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan kajian kasus perbandingan tiga metrik Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Selalu memakai d₂ tanpa memeriksa makna fisik kombinasi koordinat.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pengantar singkat ruang yang dapat dimetrisasi (metrizable)</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan konsep bahwa dua metrik ekuivalen mendefinisikan satu ruang metrisabel yang sama.</p>
+  <summary><h3>D. Mencatat peran metrik terhadap kekontinuan fungsi pemodelan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.4 — Mencatat peran metrik terhadap kekontinuan fungsi pemodelan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan konsep bahwa dua metrik ekuivalen mendefinisikan satu ruang metrisabel yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Definisi metrisabel: terdapat minimal satu metrik d dengan τ = τ(d)</li>
-    <li>Bukan keunikan: bila satu metrik ada, maka tak hingga banyak metrik ekuivalen juga ada (seperti 2d, d/(1+d))</li>
-    <li>Pemberian metrik terbatas selalu memungkinkan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap ruang topologi metrisabel selalu dapat diberi suatu metrik terbatas (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Diberikan metrik d pada X, ganti menjadi d* = min(1, d). 2. Karena τ(d*) = τ(d), ruang tetap memiliki topologi yang sama dengan diameter ≤ 1.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Akibatnya, sifat 'berdiameter hingga' tidak pernah bisa dipakai untuk membuktikan suatu ruang topologi tidak metrisabel! Latihan: berikan dua metrik berbeda yang menginduksi topologi diskrit pada Z.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teorema Metrisasi Urysohn dan Nagata–Smirnov berada di Rumpun 04.</p>
-  <h4>Keterkaitan</h4>
-  <p>menjelaskan gagasan lanjutan jangka panjang di cabang Topologi (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira suatu ruang metrisabel memiliki hanya satu metrik kanonik.</p>
+  <h4>Tujuan</h4><p>Menyadari bahwa jika model kontinu pada d₂, ia otomatis kontinu pada setiap metrik yang ekuivalen dengan d₂.</p>
+  <h4>Poin bahasan</h4><p>Invariansi kekontinuan di bawah kesetaraan topologis; perbedaan dengan kontinuitas seragam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kekontinuan f: (X, d₁) → Y tetap berlaku bila d₁ diganti d₂ yang ekuivalen lemah; kontinuitas seragam menuntut kesetaraan kuat (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi jenis klaim: kontinu titik demi titik vs kontinu seragam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di ℝ², fungsi f(x, y) = x² + y² kontinu terhadap d₁, d₂, maupun d_∞ sekaligus! Latihan: Mengapa fungsi f: (X, d) → ℝ tetap kontinu jika d diganti min(d, 1)?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada aplikasi konsep kesetaraan.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 sebelum kajian kasus penutup Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan sifat Lipschitz tetap lestari saat mengganti metrik ke metrik ekuivalen lemah.</p>
   </details>
+
   <details>
-  <summary><h3>E. Peta prasyarat menuju Buku 06 (Ruang Topologi)</h3></summary>
-  <p><strong>Catatan:</strong> Menyiapkan daftar kompetensi akhir Rumpun 01 sebelum melompat ke Rumpun 02 (Buku 06–10).</p>
+  <summary><h3>E. Memeriksa persiapan kajian kasus Bab 18</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.5 — Memeriksa persiapan kajian kasus Bab 18.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyiapkan daftar kompetensi akhir Rumpun 01 sebelum melompat ke Rumpun 02 (Buku 06–10).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Penguasaan bola terbuka, tertutup, interior, closure, limit</li>
-    <li>Penguasaan ekuivalensi metrik dan subruang</li>
-    <li>Penguasaan Rⁿ dan ruang barisan</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi umum (Buku 06) mengambil sifat bola terbuka sebagai aksioma tanpa lagi memerlukan fungsi jarak d (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan mampu membuktikan d₁ ~ d₂ dengan bola-dalam-bola. 2. Pastikan paham perbedaan terbuka relatif di subruang A. 3. Lanjut ke Buku 06.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tiga sifat bola terbuka yang akan diangkat menjadi aksioma di Buku 06: ∅ dan X terbuka, gabungan sebarang terbuka, dan irisan berhingga terbuka! Latihan: tuliskan satu contoh bahwa irisan tak hingga bola terbuka di R tidak perlu terbuka.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penutup transisional Rumpun 01.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penghubung resmi ke Blueprint Buku 06 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira aksioma ketiga topologi mengizinkan irisan tak hingga himpunan terbuka.</p>
+  <h4>Tujuan</h4><p>Memastikan penguasaan tiga rumus d₁, d₂, d_∞, inklusi bola, dan konstanta bi-Lipschitz di ℝ².</p>
+  <h4>Poin bahasan</h4><p>Tinjauan cepat pasangan (0, 0) dan (3, 4); cek urutan d_∞ ≤ d₂ ≤ d₁ ≤ √2·d₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siapkan ketiga bola satuan dan ketiga konstanta pengapit untuk laporan terpadu (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai d_∞, d₂, dan d₁ pada vektor uji (5, 12), lalu substitusikan ketiga angka tersebut ke rantai ketaksamaan d_∞ ≤ d₂ ≤ d₁ ≤ √2·d₂ dan d₁ ≤ 2·d_∞.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada vektor (5, 12), nilai d_∞ = 12, d₂ = 13, dan d₁ = 17 memenuhi 12 ≤ 13 ≤ 17 ≤ 13√2 ≈ 18,38 dan 17 ≤ 2·12 = 24. Latihan: Verifikasi keempat ketaksamaan tersebut untuk vektor (6, 8).</p>
+  <h4>Batas Cakupan</h4><p>Persiapan langsung kajian kasus Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar menulis konstanta d₁ ≤ 2·d₂ di ℝ² (konstanta tajamnya √2, bukan 2!).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus tiga metrik pada bidang yang sama</h2></summary>
-<p><strong>Catatan:</strong> Kajian kasus terpadu pada R² membandingkan secara tuntas metrik Euclidean d₂, Manhattan d₁, dan Chebyshev d_∞: bola terbuka, kekonvergenan, subruang, batas Lipschitz, dan sintesis Rumpun 01.</p>
+<p><strong>Catatan:</strong> Bab penutup ini membandingkan secara utuh metrik d₁ (Manhattan), d₂ (Euclidean), dan d_∞ (maksimum) pada bidang ℝ²: jarak, bola, konstanta kuat, serta kesetaraan topologisnya.</p>
+
   <details>
-  <summary><h3>A. Analisis lengkap bola satuan dan bola berpusat p = (2, 3)</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan geometri, titik sudut, titik singgung, dan luas dari B_{d₁}(p, 2), B_{d₂}(p, 2), dan B_{d_∞}(p, 2).</p>
+  <summary><h3>A. Membaca data pasangan uji dan ketiga rumus pada ℝ²</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.1 — Membaca data pasangan uji dan ketiga rumus pada ℝ².</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan geometri, titik sudut, titik singgung, dan luas dari B_{d₁}(p, 2), B_{d₂}(p, 2), dan B_{d_∞}(p, 2).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>B_{d₁}(p, 2): belah ketupat bersudut (4,3),(0,3),(2,5),(2,1), luas = 8</li>
-    <li>B_{d₂}(p, 2): lingkaran berjari-jari 2, luas = 4π ≈ 12,57</li>
-    <li>B_{d_∞}(p, 2): persegi [0, 4] × [1, 5], luas = 16</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketiga bola memenuhi B_{d₁}(p, r) ⊂ B_{d₂}(p, r) ⊂ B_{d_∞}(p, r) dengan rasio luas 2r² : πr² : 4r² (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Plot pusat p = (2, 3). 2. Gambar ketiga batas pada satu sistem sumbu. 3. Periksa titik uji (3, 4): d₁ = 2 (di batas!), d₂ = √2 (di dalam!), d_∞ = 1 (di dalam!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Periksa inklusi terbesar: untuk memuat bola d_∞(p, r), bola d₁ butuh jari-jari 2r (luas 8r²), dan bola d₂ butuh jari-jari r√2 (luas 2πr²). Latihan: uji status titik (3, 4,5) pada ketiga bola berjari-jari 2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada satu kasus geometris utuh di R².</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 1, 3, dan 7 dalam satu gambar terpadu (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis bahwa titik (3, 4) berada di dalam bola terbuka d₁((2, 3), 2) (salah: jaraknya tepat 2 sehingga berada di batas!).</p>
+  <h4>Tujuan</h4><p>Menetapkan tiga pasangan titik uji wakil sumbu, diagonal 45°, dan segitiga 3–4–5.</p>
+  <h4>Poin bahasan</h4><p>Data uji: A=(0,0) ke B=(4,0); A ke C=(3,3); A ke D=(3,4); cakupan seluruh kasus ekstrem.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hitung ketiga metrik untuk ketiga pasangan tersebut agar rentang rasio terpetakan jelas (Munkres, 2000, Bab 2, §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung Δx dan Δy untuk ketiga pasangan uji (4, 0), (3, 3), dan (3, 4) terhadap titik asal (0, 0), lalu susun tabel evaluasi d_∞, d₂, dan d₁.</p>
+  <h4>Contoh &amp; latihan</h4><p>A–B (sumbu): (4, 4, 4); A–C (diagonal): d_∞=3, d₂=3√2≈4,243, d₁=6; A–D (3-4-5): d_∞=4, d₂=5, d₁=7. Latihan: Tambahkan titik uji E = (1, 1) ke dalam daftar.</p>
+  <h4>Batas Cakupan</h4><p>Ruang lingkup tetap ℝ².</p>
+  <h4>Keterkaitan</h4><p>Sintesis akhir Bab 3, 4, dan 15.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguji titik di sumbu sehingga semua metrik tampak bernilai sama.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pembuktian tuntas ketidaksamaan rantai dan kekonvergenan</h3></summary>
-  <p><strong>Catatan:</strong> Menjalankan pembuktian penuh d_∞ ≤ d₂ ≤ d₁ ≤ √2·d₂ ≤ 2·d_∞ pada barisan uji p_n = (2 + 1/n, 3 − 1/n).</p>
+  <summary><h3>B. Membandingkan ketaksamaan pengapit dan bola bersarang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.2 — Membandingkan ketaksamaan pengapit dan bola bersarang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjalankan pembuktian penuh d_∞ ≤ d₂ ≤ d₁ ≤ √2·d₂ ≤ 2·d_∞ pada barisan uji p_n = (2 + 1/n, 3 − 1/n).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>d_∞(p_n, p) = 1/n</li>
-    <li>d₂(p_n, p) = √2 / n</li>
-    <li>d₁(p_n, p) = 2 / n (rasio d₁/d_∞ tepat = 2 dan d₂/d_∞ tepat = √2!)</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan diagonal p_n = p + (1/n, −1/n) memaksimalkan kedua konstanta batas atas sekaligus (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung ketiga jarak p_n ke p sebagai fungsi n. 2. Hitung rasio d₂/d_∞ dan d₁/d_∞. 3. Tunjukkan ketiganya → 0 saat n → ∞.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 10: d_∞ = 0,100; d₂ ≈ 0,141; d₁ = 0,200. Rasio tepat 1 : √2 : 2 di seluruh n! Latihan: ulangi perhitungan untuk barisan sumbu q_n = (2 + 1/n, 3) dan amati bahwa seluruh rasio bernilai 1 : 1 : 1.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Satu contoh barisan penuh sebagai model.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperagakan secara nyata ketajaman Bab 3.B dan 4.B (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa barisan diagonal memberi rasio terbesar sedangkan barisan sumbu memberi rasio terkecil.</p>
+  <h4>Tujuan</h4><p>Menyusun enam ketaksamaan pengapit antar-tiga pasangan metrik beserta bukti inklusi bola.</p>
+  <h4>Poin bahasan</h4><p>Pasangan (d_∞, d₂), (d₂, d₁), dan (d_∞, d₁); arah inklusi bola satuan terbalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>d_∞ ≤ d₂ ≤ √2·d_∞; d₂ ≤ d₁ ≤ √2·d₂; d_∞ ≤ d₁ ≤ 2·d_∞ (Sutherland, 2009, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Balik arah ketaksamaan d_∞ ≤ d₂ ≤ d₁ ≤ 2d_∞ untuk menulis rantai inklusi bola terbuka berpusat di (0, 0): B₁(0, r) ⊆ B₂(0, r) ⊆ B_∞(0, r) ⊆ B₁(0, 2r).</p>
+  <h4>Contoh &amp; latihan</h4><p>Inklusi bola satuan di (0, 0): B_∞(0, 1/2) ⊆ B₁(0, 1) ⊆ B₂(0, 1) ⊆ B_∞(0, 1). Latihan: Verifikasi titik (0,4; 0,4) berada di keempat bola tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Seluruh 6 batas pengapit terverifikasi tajam pada titik sumbu dan diagonal.</p>
+  <h4>Keterkaitan</h4><p>Puncak penerapan Bab 2, 3, dan 4.</p>
+  <h4>Kesalahan umum</h4><p>Salah membalik arah inklusi bola.</p>
   </details>
+
   <details>
-  <summary><h3>C. Membandingkan subruang A = garis miring y = x pada ketiga metrik</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa ketika dibatasi pada garis A = {(t, t) : t ∈ R}, ketiga metrik menjadi kelipatan konstan satu sama lain!</p>
+  <summary><h3>C. Menyimpulkan kesetaraan kuat dan pelestarian sifat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.3 — Menyimpulkan kesetaraan kuat dan pelestarian sifat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa ketika dibatasi pada garis A = {(t, t) : t ∈ R}, ketiga metrik menjadi kelipatan konstan satu sama lain!</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada A: d_∞((t, t), (s, s)) = |t − s|</li>
-    <li>d₂((t, t), (s, s)) = √2·|t − s|</li>
-    <li>d₁((t, t), (s, s)) = 2·|t − s|</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada garis diagonal A = {(t, t)}, ketiga metrik bukan hanya ekuivalen kuat, melainkan saling berskala eksak dengan rasio tetap 1 : √2 : 2 (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Substitusikan u = (t, t) dan v = (s, s) ke ketiga metrik. 2. Keluarkan |t − s| sebagai faktor bersama. 3. Bandingkan dengan subruang sumbu x (rasio 1 : 1 : 1).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebaliknya pada garis A' = {(t, 0)}, d_∞ = d₂ = d₁ = |t − s| (identik sempurna!). Latihan: hitung rasio ketiga metrik pada garis miring y = 3x.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Khusus subruang garis lurus di R².</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan konsep subruang Bab 6 dengan perbandingan metrik Bab 3 (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira garis y = x memiliki jarak sama di d₁, d₂, dan d_∞.</p>
+  <h4>Tujuan</h4><p>Menarik kesimpulan bahwa ketiga metrik ekuivalen kuat sehingga berbagi topologi, kekonvergenan, barisan Cauchy, dan kelengkapan.</p>
+  <h4>Poin bahasan</h4><p>Kesamaan τ(d₁) = τ(d₂) = τ(d_∞); kesamaan himpunan terbuka/tutup; kesamaan kelengkapan ℝ².</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena ketiganya ekuivalen kuat pada ℝ², seluruh sifat topologis dan metrik seragam identik (Willard, 2004, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan teorema kesetaraan kuat (c·d_i ≤ d_j ≤ C·d_i) untuk menarik kesimpulan langsung atas kesamaan topologi τ, kesamaan barisan Cauchy, dan kelengkapan ruang ℝ².</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu himpunan U ⊆ ℝ² terbuka di salah satu metrik maka otomatis terbuka di dua metrik lainnya; ℝ² tetap lengkap di ketiganya. Latihan: Jelaskan apakah kesimpulan yang sama berlaku pada ℝ¹⁰⁰.</p>
+  <h4>Batas Cakupan</h4><p>Sintesis penuh Buku 05.</p>
+  <h4>Keterkaitan</h4><p>Menutup benang merah kesetaraan kuat vs lemah.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan ketiga metrik memiliki panjang kurva dan sudut yang sama (isometrik).</p>
   </details>
+
   <details>
-  <summary><h3>D. Kontras dengan metrik keempat: pos Prancis d_F pada bidang sama</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan ketiga metrik ekuivalen (d₁, d₂, d_∞) dengan metrik pos Prancis d_F pada titik p = (2, 3) yang sama.</p>
+  <summary><h3>D. Menyusun laporan perbandingan akhir satu tabel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.4 — Menyusun laporan perbandingan akhir satu tabel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan ketiga metrik ekuivalen (d₁, d₂, d_∞) dengan metrik pos Prancis d_F pada titik p = (2, 3) yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pada p = (2, 3), ||p||₂ = √13 ≈ 3,606</li>
-    <li>Untuk ε = 1, B_{d_F}(p, 1) hanya berupa segmen garis miring melalui (0, 0) dan (2, 3)</li>
-    <li>Barisan r_n = (2, 3 + 1/n) → p di d₁, d₂, d_∞, namun d_F(r_n, p) > 7,21!</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di titik p = (2, 3), topologi d_F secara tegas lebih halus daripada topologi bersama τ(d₁) = τ(d₂) = τ(d_∞) (Sutherland, 2009, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek apakah r_n dan p segaris dengan asal (tidak!). 2. Hitung d_F(r_n, p) = ||r_n||₂ + ||p||₂ > 2√13 ≈ 7,21. 3. Simpulkan d_F gagal konvergen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Rasio luar biasa: d₁(r_n, p) = 1/n → 0, sedangkan d_F(r_n, p) > 7,21! Latihan: cari satu barisan tak konstan yang tetap konvergen ke (2, 3) di d_F.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menegaskan batas antara kelas ekuivalensi yang sama dan berbeda.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penutup kontras tajam dari Bab 3.D dan 12.A (Sutherland, 2009, Bab 5).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis bahwa semua metrik yang terdefinisi pada bidang R² pasti berada dalam satu kelas ekuivalensi.</p>
+  <h4>Tujuan</h4><p>Mengemas definisi, bentuk bola satuan, jarak (3, 4), diameter B_∞(0,1), dan status kesetaraan dalam satu tabel ringkas.</p>
+  <h4>Poin bahasan</h4><p>Kolom laporan: Metrik | Rumus | Bola Satuan | d((0,0),(3,4)) | Konstanta vs d₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan setiap angka di tabel terverifikasi konsisten (Armstrong, 1983, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Isi empat kolom tabel perbandingan akhir untuk d₁, d₂, dan d_∞: rumus eksplisit, geometri bola satuan, nilai uji pada (3, 4), dan interval konstanta pengapit terhadap d₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>d_∞: max | persegi | 4 | [1, √2] · d₂; d₂: √(Δx²+Δy²) | cakram | 5 | 1; d₁: |Δx|+|Δy| | belah ketupat | 7 | [1, √2]. Latihan: Tambahkan kolom &#x27;Status Kelengkapan ℝ²&#x27; pada tabel tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Keluaran rujukan akhir buku.</p>
+  <h4>Keterkaitan</h4><p>Menutup dokumentasi kajian kasus Buku 05.</p>
+  <h4>Kesalahan umum</h4><p>Menulis konstanta d_∞ vs d₂ sebagai [1, 2] alih-alih batas tajam [1, √2].</p>
   </details>
+
   <details>
-  <summary><h3>E. Sintesis Rumpun 01 (Ruang Metrik) dan penutup Buku 05</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum keseluruhan capaian Rumpun 01 (Buku 01–05) dan menandai kesiapan penuh melangkah ke Rumpun 02 (Buku 06: Ruang Topologi).</p>
+  <summary><h3>E. Mencatat verifikasi akhir dan jembatan ke Buku 06</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.5 — Mencatat verifikasi akhir dan jembatan ke Buku 06.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum keseluruhan capaian Rumpun 01 (Buku 01–05) dan menandai kesiapan penuh melangkah ke Rumpun 02 (Buku 06: Ruang Topologi).</p>
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rekapitulasi: definisi metrik, bola terbuka, kelengkapan, ekuivalensi, subruang, dan Rⁿ</li>
-    <li>Peta transisi langsung ke aksioma topologi (Buku 06)</li>
-    <li>Daftar pustaka dan kesiapan soal mandiri</li>
-  </ul>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dengan tuntasnya Rumpun 01, pembaca telah memiliki bekal konkret penuh untuk mempelajari ruang topologi abstrak pada Rumpun 02 (Munkres, 2000; Sutherland, 2009; Willard, 2004).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan ketiga sifat ekuivalensi (kuat, seragam, topologis) dikuasai tanpa tertukar. 2. Pastikan paham beda sifat topologis vs metris. 3. Lanjut ke Blueprint Buku 06.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu fakta penutup: seluruh Rumpun 01 (d₁, d₂, d_∞, d_b, subruang A, dan R^ω) akan muncul kembali sebagai contoh utama dan uji kebenaran setiap aksioma baru di Buku 06–10! Latihan: tuliskan tiga sifat himpunan terbuka di (R², d₂) yang tidak memerlukan rumus akar kuadrat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penutup resmi Blueprint Buku 05 dan Rumpun 01.</p>
-  <h4>Keterkaitan</h4>
-  <p>Transisi resmi ke Blueprint Buku 06 (Munkres, 2000; Sutherland, 2009; Willard, 2004).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melanjutkan ke Buku 06 tanpa membedakan antara bola terbuka ruang induk dan bola terbuka relatif subruang.</p>
+  <h4>Tujuan</h4><p>Menyelesaikan audit kualitas Buku 05 dan membuka jalan menuju abstraksi ruang topologi umum di Buku 06.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran dari metrik ke aksioma himpunan terbuka murni; kesiapan memahami basis dan subbasis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan tiga butir terverifikasi: (1) seluruh metrik lolos aksioma, (2) konstanta kuat teruji tajam, (3) batas ruang tak hingga jelas (Munkres, 2000, Bab 2, §12 &amp; §20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan daftar periksa tiga butir penutup: (1) validitas aksioma metrik; (2) ketajaman konstanta kuat pada ℝ²; (3) catatan bahwa kesetaraan kuat gagal di dimensi tak hingga sebagai jembatan ke Buku 06.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketiga butir terverifikasi tepat. Buku 05 menutup rumpun Ruang Metrik dan estafet berlanjut ke Buku 06 (Ruang Topologi: Definisi, Basis, dan Subbasis). Latihan: Sebutkan satu sifat ruang metrik yang tidak lagi otomatis tersedia pada ruang topologi umum.</p>
+  <h4>Batas Cakupan</h4><p>Penutup Buku 05; aksioma topologi abstrak dibahas di Buku 06.</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 05 (rumpun 01 Ruang Metrik) menuju Buku 06 (rumpun 02).</p>
+  <h4>Kesalahan umum</h4><p>Membawa anggapan bahwa setiap ruang topologi pasti berasal dari suatu metrik.</p>
   </details>
+
 </details>
 
-<h2>Daftar Pustaka</h2>
-<ol>
-  <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed.). Prentice Hall / Pearson. ISBN 978-0-13-181629-9. URL: https://eu.pearson.com/products/9781292036786</li>
-  <li>Sutherland, W. A. (2009). <em>Introduction to Metric and Topological Spaces</em> (2nd ed.). Oxford University Press. ISBN 978-0-19-956308-1. URL: https://global.oup.com/academic/product/introduction-to-metric-and-topological-spaces-9780199563081</li>
-  <li>Willard, S. (2004). <em>General Topology</em> (reprint of 1970 ed.). Dover Publications. ISBN 978-0-486-43479-7. URL: https://store.doverpublications.com/products/9780486434797</li>
-</ol>
+<h2>Daftar Pustaka Utama</h2><ul>
+<li>Armstrong, M. A. (1983). <em>Basic Topology</em>. Springer.</li>
+<li>Munkres, J. R. (2000). <em>Topology</em> (Ed. 2). Prentice Hall.</li>
+<li>Steen, L. A., &amp; Seebach, J. A. (1995). <em>Counterexamples in Topology</em>. Dover Publications.</li>
+<li>Sutherland, W. A. (2009). <em>Introduction to Metric and Topological Spaces</em> (Ed. 2). Oxford University Press.</li>
+<li>Willard, S. (2004). <em>General Topology</em>. Dover Publications.</li>
+</ul>
