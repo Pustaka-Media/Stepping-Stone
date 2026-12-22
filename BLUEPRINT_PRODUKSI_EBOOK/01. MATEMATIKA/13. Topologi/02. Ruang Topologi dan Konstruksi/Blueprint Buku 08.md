@@ -20,7 +20,7 @@
   <h4>Contoh &amp; latihan</h4><p>Untuk memodelkan silinder \(S^1 \times [0,1]\) tanpa mendaftarkan seluruh himpunan terbuka secara manual, gunakan hasil kali ruang lingkaran \(S^1\) dan selang tertutup \([0,1]\). Latihan: sebutkan pemetaan alami yang membentuk interval setengah-terbuka \([0,1) \subset \mathbb{R}\), bidang \(\mathbb{R}^2\), dan lingkaran dari \([0,1]\) dengan \(0 \sim 1\).</p>
   <h4>Batas Cakupan</h4><p>Hanya mengkaji motivasi konseptual; aksioma umum himpunan terbuka tetap mengacu pada Buku 06 (Munkres, 2000).</p>
   <h4>Keterkaitan</h4><p>Berpijak pada definisi ruang topologi di Buku 06 dan menjadi pintu masuk bagi seluruh konstruksi pada Bab 2–10.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap setiap himpunan baru otomatis memperoleh topologi diskrit atau trival tanpa memerhatikan pemetaan asal.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap himpunan baru otomatis memperoleh topologi diskrit atau trivial tanpa memerhatikan pemetaan asal.</p>
   </details>
 
   <details>
@@ -107,7 +107,7 @@
   <h4>Poin bahasan</h4><ul><li>Aksioma himpunan kosong dan ruang penuh \(A = A \cap X\)</li><li>Hukum distributif irisan terhadap gabungan sebarang</li><li>Asosiatif dan komutatif irisan untuk irisan berhingga</li></ul>
   <h4>Definisi &amp; notasi</h4><p>\(\mathcal{T}_A = \{A \cap U \mid U \in \mathcal{T}_X\}\); \(V \subseteq A\) disebut terbuka relatif di \(A\) (Munkres, 2000).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Periksa \(\emptyset = A \cap \emptyset\) dan \(A = A \cap X\). (2) Ambil \(\{A \cap U_\alpha\}\), tulis \(\bigcup (A \cap U_\alpha) = A \cap (\bigcup U_\alpha)\). (3) Ambil irisan berhingga \(\bigcap_{k=1}^n (A \cap U_k) = A \cap (\bigcap_{k=1}^n U_k)\).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada \(A = [0,1] \subset \mathbb{R}\), himpunan \([0, 1/2) = [0,1] \cap (-1, 1/2)\) terbuka relatif di \(A\) meski bukan terbuka di \(\mathbb{R}\). Latihan: tunjukkan bahwa \(\{1/2\}\) tidak terbuka relatif di \([0,1]\), sedangkan \(\{2\}\) terbuka relatif di \(A = [0,1) \cup \{2\}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada \(A = [0,1] \subset \mathbb{R}\), himpunan \([0, 1/2) = [0,1] \cap (-1, 1/2)\) terbuka relatif di \(A\) meski bukan terbuka di \(\mathbb{R}\). Latihan: tunjukkan bahwa \(\{1/2\}\) bukan terbuka di \([0,1]\), sedangkan \(\{2\}\) terbuka relatif di \(A = [0,1) \cup \{2\}\).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kasus di mana \(A\) sendiri diberi topologi independen di luar inklusi (Munkres, 2000).</p>
   <h4>Keterkaitan</h4><p>Memakai konsep topologi awal (1.B) dan menjadi dasar seluruh Bab 3 dan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menulis bahwa \(V\) terbuka di \(A\) berarti \(V\) harus terbuka di ruang induk \(X\).</p>
@@ -467,7 +467,7 @@
   <h4>Poin bahasan</h4><ul><li>Konstruksi metrik terbatas \(\bar{d}(a,b) = \min(d(a,b), 1)\)</li><li>Pembuktian kesetaraan topologi metrik produk dengan topologi produk terbilang</li><li>Bukti keterhubungan produk memakai irisan komponen yang memuat satu titik dasar</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Metrik seragam terbatas \(D(x,y) = \sup_{n \ge 1} \frac{\min(d_n(x_n, y_n), 1)}{n}\) (Munkres, 2000).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ganti tiap metrik \(d_n\) dengan metrik terbatas \(\bar{d}_n \le 1\). (2) Kalikan faktor \(1/n\) sehingga koordinat besar hanya memberi kontribusi kecil. (3) Periksa bola terbuka \(B_D(x,\varepsilon)\) hanya membatasi koordinat \(n \le 1/\varepsilon\).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada \(\mathbb{R}^\omega\), untuk \(\varepsilon = 1/4\), syarat \(D(x,y) &lt; 1/4\) memaksa \(|x_n - y_n| &lt; n/4\) untuk \(n=1,2,3,4\) (yakni \(|x_4 - y_4| &lt; 1\)), sementara koordinat \(n \ge 5\) bebas! Latihan: periksa apakah \(D(x,y) = \sup_n \min(|x_n - y_n|, 1)\) (tanpa faktor \(1/n\)) menghasilkan topologi yang sama dengan topologi produk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada \(\mathbb{R}^\omega\), untuk \(\varepsilon = 1/4\), syarat \(D(x,y) &lt; 1/4\) memaksa \(|x_n - y_n| &lt; n/4\) untuk \(n=1,2,3,4\) (khususnya \(n=4\) memaksa \(|x_4 - y_4| &lt; 1\)), sementara koordinat \(n \ge 5\) bebas karena \(1/n \le 1/5 &lt; 1/4\). Latihan: periksa apakah \(D(x,y) = \sup_n \min(|x_n - y_n|, 1)\) (tanpa faktor \(1/n\)) menghasilkan topologi yang sama dengan topologi produk.</p>
   <h4>Batas Cakupan</h4><p>Produk tak terbilang \(\mathbb{R}^J\) tidak memenuhi \(C_1\) sehingga tidak metrizable (Steen &amp; Seebach, 1995).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 01–05 (Ruang Metrik) ke 6.A–6.C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap produk tak berhingga ruang metrik selalu dapat dimetrisasi memakai metrik \(\sup_n d_n(x_n, y_n)\) tanpa pembobotan.</p>
@@ -481,7 +481,7 @@
   <h4>Poin bahasan</h4><ul><li>Pernyataan Teorema Tychonoff: produk sebarang ruang kompak tetap kompak</li><li>Aplikasi pada himpunan Cantor \(\{0,1\}^\omega\) dan kubus Hilbert \([0,1]^\omega\)</li><li>Catatan penelitian Nogura (1976) tentang tightness ruang kompak Hausdorff dan normalitas produk</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kubus Hilbert \(I^\omega = \prod_{n=1}^\infty [0,1]\); himpunan Cantor \(C \cong \{0,1\}^\omega\); sifat countably tight (Munkres, 2000; Nogura, 1976).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Periksa kekompakan setiap faktor \(X_\alpha\). (2) Terapkan Tychonoff untuk menyimpulkan kekompakan \(\prod X_\alpha\) pada topologi produk (bukan kotak!). (3) Bila memeriksa normalitas \(X \times K\) untuk \(K\) kompak Hausdorff, periksa apakah \(K\) countably tight (Nogura, 1976).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kubus Hilbert \([0,1]^\omega\) kompak karena setiap \([0,1]\) kompak, dan tetap metrizable; sebaliknya pada topologi kotak \([0,1]^\omega\) tidak kompak. Menurut Steen &amp; Seebach (1995) dan analisis Nogura (1976), produk \([0,\omega_1] \times [0,1]^{\omega_1}\) gagal normal karena \([0,\omega_1)\) tidak kompak dan produknya bahkan tidak normal karena \([0,1]^{\omega_1}\) tidak countably tight. Latihan: berikan peliputan terbuka pada \(\{0,1\}^\omega\) bertopologi kotak yang tidak memiliki subpeliputan berhingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kubus Hilbert \([0,1]^\omega\) kompak karena setiap \([0,1]\) kompak, dan tetap metrizable; sebaliknya pada topologi kotak \([0,1]^\omega\) tidak kompak. Menurut Steen &amp; Seebach (1995) dan analisis Nogura (1976), produk \([0,\omega_1) \times [0,1]^{\omega_1}\) gagal normal karena \([0,\omega_1)\) tidak kompak dan produknya bahkan tidak normal karena \([0,1]^{\omega_1}\) tidak countably tight. Latihan: berikan peliputan terbuka pada \(\{0,1\}^\omega\) bertopologi kotak yang tidak memiliki subpeliputan berhingga.</p>
   <h4>Batas Cakupan</h4><p>Bukti lengkap Teorema Tychonoff berbasis Lemma Zorn / Aksioma Pemilihan berada di kursus topologi lanjutan (Munkres, 2000).</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi acuan utama bagi Bab 11 (tabel sifat produk) dan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan Teorema Tychonoff pada topologi kotak, padahal teorema itu gagal total pada topologi kotak.</p>
@@ -809,9 +809,9 @@
   <summary><h3>F. Kuotient tak-T1 dari perekatan himpunan padat R/Q</h3></summary>
   <p><strong>Catatan:</strong> Menunjukkan degenerasi ekstrem ketika setiap kelas ekuivalensi padat di ruang asal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa \(\mathbb{R}/\mathbb{Q}\) memiliki topologi indiskret (trivial).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan bahwa \(\mathbb{R}/\mathbb{Q}\) memiliki topologi indiskrit (trivial).</p>
   <h4>Poin bahasan</h4><ul><li>Relasi \(x \sim y \iff x - y \in \mathbb{Q}\)</li><li>Bukti setiap himpunan terbuka tak kosong jenuh harus sama dengan seluruh \(\mathbb{R}\)</li><li>Perbandingan terhadap \(\mathbb{R}/\mathbb{Z}\) yang tetap Hausdorff</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Topologi trivial/indiskret \(\{\emptyset, Y\}\); sifat rapat \(\mathbb{Q} \subset \mathbb{R}\) (Munkres, 2000; Steen &amp; Seebach, 1995).</p>
+  <h4>Definisi &amp; notasi</h4><p>Topologi trivial/indiskrit \(\{\emptyset, Y\}\); sifat rapat \(\mathbb{Q} \subset \mathbb{R}\) (Munkres, 2000; Steen &amp; Seebach, 1995).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Misal \(V \subseteq \mathbb{R}/\mathbb{Q}\) terbuka tak kosong, maka \(U = q^{-1}(V)\) terbuka tak kosong di \(\mathbb{R}\). (2) Ambil \(x_0 \in U\) dan \((x_0 - \varepsilon, x_0 + \varepsilon) \subseteq U\). (3) Untuk sebarang \(y \in \mathbb{R}\), pilih \(r \in \mathbb{Q}\) sehingga \(|y - r - x_0| &lt; \varepsilon\), maka \(y - r \in U\) sehingga \(y \in U\) karena \(U\) jenuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada \(\mathbb{R}/\mathbb{Q}\), satu-satunya himpunan terbuka adalah \(\emptyset\) dan \(\mathbb{R}/\mathbb{Q}\) sendiri, meskipun himpunan dasarnya memiliki kardinalitas kontinum! Latihan: periksa apakah \(\mathbb{R}/\mathbb{Q}\) kompak dan terhubung (jawab: ya, secara trivial), lalu buktikan ruang ini bahkan gagal \(T_0\).</p>
   <h4>Batas Cakupan</h4><p>Aspek aljabar koset grup \(\mathbb{R}/\mathbb{Q}\) tidak dibahas di luar struktur topologisnya (Steen &amp; Seebach, 1995).</p>
@@ -1227,7 +1227,7 @@
   <h4>Poin bahasan</h4><ul><li>Pembanding untuk ruang terpisah baik: \(\mathbb{R}^n\) dan \(S^n\)</li><li>Pembanding untuk kegagalan pemisahan: ruang Sierpiński dan garis dua asal</li><li>Pembanding untuk kegagalan pencacahan/metrik: \(\mathbb{R}^\omega_{\mathrm{box}}\) dan \(\mathbb{R}/\mathbb{Z}\)</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Daftar ruang pembanding baku (reference prototypes) (Steen &amp; Seebach, 1995).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kenali ciri ekstrem ruang target (apakah ada faktor tak terbilang, kelas tak tertutup, atau penciutan tak kompak). (2) Pilih satu ruang pembanding dengan ciri serupa. (3) Gunakan sifat ruang pembanding untuk merumuskan hipotesis kerja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat menghadapi kuotient \(\mathbb{R} / (\mathbb{Z} \cup \sqrt{2}\mathbb{Z})\), karena himpunan \(\mathbb{Z} + \sqrt{2}\mathbb{Z}\) rapat di \(\mathbb{R}\), gunakan pembanding \(\mathbb{R}/\mathbb{Q}\) (10.F) untuk segera menduga topologinya trivial! Latihan: pilih ruang pembanding paling sesuai untuk menduga sifat \(C_1\) pada \((\mathbb{R} \times \mathbb{R}) / (\mathbb{Z} \times \{0\})\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat menghadapi kuotient \(\mathbb{R} / (\mathbb{Z} + \sqrt{2}\mathbb{Z})\), karena himpunan \(\mathbb{Z} + \sqrt{2}\mathbb{Z}\) rapat di \(\mathbb{R}\), gunakan pembanding \(\mathbb{R}/\mathbb{Q}\) (10.F) untuk segera menduga topologinya trivial! Latihan: pilih ruang pembanding paling sesuai untuk menduga sifat \(C_1\) pada \((\mathbb{R} \times \mathbb{R}) / (\mathbb{Z} \times \{0\})\).</p>
   <h4>Batas Cakupan</h4><p>Taksiran heuristik tidak menggantikan pembuktian formal pada Bab 2–10 (Steen &amp; Seebach, 1995).</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan contoh-contoh Bab 3, 6, 8, dan 10.</p>
   <h4>Kesalahan umum</h4><p>Memilih \(\mathbb{R}^n\) sebagai satu-satunya pembanding intuisi untuk semua konstruksi topologi umum.</p>
