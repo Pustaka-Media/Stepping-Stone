@@ -1379,7 +1379,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gagasan bukti: untuk sembarang subbarisan (f_{n_k}), konstruksikan satu titik real x* ∈ [0, 1] yang digit biner pada posisi n_k bergantian 0, 1, 0, 1, …. Maka barisan bilangan (f_{n_k}(x*)) tidak konvergen di {0, 1}, sehingga (f_{n_k}) tidak konvergen titik demi titik (dalam topologi produk).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada subbarisan posisi genap n_k = 2k, pilih x* dengan digit posisi ke-2k = 0 dan ke-4k = 1; maka f_{2k}(x*) berosilasi abadi. Latihan: verifikasi mengapa konvergensi dalam topologi produk setara dengan konvergensi di setiap koordinat x.</p>
+  <p>Contoh: pada subbarisan posisi genap n_k = 2k, pilih x* dengan digit posisi ke-(4k − 2) bernilai 0 dan digit posisi ke-4k bernilai 1; maka barisan f_{2k}(x*) berosilasi 0, 1, 0, 1, ... tanpa konvergen. Latihan: verifikasi mengapa konvergensi dalam topologi produk setara dengan konvergensi di setiap koordinat x.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memakai fakta Tychonoff secara kutipan sebagai batas cakupan; pembuktian penuh Teorema Tychonoff adalah milik Buku 13.</p>
   <h4>Keterkaitan</h4>
@@ -2102,7 +2102,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah koreksi: pastikan setiap kali menulis 'tetapkan U = ⋂ U_α', himpunan indeksnya telah dikunci menjadi berhingga melalui subpenutup berhingga dari {V_α}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh salah: 'Pisahkan y = 2 dari K = [0, 1] dengan U = ⋂_{x ∈ [0, 1]} (2 − (2−x)/2, 3).' Irisan ini bernilai [3/2, 3) yang tidak terbuka! Koreksi: ambil subpenutup berhingga sehingga U tetap terbuka. Latihan: perbaiki bukti Subbab 6.D (dua kompak saling lepas) bila terdapat kesalahan irisan ganda tak berhingga.</p>
+  <p>Contoh salah: 'Pisahkan y = 2 dari K = (0, 1) dengan U = ⋂_{x ∈ (0, 1)} (2 − (2−x)/2, 3).' Irisan ini bernilai [3/2, 3) yang tidak terbuka (adapun pada K = [0, 1], tanpa reduksi ke subpenutup berhingga tidak ada jaminan umum irisan tak berhingga himpunan terbuka tetap terbuka, misalnya ⋂_{n=1}^∞ (2 − 1/n, 3) = [2, 3))! Koreksi: ambil subpenutup berhingga sehingga U tetap terbuka. Latihan: perbaiki bukti Subbab 6.D (dua kompak saling lepas) bila terdapat kesalahan irisan ganda tak berhingga.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mengecek validitas aksioma topologi pada pembuktian di Bab 6 dan Bab 9 (Lemma Tube).</p>
   <h4>Keterkaitan</h4>
