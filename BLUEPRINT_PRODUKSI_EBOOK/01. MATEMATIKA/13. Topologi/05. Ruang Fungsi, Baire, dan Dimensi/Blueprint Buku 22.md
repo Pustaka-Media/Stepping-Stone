@@ -213,7 +213,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $t=(0.t_1\dots t_{p-1}a\,000\dots)_3$ dan $t=(0.t_1\dots t_{p-1}(a-1)\,222\dots)_3$; 2) Pisahkan kasus $p$ ganjil dan $p$ genap; 3) Tunjukkan ekor deret $x$ dan $y$ menghasilkan bilangan real yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $t=(0.1000\dots)_3=(0.0222\dots)_3$, $p=1$ ganjil memberi $x=(0.100\dots)_3$ vs $(0.022\dots)_3$ dan $y=(0.222\dots)_3=(0.000\dots)_3$? Cek paritas $k^{1}(0)=2$ vs $k^{0}(2)=2$! Keduanya sama persis $y=1$; latihan: uji $t=(0.21000\dots)_3=(0.20222\dots)_3$.</p>
+  <p>Contoh: untuk $t=(0.1000\dots)_3=(0.0222\dots)_3$, ekspansi pertama memberi $x=(0.1000\dots)_3=1/3$ dan $y=(0.2222\dots)_3=1$ (karena $k^1(0)=2$), sedangkan ekspansi kedua memberi $x=(0.0222\dots)_3=1/3$ dan $y=(0.2222\dots)_3=1$ (karena $k^0(2)=2$ dan $k^2(2)=2$); latihan: uji $t=(0.21000\dots)_3=(0.20222\dots)_3$.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis dibatasi pada representasi basis 3 klasik tanpa generalisasi ke basis ganjil $2m+1$.</p>
   <h4>Keterkaitan</h4>
@@ -759,15 +759,15 @@
 <p><strong>Catatan:</strong> Bab ini menyajikan pembuktian analitis lengkap (metode van der Waerden/Billingsey) bahwa fungsi gigi gergaji $W(x)$ tidak memiliki turunan berhingga di satu titik $x\in\mathbb{R}$ pun.</p>
 
   <details>
-  <summary><h3>A. Pemilihan inkremen uji $h_m = \pm 4^{-m-1}$</h3></summary>
+  <summary><h3>A. Pemilihan selang grid $[u_m, v_m]$ sepanjang $4^{-m-1}$</h3></summary>
   <p><strong>Catatan:</strong> Merancang langkah mundur/maju agar seluruh suku berindeks tinggi lenyap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih tanda $\varepsilon_m\in\{+1,-1\}$ sedemikian rupa sehingga $x$ dan $x+\varepsilon_m 4^{-m-1}$ berada di separuh selang yang sama bagi $\phi(4^m\cdot)$.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan syarat tidak melompati titik puncak atau lembah $\phi(4^m x)$ ketika menggeser sejauh $4^{-m-1}$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
+  <p>Menjelaskan mengapa penggunaan dua titik grid $u_m=j\cdot 4^{-m-1}$ dan $v_m=(j+1)4^{-m-1}$ dengan $u_m\le x\le v_m$ menjamin setiap suku $0\le n\le m$ tetap monoton penuh di $[u_m,v_m]$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap $x$ dan $m\ge 0$, terdapat $\varepsilon_m\in\{+1,-1\}$ sehingga $\phi(4^m(x+h_m))-\phi(4^m x)=\pm 4^m h_m$ dengan $h_m=\varepsilon_m 4^{-m-1}$.</p>
+  <p>Untuk setiap $x$ dan $m\ge 0$, pilih $j=\lfloor 4^{m+1}x\rfloor$, $u_m=j\cdot 4^{-m-1}$, dan $v_m=(j+1)4^{-m-1}$ sehingga $u_m\le x\le v_m$ dan tidak ada kelipatan $1/(2\cdot 4^n)$ ($0\le n\le m$) di dalam $(u_m,v_m)$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan posisi $4^m x \pmod 1$; 2) Jika bagian pecahan di $[0,1/4)$ atau $[1/2,3/4)$ pilih $\varepsilon_m=+1$, sebaliknya pilih $\varepsilon_m=-1$; 3) Pastikan jarak $4^m|h_m|=1/4$ tidak melewati kelipatan $1/2$.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -807,11 +807,11 @@
   <p><strong>Catatan:</strong> Mengubah rasio selisih $\frac{W(x+h_m)-W(x)}{h_m}$ menjadi deret tanda sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa kuosien selisih selalu berbentuk bilangan bulat $\sum_{n=0}^m s_n$ dengan $s_n\in\{+1,-1\}$.</p>
+  <p>Pembaca mampu membuktikan bahwa kuosien selisih dua titik grid $q_m=\frac{W(v_m)-W(u_m)}{v_m-u_m}$ selalu berbentuk bilangan bulat $\sum_{n=0}^m s_n$ dengan $s_n\in\{+1,-1\}$.</p>
   <h4>Poin bahasan</h4>
   <p>Memverifikasi bahwa setiap suku $0\le n\le m$ berada dalam satu bagian linear fungsi gigi gergaji atau menggunakan sifat Lipschitz $\pm 1$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $0\le n\le m$, karena $4^n h_m=\varepsilon_m 4^{n-m-1}$, definisikan $s_n=\frac{\phi(4^n(x+h_m))-\phi(4^n x)}{4^n h_m}$.</p>
+  <p>Untuk setiap $0\le n\le m$, karena $(4^n u_m, 4^n v_m)$ tidak memuat kelipatan $1/2$, fungsi $\phi$ linear penuh dengan kemiringan konstan $s_n\in\{+1,-1\}$ sehingga $\frac{\phi(4^n v_m)-\phi(4^n u_m)}{4^n(v_m-u_m)}=s_n$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Jumlahkan $s_n$ dari $n=0$ sampai $m$; 2) Pastikan tiap $s_n$ bernilai $+1$ atau $-1$ bila $h_m$ dipilih berjarak tepat; 3) Catat bahwa perubahan indeks dari $m-1$ ke $m$ selalu mengubah paritas jumlah.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -821,7 +821,7 @@
   <h4>Keterkaitan</h4>
   <p>Mengantar pada pembuktian paritas di subbab D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan $s_n\in\{-1,+1\}$ otomatis tanpa membuktikan interval $[x,x+h_m]$ bebas titik puncak.</p>
+  <p>Memakai titik uji bebas $x+h_m$ yang dapat melintasi kelipatan $1/(2\cdot 4^n)$ untuk $n\lt m$ sehingga $s_n$ bernilai pecahan di $(-1,1)$.</p>
   </details>
 
   <details>
@@ -831,7 +831,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyimpulkan barisan bilangan bulat $q_m=\frac{W(x+h_m)-W(x)}{h_m}$ tidak mungkin konvergen ke bilangan real mana pun.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan $q_m\equiv m+1\pmod 2$, sehingga $|q_m-q_{m-1}|\ge 1$ untuk setiap $m\ge 1$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
+  <p>Menggunakan lema: bila $W'(x)$ ada dan $u_m\le x\le v_m$ dengan $u_m\lt v_m$ serta $v_m-u_m\to 0$, maka $\frac{W(v_m)-W(u_m)}{v_m-u_m}\to W'(x)$, padahal $q_m\equiv m+1\pmod 2$ memaksa $|q_m-q_{m-1}|\ge 1$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Suatu barisan bilangan real $(q_m)$ hanya dapat konvergen jika $|q_m-q_{m-1}|\to 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1351,7 +1351,7 @@
   <h4>Keterkaitan</h4>
   <p>Memperkuat akurasi sebelum pembahasan kesalahan umum di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis sifat "$lpha=1$" untuk fungsi Takagi hanya karena mirip fungsi segitiga.</p>
+  <p>Menulis sifat "$\alpha=1$" untuk fungsi Takagi hanya karena mirip fungsi segitiga.</p>
   </details>
 
   <details>
@@ -1555,7 +1555,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Substitusikan $t=0, 1/2, 1$ ke definisi masing-masing kurva; 2) Periksa posisi titik batas subpersegi bersama; 3) Hitung jarak antar-titik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kurva Hilbert $H(0)=(0,0), H(1)=(1,0), H(1/2)=(1/2,1/2)$? Verifikasi batas dari kuadran 1 ke 2: $(1/2,1)$; latihan: hitung nilai eksak $P(1/2)$ dan $M(1/2)$.</p>
+  <p>Contoh: pada kurva Hilbert $H(0)=(0,0)$, $H(1)=(1,0)$, dan $H(1/2)=(1/2,1/2)$ (batas pertemuan antara kuadran 1 dan kuadran 2); latihan: hitung nilai eksak $P(1/2)$ dan $M(1/2)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada evaluasi titik kunci parameter rasional.</p>
   <h4>Keterkaitan</h4>
@@ -1571,13 +1571,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memeriksa setiap langkah konversi basis dan komposisi transformasi pada solusi mereka sendiri.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan pembuktian nilai $H(1/2)=(1/2,1)$ dan $P(1/2)=(1/2,1/2)$ serta menunjukkan pengecekan galat batas. Desain soal iterasi terstruktur mengacu pada pola rekursi persegi dan segitiga dalam [S1] Bab 2–3.</p>
+  <p>Menguraikan pembuktian nilai $H(1/2)=(1/2,1/2)$ dan $P(1/2)=(1/2,1/2)$ serta menunjukkan pengecekan galat batas. Desain soal iterasi terstruktur mengacu pada pola rekursi persegi dan segitiga dalam [S1] Bab 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Solusi dinyatakan lengkap hanya jika mencantumkan ekspansi digit dan nilai eksak limitnya.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $1/2$ dalam basis 4 sebagai $(0.1333\dots)_4$ atau $(0.2000\dots)_4$; 2) Evaluasi batas kiri dan kanan; 3) Bandingkan dengan koordinat geometri kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $H(1/2)$, $t=(0.2000\dots)_4$ masuk ke kuadran 2 (pojok kanan-atas dari kiri) dengan semua digit 0 mengarah ke sudut kiri-bawah subkuadran 2 yakni $(1/2,1/2)$? Cek $w_2(0,0)=(1/2,1/2)$, sementara $w_1(1,0)=(1/2,1/2)$! Keduanya tepat $(1/2,1/2)$; latihan: verifikasi nilai $H(1/4)$ dan $H(3/4)$.</p>
+  <p>Contoh: untuk $H(1/2)$, $t=(0.2000\dots)_4$ masuk ke kuadran 2 (pojok kanan-atas dari kiri) dengan semua digit 0 mengarah ke sudut kiri-bawah subkuadran 2 yakni $(1/2,1/2)$, cocok persis dengan $w_2(0,0)=(1/2,1/2)$ dan $w_1(1,0)=(1/2,1/2)$; latihan: verifikasi nilai $H(1/4)$ dan $H(3/4)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan visualisasi SVG eksternal.</p>
   <h4>Keterkaitan</h4>
@@ -2201,7 +2201,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Sajikan identitas dan domain kedua fungsi; 2) Bandingkan batas galat numerik pada $m=4$; 3) Bandingkan struktur bukti ketakterdiferensialan dan simpulan akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh poin laporan: meski $F_{1/3,9}$ meluruh lebih cepat ($1/3^n$ vs $1/4^n$? tidak, $1/4^n$ lebih cepat!), amplifikasi frekuensinya ($9^n$ vs $4^n$) menghasilkan bukti divergensi jauh lebih pendek; latihan: tambahkan satu paragraf pembanding terhadap fungsi $F_{1/4,2}$ yang halus $C^1$.</p>
+  <p>Contoh poin laporan: meski koefisien $F_{1/3,9}$ meluruh lebih lambat ($3^{-n}$ vs $4^{-n}$), amplifikasi frekuensinya ($9^n$ vs $4^n$) menghasilkan rasio $ab=3$ sehingga bukti divergensi jauh lebih singkat; latihan: tambahkan satu paragraf pembanding terhadap fungsi $F_{1/4,2}$ yang halus $C^1$.</p>
   <h4>Batas Cakupan</h4>
   <p>Laporan dibatasi pada hasil teoretis tanpa plot grafis terlampir.</p>
   <h4>Keterkaitan</h4>
