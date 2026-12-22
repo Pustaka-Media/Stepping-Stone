@@ -3721,7 +3721,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-<li><em>Self-bias</em> dengan R_S = 2,2 kΩ dan R_G = 1 MΩ</li>
+<li><em>Self-bias</em> dengan R_S = 5,6 kΩ dan R_G = 1 MΩ</li>
 <li>Pemilihan kapasitor kopling masukan 22 nF dan keluaran 4,7 µF</li>
 <li>Verifikasi titik Q agar sinyal ±1 V_p tidak terpotong</li>
 <li>Sumber: <a href="https://www.mouser.com/datasheet/2/149/2N5459-888420.pdf">onsemi/Fairchild 2N5457/2N5458/2N5459 Datasheet (Process 55, N-Channel JFET)</a>.</li>
@@ -3731,10 +3731,10 @@
   <p>Berbeda dengan BJT yang membutuhkan resistor bias puluhan kiloohm dan membebani pickup instrumen, 2N5457 dengan R_G = 1 MΩ mempertahankan kejernihan sinyal frekuensi tinggi tanpa meredam puncak resonansi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Pilih konfigurasi <em>common-drain</em> (<em>source follower</em>) pada V_DD = 9 V.</li><li>Tetapkan R_G = 1 MΩ ke tegangan bias setengah catu (4,5 V) agar ayun simetris.</li><li>Pasang R_S = 2,2 kΩ dan cek I_DQ untuk unit tipikal.</li><li>Hitung frekuensi potong bawah masukan dan keluaran.</li></ol>
+  <ol><li>Pilih konfigurasi <em>common-drain</em> (<em>source follower</em>) pada V_DD = 9 V.</li><li>Tetapkan R_G = 1 MΩ ke tegangan bias setengah catu (4,5 V) agar ayun simetris.</li><li>Pasang R_S = 5,6 kΩ (menghasilkan I_DQ ≈ 5,5 V / 5,6 kΩ ≈ 0,98 mA) dan cek I_DQ untuk unit tipikal.</li><li>Hitung frekuensi potong bawah masukan dan keluaran.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada buffer 2N5457 dengan R_G = 1 MΩ dan V_bias = 4,5 V, jika sampel memiliki I_DQ = 1,0 mA melewati R_S = 2,2 kΩ (asumsi V_GS = -1,0 V), berapa tegangan DC source dan ruang ayun ke rel 9 V? [Jawaban: V_S = 4,5 - (-1,0) = 5,5 V; ruang ayun atas = 9 - 5,5 = 3,5 V (aman untuk ±1 V_p).]</p>
+  <p>Pada buffer 2N5457 dengan R_G = 1 MΩ dan V_bias = 4,5 V (asumsi V_GS = -1,0 V) menggunakan R_S = 5,6 kΩ, berapa tegangan DC source, arus I_DQ (berdasarkan Hukum Ohm), dan ruang ayun ke rel 9 V? [Jawaban: V_S = 4,5 - (-1,0) = 5,5 V; I_DQ = 5,5 V / 5,6 kΩ ≈ 0,98 mA (≈ 1,0 mA, sesuai rentang I_DSS 2N5457); ruang ayun atas = 9 - 5,5 = 3,5 V (aman untuk ±1 V_p).]</p>
 
   <h4>Batas Cakupan</h4>
   <p>Optimasi angka derau (NF) ultra-rendah dan distorsi THD studio dibahas di Elektronika Analog dan Penguat.</p>
