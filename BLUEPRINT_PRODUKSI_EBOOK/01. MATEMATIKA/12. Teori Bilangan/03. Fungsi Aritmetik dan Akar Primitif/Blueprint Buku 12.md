@@ -448,7 +448,7 @@
   <h4>Poin bahasan</h4><p>Fakta bahwa 1/ζ(s) = Σ μ(n)/n^s; batas M(x) = O(x^{1/2+ε}) memberi ekstensi analitik hingga Re(s) lebih dari 1/2 (Hardy & Wright, 2008).</p>
   <h4>Definisi &amp; notasi</h4><p>Status: M(x) = o(x) [Terbukti, 1896]; M(x) = O(x^{1/2+ε}) [Ekuivalen RH, Terbuka].</p>
   <h4>Rumus &amp; prosedur</h4><p>Interpretasi heuristik acak: seperti jalan acak (random walk) dengan probabilitas ±1 sama besar, simpangan rata-rata setelah x langkah adalah seorde √x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada x = 100, √100 = 10 dan M(100) = 1. Pada x = 1.000, √1.000 ≈ 31,6 dan M(1.000) = 2. Nilai-nilai kecil inilah yang sempat menipu Mertens!</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x = 100, √100 = 10 dan M(100) = 1. Pada x = 1.000, √1.000 ≈ 31,6 dan M(1.000) = 2. Nilai-nilai kecil inilah yang sempat menipu Mertens! Latihan: hitung nilai M(x)/√x untuk x = 25 dan x = 50, lalu bandingkan jaraknya terhadap batas konstanta 1.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan teknis analitik kompleks dari 1/ζ(s) berada di luar lingkup buku ini (Buku 39 / Calculus).</p>
   <h4>Keterkaitan</h4><p>Memberi konteks mengapa fungsi Mertens menjadi salah satu objek paling penting di seluruh matematika.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan M(x) = o(x) (sudah terbukti) dengan M(x) = O(x^{1/2 + ε}) (belum terbukti).</p>
@@ -525,7 +525,7 @@
   <h4>Poin bahasan</h4><p>Substitusi x = ⌊x⌋ ke 1 = Σ_{n ≤ x} μ(n) ⌊x/n⌋; tulis ⌊x/n⌋ = x/n − {x/n} di mana 0 ≤ {x/n} kurang dari 1 (Hardy & Wright, 2008).</p>
   <h4>Definisi &amp; notasi</h4><p>|Σ_{1 ≤ n ≤ x} (μ(n) / n)| ≤ 1 untuk semua x ≥ 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dari 1 = x Σ μ(n)/n − Σ μ(n){x/n}, pindahkan suku kedua: |x Σ μ(n)/n| ≤ 1 + Σ_{n=1}^{⌊x⌋} |μ(n)|{x/n} ≤ 1 + (x − 1) = x (karena untuk n = 1, {x/1} = 0 untuk x bulat!).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji x = 10: Σ_{n=1}^{10} μ(n)/n = 1 − 1/2 − 1/3 − 1/5 + 1/6 − 1/7 + 1/10 = 1/30 − 1/7 ≈ −0,1095 (jelas |−0,1095| ≤ 1!). Latihan: verifikasi batas ini untuk x = 6 dan x = 12.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji x = 10: Σ_{n=1}^{10} μ(n)/n = 1 − 1/2 − 1/3 − 1/5 + 1/6 − 1/7 + 1/10 = 7/30 − 1/7 = 19/210 ≈ 0,0905 (jelas |0,0905| ≤ 1!). Latihan: verifikasi batas ini untuk x = 6 dan x = 12.</p>
   <h4>Batas Cakupan</h4><p>Konvergensi eksak Σ_{n=1}^∞ μ(n)/n = 0 setara dengan PNT dan di luar bukti elementer bab ini.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan pemakaian cerdas 1 = Σ μ(n) ⌊x/n⌋ dari Bab 7A.</p>
   <h4>Kesalahan umum</h4><p>Lupa bahwa {x/1} = 0 untuk x bulat saat mengikat Σ_{n=1}^x {x/n} ≤ x − 1.</p>
@@ -637,7 +637,7 @@
   <h4>Poin bahasan</h4><p>Identitas Σ_{d|n} J_k(d) = n^k ⇒ J_k = Id_k * μ ⇒ J_k(n) = n^k Π_{p|n} (1 − 1/p^k) (Apostol, 1976).</p>
   <h4>Definisi &amp; notasi</h4><p>J_k(n) = Σ_{d|n} μ(d) (n/d)^k = n^k Π_{p|n} (1 − p^{−k}).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) Faktorkan n ke prima berbeda yang membagi n; (2) Kalikan n^k dengan (1 − 1/p^k) untuk setiap prima p | n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk k = 2 dan n = 6 = 2·3: J_2(6) = 36(1 − 1/4)(1 − 1/9) = 36(3/4)(8/9) = 24! (Sama dengan orde grup SL_2(Z/6Z) dibagi sesuatu). Untuk k = 2, n = 4: J_2(4) = 16(3/4) = 12. Latihan: hitung J_2(12) dan J_3(6).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk k = 2 dan n = 6 = 2·3: J_2(6) = 36(1 − 1/4)(1 − 1/9) = 36(3/4)(8/9) = 24! (Sama dengan |SL_2(Z/6Z)| / 6 = 144 / 6 = 24). Untuk k = 2, n = 4: J_2(4) = 16(3/4) = 12. Latihan: hitung J_2(12) dan J_3(6).</p>
   <h4>Batas Cakupan</h4><p>Keterkaitan mendalam J_2(n) dengan indeks subgrup kongruensi modular tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4><p>Generalisasi langsung bukti φ(n) pada Bab 2D.</p>
   <h4>Kesalahan umum</h4><p>Mengira J_k(n) = (φ(n))^k (salah: J_2(4) = 12 ≠ 2² = 4!).</p>
@@ -1330,7 +1330,7 @@
   <h4>Poin bahasan</h4><p>n = 30 = 2·3·5; n = 42 = 2·3·7; cek silang seluruh identitas konvolusi dasar pada kedua bilangan (Rosen, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Daftar fungsi: τ, σ, φ, μ, λ, ω, Ω, Λ, ψ_D, P.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung tiap nilai memakai rumus faktorisasi, lalu uji 4 identitas: σ = φ * τ, 2^ω = |μ| * 1, J_2 = φ · ψ_D, dan Σ μ(d) = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada n = 30: τ=8, σ=72, φ=8, μ=−1, λ=−1, ω=3, Ω=3, Λ=0, ψ_D=72, P=180. Perhatikan karena 30 bebas kuadrat, ψ_D(30) = σ(30) = 72 dan μ(30) = λ(30) = −1! Latihan: lengkapi baris yang sama untuk n = 42 dan n = 60.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 30: τ=8, σ=72, φ=8, μ=−1, λ=−1, ω=3, Ω=3, Λ=0, ψ_D=72, P=135. Perhatikan karena 30 bebas kuadrat, ψ_D(30) = σ(30) = 72 dan μ(30) = λ(30) = −1! Latihan: lengkapi baris yang sama untuk n = 42 dan n = 60.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada konsistensi lintas fungsi tanpa pengulangan definisi panjang.</p>
   <h4>Keterkaitan</h4><p>Menyatukan secara nyata seluruh Rumpun 03 sejauh ini (Buku 10, 11, dan 12).</p>
   <h4>Kesalahan umum</h4><p>Mengira bahwa ψ_D(n) = σ(n) berlaku untuk semua n (hanya berlaku bila n bebas kuadrat; pada n = 12, ψ_D(12) = 24 ≠ 28 = σ(12)).</p>
@@ -1341,7 +1341,7 @@
   <p><strong>Catatan:</strong> Menggabungkan perhitungan fungsi cacah bebas kuadrat Q(x), Mertens M(x), dan Liouville L(x) dalam satu lembar audit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu memverifikasi keterkaitan Q(x) ~ 6x/π² serta perbedaan tanda M(x) dan L(x) pada x = 1..30.</p>
-  <h4>Poin bahasan</h4><p>Pada x = 30: Q(30) = 19 (bandingkan dengan (6/π²)·30 ≈ 18,24), M(30) = −3 (rasio |M|/√30 ≈ 0,548), L(30) = −5 (Burton, 2011).</p>
+  <h4>Poin bahasan</h4><p>Pada x = 30: Q(30) = 19 (bandingkan dengan (6/π²)·30 ≈ 18,24), M(30) = −3 (rasio |M|/√30 ≈ 0,548), L(30) = −4 (Burton, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Kaitan: Q(x) = Σ μ²(n); M(x) = Σ μ(n); L(x) = Σ λ(n).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan Q(30) = 19 dengan rumus Bab 8A: 30 − ⌊30/4⌋ − ⌊30/9⌋ − ⌊30/25⌋ = 30 − 7 − 3 − 1 = 19 (tepat!).</p>
   <h4>Contoh &amp; latihan</h4><p>Selisih Q(30) − 18,24 hanya 0,76! Sementara Q_+(30) = 8 dan Q_−(30) = 11 sehingga M(30) = 8 − 11 = −3. Latihan: perluas verifikasi ke x = 50 memakai rumus Q(50) dan identitas rekursif M(50).</p>
