@@ -103,7 +103,7 @@
   <p><strong>Catatan:</strong> Unit 2.1 — Himpunan kosong ∅ dan seluruh ruang X wajib termuat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan alasan aksioma pertama dan peran keduanya sebagai identitas irisan serta gabungan kosong.</p>
-  <h4>Poin bahasan</h4><p>Aksioma T1 (∅, X ∈ τ); contoh kegagalan tanpa ∅ atau tanpa X; konvensi gabungan kosong.</p>
+  <h4>Poin bahasan</h4><p>Aksioma (O1) (∅, X ∈ τ); contoh kegagalan tanpa ∅ atau tanpa X; konvensi gabungan kosong.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap ruang topologi (X, τ), wajib berlaku ∅ ∈ τ dan X ∈ τ (Munkres, 2000, Bab 2, §12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa keberadaan ∅ dan X sebagai langkah pertama sebelum memeriksa gabungan maupun irisan.</p>
   <h4>Contoh &amp; latihan</h4><p>Keluarga {U ⊆ ℝ : U = gabungan selang terbuka} memuat ∅ (gabungan kosong) dan ℝ = ⋃ (−n, n). Sebaliknya keluarga semua selang terbuka saja tanpa ∅ dan ℝ tidak lolos karena gabungan dua selang lepas bukan satu selang! Latihan: Cek apakah keluarga semua subhimpunan tak hingga dari ℝ memuat ∅.</p>
@@ -549,8 +549,8 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan membangun τ(ℬ) lengkap dari basis beranggota 3</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.5 — Latihan membangun τ(ℬ) lengkap dari basis beranggota 3.</p>
+  <summary><h3>E. Latihan membangun τ(ℬ) lengkap dari basis beranggota 4</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — Latihan membangun τ(ℬ) lengkap dari basis beranggota 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung semua gabungan unik dari basis kecil ℬ = {{a}, {b}, {a, b}, {b, c}} yang memenuhi aksioma (B1) dan (B2).</p>
   <h4>Poin bahasan</h4><p>Audit syarat (B2) dulu sebelum membentuk gabungan; penghapusan himpunan ganda.</p>
@@ -830,9 +830,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyiapkan format tabel acuan yang jelas agar mudah dibandingkan lintas ruang.</p>
   <h4>Poin bahasan</h4><p>Kolom inti: nama topologi, ruang X, basis ringkas ℬ, subbasis 𝒮, dan sifat metrisabel.</p>
-  <h4>Definisi &amp; notasi</h4><p>Susun 4 kolom: Topologi (X) | Basis ℬ | Subbasis 𝒮 | Metrisabel? (Munkres, 2000, Bab 2, §13).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun header tabel empat kolom baku: Ruang X, Koleksi Topologi τ, Basis Terkecil ℬ, dan Subbasis 𝒮; pastikan setiap baris menyebutkan anggota pembentuk secara eksplisit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Baris contoh: ℝ baku | {(a, b)} | {(−∞, b), (a, ∞)} | Ya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Susun 5 kolom: Ruang X | Topologi τ | Basis ℬ | Subbasis 𝒮 | Metrisabel? (Munkres, 2000, Bab 2, §13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun header tabel lima kolom baku: Ruang X, Topologi τ, Basis ℬ, Subbasis 𝒮, dan Metrisabel?; pastikan setiap baris menyebutkan anggota pembentuk secara eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris contoh: ℝ | τ_baku | {(a, b)} | {(−∞, b), (a, ∞)} | Ya.</p>
   <h4>Batas Cakupan</h4><p>Kerangka rujukan satu halaman.</p>
   <h4>Keterkaitan</h4><p>Merangkum Bab 1 sampai Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengosongkan kolom ruang X sehingga sifat metrisabel menjadi ambigu.</p>
@@ -1088,7 +1088,7 @@
   <h4>Poin bahasan</h4><p>Pembedaan teliti setengah terbuka vs tertutup; pencari saksi x ∈ B₁ ∩ B₂.</p>
   <h4>Definisi &amp; notasi</h4><p>Selalu hitung irisan dua anggota berbatasan tepat sebelum menilai gagal/sah (Sutherland, 2009, Bab 4).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tolak kandidat basis tak sah dengan mencari satu pasangan B₁, B₂ ∈ ℬ dan satu titik x ∈ B₁ ∩ B₂ sedemikian sehingga tidak ada B₃ ∈ ℬ yang memenuhi x ∈ B₃ ⊆ B₁ ∩ B₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada {[a, b] : a kurang dari b}: [0, 1] ∩ [1, 2] = {1} gagal (B2). Pada {(a, b] : a kurang dari b}: (0, 1] ∩ (1, 2] = ∅ (kosong → lolos!), sedangkan (0, 2] ∩ (1, 3] = (1, 2] ∈ ℬ (sah — topologi batas atas ℝ_u!). Latihan: Tolak koleksi semua cakram tertutup di ℝ².</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada {[a, b] : a kurang dari b}: [2, 5] ∩ [5, 8] = {5} gagal (B2). Pada {(a, b] : a kurang dari b}: (0, 1] ∩ (1, 2] = ∅ (kosong → lolos!), sedangkan (0, 2] ∩ (1, 3] = (1, 2] ∈ ℬ (sah — topologi batas atas ℝ_u!). Latihan: Tolak koleksi semua cakram tertutup di ℝ².</p>
   <h4>Batas Cakupan</h4><p>Ujian ketajaman logika irisan ujung.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 6.A.</p>
   <h4>Kesalahan umum</h4><p>Menyangka (a, b] gagal (B2) karena disamakan dengan [a, b].</p>
@@ -1128,12 +1128,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyimpulkan mengapa {(a, b]} membangkitkan lebih banyak himpunan terbuka daripada {(a, b)}.</p>
   <h4>Poin bahasan</h4><p>Perbandingan satu arah; ketiadaan selang terbuka di dalam (0, 1].</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan fakta 0 ∈ (0, 1] tidak dapat diapit oleh satu pun (a, b) ⊆ (0, 1] (Munkres, 2000, Bab 2, §13).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ℝ_u dengan ℝ_baku: (1) tunjukkan setiap (a, b) merupakan gabungan (a, b − 1/n] sehingga τ_baku ⊆ τ_u; (2) tunjukkan (0, 1] tidak memuat (a, b) di sekitar 0 sehingga τ_u ⊄ τ_baku.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebaliknya setiap x ∈ (a, b) selalu dapat diapit [x, b) ⊆ (a, b) → ℝ_u lebih halus ketat dari ℝ baku. Latihan: Mengapa himpunan (0, 1] tidak tertutup di ℝ baku, tetapi tertutup di ℝ_u?</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan fakta 1 ∈ (0, 1] tidak dapat diapit oleh satu pun (a, b) ⊆ (0, 1] (Munkres, 2000, Bab 2, §13).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ℝ_u dengan ℝ_baku: (1) tunjukkan setiap (a, b) merupakan gabungan (a, b − 1/n] sehingga τ_baku ⊆ τ_u; (2) tunjukkan (0, 1] tidak memuat (a, b) di sekitar 1 sehingga τ_u ⊄ τ_baku.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebaliknya setiap x ∈ (a, b) selalu dapat diapit (a, x] ⊆ (a, b) sehingga τ_baku ⊆ τ_u; digabungkan dengan (0, 1] ∉ τ_baku maka ℝ_u lebih halus ketat dari ℝ baku. Latihan: Mengapa himpunan (0, 1] tidak tertutup di ℝ baku, tetapi tertutup di ℝ_u?</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 14 sebelum soal cerita memilih keluarga terbuka Bab 15.</p>
   <h4>Keterkaitan</h4><p>Mengingatkan bahwa (0, 1] bahkan clopen di ℝ_u!</p>
-  <h4>Kesalahan umum</h4><p>Mengira (0, 1] hanya terbuka di ℝ_u (komplemennya (−∞, 0) ∪ [1, ∞) juga terbuka di ℝ_u!).</p>
+  <h4>Kesalahan umum</h4><p>Mengira (0, 1] hanya terbuka di ℝ_u (komplemennya (−∞, 0] ∪ (1, ∞) juga terbuka di ℝ_u!).</p>
   </details>
 
 </details>
