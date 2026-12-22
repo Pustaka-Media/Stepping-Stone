@@ -174,7 +174,7 @@
     <li>Kekalan penjumlahan dan perkalian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konjugat dari α = a + b√d adalah ᾱ = a − b√d; berlaku α + β = α + β dan αβ̄ = ᾱβ̄ (notasi garis atas menyeluruh) (Alaca &amp; Williams, 2004, Bab 3).</p>
+  <p>Konjugat dari α = a + b√d adalah ᾱ = a − b√d; berlaku <span style="text-decoration:overline">α + β</span> = ᾱ + β̄ dan <span style="text-decoration:overline">αβ</span> = ᾱβ̄ (Alaca &amp; Williams, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pertahankan bagian rasional a. 2. Balik tanda koefisien √d menjadi −b. 3. Periksa bahwa α = ᾱ jika dan hanya jika α ∈ Q.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1545,7 +1545,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Contoh 3/5 + (4/5)i di Q(i) dengan N = 9/25 + 16/25 = 1</li>
-    <li>Contoh 5/3 + (4/3)√1 di Q(√2): 3 + 2√2 vs pecahan</li>
+    <li>Contoh 11/7 + (6/7)√2 di Q(√2) dengan N = (11/7)² − 2(6/7)² = (121 − 72)/49 = 1</li>
     <li>Syarat ganda: α ∈ O_{Q(√d)} DAN N(α) = ±1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
