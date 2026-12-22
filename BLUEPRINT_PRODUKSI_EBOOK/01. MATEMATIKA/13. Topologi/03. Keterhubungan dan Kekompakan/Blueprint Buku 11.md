@@ -2,4290 +2,2007 @@
 
 <h2>Daftar Bab Buku 11</h2>
 
-<p><strong>Batas Cakupan:</strong> keterhubungan, keterhubungan-jalur, komponen, dan sifat lokalnya pada ruang topologi; keterhubungan himpunan pada garis bilangan real menjadi milik cabang Calculus Buku 39, dan keterhubungan graf beserta jalurnya menjadi milik cabang Matematika Diskrit Buku 20–21.</p>
+<p><strong>Bidang:</strong> 01. Matematika | <strong>Cabang:</strong> 13. Topologi | <strong>Rumpun:</strong> 03. Keterhubungan dan Kekompakan</p>
+<p><strong>Batas Cakupan:</strong> keterhubungan, keterhubungan-jalur, komponen, komponen jalur, keterhubungan lokal, dan pelestariannya oleh peta kontinu pada ruang topologi; keterhubungan himpunan pada garis bilangan real menjadi milik cabang Calculus Buku 39, dan keterhubungan graf beserta jalurnya menjadi milik cabang Matematika Diskrit Buku 20–21.</p>
+<p><strong>Rujukan Primer:</strong> Munkres, J. R. (2000). <em>Topology</em> (Edisi ke-2). Upper Saddle River, NJ: Prentice Hall (Bab 3 §23–25); Willard, S. (1970). <em>General Topology</em>. Reading, MA: Addison-Wesley (Bab 8 §26–27).</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan keterhubungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui ruang tak terpecah dua bagian terbuka; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan keterhubungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperkenalkan pengertian pemisahan (separation) dan keterhubungan secara topologis tanpa bergantung pada jarak metrik.</p>
   <details>
-  <summary><h3>A. Ruang tak terpecah dua bagian terbuka</h3></summary>
-
+  <summary><h3>A. Pemisahan (separation) oleh dua himpunan terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan kapan sebuah ruang topologi dapat dipecah menjadi dua bagian terbuka tak kosong yang saling lepas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ruang tak terpecah dua bagian terbuka secara tepat dalam rangkaian gagasan keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ruang tak terpecah dua bagian terbuka — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menuliskan syarat eksak pemisahan (U, V) bagi suatu ruang topologi X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ruang tak terpecah dua bagian terbuka dalam gagasan keterhubungan</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Tiga syarat pemisahan: U dan V terbuka di X, keduanya tak kosong, saling lepas (U ∩ V = ∅), dan menutup seluruh X (U ∪ V = X).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ruang tak terpecah dua bagian terbuka dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (ruang tak terpecah dua bagian terbuka) diurai lebih dulu, sebab kekeliruan pada gagasan keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pemisahan X = U ∪ V dengan U, V ∈ T_X, U ≠ ∅, V ≠ ∅, dan U ∩ V = ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ruang tak terpecah dua bagian terbuka bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ruang tak terpecah dua bagian terbuka dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membuktikan X tak terhubung, cukup temukan satu pasangan (U, V) yang memenuhi keempat syarat tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan keterhubungan diambil kasus yang memuat ruang tak terpecah dua bagian terbuka, lalu ruang tak terpecah dua bagian terbuka dikerjakan mengikuti pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ruang tak terpecah dua bagian terbuka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ruang tak terpecah dua bagian terbuka harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: X = (-∞, 0) ∪ (0, ∞) sebagai subruang R memiliki pemisahan U = (-∞, 0) dan V = (0, ∞). Latihan: berikan pemisahan eksplisit bagi Q di dalam R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan keterhubungan. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menguji keterhubungan himpunan dalam R menggunakan sifat supremum (dibahas singkat di Bab 3).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ruang tak terpecah dua bagian terbuka meletakkan bekal bagi seluruh rangkaian gagasan keterhubungan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan keterhubungan dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan keterhubungan</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan keterhubungan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan keterhubungan. Ruang subbab sebelumnya ("Ruang tak terpecah dua bagian terbuka") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ruang tak terpecah dua bagian terbuka" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi fondasi seluruh definisi di Buku 11 dan melanjutkan konstruksi subruang dari Buku 08. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa memeriksa bahwa U dan V harus tak kosong (∅ dan X bukan pemisahan).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Definisi ruang terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan sifat terhubung sebagai ketiadaan pemisahan pada ruang topologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan keterhubungan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan keterhubungan.</p>
-
+  <p>Menyatakan definisi negatif keterhubungan dan memahami maknanya secara geometris maupun abstrak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan keterhubungan</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>X terhubung bila tidak terdapat pemisahan bagi X; ruang kosong dan ruang titik tunggal (singleton) secara hampa terhubung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>X terhubung ⇔ ∀ U, V ∈ T_X: (U ∪ V = X ∧ U ∩ V = ∅) ⇒ (U = ∅ ∨ V = ∅).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Dalam pembuktian kontradiksi, anggap ada pemisahan (U, V) lalu turunkan kontradiksi bahwa U = ∅ atau V = ∅.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan keterhubungan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ruang indiskret (X, {∅, X}) selalu terhubung untuk sembarang himpunan X karena tak ada dua himpunan terbuka tak kosong saling lepas. Latihan: periksa keterhubungan ruang X = {a, b} dengan T = {∅, {a}, {a, b}}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan keterhubungan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas keterhubungan-jalur (mulai Bab 5).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan keterhubungan dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan keterhubungan</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan keterhubungan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi Subbab 1.A dengan sudut pandang positif dari sifat tunggal. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan keterhubungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira ruang tak terhubung selalu terdiri atas dua potongan visual yang terpisah jarak positif.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>C. Karakterisasi melalui himpunan klopen</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan syarat pemisahan ke dalam keberadaan himpunan sekaligus terbuka dan tertutup (klopen) tak trivial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian gagasan keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa keterhubungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan ekuivalensi antara keterhubungan dan ketiadaan himpunan klopen selain ∅ dan X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam gagasan keterhubungan</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jika X = U ∪ V adalah pemisahan, maka U = X \ V sekaligus terbuka dan tertutup; sebaliknya himpunan klopen tak trivial A membentuk pemisahan (A, X \ A).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa keterhubungan, dibaca persis dalam pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Istilah penyusunnya — latihan memeriksa keterhubungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>X terhubung ⇔ satu-satunya himpunan klopen di X adalah ∅ dan X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa keterhubungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa keterhubungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk mematahkan keterhubungan suatu ruang, cari satu himpunan A ∉ {∅, X} yang terbuka sekaligus tertutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan keterhubungan yang memuat latihan memeriksa keterhubungan: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada latihan memeriksa keterhubungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa keterhubungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa keterhubungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada subruang A = [0, 1) ∪ [2, 3] di R, himpunan [0, 1) klopen di A karena [0, 1) = A ∩ (-1, 1,5) = A ∩ [-1, 1,5]. Latihan: tunjukkan setiap singleton di ruang diskret bersifat klopen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas komponen terhubung maksimal (Bab 7).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan sifat pemisahan Subbab 1.A dengan konsep klopen dari Buku 08. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat 'klopen' hanya mungkin ada pada ruang diskret.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa komponen</h3></summary>
-
+  <summary><h3>D. Karakterisasi melalui fungsi kontinu bernilai {0, 1}</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah definisi keterhubungan menjadi pernyataan fungsional memakai ruang diskret dua titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian gagasan keterhubungan. Pada akhir subbab, pembaca sanggup membedakan memeriksa komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan keterhubungan.</p>
-
+  <p>Membuktikan X terhubung jika dan hanya jika setiap peta kontinu f: X → {0, 1} bersifat konstan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam gagasan keterhubungan</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jika f: X → {0, 1} kontinu surjektif, maka (f^{-1}({0}), f^{-1}({1})) merupakan pemisahan bagi X; sebaliknya pemisahan (U, V) mendefinisikan fungsi indikator 1_V yang kontinu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa komponen dipahami mengikuti pakem cabang Topologi — metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — memeriksa komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>X terhubung ⇔ ∀ f ∈ C(X, {0, 1}_diskret), f konstan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa komponen bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan uji ini saat sifat ruang mudah dipakai untuk menunjukkan fungsi bernilai diskret tidak dapat berubah nilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan keterhubungan diambil kasus yang memuat memeriksa komponen, lalu memeriksa komponen dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: X = {a, b} dengan topologi Sierpinski tidak membolehkan surjeksi kontinu ke {0, 1} diskret sehingga X terhubung. Latihan: buktikan pemetaan kontinu f: X → Z (diskret) pasti konstan jika X terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan keterhubungan. Ruang subbab sebelumnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas Teorema Nilai Antara umum (Bab 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa keterhubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan keterhubungan untuk dipakai pada bab berikutnya, "Uji keterhubungan". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan keterhubungan dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan alat utama pembuktian pada Bab 2 dan Bab 6. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan topologi indiskret pada {0, 1} alih-alih topologi diskret dalam karakterisasi.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Keterhubungan sebagai sifat intrinsik subruang</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa keterhubungan sebuah himpunan Y ⊆ X bergantung hanya pada topologi subruang T_Y.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan pemisahan di Y (oleh himpunan terbuka di Y) dari pemisahan oleh himpunan terbuka di ruang induk X.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lemma pemisahan di X: U, V terbuka di X, Y ⊆ U ∪ V, U ∩ V ∩ Y = ∅, namun cukup U ∩ V = ∅ jika diganti cl_X(A) ∩ B = ∅ dan A ∩ cl_X(B) = ∅.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemisahan Y = A ∪ B (A, B ≠ ∅, disjoin) memenuhi cl_X(A) ∩ B = ∅ dan A ∩ cl_X(B) = ∅.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat memeriksa subruang Y ⊆ X, selalu tulis U = Y ∩ U' dan V = Y ∩ V' dengan U', V' ∈ T_X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Y = (0, 1) ∪ (1, 2) terpisah di R oleh U = (-∞, 1) dan V = (1, ∞) walau cl_R((0, 1)) ∩ cl_R((1, 2)) = {1} ≠ ∅. Latihan: verifikasi syarat cl_X(A) ∩ B = ∅ pada contoh tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penutup himpunan terhubung secara penuh (dibahas di Bab 2.B).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan langsung dipakai pada seluruh uji keterhubungan Bab 2. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyaratkan cl_X(A) ∩ cl_X(B) = ∅ padahal cukup cl_X(A) ∩ B = ∅ dan A ∩ cl_X(B) = ∅.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Uji keterhubungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uji keterhubungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengembangkan teorema-teorema praktis untuk membuktikan suatu ruang terhubung tanpa selalu kembali ke definisi mentah.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Lemma subruang terhubung di dalam pemisahan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap subruang terhubung C ⊆ X harus termuat seluruhnya di salah satu sisi pemisahan X.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian uji keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan Lemma Munkres 23.2 untuk membatasi posisi himpunan terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam uji keterhubungan</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Jika X = U ∪ V adalah pemisahan dan C ⊆ X terhubung, maka C ⊆ U atau C ⊆ V.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada uji keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>(C terhubung ∧ X = U ∪ V pemisahan) ⇒ (C ⊆ U ∨ C ⊆ V).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bila C memotong U maupun V, maka (C ∩ U, C ∩ V) membentuk pemisahan bagi C, kontradiksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keterhubungan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dalam X = R \ {0}, interval [2, 5] terhubung sehingga termuat seluruhnya di (0, ∞). Latihan: gunakan lemma ini untuk membuktikan jika A ⊆ B ⊆ X dan A terhubung serta A memuat titik potong kedua sisi pemisahan B, maka kontradiksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam uji keterhubungan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas lemma untuk gabungan tak hingga (Subbab 2.C).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian uji keterhubungan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi kunci bukti bagi seluruh sisa Bab 2. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan sebaliknya: jika C ⊆ U maka C otomatis terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Penutup himpunan terhubung tetap terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika A terhubung dan A ⊆ B ⊆ cl_X(A), maka B juga terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian uji keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan penutup (closure) untuk memperluas bukti keterhubungan dengan satu langkah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam uji keterhubungan</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Misalkan B = U ∪ V pemisahan; menurut 2.A, tanpa mengurangi keumuman A ⊆ U; karena V terbuka dan V ∩ A = ∅, maka V ∩ cl_X(A) = ∅, sehingga V ∩ B = ∅.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada uji keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>A terhubung ∧ A ⊆ B ⊆ cl_X(A) ⇒ B terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Buktikan keterhubungan himpunan bagian padat (dense) yang lebih sederhana, lalu ambil penutupnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keterhubungan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dari (0, 1) terhubung, otomatis [0, 1), (0, 1], dan [0, 1] terhubung; demikian pula penutup kurva sinus topologis tetap terhubung. Latihan: buktikan jika A padat di X dan A terhubung, maka X terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji keterhubungan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengklaim bahwa interior himpunan terhubung tetap terhubung (salah! lihat Bab 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperluas penggunaan Lemma 2.A dan akan dipakai untuk kurva sinus topologis pada Bab 6. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira operasi interior int(A) juga selalu melestarikan keterhubungan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Gabungan himpunan terhubung beririsan tak kosong</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa gabungan keluarga himpunan terhubung yang saling memiliki satu titik persekutuan tetap terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian uji keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji keterhubungan himpunan kompleks dengan memecahnya menjadi potongan-potongan terhubung yang saling bersinggungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam uji keterhubungan</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jika {A_α} keluarga subruang terhubung dan ⋂_α A_α ≠ ∅ (atau ada titik p ∈ A_α untuk semua α), maka ⋃_α A_α terhubung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>(∀ α, A_α terhubung ∧ p ∈ ⋂_α A_α) ⇒ ⋃_α A_α terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil p ∈ U dalam pemisahan (U, V) gabungan; karena setiap A_α memuat p dan terhubung, seluruh A_α ⊆ U sehingga V = ∅.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sumbu-x dan sumbu-y di R^2 keduanya terhubung dan bertemu di (0, 0), sehingga gabungan {(x, y) : xy = 0} terhubung. Latihan: buktikan semua ruang Euclid R^n terhubung memakai gabungan garis yang melewati titik asal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rantai berhingga (disajikan khusus di Subbab 2.D).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi uji penutup Subbab 2.B dengan uji gabungan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa irisan tak kosong diperlukan: gabungan (0, 1) ∪ (2, 3) tidak terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Rantai berhingga himpunan terhubung (simple chain)</h3></summary>
+  <p><strong>Catatan:</strong> Memperumum Subbab 2.C ke kasus dua himpunan tidak beririsan langsung tetapi terhubung lewat perantara.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian uji keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan keterhubungan gabungan A_1 ∪ A_2 ∪ ... ∪ A_k saat A_i ∩ A_{i+1} ≠ ∅.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam uji keterhubungan</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Gunakan induksi pada k: C_m = ⋃_{i=1}^m A_i terhubung dan C_m ∩ A_{m+1} ⊇ A_m ∩ A_{m+1} ≠ ∅.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>(∀ i, A_i terhubung ∧ A_i ∩ A_{i+1} ≠ ∅) ⇒ ⋃_{i=1}^k A_i terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Daftarkan bagian-bagian ruang dalam urutan berantai sehingga dua suku berurutan selalu beririsan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keterhubungan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: batas segitiga atau kotak pada R^2 terdiri dari rantai 3 atau 4 segmen tertutup yang beririsan di titik sudut. Latihan: buktikan gabungan tak hingga {A_n}_{n=1}^∞ terhubung jika A_n terhubung dan A_n ∩ A_{n+1} ≠ ∅.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang kontinuum (peano continua).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat metode uji konstruktif Subbab 2.C. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kondisi 'semua A_i berpasangan tak disjoin' sama dengan 'irisan seluruhnya tak kosong' (rantai cukup beririsan berurutan).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa komponen</h3></summary>
-
+  <summary><h3>E. Keterhubungan produk berhingga dua ruang</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan teorema bahwa produk X × Y terhubung jika dan hanya jika kedua faktor X dan Y terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian uji keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan sifat keterhubungan faktor dengan ruang produk menggunakan irisan garis horizontal dan vertikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam uji keterhubungan</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pilih titik dasar (x_0, y_0) ∈ X × Y; untuk tiap x ∈ X bentuk himpunan berbentuk huruf L: T_x = (X × {y_0}) ∪ ({x} × Y) yang terhubung oleh 2.C dan selalu memuat (x_0, y_0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa komponen, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa komponen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>X × Y terhubung ⇔ (X terhubung ∧ Y terhubung).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan peta proyeksi π_1, π_2 untuk arah (⇒), dan gabungan T_x untuk arah (⇐).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keterhubungan yang memuat memeriksa komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: silinder S^1 × [0, 1] dan torus T^2 = S^1 × S^1 terhubung karena S^1 dan [0, 1] terhubung. Latihan: buktikan dengan induksi bahwa produk berhingga X_1 × ... × X_n terhubung jika tiap X_i terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan kasus produk tak hingga (dibahas ringkas di Subbab 2.F).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji keterhubungan untuk dipakai pada bab berikutnya, "Contoh ruang terhubung". Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memakai kembali konstruksi topologi produk dari Buku 08. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat produk berhingga tidak memerlukan satu titik dasar tetap (x_0, y_0) untuk menyatukan semua T_x.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Produk sewenang-wenang dalam topologi produk vs kotak</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan keterhubungan produk tak hingga di topologi produk versus topologi kotak (box topology).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara singkat mengapa topologi produk melestarikan keterhubungan untuk keluarga indeks tak hingga.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dalam topologi produk, himpunan titik yang berbeda dari titik dasar a pada berhingga banyak koordinat bersifat padat di ∏ X_α dan terhubung sebagai gabungan produk berhingga; gunakan 2.B.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>∏_α X_α (topologi produk) terhubung ⇔ ∀ α, X_α terhubung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan gagasan gabungan naik K_n lalu ambil penutupnya; bandingkan dengan R^ω bertopologi kotak yang gagal terhubung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kubus Hilbert [0, 1]^ω dalam topologi produk terhubung. Latihan: berikan pemisahan R^ω dalam topologi kotak memakai himpunan barisan terbatas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian detail eksistensi titik dasar tak terhitung cukup disampaikan sebagai gagasan utama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dengan pandangan umum konstruksi produk. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan topologi kotak juga selalu melestarikan keterhubungan.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Contoh ruang terhubung</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui selang; Bidang; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh ruang terhubung sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengumpulkan katalog utama ruang terhubung klasik untuk menjadi bank rujukan cepat dalam pembuktian.</p>
   <details>
-  <summary><h3>A. Selang</h3></summary>
-
+  <summary><h3>A. Interval dan garis bilangan real (kontinum linier)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan hasil dasar bahwa setiap interval di R bersifat terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selang secara tepat dalam rangkaian contoh ruang terhubung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil selang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengaitkan keterhubungan interval dengan sifat batas atas terkecil (supremum) pada R.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok selang dalam contoh ruang terhubung</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Jika sebuah kontinum linier L (seperti R) memiliki sifat supremum dan antara dua titik selalu ada titik ketiga, maka L dan setiap interval konveksnya terhubung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah selang, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (selang) diurai lebih dulu, sebab kekeliruan pada contoh ruang terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>A ⊆ R terhubung ⇔ A adalah interval (a, b), [a, b], [a, b), (a, b], sinar, R, atau singleton/∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks selang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada selang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk membuktikan himpunan bagian I ⊆ R terhubung, cukup periksa sifat konveksitas: x, y ∈ I ∧ x &lt; z &lt; y ⇒ z ∈ I.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang terhubung yang memuat selang: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada selang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada selang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada selang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: (0, 1), [0, ∞), dan R seluruhnya terhubung. Latihan: buktikan bahwa himpunan A = {x ∈ R : x^2 ≤ 2} terhubung lewat sifat interval.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang terhubung. Ruang subbab berikutnya ("Bidang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang konstruksi aksioma supremum Calculus Buku 39 secara panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, selang meletakkan bekal bagi seluruh rangkaian contoh ruang terhubung. Ke depan, hasilnya diteruskan ke "Bidang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi contoh pokok pertama sebelum ruang berdimensi tinggi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap definisi 'tidak ada lompatan' sudah cukup tanpa syarat ketiadaan celah (completeness).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bidang</h3></summary>
-
+  <summary><h3>B. Ruang Euclid R^n dan bola terbuka maupun tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan keterhubungan R^n, bola B(x, r), dan bola tertutup B̄(x, r).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bidang secara tepat dalam rangkaian contoh ruang terhubung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bidang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggabungkan hasil interval dengan uji produk atau uji gabungan garis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bidang dalam contoh ruang terhubung</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>R^n adalah produk berhingga R × ... × R sehingga terhubung menurut Bab 2.E; setiap bola terbuka maupun tertutup dapat ditulis sebagai gabungan segmen garis yang berpusat di titik pusat x.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bidang, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — bidang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh ruang terhubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>R^n, B(x, r), dan B̄(x, r) terhubung untuk semua n ≥ 1 dan r &gt; 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bidang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bidang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pakai argumen bintang (star-shaped): tiap titik y ∈ B dihubungkan ke pusat x oleh segmen (1 − t)x + ty ⊆ B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang terhubung yang memuat bidang: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada bidang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bidang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bidang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cakram satuan terbuka D^2 dan tertutup D̄^2 di R^2 terhubung. Latihan: tunjukkan setiap himpunan konveks di R^n terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang terhubung. Ruang subbab sebelumnya ("Selang") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas homotopi atau keterhubungan sederhana (simply connected).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selang" sebagai bekal masuk; tanpa bekal itu, bidang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan hasil Bab 2.C dan 2.E pada geometri standar. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bola bertusuk R^n \ {0} untuk n = 1 masih terhubung (gagal di R!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Lingkaran S^1, bola S^n (n ≥ 1), dan ruang tertusuk R^n \ {0}</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa menghapus satu titik dari R^n (n ≥ 2) tidak memutus keterhubungan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian contoh ruang terhubung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan keterhubungan bola dimensi n ≥ 1 memakai citra kontinu atau gabungan dua potongan terbuka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam contoh ruang terhubung</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>S^n untuk n ≥ 1 adalah gabungan belahan atas tertutup dan belahan bawah tertutup (keduanya homeomorfik ke D̄^n dan beririsan pada ekuator S^{n-1} ≠ ∅); R^n \ {0} homeomorfik ke S^{n-1} × (0, ∞).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada contoh ruang terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>S^n terhubung untuk semua n ≥ 1; R^n \ {0} terhubung untuk semua n ≥ 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk R^2 \ {p}, tulis sebagai gabungan semua sinar atau garis yang tidak melalui p; untuk S^n gunakan proyeksi stereografis S^n \ {N} ≅ R^n lalu ambil penutupnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: S^1 = q([0, 1]) sebagai citra kontinu dari [0, 1] melalui t ↦ (cos 2πt, sin 2πt) langsung terhubung! Latihan: buktikan R^2 \ Q^2 tetap terhubung? (Ya, karena titik irasional dapat dihubungkan garis).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang terhubung. Ruang subbab sebelumnya ("Bidang") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas grup fundamental π_1(S^1) = Z.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bidang" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan peta kuotien S^1 dari Buku 08 dengan keterhubungan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap S^0 = {-1, 1} juga terhubung (salah, S^0 terdiri dari dua titik terpisah!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Ruang kuotien klasik: torus, tabung, dan pita Möbius</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan fakta bahwa peta kuotien bersifat kontinu surjektif untuk menyimpulkan keterhubungan ruang hasil perekatkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian contoh ruang terhubung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan keterhubungan ruang permukaan dasar dengan satu baris argumen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam contoh ruang terhubung</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Jika X terhubung dan q: X → X/~ peta kuotien, maka X/~ = q(X) langsung terhubung sebagai citra kontinu (diantisipasi dari Bab 10).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh ruang terhubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>X terhubung ⇒ X/~ terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Identifikasi ruang induk terhubung (misalnya persegi [0, 1]^2), lalu terapkan kontinuitas surjektif q.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang terhubung yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: torus T^2, pita Möbius, botol Klein, dan bola proyeksi RP^2 semuanya terhubung karena merupakan citra kuotien dari [0, 1]^2. Latihan: buktikan ruang kuotien R/Z terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang terhubung. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas klasifikasi permukaan tertutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memakai kembali contoh perekatkan persegi dari Buku 08. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mencari pemisahan eksplisit di torus alih-alih memakai fakta q kontinu surjektif.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Topologi kofinit pada himpunan tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh ruang non-Hausdorff yang tetap terhubung berkat besarnya irisan dua himpunan terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian contoh ruang terhubung. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh ruang terhubung.</p>
-
+  <p>Membuktikan bahwa setiap ruang dengan topologi kofinit pada himpunan tak hingga X selalu terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam contoh ruang terhubung</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Dua himpunan terbuka tak kosong U, V memiliki komplemen berhingga, sehingga komplemen U ∩ V yaitu (X \ U) ∪ (X \ V) juga berhingga; karena X tak hingga, U ∩ V ≠ ∅.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada contoh ruang terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>(X tak hingga, T_kofinit) ⇒ setiap U, V ∈ T tak kosong beririsan ⇒ terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah setiap pasangan himpunan terbuka tak kosong pasti saling beririsan (sifat ruang hiperterhubung / irreducible).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang terhubung diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: R dengan topologi kofinit terhubung meskipun tidak ada interval yang terbuka. Latihan: periksa apakah himpunan tak hingga dengan topologi kofinit tetap terhubung bila satu titik dihapus (ya!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang terhubung. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi Zariski secara mendalam (hanya menyebut analogi hiperterhubung).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh ruang terhubung untuk dipakai pada bab berikutnya, "Contoh ruang tak terhubung". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang terhubung dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 3 dengan memperlihatkan keterhubungan tidak bergantung pada aksioma Hausdorff. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat terhubung memerlukan ruang menjadi metrisabel atau T_2.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Contoh ruang tak terhubung</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui dua titik terpisah; Bilangan rasional; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh ruang tak terhubung sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mempelajari spektrum ruang tak terhubung mulai dari dua titik hingga ruang terputus total (totally disconnected).</p>
   <details>
-  <summary><h3>A. Dua titik terpisah</h3></summary>
-
+  <summary><h3>A. Ruang diskret dan ruang dengan titik terisolasi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bentuk paling ekstrem ketidakberhubungan ketika setiap titik adalah himpunan klopen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua titik terpisah secara tepat dalam rangkaian contoh ruang tak terhubung. Pada akhir subbab, pembaca sanggup membedakan dua titik terpisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh ruang tak terhubung.</p>
-
+  <p>Membuktikan ruang diskret dengan |X| ≥ 2 selalu tak terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua titik terpisah dalam contoh ruang tak terhubung</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Untuk x ∈ X, singleton {x} terbuka dan tertutup (karena komplemennya gabungan singleton lain), sehingga ({x}, X \ {x}) adalah pemisahan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua titik terpisah, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (dua titik terpisah) diurai lebih dulu, sebab kekeliruan pada contoh ruang tak terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ruang diskret |X| ≥ 2 ⇒ tak terhubung (bahkan terputus total).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua titik terpisah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua titik terpisah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cukup pilih satu titik terisolasi x dan pisahkan dari sisa ruang X \ {x}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang tak terhubung yang memuat dua titik terpisah: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada dua titik terpisah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua titik terpisah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua titik terpisah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Z sebagai subruang R bersifat diskret dan tak terhubung; S^0 = {-1, 1} juga demikian. Latihan: buktikan ruang dengan tepat satu titik terisolasi dan ≥ 2 titik pasti tak terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang tak terhubung. Ruang subbab berikutnya ("Bilangan rasional") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas komponen dari ruang diskret (dirinci di Bab 7).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua titik terpisah meletakkan bekal bagi seluruh rangkaian contoh ruang tak terhubung. Ke depan, hasilnya diteruskan ke "Bilangan rasional", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem himpunan terbuka-tertutup, interior, closure, dan titik limit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi lawan langsung dari ruang indiskret di Bab 1.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa ruang diskret dengan tepat 1 titik justru terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bilangan rasional</h3></summary>
-
+  <summary><h3>B. Bilangan rasional Q dan irasional R \ Q</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa Q dan R \ Q tak terhubung walau keduanya padat di dalam R.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan rasional secara tepat dalam rangkaian contoh ruang tak terhubung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bilangan rasional tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menuliskan pemisahan eksplisit memakai titik potong irasional atau rasional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bilangan rasional dalam contoh ruang tak terhubung</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Untuk Q, ambil α = √2 ∉ Q sehingga U = Q ∩ (-∞, √2) dan V = Q ∩ (√2, ∞) membentuk pemisahan; hal serupa berlaku pada R \ Q dengan titik potong rasional r = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan rasional, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (bilangan rasional) diurai lebih dulu, sebab kekeliruan pada contoh ruang tak terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Q dan R \ Q tidak memuat satu pun interval tak trivial, sehingga keduanya terputus total.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan rasional.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan rasional, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk dua titik berbeda a &lt; b di Q, selalu ada bilangan irasional α di antara keduanya yang memisahkan a dan b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang tak terhubung yang memuat bilangan rasional: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada bilangan rasional baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan rasional diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan rasional, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: U = {q ∈ Q : q &lt; √2} bersifat klopen di Q karena titik batas √2 tidak berada di Q. Latihan: tuliskan pemisahan R \ Q yang memisahkan −√2 dan π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang tak terhubung. Ruang subbab sebelumnya ("Dua titik terpisah") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas karakterisasi topologis Q oleh Sierpiński.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua titik terpisah" sebagai bekal masuk; tanpa bekal itu, bilangan rasional kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menekankan pelajaran Bab 1.E bahwa kepadatan tidak menjamin keterhubungan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira karena Q padat di R dan R terhubung, maka Q juga terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Garis Sorgenfrey R_ℓ (topologi limit bawah)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana memperhalus topologi R menjadi [a, b) menghancurkan keterhubungan garis real.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian contoh ruang tak terhubung. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh ruang tak terhubung.</p>
-
+  <p>Membuktikan bahwa setiap himpunan basis [a, b) adalah klopen di R_ℓ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam contoh ruang tak terhubung</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Komplemen [a, b) adalah (−∞, a) ∪ [b, ∞), yang merupakan gabungan himpunan terbuka [n, a) dan [b, m) sehingga [a, b) tertutup sekaligus terbuka.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang tak terhubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di R_ℓ, setiap interval [a, b) klopen; R_ℓ terputus total.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk dua titik berbeda x &lt; y di R_ℓ, pemisahan ([x, y), R_ℓ \ [x, y)) memisahkan x dan y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang tak terhubung yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: U = [0, 1) dan V = (−∞, 0) ∪ [1, ∞) memisahkan R_ℓ. Latihan: periksa apakah R_ℓ × R_ℓ juga terputus total.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang tak terhubung. Ruang subbab sebelumnya ("Bilangan rasional") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat normalitas bidang Sorgenfrey.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan rasional" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperlihatkan pengaruh penghalusan topologi terhadap keterhubungan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23 &amp; §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap topologi pada himpunan R otomatis membuat R terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Himpunan Cantor C</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan himpunan Cantor sebagai ruang kompak, tak terhitung, tanpa titik terisolasi, namun terputus total.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian contoh ruang tak terhubung. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh ruang tak terhubung.</p>
-
+  <p>Menunjukkan alasan topologis mengapa dua titik berbeda di himpunan Cantor selalu dapat dipisahkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam contoh ruang tak terhubung</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Antara dua ekspansi basis-3 berbeda x &lt; y di C, selalu ada interval tengah (1/3)^k yang terhapus sehingga titik potong di interval itu memisahkan C menjadi dua himpunan klopen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang tak terhubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>C = ⋂_{n=0}^∞ C_n memiliki kardinalitas tak terhitung namun tidak memuat satu pun interval berpanjang positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan titik tengah interval yang dibuang pada tahap ke-n untuk memisahkan x dan y di C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang tak terhubung yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: titik 0 dan 1 di C dipisahkan oleh U = C ∩ (-∞, 1/2) dan V = C ∩ (1/2, ∞). Latihan: buktikan C ∩ [0, 1/3] bersifat klopen di C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh ruang tak terhubung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan kekompakan himpunan Cantor (dibahas di Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan contoh penting ruang terputus total yang tidak diskret. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan 'terputus total' sama dengan 'diskret' (salah pada Q dan C!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>E. Matriks tak singular GL(n, R)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh alami ruang tak terhubung dalam aljabar dan analisis melalui peta determinan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian contoh ruang tak terhubung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa keterhubungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan GL(n, R) tak terhubung memakai kontinuitas fungsi det: GL(n, R) → R \ {0}.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam contoh ruang tak terhubung</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Determinan memetakan GL(n, R) secara kontinu surjektif ke R \ {0} = (-∞, 0) ∪ (0, ∞); prapeta kedua interval tersebut membentuk pemisahan GL^-(n, R) dan GL^+(n, R).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa keterhubungan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — latihan memeriksa keterhubungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang tak terhubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>GL(n, R) = {A : det(A) &lt; 0} ∪ {A : det(A) &gt; 0}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa keterhubungan bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa keterhubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan kontraposisi teorema citra kontinu (Bab 10): jika f(X) tak terhubung dan f kontinu, maka X tak terhubung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang tak terhubung diambil kasus yang memuat latihan memeriksa keterhubungan, lalu latihan memeriksa keterhubungan dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa keterhubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa keterhubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: matriks identitas I ∈ GL^+(n, R) dan matriks refleksi diag(-1, 1, ..., 1) ∈ GL^-(n, R) berada di dua bagian berbeda. Latihan: uji apakah O(n) terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang tak terhubung. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan bahwa GL^+(n, R) dan SO(n) terhubung-jalur secara lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang tak terhubung dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 4 dengan aplikasi nyata teori keterhubungan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memisahkan GL(n, R) dengan melihat tanda satu entri matriks alih-alih determinannya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian contoh ruang tak terhubung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam contoh ruang tak terhubung</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa komponen, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (memeriksa komponen) diurai lebih dulu, sebab kekeliruan pada contoh ruang tak terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang tak terhubung yang memuat memeriksa komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang tak terhubung. Ruang subbab sebelumnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa keterhubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh ruang tak terhubung untuk dipakai pada bab berikutnya, "Keterhubungan-jalur". Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Keterhubungan-jalur</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui jalur menghubungkan dua titik; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterhubungan-jalur sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperkenalkan pengertian keterhubungan yang lebih intuitif melalui kurva kontinu dari satu titik ke titik lain.</p>
   <details>
-  <summary><h3>A. Jalur menghubungkan dua titik</h3></summary>
-
+  <summary><h3>A. Definisi jalur (path) dan ruang terhubung-jalur</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan jalur kontinu sebagai peta γ: [0, 1] → X beserta syarat awal dan akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jalur menghubungkan dua titik secara tepat dalam rangkaian keterhubungan-jalur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jalur menghubungkan dua titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menuliskan definisi eksak path-connectedness pada sembarang ruang topologi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jalur menghubungkan dua titik dalam keterhubungan-jalur</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jalur dari x ke y adalah fungsi kontinu γ: [0, 1] → X dengan γ(0) = x dan γ(1) = y; ruang X terhubung-jalur jika setiap pasangan titik (x, y) dihubungkan oleh suatu jalur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jalur menghubungkan dua titik sebagaimana dirumuskan pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (jalur menghubungkan dua titik) diurai lebih dulu, sebab kekeliruan pada keterhubungan-jalur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>X terhubung-jalur ⇔ ∀ x, y ∈ X, ∃ γ ∈ C([0, 1], X) : γ(0) = x ∧ γ(1) = y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jalur menghubungkan dua titik diringkas oleh pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jalur menghubungkan dua titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membuktikan X terhubung-jalur, cukup konstruksikan γ(t) secara eksplisit dan periksa kontinuitas serta nilai di t = 0 dan t = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jalur menghubungkan dua titik dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada jalur menghubungkan dua titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jalur menghubungkan dua titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jalur menghubungkan dua titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada R^n, segmen garis γ(t) = (1 − t)x + ty selalu berupa jalur kontinu. Latihan: tuliskan jalur kontinu eksplisit antara dua titik berbeda pada S^1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterhubungan-jalur. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mensyaratkan jalur harus injektif (lintasan busur / arc).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jalur menghubungkan dua titik meletakkan bekal bagi seluruh rangkaian keterhubungan-jalur. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jalur menghubungkan dua titik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keterhubungan-jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam keterhubungan-jalur</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterhubungan-jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan-jalur. Ruang subbab sebelumnya ("Jalur menghubungkan dua titik") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jalur menghubungkan dua titik" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menjadi tandingan geometris bagi definisi keterhubungan Bab 1. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterhubungan-jalur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira jalur γ harus berupa fungsi injektif atau kurva mulus terdiferensialkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Operasi jalur: pembalikan dan penggabungan (concatenation)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa keterhubungan titik oleh jalur bersifat relasi ekuivalensi melalui refleksivitas, simetri, dan transitivitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keterhubungan-jalur. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterhubungan-jalur.</p>
-
+  <p>Membuktikan bahwa jalur konstan, jalur balik γ̄, dan gabungan jalur γ_1 * γ_2 seluruhnya kontinu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam keterhubungan-jalur</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Jalur konstan c_x(t) = x; jalur balik γ̄(t) = γ(1 − t); penggabungan memakai Lemma Perekatkan (Pasting Lemma) pada [0, 1/2] dan [1/2, 1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada keterhubungan-jalur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>(γ_1 * γ_2)(t) = γ_1(2t) untuk t ∈ [0, 1/2], dan γ_2(2t − 1) untuk t ∈ [1/2, 1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa syarat kecocokan di titik temu t = 1/2 yaitu γ_1(1) = γ_2(0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jalur dari (−1, 0) ke (1, 0) melalui (0, 1) di R^2 \ {0} diperoleh dengan menggabungkan dua segmen garis. Latihan: buktikan relasi x ~_p y merupakan relasi ekuivalensi pada X.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterhubungan-jalur. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas asosiatifitas homotopi antar jalur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan dasar definisi komponen jalur pada Bab 8. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi selang menjadi [0, 1/2] dan [1/2, 1] saat menggabungkan dua jalur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Himpunan konveks dan berbentuk bintang (star-shaped)</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan kelas besar himpunan di R^n yang langsung terhubung-jalur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keterhubungan-jalur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan sifat bintang untuk membuktikan keterhubungan-jalur bola dan ruang tertusuk.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam keterhubungan-jalur</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Himpunan A ⊆ R^n berbentuk bintang terhadap p ∈ A jika untuk setiap x ∈ A, segmen garis dari p ke x berada dalam A; sambungkan x ke y lewat jalur x → p → y.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterhubungan-jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>A star-shaped ⇒ A terhubung-jalur (konveks ⇒ star-shaped terhadap setiap titiknya).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pilih satu titik pusat p ∈ A, lalu rangkai segmen dari x ke p dengan segmen dari p ke y memakai Bab 5.B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterhubungan-jalur yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: gabungan dua sumbu koordinat {(x, y) : xy = 0} tidak konveks tetapi star-shaped terhadap (0, 0), sehingga terhubung-jalur. Latihan: buktikan S^n \ {N} terhubung-jalur (memakai homeomorfisma ke R^n).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan-jalur. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat kontraktif (contractibility) homotopi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperkuat katalog contoh Bab 3.B. Sumber: Willard, S. (1970), General Topology, Bab 8 §27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap himpunan harus konveks agar terhubung-jalur.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa komponen</h3></summary>
-
+  <summary><h3>D. Keterhubungan-jalur pada produk dan citra kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan stabilitas sifat terhubung-jalur terhadap peta kontinu dan produk Kartesius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian keterhubungan-jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan bahwa jika X terhubung-jalur dan f: X → Y kontinu surjektif, maka Y terhubung-jalur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam keterhubungan-jalur</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Diberikan y_1, y_2 ∈ Y, ambil x_1 ∈ f^{-1}(y_1) dan x_2 ∈ f^{-1}(y_2), hubungkan dengan γ di X, maka f ∘ γ menghubungkan y_1 dan y_2 di Y.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa komponen sebagaimana dirumuskan pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Istilah penyusunnya — memeriksa komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterhubungan-jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>f kontinu surjektif ∧ X terhubung-jalur ⇒ Y terhubung-jalur; ∏ X_α terhubung-jalur ⇔ ∀ α, X_α terhubung-jalur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa komponen diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada produk ∏ X_α, gunakan sifat universal topologi produk: jalur γ(t) = (γ_α(t)) kontinu jika setiap koordinat γ_α kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa komponen dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada memeriksa komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: torus T^2 = S^1 × S^1 dan ruang proyeksi RP^2 terhubung-jalur. Latihan: buktikan R^2 \ A terhubung-jalur jika A himpunan terhitung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterhubungan-jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas lifting jalur (path lifting).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterhubungan-jalur untuk dipakai pada bab berikutnya, "Hubungan dua jenis keterhubungan". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa komponen sebagai bahan mentahnya.</p>
-
+  <p>Sejajar dengan Bab 2.E dan Bab 10.A. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa surjektivitas diperlukan agar Y seluruhnya tercakup oleh f(X).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Contoh ruang terhubung-jalur berdimensi tinggi dan non-metrik</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas daftar contoh ruang terhubung-jalur ke luar R^n.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi ruang kuotien dan topologi kofinit sebagai ruang terhubung-jalur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada himpunan tak hingga X dengan topologi kofinit, ambil dua titik berbeda x, y; setiap fungsi bijektif dari [0, 1] ke subhimpunan tak hingga memuat x dan y bersifat kontinu! (karena prapeta himpunan berhingga adalah himpunan berhingga di [0, 1], yang tertutup!).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi injektif γ: [0, 1] → (X, T_kofinit) kontinu bila X tak terhitung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan fakta bahwa untuk γ injektif, γ^{-1}(F) untuk F berhingga di X selalu berhingga sehingga tertutup di [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: R dengan topologi kofinit terhubung-jalur karena kardinalitas R ≥ |[0, 1]|. Latihan: periksa mengapa ruang kofinit terhitung (seperti N) tidak memuat jalur non-konstan? (Ya, terhitung pun bisa punya jalur jika [0,1] bisa dipetakan kontinu — periksa prapeta himpunan berhingga!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas garis panjang (long line) secara lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dengan kontras tajam terhadap Bab 6. Sumber: Willard, S. (1970), General Topology, Bab 8 §27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap jalur kontinu harus berada di ruang Hausdorff.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Hubungan dua jenis keterhubungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan dua jenis keterhubungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membandingkan keterhubungan dan keterhubungan-jalur, termasuk contoh penyangkal klasik yang memisahkan keduanya.</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Teorema: terhubung-jalur selalu mengakibatkan terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan implikasi satu arah dari keterhubungan-jalur ke keterhubungan umum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian hubungan dua jenis keterhubungan. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan dua jenis keterhubungan.</p>
-
+  <p>Menyelesaikan bukti tiga baris memakai Bab 2.C dan citra kontinu [0, 1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam hubungan dua jenis keterhubungan</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Ambil titik tetap x_0 ∈ X; untuk tiap x ∈ X ada jalur γ_x dari x_0 ke x; maka X = ⋃_{x ∈ X} γ_x([0, 1]) adalah gabungan ruang terhubung yang semuanya memuat x_0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada hubungan dua jenis keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>X terhubung-jalur ⇒ X terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan juga bukti lewat kontradiksi: jika X = U ∪ V pemisahan, pilih x ∈ U dan y ∈ V, maka γ^{-1}(U) dan γ^{-1}(V) memisahkan [0, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: begitu diketahui bola S^n terhubung-jalur, otomatis S^n terhubung. Latihan: tulis ulang bukti memakai karakterisasi fungsi kontinu f: X → {0, 1}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan dua jenis keterhubungan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengklaim kebalikannya berlaku secara umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian hubungan dua jenis keterhubungan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 1 dan Bab 5. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pembanding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan dua jenis keterhubungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyalahartikan implikasi sebagai ekuivalensi 'jika dan hanya jika'.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Kurva sinus topologis (topologist's sine curve)</h3></summary>
+  <p><strong>Catatan:</strong> Membangun contoh tandingan paling terkenal mengenai ruang terhubung yang gagal terhubung-jalur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hubungan dua jenis keterhubungan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan dua jenis keterhubungan.</p>
-
+  <p>Membuktikan bahwa penutup grafik y = sin(1/x) pada (0, 1] terhubung namun tidak terhubung-jalur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hubungan dua jenis keterhubungan</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Definisikan S = {(x, sin(1/x)) : 0 &lt; x ≤ 1} dan S̄ = S ∪ ({0} × [-1, 1]); S adalah citra kontinu (0, 1] sehingga terhubung, maka penutupnya S̄ terhubung oleh Bab 2.B.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada hubungan dua jenis keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>S̄ = cl_{R^2}(S) = S ∪ ({0} × [-1, 1]).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membuktikan tidak ada jalur γ: [0, 1] → S̄ dari (0, 0) ke (1/π, 0), pilih t_0 = sup {t : γ(t) ∈ {0} × [-1, 1]} lalu buat barisan t_n → t_0^+ dengan koordinat y berosilasi antara +1 dan −1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan dua jenis keterhubungan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kurva sinus topologis juga menjadi contoh ruang yang tidak terhubung-jalur lokal pada titik-titik {0} × [-1, 1]. Latihan: verifikasi bahwa (0, y) ∈ cl_{R^2}(S) untuk setiap y ∈ [-1, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan dua jenis keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas Warsaw circle secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan hubungan dua jenis keterhubungan dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan Bab 2.B secara langsung untuk membentuk contoh penyangkal. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira S̄ memiliki pemisahan S dan {0} × [-1, 1] (keduanya tidak terbuka di S̄!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Sisir topologis (comb space) dan variasinya</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan ruang yang terhubung-jalur secara global namun gagal terhubung-jalur lokal pada titik-titik tertentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hubungan dua jenis keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan perilaku comb space dari topologist's sine curve.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hubungan dua jenis keterhubungan</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Comb space K = ([0, 1] × {0}) ∪ ({0} × [0, 1]) ∪ ⋃_{n=1}^∞ ({1/n} × [0, 1]) terhubung-jalur karena semua gigi bertemu di alas [0, 1] × {0}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada hubungan dua jenis keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Deleted comb space K_d = K \ ({0} × (0, 1)) tetap terhubung tetapi gagal terhubung-jalur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tunjukkan titik (0, 1) tidak dapat disambungkan ke (1, 0) di K_d dengan jalur kontinu, namun (0, 1) tetap berada di penutup gigi {1/n} × [0, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bandingkan K (terhubung-jalur) dan K_d (hanya terhubung). Latihan: sketsa lingkungan kecil sekitar (0, 1) pada K untuk melihat tidak adanya lingkungan terhubung yang termuat di bola radius 1/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan dua jenis keterhubungan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strong deformation retract pada comb space.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Mempersiapkan intuisi bagi keterhubungan lokal pada Bab 9. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira keterhubungan-jalur otomatis menjamin keterhubungan-jalur lokal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Kapan kedua pengertian tersebut menjadi ekuivalen</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat tambahan keterhubungan-jalur lokal agar keterhubungan menjamin keterhubungan-jalur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hubungan dua jenis keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan teorema bahwa ruang terhubung dan terhubung-jalur lokal pasti terhubung-jalur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hubungan dua jenis keterhubungan</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Setiap komponen jalur bersifat terbuka bila X terhubung-jalur lokal; karena komplemennya gabungan komponen jalur lain (juga terbuka), maka setiap komponen jalur klopen sehingga hanya ada satu komponen jalur bila X terhubung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan dua jenis keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>(X terhubung ∧ X terhubung-jalur lokal) ⇒ X terhubung-jalur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tunjukkan P(x) (komponen jalur x) terbuka dengan mengambil lingkungan terhubung-jalur U sekitar tiap y ∈ P(x).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: setiap himpunan terbuka terhubung U ⊆ R^n otomatis terhubung-jalur karena bola terbuka B(x, r) ⊆ U selalu terhubung-jalur! Latihan: terapkan teorema ini pada manifold topologis terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan dua jenis keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas syarat ruang Peano.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 6 langsung ke Bab 8 dan Bab 9. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa syarat 'terhubung-jalur lokal' (bukan sekadar 'terhubung lokal') diperlukan untuk implikasi ini.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>E. Contoh ruang terbuka terhubung vs tertutup terhubung di R^n</h3></summary>
+  <p><strong>Catatan:</strong> Meringkas perbedaan praktis saat bekerja dengan domain terbuka versus himpunan tertutup di R^n.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian hubungan dua jenis keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa keterhubungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memutuskan dengan cepat kapan keterhubungan dan keterhubungan-jalur sama di R^n.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam hubungan dua jenis keterhubungan</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Domain terbuka U ⊆ R^n terhubung ⇔ U terhubung-jalur (bahkan polygonal path-connected); tetapi untuk himpunan tertutup seperti kurva sinus topologis S̄, implikasi balik gagal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa keterhubungan sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (latihan memeriksa keterhubungan) diurai lebih dulu, sebab kekeliruan pada hubungan dua jenis keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>U ⊆ R^n terbuka: U terhubung ⇔ U terhubung-jalur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa keterhubungan diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa keterhubungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cek keterbukaan himpunan terlebih dahulu sebelum menyamakan kedua konsep.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa keterhubungan dari awal sampai akhir: rumusan soal, penerapan pakem homologi singular rantai-batas-siklus dan karakteristik Euler pada latihan memeriksa keterhubungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa keterhubungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa keterhubungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: S^1 dan D̄^2 keduanya tertutup dan kebetulan terhubung-jalur, sedangkan S̄ tertutup dan gagal. Latihan: berikan contoh domain terbuka tak konveks yang terhubung-jalur di R^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan dua jenis keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori fungsi kompleks (Cauchy).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan dua jenis keterhubungan untuk dipakai pada bab berikutnya, "Komponen ruang". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa keterhubungan sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 6 dengan aturan praktis analisis. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi ekuivalensi 'terhubung ⇔ terhubung-jalur' ke semua himpunan tertutup di R^2.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Komponen ruang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui himpunan terhubung maksimal; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan komponen ruang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memecah sembarang ruang topologi menjadi partisi potongan-potongan terhubung terbesar.</p>
   <details>
-  <summary><h3>A. Himpunan terhubung maksimal</h3></summary>
-
+  <summary><h3>A. Relasi ekuivalensi keterhubungan pada X</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan relasi x ~ y jika terdapat subruang terhubung C ⊆ X yang memuat x sekaligus y.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan himpunan terhubung maksimal secara tepat dalam rangkaian komponen ruang. Pada akhir subbab, pembaca sanggup membedakan himpunan terhubung maksimal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komponen ruang.</p>
-
+  <p>Membuktikan refleksivitas, simetri, dan transitivitas relasi keterhubungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok himpunan terhubung maksimal dalam komponen ruang</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Refleksif memakai singleton {x}; simetri jelas; transitif memakai Bab 2.C pada C_1 ∪ C_2 yang beririsan di y.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: himpunan terhubung maksimal dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — himpunan terhubung maksimal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen ruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>x ~ y ⇔ ∃ C ⊆ X terhubung dengan x, y ∈ C.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada himpunan terhubung maksimal bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal himpunan terhubung maksimal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kelas ekuivalensi C(x) = {y ∈ X : x ~ y} disebut komponen terhubung (connected component) yang memuat x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi komponen ruang diambil kasus yang memuat himpunan terhubung maksimal, lalu himpunan terhubung maksimal dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data himpunan terhubung maksimal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga himpunan terhubung maksimal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada R \ {0}, terdapat dua kelas ekuivalensi yaitu (−∞, 0) dan (0, ∞). Latihan: tentukan semua komponen dari [0, 1] ∪ (2, 3) ∪ {5}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komponen ruang. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kuasi-komponen (irisan semua himpunan klopen yang memuat x).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, himpunan terhubung maksimal meletakkan bekal bagi seluruh rangkaian komponen ruang. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan komponen ruang dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadikan partisi formal dari gagasan keterhubungan Bab 1. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira komponen hanya terdefinisi untuk ruang metrik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Komponen sebagai subruang terhubung maksimal</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap komponen C(x) sendiri terhubung dan tidak termuat secara ketat dalam subruang terhubung yang lebih besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian komponen ruang. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komponen ruang.</p>
-
+  <p>Menjelaskan kesetaraan antara definisi kelas ekuivalensi dan definisi maksimalitas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam komponen ruang</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>C(x) adalah gabungan semua subruang terhubung yang memuat x; menurut Bab 2.C, C(x) terhubung; bila D ⊇ C(x) terhubung, maka semua y ∈ D memenuhi x ~ y sehingga D = C(x).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen ruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>C komponen X ⇔ C terhubung ∧ (C ⊆ D ⊆ X, D terhubung ⇒ D = C).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memverifikasi A adalah sebuah komponen, buktikan (1) A terhubung, dan (2) tiap superset ketat B ⊃ A tak terhubung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi komponen ruang diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dalam X = R \ {0, 1}, interval (0, 1) terhubung maksimal sehingga merupakan satu komponen. Latihan: buktikan dua komponen berbeda selalu saling lepas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini komponen ruang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Himpunan terhubung maksimal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kardinalitas banyaknya komponen (Bab 16).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Himpunan terhubung maksimal" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan komponen ruang dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat Subbab 7.A dengan sifat maksimal. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan langkah maksimalitas dan menyebut sembarang subruang terhubung sebagai komponen.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Ketertutupan setiap komponen di ruang X</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan sifat fundamental bahwa setiap komponen terhubung selalu merupakan himpunan tertutup di X.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian komponen ruang. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komponen ruang.</p>
-
+  <p>Menggunakan Bab 2.B untuk menyimpulkan cl_X(C) = C.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam komponen ruang</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Karena C terhubung, penutupnya cl_X(C) juga terhubung (Bab 2.B); karena C ⊆ cl_X(C) dan C maksimal, haruslah cl_X(C) = C.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen ruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk setiap komponen C dari X, C selalu tertutup di X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan pernah berasumsi C terbuka bila komponen berjumlah tak hingga!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada Q, tiap singleton {q} adalah komponen yang tertutup di Q, namun {q} tidak terbuka di Q. Latihan: buktikan jika X hanya memiliki berhingga banyak komponen, maka setiap komponen otomatis terbuka (klopen).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam komponen ruang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengklaim keterbukaan komponen di ruang umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menjadi sifat pembeda tajam terhadap Bab 8 (komponen jalur tidak selalu tertutup). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan setiap komponen selalu terbuka seperti pada kasus komponen berhingga.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Ruang terputus total (totally disconnected)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan ruang yang semua komponen terhubungnya berupa himpunan titik tunggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian komponen ruang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan ruang terputus total dari ruang diskret.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam komponen ruang</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>X terputus total jika setiap komponen C(x) = {x}; setiap ruang diskret terputus total, tetapi kebalikannya gagal (Q, R \ Q, C, dan R_ℓ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen ruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>X totally disconnected ⇔ ∀ x ∈ X, C(x) = {x}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tunjukkan untuk dua titik berbeda x ≠ y, ada pemisahan (U, V) bagi X dengan x ∈ U dan y ∈ V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komponen ruang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: himpunan Cantor C adalah ruang kompak metrisabel terputus total tanpa titik terisolasi. Latihan: buktikan produk sewenang-wenang ruang terputus total tetap terputus total.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komponen ruang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang berdimensi nol (zero-dimensional) secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan kembali contoh-contoh Bab 4 di bawah satu istilah baku. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap singleton dalam ruang terputus total harus terbuka.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>E. Invariansi topologis banyaknya komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa homeomorfisma memetakan komponen secara bijektif ke komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian komponen ruang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa keterhubungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggunakan jumlah komponen sebagai invarian topologis untuk membuktikan dua ruang tidak homeomorfik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam komponen ruang</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jika h: X → Y homeomorfisma, maka C komponen di X ⇔ h(C) komponen di Y; akibatnya |π_0(X)| = |π_0(Y)|.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa keterhubungan sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (latihan memeriksa keterhubungan) diurai lebih dulu, sebab kekeliruan pada komponen ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>X ≅ Y ⇒ komponen(X) berkorespondensi 1-1 dengan komponen(Y).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa keterhubungan diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa keterhubungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hapus satu titik (cut-point) dari X dan Y; jika jumlah komponen hasil penghapusan berbeda, maka X ≇ Y!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa keterhubungan dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada latihan memeriksa keterhubungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa keterhubungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa keterhubungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: R tidak homeomorfik dengan R^2 karena menghapus 1 titik memutus R menjadi 2 komponen, sedangkan R^2 \ {p} tetap 1 komponen. Latihan: buktikan interval [0, 1] tidak homeomorfik dengan S^1 memakai penghapusan satu titik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam komponen ruang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas invariansi dimensi Brouwer umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa keterhubungan sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 7 dengan teknik pembeda ruang paling populer (mengait ke Buku 10). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa menghapus titik yang tepat (misal titik interior bukan titik ujung) dapat membedakan [0, 1) dari [0, 1].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian komponen ruang. Pada akhir subbab, pembaca sanggup membedakan memeriksa komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komponen ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam komponen ruang</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa komponen, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (memeriksa komponen) diurai lebih dulu, sebab kekeliruan pada komponen ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komponen ruang yang memuat memeriksa komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada memeriksa komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komponen ruang. Ruang subbab sebelumnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa keterhubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal komponen ruang untuk dipakai pada bab berikutnya, "Komponen jalur". Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Komponen jalur</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan komponen jalur sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mempelajari partisi ruang berdasarkan keterhubungan-jalur beserta sifat keterbukaannya dan perbandingannya dengan komponen.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Relasi ekuivalensi jalur dan definisi komponen jalur</h3></summary>
+  <p><strong>Catatan:</strong> Membentuk partisi X ke dalam kelas-kelas ekuivalensi jalur (path components).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian komponen jalur. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komponen jalur.</p>
-
+  <p>Menuliskan definisi P(x) dan himpunan komponen jalur π_0(X).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam komponen jalur</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Berdasarkan Bab 5.B, x ~_p y jika ada jalur dari x ke y adalah relasi ekuivalensi; kelas P(x) = {y ∈ X : x ~_p y} disebut komponen jalur dari x.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>P(x) adalah subruang terhubung-jalur maksimal yang memuat x.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tunjukkan dua titik dapat dihubungkan jalur untuk menyatukan mereka ke komponen jalur yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komponen jalur yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada GL(n, R), dua komponen jalurnya adalah GL^+(n, R) dan GL^-(n, R). Latihan: tentukan semua komponen jalur dari R^2 \ (sumbu-x).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam komponen jalur. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas struktur grup pada π_0 untuk grup topologis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian komponen jalur. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sejajar dengan Bab 7.A namun memakai relasi jalur. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan begitu saja komponen jalur dengan komponen terhubung pada ruang sewenang-wenang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Setiap komponen jalur termuat di satu komponen terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa partisi komponen jalur merupakan penghalusan (refinement) dari partisi komponen terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian komponen jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan hubungan inklusi P(x) ⊆ C(x) bagi setiap titik x ∈ X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam komponen jalur</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Karena P(x) terhubung-jalur, maka P(x) terhubung (Bab 6.A); karena x ∈ P(x) dan C(x) adalah komponen terhubung maksimal yang memuat x, haruslah P(x) ⊆ C(x).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>∀ x ∈ X, P(x) ⊆ C(x); setiap C(x) adalah gabungan disjoin komponen-komponen jalur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan jumlah komponen jalur versus jumlah komponen terhubung untuk mengidentifikasi ruang patologis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komponen jalur yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada kurva sinus topologis S̄, hanya ada 1 komponen terhubung (S̄ sendiri), namun terdapat 2 komponen jalur: S dan {0} × [-1, 1]! Latihan: verifikasi apakah P((0, 0)) tertutup di S̄.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komponen jalur. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas contoh Warsaw circle.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperjelas contoh Bab 6.B dalam bahasa partisi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan P(x) selalu sama dengan C(x) bila X terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Komponen jalur tidak selalu tertutup maupun terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh komponen jalur yang gagal tertutup sekaligus gagal terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian komponen jalur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menekankan perbedaan sifat topologis antara komponen (selalu tertutup) dan komponen jalur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam komponen jalur</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada kurva sinus topologis S̄, komponen jalur S = {(x, sin(1/x))} terbuka di S̄ namun TIDAK tertutup karena cl(S) = S̄; sebaliknya komponen jalur L = {0} × [-1, 1] tertutup namun TIDAK terbuka di S̄.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam komponen jalur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Berbeda dengan C(x) yang selalu tertutup, P(x) bisa gagal tertutup.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu periksa sifat keterhubungan-jalur lokal sebelum menganggap P(x) terbuka atau tertutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: periksa apakah ada komponen jalur yang tidak terbuka dan tidak tertutup sekaligus (misal pada kurva sinus ganda). Latihan: buktikan jika setiap P(x) terbuka, maka setiap P(x) juga otomatis tertutup (klopen).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini komponen jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi kuotien X/~_p.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Mempertegas kontras terhadap Bab 7.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membuktikan cl(P(x)) = P(x) memakai analogi Bab 7.C (gagal karena penutup ruang terhubung-jalur tidak selalu terhubung-jalur!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Invariansi komponen jalur oleh homeomorfisma</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa peta kontinu membawa komponen jalur ke dalam komponen jalur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian komponen jalur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan bahwa homeomorfisma menginduksi bijeksi π_0(X) → π_0(Y).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam komponen jalur</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jika f: X → Y kontinu dan γ jalur dari x_1 ke x_2, maka f ∘ γ jalur dari f(x_1) ke f(x_2), sehingga f(P(x)) ⊆ P(f(x)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di komponen jalur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>f kontinu ⇒ ada peta terinduksi f_*: π_0(X) → π_0(Y); X ≅ Y ⇒ |π_0(X)| = |π_0(Y)|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan jumlah komponen jalur sebagai pembeda ruang selain jumlah komponen terhubung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang komponen jalur yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: kurva sinus topologis S̄ (2 komponen jalur) tidak homeomorfik dengan interval [0, 1] (1 komponen jalur) meskipun keduanya terhubung! Latihan: buktikan f_* bersifat fungtorial (g ∘ f)_* = g_* ∘ f_*.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini komponen jalur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kategori homotopi secara formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan sifat komponen jalur dengan klasifikasi Buku 10. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira peta kontinu surjektif harus melestarikan jumlah komponen jalur (bisa menyusut/menyatukan komponen).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa komponen</h3></summary>
-
+  <summary><h3>E. Ringkasan kasus khusus: ruang terbuka di R^n dan manifold</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan situasi ideal ketika P(x) dan C(x) berimpit dan keduanya klopen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian komponen jalur. Pada akhir subbab, pembaca sanggup membedakan memeriksa komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam komponen jalur.</p>
-
+  <p>Menerapkan kriteria ekuivalensi pada analisis real dan geometri dasar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam komponen jalur</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pada ruang terhubung-jalur lokal (seperti himpunan terbuka di R^n dan manifold), setiap P(x) terbuka, sehingga klopen, dan berimpit dengan C(x).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa komponen dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (memeriksa komponen) diurai lebih dulu, sebab kekeliruan pada komponen jalur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>X terhubung-jalur lokal ⇒ ∀ x ∈ X, P(x) = C(x) dan bersifat klopen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa komponen bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Identifikasi lingkungan bola kecil terhubung-jalur untuk memastikan partisi ideal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi komponen jalur diambil kasus yang memuat memeriksa komponen, lalu memeriksa komponen dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: himpunan terbuka U ⊆ R^2 berupa gabungan disjoin paling banyak terhitung dari komponen jalur terbuka. Latihan: mengapa komponen dari U ⊆ R^2 terbuka maksimal terhitung? (Karena tiap komponen memuat titik berkoordinat rasional!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam komponen jalur. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas klasifikasi manifold.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal komponen jalur untuk dipakai pada bab berikutnya, "Keterhubungan lokal". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan komponen jalur dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 8 menuju definisi formal sifat lokal pada Bab 9. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa himpunan komponen terbuka disjoin di ruang separabel seperti R^n paling banyak terhitung.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Keterhubungan lokal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterhubungan lokal sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mempelajari sifat keterhubungan dan keterhubungan-jalur pada skala lingkungan kecil di sekitar setiap titik.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Definisi ruang terhubung lokal (locally connected)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan keberadaan basis lingkungan terhubung pada setiap titik x ∈ X.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keterhubungan lokal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan sifat 'terhubung' (global) dari 'terhubung lokal' (basis lingkungan).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam keterhubungan lokal</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>X terhubung lokal di x jika untuk setiap lingkungan terbuka U yang memuat x, terdapat lingkungan terbuka V yang terhubung dengan x ∈ V ⊆ U.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterhubungan lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>X locally connected ⇔ T_X memiliki basis yang terdiri dari himpunan terbuka terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa apakah setiap titik x dan sembarang bola/lingkungan terbuka U memuat sub-lingkungan terbuka terhubung V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterhubungan lokal yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: R^n terhubung lokal karena bola terbuka terhubung membentuk basis; ruang diskret terhubung lokal karena {x} terbuka dan terhubung! Latihan: berikan bukti bahwa R \ {0} terhubung lokal walau tak terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterhubungan lokal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas keterhubungan di suatu titik saja (connected im kleinen).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian keterhubungan lokal. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keterhubungan lokal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam keterhubungan lokal</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada keterhubungan lokal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterhubungan lokal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan lokal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keterhubungan lokal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam keterhubungan lokal</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada keterhubungan lokal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan lokal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Memisahkan sifat lokal dari sifat global. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterhubungan lokal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira 'terhubung lokal' menuntut ruang menjadi terhubung secara global (salah pada ruang diskret dan R \ {0}!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Definisi ruang terhubung-jalur lokal (locally path-connected)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan keberadaan basis lingkungan terbuka yang terhubung-jalur pada tiap titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keterhubungan lokal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi keterhubungan-jalur lokal sebagai syarat kuat bagi ekuivalensi Bab 6.D.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam keterhubungan lokal</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>X terhubung-jalur lokal di x jika setiap lingkungan terbuka U memuat x memiliki lingkungan terbuka V terhubung-jalur dengan x ∈ V ⊆ U.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterhubungan lokal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>X locally path-connected ⇒ X locally connected.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada ruang metrik, cukup periksa bola B(x, r) atau lingkungan lebih kecil di dalam B(x, r) yang terhubung-jalur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: setiap bola terbuka di R^n terhubung-jalur, sehingga setiap subruang terbuka R^n terhubung-jalur lokal. Latihan: periksa apakah Q terhubung lokal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan lokal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang terhubung-lokal-sederhana (semilocally simply connected).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menjadi jembatan dari Bab 9.A ke teorema komponen terbuka. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan 'terhubung' ditambah 'terhubung lokal' sudah cukup untuk menjamin 'terhubung-jalur' (gagal secara umum, lihat counterexample non-metrik).</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>C. Karakterisasi melalui keterbukaan komponen himpunan terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan teorema Munkres 25.3 tentang ciri global keterhubungan lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian keterhubungan lokal. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa keterhubungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterhubungan lokal.</p>
-
+  <p>Mengubah definisi lokal ε-lingkungan menjadi syarat keterbukaan komponen setiap subruang terbuka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam keterhubungan lokal</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>X terhubung lokal ⇔ untuk setiap himpunan terbuka U ⊆ X, setiap komponen terhubung dari U terbuka di X; pernyataan serupa berlaku untuk komponen jalur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa keterhubungan dipahami mengikuti pakem cabang Topologi — separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (latihan memeriksa keterhubungan) diurai lebih dulu, sebab kekeliruan pada keterhubungan lokal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>X locally connected ⇔ (U ∈ T_X ∧ C komponen U) ⇒ C ∈ T_X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa keterhubungan bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa keterhubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk arah (⇒), ambil x ∈ C; pilih lingkungan terbuka terhubung V dengan x ∈ V ⊆ U; karena V terhubung, V ⊆ C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterhubungan lokal diambil kasus yang memuat latihan memeriksa keterhubungan, lalu latihan memeriksa keterhubungan dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa keterhubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa keterhubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: setiap himpunan terbuka U ⊆ R adalah gabungan disjoin terhitung dari interval-interval terbuka. Latihan: gunakan hasil ini untuk membuktikan bahwa ruang terhubung lokal memiliki semua komponen global yang klopen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterhubungan lokal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pewarisan ke himpunan tertutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterhubungan lokal untuk dipakai pada bab berikutnya, "Citra ruang terhubung". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan keterhubungan lokal dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi alat bukti utama pada Bab 8.E dan Bab 17. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa kata 'terbuka' dan mengira komponen subruang tertutup juga harus terbuka.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Contoh ruang gagal terhubung lokal: comb space</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa comb space K gagal terhubung lokal di titik-titik pada gigi kiri selain alas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan secara eksplisit tidak adanya lingkungan terbuka terhubung di dalam bola kecil sekitar (0, 1).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada K, ambil U = K ∩ B((0, 1), 1/2); setiap lingkungan terbuka V ⊆ U yang memuat (0, 1) pasti memotong tak hingga gigi vertikal {1/n} × (1/2, 1] yang tidak saling tersambung di dalam U.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>K terhubung-jalur (global), namun TIDAK terhubung lokal di (0, y) untuk semua y ∈ (0, 1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan argumen garis pemisah horizontal y = c untuk memotong sebuah gigi dari (0, 1) di dalam V.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setiap titik (x, y) di comb space dengan x &gt; 0 atau y = 0 memiliki lingkungan lokal baik, hanya segmen {0} × (0, 1] yang bermasalah. Latihan: bandingkan kegagalan lokal pada comb space dan topologist's sine curve.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ruang Hawaiian earring secara teknis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi studi kasus Bab 6.B dan 6.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat global yang lebih kuat (terhubung-jalur) otomatis menghasilkan sifat lokal yang baik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Stabilitas sifat lokal terhadap subruang terbuka dan peta kuotien</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa konstruksi topologi mana yang melestarikan keterhubungan lokal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahwa subruang terbuka dan citra kuotien mempertahankan sifat lokal, namun citra kontinu biasa bisa gagal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika X terhubung lokal dan U ⊆ X terbuka, maka U terhubung lokal; jika q: X → Y peta kuotien, maka setiap prapeta komponen himpunan terbuka di Y adalah gabungan komponen di X yang terbuka.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>X locally connected ⇒ U terbuka dan ruang kuotien X/~ juga locally connected.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perhatikan bahwa subruang tertutup dari ruang terhubung lokal (seperti comb space di R^2!) TIDAK selalu terhubung lokal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: R^2 terhubung lokal, tetapi subruang tertutupnya K (comb space) dan S̄ (sine curve) gagal terhubung lokal. Latihan: buktikan produk berhingga dua ruang terhubung lokal tetap terhubung lokal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema Hahn–Mazurkiewicz.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 sebelum membahas citra kontinu global Bab 10. Sumber: Willard, S. (1970), General Topology, Bab 8 §27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap keterhubungan lokal adalah sifat herediter bagi semua subruang (gagal pada subruang tertutup!).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Citra ruang terhubung</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan citra ruang terhubung sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membuktikan teorema pelestarian keterhubungan oleh peta kontinu beserta akibat pentingnya pada analisis.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Teorema citra kontinu ruang terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa peta kontinu tidak dapat memutus satu ruang terhubung menjadi dua potongan terpisah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian citra ruang terhubung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan bahwa jika X terhubung dan f: X → Y kontinu, maka f(X) terhubung di Y.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam citra ruang terhubung</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Anggap f(X) = U ∪ V adalah pemisahan; bentuk prapeta A = f^{-1}(U) ∩ X dan B = f^{-1}(V) ∩ X; keduanya terbuka tak kosong saling lepas di X, kontradiksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di citra ruang terhubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>(X terhubung ∧ f kontinu) ⇒ f(X) terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membatasi ruang target, ganti kodomain menjadi subruang f(X) sehingga f: X → f(X) kontinu surjektif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi citra ruang terhubung diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: citra kontinu interval [0, 2π] oleh t ↦ (cos t, sin t) langsung membuktikan S^1 terhubung. Latihan: buktikan bahwa jika f: R → Z kontinu, maka f konstan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini citra ruang terhubung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengklaim bahwa prapeta himpunan terhubung pasti terhubung (salah! lihat Bab 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian citra ruang terhubung. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan citra ruang terhubung dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi inti bukti bagi seluruh sisa Bab 10 dan Bab 17. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa yang dijamin terhubung adalah citra f(X), bukan seluruh kodomain Y jika f tidak surjektif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Teorema Nilai Antara (Intermediate Value Theorem) umum</h3></summary>
+  <p><strong>Catatan:</strong> Menggeneralisasi IVT kalkulus dari interval [a, b] ke sembarang ruang topologi terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian citra ruang terhubung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan bahwa peta kontinu bernilai real pada ruang terhubung selalu melewati seluruh nilai antara f(a) dan f(b).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam citra ruang terhubung</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Jika X terhubung dan f: X → R kontinu dengan f(a) &lt; r &lt; f(b), maka f(X) terhubung di R sehingga berupa interval (Bab 3.A); karena f(a), f(b) ∈ f(X), maka r ∈ f(X).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di citra ruang terhubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>(X terhubung ∧ f: X → R kontinu ∧ f(a) &lt; r &lt; f(b)) ⇒ ∃ c ∈ X : f(c) = r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan untuk membuktikan keberadaan solusi persamaan g(x) = 0 pada domain abstrak seperti S^1 atau matriks GL^+(n, R).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang citra ruang terhubung yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: terdapat titik antipodal pada S^1 yang suhunya sama (g(x) = f(x) − f(−x) pada S^1). Latihan: buktikan bahwa setiap polinom berderajat ganjil atas R mempunyai minimal satu akar real.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini citra ruang terhubung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema Borsuk–Ulam dimensi tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 3.A dan Bab 10.A langsung ke aplikasi klasik. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menerapkan IVT pada ruang tak terhubung seperti R \ {0} (gagal pada f(x) = 1/x).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Teorema titik tetap satu dimensi</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan keberadaan titik tetap bagi setiap fungsi kontinu dari [0, 1] ke dirinya sendiri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian citra ruang terhubung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan IVT umum pada fungsi selisih g(x) = f(x) − x.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam citra ruang terhubung</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Karena f([0, 1]) ⊆ [0, 1], maka g(0) = f(0) ≥ 0 dan g(1) = f(1) − 1 ≤ 0; jika tidak ada kesamaan, IVT menjamin ada c ∈ (0, 1) dengan g(c) = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di citra ruang terhubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>∀ f ∈ C([0, 1], [0, 1]), ∃ c ∈ [0, 1] : f(c) = c.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah masalah persamaan f(x) = x menjadi masalah mencari akar g(x) = f(x) − x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang citra ruang terhubung yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk f(x) = cos(x) pada [0, 1], g(0) = 1 &gt; 0 dan g(1) ≈ −0,46 &lt; 0, sehingga ada titik tetap di (0, 1). Latihan: berikan contoh fungsi kontinu f: (0, 1) → (0, 1) tanpa titik tetap (f(x) = x^2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam citra ruang terhubung. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan Teorema Titik Tetap Brouwer di dimensi n ≥ 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjukkan akibat cepat Bab 10.B pada interval kompak. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira teorema titik tetap juga berlaku pada interval terbuka (0, 1) atau gabungan [0, 1] ∪ [2, 3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Ketidakhomeomorfikan ruang memakai peta kontinu dan citra</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan pemotongan titik dan Teorema Citra Kontinu untuk membedakan ruang topologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian citra ruang terhubung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan S^1 tidak homeomorfik dengan R maupun [0, 1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam citra ruang terhubung</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jika h: S^1 → R homeomorfisma, hapus satu titik p ∈ S^1; S^1 \ {p} masih terhubung, namun h(S^1 \ {p}) = R \ {h(p)} tak terhubung, kontradiksi!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di citra ruang terhubung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>X ≅ Y ⇒ ∀ p ∈ X, X \ {p} terhubung ⇔ Y \ {h(p)} terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan jumlah titik potong (cut-point) yang memutus keterhubungan masing-masing ruang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: huruf 'T' memiliki 1 titik yang bila dihapus memutus ruang menjadi 3 komponen, sedangkan [0, 1] paling banyak 2 komponen sehingga T ≇ [0, 1]. Latihan: bedakan huruf 'X' dan 'Y' secara topologis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam citra ruang terhubung. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas invariansi jumlah dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Memperluas teknik Bab 7.E memakai kontinuitas. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua titik di X harus menjadi titik potong; cukup bandingkan titik maksimum atau eksistensi titik potong.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>E. Sifat peta kontinu terhadap fungsi bernilai Z atau ruang diskret</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpulkan ketunggalan nilai fungsi kontinu dari ruang terhubung ke ruang terputus total.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian citra ruang terhubung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa keterhubungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan setiap fungsi kontinu dari ruang terhubung ke Q atau R_ℓ adalah fungsi konstan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam citra ruang terhubung</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jika f: X → Y kontinu, X terhubung, dan Y terputus total, maka f(X) adalah subruang terhubung di Y sehingga harus termuat dalam satu komponen tunggal {y_0}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa keterhubungan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — latihan memeriksa keterhubungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam citra ruang terhubung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>(X terhubung ∧ Y totally disconnected ∧ f kontinu) ⇒ f konstan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa keterhubungan bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa keterhubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai fakta bahwa komponen tunggal pada ruang terputus total adalah singleton.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi citra ruang terhubung diambil kasus yang memuat latihan memeriksa keterhubungan, lalu latihan memeriksa keterhubungan dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa keterhubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa keterhubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: setiap peta kontinu f: S^1 → Q harus konstan (misalnya selalu bernilai 3/4). Latihan: tentukan semua fungsi kontinu f: R^2 → Z.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini citra ruang terhubung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema lifting ruang peliput.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan citra ruang terhubung dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 10 dengan generalisasi Bab 1.D. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Q tidak bisa menjadi kodomain konstan karena Q padat di R.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian citra ruang terhubung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam citra ruang terhubung</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa komponen dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (memeriksa komponen) diurai lebih dulu, sebab kekeliruan pada citra ruang terhubung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa komponen bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi citra ruang terhubung diambil kasus yang memuat memeriksa komponen, lalu memeriksa komponen dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam citra ruang terhubung. Ruang subbab sebelumnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa keterhubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal citra ruang terhubung untuk dipakai pada bab berikutnya, "Tabel pemeriksaan keterhubungan". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan citra ruang terhubung dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel pemeriksaan keterhubungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui kolom ruang; Kolom status dan komponen; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel pemeriksaan keterhubungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menyusun matriks evaluasi terpadu untuk 10+ ruang standar terhadap empat sifat keterhubungan utama.</p>
   <details>
-  <summary><h3>A. Kolom ruang</h3></summary>
-
+  <summary><h3>A. Kolom evaluasi: terhubung, terhubung-jalur, lokal, dan komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan empat kriteria baku pada tabel rujukan lintas ruang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom ruang secara tepat dalam rangkaian tabel pemeriksaan keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom ruang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merancang kerangka tabel perbandingan yang seragam dan mudah dipindai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom ruang dalam tabel pemeriksaan keterhubungan</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Empat indikator: (1) Terhubung, (2) Terhubung-jalur, (3) Terhubung lokal, (4) Terhubung-jalur lokal; ditambah kolom catatan jumlah komponen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom ruang dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — kolom ruang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel pemeriksaan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tipe evaluasi biner (Ya/Tidak) disertai pengecualian titik bila relevan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom ruang bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom ruang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan urutan logis: uji terhubung-jalur lokal dulu karena paling kuat, lalu periksa relasi implikasinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel pemeriksaan keterhubungan diambil kasus yang memuat kolom ruang, lalu kolom ruang dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom ruang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom ruang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk R^n semua empat indikator bernilai Ya dengan 1 komponen. Latihan: lengkapi baris kosong bagi ruang torus T^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel pemeriksaan keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom status dan komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan kolom kekompakan (dibahas di Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom ruang meletakkan bekal bagi seluruh rangkaian tabel pemeriksaan keterhubungan. Ke depan, hasilnya diteruskan ke "Kolom status dan komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel pemeriksaan keterhubungan dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengintegrasikan seluruh definisi Bab 1, 5, 7, 8, dan 9. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23–25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan kolom 'terhubung' dengan 'terhubung lokal'.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom status dan komponen</h3></summary>
-
+  <summary><h3>B. Baris ruang metrik baku: R, [0,1], S^n, R^n \ {0}, Q, dan C</h3></summary>
+  <p><strong>Catatan:</strong> Mengisi nilai audit untuk enam ruang metrik dasar paling sering muncul di soal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom status dan komponen secara tepat dalam rangkaian tabel pemeriksaan keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom status — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memverifikasi konsistensi hasil Bab 3 dan Bab 4 dalam satu pandangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom status dalam tabel pemeriksaan keterhubungan</li>
-    <li>Pokok komponen pada subbab ini</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>R, [0,1], S^n (n ≥ 1), R^n \ {0} (n ≥ 2): semua Ya. Q dan himpunan Cantor C: semua Tidak (terputus total, komponen berupa singleton).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom status dan komponen dipahami mengikuti pakem cabang Topologi — metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — kolom status; komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel pemeriksaan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>R \ {0}: Terhubung=Tidak, Terhubung-jalur=Tidak, Lokal=Ya, Jalur-Lokal=Ya (2 komponen).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom status dan komponen bertumpu pada pakem cabang ini: homologi singular rantai-batas-siklus dan karakteristik Euler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom status dan komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah tiap titik punya basis lingkungan bola terbuka yang tetap berada di dalam ruang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel pemeriksaan keterhubungan diambil kasus yang memuat kolom status, lalu kolom status dan komponen dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom status dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom status dan komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di Q, setiap lingkungan terbuka memuat dua titik yang terpisah oleh irasional sehingga lokal gagal. Latihan: tambahkan baris bagi GL(2, R).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel pemeriksaan keterhubungan. Ruang subbab sebelumnya ("Kolom ruang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metrik p-adik secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom ruang" sebagai bekal masuk; tanpa bekal itu, kolom status dan komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel pemeriksaan keterhubungan dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memadatkan isi Bab 3–4 untuk ulangan cepat. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23–25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menandai Q sebagai 'terhubung lokal' karena bola di R terhubung (padahal bola di Q terputus!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Baris ruang patologis: S̄, K, K_d, R_ℓ, dan diskret</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan perilaku lima ruang non-standar dalam tabel pemeriksaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel pemeriksaan keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Melihat sekilas perbedaan S̄ (terhubung, bukan jalur), K (jalur, bukan lokal), dan R_ℓ (terputus total, bukan lokal).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel pemeriksaan keterhubungan</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>S̄ (sine curve): Ya/Tidak/Tidak/Tidak (1 C, 2 P). K (comb): Ya/Ya/Tidak/Tidak (1 C, 1 P). K_d (deleted comb): Ya/Tidak/Tidak/Tidak (1 C, 2 P). R_ℓ: Tidak/Tidak/Tidak/Tidak. Diskret (|X|≥2): Tidak/Tidak/Ya/Ya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel pemeriksaan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap perbedaan kolom harus dapat dijelaskan dengan satu contoh titik atau satu pemisahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan baris K dan S̄ sebagai pasangan penguji implikasi saat lupa arah teorema.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel pemeriksaan keterhubungan diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ruang diskret adalah contoh utama ruang tak terhubung yang tetap terhubung-jalur lokal. Latihan: verifikasi keempat nilai untuk ruang indiskret (|X| ≥ 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel pemeriksaan keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom status dan komponen") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan topologi order pada R^2 (lexicographic order).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom status dan komponen" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel pemeriksaan keterhubungan dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi rujukan cepat bagi Bab 12 dan latihan Bab 13–14. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24–25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang terputus total selalu gagal terhubung lokal (gagal pada ruang diskret!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Tabel pelestarian oleh konstruksi: subruang, produk, kuotien, dan peta</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum operasi topologi mana yang menjaga keterhubungan, jalur, dan sifat lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel pemeriksaan keterhubungan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel pemeriksaan keterhubungan.</p>
-
+  <p>Mencegah pemakaian teorema pewarisan yang salah saat mengerjakan pembuktian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel pemeriksaan keterhubungan</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Subruang umum: semua gagal. Subruang terbuka: lokal Ya. Produk sewenang-wenang: terhubung &amp; jalur Ya, lokal hanya berhingga (atau semua kecuali berhingga terhubung). Citra kontinu: terhubung &amp; jalur Ya, lokal Tidak. Kuotien: semua Ya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel pemeriksaan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Stabilitas sifat bergantung pada jenis konstruksi (subruang, produk, citra, kuotien).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rujuk baris tabel ini sebelum mengklaim sifat otomatis turun ke subruang atau naik ke produk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel pemeriksaan keterhubungan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem homologi singular rantai-batas-siklus dan karakteristik Euler diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: citra kuotien melestarikan ketiga sifat (terhubung, jalur, lokal). Latihan: berikan contoh subruang dari R yang gagal terhubung dan gagal terhubung lokal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel pemeriksaan keterhubungan. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat kompak (Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Buku 08 (konstruksi) dengan Buku 11 (keterhubungan). Sumber: Willard, S. (1970), General Topology, Bab 8 §26–27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira citra kontinu selalu melestarikan keterhubungan lokal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa komponen</h3></summary>
-
+  <summary><h3>E. Daftar periksa sebelum menjawab soal pembuktian</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan alur kerja 4 langkah untuk memilih metode pembuktian keterhubungan paling singkat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian tabel pemeriksaan keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membiasakan pembaca memeriksa jalur tercepat (citra/penutup/produk) sebelum mencoba kontradiksi mentah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam tabel pemeriksaan keterhubungan</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Urutan: (1) Bisakah ditulis sebagai citra kontinu ruang terhubung? (2) Bisakah ditulis sebagai penutup? (3) Gabungan beririsan? (4) Produk? Jika gagal, baru gunakan definisi pemisahan (U, V).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa komponen, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — memeriksa komponen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel pemeriksaan keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Checklist diagnostik 4 tingkat pembuktian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tanyakan juga saat membuktikan tak terhubung: adakah peta kontinu ke ruang tak terhubung seperti R \ {0} atau {0, 1}?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel pemeriksaan keterhubungan yang memuat memeriksa komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada memeriksa komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk membuktikan S^1 terhubung, langkah (1) selesai dalam 1 kalimat memakai t ↦ (cos t, sin t). Latihan: pilih langkah tercepat untuk membuktikan {(x, y) : x^2 + y^2 ≥ 1} terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel pemeriksaan keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan rigor penulisan bukti formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel pemeriksaan keterhubungan untuk dipakai pada bab berikutnya, "Kesalahan umum keterhubungan". Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 11 menuju katalog miskonsepsi Bab 12. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membangun argumen kontradiksi panjang padahal ruang adalah citra kontinu dari [0, 1].</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum keterhubungan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui menyimpulkan terhubung dari banyak titik; Mencampur terhubung dan terhubung-jalur; Salah menentukan komponen; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum keterhubungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membongkar lima jebakan penalaran paling sering terjadi saat membuktikan atau menyangkal keterhubungan.</p>
   <details>
-  <summary><h3>A. Menyimpulkan terhubung dari banyak titik</h3></summary>
-
+  <summary><h3>A. Mengira irisan dua himpunan terhubung selalu terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan contoh tandingan geometris bahwa irisan A ∩ B dapat terputus menjadi dua bagian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan terhubung dari banyak titik secara tepat dalam rangkaian kesalahan umum keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan terhubung dari banyak titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membantah klaim salah 'A, B terhubung ⇒ A ∩ B terhubung'.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan terhubung dari banyak titik dalam kesalahan umum keterhubungan</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ambil dua lengkungan setengah lingkaran atas dan bawah pada S^1 yang saling bertumpuk tipis di sekitar (−1, 0) dan (1, 0); masing-masing terhubung tetapi irisannya terdiri dari dua busur disjoin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan terhubung dari banyak titik sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan terhubung dari banyak titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>A, B terhubung ⇏ A ∩ B terhubung (bahkan jika A ∩ B ≠ ∅).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan terhubung dari banyak titik diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan terhubung dari banyak titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji pula dua interval melingkar atau dua pita berbentuk huruf U yang disusun berhadapan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan terhubung dari banyak titik dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada menyimpulkan terhubung dari banyak titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan terhubung dari banyak titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan terhubung dari banyak titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada S^1, U_1 = S^1 \ {(0, −1)} dan U_2 = S^1 \ {(0, 1)} keduanya terhubung, namun U_1 ∩ U_2 = S^1 \ {(0, ±1)} terpecah menjadi dua komponen! Latihan: cari contoh di R^2 menggunakan dua himpunan tertutup tak konveks.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mencampur terhubung dan terhubung-jalur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengecualian untuk himpunan konveks di R^n (irisan konveks tetap konveks).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyimpulkan terhubung dari banyak titik meletakkan bekal bagi seluruh rangkaian kesalahan umum keterhubungan. Ke depan, hasilnya diteruskan ke "Mencampur terhubung dan terhubung-jalur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan terhubung dari banyak titik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mencampur terhubung dan terhubung-jalur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur terhubung dan terhubung-jalur secara tepat dalam rangkaian kesalahan umum keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencampur terhubung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur terhubung dalam kesalahan umum keterhubungan</li>
-    <li>Pokok terhubung-jalur pada subbab ini</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur terhubung dan terhubung-jalur dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Pembaca dikenalkan pada kosakata pokoknya — mencampur terhubung; terhubung-jalur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur terhubung dan terhubung-jalur bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur terhubung dan terhubung-jalur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keterhubungan diambil kasus yang memuat mencampur terhubung, lalu mencampur terhubung dan terhubung-jalur dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur terhubung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur terhubung dan terhubung-jalur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keterhubungan. Ruang subbab sebelumnya ("Menyimpulkan terhubung dari banyak titik") dan subbab berikutnya ("Salah menentukan komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan terhubung dari banyak titik" sebagai bekal masuk; tanpa bekal itu, mencampur terhubung dan terhubung-jalur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menentukan komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum keterhubungan dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah menentukan komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menentukan komponen secara tepat dalam rangkaian kesalahan umum keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah menentukan komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menentukan komponen dalam kesalahan umum keterhubungan</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menentukan komponen sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — salah menentukan komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menentukan komponen diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah menentukan komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menentukan komponen dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada salah menentukan komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menentukan komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menentukan komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum keterhubungan. Ruang subbab sebelumnya ("Mencampur terhubung dan terhubung-jalur") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur terhubung dan terhubung-jalur" sebagai bekal masuk; tanpa bekal itu, salah menentukan komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menentukan komponen sebagai bahan mentahnya.</p>
-
+  <p>Menyeimbangkan aturan gabungan Bab 2.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menentukan komponen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum keterhubungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan sifat irisan himpunan konveks dengan sifat irisan sembarang himpunan terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>B. Mengira prapeta himpunan terhubung oleh peta kontinu terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan contoh tandingan fungsi f(x) = x^2 dan proyeksi diskret.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum keterhubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan prapeta f^{-1}(B) bisa terputus meskipun f kontinu dan B terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum keterhubungan</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pada f(x) = x^2 dari R ke R, himpunan B = [1, 4] terhubung namun f^{-1}([1, 4]) = [−2, −1] ∪ [1, 2] tak terhubung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Topologi — separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>f kontinu ∧ B terhubung ⇏ f^{-1}(B) terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan f(x) = sin(x) dengan B = {0} (prapeta = πZ) atau f(x) = x^2 dengan B = [1, 4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keterhubungan diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk f: R^2 → R, f(x, y) = x^2 − y^2, prapeta f^{-1}({1}) adalah hiperbola dengan dua cabang terpisah! Latihan: sebutkan syarat tambahan (misal f homeomorfisma) agar prapeta tetap terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menentukan komponen") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas monotone maps.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menentukan komponen" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum keterhubungan dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membedakan arah maju (Bab 10.A) dari arah mundur. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kata 'kontinu' otomatis mengawetkan keterhubungan saat mengambil prapeta f^{-1}.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Mengira interior himpunan terhubung tetap terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar kesalahan analogi terhadap Bab 2.B (penutup himpunan terhubung).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan contoh dua cakram tertutup yang bersinggungan di satu titik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum keterhubungan</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Ambil A = B̄((−1, 0), 1) ∪ B̄((1, 0), 1) ⊆ R^2; A terhubung karena beririsan di (0, 0), namun int_{R^2}(A) = B((−1, 0), 1) ∪ B((1, 0), 1) kehilangan titik (0, 0) sehingga tak terhubung!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keterhubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>A terhubung ⇏ int_X(A) terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bentuklah dua daerah tertutup beririsan pada tepat satu titik batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum keterhubungan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: demikian pula pada garis real tidak mungkin terjadi untuk R, tetapi pada R^2 contoh dua cakram atau dua persegi yang bertemu di satu sudut langsung mematahkan klaim. Latihan: periksa apakah batas ∂A suatu himpunan terhubung harus terhubung (tidak! lihat annulus).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum keterhubungan. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi aljabar domain Jordan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum keterhubungan untuk dipakai pada bab berikutnya, "Latihan keterhubungan". Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kontras langsung terhadap Bab 2.B. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap karena penutup melestarikan keterhubungan, maka interior dan batas juga demikian.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menulis pemisahan tanpa memeriksa syarat terbuka di subruang</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan kembali ketelitian syarat U, V ∈ T_Y ketika menguji subruang Y ⊆ X.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghindari pemisahan palsu yang memakai himpunan tidak terbuka pada Y.</p>
+  <h4>Poin bahasan</h4>
+  <p>Banyak kesalahan terjadi saat menulis [0, 1] = [0, 1/2] ∪ (1/2, 1] dan mengira ini pemisahan karena saling lepas; padahal [0, 1/2] tidak terbuka di [0, 1]!</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemisahan wajib: U, V ∈ T_Y (terbuka relatif di Y).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu tuliskan secara eksplisit U = Y ∩ U' dengan U' terbuka di X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kesalahan klasik pada S̄ = S ∪ ({0} × [-1, 1]) yang memperlakukan kedua potongan sebagai himpunan terbuka di S̄. Latihan: periksa apakah (−∞, 0] dan (0, ∞) memisahkan R.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemisahan tertutup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengingatkan kembali Bab 1.A dan 1.E. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Cukup memeriksa U ∩ V = ∅ dan U ∪ V = Y tanpa membuktikan U dan V sama-sama terbuka di Y.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menyamakan 'padat', 'terputus total', dan 'diskret' secara keliru</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan tiga istilah berbeda yang sering tertukar saat menganalisis Q dan C.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyajikan trik uji cepat memakai singleton dan titik potong untuk memisahkan ketiga konsep.</p>
+  <h4>Poin bahasan</h4>
+  <p>Q padat di R namun terputus total (bukan terhubung); Q dan C terputus total namun tidak diskret (tidak ada titik terisolasi).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga properti terpisah: padat (cl = X), diskret ({x} ∈ T), terputus total (C(x) = {x}).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa masing-masing definisi terpisah tanpa menarik implikasi di antara ketiganya kecuali Diskret ⇒ Terputus total.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada R^2, Q^2 padat tetapi terputus total; Z diskret dan tidak padat di R. Latihan: apakah ada ruang terhubung sekaligus diskret? (Hanya singleton atau ∅!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ruang sempurna (perfect sets).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 sebelum masuk ke paket latihan Bab 13–14. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23 &amp; §27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap 'tidak diskret' berarti 'pasti terhubung'.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan keterhubungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui soal selang; Soal gabungan himpunan; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan keterhubungan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Kumpulan latihan bertahap dari verifikasi pemisahan langsung hingga pembuktian teorema abstrak.</p>
   <details>
-  <summary><h3>A. Soal selang</h3></summary>
-
+  <summary><h3>A. Latihan tingkat 1: identifikasi pemisahan eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan pasangan terbuka (U, V) yang sah pada subruang R dan R^2.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal selang secara tepat dalam rangkaian latihan keterhubungan. Pada akhir subbab, pembaca sanggup membedakan soal selang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan keterhubungan.</p>
-
+  <p>Menyelesaikan 4 soal pemisahan cepat dengan memeriksa seluruh syarat Bab 1.A.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal selang dalam latihan keterhubungan</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Uji himpunan: (1) [0, 1) ∪ (1, 2], (2) {(x, y) : xy = 1}, (3) {(x, y) : y^2 − x^2 = 1}, (4) Z ⊂ R.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal selang sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (soal selang) diurai lebih dulu, sebab kekeliruan pada latihan keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jawaban sah wajib mencantumkan U, V, bukti terbuka di subruang, tak kosong, disjoin, dan gabungan = Y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal selang diringkas oleh pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal selang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada R^2, gunakan garis lurus ax + by = c atau kurva kontinu f(x, y) = 0 untuk memisahkan kedua sisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal selang dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada soal selang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal selang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal selang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kunci: hiperbola xy = 1 dipisahkan oleh U = {(x, y) ∈ H : x &gt; 0} dan V = {(x, y) ∈ H : x &lt; 0}. Latihan: pisahkan parabola y^2 − x^2 = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan keterhubungan. Ruang subbab berikutnya ("Soal gabungan himpunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas komponen jalur pada tahap ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal selang meletakkan bekal bagi seluruh rangkaian latihan keterhubungan. Ke depan, hasilnya diteruskan ke "Soal gabungan himpunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal selang sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan Bab 1.A dan 1.E secara langsung. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis pemisahan tanpa membuktikan keduanya tak kosong.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal gabungan himpunan</h3></summary>
-
+  <summary><h3>B. Latihan tingkat 2: bukti memakai penutup dan gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih strategi Bab 2.B dan 2.C tanpa menggunakan definisi mentah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal gabungan himpunan secara tepat dalam rangkaian latihan keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal gabungan himpunan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyelesaikan bukti keterhubungan 3 ruang geometri menggunakan teorema konstruktif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal gabungan himpunan dalam latihan keterhubungan</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Buktikan terhubung: (1) R^2 \ (lingkaran S^1)? Tidak — pisahkan! (2) R^2 \ {(0, 0)}, (3) R^2 \ {(x, 0) : x ∈ Q}?</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal gabungan himpunan sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — soal gabungan himpunan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Gunakan penutup A ⊆ B ⊆ cl(A) atau gabungan keluarga ⋃ A_α dengan irisan tak kosong.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal gabungan himpunan diringkas oleh pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal gabungan himpunan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk R^2 \ (himpunan terhitung A), tunjukkan dua titik x, y dapat disambungkan oleh salah satu dari tak terhitung banyak garis patah dua segmen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal gabungan himpunan dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada soal gabungan himpunan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal gabungan himpunan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal gabungan himpunan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kunci: R^2 \ A terhubung-jalur (sehingga terhubung) bila A terhitung. Latihan: buktikan R^2 \ ({0} × [0, 1]) terhubung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal selang") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak meminta bukti kasus R^n umum untuk n ≥ 3 pada latihan wajib.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal selang" sebagai bekal masuk; tanpa bekal itu, soal gabungan himpunan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal gabungan himpunan sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat penguasaan Bab 2.B–2.D. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23–24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mencari pemisahan untuk ruang yang sebenarnya terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan tingkat 3: pembuktian dengan peta kontinu dan IVT</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan Bab 10.A dan 10.B pada ruang abstrak dan fungsi real.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan keterhubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyelesaikan soal keberadaan titik dan pembuktian ketidakberhubungan memakai citra kontinu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan keterhubungan</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Soal: (1) Jika X terhubung dan f: X → R kontinu dengan f(x) ∈ Q untuk semua x, buktikan f konstan. (2) Buktikan tidak ada fungsi kontinu surjektif [0, 1] → {0, 1}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Gunakan sifat citra kontinu f(X) terhubung digabung dengan struktur R atau {0, 1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk soal (1), jika f tak konstan maka f(X) memuat interval non-trivial yang pasti berisi bilangan irasional, kontradiksi!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan keterhubungan diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kunci: f(x) ∈ Q dengan f kontinu pada ruang terhubung ⇒ f konstan. Latihan: buktikan terdapat titik x ∈ S^1 dengan f(x) = f(−x) untuk setiap f: S^1 → R kontinu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan keterhubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal gabungan himpunan") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas Borsuk–Ulam untuk S^2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal gabungan himpunan" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan keterhubungan dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 10 ke latihan pemecahan masalah. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira domain harus berupa [0, 1] untuk memakai argumen IVT.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan tingkat 4: keterhubungan dalam topologi tak baku</h3></summary>
+  <p><strong>Catatan:</strong> Menguji pemahaman abstrak pada topologi kofinit, Sierpiński, dan limit bawah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memeriksa keterhubungan ruang ketika intuisi Euclid tidak lagi berlaku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan keterhubungan</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tentukan keterhubungan: (1) ruang komplemen terhitung (cocountable) pada R, (2) ruang topologi inklusi titik {p}, (3) R × R_ℓ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan keterhubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selalu kembali ke definisi T_X dan irisan dua himpunan terbuka tak kosong.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada topologi cocountable di R, dua himpunan terbuka tak kosong selalu beririsan karena gabungan dua himpunan terhitung tetap terhitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan keterhubungan yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kunci: topologi inklusi titik p terhubung karena setiap himpunan terbuka tak kosong memuat p! Latihan: periksa keterhubungan topologi eksklusi titik p.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan keterhubungan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi Zariski skema.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melatih ketahanan abstraksi topologi di luar ruang metrik. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan intuisi jarak Euclid pada ruang non-metrik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>E. Latihan proyek kecil: membuktikan teorema ruang terhubung dari aksioma</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun ulang satu bukti mandiri mengenai keterhubungan himpunan terbuka terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian latihan keterhubungan. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa keterhubungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan keterhubungan.</p>
-
+  <p>Menuliskan bukti lengkap bahwa jika A ⊆ X terhubung dan C komponen, apakah A terhubung jika hanya beririsan dengan batas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam latihan keterhubungan</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Proyek: buktikan jika Y ⊆ X terhubung dan A ⊆ X memenuhi Y ∩ A ≠ ∅ dan Y ∩ (X \ A) ≠ ∅, maka Y memotong batas ∂A.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa keterhubungan dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (latihan memeriksa keterhubungan) diurai lebih dulu, sebab kekeliruan pada latihan keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Y terhubung ∧ Y ∩ A ≠ ∅ ∧ Y ∩ (X \ A) ≠ ∅ ⇒ Y ∩ ∂A ≠ ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa keterhubungan bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa keterhubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bukti kontradiksi: jika Y ∩ ∂A = ∅, maka Y ⊆ int(A) ∪ int(X \ A) membentuk pemisahan bagi Y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan keterhubungan diambil kasus yang memuat latihan memeriksa keterhubungan, lalu latihan memeriksa keterhubungan dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa keterhubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa keterhubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kunci: teorema ini adalah versi topologis murni dari Teorema Nilai Antara! Latihan: terapkan teorema ini pada daerah cakram terbuka dan himpunan A = {(x, y) : x &gt; 0}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan keterhubungan. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori dimensi Lebesgue.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan keterhubungan dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 13 dengan satu teorema kecil bernilai tinggi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa ∂A = X \ (int(A) ∪ int(X \ A)).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian latihan keterhubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam latihan keterhubungan</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa komponen dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (memeriksa komponen) diurai lebih dulu, sebab kekeliruan pada latihan keterhubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa komponen bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan keterhubungan diambil kasus yang memuat memeriksa komponen, lalu memeriksa komponen dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan keterhubungan. Ruang subbab sebelumnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa keterhubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan keterhubungan untuk dipakai pada bab berikutnya, "Latihan komponen". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan keterhubungan dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui soal garis tanpa satu titik; Soal dua cakram; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan komponen sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Berfokus pada penghitungan, karakterisasi, dan pembedaan komponen terhubung maupun komponen jalur.</p>
   <details>
-  <summary><h3>A. Soal garis tanpa satu titik</h3></summary>
-
+  <summary><h3>A. Menentukan komponen dan komponen jalur ruang bagian R dan R^2</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pendataan tepat komponen dari himpunan campuran interval, titik, dan kurva.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal garis tanpa satu titik secara tepat dalam rangkaian latihan komponen. Pada akhir subbab, pembaca sanggup membedakan soal garis tanpa satu titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan komponen.</p>
-
+  <p>Menulis partisi lengkap suatu subruang menjadi komponen terhubung dan komponen jalur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal garis tanpa satu titik dalam latihan komponen</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Uji ruang: (1) A = (0, 1) ∪ {1} ∪ [2, 3) ∪ {4}, (2) B = {(x, y) ∈ R^2 : x ∈ Z}, (3) C = {(x, y) ∈ R^2 : xy = 0}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal garis tanpa satu titik, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — soal garis tanpa satu titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Periksa apakah titik batas seperti {1} bergabung ke (0, 1) menjadi [0, 1]? Ya, (0, 1) ∪ {1} = (0, 1] terhubung!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal garis tanpa satu titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal garis tanpa satu titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gabungkan dulu setiap subhimpunan yang bersinggungan dengan penutup atau beririsan langsung sebelum menghitung komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan komponen yang memuat soal garis tanpa satu titik: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada soal garis tanpa satu titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal garis tanpa satu titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal garis tanpa satu titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kunci: B = ⋃_{n ∈ Z} ({n} × R) memiliki terhitung banyak komponen vertikal yang masing-masing terbuka di B. Latihan: tentukan semua komponen dari R \ Z.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan komponen. Ruang subbab berikutnya ("Soal dua cakram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang Cantor berlapis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal garis tanpa satu titik meletakkan bekal bagi seluruh rangkaian latihan komponen. Ke depan, hasilnya diteruskan ke "Soal dua cakram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan Bab 7.B–7.C pada contoh konkret. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung (0, 1) dan {1} sebagai dua komponen terpisah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal dua cakram</h3></summary>
-
+  <summary><h3>B. Membuktikan apakah suatu komponen bersifat terbuka atau tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketelitian antara sifat universal tertutup dan keterbukaan kondisional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua cakram secara tepat dalam rangkaian latihan komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal dua cakram tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menganalisis dua contoh komponen: satu klopen, satu tertutup tetapi gagal terbuka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua cakram dalam latihan komponen</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pada B = {(x, y) : x ∈ Z}, tiap garis vertikal {n} × R terbuka sekaligus tertutup; pada H = ({0} × R) ∪ ⋃_{n=1}^∞ ({1/n} × R), garis {0} × R tertutup tetapi TIDAK terbuka di H.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua cakram, dibaca persis dalam pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — soal dua cakram — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Periksa apakah titik di komponen memiliki lingkungan terbuka yang tidak memotong komponen lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua cakram.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua cakram, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan barisan titik di komponen tetangga yang konvergen ke titik komponen target untuk menyangkal keterbukaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan komponen yang memuat soal dua cakram: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada soal dua cakram baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua cakram diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua cakram, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh kunci: pada H, barisan (1/n, 0) → (0, 0) sehingga setiap bola sekitar (0, 0) memuat komponen lain. Latihan: uji keterbukaan komponen {0} di subruang {0} ∪ {1/n : n ≥ 1} ⊂ R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan komponen. Ruang subbab sebelumnya ("Soal garis tanpa satu titik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang komponen ekstremal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal garis tanpa satu titik" sebagai bekal masuk; tanpa bekal itu, soal dua cakram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperdalam Bab 7.C dan 8.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira komponen yang berupa garis lurus selalu terbuka di subruang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan membandingkan komponen vs komponen jalur</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi ruang yang jumlah komponen terhubungnya lebih kecil daripada komponen jalurnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan komponen. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan komponen.</p>
-
+  <p>Menyelesaikan perhitungan C(x) dan P(x) pada variasi kurva sinus topologis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan komponen</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bandingkan: (1) S̄ = S ∪ ({0} × [-1, 1]), (2) Warsaw circle W (S̄ ditutup busur luar menghubungkan (0, 0) ke (1, sin 1)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada W, semua titik terhubung oleh satu komponen terhubung dan juga satu komponen jalur! Periksa mengapa W tetap gagal terhubung lokal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu periksa keberadaan jalur menuju segmen vertikal {0} × [-1, 1] dari luar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kunci: pada S̄, |komponen| = 1 tetapi |komponen jalur| = 2; pada dua kurva sinus berhadapan, |komponen| = 1 tetapi |komponen jalur| = 3. Latihan: periksa apakah W terhubung-jalur (ya!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan komponen. Ruang subbab sebelumnya ("Soal dua cakram") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas grup fundamental Warsaw circle.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua cakram" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan Bab 6.B dan Bab 8.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24–25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menambahkan busur luar pada S̄ membuat ruang menjadi terhubung lokal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan membuktikan ketidakhomeomorfikan memakai cut-point</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan jumlah komponen hasil penghapusan satu atau dua titik untuk membedakan ruang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan koleksi huruf topologis {I, L, O, T, X, Y, 8}.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan komponen</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Hapus titik cabang berderajat ≥ 3: 'X' memiliki titik yang memutus jadi 4 komponen; 'T' dan 'Y' jadi 3; 'I' dan 'L' paling banyak 2; 'O' butuh 2 titik untuk terputus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Topologi — kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Klasifikasi hingga homeomorfisma pada huruf tersebut: {I, L}, {T, Y}, {X}, {O}, {8}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: homologi singular rantai-batas-siklus dan karakteristik Euler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung jumlah maksimum komponen setelah menghapus 1 titik: k_1(X) = 4, k_1(T) = 3, k_1(I) = 2, k_1(O) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan komponen diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh kunci: 'I' dan 'L' homeomorfik karena keduanya homeomorfik ke [0, 1]. Latihan: pisahkan huruf 'P', 'A', dan 'H' dengan argumen komponen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas invarian Euler untuk graf kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan komponen dengan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempraktikkan Bab 7.E dan Bab 10.D secara menyenangkan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa ketebalan tinta huruf diabaikan dalam model graf 1-dimensi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa komponen</h3></summary>
-
+  <summary><h3>E. Latihan pembuktian sifat komponen ruang hasil produk</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa komponen produk adalah produk dari komponen masing-masing faktor.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian latihan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan C((x, y)) = C(x) × C(y) pada ruang produk X × Y.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam latihan komponen</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pertama C(x) × C(y) terhubung (Bab 2.E) dan memuat (x, y) sehingga ⊆ C((x, y)); sebaliknya proyeksi π_1(C((x, y))) terhubung dan memuat x sehingga ⊆ C(x), serupa untuk π_2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa komponen sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa komponen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>C_X×Y((x, y)) = C_X(x) × C_Y(y).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa komponen diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan metode dua arah inklusi: produk komponen terhubung, dan proyeksi komponen terhubung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa komponen dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada memeriksa komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh kunci: pada R_ℓ × R_ℓ, setiap komponen adalah {(x)} × {(y)} = {(x, y)} sehingga terputus total. Latihan: perluas bukti ke produk sewenang-wenang ∏ X_α.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas komponen dari ruang kuotien.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan komponen untuk dipakai pada bab berikutnya, "Soal cerita daerah yang menyambung". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa komponen sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 14 dengan memperluas Bab 2.E ke tingkat komponen. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira komponen produk harus memiliki indeks yang sama di kedua faktor.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita daerah yang menyambung</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui membaca data; Memeriksa; Menyimpulkan; Menyusun catatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita daerah yang menyambung sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerjemahkan persoalan aplikasi spasial, navigasi, dan analisis ke dalam model keterhubungan topologi.</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Memodelkan peta wilayah dan terusan penghubung</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah sketsa pulau, kanal, dan jembatan menjadi gabungan subruang terbuka/tertutup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita daerah yang menyambung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan apakah dua lokasi berada pada komponen jalur yang sama setelah beberapa jalur ditutup.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita daerah yang menyambung</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Wilayah dimodelkan sebagai subruang terbuka U ⊆ R^2; menutup jalan sama dengan membuang himpunan tertutup F dari U dan menguji keterhubungan U \ F.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita daerah yang menyambung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Aksesibilitas fisik kontinu = kesamaan komponen jalur di U \ F.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Identifikasi apakah F memotong U dari satu batas luar ke batas luar lain (membentuk pemisahan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita daerah yang menyambung diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cakram taman D^2 tetap terhubung meski satu air mancur titik dibuang, tetapi terputus bila satu tembok garis penuh membelah cakram. Latihan: modelkan dua gedung dengan jembatan layang sebagai gabungan dua ruang terhubung-jalur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita daerah yang menyambung. Ruang subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma pencarian jalur terpendek graf (Matematika Diskrit).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita daerah yang menyambung. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita daerah yang menyambung dengan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita daerah yang menyambung. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita daerah yang menyambung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita daerah yang menyambung</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita daerah yang menyambung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita daerah yang menyambung. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita daerah yang menyambung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita daerah yang menyambung</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita daerah yang menyambung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita daerah yang menyambung yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita daerah yang menyambung. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Menyusun catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun catatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun catatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun catatan secara tepat dalam rangkaian soal cerita daerah yang menyambung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun catatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun catatan dalam soal cerita daerah yang menyambung</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun catatan sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — menyusun catatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita daerah yang menyambung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun catatan diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun catatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun catatan dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada menyusun catatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun catatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun catatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita daerah yang menyambung. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun catatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun catatan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan konsep Bab 5 dan Bab 8 ke intuisi fisik. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun catatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita daerah yang menyambung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira titik persinggungan tunggal yang berstatus batas selalu bisa dilewati pada daerah terbuka.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Menghindari singularitas dalam bidang gerak robot</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis ruang konfigurasi robot dengan titik halangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita daerah yang menyambung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan apakah lengan robot 2-sendi memiliki ruang konfigurasi yang terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita daerah yang menyambung</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dua sudut rotasi (θ_1, θ_2) tanpa batas membentuk torus T^2 = S^1 × S^1 yang terhubung-jalur; menambahkan larangan garis lurus θ_1 = θ_2 memotong torus menjadi silinder terbuka yang tetap terhubung!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita daerah yang menyambung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konfigurasi bebas = (S^1 × S^1) \ F.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gambarkan torus sebagai persegi [0, 2π]^2 dengan sisi berhadapan direkatkan lalu buang kurva halangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada persegi [0, 2π]^2, membuang diagonal utama y = x menyisakan satu pita silinder tunggal karena tepi atas dan bawah direkatkan! Latihan: berapa komponen tersisa jika dua garis paralel θ_1 − θ_2 = 0 dan θ_1 − θ_2 = π dibuang?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita daerah yang menyambung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun catatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perencanaan lintasan optimal (motion planning).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun catatan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita daerah yang menyambung untuk dipakai pada bab berikutnya, "Menaksir banyak komponen". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menunjukkan kekuatan model ruang kuotien Bab 3.D. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita daerah yang menyambung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melihat persegi [0, 2π]^2 tanpa merekatkan tepinya sehingga salah mengira torus terbelah dua oleh satu diagonal.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Teorema titik suhu sama (antipodal) di sepanjang ekuator</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan Teorema Nilai Antara umum pada model distribusi suhu kontinu sepanjang lingkaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa selalu ada dua titik berseberangan pada ekuator bumi yang bersuhu tepat sama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Modelkan ekuator sebagai S^1 dan suhu sebagai peta kontinu T: S^1 → R; definisikan g(x) = T(x) − T(−x); karena g(−x) = −g(x), maka g(x_0) dan g(−x_0) berlawanan tanda sehingga IVT menjamin ada c dengan g(c) = 0.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>∀ T ∈ C(S^1, R), ∃ c ∈ S^1 : T(c) = T(−c).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu periksa syarat kontinuitas T dan simetri g(−x) = −g(x).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika T(cos θ, sin θ) = 20 + 5 cos θ, maka di θ = π/2 dan 3π/2 suhu sama-sama 20. Latihan: adaptasi bukti untuk menunjukkan dua titik antipodal memiliki tekanan udara sekaligus suhu yang sama (sebutkan saja sebagai Borsuk–Ulam S^2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membuktikan Borsuk–Ulam untuk dimensi 2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi aplikasi favorit Bab 10.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membedakan dua titik acak dari dua titik antipodal (berseberangan tepat 180°).</p>
+  </details>
+  <details>
+  <summary><h3>D. Kontinuitas perubahan parameter dalam matriks transformasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara topologis mengapa tidak mungkin mengubah matriks refleksi menjadi rotasi secara kontinu dalam GL(n, R).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan dua komponen jalur GL^+(n, R) dan GL^-(n, R) dari Bab 4.E.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sebuah animasi kontinu matriks A(t) untuk t ∈ [0, 1] dengan det(A(t)) ≠ 0 adalah jalur kontinu di GL(n, R); karena det(I) = +1 dan det(R_ref) = −1, tidak ada jalur kontinu yang menghubungkannya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Orientasi (+/−) adalah invarian komponen jalur pada GL(n, R).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung tanda determinan titik awal dan titik akhir sebelum mengklaim adanya deformasi kontinu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: matriks rotasi R(θ) berada pada satu komponen dengan I (jalur θ ↦ R(θ)), sedangkan matriks pencerminan sumbu-x berada di komponen berbeda. Latihan: uji apakah matriks [[2, 0], [0, 3]] dapat dideformasikan kontinu ke I di GL(2, R).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sifat keterhubungan grup Lie kompleks GL(n, C).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 4.E dan Bab 8.A dalam fisika dan grafika komputer. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap matriks 2×2 tak singular dapat disambungkan garis lurus tanpa melewati matriks singular (det = 0).</p>
+  </details>
+  <details>
+  <summary><h3>E. Daerah konvergensi dan pemetaan fungsi real sepotong-sepotong</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah suatu fungsi dapat melompat nilai tanpa melewati titik batas pada domain terhubung.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyimpulkan kestabilan tanda suatu fungsi kontinu f(x) ≠ 0 di setiap komponen domainnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika f: X → R kontinu dan f(x) ≠ 0 untuk semua x ∈ X, maka pada setiap komponen terhubung C dari X, tanda f selalu tetap (seluruhnya positif atau seluruhnya negatif).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>f kontinu tak nol pada C terhubung ⇒ (f &gt; 0 di C) ∨ (f &lt; 0 di C).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah domain menjadi komponen-komponennya, lalu uji cukup satu titik wakil pada masing-masing komponen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk f(x) = 1/(x^2 − 1), domain terbagi 3 komponen (−∞, −1), (−1, 1), (1, ∞) sehingga tanda f konstan di tiap interval (+, −, +). Latihan: terapkan prinsip ini pada fungsi dua variabel f(x, y) = x^2 + y^2 − 4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema tanda perubahan turunan kalkulus lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dengan jembatan langsung ke uji tanda kalkulus. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji satu titik saja lalu menyimpulkan tanda f berlaku di seluruh domain yang memiliki beberapa komponen.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir banyak komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak komponen sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengembangkan teknik batas atas, batas bawah, dan perhitungan kardinalitas himpunan komponen suatu ruang.</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Batas atas dari banyaknya komponen lewat dekomposisi terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa jika X = ⋃_{i=1}^k A_i dengan tiap A_i terhubung, maka X memiliki paling banyak k komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir banyak komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menaksir batas atas |π_0(X)| memakai penutupan oleh bagian-bagian terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir banyak komponen</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Setiap A_i termuat utuh dalam tepat satu komponen C (Bab 7.B); karena semua A_i menutup X, fungsi yang mengirim indeks i ke komponen pemuat A_i bersifat surjektif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Topologi — kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>X = ⋃_{α ∈ I} A_α (A_α terhubung) ⇒ |komponen(X)| ≤ |I|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jika ada dua A_i dan A_j yang beririsan, batas atas langsung berkurang minimal 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak komponen diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: solusi persamaan (x^2 − 1)(y^2 − 1) = 0 terdiri dari 4 garis lurus sehingga komponennya ≤ 4; karena beririsan membentuk kotak, komponen sebenarnya hanya 1! Latihan: taksir batas atas komponen grafik polinomial berderajat d yang membuang titik akarnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak komponen. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema Bézout aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir banyak komponen. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir banyak komponen dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggunakan sifat universal komponen Bab 7.B. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jumlah bagian terhubung dalam penulisan gabungan otomatis sama dengan jumlah komponen.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Batas bawah memakai peta kontinu ke ruang diskret</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa jika f: X → Y kontinu surjektif, maka |komponen(X)| ≥ |komponen(Y)|.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir banyak komponen. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak komponen.</p>
-
+  <p>Menaksir batas bawah komponen dari jumlah nilai berbeda sebuah fungsi kontinu berdiskret.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir banyak komponen</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Setiap komponen di X dipetakan ke dalam satu komponen di Y; karena f surjektif, peta induksi pada himpunan komponen bersifat surjektif sehingga |komponen(X)| ≥ |komponen(Y)|.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>f: X → Y kontinu surjektif ⇒ |komponen(X)| ≥ |komponen(Y)|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Konstruksikan invarian diskret kontinu (seperti tanda determinan atau indeks putar) untuk membedakan minimal k komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tanda determinan pada GL(n, R) memetakan surjektif ke {−1, +1} sehingga komponen GL(n, R) ≥ 2. Latihan: gunakan f(x, y) = sgn(x) + 2 sgn(y) pada {(x, y) : xy ≠ 0} untuk membuktikan komponen ≥ 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak komponen. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas derajat pemetaan homotopi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
+  <p>Memperluas ide Bab 4.E dan 10.A. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa surjektivitas f ke target diskret saat menarik batas bawah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Komponen terhitung maksimal pada ruang terbuka separabel</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap himpunan terbuka U ⊆ R^n memiliki paling banyak terhitung banyak komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir banyak komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memakai kepadatan Q^n di R^n untuk menyuntikkan himpunan komponen ke Q^n.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir banyak komponen</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Setiap komponen C dari U terbuka (Bab 9.C) sehingga memuat minimal satu titik rasional q_C ∈ Q^n; karena komponen-komponen saling lepas, peta C ↦ q_C injektif ke himpunan terhitung Q^n.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>U ⊆ R^n terbuka ⇒ |komponen(U)| ≤ ℵ_0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan strategi pemilihan satu titik dari himpunan padat terhitung D pada setiap himpunan terbuka disjoin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: himpunan Cantor C tertutup dan memiliki tak terhitung (c) banyak komponen, sedangkan komplemennya [0, 1] \ C terbuka sehingga hanya memiliki ℵ_0 komponen! Latihan: periksa apakah argumen ini berlaku pada sembarang ruang separabel terhubung lokal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak komponen. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hipotesis kontinum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan sifat lokal Bab 9.C dengan keterbilangan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan batas terhitung ini pada himpunan tertutup di R^n (gagal pada himpunan Cantor!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Menghitung komponen daerah komplemen kurva di R^2</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah secara intuitif berapa potongan yang dihasilkan bila kita membuang gabungan garis atau lingkaran dari bidang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir banyak komponen. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak komponen.</p>
-
+  <p>Menghitung komponen R^2 \ (L_1 ∪ ... ∪ L_n) secara kombinatorial untuk garis posisi umum.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir banyak komponen</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Membuang 1 garis menghasilkan 2 komponen; garis ke-2 yang memotong menambah 2 wilayah menjadi 4; garis ke-n yang memotong seluruh (n−1) garis sebelumnya menambah n wilayah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk n garis posisi umum di R^2: banyak komponen = 1 + n(n + 1)/2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan induksi matematis berdasarkan banyaknya titik potong baru pada garis ke-n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak komponen diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk n = 3 garis yang membentuk segitiga, komponen R^2 \ (L_1 ∪ L_2 ∪ L_3) berjumlah 1 + 6 = 7 wilayah. Latihan: berapa komponen bila dua lingkaran sepusat dibuang dari R^2?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak komponen. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan Teorema Kurva Jordan penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa keterhubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir banyak komponen dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan intuisi geometris dengan rumus hitung eksak. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperhitungkan dua garis paralel yang mengurangi jumlah wilayah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa keterhubungan</h3></summary>
-
+  <summary><h3>E. Kasus kardinalitas tak terhitung pada produk tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan contoh ruang sederhana yang memiliki tepat 2^{ℵ_0} (kontinum) komponen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa keterhubungan secara tepat dalam rangkaian menaksir banyak komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa keterhubungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan banyak komponen dari {0, 1}^ω dan himpunan Cantor C.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa keterhubungan dalam menaksir banyak komponen</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Setiap titik di {0, 1}^ω adalah komponen tunggal karena ruang produk ruang diskret selalu terputus total (Bab 7.D); kardinalitas {0, 1}^ω adalah 2^{ℵ_0}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa keterhubungan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa keterhubungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>|komponen({0, 1}^ω)| = |{0, 1}^ω| = c = 2^{ℵ_0}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa keterhubungan bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa keterhubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Padankan komponen-komponen ruang dengan barisan biner tak hingga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak komponen diambil kasus yang memuat latihan memeriksa keterhubungan, lalu latihan memeriksa keterhubungan dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa keterhubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa keterhubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: karena himpunan Cantor C homeomorfik dengan {0, 1}^ω, C memiliki tepat c komponen tunggal. Latihan: berapa banyak komponen dari ruang diskret berukuran ℵ_0?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak komponen. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi Stone–Čech.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa keterhubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir banyak komponen dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 16 dengan pandangan kardinalitas penuh. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §27.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua produk tak hingga ruang tak terhubung hanya punya ℵ_0 komponen.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian menaksir banyak komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam menaksir banyak komponen</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa komponen dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (memeriksa komponen) diurai lebih dulu, sebab kekeliruan pada menaksir banyak komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa komponen bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak komponen diambil kasus yang memuat memeriksa komponen, lalu memeriksa komponen dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak komponen. Ruang subbab sebelumnya ("Latihan memeriksa keterhubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa keterhubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak komponen untuk dipakai pada bab berikutnya, "Keterhubungan dan peta kontinu". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir banyak komponen dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Keterhubungan dan peta kontinu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterhubungan dan peta kontinu sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengkaji interaksi halus antara komponen, peta kontinu, peta terbuka, dan peta kuotien.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Peta induksi pada himpunan komponen f_*: Komp(X) → Komp(Y)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun aturan fungsi alami yang dipicu oleh sembarang peta kontinu f: X → Y antar ruang topologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keterhubungan dan peta kontinu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan bahwa f_*(C(x)) = C(f(x)) terdefinisi baik (well-defined).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam keterhubungan dan peta kontinu</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Untuk komponen C di X, f(C) terhubung (Bab 10.A) sehingga termuat dalam satu komponen unik D di Y; tetapkan f_*(C) = D.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterhubungan dan peta kontinu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>f kontinu ⇒ ∀ C ∈ Komp(X), ∃! D ∈ Komp(Y) : f(C) ⊆ D.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan sifat ketunggalan D untuk memeriksa komposisi (g ∘ f)_* = g_* ∘ f_* dan id_* = id.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: proyeksi π_1: R^2 \ (sumbu-y) → R \ {0} menginduksi bijeksi 2 komponen. Latihan: buktikan jika f surjektif maka f_* juga surjektif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterhubungan dan peta kontinu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori kategori secara formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian keterhubungan dan peta kontinu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menyamaratakan Bab 8.D ke komponen terhubung. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira f(C) harus sama persis dengan D (padahal secara umum hanya berlaku inklusi f(C) ⊆ D!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Syarat agar f(C) tepat sama dengan satu komponen di Y</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kondisi tambahan (homeomorfisma atau sifat peta terbuka dan tertutup) bagi kesamaan f(C) = D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keterhubungan dan peta kontinu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan bahwa jika f peta klopen (terbuka sekaligus tertutup) dan surjektif, apakah komponen tetap terpetakan ke komponen penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam keterhubungan dan peta kontinu</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pada peta homeomorfisma, kesamaan jelas; jika f: X → Y kontinu terbuka sekaligus tertutup dan C komponen klopen di X, maka f(C) klopen dan terhubung di Y sehingga harus merupakan komponen penuh!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada keterhubungan dan peta kontinu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>f klopen kontinu ∧ C komponen klopen ⇒ f(C) komponen di Y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cek keterhubungan f(C) (karena kontinu) dan maksimalitasnya (karena klopen).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterhubungan dan peta kontinu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: proyeksi π_1: X × Y → X bila Y kompak selalu kontinu terbuka dan tertutup, sehingga jika C komponen klopen di X × Y maka π_1(C) komponen di X. Latihan: berikan contoh f terbuka kontinu dengan f(C) ⊊ D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterhubungan dan peta kontinu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuktian Tube Lemma (Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan keterhubungan dan peta kontinu dengan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperdalam pengamatan Subbab 17.A. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kontinuitas dan surjektivitas saja sudah cukup untuk f(C) = D.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Peta kuotien dan pelestarian keterhubungan serta komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan peran peta kuotien q: X → X/~ dalam menyatukan atau membentuk ruang baru yang terhubung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keterhubungan dan peta kontinu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan bahwa jika q^{-1}(U) terbuka dan semua serat q^{-1}({y}) terhubung, serta Y terhubung, maka X juga terhubung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam keterhubungan dan peta kontinu</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Teorema pembalikan (Munkres latihan §23): anggap X = U ∪ V pemisahan; tiap serat q^{-1}({y}) terhubung sehingga utuh di U atau di V; akibatnya U dan V adalah himpunan jenuh (saturated) sehingga q(U) dan q(V) memisahkan Y, kontradiksi!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada keterhubungan dan peta kontinu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>(q kuotien ∧ Y terhubung ∧ ∀ y, q^{-1}({y}) terhubung) ⇒ X terhubung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan sifat himpunan jenuh pada peta kuotien: U = q^{-1}(q(U)) bila U memuat penuh setiap serat yang dipotongnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: proyeksi silinder q: S^1 × [0, 1] → S^1 memiliki serat [0, 1] terhubung dan target S^1 terhubung, sehingga silinder pasti terhubung. Latihan: terapkan argumen ini pada ruang total berkas garis di atas S^1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan dan peta kontinu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat serat berkas (fiber bundle) umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menjadi teorema jembatan penting bagi topologi aljabar. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa U dan V harus jenuh sebelum menyatakan q(U) terbuka di Y.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Ruang kuotien atas komponen X / ~ menjadi terputus total</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa menciutkan setiap komponen terhubung menjadi satu titik menghasilkan ruang terputus total.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keterhubungan dan peta kontinu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterhubungan dan peta kontinu.</p>
-
+  <p>Membuktikan bahwa untuk sembarang ruang X, ruang kuotien komponen X/~ selalu terputus total.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam keterhubungan dan peta kontinu</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Misalkan q: X → X/~ peta kuotien; untuk sebarang dua titik berbeda [x] ≠ [y] di X/~, jika keduanya berada dalam satu komponen di X/~, tinjau kasus khususnya pada ruang dengan komponen klopen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterhubungan dan peta kontinu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap komponen dari X dipetakan ke satu titik di X/~.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk ruang terhubung lokal, setiap komponen C klopen sehingga tiap singleton {[x]} terbuka di X/~ (bahkan diskret!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada GL(n, R), ruang kuotien komponen memiliki tepat 2 titik diskret yang mewakili orientasi (+ dan −). Latihan: selidiki topologi kuotien pada Q/~.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterhubungan dan peta kontinu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang kuasi-komponen (tempat X/~_q selalu T_1 terputus total untuk kompak Hausdorff).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 7.A ke konstruksi kuotien Buku 08. Sumber: Willard, S. (1970), General Topology, Bab 8 §26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang kuotien komponen selalu diskret (gagal bila jumlah komponen tak hingga dan tidak terbuka, misal Q!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa komponen</h3></summary>
-
+  <summary><h3>E. Perpanjangan fungsi kontinu melalui perekatan (Pasting Lemma)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kembali kondisi keterhubungan pada domain saat dua fungsi kontinu direkatkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa komponen secara tepat dalam rangkaian keterhubungan dan peta kontinu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan Pasting Lemma untuk membuktikan kontinuitas jalur gabungan dan uji pemisahan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa komponen dalam keterhubungan dan peta kontinu</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jika X = A ∪ B dengan A, B tertutup (atau keduanya terbuka) dan f|_A, f|_B kontinu serta cocok di A ∩ B, maka f kontinu pada X.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa komponen sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Istilah penyusunnya — memeriksa komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterhubungan dan peta kontinu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dua potongan tertutup yang cocok pada irisannya menghasilkan fungsi kontinu tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa komponen diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan untuk mengonstruksi pemisahan f: X → {0, 1} dari dua himpunan klopen disjoin (karena A ∩ B = ∅ otomatis cocok!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa komponen dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada memeriksa komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: penggabungan jalur γ_1 * γ_2 pada Bab 5.B sah karena [0, 1/2] dan [1/2, 1] tertutup dan nilai di titik temu 1/2 sama. Latihan: gunakan Pasting Lemma untuk menguji f(x) = 0 di (−∞, 0] dan f(x) = 1 di [1, ∞) pada X = (−∞, 0] ∪ [1, ∞).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterhubungan dan peta kontinu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas keluarga tertutup tak hingga yang locally finite.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterhubungan dan peta kontinu untuk dipakai pada bab berikutnya, "Kajian kasus komponen pada himpunan pada bidang". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa komponen sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 17 sebelum kajian kasus terpadu Bab 18. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §18 &amp; Bab 3 §23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Pasting Lemma pada dua himpunan yang satu terbuka dan satu tertutup tanpa verifikasi tambahan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus komponen pada himpunan pada bidang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keterhubungan, Jalur, dan Komponen" (Bidang Matematika, cabang Topologi, kelompok 03. Keterhubungan dan Kekompakan). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus komponen pada himpunan pada bidang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Sintesis akhir Buku 11 dengan membedah lima himpunan kaya di R^2 menggunakan seluruh teori Bab 1–17.</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Himpunan rasional bergaris: (Q × R) ∪ (R × {0})</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis satu ruang tunggal di bidang yang tampak bercabang seperti sisir padat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus komponen pada himpunan pada bidang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan keterhubungan, keterhubungan-jalur, komponen, dan keterhubungan lokal himpunan A.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus komponen pada himpunan pada bidang</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>A terhubung-jalur (setiap titik (q, y) turun ke (q, 0) lalu berjalan sepanjang sumbu-x ke (0, 0)), sehingga A terhubung dengan 1 komponen dan 1 komponen jalur!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus komponen pada himpunan pada bidang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>A = (Q × R) ∪ (R × {0}) ⊆ R^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menguji sifat lokal di (0, 1), potong dengan bola radius 1/2; garis-garis vertikal {q} × (1/2, 3/2) terpisah sehingga gagal terhubung lokal di semua titik dengan y ≠ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus komponen pada himpunan pada bidang diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: apakah A terhubung lokal di titik asal (0, 0)? Periksa bola radius 1/2 sekitar (0, 0): semua garis vertikal yang masuk masih menyentuh segmen sumbu-x di dalam bola, sehingga A terhubung-jalur lokal di (x, 0)! Latihan: buktikan klaim lokal di (0, 0) tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus komponen pada himpunan pada bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang metrik lengkap atas A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus komponen pada himpunan pada bidang. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus komponen pada himpunan pada bidang dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus komponen pada himpunan pada bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menganalisis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus komponen pada himpunan pada bidang</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menganalisis dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus komponen pada himpunan pada bidang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menganalisis bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menganalisis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus komponen pada himpunan pada bidang diambil kasus yang memuat menganalisis, lalu menganalisis dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menganalisis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menganalisis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus komponen pada himpunan pada bidang. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus komponen pada himpunan pada bidang dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguji Bab 5, 6, dan 9 secara bersamaan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24–25.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menganalisis, kekeliruan khas pembaca adalah tertukar antara menganalisis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan A tidak terhubung lokal di mana pun (padahal pada sumbu-x, A terhubung-jalur lokal!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Lingkaran konsentris berjari-jari 1/n beserta titik asal</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah himpunan kompak tertutup B = {(0, 0)} ∪ ⋃_{n=1}^∞ S^1(0, 1/n).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus komponen pada himpunan pada bidang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung semua komponen B dan memeriksa keterbukaan maupun ketertutupan masing-masing.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus komponen pada himpunan pada bidang</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>B memiliki ℵ_0 + 1 komponen: tiap lingkaran S^1(0, 1/n) adalah komponen yang klopen di B, sedangkan singleton {(0, 0)} adalah komponen yang tertutup tetapi TIDAK terbuka di B!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus komponen pada himpunan pada bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>B = {(0, 0)} ∪ ⋃_{n=1}^∞ {(x, y) : x^2 + y^2 = 1/n^2}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: homologi singular rantai-batas-siklus dan karakteristik Euler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tunjukkan {(0, 0)} bukan terbuka memakai barisan (1/n, 0) → (0, 0); buktikan tiap lingkaran ke-n klopen memakai anulus terbuka (1/(n+1), 1/(n−1)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus komponen pada himpunan pada bidang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: setiap lingkaran S^1(0, 1/n) terhubung-jalur sehingga komponen dan komponen jalur berimpit pada B. Latihan: apakah B terhubung lokal di (1, 0)? (Ya!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus komponen pada himpunan pada bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kekompakan B (Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus komponen pada himpunan pada bidang dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus komponen pada himpunan pada bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus komponen pada himpunan pada bidang</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus komponen pada himpunan pada bidang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus komponen pada himpunan pada bidang diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus komponen pada himpunan pada bidang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus komponen pada himpunan pada bidang dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempraktikkan Bab 7.C dan Bab 14.B pada ruang berjari-jari menyusut. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira titik asal {(0, 0)} adalah himpunan terbuka karena merupakan satu komponen tersendiri.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Anting Hawaii (Hawaiian earring) H</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan himpunan lingkaran-lingkaran yang saling bersinggungan di titik asal (0, 0).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus komponen pada himpunan pada bidang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan H dengan lingkaran konsentris B dari Subbab 18.B.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus komponen pada himpunan pada bidang</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>H = ⋃_{n=1}^∞ C_n dengan C_n lingkaran berpusat (1/n, 0) berjari-jari 1/n; semua lingkaran memuat (0, 0), sehingga oleh Bab 2.C dan Bab 5.B, H terhubung dan terhubung-jalur!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus komponen pada himpunan pada bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>H = ⋃_{n=1}^∞ {(x, y) : (x − 1/n)^2 + y^2 = 1/n^2}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa keterhubungan-jalur lokal di (0, 0): setiap bola B((0, 0), ε) memuat utuh semua lingkaran C_n dengan 2/n &lt; ε, sehingga potongannya berupa bintang terhubung-jalur!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus komponen pada himpunan pada bidang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Hawaiian earring adalah contoh klasik ruang yang terhubung-jalur dan terhubung-jalur lokal, namun GAGAL semilocally simply connected di (0, 0). Latihan: bandingkan jumlah komponen H (1) dengan B (ℵ_0 + 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus komponen pada himpunan pada bidang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menghitung grup fundamental π_1(H).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Keterhubungan dan Kekompakan. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus komponen pada himpunan pada bidang dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan akibat dramatis menyatukan semua lingkaran di satu titik temu. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §25.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan Hawaiian earring dengan wedge tak hingga (bouquet) lingkaran bertopologi lemah.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Gabungan kurva sinus dengan sumbu tegak dan segmen penutup</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum studi kasus kurva sinus topologis diperluas dan cara menganalisis komponen jalurnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi transisi sifat keterhubungan-jalur ketika titik atau busur tambahan ditempelkan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada S̄ = {(x, sin(1/x)) : 0 &lt; x ≤ 1} ∪ ({0} × [−1, 1]), terdapat 1 komponen terhubung dan 2 komponen jalur; jika ditambahkan satu kurva γ dari (0, 0) ke (1/π, 0) di luar S̄, terbentuk Warsaw circle dengan 1 komponen jalur.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>W = S̄ ∪ γ dengan γ busur sederhana yang menghubungkan kedua komponen jalur.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek apakah setiap pasangan titik di W dapat dirangkai jalur kontinu memakai γ sebagai jembatan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bandingkan S̄ (tidak terhubung-jalur) versus W (terhubung-jalur) versus R^2 (terhubung-jalur lokal). Latihan: apakah penambahan γ membuat W menjadi terhubung lokal di (0, 1)? (Tidak!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kohesi homotopi lemah W.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan kembali Bab 6.B, 8.B, dan 14.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Warsaw circle homeomorfik dengan S^1 karena keduanya terhubung-jalur dan kompak.</p>
+  </details>
+  <details>
+  <summary><h3>E. Sintesis Buku 11 dan jembatan menuju Kekompakan (Buku 12)</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 11 dengan memetakan kembali keterkaitan antara keterhubungan, komponen, dan sifat lokal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum kesiapan pembaca memasuki topik kedua Rumpun 03 yaitu Kekompakan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Benang merah: sifat terhubung adalah invarian global paling dasar; sifat jalur lebih kuat namun bisa berbeda dari terhubung tanpa sifat lokal; komponen selalu tertutup namun belum tentu terbuka.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga pilar utama: C(x) ⊇ P(x), lokal ⇒ (C(x) = P(x) klopen), kontinu ⇒ f(terhubung) terhubung.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan daftar periksa Bab 11.E serta katalog contoh Bab 3, 4, dan 18 saat menguji dugaan baru.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh transisi ke Buku 12: ketika keterhubungan digabungkan dengan kekompakan, kita memperoleh teorema seperti citra kontinu [a, b] adalah interval tertutup terbatas [m, M] (Teorema Nilai Ekstrem!). Latihan reflektif: susun 3 pasang ruang dengan sifat berbeda (satu Ya, satu Tidak) dari memori.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mulai membuktikan definisi penutup terbuka hingga berhingga (milik Buku 12).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 18 bab Buku 11 menuju Buku 12 (Kekompakan). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 3 §23–26.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan pembuktian keterhubungan dengan pembuktian kekompakan tanpa menyebutkan hipotesis masing-masing.</p>
+  </details>
 </details>
