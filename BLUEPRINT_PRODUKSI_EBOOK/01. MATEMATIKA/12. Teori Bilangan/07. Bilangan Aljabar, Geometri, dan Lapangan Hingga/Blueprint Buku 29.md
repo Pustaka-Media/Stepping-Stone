@@ -256,7 +256,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa ℤ[i] hanya memiliki tepat empat elemen yang memiliki invers perkalian di ℤ[i].</p>
   <h4>Poin bahasan</h4><p>Membuktikan bahwa ℤ[i] hanya memiliki tepat empat elemen yang memiliki invers perkalian di ℤ[i]; Selesaikan a² + b² = 1 dalam ℤ: hanya (a, b) ∈ {(1,0), (−1,0), (0,1), (0,−1)}; waspadai: Mengira 1 + i adalah unit karena tampak sederhana (padahal N(1 + i) = 2 ≠ 1!).</p>
-  <h4>Definisi &amp; notasi</h4><p>Elemen u ∈ ℤ[i] adalah unit ⇔ ada v ∈ ℤ[i] sehingga u·v = 1 ⇔ N(u)·N(v) = 1 ⇔ N(u) = 1 ⇔ u² + v² = 1 (Niven, Zuckerman, dan Montgomery, 1991, Bab 9).</p>
+  <h4>Definisi &amp; notasi</h4><p>Elemen u = a + bi ∈ ℤ[i] adalah unit ⇔ ada v ∈ ℤ[i] sehingga u·v = 1 ⇔ N(u)·N(v) = 1 ⇔ N(u) = 1 ⇔ a² + b² = 1 (Niven, Zuckerman, dan Montgomery, 1991, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan a² + b² = 1 dalam ℤ: hanya (a, b) ∈ {(1,0), (−1,0), (0,1), (0,−1)}.</p>
   <h4>Contoh &amp; latihan</h4><p>Keempat unit tersebut adalah {1, −1, i, −i} dengan invers masing-masing: 1⁻¹ = 1, (−1)⁻¹ = −1, i⁻¹ = −i, (−i)⁻¹ = i. Latihan: Verifikasi bahwa (−i)·i = 1.</p>
   <h4>Batas Cakupan</h4><p>Kontras tajam terhadap ℤ (2 unit) dan ℤ[√D] (tak hingga unit).</p>
@@ -860,7 +860,7 @@
   <h4>Poin bahasan</h4><p>Menampilkan sembilan baris pertama bilangan bulat positif secara utuh di ℤ[i]; Verifikasi perkalian balik norma tiap baris tepat sama dengan n²; waspadai: Salah tanda unit di depan (1+i)⁶ (tulis i(1+i)⁶ = 8, bukan −i(1+i)⁶!).</p>
   <h4>Definisi &amp; notasi</h4><p>Blok ini langsung memperlihatkan contoh bercabang (2), inersia (3, 7), terbelah (5), dan komposit campuran (6, 8, 9, 10) (Silverman, 2012, Bab 25).</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi perkalian balik norma tiap baris tepat sama dengan n².</p>
-  <h4>Contoh &amp; latihan</h4><p>2=(1+i)(1−i); 3=3; 4=−(1+i)⁴; 5=(2+i)(2−i); 6=(1+i)(1−i)·3; 7=7; 8=−i(1+i)⁶? (cek: (1+i)²=2i ⇒ (1+i)⁶=−8i ⇒ i(1+i)⁶=8!); 9=3²; 10=(1+i)(1−i)(2+i)(2−i). Latihan: Lengkapi baris n = 11 sampai n = 15.</p>
+  <h4>Contoh &amp; latihan</h4><p>2=(1+i)(1−i); 3=3; 4=−(1+i)⁴; 5=(2+i)(2−i); 6=(1+i)(1−i)·3; 7=7; 8 = i(1+i)⁶ (cek: (1+i)² = 2i ⇒ (1+i)⁶ = −8i ⇒ i(1+i)⁶ = 8); 9=3²; 10=(1+i)(1−i)(2+i)(2−i). Latihan: Lengkapi baris n = 11 sampai n = 15.</p>
   <h4>Batas Cakupan</h4><p>Tabel rujukan utama.</p>
   <h4>Keterkaitan</h4><p>Dipakai pada kajian kasus 15 di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Salah tanda unit di depan (1+i)⁶ (tulis i(1+i)⁶ = 8, bukan −i(1+i)⁶!).</p>
@@ -1332,7 +1332,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Buat tabel 3 baris: p = 2 | p ≡ 1 (mod 4) | p ≡ 3 (mod 4).</p>
   <h4>Contoh &amp; latihan</h4><p>p = 2 → −i(1+i)² (bercabang); p = 5 → (2+i)(2−i) (terbelah); p = 7 → 7 (inersia). Latihan: Sebutkan nasib bilangan prima 23, 29, dan 31 di ℤ[i].</p>
   <h4>Batas Cakupan</h4><p>Ringkasan perbandingan utama Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Membuka wawasan menuju teori dekomposisi ideal Buku 30.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pemisahan prima bercabang, terbelah, dan inersia di ℤ[i] dengan teori dekomposisi ideal prima pada Buku 30.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua bilangan ganjil prima berperilaku sama di ℤ[i].</p>
   </details>
 
