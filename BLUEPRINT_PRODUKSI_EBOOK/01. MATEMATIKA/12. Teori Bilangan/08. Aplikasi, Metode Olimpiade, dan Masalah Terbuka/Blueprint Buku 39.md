@@ -566,7 +566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan laju heuristik prima biasa (x/ln x), Sophie Germain (x/(ln x)^2), dan Mersenne (ln ln M_p).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hingga p = 100 sudah ada 10 prima Sophie Germain (2, 3, 5, 11, 23, 29, 41, 53, 83, 89), jauh lebih rapat dari 4 eksponen Mersenne awal (2, 3, 5, 7, 13, 17, 19, 31, 61, 89). Latihan: periksa kepriman 2·53 + 1 dan 2·83 + 1.</p>
+  <p>Contoh: hingga p = 100 terdapat 10 prima Sophie Germain (2, 3, 5, 11, 23, 29, 41, 53, 83, 89) dan 10 eksponen prima Mersenne (2, 3, 5, 7, 13, 17, 19, 31, 61, 89); namun hingga p = 1000 sudah ada 37 prima Sophie Germain sementara eksponen Mersenne hanya bertambah beberapa buah. Latihan: periksa kepriman 2·53 + 1 dan 2·83 + 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan konstanta prima kembar C_2 ≈ 0,66016.</p>
   <h4>Keterkaitan</h4>
@@ -1446,7 +1446,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan pecahan q/(q - 1) berturut-turut; bandingkan hasil akhir dengan 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (7/6)(11/10)(13/12)(17/16)(19/18) ≈ 1,563 &lt; 2, sehingga lima prima berbeda tak cukup jika 3 dan 5 keduanya tidak membagi N. Latihan: cari berapa prima berbeda terkecil mulai dari 5 agar hasil kalinya > 2.</p>
+  <p>Contoh: (7/6)(11/10)(13/12)(17/16)(19/18) = 323.323/207.360 ≈ 1,559 &lt; 2, sehingga lima prima berbeda tak cukup jika 3 dan 5 keduanya tidak membagi N. Latihan: cari berapa prima berbeda terkecil mulai dari 5 agar hasil kalinya > 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memakai teorema Nielsen (2007) penuh.</p>
   <h4>Keterkaitan</h4>
