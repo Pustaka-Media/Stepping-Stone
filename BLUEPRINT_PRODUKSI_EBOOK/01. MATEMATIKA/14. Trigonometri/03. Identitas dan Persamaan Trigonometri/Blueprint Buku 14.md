@@ -1018,7 +1018,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan sin²x = 1 − cos²x. Dengan t = cos x, diperoleh −a t² + b t + (a + c) = 0. Selesaikan persamaan kuadrat, pertahankan hanya akar t dengan −1 ≤ t ≤ 1, lalu ambil x = arccos(t) atau x = 2π − arccos(t) dalam 0 ≤ x &lt; 2π; solusi umumnya diperoleh dengan menambahkan 2πk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan 2 sin²x + 3 cos x − 1 = 0. Substitusi sin²x = 1 − cos²x memberi −2 cos²x + 3 cos x + 1 = 0, sehingga cos x = (3 ± √17)/4. Akar (3 + √17)/4 lebih dari 1, jadi ditolak; akar lainnya ialah (3 − √17)/4 ≈ −0,280776. Maka dalam 0 ≤ x &lt; 2π diperoleh x ≈ 1,855 rad dan x ≈ 4,428 rad, atau 106,10° dan 253,90°. Solusi umum dalam radian ialah x ≈ 1,855 + 2πk atau x ≈ 4,428 + 2πk, dengan k ∈ ℤ. Latihan: Selesaikan 3 sin²x − 2 cos x − 1 = 0 untuk 0 ≤ x &lt; 2π.</p>
+  <p>Contoh: Selesaikan 2 sin²x + 3 cos x − 1 = 0. Substitusi sin²x = 1 − cos²x memberi −2 cos²x + 3 cos x + 1 = 0, sehingga cos x = (3 ± √17)/4. Akar (3 + √17)/4 lebih dari 1, jadi ditolak; akar lainnya ialah (3 − √17)/4 ≈ −0,280776. Maka dalam 0 ≤ x &lt; 2π diperoleh x ≈ 1,855 rad dan x ≈ 4,428 rad, atau 106,31° dan 253,69°. Solusi umum dalam radian ialah x ≈ 1,855 + 2πk atau x ≈ 4,428 + 2πk, dengan k ∈ ℤ. Latihan: Selesaikan 3 sin²x − 2 cos x − 1 = 0 untuk 0 ≤ x &lt; 2π.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas persamaan yang dapat dijadikan kuadrat dalam cos x melalui substitusi sin²x = 1 − cos²x. Pembuktian identitas umum dan pertidaksamaan trigonometri tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1039,7 +1039,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk bentuk tan²x + p sec x + q = 0, gunakan tan²x = sec²x − 1 dan t = sec x, sehingga t² + p t + q − 1 = 0. Untuk bentuk cot²x + r csc x + s = 0, gunakan cot²x = csc²x − 1 dan t = csc x, sehingga t² + r t + s − 1 = 0. Selesaikan kuadrat, pertahankan akar dengan |t| ≥ 1, lalu tentukan sudut yang memenuhi domain asal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan tan²x − 3 sec x + 2 = 0. Dengan tan²x = sec²x − 1 dan t = sec x diperoleh t² − 3t + 1 = 0, sehingga t = (3 ± √5)/2. Akar (3 − √5)/2 ≈ 0,382 kurang dari 1 dalam nilai mutlak, jadi ditolak; t = (3 + √5)/2 memberi cos x = 1/t = (3 − √5)/2. Dalam 0 ≤ x &lt; 2π, x = π/4 dan x = 7π/4; keduanya memenuhi persamaan asal. Latihan: Selesaikan cot²x − 3 csc x + 2 = 0 untuk 0 ≤ x &lt; 2π, dengan memeriksa domain asal.</p>
+  <p>Contoh: Selesaikan tan²x − 3 sec x + 3 = 0 pada [0, 2π). Ganti tan²x = sec²x − 1 sehingga diperoleh sec²x − 3 sec x + 2 = 0, yang memfaktorkan menjadi (sec x − 1)(sec x − 2) = 0. Maka sec x = 1 (cos x = 1, yaitu x = 0) atau sec x = 2 (cos x = 1/2, yaitu x = π/3 dan x = 5π/3). Seluruh nilai tersebut memenuhi cos x ≠ 0, sehingga himpunan penyelesaiannya adalah {0, π/3, 5π/3}. Latihan: Selesaikan tan²x − 3 sec x + 2 = 0 pada [0, 2π) dengan mengubah tan²x menjadi sec²x − 1 dan nyatakan aproksimasi dua akarnya (petunjuk: sec x = (3 + √5)/2 sehingga x ≈ 1,1788 rad atau 5,1044 rad).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan dibatasi pada persamaan yang menghasilkan kuadrat dalam sec x atau csc x dengan identitas Pythagoras. Pengembangan identitas lain dan metode umum penyelesaian sistem persamaan diserahkan kepada bagian atau buku terkait.</p>
   <h4>Keterkaitan</h4>
@@ -1060,7 +1060,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk sin²x + 2 cos x = 0, pilih t = cos x dan gunakan sin²x = 1 − cos²x. Diperoleh 1 − t² + 2t = 0, atau t² − 2t − 1 = 0. Akar yang memenuhi −1 ≤ t ≤ 1 dipertahankan; setelah itu tentukan x dari cos x = t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan sin²x + 2 cos x = 0. Pilih t = cos x karena t muncul pada suku linear; dengan sin²x = 1 − t² diperoleh t² − 2t − 1 = 0, sehingga t = 1 ± √2. Akar 1 + √2 lebih dari 1 dan ditolak; akar 1 − √2 ≈ −0,414214 memenuhi rentang kosinus. Maka dalam 0 ≤ x &lt; 2π diperoleh x ≈ 1,997 rad dan x ≈ 4,286 rad, atau 114,30° dan 245,70°. Latihan: Selesaikan 2 sin²x + 3 cos x − 1 = 0 dalam 0 ≤ x &lt; 2π dengan menjelaskan alasan pemilihan variabel bantu.</p>
+  <p>Contoh: Selesaikan sin²x + 2 cos x = 0. Pilih t = cos x karena t muncul pada suku linear; dengan sin²x = 1 − t² diperoleh t² − 2t − 1 = 0, sehingga t = 1 ± √2. Akar 1 + √2 lebih dari 1 dan ditolak; akar 1 − √2 ≈ −0,414214 memenuhi rentang kosinus. Maka dalam 0 ≤ x &lt; 2π diperoleh x ≈ 1,998 rad dan x ≈ 4,285 rad, atau 114,47° dan 245,53°. Latihan: Selesaikan 2 sin²x + 3 cos x − 1 = 0 dalam 0 ≤ x &lt; 2π dengan menjelaskan alasan pemilihan variabel bantu.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas pemilihan identitas untuk persamaan kuadrat campuran, bukan katalog lengkap identitas trigonometri. Identitas pendukung yang tidak diperlukan untuk transformasi persamaan menjadi bagian materi Buku 10–13.</p>
   <h4>Keterkaitan</h4>
@@ -1233,7 +1233,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sudut tambahan: hitung R dan φ, lalu selesaikan cos(x − φ) = c/R setelah memeriksa |c| ≤ R. Pengkuadratan: kuadratkan kedua ruas, sederhanakan, cari kandidat, lalu uji satu per satu pada persamaan asal. Pilih metode dengan bentuk antara paling sederhana tanpa menghilangkan verifikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan 2·sin x + 2·cos x = 2 untuk x ∈ [0, 2π). Dengan metode sudut tambahan, R = 2 dan φ = π/4, sehingga cos(x − π/4) = 1; maka x = π/4, yaitu x ≈ 0,7854 radian. Pengkuadratan memberi 4·(sin x + cos x)² = 4, sehingga sin x·cos x = 0, dengan kandidat 0, π/2, π, 3π/2; uji persamaan asal menyisakan π/2 dan 0? Substitusi menunjukkan x = 0 memberi 2, x = π/2 memberi 2, x = π memberi −2, dan x = 3π/2 memberi −2, sehingga solusi sebenarnya 0 dan π/2. Namun hasil metode sudut tambahan yang benar ialah x = π/4 saja? Persamaan awal 2sin x + 2cos x = 2 setara sin x + cos x = 1, yang solusinya 0 dan π/2; bentuk sudut tambahan adalah 2√2·cos(x − π/4) = 2, bukan 2·cos(x − π/4). Maka cos(x − π/4) = 1/√2 dan solusinya 0 serta π/2. Latihan: Selesaikan 3·sin x + 3·cos x = 3 untuk x ∈ [0, 2π) dengan kedua metode dan bandingkan jumlah kandidat sebelum uji.</p>
+  <p>Contoh: Bandingkan kedua metode untuk menyelesaikan 2 sin x + 2 cos x = 2 pada [0, 2π). Metode sudut tambahan: hitung R = √(2² + 2²) = 2√2 dan sudut fase φ = π/4 (karena a = 2 &gt; 0, b = 2 &gt; 0 di kuadran I), sehingga persamaan menjadi 2√2·cos(x − π/4) = 2, atau cos(x − π/4) = 1/√2. Solusinya x − π/4 = ±π/4 + 2kπ, yang memberikan x = 0 dan x = π/2 di dalam [0, 2π) tanpa menimbulkan akar palsu. Metode pengkuadratan memerlukan lebih banyak langkah karena mengkuadratkan sin x = 1 − cos x menghasilkan sin²x = 1 − 2 cos x + cos²x, lalu akar tambahan wajib disaring melalui substitusi ke persamaan awal. Latihan: Selesaikan √3 sin x − cos x = 1 pada [0, 2π) menggunakan metode sudut tambahan R·sin(x − φ) = c.</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan ini terbatas pada persamaan linear dalam sin x dan cos x, bukan sistem persamaan linier umum. Metode umum sistem persamaan linier termasuk cakupan cabang Aljabar, sedangkan pertidaksamaan trigonometri termasuk Buku 15.</p>
   <h4>Keterkaitan</h4>
@@ -1390,7 +1390,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>cos u = sin(π/2 − u); sin u = cos(π/2 − u). Untuk sin U = sin V: U = V + 2kπ atau U = π − V + 2kπ. Untuk cos U = cos V: U = V + 2kπ atau U = −V + 2kπ, dengan k ∈ ℤ. Prosedur: samakan jenis fungsi, tulis kedua cabang sudut, selesaikan untuk x, lalu batasi pada D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan sin 2x = cos x untuk x ∈ [0, 2π). Ubah cos x menjadi sin(π/2 − x). Cabang pertama memberi 2x = π/2 − x + 2kπ, sehingga x = π/6 + 2kπ/3; pada interval tersebut diperoleh π/6 dan 5π/6. Cabang kedua memberi 2x = π − (π/2 − x) + 2kπ, sehingga x = π/2 + 2kπ; diperoleh π/2. Jadi solusinya {π/6, π/2, 5π/6}. Latihan: Selesaikan sin 3x = cos x untuk x ∈ [0, 2π).</p>
+  <p>Contoh: Selesaikan sin 2x = cos x untuk x ∈ [0, 2π). Ubah cos x menjadi sin(π/2 − x). Cabang pertama memberi 2x = π/2 − x + 2kπ, sehingga x = π/6 + 2kπ/3; pada interval tersebut diperoleh π/6 dan 5π/6. Cabang kedua memberi 2x = π − (π/2 − x) + 2kπ, sehingga x = π/2 + 2kπ; diperoleh π/2. Jadi solusinya {π/6, π/2, 5π/6, 3π/2}. Latihan: Selesaikan sin 3x = cos x untuk x ∈ [0, 2π).</p>
   <h4>Batas Cakupan</h4>
   <p>Sifat kofungsi digunakan untuk mengubah bentuk fungsi, bukan untuk mengubah domain tanpa alasan. Pembahasan tidak mencakup sistem persamaan linier atau metode umum penyelesaiannya, yang menjadi cakupan cabang Aljabar.</p>
   <h4>Keterkaitan</h4>
@@ -1453,7 +1453,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk setiap cabang x = p + qk, dengan p, q ∈ ℝ dan k ∈ ℤ, tentukan nilai k yang memenuhi batas domain. Bentuk himpunan tiap cabang, ambil gabungannya, hapus penulisan berulang untuk nilai yang sama, kemudian uji setiap anggota pada persamaan awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari sin 2x = cos x pada x ∈ [0, 2π), cabang kesamaan sinus menghasilkan x = π/6 + 2kπ/3, yaitu π/6 dan 5π/6; cabang lainnya menghasilkan x = π/2 + 2kπ, yaitu π/2. Gabungannya ialah {π/6, π/2, 5π/6}; tidak ada anggota yang berulang. Latihan: Gabungkan solusi x = kπ/2 dan x = π/2 + kπ untuk x ∈ [0, 2π), lalu tuliskan himpunan tanpa duplikasi.</p>
+  <p>Contoh: Dari sin 2x = cos x pada x ∈ [0, 2π), cabang kesamaan sinus menghasilkan x = π/6 + 2kπ/3, yaitu π/6 dan 5π/6; cabang lainnya menghasilkan x = π/2 + 2kπ, yaitu π/2. Gabungannya ialah {π/6, π/2, 5π/6, 3π/2}; tidak ada anggota yang berulang. Latihan: Gabungkan solusi x = kπ/2 dan x = π/2 + kπ untuk x ∈ [0, 2π), lalu tuliskan himpunan tanpa duplikasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Penggabungan dilakukan hanya untuk solusi yang memenuhi domain soal dan persamaan asal. Bab ini tidak membahas pertidaksamaan trigonometri; materi tersebut menjadi cakupan Buku 15.</p>
   <h4>Keterkaitan</h4>
@@ -1673,7 +1673,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: selesaikan f(x) = 0 pada D; bagi D menggunakan titik-titik nol yang ditemukan; tentukan tanda f pada tiap bagian; selesaikan kasus nilai mutlak sesuai tanda; periksa setiap titik batas dan substitusikan semua kandidat ke persamaan semula.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan |sin x| = 1/2 pada [0, 2π). Titik nol ekspresi sin x ialah 0, π, dan 2π; titik-titik ini membagi interval menjadi bagian dengan tanda sinus yang berbeda. Kasus sin x = 1/2 memberi π/6 dan 5π/6, sedangkan sin x = −1/2 memberi 7π/6 dan 11π/6. Titik nol tidak memenuhi persamaan karena ruas kiri bernilai 0. Latihan: Tentukan titik nol 2 cos x − 1 dan selesaikan |2 cos x − 1| = 0 pada [0, 2π).</p>
+  <p>Contoh: Selesaikan |2 cos x − 1| = 1 pada [0, 2π) dengan memisahkan titik nol 2 cos x − 1 = 0 (yaitu cos x = 1/2 di x = π/3 dan 5π/3). Kasus 1 (2 cos x − 1 ≥ 0): 2 cos x − 1 = 1 ⇒ cos x = 1 ⇒ x = 0 (memenuhi cos x ≥ 1/2). Kasus 2 (2 cos x − 1 &lt; 0): −(2 cos x − 1) = 1 ⇒ 2 cos x = 0 ⇒ cos x = 0 ⇒ x = π/2 dan 3π/2 (keduanya memenuhi cos x &lt; 1/2). Jadi himpunan penyelesaiannya ialah {0, π/2, 3π/2}. Latihan: Selesaikan |2 sin x + 1| = 1 pada [0, 2π) dengan memeriksa syarat tanda masing-masing cabang.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemeriksaan titik nol ini digunakan untuk persamaan nilai mutlak pada domain yang ditetapkan, bukan untuk membahas pertidaksamaan trigonometri secara umum. Metode umum penyelesaian sistem persamaan tetap menjadi cakupan cabang Aljabar.</p>
   <h4>Keterkaitan</h4>
@@ -1720,7 +1720,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah operasional: 1) lakukan substitusi u = cos x atau u = sin x; 2) hitung Δ dan syaratkan Δ ≥ 0; 3) hitung akar u₁ dan u₂; 4) pertahankan hanya akar yang memenuhi −1 ≤ uᵢ ≤ 1; 5) selesaikan persamaan trigonometri untuk setiap akar yang lolos.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan cos²x − 1,5 cos x + 0,5 = 0 pada [0, 2π). Dengan u = cos x, diperoleh u² − 1,5u + 0,5 = 0 dan Δ = 2,25 − 2 = 0,25. Akarnya u = (1,5 ± 0,5)/2, yaitu 1 dan 0,5; keduanya berada dalam [−1, 1]. Maka x = 0, 2π/3, 4π/3 pada domain tersebut. Latihan: Saring akar persamaan u² − 3u + 2 = 0 untuk menentukan akar yang mungkin menjadi cos x.</p>
+  <p>Contoh: Selesaikan cos²x − 1,5 cos x + 0,5 = 0 pada [0, 2π). Dengan u = cos x, diperoleh u² − 1,5u + 0,5 = 0 dan Δ = 2,25 − 2 = 0,25. Akarnya u = (1,5 ± 0,5)/2, yaitu 1 dan 0,5; keduanya berada dalam [−1, 1]. Maka x = 0, π/3, 5π/3 pada domain tersebut. Latihan: Saring akar persamaan u² − 3u + 2 = 0 untuk menentukan akar yang mungkin menjadi cos x.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan dibatasi pada pemeriksaan akar kuadrat dan rentang nilai sinus atau kosinus. Teknik pembuktian identitas trigonometri yang mungkin diperlukan untuk mengubah bentuk persamaan menjadi milik Buku 10–13.</p>
   <h4>Keterkaitan</h4>
