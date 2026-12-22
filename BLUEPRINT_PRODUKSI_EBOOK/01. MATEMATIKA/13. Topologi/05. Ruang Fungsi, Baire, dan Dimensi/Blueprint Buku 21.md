@@ -69,7 +69,7 @@
   <p>Contoh: Pada ruang diskrit X = {a, b, c}, satu-satunya terbuka rapat adalah X sendiri sehingga irisan terhitungnya tetap X. Jawaban: setiap ruang diskrit adalah ruang Baire. Latihan: Uji ruang {a, b} bertopologi indiscrete.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Belum membuktikan ruang metrik lengkap atau LCH bersifat Baire (Bab 4–5).</p>
+  <p>Pembuktian bahwa ruang metrik lengkap dan ruang lokal kompak Hausdorff memenuhi definisi ruang Baire disajikan pada Bab 4.B–C.</p>
 
   <h4>Keterkaitan</h4>
   <p>Poros seluruh definisi ekuivalen di Bab 4.</p>
@@ -136,7 +136,7 @@
   <p>Langkah bukti: (1) Enumerasi terhitung ℚ; (2) Verifikasi tiap Uₙ terbuka rapat; (3) Hitung ⋂ Uₙ = ∅.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ℚ, bola B(1/2, 0,01) ∩ ℚ memuat 1/2 + 1/1000 ∈ U_{1/2}, namun ⋂ Uₙ = ∅ tidak rapat. Jawaban: ℚ bukan ruang Baire. Latihan: Buktikan ℚ ∩ [0, 1] bukan ruang Baire.</p>
+  <p>Contoh: Tetapkan enumerasi dengan q₁ = 1/2 sehingga U₁ = ℚ \ {1/2}. Pada bola B(1/2, 0,01) ∩ ℚ terdapat titik 1/2 + 1/1000 ∈ U₁, namun ⋂_{n=1}^∞ Uₙ = ∅ tidak rapat. Jawaban: ℚ bukan ruang Baire. Latihan: Buktikan ℚ ∩ [0, 1] bukan ruang Baire.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Katalog penuh bukan Baire di Bab 6.</p>
@@ -174,7 +174,7 @@
   <p>Contoh: ℝ \ ℚ adalah komplemen dari ℚ ∈ Cat₁ sehingga comeager di ℝ. Jawaban: titik irasional bersifat generik di ℝ. Latihan: Sebutkan satu ruang Baire yang tidak lengkap pada metrik biasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teorema titik tetap kontraktif milik Buku 20.</p>
+  <p>Teorema titik tetap kontraktif Banach dibahas penuh pada Buku 20 dan aksioma keterbilangan terperinci pada Buku 17.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 1 menuju Bab 2.</p>
@@ -219,7 +219,7 @@
   <p>Gabungan terhitung dibahas di Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Prasyarat definisi meager Bab 3.</p>
+  <p>Menjadi dasar langsung bagi pendefinisian himpunan kategori pertama (gabungan terhitung himpunan nowhere dense) pada Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis int(A) = ∅ saja tanpa mengambil cl(A).</p>
@@ -514,37 +514,37 @@
   </details>
 
   <details>
-  <summary><h3>D. Gabungan terhitung himpunan meager dan ketertutupan ideal</h3></summary>
+  <summary><h3>D. Contoh himpunan meager tak terhitung: grafik fungsi kontinu dan hiperbidang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan bahwa keluarga himpunan kategori pertama tertutup terhadap subhimpunan dan gabungan terhitung. (Carothers, 2000)</p>
+  <p>Menunjukkan bahwa himpunan kategori pertama di ℝⁿ dapat berkardinalitas kontinum namun tetap tipis secara topologis. (Oxtoby, 1980)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pewarisan ke subhimpunan dari himpunan meager (Carothers, 2000)</li>
-    <li>Bukti gabungan terhitung meager tetap meager</li>
-    <li>Konsekuensi awal: ℚ ∪ C tetap kategori pertama di ℝ</li>
+    <li>Grafik G(f) = {(x, f(x)) : x ∈ ℝ} untuk fungsi kontinu f : ℝ → ℝ (Oxtoby, 1980)</li>
+    <li>Hiperbidang sejati di ℝⁿ sebagai himpunan tertutup nowhere dense</li>
+    <li>Kontras kardinalitas kontinum vs kategori pertama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika A ⊂ B dan B kategori pertama, maka A juga kategori pertama karena setiap potongan nowhere dense yang memotong A tetap nowhere dense.</p>
+  <p>Grafik fungsi kontinu G(f) = {(x, f(x))} selalu tertutup di ℝ² (karena ℝ Hausdorff) dan memiliki interior kosong karena untuk setiap ε lebih dari 0, titik (x, f(x) + ε/2) tidak berada pada G(f).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) Tulis setiap M_k = ⋃_{n=1}^∞ F_{k,n} dengan F_{k,n} nowhere dense; (2) Gabungkan menjadi ⋃_{k=1}^∞ M_k = ⋃_{(k,n)∈ℕ×ℕ} F_{k,n}; (3) Karena ℕ × ℕ terhitung, hasilnya tetap kategori pertama.</p>
+  <p>Uji nowhere dense di ℝ²: (1) Buktikan G(f) tertutup memakai kontinuitas f; (2) Ambil sembarang bola terbuka B((x, f(x)), ε); (3) Pilih titik (x, f(x) + ε/2) ∈ B \ G(f) untuk memastikan int(G(f)) = ∅.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Gabungan himpunan rasional ℚ dan himpunan Cantor tengah-sepertiga C di [0, 1] tetap merupakan himpunan kategori pertama di ℝ meskipun C tak terhitung. Jawaban: ℚ ∪ C bersifat meager di ℝ. Latihan: Buktikan bahwa himpunan bilangan aljabar 𝔸 yang digabung dengan C tetap kategori pertama.</p>
+  <p>Contoh: Garis lurus y = 2x + 1 di ℝ² berkardinalitas kontinum tetapi tertutup dengan interior kosong, sehingga termasuk nowhere dense dan meager di ℝ². Jawaban: gabungan terhitung garis sejajar y = 2x + q (q ∈ ℚ) tetap meager di ℝ². Latihan: Buktikan bahwa lingkaran satuan S¹ = {(x, y) : x² + y² = 1} nowhere dense di ℝ².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan mendalam antara kategori pertama dan ukuran Lebesgue disajikan khusus pada Bab 12.D tanpa diulang di sini.</p>
+  <p>Perbandingan formal antara kategori pertama dan ukuran Lebesgue disajikan khusus pada Bab 12.D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat sifat dasar himpunan meager sebelum masuk ke Teorema Baire di Bab 4.</p>
+  <p>Melengkapi konsep kategori pertama Bab 3.B dengan contoh geometris berdimensi lebih tinggi sebelum masuk ke aplikasi fungsi Bab 3.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira gabungan tak terhitung himpunan kategori pertama pasti tetap kategori pertama.</p>
+  <p>Mengira himpunan kategori pertama wajib terhitung atau berhingga.</p>
 
   </details>
 
@@ -941,7 +941,7 @@
   <p>Himpunan analitik di ℕ^ℕ di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menambah contoh nol-dimensi.</p>
+  <p>Menambah contoh ruang nol-dimensi lengkap yang kelak dipakai kembali sebagai model ruang bilangan irasional 𝕀 di Bab 14.D.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ruang tak terhubung total bukan Baire.</p>
@@ -1082,7 +1082,7 @@
   <p>Prosedur: (1) Verifikasi Vₙ tertutup karena berdimensi hingga; (2) Tunjukkan int(Vₙ) = ∅ dengan menambahkan suku εx^{n+1}; (3) Terapkan definisi dual ruang Baire.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk p(x) = 1 + x² ∈ V₂ dan ε = 0,01, polinomial q(x) = 1 + x² + 0,005x³ memenuhi ||p − q||_∞ = 0,005 kurang dari ε namun q ∉ V₂. Jawaban: (ℝ[x], ||·||_∞) bukan ruang Baire. Latihan: Buktikan (c₀₀, ||·||_∞) adalah gabungan terhitung subruang tertutup nowhere dense.</p>
+  <p>Contoh: Pada ruang barisan berdukungan hingga (c₀₀, ||·||_∞), definisikan Fₙ = {x ∈ c₀₀ : x_k = 0 untuk semua k lebih dari n}. Untuk x = (1, 1/2, 0, 0, …) ∈ F₂ dan ε = 0,02, barisan y = x + 0,01 e₃ = (1, 1/2, 0,01, 0, …) memenuhi ||x − y||_∞ = 0,01 kurang dari ε namun y ∉ F₂. Jawaban: int(F₂) = ∅ dan (c₀₀, ||·||_∞) bukan ruang Baire. Latihan: Tunjukkan bahwa Fₙ tertutup pada (c₀₀, ||·||_∞) untuk setiap n ∈ ℕ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teorema dimensi Hamel penuh pada ruang Banach (dirinci di Bab 11).</p>
@@ -1173,34 +1173,34 @@
 <p><strong>Catatan:</strong> Bab ini merumuskan bentuk umum teorema kategori pada ruang yang secara topologis lengkap (G_δ rapat dan ruang Čech-complete) serta menelaah kelestarian sifat Baire di bawah transformasi terbuka.</p>
 
   <details>
-  <summary><h3>A. Subruang terbuka dan subruang G_δ rapat dalam ruang Baire</h3></summary>
+  <summary><h3>A. Subruang G_δ rapat dalam ruang Baire</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan apakah sifat Baire diwariskan kepada subruang terbuka dan subruang G_δ. (Munkres, 2000)</p>
+  <p>Membuktikan bahwa sifat Baire diwariskan kepada setiap subruang G_δ yang rapat di dalam ruang Baire. (Munkres, 2000)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Subruang terbuka dari ruang Baire tetap Baire (Munkres, 2000)</li>
-    <li>Subruang G_δ rapat dari ruang Baire tetap Baire</li>
-    <li>Kontras dengan subruang tertutup umum (contoh ℚ tidak cocok, gunakan subruang garis pada ℝ²)</li>
+    <li>Karakterisasi G = ⋂_{n=1}^∞ Wₙ dengan Wₙ terbuka rapat (Munkres, 2000)</li>
+    <li>Pengangkatan terbuka rapat relatif Uₙ = Vₙ ∩ G ke ruang induk X</li>
+    <li>Kontras dengan subruang tertutup umum yang belum tentu mewarisi sifat Baire</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Misalkan X ruang Baire dan G = ⋂_{n=1}^∞ Wₙ dengan Wₙ terbuka rapat di X. Ambil terbuka rapat {Uₙ} di G; maka Uₙ = Vₙ ∩ G untuk Vₙ terbuka di X.</p>
+  <p>Misalkan X ruang Baire dan G = ⋂_{n=1}^∞ Wₙ dengan setiap Wₙ terbuka rapat di X. Ambil barisan {Uₙ} himpunan terbuka rapat relatif di G; maka Uₙ = Vₙ ∩ G untuk Vₙ terbuka di X.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bukti: (1) Tunjukkan Vₙ ∩ Wₙ terbuka rapat di X; (2) Terapkan definisi ruang Baire pada X untuk memperoleh ⋂ (Vₙ ∩ Wₙ) rapat di X; (3) Simpulkan ⋂ Uₙ rapat di G.</p>
+  <p>Bukti: (1) Tunjukkan Vₙ ∩ Wₙ terbuka rapat di X (karena bila O terbuka tak kosong di X, O ∩ G ≠ ∅ memotong Uₙ); (2) Terapkan definisi ruang Baire pada X untuk memperoleh ⋂ (Vₙ ∩ Wₙ) rapat di X; (3) Karena irisan itu termuat di G, simpulkan ⋂ Uₙ rapat di G.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Himpunan bilangan irasional 𝕀 = ℝ \ ℚ adalah irisan terhitung W_q = ℝ \ {q} yang terbuka rapat di ℝ. Jawaban: 𝕀 adalah ruang Baire (bahkan terhubung ke metrisasi lengkap di Bab 14). Latihan: Buktikan subruang tertutup [0, 1] × {0} di ℝ² tetap Baire sementara ada tertutup bukan Baire di ruang Baire tertentu.</p>
+  <p>Contoh: Himpunan bilangan irasional 𝕀 = ℝ \ ℚ adalah irisan terhitung W_q = ℝ \ {q} yang terbuka rapat di ℝ. Jawaban: 𝕀 mewarisi sifat Baire dari ℝ (dan nantinya dimetrisasi lengkap pada Bab 14). Latihan: Buktikan bahwa ℝ \ 𝔸 (komplemen bilangan aljabar) juga merupakan ruang Baire.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subruang tertutup sembarang dari ruang Baire belum tentu Baire (Steen &amp; Seebach, 1978).</p>
+  <p>Kasus subruang terbuka tak kosong sudah dibuktikan tuntas pada Bab 4.E; subruang tertutup sembarang dari ruang Baire belum tentu Baire (Steen &amp; Seebach, 1978).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan karakterisasi ruang polish di Bab 14.</p>
+  <p>Menyiapkan jembatan menuju ruang Čech-complete di Bab 7.E dan karakterisasi ruang Polish di Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira setiap subruang G_δ (termasuk yang tidak rapat) dari ruang Baire sembarang selalu mewarisi sifat Baire.</p>
@@ -1992,7 +1992,7 @@
   <p>Prosedur bukti: (1) Y = ⋃_{n=1}^∞ cl(T(B(0, n))); (2) Dengan Baire I pada Y, terdapat n dan bola di cl(T(B(0, n))); (3) Dengan linearitas dan translasi, diperoleh δ lebih dari 0 sehingga B_Y(0, δ) ⊂ cl(T(B_X(0, 1))); (4) Iterasikan aproksimasi ||y − T(x₁ + … + x_k)|| kurang dari δ/2^k menggunakan kelengkapan X untuk memperoleh B_Y(0, δ) ⊂ T(B_X(0, 2)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misalkan T : ℓ¹ → ℓ¹ operator identitas dari norma ||·||₁ ke norma ||·||_∞. T linear kontinu dan surjektif, tetapi tidak terbuka karena kodomain (ℓ¹, ||·||_∞) tidak lengkap. Jawaban: kelengkapan Y mutlak diperlukan dalam langkah Baire. Latihan: Jelaskan di mana kelengkapan X dipakai saat menjumlahkan ∑_{k=1}^∞ x_k.</p>
+  <p>Contoh: Tinjau operator identitas T : (ℓ¹, ||·||₁) → (ℓ¹, ||·||_∞). T linear, kontinu (||x||_∞ ≤ ||x||₁), dan surjektif. Untuk n ∈ ℕ, vektor x^(n) = (1/n, …, 1/n, 0, …) yang memiliki n² suku pertama bernilai 1/n memenuhi ||x^(n)||_∞ = 1/n → 0 sedangkan ||x^(n)||₁ = n → ∞, sehingga T⁻¹ tidak kontinu dan T bukan pemetaan terbuka. Jawaban: kelengkapan kodomain mutlak diperlukan. Latihan: Jelaskan di mana kelengkapan X dipakai saat menjumlahkan ∑_{k=1}^∞ x_k dalam bukti Banach–Schauder.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Gagal untuk operator non-linear sembarang atau ruang tidak lengkap.</p>
@@ -2097,7 +2097,7 @@
   <p>Bukti: (1) Setiap Vₙ subruang berdimensi hingga sehingga tertutup di X; (2) Karena Vₙ ≠ X, setiap Vₙ tidak memuat bola terbuka (int(Vₙ) = ∅); (3) Kontradiksi dengan Teorema Baire I pada X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ruang ℓ², c₀, dan C([0, 1]) semuanya merupakan ruang Banach berdimensi tak hingga sehingga tidak satu pun memiliki basis Hamel terhitung. Sebaliknya, ℝ[x] dan c₀₀ memiliki basis Hamel terhitung karena tidak lengkap. Jawaban: dimensi Hamel ruang Banach tak berhingga wajib tak terhitung. Latihan: Mengapa basis Schauder {eₙ} di ℓ² tidak melanggar teorema ini?</p>
+  <p>Contoh: Pada ruang Hilbert ℓ², subruang berdimensi dua V₂ = span{e₁, e₂} tidak memuat bola terbuka mana pun di sekitar x = (1, 0, 0, …), karena untuk setiap ε lebih dari 0 vektor u_ε = (1, 0, ε/2, 0, …) berjarak ε/2 dari x namun u_ε ∉ V₂. Pola yang sama berlaku untuk semua Vₙ sehingga ℓ², c₀, dan C([0, 1]) tidak dapat memiliki basis Hamel terhitung. Jawaban: dimensi Hamel ruang Banach tak berhingga wajib tak terhitung. Latihan: Mengapa basis Schauder {eₙ} di ℓ² tidak melanggar teorema ini?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menentukan nilai kardinalitas persis (kontinum) tanpa tambahan argumen kardinalitas.</p>
@@ -2209,7 +2209,7 @@
   <p>Bukti V ∉ BP(ℝ): (1) Jika V meager, maka ℝ = ⋃_{q∈ℚ} (V + q) menjadi meager (kontradiksi); (2) Jika V Δ U meager dengan U terbuka tak kosong, ambil interval terbuka I ⊂ U; (3) Pilih q ∈ ℚ \ {0} cukup kecil sehingga I ∩ (I + q) ≠ ∅; (4) Karena V dan V + q saling lepas, I ∩ (I + q) termuat di gabungan dua himpunan meager, kontradiksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Himpunan Vitali V sekaligus gagal terukur Lebesgue dan gagal memiliki sifat Baire di ℝ. Jawaban: aksioma pilihan menghasilkan himpunan patologis baik dalam ukuran maupun kategori. Latihan: Mengapa translasi x ↦ x + q menjaga status kategori pertama?</p>
+  <p>Contoh: Dalam relasi ekuivalensi Vitali x ~ y ⇔ x − y ∈ ℚ, titik √2 dan √2 + 3/5 berada dalam satu kelas ekuivalensi karena selisihnya 3/5 ∈ ℚ, sedangkan √2 dan √3 berada di kelas berbeda karena √3 − √2 ∉ ℚ. Himpunan Vitali V yang memilih tepat satu wakil dari setiap kelas di [0, 1] gagal terukur Lebesgue sekaligus gagal memiliki sifat Baire di ℝ. Jawaban: aksioma pilihan menghasilkan himpunan patologis baik dalam ukuran maupun kategori. Latihan: Mengapa translasi x ↦ x + q menjaga status kategori pertama?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Memerlukan Aksioma Pilihan; dalam model ZF tertentu (Solovay) semua himpunan real memiliki sifat Baire.</p>
@@ -2375,11 +2375,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memperlihatkan bahwa ruang X bersifat Baire tepat ketika Pemain I tidak memiliki strategi menang dalam permainan Choquet. (Munkres, 2000)</p>
+  <p>Memperlihatkan bahwa ruang X bersifat Baire tepat ketika Pemain I tidak memiliki strategi menang dalam permainan Choquet. (Kechris, 1995)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Permainan Choquet G(X): Pemain II menang bila ⋂ Vₙ ≠ ∅ (Munkres, 2000)</li>
+    <li>Permainan Choquet G(X): Pemain II menang bila ⋂ Vₙ ≠ ∅ (Kechris, 1995)</li>
     <li>X ruang Baire ⇔ Pemain I tak punya strategi menang di G(X)</li>
     <li>Hubungan dengan kelengkapan kuat (strong Choquet)</li>
   </ul>
@@ -2410,11 +2410,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memanfaatkan strategi menang Pemain II untuk membangun ruang Baire yang tahan terhadap produk sebarang. (Willard, 1970)</p>
+  <p>Memanfaatkan strategi menang Pemain II untuk membangun ruang Baire yang tahan terhadap produk sebarang. (Kechris, 1995)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi ruang α-favorable (strategi menang Pemain II di permainan Choquet) (Willard, 1970)</li>
+    <li>Definisi ruang α-favorable (strategi menang Pemain II di permainan Choquet) (Kechris, 1995)</li>
     <li>Setiap ruang metrik lengkap dan setiap LCH bersifat α-favorable</li>
     <li>Kelestarian α-favorable di bawah produk Kartesius sembarang</li>
   </ul>
@@ -3154,7 +3154,7 @@
   <p>Uji kegagalan: Bila satu dari tiga syarat di atas gugur, carilah saksi eksplisit yang mematahkan kesimpulan (seperti c₀₀ atau polinomial).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada X = ℝ[x] bermetrik ||·||_∞, fungsional Tₙ(p) = p'(0) terbatas? Bahkan satu fungsional T(p) = p'(0) tidak kontinu meski terdefinisi di seluruh X, karena ℝ[x] tidak lengkap. Jawaban: selalu periksa kelengkapan/sifat Baire sebelum menarik kesimpulan. Latihan: Tentukan syarat mana yang gagal ketika mengaplikasikan Baire pada ℚ = ⋃ {q}.</p>
+  <p>Contoh: Pada ruang tak lengkap X = ℝ[x] di [0, 1] bermetrik ||·||_∞, fungsional evaluasi turunan T(p) = p'(0) terdefinisi di seluruh X namun tidak kontinu: barisan polinomial pₙ(x) = (1/n)(1 − x)ⁿ memenuhi ||pₙ||_∞ = 1/n → 0, sedangkan |pₙ'(0)| = 1 tidak konvergen ke 0. Jawaban: selalu periksa kelengkapan atau sifat Baire domain sebelum menerapkan teorema Banach–Steinhaus. Latihan: Tentukan syarat mana yang gagal ketika mengaplikasikan Baire pada ℚ = ⋃_{q∈ℚ} {q}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan bukti formal; ini merupakan kerangka verifikasi cepat.</p>
@@ -3266,7 +3266,7 @@
   <p>Uji σ-ideal: (1) Periksa ∅ ∈ I dan X ∉ I (proper); (2) Periksa pewarisan ke bawah; (3) Periksa penutupan gabungan terhitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ruang Baire tak kosong X, keluarga himpunan kategori pertama M(X) membentuk σ-ideal sejati karena X ∉ M(X). Komplemennya (himpunan residual) tertutup terhadap irisan terhitung. Jawaban: dualitas σ-ideal menjelaskan mengapa sifat generik boleh digabungkan terhitung kali. Latihan: Buktikan pada ℚ keluarga himpunan kategori pertama bukanlah σ-ideal sejati.</p>
+  <p>Contoh: Pada ℝ terdapat tiga σ-ideal sejati yang berbeda: (1) keluarga himpunan terhitung I_cnt (memuat ℚ dan ℤ, tidak memuat ℝ); (2) keluarga himpunan berukuran Lebesgue nol N_L (memuat himpunan Cantor klasik C dan ℚ, tidak memuat [0, 1]); dan (3) keluarga himpunan kategori pertama M(ℝ) (memuat ℚ dan himpunan Cantor gemuk, tidak memuat ℝ). Jawaban: dualitas σ-ideal menjelaskan mengapa irisan terhitung sifat residual tetap residual. Latihan: Buktikan bahwa pada ℚ, keluarga himpunan kategori pertama bukanlah σ-ideal sejati.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teori forcing atau aljabar Boolean lengkap di luar definisi dasar.</p>
@@ -3285,11 +3285,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memperkenalkan himpunan yang lebih kecil lagi daripada gabungan terhitung nowhere dense dan measure zero. (Carothers, 2000)</p>
+  <p>Memperkenalkan himpunan yang lebih kecil lagi daripada gabungan terhitung nowhere dense dan measure zero. (Oxtoby, 1980)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Intuisi lubang proporsional di sekitar setiap titik (Carothers, 2000)</li>
+    <li>Intuisi lubang proporsional di sekitar setiap titik (Oxtoby, 1980)</li>
     <li>Setiap himpunan σ-porous bersifat meager dan measure zero</li>
     <li>Aplikasi ringkas pada diferensiasi fungsi Lipschitz</li>
   </ul>
@@ -3467,11 +3467,11 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menunjukkan batas kardinalitas ℵ₀ pada Teorema Kategori Baire di ℝ. (Munkres, 2000)</p>
+  <p>Menunjukkan batas kardinalitas ℵ₀ pada Teorema Kategori Baire di ℝ. (Oxtoby, 1980; Kechris, 1995)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>ℝ = ⋃_{x∈ℝ} {x} sebagai irisan tak terhitung U_x = ℝ \ {x} yang kosong (Munkres, 2000)</li>
+    <li>ℝ = ⋃_{x∈ℝ} {x} sebagai irisan tak terhitung U_x = ℝ \ {x} yang kosong (Oxtoby, 1980; Kechris, 1995)</li>
     <li>Peran kondisi rantai terhitung (ccc) dalam generalisasi</li>
     <li>Pengantar konseptual Aksioma Martin (MA)</li>
   </ul>
@@ -3754,6 +3754,8 @@
 <ul>
   <li>Baire, R. (1899). Sur les fonctions de variables réelles. <em>Annali di Matematica Pura ed Applicata</em>, 3(1), 1–123. DOI: 10.1007/BF02419243.</li>
   <li>Carothers, N. L. (2000). <em>Real Analysis</em>. Cambridge University Press. ISBN 978-0-521-49756-5.</li>
+  <li>Kechris, A. S. (1995). <em>Classical Descriptive Set Theory</em>. Springer-Verlag. ISBN 978-0-387-94374-9.</li>
+  <li>Oxtoby, J. C. (1980). <em>Measure and Category: A Survey of the Analogies between Topological and Measure Spaces</em> (2nd ed.). Springer-Verlag. ISBN 978-0-387-90508-2.</li>
   <li>Kreyszig, E. (1978). <em>Introductory Functional Analysis with Applications</em>. John Wiley &amp; Sons. ISBN 978-0-471-50731-8.</li>
   <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed.). Prentice Hall. ISBN 978-0-13-181629-9.</li>
   <li>Steen, L. A., &amp; Seebach, J. A., Jr. (1978). <em>Counterexamples in Topology</em> (2nd ed.). Springer-Verlag. ISBN 978-0-387-90312-5.</li>
