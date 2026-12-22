@@ -2,4450 +2,1446 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
-<p><strong>Batas Cakupan:</strong> kalender tetap, ciri habis-bagi praktis, serta permainan sisa berbasis kongruensi; teori kongruensi beserta ciri habis-bagi sebagai konsekuensinya menjadi milik Buku 06, penjadwalan round-robinnya menjadi milik Buku 35, permainan angka sekolahnya menjadi milik cabang Aritmatika Buku 40.</p>
+<p><strong>Batas Cakupan:</strong> Buku 34 membahas penerapan langsung aritmetika kongruensi dalam kehidupan sehari-hari dan komputasi praktis: hari dalam seminggu (mod 7), selisih tanggal lintas bulan dan tahun, aturan kabisat Gregorian (siklus 400 tahun), Kongruensi Zeller (1882), algoritma Doomsday John Conway (1973), pengantar siklus lunar, ciri habis-bagi basis 10 beserta pembuktiannya, digit cek standar industri (ISBN-10, ISBN-13, Luhn), permainan sisa, tabel periode 10^k mod m, dan tata letak penomoran kursi. Penjadwalan turnamen round-robin dibahas di Buku 35, teknik olimpiade LTE/ordo di Buku 36–37, dan masalah terbuka bilangan prima di Buku 38–39.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan kongruensi dalam kehidupan</h2></summary>
+<summary><h2>Bab 1: Gagasan Kongruensi dalam Kehidupan Sehari-hari</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui siklus yang berulang; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan kongruensi dalam kehidupan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan notasi kongruensi a ≡ b (mod m) dengan sistem siklik harian seperti jam 12/24, rotasi shift kerja, dan penanggalan mingguan tanpa mengulang bukti dasar dari Rumpun 02.</p>
 
   <details>
-  <summary><h3>A. Siklus yang berulang</h3></summary>
-
+  <summary><h3>A. Sistem siklik dan pemetaan residu terkecil</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali situasi sehari-hari yang berulang menurut periode m sebagai kelas residu dalam ℤ/mℤ.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus yang berulang secara tepat dalam rangkaian gagasan kongruensi dalam kehidupan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus yang berulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok siklus yang berulang dalam gagasan kongruensi dalam kehidupan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus yang berulang dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (siklus yang berulang) diurai lebih dulu, sebab kekeliruan pada gagasan kongruensi dalam kehidupan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus yang berulang bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus yang berulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan kongruensi dalam kehidupan diambil kasus yang memuat siklus yang berulang, lalu siklus yang berulang dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus yang berulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus yang berulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan kongruensi dalam kehidupan. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus yang berulang meletakkan bekal bagi seluruh rangkaian gagasan kongruensi dalam kehidupan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan kongruensi dalam kehidupan dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus yang berulang, kekeliruan khas pembaca adalah tertukar antara siklus yang berulang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali situasi sehari-hari yang berulang menurut periode m sebagai kelas residu dalam ℤ/mℤ.</p>
+  <h4>Poin bahasan</h4><p>Jam analog (mod 12), jam digital (mod 24), sudut kompas (mod 360), dan hari sepekan (mod 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>a ≡ b (mod m) berarti m | (a - b), dengan residu kanonik r ∈ {0, 1, ..., m - 1}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kelas residu 45 jam setelah pukul 09.00 pada sistem jam 24 jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>(9 + 45) mod 24 = 6:00 (hari ke-2 berikutnya). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang pembuktian sifat relasi ekuivalensi kongruensi dari Rumpun 02.</p>
+  <h4>Keterkaitan</h4><p>Membuka Rumpun 08 dengan aplikasi langsung yang dipakai di Bab 2 hingga Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menulis hasil 24:00 alih-alih 00:00 pada sistem residu kanonik {0, ..., 23}.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Pemilihan modulus alami untuk masalah penjadwalan harian</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan modulus m yang tepat dari deskripsi siklus suatu kegiatan tanpa mencampurkan beberapa periode sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan kongruensi dalam kehidupan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan kongruensi dalam kehidupan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan kongruensi dalam kehidupan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan kongruensi dalam kehidupan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Siklus yang berulang") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus yang berulang" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan modulus m yang tepat dari deskripsi siklus suatu kegiatan tanpa mencampurkan beberapa periode sekaligus.</p>
+  <h4>Poin bahasan</h4><p>Pengenalan periode tunggal vs gabungan dua periode melalui kpk(m₁, m₂).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua jadwal berperiode m₁ dan m₂ bertemu serentak kembali setiap kpk(m₁, m₂) satuan waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selang pertemuan dua kegiatan berulang setiap 6 hari dan 10 hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>kpk(6, 10) = 30 hari; bila bertemu pada tanggal 1 Maret, pertemuan berikutnya jatuh pada 31 Maret. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Penjadwalan turnamen round-robin multi-peserta diserahkan penuh ke Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Dasar untuk soal cerita jadwal berulang di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan m₁ · m₂ = 60 alih-alih mengambil kpk(6, 10) = 30.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Konvensi penomoran berbasis 0 versus berbasis 1</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kesalahan pergeseran satu satuan (off-by-one) saat menerjemahkan label manusia (tanggal 1–31, bulan 1–12) ke aritmetika modulo.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan kongruensi dalam kehidupan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan kongruensi dalam kehidupan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan kongruensi dalam kehidupan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan kongruensi dalam kehidupan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan kongruensi dalam kehidupan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan kongruensi dalam kehidupan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kesalahan pergeseran satu satuan (off-by-one) saat menerjemahkan label manusia (tanggal 1–31, bulan 1–12) ke aritmetika modulo.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran x ↦ ((x - 1 + k) mod m) + 1 untuk sistem penomoran berbasis 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sistem 1-based {1, ..., m}, penambah k tidak pernah mengembalikan nilai 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung bulan ke-15 setelah bulan ke-10 (Oktober) menggunakan rumus berbasis 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>((10 - 1 + 15) mod 12) + 1 = 1 (Januari). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas translasi indeks linear, bukan kalender bulan-matahari.</p>
+  <h4>Keterkaitan</h4><p>Digunakan terus menerus pada penomoran kursi di Bab 16 dan perhitungan bulan di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung (10 + 15) mod 12 = 1 lalu lupa memeriksa kasus tepat kelipatan 12 (yang seharusnya 12, bukan 0).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Kelebihan perhitungan modulo bertahap terhadap perhitungan penuh</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa mereduksi setiap langkah ke residu kecil menjaga angka tetap aman dari kesalahan hitung tangan maupun overflow.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan kongruensi dalam kehidupan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan kongruensi dalam kehidupan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan kongruensi dalam kehidupan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan kongruensi dalam kehidupan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa mereduksi setiap langkah ke residu kecil menjaga angka tetap aman dari kesalahan hitung tangan maupun overflow.</p>
+  <h4>Poin bahasan</h4><p>Sifat kompatibilitas penjumlahan dan perkalian: (a + b) mod m = ((a mod m) + (b mod m)) mod m.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengurangan beban hitung untuk ekspresi ratusan hari atau puluhan digit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung (1000 + 365 + 366) mod 7 dengan mereduksi setiap suku terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>1000≡6, 365≡1, 366≡2 (mod 7) → (6+1+2) mod 7 = 2. Rujukan: Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan eksponensiasi biner cepat untuk kriptografi (ranah Rumpun 02).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan teknik taksiran sisa cepat di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan bilangan ribuan dulu lalu baru membagi 7 sehingga rawan salah pembagian panjang.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Peta cakupan Buku 34 terhadap buku tetangga Rumpun 08</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan secara jelas ranah Buku 34 (kalender, ciri habis-bagi, digit cek) dari Buku 35–39.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian gagasan kongruensi dalam kehidupan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung siklus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam gagasan kongruensi dalam kehidupan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung siklus, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan kongruensi dalam kehidupan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan kongruensi dalam kehidupan yang memuat latihan menghitung siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada latihan menghitung siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan kongruensi dalam kehidupan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung siklus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisa hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian gagasan kongruensi dalam kehidupan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisa hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam gagasan kongruensi dalam kehidupan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisa hari sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa sisa hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan kongruensi dalam kehidupan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisa hari diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisa hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisa hari dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa sisa hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisa hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisa hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan kongruensi dalam kehidupan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan kongruensi dalam kehidupan untuk dipakai pada bab berikutnya, "Hari dalam seminggu sebagai modulo tujuh". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisa hari sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisa hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan kongruensi dalam kehidupan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan secara jelas ranah Buku 34 (kalender, ciri habis-bagi, digit cek) dari Buku 35–39.</p>
+  <h4>Poin bahasan</h4><p>Buku 34: aplikasi kongruensi linear; Buku 35: round-robin; Buku 36–37: teknik olimpiade; Buku 38–39: masalah terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh topik disusun dari siklus 7-hari menuju algoritma kalender umum, ciri habis-bagi, dan validasi kode standar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan buku mana yang tepat untuk persoalan: "cek apakah ISBN-10 valid" dibanding "susun jadwal 8 tim".</p>
+  <h4>Contoh &amp; latihan</h4><p>Validasi ISBN-10 → Buku 34 (Bab 9); jadwal 8 tim round-robin → Buku 35. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan teorema olimpiade LTE maupun hipotesis bilangan prima.</p>
+  <h4>Keterkaitan</h4><p>Menjaga disiplin batas cakupan antar-berkas dalam Rumpun 08.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan bab penjadwalan turnamen penuh ke dalam Buku 34.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Hari dalam seminggu sebagai modulo tujuh</h2></summary>
+<summary><h2>Bab 2: Hari dalam Seminggu sebagai Aritmetika Modulo 7</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hari dalam seminggu sebagai modulo tujuh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan tujuh hari sepekan sebagai grup siklik ℤ/7ℤ, menyamakan dua konvensi indeks hari populer (Zeller vs ISO 8601), dan melatih lompatan hari maju maupun mundur.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Pengkodean 7 hari pada konvensi ISO 8601 dan konvensi Zeller</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan pemetaan indeks 0–6 pada Zeller (0=Sabtu) dan Conway (0=Minggu) terhadap ISO 8601 (1=Senin..7=Minggu).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hari dalam seminggu sebagai modulo tujuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hari dalam seminggu sebagai modulo tujuh</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hari dalam seminggu sebagai modulo tujuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hari dalam seminggu sebagai modulo tujuh dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian hari dalam seminggu sebagai modulo tujuh. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hari dalam seminggu sebagai modulo tujuh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan pemetaan indeks 0–6 pada Zeller (0=Sabtu) dan Conway (0=Minggu) terhadap ISO 8601 (1=Senin..7=Minggu).</p>
+  <h4>Poin bahasan</h4><p>Konversi antar-konvensi selalu berupa pergeseran konstanta modulo 7.</p>
+  <h4>Definisi &amp; notasi</h4><p>d_ISO = ((h_Zeller + 5) mod 7) + 1; d_Conway = (h_Zeller + 6) mod 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan hari Selasa (d_ISO = 2) ke indeks Zeller dan Conway.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selasa: h_Zeller = 3 (0=Sabtu,1=Minggu,2=Senin,3=Selasa), d_Conway = 2 (0=Minggu,1=Senin,2=Selasa). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas nama hari pada kalender keagamaan lokal selain korespondensi siklik 7 hari.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kamus indeks wajib untuk Bab 5 (Zeller) dan Bab 6 (Conway).</p>
+  <h4>Kesalahan umum</h4><p>Mencampur indeks 0 = Minggu dengan 0 = Sabtu di tengah perhitungan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Pergeseran maju k hari dalam modulo 7</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung hari dalam seminggu k hari setelah tanggal acuan menggunakan penjumlahan modulo 7.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hari dalam seminggu sebagai modulo tujuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hari dalam seminggu sebagai modulo tujuh</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hari dalam seminggu sebagai modulo tujuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hari dalam seminggu sebagai modulo tujuh diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hari dalam seminggu sebagai modulo tujuh. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan hari dalam seminggu sebagai modulo tujuh dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung hari dalam seminggu k hari setelah tanggal acuan menggunakan penjumlahan modulo 7.</p>
+  <h4>Poin bahasan</h4><p>Jika hari ini berindeks h, maka k hari lagi berindeks (h + k) mod 7.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk k besar, pecah k = 7q + r dan cukup geser sejauh r.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika hari ini Selasa (22 Desember 2026), hari apa 100 hari dan 1000 hari dari sekarang?</p>
+  <h4>Contoh &amp; latihan</h4><p>100 mod 7 = 2 → Selasa + 2 = Kamis; 1000 mod 7 = 6 → Senin. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau perpindahan hari relatif, belum memperhitungkan pergantian bulan.</p>
+  <h4>Keterkaitan</h4><p>Dipakai langsung dalam perhitungan selisih tanggal di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Membagi 100 dengan 7 lalu mengambil hasil bagi 14 sebagai pergeseran alih-alih sisa 2.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Pergeseran mundur k hari dan penanganan residu negatif</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan residu mundur (h - k) mod 7 selalu dipetakan ke rentang non-negatif {0, ..., 6}.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hari dalam seminggu sebagai modulo tujuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hari dalam seminggu sebagai modulo tujuh</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada hari dalam seminggu sebagai modulo tujuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hari dalam seminggu sebagai modulo tujuh. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan residu mundur (h - k) mod 7 selalu dipetakan ke rentang non-negatif {0, ..., 6}.</p>
+  <h4>Poin bahasan</h4><p>Dalam aritmetika tangan atau bahasa pemrograman C/Java, (-r) mod 7 harus digeser dengan +7 bila negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Formula aman: ((h - (k mod 7)) + 7) mod 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika hari ini Selasa, hari apa 50 hari yang lalu dan 365 hari yang lalu?</p>
+  <h4>Contoh &amp; latihan</h4><p>50 mod 7 = 1 → Senin; 365 mod 7 = 1 → Senin (Senin). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Di Python operator % sudah selalu mengembalikan nilai non-negatif untuk pembagi positif.</p>
+  <h4>Keterkaitan</h4><p>Mencegah bug tanda negatif pada implementasi Zeller di Bab 5.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil sisa -1 sebagai hari tak terdefinisi alih-alih menambah 7 menjadi 6.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Hari berulang setiap kelipatan k hari dan subgrup ℤ/7ℤ</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa karena 7 bilangan prima, setiap langkah k dengan 7 ∤ k mengunjungi ketujuh hari tepat sekali sebelum kembali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hari dalam seminggu sebagai modulo tujuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hari dalam seminggu sebagai modulo tujuh</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hari dalam seminggu sebagai modulo tujuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hari dalam seminggu sebagai modulo tujuh diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hari dalam seminggu sebagai modulo tujuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan hari dalam seminggu sebagai modulo tujuh dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa karena 7 bilangan prima, setiap langkah k dengan 7 ∤ k mengunjungi ketujuh hari tepat sekali sebelum kembali.</p>
+  <h4>Poin bahasan</h4><p>Orde elemen k ∈ ℤ/7ℤ adalah 7 untuk semua k ≢ 0 (mod 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Akibat praktis: jadwal rapat tiap 10 hari (10 ≡ 3 mod 7) bergeser 3 hari per siklus dan kembali ke hari awal setelah 7 siklus (70 hari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftarkan hari rapat pertama sampai keempat bila dimulai hari Senin dengan jeda 10 hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Senin → Kamis → Minggu → Rabu (indeks ISO: 1, 4, 7, 3). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Teori orde grup umum dipelajari lebih mendalam di bidang Aljabar.</p>
+  <h4>Keterkaitan</h4><p>Memberi intuisi matematis bagi tabel siklus di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jadwal tiap 14 hari akan berganti-ganti hari dalam seminggu.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>E. Menghitung kemunculan hari tertentu dalam satu rentang panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan berapa kali suatu hari (misal Jumat) muncul pada bulan berpanjang 28, 29, 30, atau 31 hari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian hari dalam seminggu sebagai modulo tujuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisa hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam hari dalam seminggu sebagai modulo tujuh</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisa hari dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisa hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hari dalam seminggu sebagai modulo tujuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisa hari bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisa hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hari dalam seminggu sebagai modulo tujuh diambil kasus yang memuat memeriksa sisa hari, lalu memeriksa sisa hari dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisa hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisa hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hari dalam seminggu sebagai modulo tujuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hari dalam seminggu sebagai modulo tujuh untuk dipakai pada bab berikutnya, "Menghitung selisih hari". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan hari dalam seminggu sebagai modulo tujuh dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisa hari, kekeliruan khas pembaca adalah tertukar antara memeriksa sisa hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan berapa kali suatu hari (misal Jumat) muncul pada bulan berpanjang 28, 29, 30, atau 31 hari.</p>
+  <h4>Poin bahasan</h4><p>28 = 4·7 memberi 4 kemunculan tiap hari; 31 = 4·7 + 3 memberi 5 kemunculan tepat bagi tiga hari pertama bulan tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bulan 31 hari yang dimulai hari Rabu pasti memiliki 5 Rabu, 5 Kamis, dan 5 Jumat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan hari apa saja yang muncul 5 kali pada Desember 2026 (31 hari, mulai Selasa).</p>
+  <h4>Contoh &amp; latihan</h4><p>1 Des 2026 = Selasa → 5 kali: Selasa, Rabu, dan Kamis. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas hari libur nasional yang bergerak.</p>
+  <h4>Keterkaitan</h4><p>Berguna langsung pada soal kajian kasus tahunan di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap bulan 30 hari hanya memiliki tepat satu hari yang muncul 5 kali (padahal dua hari pertama muncul 5 kali).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Menghitung selisih hari</h2></summary>
+<summary><h2>Bab 3: Menghitung Selisih Hari Lintas Bulan dan Tahun</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung selisih hari sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan tabel residu panjang bulan modulo 7, metode penjumlahan kumulatif dari awal tahun, serta analisis pergeseran hari akibat tahun biasa (365 ≡ 1) dan kabisat (366 ≡ 2).</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Panjang bulan dalam modulo 7</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan panjang setiap bulan (28, 29, 30, 31) menjadi residu kecil {0, 1, 2, 3} mod 7.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menghitung selisih hari. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung selisih hari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menghitung selisih hari</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menghitung selisih hari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung selisih hari. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menghitung selisih hari. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyederhanakan panjang setiap bulan (28, 29, 30, 31) menjadi residu kecil {0, 1, 2, 3} mod 7.</p>
+  <h4>Poin bahasan</h4><p>31 ≡ 3, 30 ≡ 2, 29 ≡ 1, 28 ≡ 0 (mod 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran tanggal-1 antarbulan hanya membutuhkan penjumlahan angka 0, 1, 2, atau 3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung pergeseran dari 1 Maret ke 1 Juni dalam satu tahun yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Maret(+3) + April(+2) + Mei(+3) = 8 ≡ 1 (mod 7); jika 1 Maret Minggu (2026), 1 Juni = Senin. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Konvensi panjang bulan Gregorian tetap (Jan=31, Feb=28/29, ..., Des=31).</p>
+  <h4>Keterkaitan</h4><p>Menjadi bahan dasar fungsi akumulasi bulan pada Bab 5 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memakai 30 hari untuk bulan Agustus sehingga pergeseran September meleset satu hari.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Pergeseran kumulatif nomor hari dalam setahun (day-of-year)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel offset kumulatif mod 7 dari 1 Januari untuk ke-12 bulan pada tahun biasa dan tahun kabisat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menghitung selisih hari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menghitung selisih hari</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung selisih hari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung selisih hari diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung selisih hari. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menghitung selisih hari dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun tabel offset kumulatif mod 7 dari 1 Januari untuk ke-12 bulan pada tahun biasa dan tahun kabisat.</p>
+  <h4>Poin bahasan</h4><p>Tahun biasa: [0, 3, 3, 6, 1, 4, 6, 2, 5, 0, 3, 5]; tahun kabisat menambah +1 mulai Maret.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks hari tanggal (m, d) = (h_1Jan + offset[m] + (d - 1)) mod 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung hari tanggal 17 Agustus 2026 dari fakta 1 Januari 2026 adalah Kamis.</p>
+  <h4>Contoh &amp; latihan</h4><p>1 Jan 2026 = Kamis; offset Ags = 2; (Kamis + 2 + 16) mod 7 = Senin. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan hanya dalam satu tahun Masehi tetap.</p>
+  <h4>Keterkaitan</h4><p>Memudahkan pengecekan cepat terhadap rumus Zeller di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menambahkan +1 untuk bulan Maret–Desember pada tahun kabisat seperti 2024 atau 2028.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Selisih hari antara dua tanggal pada tahun berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan kontribusi tahun penuh (365 ≡ 1 mod 7), bonus tahun kabisat (+1 per 29 Feb yang dilalui), dan offset dalam tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menghitung selisih hari. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menghitung selisih hari</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung selisih hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung selisih hari diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung selisih hari. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menghitung selisih hari dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan kontribusi tahun penuh (365 ≡ 1 mod 7), bonus tahun kabisat (+1 per 29 Feb yang dilalui), dan offset dalam tahun.</p>
+  <h4>Poin bahasan</h4><p>Setiap tahun biasa menggeser tanggal yang sama maju 1 hari; tahun kabisat menggeser 2 hari bila 29 Februari berada di antara kedua tanggal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δh ≡ (y₂ - y₁) + #kabisat_terlewati + Δoffset (mod 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan selisih mod 7 antara 22 Desember 2024 dan 22 Desember 2026.</p>
+  <h4>Contoh &amp; latihan</h4><p>2025 (+1) + 2026 (+1) = +2 hari; 22 Des 2024 = Minggu → 22 Des 2026 = Selasa. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Diasumsikan keduanya berada dalam kalender Gregorian proleptik atau pasca-1582.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara langsung suku K + ⌊K/4⌋ pada Kongruensi Zeller.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung 2024 sebagai penambah +2 untuk tanggal 22 Desember 2024 menuju 2025 (29 Feb 2024 sudah lewat!).</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Selisih tanggal menggunakan Nomor Hari Julian (Julian Day Number)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan konsep pemetaan satu-satu tanggal kalender ke bilangan bulat tunggal JDN untuk menghitung selisih eksak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menghitung selisih hari. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung selisih hari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menghitung selisih hari</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung selisih hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung selisih hari diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung selisih hari. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menghitung selisih hari dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan konsep pemetaan satu-satu tanggal kalender ke bilangan bulat tunggal JDN untuk menghitung selisih eksak.</p>
+  <h4>Poin bahasan</h4><p>Untuk menghitung selisih hari total (bukan hanya mod 7), JDN(t₂) - JDN(t₁) menghilangkan kerumitan beda panjang bulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hari dalam seminggu selalu ditentukan oleh JDN mod 7 (0 = Senin pada konvensi astronomi standar).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih eksak hari antara 1 Januari 2026 dan 1 Maret 2026 (bukan kabisat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Selisih eksak = 59 hari (31 + 28 = 59 ≡ 3 mod 7). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Rumus penuh astronomi Fliegel–Van Flandern hanya dirujuk ke Dershowitz &amp; Reingold (2018).</p>
+  <h4>Keterkaitan</h4><p>Standar baku yang dipakai pustaka datetime di perangkat lunak modern.</p>
+  <h4>Kesalahan umum</h4><p>Mengira JDN sama dengan kalender Julian kuno sebelum reformasi 1582.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Menghitung tanggal yang berselisih k hari dari tanggal tertentu</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan masalah kebalikan: mencari tanggal eksak (y, m, d) dari tanggal awal dan jarak k hari.</p>
   <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyelesaikan masalah kebalikan: mencari tanggal eksak (y, m, d) dari tanggal awal dan jarak k hari.</p>
+  <h4>Poin bahasan</h4><p>Gunakan pengurangan sisa panjang bulan secara berurutan hingga sisa ≤ panjang bulan saat ini.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila melompati tahun penuh, kurangkan 366 (bila melewati 29 Feb kabisat) atau 365.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan tanggal 100 hari setelah 1 Januari 2026 dan 100 hari setelah 1 Januari 2024.</p>
+  <h4>Contoh &amp; latihan</h4><p>2026: 2026-04-11; 2024 (kabisat): 2024-04-10. Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau kalender Gregorian standar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi arah perhitungan selisih di subbab 3.A–3.C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memperhitungkan 29 Februari pada tahun 2024 sehingga meleset menjadi 11 April alih-alih 10 April.</p>
+  </details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian menghitung selisih hari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam menghitung selisih hari</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung siklus dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung selisih hari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung siklus bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menghitung siklus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung selisih hari diambil kasus yang memuat latihan menghitung siklus, lalu latihan menghitung siklus dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung siklus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung selisih hari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung selisih hari untuk dipakai pada bab berikutnya, "Kalender tetap dan tahun kabisat". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menghitung selisih hari dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung siklus, kekeliruan khas pembaca adalah tertukar antara latihan menghitung siklus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <details>
+  <summary><h3>F. Periode pengulangan kalender tahunan (siklus 6, 11, dan 28 tahun)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa kalender tahun biasa dapat terpakai ulang setelah 6 atau 11 tahun, dan siklus 28 tahun berlaku di dalam satu abad.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menganalisis mengapa kalender tahun biasa dapat terpakai ulang setelah 6 atau 11 tahun, dan siklus 28 tahun berlaku di dalam satu abad.</p>
+  <h4>Poin bahasan</h4><p>Selama tidak melewati tahun abad non-kabisat (seperti 2100), hari awal tahun berulang setiap 28 tahun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tahun kabisat tertentu hanya terulang setiap 28 tahun di dalam abad yang sama (contoh: 2024 dan 2052).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan tahun berikutnya yang kalendernya identik dengan 2026 (bukan kabisat).</p>
+  <h4>Contoh &amp; latihan</h4><p>2026→2037 (+11 tahun): 1 Jan 2026=Kamis, 1 Jan 2037=Kamis, keduanya bukan kabisat. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Pada pergantian abad non-kabisat (2100), siklus 28 tahun terputus sementara menjadi 40 tahun.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan pengamatan populer tentang kalender vintage yang bisa dipakai kembali.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua tahun berulang tepat setiap 7 tahun sekali.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Kalender tetap dan tahun kabisat</h2></summary>
+<summary><h2>Bab 4: Aturan Tahun Kabisat Gregorian sebagai Kongruensi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kalender tetap dan tahun kabisat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan aturan tahun kabisat kalender Gregorian (reformasi Paus Gregorius XIII, 1582) ke dalam kondisi kongruensi modulo 4, 100, dan 400 serta menjelaskan siklus 400 tahunan tepat 146.097 hari.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Alasan astronomi koreksi 3 hari tiap 400 tahun</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan selisih panjang tahun tropis (~365,2422 hari) terhadap tahun Julian rata-rata (365,25 hari).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kalender tetap dan tahun kabisat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kalender tetap dan tahun kabisat</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kalender tetap dan tahun kabisat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kalender tetap dan tahun kabisat. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kalender tetap dan tahun kabisat. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan selisih panjang tahun tropis (~365,2422 hari) terhadap tahun Julian rata-rata (365,25 hari).</p>
+  <h4>Poin bahasan</h4><p>Kelebihan ~0,0078 hari/tahun terakumulasi menjadi ~3,12 hari setiap 400 tahun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kalender Gregorian membuang 3 hari kabisat pada tahun kelipatan 100 yang tidak habis dibagi 400.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rata-rata panjang tahun Gregorian dari 97 tahun kabisat dalam 400 tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>365 + 97/400 = 365,2425 hari (selisih hanya ~0,0003 hari/tahun atau 1 hari per ~3.300 tahun). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi detik kabisat (leap second) pada waktu UTC berada di luar cakupan kalender tanggal.</p>
+  <h4>Keterkaitan</h4><p>Dasar fisik bagi syarat kongruensi pada subbab 4.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap tahun kelipatan 4 tanpa kecuali adalah tahun kabisat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Syarat kabisat dalam notasi kongruensi</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan predikat boolean is_leap(y) secara eksak dengan operator keterbagian dan kongruensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kalender tetap dan tahun kabisat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kalender tetap dan tahun kabisat</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kalender tetap dan tahun kabisat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kalender tetap dan tahun kabisat yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kalender tetap dan tahun kabisat. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan predikat boolean is_leap(y) secara eksak dengan operator keterbagian dan kongruensi.</p>
+  <h4>Poin bahasan</h4><p>y kabisat ⇔ (y ≡ 0 mod 4 dan y ≢ 0 mod 100) atau (y ≡ 0 mod 400).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk prinsip inklusi–eksklusi untuk jumlah kabisat pada [1, Y]: ⌊Y/4⌋ - ⌊Y/100⌋ + ⌊Y/400⌋.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji status kabisat tahun 1700, 1800, 1900, 2000, 2024, dan 2100.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kabisat: 2000, 2024; bukan kabisat: 1700, 1800, 1900, 2100. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku pada kalender Gregorian (bukan kalender Hijriah maupun Imlek).</p>
+  <h4>Keterkaitan</h4><p>Muncul langsung dalam rumus Zeller (Bab 5) dan Conway (Bab 6).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tahun 1900 atau 2100 sebagai tahun kabisat karena habis dibagi 4.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Pembuktian bahwa siklus 400 tahun Gregorian habis dibagi 7</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung total hari dalam 400 tahun Gregorian berturut-turut dan menunjukkan kongruensinya terhadap 0 (mod 7).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kalender tetap dan tahun kabisat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kalender tetap dan tahun kabisat</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kalender tetap dan tahun kabisat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalender tetap dan tahun kabisat diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kalender tetap dan tahun kabisat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kalender tetap dan tahun kabisat dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung total hari dalam 400 tahun Gregorian berturut-turut dan menunjukkan kongruensinya terhadap 0 (mod 7).</p>
+  <h4>Poin bahasan</h4><p>Terdapat 303 tahun biasa dan 97 tahun kabisat dalam setiap blok 400 tahun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total hari = 400·365 + 97 = 146.097 = 7 × 20.871 ≡ 0 (mod 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi secara aritmetika bahwa 146.097 mod 7 = 0 dan hitung jumlah minggunya.</p>
+  <h4>Contoh &amp; latihan</h4><p>146097 = 7 × 20871 + 0; jadi kalender Gregorian berulang identik setiap 400 tahun. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Siklus ini merupakan keistimewaan kalender Gregorian, bukan kalender Julian (siklus 28 tahun).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa tanggal 13 jatuh pada hari Jumat tidak berpeluang persis 1/7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira siklus penuh kalender Gregorian adalah 100 tahun.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Distribusi tidak merata hari pada tanggal 13 (contoh efek mod 7)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan akibat tak langsung dari 146.097 ≡ 0 (mod 7) bahwa hari paling sering bagi tanggal 13 sepanjang 400 tahun adalah hari Jumat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kalender tetap dan tahun kabisat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kalender tetap dan tahun kabisat</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kalender tetap dan tahun kabisat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalender tetap dan tahun kabisat diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kalender tetap dan tahun kabisat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kalender tetap dan tahun kabisat dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan akibat tak langsung dari 146.097 ≡ 0 (mod 7) bahwa hari paling sering bagi tanggal 13 sepanjang 400 tahun adalah hari Jumat.</p>
+  <h4>Poin bahasan</h4><p>Dalam 400 tahun terdapat 4.800 bulan; karena 4.800 mod 7 = 5, ketujuh hari tidak mungkin terbagi rata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Distribusi tepat: Jumat 688 kali, Minggu &amp; Rabu 687 kali, Senin &amp; Selasa 685 kali, Kamis &amp; Sabtu 684 kali.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buktikan secara sederhana mengapa 4.800 bulan tidak dapat dibagi rata oleh 7 hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>4800 = 7 × 685 + 5, sehingga mustahil setiap hari memiliki frekuensi sama. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas aspek budaya atau takhayul Jumat tanggal 13.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi menarik teorema keterbagian pada statistik kalender.</p>
+  <h4>Kesalahan umum</h4><p>Mengira peluang tanggal 13 jatuh pada hari Jumat persis 1/7.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Menghitung banyak tahun kabisat dalam rentang [y₁, y₂]</h3></summary>
+  <p><strong>Catatan:</strong> Memakai fungsi kumulatif L(Y) = ⌊Y/4⌋ - ⌊Y/100⌋ + ⌊Y/400⌋ untuk menghitung banyak kabisat pada rentang mana pun tanpa enumerasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian kalender tetap dan tahun kabisat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung siklus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam kalender tetap dan tahun kabisat</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung siklus dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kalender tetap dan tahun kabisat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung siklus bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menghitung siklus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalender tetap dan tahun kabisat diambil kasus yang memuat latihan menghitung siklus, lalu latihan menghitung siklus dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung siklus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kalender tetap dan tahun kabisat. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kalender tetap dan tahun kabisat dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung siklus, kekeliruan khas pembaca adalah tertukar antara latihan menghitung siklus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisa hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian kalender tetap dan tahun kabisat. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisa hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kalender tetap dan tahun kabisat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam kalender tetap dan tahun kabisat</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisa hari dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa sisa hari) diurai lebih dulu, sebab kekeliruan pada kalender tetap dan tahun kabisat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisa hari bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisa hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kalender tetap dan tahun kabisat diambil kasus yang memuat memeriksa sisa hari, lalu memeriksa sisa hari dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisa hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisa hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kalender tetap dan tahun kabisat. Ruang subbab sebelumnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kalender tetap dan tahun kabisat untuk dipakai pada bab berikutnya, "Aturan kabisat sebagai kongruensi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kalender tetap dan tahun kabisat dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisa hari, kekeliruan khas pembaca adalah tertukar antara memeriksa sisa hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memakai fungsi kumulatif L(Y) = ⌊Y/4⌋ - ⌊Y/100⌋ + ⌊Y/400⌋ untuk menghitung banyak kabisat pada rentang mana pun tanpa enumerasi.</p>
+  <h4>Poin bahasan</h4><p>Jumlah kabisat pada [y₁, y₂] adalah L(y₂) - L(y₁ - 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan tanda lantai (floor) digunakan untuk semua pembagian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung banyaknya tahun kabisat antara tahun 1901 hingga 2000 (inklusif).</p>
+  <h4>Contoh &amp; latihan</h4><p>L(2000) = 500 - 20 + 5 = 485; L(1900) = 475 - 19 + 4 = 460; selisih = 25 tahun kabisat. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau tahun Masehi positif.</p>
+  <h4>Keterkaitan</h4><p>Dipakai dalam rumus selisih tahun panjang di Bab 3.C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangi L(y₁ - 1) dan justru mengurangi L(y₁) sehingga tahun batas awal terlewat.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Aturan kabisat sebagai kongruensi</h2></summary>
+<summary><h2>Bab 5: Kongruensi Zeller untuk Kalender Gregorian dan Julian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan kabisat sebagai kongruensi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan setiap suku pada Kongruensi Zeller (1882), menjelaskan pergeseran Januari–Februari ke bulan 13–14 tahun sebelumnya, serta menyajikan varian ramah-komputer tanpa bilangan negatif.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Penurunan suku bulan ⌊13(m + 1)/5⌋ dengan menggeser awal tahun ke Maret</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa menempatkan Maret sebagai bulan ke-3 dan Januari–Februari sebagai bulan ke-13 dan 14 mengisolasi hari kabisat 29 Februari di akhir tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian aturan kabisat sebagai kongruensi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aturan kabisat sebagai kongruensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam aturan kabisat sebagai kongruensi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan kabisat sebagai kongruensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan kabisat sebagai kongruensi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aturan kabisat sebagai kongruensi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian aturan kabisat sebagai kongruensi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan aturan kabisat sebagai kongruensi dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa menempatkan Maret sebagai bulan ke-3 dan Januari–Februari sebagai bulan ke-13 dan 14 mengisolasi hari kabisat 29 Februari di akhir tahun.</p>
+  <h4>Poin bahasan</h4><p>Pola panjang bulan Mar..Jan adalah 31,30,31,30,31,31,30,31,30,31,31 yang residu mod 7-nya cocok dengan selisih ⌊13(m+1)/5⌋.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih f(m+1) - f(m) untuk m = 3..13 menghasilkan tepat pola [3,2,3,2,3,3,2,3,2,3,3] mod 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai ⌊13(m+1)/5⌋ mod 7 untuk bulan Maret (3), Agustus (8), dan Januari (13).</p>
+  <h4>Contoh &amp; latihan</h4><p>m=3: ⌊52/5⌋=10≡3; m=8: ⌊117/5⌋=23≡2; m=13: ⌊182/5⌋=36≡1 (mod 7). Rujukan: Zeller (1882). Die Grundaufgaben der Kalenderrechnung auf neue und vereinfachte Weise gelöst. Württembergische Vierteljahrshefte für Landesgeschichte, 5, 313–314. Lihat pula Dershowitz &amp; Reingold (2018).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus Paskah Gauss/Zeller di buku ini.</p>
+  <h4>Keterkaitan</h4><p>Fondasi deduktif penuh untuk rumus utama Bab 5.B.</p>
+  <h4>Kesalahan umum</h4><p>Tetap memakai m = 1 dan m = 2 untuk Januari dan Februari sehingga rumus meleset 1–2 hari.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Rumus lengkap Kongruensi Zeller Gregorian</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan bentuk klasik Zeller dengan parameter hari q, bulan m ∈ [3, 14], tahun abad K, dan abad berbasis nol J.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aturan kabisat sebagai kongruensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam aturan kabisat sebagai kongruensi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan kabisat sebagai kongruensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aturan kabisat sebagai kongruensi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan bentuk klasik Zeller dengan parameter hari q, bulan m ∈ [3, 14], tahun abad K, dan abad berbasis nol J.</p>
+  <h4>Poin bahasan</h4><p>h = (q + ⌊13(m+1)/5⌋ + K + ⌊K/4⌋ + ⌊J/4⌋ - 2J) mod 7 dengan 0=Sabtu, 1=Minggu, ..., 6=Jumat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk Januari/Februari, kurangkan 1 dari tahun sebelum menghitung K = Y mod 100 dan J = ⌊Y/100⌋.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung hari Proklamasi RI (17 Agustus 1945) dan 1 Januari 2000 memakai Kongruensi Zeller.</p>
+  <h4>Contoh &amp; latihan</h4><p>17 Ags 1945 (q=17, m=8, K=45, J=19): h=6 (Jumat); 1 Jan 2000 (q=1, m=13, K=99, J=19): h=0 (Sabtu). Rujukan: Zeller (1882). Die Grundaufgaben der Kalenderrechnung auf neue und vereinfachte Weise gelöst. Württembergische Vierteljahrshefte für Landesgeschichte, 5, 313–314. Lihat pula Dershowitz &amp; Reingold (2018).</p>
+  <h4>Batas Cakupan</h4><p>Hanya sah untuk kalender Gregorian (berlaku sejak 15 Oktober 1582 di negara Katolik Eropa).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan materi Bab 2, Bab 3, dan Bab 4 menjadi satu rumus tertutup O(1).</p>
+  <h4>Kesalahan umum</h4><p>Pada 1 Januari 2000, memakai K = 0 dan J = 20 alih-alih K = 99 dan J = 19.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Varian bebas negatif (+5J) dan bentuk 4-digit tahun komputer</h3></summary>
+  <p><strong>Catatan:</strong> Mengganti suku -2J dengan +5J (karena -2 ≡ 5 mod 7) serta menuliskan bentuk ringkas Y tanpa memisah J dan K.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian aturan kabisat sebagai kongruensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam aturan kabisat sebagai kongruensi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aturan kabisat sebagai kongruensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aturan kabisat sebagai kongruensi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aturan kabisat sebagai kongruensi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan aturan kabisat sebagai kongruensi dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengganti suku -2J dengan +5J (karena -2 ≡ 5 mod 7) serta menuliskan bentuk ringkas Y tanpa memisah J dan K.</p>
+  <h4>Poin bahasan</h4><p>Bentuk ramah-program: h = (q + ⌊13(m+1)/5⌋ + Y + ⌊Y/4⌋ - ⌊Y/100⌋ + ⌊Y/400⌋) mod 7.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena ⌊Y/4⌋ ≥ ⌊Y/100⌋ untuk semua Y ≥ 0, jumlah di dalam kurung tidak pernah negatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi hari 22 Desember 2026 memakai kedua varian (+5J dan 4-digit Y).</p>
+  <h4>Contoh &amp; latihan</h4><p>22 Des 2026: h=3 (Selasa). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Untuk tahun negatif (SM), konvensi astronomi tahun 0 = 1 SM harus diterapkan.</p>
+  <h4>Keterkaitan</h4><p>Siap diimplementasikan langsung di C, Java, JavaScript, maupun Python.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan operator % pada bilangan negatif di C/Java tanpa mengganti -2J dengan +5J.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Kongruensi Zeller untuk kalender Julian (sebelum reformasi 1582)</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan suku abad kalender Gregorian dengan suku tetap +5 - J (atau +5 + 6J) untuk tanggal historis pra-1582.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian aturan kabisat sebagai kongruensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam aturan kabisat sebagai kongruensi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aturan kabisat sebagai kongruensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aturan kabisat sebagai kongruensi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aturan kabisat sebagai kongruensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan suku abad kalender Gregorian dengan suku tetap +5 - J (atau +5 + 6J) untuk tanggal historis pra-1582.</p>
+  <h4>Poin bahasan</h4><p>Kalender Julian hanya memakai aturan kabisat tiap 4 tahun tanpa pengecualian abad.</p>
+  <h4>Definisi &amp; notasi</h4><p>h_Julian = (q + ⌊13(m+1)/5⌋ + K + ⌊K/4⌋ + 5 + 6J) mod 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih konstanta abad Gregorian dan Julian pada abad ke-16 (J = 15, misal tahun 1582).</p>
+  <h4>Contoh &amp; latihan</h4><p>Gregorian: ⌊15/4⌋ - 30 = -27 ≡ 1 (mod 7); Julian: 5 - 15 = -10 ≡ 4 (mod 7). Selisih menunjukkan lonjakan 10 hari (4 Okt → 15 Okt 1582). Rujukan: Zeller (1882). Die Grundaufgaben der Kalenderrechnung auf neue und vereinfachte Weise gelöst. Württembergische Vierteljahrshefte für Landesgeschichte, 5, 313–314. Lihat pula Dershowitz &amp; Reingold (2018).</p>
+  <h4>Batas Cakupan</h4><p>Tanggal adopsi Gregorian berbeda di tiap negara (misal Inggris 1752, Rusia 1918).</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan anakronisme pada tanggal sejarah dunia.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus Gregorian pada tanggal 1000 Masehi tanpa memeriksa konteks kalender Julian.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>E. Implementasi Python dan verifikasi silang terhadap modul datetime</h3></summary>
+  <p><strong>Catatan:</strong> Merancang fungsi zeller_gregorian(y, m, d) dan mengujinya pada ribuan tanggal acak terhadap kalender standar Python.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian aturan kabisat sebagai kongruensi. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisa hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aturan kabisat sebagai kongruensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam aturan kabisat sebagai kongruensi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisa hari, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa sisa hari) diurai lebih dulu, sebab kekeliruan pada aturan kabisat sebagai kongruensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisa hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisa hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aturan kabisat sebagai kongruensi yang memuat memeriksa sisa hari: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada memeriksa sisa hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisa hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisa hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aturan kabisat sebagai kongruensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aturan kabisat sebagai kongruensi untuk dipakai pada bab berikutnya, "Menentukan hari pada tanggal tertentu". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merancang fungsi zeller_gregorian(y, m, d) dan mengujinya pada ribuan tanggal acak terhadap kalender standar Python.</p>
+  <h4>Poin bahasan</h4><p>Pengujian regresi mencakup tanggal kabisat 29 Feb, awal abad 1900/2000/2100, serta Januari/Februari.</p>
+  <h4>Definisi &amp; notasi</h4><p>assert zeller_to_iso(y, m, d) == datetime.date(y, m, d).isoweekday() untuk seluruh 1900 ≤ y ≤ 2100.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan kasus uji tepi yang wajib dimasukkan dalam verifikasi otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus tepi: 1900-02-28 (Rabu), 1900-03-01 (Kamis), 2000-02-29 (Selasa), 2026-12-22 (Selasa). Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Menguji dengan pustaka standar melengkapi, bukan menggantikan, pembuktian Bab 5.A.</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan Zeller dengan standar kualitas kode.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pembagian floating-point / alih-alih pembagian bulat // sehingga muncul galat pembulatan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Menentukan hari pada tanggal tertentu</h2></summary>
+<summary><h2>Bab 6: Algoritma Doomsday John Conway untuk Hitung Mental</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan hari pada tanggal tertentu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan metode Doomsday John Conway (1973) yang memanfaatkan tanggal jangkar mudah diingat (4/4, 6/6, 8/8, 10/10, 12/12) agar hari dalam seminggu dapat dihitung di luar kepala.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Konsep hari Doomsday dan daftar tanggal jangkar tiap bulan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa dalam satu tahun Gregorian, sekumpulan tanggal khusus selalu jatuh pada hari yang sama (Doomsday tahun itu).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menentukan hari pada tanggal tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menentukan hari pada tanggal tertentu</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan hari pada tanggal tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan hari pada tanggal tertentu yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan hari pada tanggal tertentu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menentukan hari pada tanggal tertentu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa dalam satu tahun Gregorian, sekumpulan tanggal khusus selalu jatuh pada hari yang sama (Doomsday tahun itu).</p>
+  <h4>Poin bahasan</h4><p>Tanggal genap: 4/4, 6/6, 8/8, 10/10, 12/12; pasangan ganjil: 5/9, 9/5, 7/11, 11/7; serta 14/3 dan hari terakhir Februari.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk Januari: 3/1 pada tahun biasa, 4/1 pada tahun kabisat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika Doomsday 2026 adalah Sabtu, tentukan hari 4 Juli 2026 dan 31 Oktober 2026.</p>
+  <h4>Contoh &amp; latihan</h4><p>4/7 berjarak -7 dari 11/7 → Sabtu; 31/10 berjarak +21 dari 10/10 → Sabtu. Rujukan: Conway (1973). The Doomsday Algorithm (dipopulerkan ulang dalam Winning Ways, 1982). Academic Press.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berfokus pada kalender Gregorian.</p>
+  <h4>Keterkaitan</h4><p>Memberi alternatif mental cepat bagi Kongruensi Zeller Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memakai tanggal 3/1 untuk Januari pada tahun kabisat (seharusnya 4/1).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Hari jangkar abad (anchor day) dalam siklus 400 tahun</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung anchor day abad c = ⌊y/100⌋ dengan rumus (5·(c mod 4) + 2) mod 7 (0=Minggu).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menentukan hari pada tanggal tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menentukan hari pada tanggal tertentu</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan hari pada tanggal tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan hari pada tanggal tertentu yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan hari pada tanggal tertentu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung anchor day abad c = ⌊y/100⌋ dengan rumus (5·(c mod 4) + 2) mod 7 (0=Minggu).</p>
+  <h4>Poin bahasan</h4><p>Empat abad acuan: 1800–1899 Jumat (5), 1900–1999 Rabu (3), 2000–2099 Selasa (2), 2100–2199 Minggu (0).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola turun 2 hari per abad (kecuali kelipatan 400 yang turun 1 hari menjadi Selasa lagi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung anchor day untuk tahun 2026 (c=20) dan 1945 (c=19).</p>
+  <h4>Contoh &amp; latihan</h4><p>2026: (5·0+2) mod 7 = 2 (Selasa); 1945: (5·3+2) mod 7 = 3 (Rabu). Rujukan: Conway (1973). The Doomsday Algorithm (dipopulerkan ulang dalam Winning Ways, 1982). Academic Press.</p>
+  <h4>Batas Cakupan</h4><p>Untuk kalender Julian, anchor day mengikuti aturan berbeda (mod 7 langsung).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan siklus 400 tahun Bab 4.C dengan hafalan praktis.</p>
+  <h4>Kesalahan umum</h4><p>Mengira anchor day abad ke-20 (1900–1999) sama dengan 1900 (padahal tahun 1900 memiliki Doomsday Rabu).</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Menentukan Doomsday tahun dari dua digit terakhir yy</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus Conway: anchor + ⌊yy/12⌋ + (yy mod 12) + ⌊(yy mod 12)/4⌋ mod 7.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menentukan hari pada tanggal tertentu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menentukan hari pada tanggal tertentu</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan hari pada tanggal tertentu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan hari pada tanggal tertentu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan rumus Conway: anchor + ⌊yy/12⌋ + (yy mod 12) + ⌊(yy mod 12)/4⌋ mod 7.</p>
+  <h4>Poin bahasan</h4><p>Alasan 12: 12 tahun biasa + 3 kabisat = 15 ≡ 1 (mod 7), sehingga setiap kelipatan 12 tahun menggeser Doomsday tepat +1 hari!</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh cepat 12 tahun: 2000 (Selasa) → 2012 (Rabu) → 2024 (Kamis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung Doomsday untuk tahun 2026 dan 1998.</p>
+  <h4>Contoh &amp; latihan</h4><p>2026: 2 + 2 + 2 + 0 = 6 (Sabtu); 1998: 3 + 8 + 2 + 0 = 13 ≡ 6 (Sabtu). Rujukan: Conway (1973). The Doomsday Algorithm (dipopulerkan ulang dalam Winning Ways, 1982). Academic Press.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membutuhkan pembagian mental dengan 12 dan 4.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan secara aljabar mengapa angka 12 bekerja ajaib dalam aritmetika mod 7.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan tambahan ⌊(yy mod 12)/4⌋ untuk tahun kabisat sisa.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Metode alternatif "ganjil + 11" untuk kalkulasi di luar kepala</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan trik Fong &amp; Walters (2010): jika yy ganjil tambah 11, bagi 2, jika ganjil tambah 11 lagi, lalu ambil (7 - r) mod 7.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menentukan hari pada tanggal tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menentukan hari pada tanggal tertentu</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan hari pada tanggal tertentu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan hari pada tanggal tertentu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan trik Fong &amp; Walters (2010): jika yy ganjil tambah 11, bagi 2, jika ganjil tambah 11 lagi, lalu ambil (7 - r) mod 7.</p>
+  <h4>Poin bahasan</h4><p>Menggantikan pembagian dengan 12 menjadi operasi paritas dan bagi-2 sederhana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tambahkan hasil ke anchor day abad mod 7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan metode "ganjil + 11" pada yy = 26 (tahun 2026, anchor = Selasa/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>26 genap → 13 ganjil → +11 = 24 → 24 mod 7 = 3 → (7 - 3) = 4 → 2 + 4 = 6 (Sabtu!). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Hanya direkomendasikan bila pembagian 12 terasa lambat secara mental.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi subbab 6.C dengan varian tercepat bagi peminat hitung mental.</p>
+  <h4>Kesalahan umum</h4><p>Lupa langkah akhir mengurangkan residu dari 7 sebelum menjumlahkannya ke anchor abad.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Perbandingan praktis Zeller vs Conway</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kapan sebaiknya memakai Kongruensi Zeller (implementasi kode) dibanding Doomsday Conway (hitung cepat tanpa kertas).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian menentukan hari pada tanggal tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung siklus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam menentukan hari pada tanggal tertentu</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung siklus, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (latihan menghitung siklus) diurai lebih dulu, sebab kekeliruan pada menentukan hari pada tanggal tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan hari pada tanggal tertentu yang memuat latihan menghitung siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada latihan menghitung siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan hari pada tanggal tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan hari pada tanggal tertentu untuk dipakai pada bab berikutnya, "Siklus bulan dan penanggalan". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung siklus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penurunan tak berhingga, pecahan lanjut konvergen, dan Pell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kapan sebaiknya memakai Kongruensi Zeller (implementasi kode) dibanding Doomsday Conway (hitung cepat tanpa kertas).</p>
+  <h4>Poin bahasan</h4><p>Zeller: satu ekspresi tertutup O(1), ramah komputer. Conway: dekomposisi modular, beban memori kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keduanya secara matematis isomorfik dalam ℤ/7ℤ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang hari 22 Desember 2026 memakai kedua algoritma.</p>
+  <h4>Contoh &amp; latihan</h4><p>Conway 2026 (DD=Sabtu): 12/12=Sabtu, +10 hari = Selasa; Zeller: Selasa. Identik. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Tidak meninjau algoritma Tomohiko Sakamoto secara terpisah.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian kalender Masehi sebelum beralih ke kalender lunar Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kedua algoritma dapat memberi hasil berbeda pada tahun kabisat.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Siklus bulan dan penanggalan</h2></summary>
+<summary><h2>Bab 7: Siklus Bulan, Kalender Lunar, dan Penjadwalan Multi-Periode</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan siklus bulan dan penanggalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas aritmetika modulo pada siklus fase bulan sinodik (~29,53 hari), sistem tahun lunar 354/355 hari, dan sinkronisasi dengan minggu 7 hari.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Panjang bulan sinodik dan pola bergantian 29–30 hari</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa kalender lunar murni memakai panjang bulan bergantian 30 dan 29 hari (rata-rata 29,5 hari) dengan koreksi hari kabisat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian siklus bulan dan penanggalan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus bulan dan penanggalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam siklus bulan dan penanggalan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus bulan dan penanggalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus bulan dan penanggalan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam siklus bulan dan penanggalan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian siklus bulan dan penanggalan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa kalender lunar murni memakai panjang bulan bergantian 30 dan 29 hari (rata-rata 29,5 hari) dengan koreksi hari kabisat.</p>
+  <h4>Poin bahasan</h4><p>Satu tahun lunar rata-rata = 12 × 29,5 = 354 hari (atau 355 hari pada tahun kabisat lunar).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran hari dalam seminggu per tahun lunar: 354 ≡ 4 (mod 7) dan 355 ≡ 5 (mod 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika 1 Muharram tahun ini jatuh pada hari Jumat, perkirakan hari 1 Muharram tahun berikutnya (asumsi 354 hari).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jumat (5) + 4 = 9 ≡ 2 (mod 7) → sekitar Selasa (atau Rabu bila tahun 355 hari). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Penentuan awal bulan resmi berbasis rukyatul hilal/hisab astronomi otoritas agama berada di luar perhitungan aritmetika murni ini.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan pergeseran +4/+5 mod 7 terhadap +1/+2 mod 7 pada kalender Gregorian.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tanggal lunar selalu jatuh pada tanggal Masehi yang sama setiap tahun.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Selisih tahun solar vs lunar (~10–12 hari per tahun)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pergeseran mundur tanggal awal tahun lunar terhadap musim solar sebesar 365 - 354 = 11 hari (atau 10–12 hari).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian siklus bulan dan penanggalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus bulan dan penanggalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam siklus bulan dan penanggalan</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada siklus bulan dan penanggalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus bulan dan penanggalan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam siklus bulan dan penanggalan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan siklus bulan dan penanggalan dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pergeseran mundur tanggal awal tahun lunar terhadap musim solar sebesar 365 - 354 = 11 hari (atau 10–12 hari).</p>
+  <h4>Poin bahasan</h4><p>Dalam sekitar 33 tahun Masehi, tanggal awal tahun lunar berputar penuh melintasi seluruh musim.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio: 365,2422 / 354,367 ≈ 1,0307, sehingga 33 tahun solar ≈ 34 tahun lunar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung total pergeseran perkiraan setelah 3 tahun biasa Gregorian terhadap 3 tahun lunar 354 hari.</p>
+  <h4>Contoh &amp; latihan</h4><p>3 × (365 - 354) = 33 hari (mundur lebih dari satu bulan Masehi penuh). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Hanya perkiraan aritmetika tabular rata-rata.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan aritmetika kalender dengan fenomena pergeseran bulan Ramadan dalam tahun Masehi.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan 1 hari pada tahun kabisat Gregorian saat menghitung selisih multi-tahun.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Siklus Metonik 19 tahun pada kalender lunisolar</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan hampiran rasional 19 tahun tropis ≈ 235 bulan sinodik (selisih hanya ~2 jam).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian siklus bulan dan penanggalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam siklus bulan dan penanggalan</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus bulan dan penanggalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus bulan dan penanggalan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus bulan dan penanggalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan hampiran rasional 19 tahun tropis ≈ 235 bulan sinodik (selisih hanya ~2 jam).</p>
+  <h4>Poin bahasan</h4><p>Dalam kalender lunisolar (misal Ibrani/Tionghoa), disisipkan 7 bulan kabisat selama 19 tahun (12·19 + 7 = 235).</p>
+  <h4>Definisi &amp; notasi</h4><p>Indeks Metonik tahun diberikan oleh y mod 19.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih hari antara 19 × 365,2422 dan 235 × 29,53059.</p>
+  <h4>Contoh &amp; latihan</h4><p>19×365,2422=6939.6018; 235×29,53059=6939.6887; selisih hanya 0.0868 hari (~2 jam). Rujukan: Hardy &amp; Wright (2008). An Introduction to the Theory of Numbers (edisi ke-6). Oxford University Press.</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan mendalam tentang pecahan lanjut pembangun 235/19 berada pada Rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kekuatan hampiran siklik mod 19 dalam sejarah kalender.</p>
+  <h4>Kesalahan umum</h4><p>Mengira 19 tahun adalah kelipatan eksak tanpa residu jam.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Pecahan siklus ganda: hari sepekan dan bulan lunar</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan dua periode menggunakan Teorema Sisa Cina (CRT) bila kedua modulus saling koprima.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian siklus bulan dan penanggalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam siklus bulan dan penanggalan</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus bulan dan penanggalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus bulan dan penanggalan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam siklus bulan dan penanggalan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan siklus bulan dan penanggalan dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan dua periode menggunakan Teorema Sisa Cina (CRT) bila kedua modulus saling koprima.</p>
+  <h4>Poin bahasan</h4><p>Karena gcd(7, 30) = 1, pasangan (hari sepekan, tanggal bulan 30-hari) berulang tepat setiap 210 hari.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aplikasi langsung pada perhitungan weton Jawa (siklus 7 hari × 5 pasaran = 35 hari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan selang pengulangan kombinasi hari Selasa dan pasaran Kliwon.</p>
+  <h4>Contoh &amp; latihan</h4><p>gcd(7, 5) = 1 → kpk(7, 5) = 35 hari. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Teori pembuktian umum Teorema Sisa Cina merujuk ke Rumpun 02.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan bagaimana dua siklus tradisional memodelkan sistem kongruensi simultan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap siklus 7 hari dan 5 pasaran pernah bertabrakan sehingga periode kurang dari 35 hari.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Ringkasan transisi dari kalender ke ciri habis-bagi desimal</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum bagaimana representasi basis b memunculkan pola kongruensi yang persis sama dengan sistem penanggalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian siklus bulan dan penanggalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam siklus bulan dan penanggalan</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung siklus, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (latihan menghitung siklus) diurai lebih dulu, sebab kekeliruan pada siklus bulan dan penanggalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus bulan dan penanggalan yang memuat latihan menghitung siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada latihan menghitung siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam siklus bulan dan penanggalan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung siklus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisa hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian siklus bulan dan penanggalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisa hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus bulan dan penanggalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam siklus bulan dan penanggalan</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisa hari dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — memeriksa sisa hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus bulan dan penanggalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisa hari bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisa hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus bulan dan penanggalan diambil kasus yang memuat memeriksa sisa hari, lalu memeriksa sisa hari dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisa hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisa hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam siklus bulan dan penanggalan. Ruang subbab sebelumnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal siklus bulan dan penanggalan untuk dipakai pada bab berikutnya, "Ciri habis-bagi praktis". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan siklus bulan dan penanggalan dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merangkum bagaimana representasi basis b memunculkan pola kongruensi yang persis sama dengan sistem penanggalan.</p>
+  <h4>Poin bahasan</h4><p>Pergeseran digit desimal dikendalikan oleh 10^k mod m, sebagaimana pergeseran tahun dikendalikan oleh 365^k mod 7.</p>
+  <h4>Definisi &amp; notasi</h4><p>Paruh kedua Buku 34 (Bab 8–16) menerapkan mekanisme kongruensi serupa pada basis 10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan 365 ≡ 1 (mod 7) dengan 10 ≡ 1 (mod 9).</p>
+  <h4>Contoh &amp; latihan</h4><p>Keduanya menghasilkan penjumlahan sederhana: 365 mod 7 memberi +1 per tahun; 10 mod 9 memberi jumlah digit. Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berupa jembatan konseptual singkat tanpa rumus baru.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan paruh pertama buku (kalender) dengan paruh kedua (ciri habis-bagi &amp; digit cek).</p>
+  <h4>Kesalahan umum</h4><p>Memperlakukan bab kalender dan bab ciri habis-bagi sebagai dua topik yang sama sekali terpisah.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Ciri habis-bagi praktis</h2></summary>
+<summary><h2>Bab 8: Ciri Habis-Bagi Basis 10 dan Pembuktian Kongruensinya</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ciri habis-bagi praktis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membuktikan secara formal seluruh ciri habis-bagi bilangan bulat dalam basis 10 (untuk pembagi 2, 4, 8, 3, 9, 5, 10, 11, 7, 13, dan bilangan komposit) menggunakan 10^k mod m.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Ciri habis-bagi oleh 2^k dan 5^k (mod 2, 4, 5, 8, 10, 25)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa karena 10^k ≡ 0 (mod 2^k) dan (mod 5^k), keterbagian hanya bergantung pada k digit terakhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ciri habis-bagi praktis. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ciri habis-bagi praktis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ciri habis-bagi praktis</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada ciri habis-bagi praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ciri habis-bagi praktis. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian ciri habis-bagi praktis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ciri habis-bagi praktis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa karena 10^k ≡ 0 (mod 2^k) dan (mod 5^k), keterbagian hanya bergantung pada k digit terakhir.</p>
+  <h4>Poin bahasan</h4><p>Untuk N = ∑ d_i 10^i, seluruh suku dengan i ≥ k lenyap modulo 2^k maupun 5^k.</p>
+  <h4>Definisi &amp; notasi</h4><p>k=1: cek digit terakhir (2, 5, 10); k=2: 2 digit terakhir (4, 25); k=3: 3 digit terakhir (8, 125).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah N = 73.416 habis dibagi 4, 8, dan 25 tanpa pembagian penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>16 mod 4 = 0 (ya); 416 = 8×52 → mod 8 = 0 (ya); 16 mod 25 = 16 (tidak). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku pada representasi basis 10 (basis lain menggunakan pembagi basisnya).</p>
+  <h4>Keterkaitan</h4><p>Langkah awal sistematis sebelum ciri jumlah digit di Bab 8.B.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek 2 digit terakhir saat menguji keterbagian oleh 8 (contoh tandingan: 116 mod 8 = 4).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Ciri jumlah digit untuk 3 dan 9 (serta casting out nines)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan N ≡ ∑ d_i (mod 9) dan (mod 3) karena 10 ≡ 1 (mod 9).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ciri habis-bagi praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ciri habis-bagi praktis</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ciri habis-bagi praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ciri habis-bagi praktis yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri habis-bagi praktis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan N ≡ ∑ d_i (mod 9) dan (mod 3) karena 10 ≡ 1 (mod 9).</p>
+  <h4>Poin bahasan</h4><p>Aplikasi pemeriksaan cepat hasil penjumlahan dan perkalian manual melalui metode casting out nines.</p>
+  <h4>Definisi &amp; notasi</h4><p>N ≡ d₀ + d₁ + ... + d_k (mod 9); sisa bagi 9 juga langsung diperoleh dari reduksi jumlah digit berulang (akar digital).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kebenaran perkalian 247 × 38 = 9.386 menggunakan residu modulo 9.</p>
+  <h4>Contoh &amp; latihan</h4><p>247→2+4+7=13≡4; 38→11≡2; 4×2=8. Hasil 9386→9+3+8+6=26≡8 (cocok mod 9). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Lolos uji mod 9 adalah syarat perlu, bukan cukup (tidak mendeteksi transposisi digit seperti 89 vs 98).</p>
+  <h4>Keterkaitan</h4><p>Landasan langsung permainan tebak angka di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan perkalian pasti 100% benar hanya karena lolos uji casting out nines.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Ciri jumlah bergantian tanda untuk pembagi 11</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan N ≡ ∑ (-1)^i d_i (mod 11) dari fakta 10 ≡ -1 (mod 11).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ciri habis-bagi praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ciri habis-bagi praktis</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ciri habis-bagi praktis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri habis-bagi praktis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ciri habis-bagi praktis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan N ≡ ∑ (-1)^i d_i (mod 11) dari fakta 10 ≡ -1 (mod 11).</p>
+  <h4>Poin bahasan</h4><p>Alternating sum: digit satuan (+), puluhan (-), ratusan (+), ribuan (-), dst.</p>
+  <h4>Definisi &amp; notasi</h4><p>11 | N ⇔ (d₀ - d₁ + d₂ - d₃ + ...) ≡ 0 (mod 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji keterbagian oleh 11 pada 918.291 dan 123.456.</p>
+  <h4>Contoh &amp; latihan</h4><p>918291: (1-9+2-8+1-9) = -22 ≡ 0 (mod 11, ya); 123456: (6-5+4-3+2-1) = 3 (tidak). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pembagi 11; variasi bobot posisi ISBN-10 mod 11 dirinci di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan tanda dengan selalu memulai tanda (+) dari digit satuan (paling kanan).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung selisih digit dari kiri dengan hasil akhir tidak nol lalu salah membaca tanda sisa mod 11.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Ciri blok 3 digit untuk 7, 11, dan 13 (fakta 1001 = 7·11·13)</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan 10³ = 1000 ≡ -1 (mod 1001) untuk menguji keterbagian oleh 7, 11, dan 13 sekaligus lewat jumlah bergantian blok 3 digit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ciri habis-bagi praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ciri habis-bagi praktis</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada ciri habis-bagi praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ciri habis-bagi praktis yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri habis-bagi praktis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan 10³ = 1000 ≡ -1 (mod 1001) untuk menguji keterbagian oleh 7, 11, dan 13 sekaligus lewat jumlah bergantian blok 3 digit.</p>
+  <h4>Poin bahasan</h4><p>Kelompokkan N menjadi blok ribuan b₀, b₁, b₂, ... dari kanan: N ≡ b₀ - b₁ + b₂ - ... (mod 1001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena 7, 11, 13 | 1001, residu N mod 7, 11, dan 13 identik dengan residu blok bergantiannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah N = 1.003.002 habis dibagi 7, 11, dan 13 dengan blok 3 digit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Blok dari kanan: 002 - 003 + 001 = 0 ≡ 0 (mod 1001), sehingga habis dibagi 7, 11, dan 13 sekaligus! Rujukan: Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</p>
+  <h4>Batas Cakupan</h4><p>Efektif untuk bilangan ≥ 4 digit; untuk bilangan 3 digit gunakan ciri langsung (misal 10a + b ≡ a - 2b mod 7).</p>
+  <h4>Keterkaitan</h4><p>Alat tercepat pada latihan ciri habis-bagi Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan blok 3 digit tanpa mengganti tanda (+) dan (-) secara bergantian.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>E. Uji pemotongan digit (osculator) untuk prima ganjil p (7, 13, 17, 19)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan metode pemotongan digit terakhir d₀: N = 10a + d₀ ≡ 0 (mod p) ⇔ a + m·d₀ ≡ 0 (mod p) dengan 10m ≡ 1 (mod p).</p>
   <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menurunkan metode pemotongan digit terakhir d₀: N = 10a + d₀ ≡ 0 (mod p) ⇔ a + m·d₀ ≡ 0 (mod p) dengan 10m ≡ 1 (mod p).</p>
+  <h4>Poin bahasan</h4><p>Untuk p=7: m=-2 (a - 2d₀); p=13: m=4 (a + 4d₀); p=17: m=-5 (a - 5d₀); p=19: m=2 (a + 2d₀).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai m ditemukan dari invers modular 10⁻¹ mod p (atau negatifnya).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah 391 habis dibagi 17 menggunakan rumus a - 5d₀.</p>
+  <h4>Contoh &amp; latihan</h4><p>391 → 39 - 5(1) = 34 = 2 × 17 ≡ 0 (mod 17, ya!). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Operasi ini menguji keterbagian (=0 mod p), tetapi tidak mempertahankan sisa bukan nol tanpa pengali invers.</p>
+  <h4>Keterkaitan</h4><p>Memperluas ciri habis-bagi ke semua prima yang koprima dengan 10.</p>
+  <h4>Kesalahan umum</h4><p>Memakai hasil akhir a - 2d₀ untuk membaca sisa aktual bagi 7 (sisa berubah oleh faktor invers!).</p>
+  </details>
 
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian ciri habis-bagi praktis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisa hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam ciri habis-bagi praktis</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisa hari sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa sisa hari) diurai lebih dulu, sebab kekeliruan pada ciri habis-bagi praktis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisa hari diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisa hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisa hari dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada memeriksa sisa hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisa hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisa hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ciri habis-bagi praktis. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ciri habis-bagi praktis untuk dipakai pada bab berikutnya, "Permainan sisa dan tebak angka". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisa hari sebagai bahan mentahnya.</p>
-
+  <details>
+  <summary><h3>F. Uji gabungan untuk pembagi komposit m = m₁ · m₂ koprima</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika gcd(m₁, m₂) = 1, maka m₁m₂ | N ⇔ m₁ | N dan m₂ | N.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membuktikan bahwa jika gcd(m₁, m₂) = 1, maka m₁m₂ | N ⇔ m₁ | N dan m₂ | N.</p>
+  <h4>Poin bahasan</h4><p>Contoh: 6 = 2·3, 12 = 4·3, 15 = 3·5, 18 = 2·9, 36 = 4·9, 72 = 8·9, 88 = 8·11.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peringatan: syarat gcd(m₁, m₂) = 1 bersifat mutlak (gagal pada 12 ≠ 2·6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah 43.272 habis dibagi 36 dan 72.</p>
+  <h4>Contoh &amp; latihan</h4><p>72 mod 4=0, 272 mod 8=0 (272=8·34); jumlah digit 4+3+2+7+2=18≡0 (mod 9) → habis dibagi 36 dan 72! Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Untuk pembagi p^k yang lebih besar, harus diuji p^k langsung, bukan dipecah.</p>
+  <h4>Keterkaitan</h4><p>Menyokong soal pencarian digit hilang di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menguji 12 | N hanya dengan mengecek 2 | N dan 6 | N (contoh tandingan: N = 18).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Permainan sisa dan tebak angka</h2></summary>
+<summary><h2>Bab 9: Digit Cek Standar Industri: ISBN-10, ISBN-13, dan Luhn</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan permainan sisa dan tebak angka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas aplikasi nyata kongruensi bobot linier dalam mendeteksi kesalahan ketik tunggal dan transposisi digit bersebelahan pada sistem identifikasi buku dan kartu pembayaran.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Struktur dan validasi ISBN-10 (modulo 11)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan rumus jumlah berbobot ISBN-10 (standar lama pra-2007) dengan bobot 10, 9, ..., 1 modulo 11.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian permainan sisa dan tebak angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam permainan sisa dan tebak angka</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di permainan sisa dan tebak angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang permainan sisa dan tebak angka yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam permainan sisa dan tebak angka. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian permainan sisa dan tebak angka. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan rumus jumlah berbobot ISBN-10 (standar lama pra-2007) dengan bobot 10, 9, ..., 1 modulo 11.</p>
+  <h4>Poin bahasan</h4><p>Syarat valid: ∑_{i=1}^{10} (11 - i) d_i ≡ 0 (mod 11); bila digit cek bernilai 10 ditulis huruf "X".</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena 11 prima, setiap kesalahan tunggal dan setiap transposisi dua digit bersebelahan selalu terdeteksi 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung digit cek untuk sembilan digit awal ISBN-10: 030640615.</p>
+  <h4>Contoh &amp; latihan</h4><p>s=130; digit cek = 2 → ISBN-10 lengkap: 0306406152. Rujukan: ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</p>
+  <h4>Batas Cakupan</h4><p>Sejak 1 Januari 2007, industri penerbitan beralih ke ISBN-13 (ISO 2108).</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan mengapa pemilihan modulus prima 11 sangat unggul secara matematis.</p>
+  <h4>Kesalahan umum</h4><p>Menulis "10" dua digit alih-alih "X" ketika residu cek bernilai 10.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Struktur dan validasi ISBN-13 / EAN-13 (modulo 10)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kode buku modern 13 digit (awalan 978 atau 979) yang menggunakan bobot bergantian 1 dan 3 modulo 10.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian permainan sisa dan tebak angka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam permainan sisa dan tebak angka</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di permainan sisa dan tebak angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi permainan sisa dan tebak angka diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam permainan sisa dan tebak angka. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan permainan sisa dan tebak angka dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menguraikan kode buku modern 13 digit (awalan 978 atau 979) yang menggunakan bobot bergantian 1 dan 3 modulo 10.</p>
+  <h4>Poin bahasan</h4><p>∑_{i=1}^{13} w_i d_i ≡ 0 (mod 10) dengan w = [1, 3, 1, 3, ..., 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Digit cek c = (10 - (S mod 10)) mod 10 dari 12 digit data pertama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung digit cek untuk 12 digit awal ISBN-13: 978030640615.</p>
+  <h4>Contoh &amp; latihan</h4><p>s=93; digit cek = 7 → 9780306406157. Rujukan: ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</p>
+  <h4>Batas Cakupan</h4><p>Berbeda dari ISBN-10, ISBN-13 selalu berakhir dengan angka 0–9 (tanpa huruf X).</p>
+  <h4>Keterkaitan</h4><p>Langsung relevan dengan penerbitan buku modern di KDP maupun Google Play Books.</p>
+  <h4>Kesalahan umum</h4><p>Membalik urutan bobot (memulai dari 3 alih-alih 1 untuk digit pertama dari kiri).</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Kelebihan dan kelemahan deteksi galat transposisi pada mod 10</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa kesalahan transposisi (a, b) ↔ (b, a) pada bobot (1, 3) gagal terdeteksi bila |a - b| = 5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian permainan sisa dan tebak angka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam permainan sisa dan tebak angka</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada permainan sisa dan tebak angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang permainan sisa dan tebak angka yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini permainan sisa dan tebak angka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa kesalahan transposisi (a, b) ↔ (b, a) pada bobot (1, 3) gagal terdeteksi bila |a - b| = 5.</p>
+  <h4>Poin bahasan</h4><p>Perubahan jumlah berbobot: (3a + b) - (3b + a) = 2(a - b) ≡ 0 (mod 10) ⇔ 5 | (a - b).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena digit a, b ∈ {0, ..., 9}, gagal deteksi terjadi tepat pada 5 pasang: (0,5), (1,6), (2,7), (3,8), (4,9).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan mengapa menukar pasangan 2 dan 7 menghasilkan ISBN-13 yang tampak valid.</p>
+  <h4>Contoh &amp; latihan</h4><p>2·(7 - 2) = 10 ≡ 0 (mod 10), sehingga bobot bergantian tidak berubah. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau kesalahan transposisi dua digit bersebelahan.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan secara kuantitatif kualitas deteksi ISBN-10 (100%) vs ISBN-13 (~89% transposisi).</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua kode cek modulo 10 mendeteksi 100% kesalahan tukar posisi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Algoritma Luhn (mod 10) pada nomor kartu dan IMEI</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan modifikasi non-linear bobot (1, 2) dari kanan di mana hasil kali ≥ 10 dikurangi 9 (identik dengan menjumlahkan kedua digitnya).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian permainan sisa dan tebak angka. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam permainan sisa dan tebak angka.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam permainan sisa dan tebak angka</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di permainan sisa dan tebak angka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang permainan sisa dan tebak angka yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam permainan sisa dan tebak angka. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan modifikasi non-linear bobot (1, 2) dari kanan di mana hasil kali ≥ 10 dikurangi 9 (identik dengan menjumlahkan kedua digitnya).</p>
+  <h4>Poin bahasan</h4><p>Valid bila jumlah Luhn ≡ 0 (mod 10).</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu-satunya pasangan transposisi yang lolos deteksi Luhn adalah 09 ↔ 90.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa validitas string uji Luhn 79927398713.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jumlah Luhn(79927398713) = 70 ≡ 0 (mod 10, valid!). Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Luhn adalah pendeteksi salah ketik, bukan algoritma keamanan/enkripsi.</p>
+  <h4>Keterkaitan</h4><p>Menutup trio sistem digit cek industri terbesar berbasis kongruensi.</p>
+  <h4>Kesalahan umum</h4><p>Menggandakan digit dari arah kiri alih-alih dari kanan pada string berpanjang ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Membangun pengkodean digit cek kustom berbasis modulus prima</h3></summary>
+  <p><strong>Catatan:</strong> Merancang skema validasi ID internal pendek (misal 6 digit + 1 digit cek mod 11 atau mod 13) untuk mencegah galat input manusia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian permainan sisa dan tebak angka. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung siklus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam permainan sisa dan tebak angka.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam permainan sisa dan tebak angka</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung siklus sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (latihan menghitung siklus) diurai lebih dulu, sebab kekeliruan pada permainan sisa dan tebak angka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung siklus diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menghitung siklus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung siklus dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada latihan menghitung siklus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung siklus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam permainan sisa dan tebak angka. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal permainan sisa dan tebak angka untuk dipakai pada bab berikutnya, "Tafsiran sisa pada penomoran". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung siklus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung siklus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam permainan sisa dan tebak angka. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merancang skema validasi ID internal pendek (misal 6 digit + 1 digit cek mod 11 atau mod 13) untuk mencegah galat input manusia.</p>
+  <h4>Poin bahasan</h4><p>Pilihan bobot saling berbeda dan coprime dengan modulus p menjamin deteksi penuh kesalahan tunggal dan transposisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk kode alfanumerik, dapat dipilih modulus prima lebih besar seperti p = 37 (0–9, A–Z).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung digit cek mod 11 berbobot (6,5,4,3,2) untuk kode internal 12345.</p>
+  <h4>Contoh &amp; latihan</h4><p>S = 6·1+5·2+4·3+3·4+2·5 = 50; c = (-50) mod 11 = 5 → kode 123455. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas kode koreksi galat tingkat lanjut seperti Reed-Solomon atau BCH.</p>
+  <h4>Keterkaitan</h4><p>Mengubah pemahaman teori menjadi keterampilan rekayasa praktis.</p>
+  <h4>Kesalahan umum</h4><p>Memilih bobot yang sama untuk dua digit bersebelahan sehingga transposisi sama sekali tidak terdeteksi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Tafsiran sisa pada penomoran</h2></summary>
+<summary><h2>Bab 10: Permainan Sisa, Trik Tebak Angka, dan Akar Digital</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran sisa pada penomoran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas aplikasi rekreatif kongruensi modulo 9 dan 11 dalam permainan tebak angka, tebak digit tersembunyi, serta trik pembuktian cepat aritmetika mental.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Trik menebak digit hilang dari kelipatan 9</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika angka hasil acakan digit dikurangkan dari bilangan aslinya, selisihnya selalu habis dibagi 9.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran sisa pada penomoran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran sisa pada penomoran</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada tafsiran sisa pada penomoran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran sisa pada penomoran diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran sisa pada penomoran. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran sisa pada penomoran. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran sisa pada penomoran dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa jika angka hasil acakan digit dikurangkan dari bilangan aslinya, selisihnya selalu habis dibagi 9.</p>
+  <h4>Poin bahasan</h4><p>Karena N ≡ S(N) (mod 9), maka N - perm(N) ≡ 0 (mod 9) dan N - S(N) ≡ 0 (mod 9).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika satu digit bukan nol d disembunyikan dan sisa digit berjumlah s, maka d = (9 - (s mod 9)) mod 9.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Seseorang mencoret satu digit bukan nol dari hasil 8421 - 1248 = 7173, menyisakan 7, 1, 7. Tebak digit yang dicoret.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jumlah sisa = 7 + 1 + 7 = 15 ≡ 6 (mod 9) → digit dicoret = 9 - 6 = 3. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Ambiguitas muncul jika digit yang dicoret adalah 0 atau 9 karena keduanya ≡ 0 (mod 9).</p>
+  <h4>Keterkaitan</h4><p>Penerapan rekreatif langsung dari ciri jumlah digit Bab 8.B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memperingatkan peserta permainan agar tidak mencoret angka 0 (yang ambigu dengan 9).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Akar digital (digital root) dan sifat multiplikatifnya</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan akar digital dr(N) sebagai penjumlahan digit berulang hingga tersisa satu digit {1, ..., 9} (dengan dr(0)=0).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran sisa pada penomoran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran sisa pada penomoran</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran sisa pada penomoran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran sisa pada penomoran yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran sisa pada penomoran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan akar digital dr(N) sebagai penjumlahan digit berulang hingga tersisa satu digit {1, ..., 9} (dengan dr(0)=0).</p>
+  <h4>Poin bahasan</h4><p>Untuk N &gt; 0, dr(N) = 1 + ((N - 1) mod 9) (ekuivalen dengan N mod 9 bila hasilnya diganti 9 saat 0).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat: dr(a + b) = dr(dr(a) + dr(b)) dan dr(a · b) = dr(dr(a) · dr(b)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung akar digital dari 7^4 dan 999 × 456.</p>
+  <h4>Contoh &amp; latihan</h4><p>7^4 = 2401 → dr=7 (cek: 7²=49→4, 4²=16→7); 999×456 habis dibagi 9 → dr=9. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak bisa membedakan angka 0 dan 9 dalam sifat akar digital.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi uji casting out nines Bab 8.B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis dr(18) = 0 alih-alih 9.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Trik menebak angka 3-digit dengan pembalikan (1089 trick)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa untuk sembarang bilangan 3 digit abc dengan |a - c| ≥ 2, selisih D = |abc - cba| ditambah kebalikannya selalu 1.089.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran sisa pada penomoran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran sisa pada penomoran</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran sisa pada penomoran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran sisa pada penomoran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran sisa pada penomoran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa untuk sembarang bilangan 3 digit abc dengan |a - c| ≥ 2, selisih D = |abc - cba| ditambah kebalikannya selalu 1.089.</p>
+  <h4>Poin bahasan</h4><p>D = 99|a - c| selalu kelipatan 99, sehingga digit tengah selalu 9 dan jumlah digit pertama+terakhir selalu 9.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlahkan D dengan kebalikan 3-digitnya (memakai nol di depan bila D = 99): D + rev(D) = 1089.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji trik 1089 pada bilangan awal 742 dan 514.</p>
+  <h4>Contoh &amp; latihan</h4><p>742-247=495, 495+594=1089; 514-415=099, 099+990=1089. Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Gagal jika a = c (selisih = 0) atau |a - c| = 1 tanpa menuliskan nol di depan untuk 099.</p>
+  <h4>Keterkaitan</h4><p>Ilustrasi klasik aljabar desimal dan keterbagian oleh 99 = 9·11.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan angka nol di depan pada 099 sehingga menjumlahkan 99 + 99 = 198.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Tebak hari lahir dalam seminggu menggunakan mod 7</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun alur permainan interaktif cepat di kelas menggunakan algoritma Doomsday Conway (Bab 6).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran sisa pada penomoran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran sisa pada penomoran</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran sisa pada penomoran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran sisa pada penomoran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran sisa pada penomoran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran sisa pada penomoran dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alur permainan interaktif cepat di kelas menggunakan algoritma Doomsday Conway (Bab 6).</p>
+  <h4>Poin bahasan</h4><p>Tiga masukan cukup: abad, dua digit tahun, dan tanggal-bulan lahir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kombinasikan dengan metode ganjil + 11 (Bab 6.D) untuk kecepatan di bawah 10 detik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan tebak hari lahir untuk tanggal 14 Maret 2004 (Pi Day pada tahun kabisat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Doomsday 2004: 2 + 0 + 4 + 1 = 0 (Minggu); 14/3 adalah Doomsday → Minggu. Rujukan: Conway (1973). The Doomsday Algorithm (dipopulerkan ulang dalam Winning Ways, 1982). Academic Press.</p>
+  <h4>Batas Cakupan</h4><p>Hanya sah untuk tanggal kalender Gregorian.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan materi Bab 6 ke aktivitas pembelajaran menarik.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menggunakan 4/1 sebagai Doomsday Januari pada tahun kabisat 2004.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Trik bilangan berulang abcabc (selalu habis dibagi 1001)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap bilangan 6 digit berbentuk abcabc sama dengan 1001 × abc sehingga selalu habis dibagi 7, 11, dan 13.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian tafsiran sisa pada penomoran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam tafsiran sisa pada penomoran</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung siklus sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (latihan menghitung siklus) diurai lebih dulu, sebab kekeliruan pada tafsiran sisa pada penomoran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung siklus diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menghitung siklus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung siklus dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada latihan menghitung siklus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung siklus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran sisa pada penomoran. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung siklus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung siklus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran sisa pada penomoran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisa hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian tafsiran sisa pada penomoran. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisa hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran sisa pada penomoran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam tafsiran sisa pada penomoran</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisa hari sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa sisa hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran sisa pada penomoran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisa hari diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisa hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisa hari dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada memeriksa sisa hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisa hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisa hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran sisa pada penomoran. Ruang subbab sebelumnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran sisa pada penomoran untuk dipakai pada bab berikutnya, "Tabel siklus dan modulo". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisa hari sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisa hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran sisa pada penomoran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa setiap bilangan 6 digit berbentuk abcabc sama dengan 1001 × abc sehingga selalu habis dibagi 7, 11, dan 13.</p>
+  <h4>Poin bahasan</h4><p>abcabc = 1000·abc + abc = 1001·abc = 7 · 11 · 13 · abc.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aplikasi mental: minta teman memilih 3 digit abc, ulangi menjadi 6 digit, lalu bagi berurutan oleh 7, 11, dan 13 — hasilnya kembali ke abc!</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi pada pilihan abc = 472.</p>
+  <h4>Contoh &amp; latihan</h4><p>472472 / 7 = 67496; 67496 / 11 = 6136; 6136 / 13 = 472. Rujukan: Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada blok 3 digit; variasi blok 4 digit memakai 10001 = 73 · 137.</p>
+  <h4>Keterkaitan</h4><p>Berakar langsung dari sifat 1001 = 7·11·13 di Bab 8.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira urutan pembagian (7, 11, 13) memengaruhi hasil akhir.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Tabel siklus dan modulo</h2></summary>
+<summary><h2>Bab 11: Tabel Siklus Pangkat 10^k mod m dan Periode Desimal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui kolom peristiwa; Kolom modulus; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel siklus dan modulo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum tabel periodisitas 10^k mod m untuk berbagai modulus m ≤ 20, menjelaskan asal panjang blok ciri habis-bagi, dan menghubungkannya secara singkat dengan panjang periode desimal 1/m.</p>
 
   <details>
-  <summary><h3>A. Kolom peristiwa</h3></summary>
-
+  <summary><h3>A. Tabel lengkap residu 10^k mod m untuk m ∈ {3, 4, 7, 8, 9, 11, 13}</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan pola siklus residu pangkat 10 modulo pembagi populer untuk referensi cepat pembuktian ciri habis-bagi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom peristiwa secara tepat dalam rangkaian tabel siklus dan modulo. Pada akhir subbab, pembaca sanggup membedakan kolom peristiwa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel siklus dan modulo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom peristiwa dalam tabel siklus dan modulo</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom peristiwa, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — kolom peristiwa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel siklus dan modulo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom peristiwa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom peristiwa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel siklus dan modulo yang memuat kolom peristiwa: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada kolom peristiwa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom peristiwa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom peristiwa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel siklus dan modulo. Ruang subbab berikutnya ("Kolom modulus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom peristiwa meletakkan bekal bagi seluruh rangkaian tabel siklus dan modulo. Ke depan, hasilnya diteruskan ke "Kolom modulus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan pola siklus residu pangkat 10 modulo pembagi populer untuk referensi cepat pembuktian ciri habis-bagi.</p>
+  <h4>Poin bahasan</h4><p>Setiap pembagi dengan gcd(10, m) = 1 bersifat periodik murni mulai k = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh m = 7: [1, 3, 2, 6, 4, 5] berperiode 6 (akar primitif); m = 13: [1, 10, 9, 12, 3, 4] berperiode 6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan bobot [1, 3, 2, 6, 4, 5] untuk menghitung 2.541 mod 7 dari kanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>1·1 + 4·3 + 5·2 + 2·6 = 1+12+10+12 = 35 ≡ 0 (mod 7); cek 2541 mod 7 = 0. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan teori umum akar primitif dari Rumpun 03.</p>
+  <h4>Keterkaitan</h4><p>Alat bantu langsung bagi latihan ciri habis-bagi Bab 13 dan taksiran sisa Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan bobot [1, 3, 2, 6, 4, 5] mulai dari digit paling kiri alih-alih paling kanan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom modulus</h3></summary>
-
+  <summary><h3>B. Ciri habis-bagi berbasis bobot berperiode untuk 7 dan 13</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah residu negatif kecil menjadi bobot paling ringkas: [1, 3, 2, -1, -3, -2] untuk mod 7.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom modulus secara tepat dalam rangkaian tabel siklus dan modulo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom modulus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom modulus dalam tabel siklus dan modulo</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom modulus, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — kolom modulus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel siklus dan modulo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom modulus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom modulus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel siklus dan modulo yang memuat kolom modulus: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada kolom modulus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom modulus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom modulus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel siklus dan modulo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom peristiwa") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom peristiwa" sebagai bekal masuk; tanpa bekal itu, kolom modulus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom modulus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah residu negatif kecil menjadi bobot paling ringkas: [1, 3, 2, -1, -3, -2] untuk mod 7.</p>
+  <h4>Poin bahasan</h4><p>Karena 6 ≡ -1, 4 ≡ -3, dan 5 ≡ -2 (mod 7), perhitungan tangan jauh lebih kecil dan cepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bobot ringkas mod 13: [1, -3, -4, -1, 3, 4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung residu 54.321 mod 7 menggunakan bobot [1, 3, 2, -1, -3, -2] dari kanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>1·1 + 2·3 + 3·2 - 4·1 - 5·3 = 1+6+6-4-15 = -6 ≡ 1 (mod 7); cek 54321 mod 7 = 1. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Mempertahankan nilai sisa eksak (bukan sekadar uji nol).</p>
+  <h4>Keterkaitan</h4><p>Lebih kuat daripada metode pemotongan digit Bab 8.E ketika yang dicari adalah sisa bagi.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menambahkan 7 pada hasil negatif -6 untuk memperoleh residu kanonik +1.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Panjang periode desimal berulang 1/m sebagai orde 10 mod m</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan periode barisan 10^k mod m dengan banyaknya digit berulang pada ekspansi desimal pecahan 1/m.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel siklus dan modulo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel siklus dan modulo</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel siklus dan modulo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel siklus dan modulo diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel siklus dan modulo. Ruang subbab sebelumnya ("Kolom modulus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom modulus" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel siklus dan modulo dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan periode barisan 10^k mod m dengan banyaknya digit berulang pada ekspansi desimal pecahan 1/m.</p>
+  <h4>Poin bahasan</h4><p>Untuk gcd(10, m) = 1, panjang periode desimal 1/m tepat sama dengan bilangan bulat positif terkecil e sehingga 10^e ≡ 1 (mod m).</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh: 1/7 = 0,142857... (e = 6); 1/11 = 0,09... (e = 2); 1/13 = 0,076923... (e = 6); 1/37 = 0,027... (e = 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung periode desimal 1/37 dari fakta 10³ = 1000 = 27 × 37 + 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>10³ ≡ 1 (mod 37) dan 10¹, 10² ≢ 1 (mod 37), sehingga periode desimal 1/37 adalah 3. Rujukan: Hardy &amp; Wright (2008). An Introduction to the Theory of Numbers (edisi ke-6). Oxford University Press.</p>
+  <h4>Batas Cakupan</h4><p>Teorema penuh Euler/Carmichael tentang batas atas e | φ(m) berada pada Rumpun 02.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kesatuan antara ciri habis-bagi bilangan bulat dan ekspansi desimal pecahan.</p>
+  <h4>Kesalahan umum</h4><p>Mengira periode desimal 1/p selalu sama dengan p - 1 (contoh tandingan: p = 11 memberi 2, p = 37 memberi 3).</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Ciri habis-bagi pada basis b selain basis 10 (basis 2, 8, dan 16)</h3></summary>
+  <p><strong>Catatan:</strong> Menggeneralisasi aturan jumlah digit (mod b - 1) dan jumlah bergantian (mod b + 1) ke sistem biner, oktal, dan heksadesimal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel siklus dan modulo. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel siklus dan modulo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel siklus dan modulo</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel siklus dan modulo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel siklus dan modulo diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel siklus dan modulo. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel siklus dan modulo dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menggeneralisasi aturan jumlah digit (mod b - 1) dan jumlah bergantian (mod b + 1) ke sistem biner, oktal, dan heksadesimal.</p>
+  <h4>Poin bahasan</h4><p>Pada basis 16 (heksadesimal): ciri jumlah digit berlaku untuk 15 (dan 3, 5); jumlah bergantian berlaku untuk 17.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada basis 8 (oktal): ciri jumlah digit berlaku untuk 7; jumlah bergantian berlaku untuk 9.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah bilangan heksadesimal 0x1F5 habis dibagi 15 (0xF).</p>
+  <h4>Contoh &amp; latihan</h4><p>1 + 15 + 5 = 21; 21 mod 15 = 6 (tidak). Cek desimal: 0x1F5 = 501; 501 mod 15 = 6. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berupa perluasan ringkas tanpa mengulang konversi basis dasar dari komputer.</p>
+  <h4>Keterkaitan</h4><p>Berguna bagi pembaca bidang ilmu komputer (Bidang 08).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan ciri jumlah digit mod 9 pada angka heksadesimal atau oktal.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>E. Tabel referensi cepat kombinasi pembagi 2 hingga 25</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum ciri habis-bagi paling ringkas untuk seluruh pembagi bulat m ∈ [2, 25] dalam satu daftar acuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian tabel siklus dan modulo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisa hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam tabel siklus dan modulo</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisa hari sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa sisa hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel siklus dan modulo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisa hari diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisa hari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisa hari dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada memeriksa sisa hari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisa hari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisa hari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel siklus dan modulo. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel siklus dan modulo untuk dipakai pada bab berikutnya, "Kesalahan umum aplikasi kongruensi". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisa hari sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisa hari rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel siklus dan modulo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merangkum ciri habis-bagi paling ringkas untuk seluruh pembagi bulat m ∈ [2, 25] dalam satu daftar acuan.</p>
+  <h4>Poin bahasan</h4><p>Mengelompokkan menjadi: akhiran (2,4,5,8,10,16,20,25), jumlah digit (3,9), bergantian (11), blok/osculator (7,13,17,19,23), dan gabungan (6,12,14,15,18,21,22,24).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap baris memuat sifat: apakah menjaga residu eksak atau hanya menguji nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih ciri tercepat untuk menguji apakah 11.400 habis dibagi 24 dan 19.</p>
+  <h4>Contoh &amp; latihan</h4><p>24=8·3: 400 mod 8=0 dan 1+1+4=6≡0 mod 3 (ya). 19 (a+2d₀): 1140+0=1140 → 114+0=114 → 11+8=19 (ya!). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperluas ke pembagi &gt; 25.</p>
+  <h4>Keterkaitan</h4><p>Referensi operasional utama untuk latihan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menguji 24 dengan syarat 4 dan 6 yang tidak saling koprima.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum aplikasi kongruensi</h2></summary>
+<summary><h2>Bab 12: Latihan Terstruktur Hari dalam Seminggu dan Kalender</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui menghitung hari tanpa memperhitungkan kabisat; Salah modulus; Mengabaikan titik awal; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum aplikasi kongruensi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memuat rangkaian latihan bertingkat untuk menguasai aritmetika mod 7, selisih tanggal lintas tahun kabisat, Kongruensi Zeller, dan algoritma Doomsday Conway.</p>
 
   <details>
-  <summary><h3>A. Menghitung hari tanpa memperhitungkan kabisat</h3></summary>
-
+  <summary><h3>A. Latihan pergeseran hari maju dan mundur berskala besar</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kecepatan mereduksi rentang ratusan hingga ribuan hari modulo 7 dengan akurat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung hari tanpa memperhitungkan kabisat secara tepat dalam rangkaian kesalahan umum aplikasi kongruensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung hari tanpa memperhitungkan kabisat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung hari tanpa memperhitungkan kabisat dalam kesalahan umum aplikasi kongruensi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung hari tanpa memperhitungkan kabisat, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — menghitung hari tanpa memperhitungkan kabisat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum aplikasi kongruensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung hari tanpa memperhitungkan kabisat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung hari tanpa memperhitungkan kabisat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum aplikasi kongruensi yang memuat menghitung hari tanpa memperhitungkan kabisat: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada menghitung hari tanpa memperhitungkan kabisat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung hari tanpa memperhitungkan kabisat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung hari tanpa memperhitungkan kabisat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum aplikasi kongruensi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah modulus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung hari tanpa memperhitungkan kabisat meletakkan bekal bagi seluruh rangkaian kesalahan umum aplikasi kongruensi. Ke depan, hasilnya diteruskan ke "Salah modulus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung hari tanpa memperhitungkan kabisat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melatih kecepatan mereduksi rentang ratusan hingga ribuan hari modulo 7 dengan akurat.</p>
+  <h4>Poin bahasan</h4><p>Gunakan pengurangan kelipatan 700, 350, dan 70 sebelum menghitung sisa akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>100 ≡ 2, 365 ≡ 1, 366 ≡ 2, 1000 ≡ 6 ≡ -1 (mod 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika 22 Desember 2026 adalah Selasa, tentukan hari 250 hari lagi dan 1000 hari lalu.</p>
+  <h4>Contoh &amp; latihan</h4><p>250 mod 7 = 5 → Minggu; 1000 hari lalu → Rabu. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Belum memperhitungkan nama bulan atau tanggal akhir.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan penguasaan Bab 2.B dan Bab 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan 365 menjadi 364 lalu salah arah saat mengurangi mundur.</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah modulus</h3></summary>
-
+  <summary><h3>B. Latihan selisih hari lintas tahun kabisat abad</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketelitian dalam memperlakukan tahun 1900 (non-kabisat) vs tahun 2000 (kabisat).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah modulus secara tepat dalam rangkaian kesalahan umum aplikasi kongruensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah modulus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah modulus dalam kesalahan umum aplikasi kongruensi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah modulus, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (salah modulus) diurai lebih dulu, sebab kekeliruan pada kesalahan umum aplikasi kongruensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah modulus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah modulus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum aplikasi kongruensi yang memuat salah modulus: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada salah modulus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah modulus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah modulus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum aplikasi kongruensi. Ruang subbab sebelumnya ("Menghitung hari tanpa memperhitungkan kabisat") dan subbab berikutnya ("Mengabaikan titik awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung hari tanpa memperhitungkan kabisat" sebagai bekal masuk; tanpa bekal itu, salah modulus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan titik awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah modulus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguji ketelitian dalam memperlakukan tahun 1900 (non-kabisat) vs tahun 2000 (kabisat).</p>
+  <h4>Poin bahasan</h4><p>Selalu uji aturan kabisat Bab 4.B pada setiap tahun kelipatan 100 di dalam rentang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tambahkan +1 hanya bila 29 Februari dari tahun kabisat benar-benar berada di antara kedua tanggal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung hari 1 Maret 2000 dari fakta 1 Maret 1999 adalah Senin, serta 1 Maret 1900 dari 1 Maret 1899 (Rabu).</p>
+  <h4>Contoh &amp; latihan</h4><p>1 Mar 1999=Senin → 1 Mar 2000=Rabu (+2, lewati 29 Feb 2000); 1 Mar 1899=Rabu → 1 Mar 1900=Kamis (+1). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan kalender Gregorian.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 3.C dan Bab 4.B pada kasus batas paling rawan keliru.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan +2 saat berpindah dari 1899 ke 1900 karena mengira 1900 tahun kabisat.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mengabaikan titik awal</h3></summary>
-
+  <summary><h3>C. Latihan Kongruensi Zeller lengkap pada empat tanggal sejarah</h3></summary>
+  <p><strong>Catatan:</strong> Melatih substitusi q, m, K, J dengan penyesuaian Januari–Februari dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan titik awal secara tepat dalam rangkaian kesalahan umum aplikasi kongruensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengabaikan titik awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan titik awal dalam kesalahan umum aplikasi kongruensi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengabaikan titik awal dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — mengabaikan titik awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum aplikasi kongruensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengabaikan titik awal bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengabaikan titik awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum aplikasi kongruensi diambil kasus yang memuat mengabaikan titik awal, lalu mengabaikan titik awal dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengabaikan titik awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengabaikan titik awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum aplikasi kongruensi. Ruang subbab sebelumnya ("Salah modulus") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah modulus" sebagai bekal masuk; tanpa bekal itu, mengabaikan titik awal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum aplikasi kongruensi dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melatih substitusi q, m, K, J dengan penyesuaian Januari–Februari dan verifikasi hasil.</p>
+  <h4>Poin bahasan</h4><p>Pastikan indeks 0=Sabtu, 1=Minggu, 2=Senin, 3=Selasa, 4=Rabu, 5=Kamis, 6=Jumat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji tanggal dari abad ke-18, 19, 20, dan 21.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung hari untuk 20 Mei 1908, 28 Oktober 1928, 10 November 1945, dan 1 Januari 2027.</p>
+  <h4>Contoh &amp; latihan</h4><p>20 Mei 1908=Rabu; 28 Okt 1928=Minggu; 10 Nov 1945=Sabtu; 1 Jan 2027=Jumat. Rujukan: Zeller (1882). Die Grundaufgaben der Kalenderrechnung auf neue und vereinfachte Weise gelöst. Württembergische Vierteljahrshefte für Landesgeschichte, 5, 313–314. Lihat pula Dershowitz &amp; Reingold (2018).</p>
+  <h4>Batas Cakupan</h4><p>Seluruh tanggal berada pada masa kalender Gregorian.</p>
+  <h4>Keterkaitan</h4><p>Evaluasi langsung dari Bab 5.B.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menurunkan tahun 2027 menjadi 2026 (m=13) saat menghitung 1 Januari 2027.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Latihan Doomsday Conway cepat tanpa kalkulator</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penentuan anchor abad, Doomsday tahun, dan selisih hari ke tanggal jangkar bulan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum aplikasi kongruensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum aplikasi kongruensi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum aplikasi kongruensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum aplikasi kongruensi. Ruang subbab sebelumnya ("Mengabaikan titik awal") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan titik awal" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum aplikasi kongruensi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melatih penentuan anchor abad, Doomsday tahun, dan selisih hari ke tanggal jangkar bulan.</p>
+  <h4>Poin bahasan</h4><p>Target: satu tanggal selesai dalam kurang dari 20 detik secara mental.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan 4/4, 6/6, 8/8, 10/10, 12/12, 5/9, 9/5, 7/11, 11/7.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan hari untuk 20 Juli 1969 dan 17 Agustus 2045 memakai Doomsday Conway.</p>
+  <h4>Contoh &amp; latihan</h4><p>1969: anchor Rabu(3), 69=5·12+9, ⌊9/4⌋=2 → DD=3+5+9+2=19≡5(Jumat); 11/7=Jumat → 20/7=Minggu. 2045: DD=Selasa → 17/8=Kamis. Rujukan: Conway (1973). The Doomsday Algorithm (dipopulerkan ulang dalam Winning Ways, 1982). Academic Press.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas penanggalan pra-1582.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan kelancaran operasional Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa 2045 memakai anchor abad Selasa (2), bukan Rabu (3).</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Latihan menentukan tahun dengan syarat Jumat tanggal 13</h3></summary>
+  <p><strong>Catatan:</strong> Membalik masalah kalender: mencari bulan mana dalam suatu tahun yang memuat tanggal 13 jatuh pada hari Jumat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum aplikasi kongruensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum aplikasi kongruensi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum aplikasi kongruensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum aplikasi kongruensi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum aplikasi kongruensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum aplikasi kongruensi untuk dipakai pada bab berikutnya, "Latihan hari dalam seminggu". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membalik masalah kalender: mencari bulan mana dalam suatu tahun yang memuat tanggal 13 jatuh pada hari Jumat.</p>
+  <h4>Poin bahasan</h4><p>Tanggal 13 jatuh pada hari Jumat bila dan hanya bila tanggal 1 bulan tersebut jatuh pada hari Minggu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap tahun Gregorian pasti memiliki paling sedikit 1 dan paling banyak 3 hari Jumat tanggal 13.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftar seluruh bulan pada tahun 2026 yang memiliki Jumat tanggal 13.</p>
+  <h4>Contoh &amp; latihan</h4><p>2026: [2, 3, 11] (Februari, Maret, dan November!). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan tahun biasa 2026.</p>
+  <h4>Keterkaitan</h4><p>Penerapan invers dari offset kumulatif Bab 3.B dan Bab 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira satu tahun bisa tidak memiliki Jumat tanggal 13 sama sekali.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan hari dalam seminggu</h2></summary>
+<summary><h2>Bab 13: Latihan Ciri Habis-Bagi, Digit Hilang, dan Digit Cek</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal selisih hari; Soal tanggal jauh; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan hari dalam seminggu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan latihan berjenjang untuk menguji keterbagian bilangan besar, mencari digit tak diketahui dari syarat gabungan, dan memvalidasi kode ISBN/Luhn.</p>
 
   <details>
-  <summary><h3>A. Soal selisih hari</h3></summary>
-
+  <summary><h3>A. Latihan menguji keterbagian bilangan besar oleh 7, 11, dan 13</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengelompokan blok 3 digit bergantian tanda menggunakan sifat 1001 = 7·11·13.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal selisih hari secara tepat dalam rangkaian latihan hari dalam seminggu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal selisih hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal selisih hari dalam latihan hari dalam seminggu</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal selisih hari dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — soal selisih hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan hari dalam seminggu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal selisih hari bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal selisih hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan hari dalam seminggu diambil kasus yang memuat soal selisih hari, lalu soal selisih hari dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal selisih hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal selisih hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan hari dalam seminggu. Ruang subbab berikutnya ("Soal tanggal jauh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal selisih hari meletakkan bekal bagi seluruh rangkaian latihan hari dalam seminggu. Ke depan, hasilnya diteruskan ke "Soal tanggal jauh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan hari dalam seminggu dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal selisih hari, kekeliruan khas pembaca adalah tertukar antara soal selisih hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Melatih pengelompokan blok 3 digit bergantian tanda menggunakan sifat 1001 = 7·11·13.</p>
+  <h4>Poin bahasan</h4><p>Kurangkan jumlah blok ganjil dari jumlah blok genap (dimulai blok satuan dari kanan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cukup uji satu nilai selisih akhir terhadap 7, 11, dan 13.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan pembagi mana dari {7, 11, 13} yang membagi N = 2.045.824.</p>
+  <h4>Contoh &amp; latihan</h4><p>Blok: 824 - 045 + 2 = 781; 781 mod 7=4, mod 11=0 (ya!), mod 13=1. Cek: 2045824 mod 11 = 0. Rujukan: Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada bilangan ≥ 4 digit.</p>
+  <h4>Keterkaitan</h4><p>Menguji penerapan langsung Bab 8.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengelompokkan 3 digit dari kiri (204, 582, 4) alih-alih dari kanan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tanggal jauh</h3></summary>
-
+  <summary><h3>B. Latihan mencari dua digit hilang dari syarat gabungan (36, 72, 88)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan syarat akhiran (4 atau 8) dengan syarat jumlah digit (9) atau bergantian (11).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tanggal jauh secara tepat dalam rangkaian latihan hari dalam seminggu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tanggal jauh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tanggal jauh dalam latihan hari dalam seminggu</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tanggal jauh sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (soal tanggal jauh) diurai lebih dulu, sebab kekeliruan pada latihan hari dalam seminggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tanggal jauh diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal tanggal jauh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tanggal jauh dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada soal tanggal jauh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tanggal jauh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tanggal jauh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan hari dalam seminggu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal selisih hari") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal selisih hari" sebagai bekal masuk; tanpa bekal itu, soal tanggal jauh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tanggal jauh sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan syarat akhiran (4 atau 8) dengan syarat jumlah digit (9) atau bergantian (11).</p>
+  <h4>Poin bahasan</h4><p>Selalu selesaikan syarat akhiran terlebih dahulu untuk membatasi nilai digit satuan b.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lanjutkan dengan syarat 9 atau 11 untuk menentukan digit puluhan atau ribuan a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan nilai a dan b sehingga bilangan 5-digit 3a74b habis dibagi 72.</p>
+  <h4>Contoh &amp; latihan</h4><p>72=8·9: 74b habis dibagi 8 → b=4 (744=8·93). Jumlah digit 3+a+7+4+4=18+a ≡ 0 (mod 9) → a ∈ {0, 9}. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Asumsikan a dan b berupa digit tunggal 0–9.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 8.A, Bab 8.B, dan Bab 8.F.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan kemungkinan a = 0 dan a = 9 sebagai dua solusi yang sama-sama sah.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan validasi dan perbaikan ISBN-10 rusak</h3></summary>
+  <p><strong>Catatan:</strong> Melatih deteksi digit salah atau dua digit tertukar pada kode ISBN-10 memakai modulo 11.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan hari dalam seminggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan hari dalam seminggu</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan hari dalam seminggu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan hari dalam seminggu yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan hari dalam seminggu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tanggal jauh") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tanggal jauh" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melatih deteksi digit salah atau dua digit tertukar pada kode ISBN-10 memakai modulo 11.</p>
+  <h4>Poin bahasan</h4><p>Gunakan bobot 10..1 dari kiri; hitung residu jumlah berbobot mod 11.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika satu digit di posisi p (bobot w) tak terbaca, selesaikan w·d ≡ -S_lain (mod 11).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari digit cek yang hilang (?) pada ISBN-10: 0-486-41108-? dan 0-201-55802-?.</p>
+  <h4>Contoh &amp; latihan</h4><p>048641108 → cek 7; 020155802 → cek 5. Rujukan: ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</p>
+  <h4>Batas Cakupan</h4><p>Kode contoh menggunakan format ISBN-10 klasik.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 9.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan digit pertama dengan 1 dan digit terakhir dengan 10 (terbalik).</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan menghitung digit cek ISBN-13 dan menguji galat transposisi</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan jumlah berbobot (1, 3) modulo 10 serta membedakan transposisi terdeteksi vs lolos.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan hari dalam seminggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan hari dalam seminggu</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan hari dalam seminggu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan hari dalam seminggu. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan hari dalam seminggu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melatih perhitungan jumlah berbobot (1, 3) modulo 10 serta membedakan transposisi terdeteksi vs lolos.</p>
+  <h4>Poin bahasan</h4><p>Hitung S dari 12 digit awal lalu c = (10 - (S mod 10)) mod 10.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek pasangan tertukar: jika |a - b| = 5, sistem gagal mendeteksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung digit cek untuk 978013468599 dan uji apakah menukar digit 3 dan 4 terdeteksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>S=129; cek=1. Menukar 3↔4 (|3-4|=1 ≠ 5) pasti terdeteksi karena ΔS = ±2 ≢ 0 (mod 10). Rujukan: ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau kesalahan satu pasang bersebelahan.</p>
+  <h4>Keterkaitan</h4><p>Evaluasi langsung Bab 9.B dan Bab 9.C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa kasus khusus saat S mod 10 = 0 (digit cek harus 0, bukan 10).</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Latihan mencari digit cek Luhn untuk nomor identifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Melatih langkah pembalikan posisi dari kanan, penggandaan indeks genap, dan pengurangan 9 saat ≥ 10.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian latihan hari dalam seminggu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menghitung siklus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam latihan hari dalam seminggu</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung siklus, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan hari dalam seminggu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan hari dalam seminggu yang memuat latihan menghitung siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada latihan menghitung siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan hari dalam seminggu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung siklus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melatih langkah pembalikan posisi dari kanan, penggandaan indeks genap, dan pengurangan 9 saat ≥ 10.</p>
+  <h4>Poin bahasan</h4><p>Hitung jumlah Luhn pada digit data dengan menempatkan digit cek sebagai posisi 0 (bernilai 0 sementara).</p>
+  <h4>Definisi &amp; notasi</h4><p>Digit cek c = (10 - (S mod 10)) mod 10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan digit cek Luhn untuk payload 10 digit 7992739871.</p>
+  <h4>Contoh &amp; latihan</h4><p>S_temp = 67 → cek = 3 → lengkap 79927398713. Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggunakan nomor kartu pembayaran aktif nyata.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan penguasaan algoritma Luhn Bab 9.D.</p>
+  <h4>Kesalahan umum</h4><p>Menggandakan digit pada posisi cek itu sendiri alih-alih mulai dari digit di kirinya.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>F. Latihan merancang ciri habis-bagi untuk pembagi prima 23</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penurunan rumus pemotongan digit (osculator) sendiri untuk pembagi yang tidak dihafal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian latihan hari dalam seminggu. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisa hari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan hari dalam seminggu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam latihan hari dalam seminggu</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisa hari dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa sisa hari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan hari dalam seminggu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisa hari bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisa hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan hari dalam seminggu diambil kasus yang memuat memeriksa sisa hari, lalu memeriksa sisa hari dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisa hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisa hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan hari dalam seminggu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan hari dalam seminggu untuk dipakai pada bab berikutnya, "Latihan ciri habis-bagi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan hari dalam seminggu dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisa hari, kekeliruan khas pembaca adalah tertukar antara memeriksa sisa hari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Melatih penurunan rumus pemotongan digit (osculator) sendiri untuk pembagi yang tidak dihafal.</p>
+  <h4>Poin bahasan</h4><p>Cari m terkecil dengan 10m ≡ 1 (mod 23): 10·7 = 70 = 3·23 + 1 ⇒ m = 7.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji keterbagian: N = 10a + d₀ habis dibagi 23 ⇔ a + 7d₀ habis dibagi 23.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah 3.128 habis dibagi 23 menggunakan rumus a + 7d₀.</p>
+  <h4>Contoh &amp; latihan</h4><p>3128 → 312 + 56 = 368 → 36 + 56 = 92 = 4 × 23 ≡ 0 (mod 23, ya!). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menentukan ya/tidak habis dibagi 23.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan metode umum Bab 8.E pada prima baru.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil 10m ≡ -1 (mod 23) tapi tetap memakai tanda tambah (+) alih-alih kurang (-).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan ciri habis-bagi</h2></summary>
+<summary><h2>Bab 14: Soal Cerita Jadwal Kegiatan Berulang dan Shift Kerja</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal bilangan besar; Soal pemeriksaan cepat; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan ciri habis-bagi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memodelkan situasi penjadwalan siklik nyata — jadwal piket, perawatan mesin, pengangkutan logistik, dan sinkronisasi multi-periode — tanpa masuk ke turnamen round-robin (ranah Buku 35).</p>
 
   <details>
-  <summary><h3>A. Soal bilangan besar</h3></summary>
-
+  <summary><h3>A. Sinkronisasi dua dan tiga jadwal perawatan berkala</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kpk(m₁, m₂, m₃) untuk menentukan hari pertemuan serentak berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bilangan besar secara tepat dalam rangkaian latihan ciri habis-bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal bilangan besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bilangan besar dalam latihan ciri habis-bagi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal bilangan besar sebagaimana dirumuskan pakem cabang Teori Bilangan: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Pembaca dikenalkan pada kosakata pokoknya — soal bilangan besar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan ciri habis-bagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal bilangan besar diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal bilangan besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal bilangan besar dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada soal bilangan besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal bilangan besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal bilangan besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan ciri habis-bagi. Ruang subbab berikutnya ("Soal pemeriksaan cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal bilangan besar meletakkan bekal bagi seluruh rangkaian latihan ciri habis-bagi. Ke depan, hasilnya diteruskan ke "Soal pemeriksaan cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal bilangan besar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal bilangan besar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan ciri habis-bagi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan kpk(m₁, m₂, m₃) untuk menentukan hari pertemuan serentak berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Faktorkan masing-masing periode ke faktor prima dan ambil eksponen terbesar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika mulai pada hari t₀, pertemuan berikutnya jatuh pada t₀ + kpk(m₁, m₂, m₃).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tiga mesin diperiksa tiap 6, 8, dan 15 hari. Jika serentak pada 1 Januari 2026, kapan serentak lagi?</p>
+  <h4>Contoh &amp; latihan</h4><p>kpk(6,8,15)=120 hari; 2026-05-01 (hari Jumat). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan hari libur khusus pabrik.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 1.B dan Bab 3.E.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan atau mengalikan langsung 6·8·15 = 720 hari.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal pemeriksaan cepat</h3></summary>
-
+  <summary><h3>B. Rotasi jadwal shift kerja 3-regu dan 4-regu</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan giliran shift Pagi–Sore–Malam–Libur sebagai fungsi modulo 4 terhadap indeks hari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pemeriksaan cepat secara tepat dalam rangkaian latihan ciri habis-bagi. Pada akhir subbab, pembaca sanggup membedakan soal pemeriksaan cepat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan ciri habis-bagi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pemeriksaan cepat dalam latihan ciri habis-bagi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal pemeriksaan cepat dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (soal pemeriksaan cepat) diurai lebih dulu, sebab kekeliruan pada latihan ciri habis-bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal pemeriksaan cepat bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal pemeriksaan cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan ciri habis-bagi diambil kasus yang memuat soal pemeriksaan cepat, lalu soal pemeriksaan cepat dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal pemeriksaan cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal pemeriksaan cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ciri habis-bagi. Ruang subbab sebelumnya ("Soal bilangan besar") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bilangan besar" sebagai bekal masuk; tanpa bekal itu, soal pemeriksaan cepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan ciri habis-bagi dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memodelkan giliran shift Pagi–Sore–Malam–Libur sebagai fungsi modulo 4 terhadap indeks hari.</p>
+  <h4>Poin bahasan</h4><p>Regu r mendapat shift ke-((t + r) mod 4) pada hari ke-t.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pertanyaan umum: kapan regu A kembali libur tepat pada hari Minggu?</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika siklus 4 hari dan libur pertama jatuh pada Selasa, berapa hari hingga libur jatuh pada hari Minggu lagi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Cari k terkecil dengan 4k ≡ (Minggu - Selasa) ≡ 5 (mod 7) → k = 3 (12 hari lagi). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Hanya meninjau siklus tetap tanpa lembur insidental.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kongruensi linear ax ≡ b (mod 7) dengan manajemen operasional harian.</p>
+  <h4>Kesalahan umum</h4><p>Mengira karena gcd(4, 7) = 1 maka jawabannya selalu tepat 28 hari.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Jadwal keberangkatan bus dan kereta lintas terminal</h3></summary>
+  <p><strong>Catatan:</strong> Memecahkan masalah waktu temu dua armada berjadwal tak sinkron menggunakan kongruensi linear.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan ciri habis-bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan ciri habis-bagi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan ciri habis-bagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan ciri habis-bagi diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan ciri habis-bagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal pemeriksaan cepat") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pemeriksaan cepat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan ciri habis-bagi dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memecahkan masalah waktu temu dua armada berjadwal tak sinkron menggunakan kongruensi linear.</p>
+  <h4>Poin bahasan</h4><p>Bus A berangkat pada t ≡ a (mod m₁) dan bus B pada t ≡ b (mod m₂).</p>
+  <h4>Definisi &amp; notasi</h4><p>Waktu temu pertama diselesaikan lewat substitusi atau CRT.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bus A berangkat tiap 12 menit mulai 06.05; bus B tiap 15 menit mulai 06.11. Kapan berangkat bersamaan pertama kali?</p>
+  <h4>Contoh &amp; latihan</h4><p>t ≡ 5 (mod 12) dan t ≡ 11 (mod 15); selisih 11-5=6 habis dibagi gcd(12,15)=3 → solusi t ≡ 41 (mod 60), yaitu pukul 06.41. Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi lalu lintas stokastik.</p>
+  <h4>Keterkaitan</h4><p>Contoh klasik CRT dengan modulus tidak saling koprima.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyatakan tak ada waktu temu hanya karena gcd(12, 15) = 3 &gt; 1 tanpa memeriksa 3 | (11 - 5).</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Siklus pemberian obat atau pemeliharaan tanaman terjadwal</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan interval jam tertentu (misal tiap 8 jam atau tiap 18 jam) ke jam dinding 24-jam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan ciri habis-bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan ciri habis-bagi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan ciri habis-bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan ciri habis-bagi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan ciri habis-bagi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan interval jam tertentu (misal tiap 8 jam atau tiap 18 jam) ke jam dinding 24-jam.</p>
+  <h4>Poin bahasan</h4><p>Gunakan residu mod 24 dan tandai hari ke-k = ⌊(t₀ + n·Δ)/24⌋.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada interval 8 jam, pola jam berulang setiap hari (kpk(8,24)/8 = 3 dosis/hari); pada 18 jam berulang tiap 4 dosis (72 jam).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Suatu pompa menyala tiap 18 jam mulai Senin pukul 06.00. Kapan pompa kembali menyala tepat pukul 06.00?</p>
+  <h4>Contoh &amp; latihan</h4><p>kpk(18, 24) = 72 jam = 3 hari → Kamis pukul 06.00. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Model matematika murni; bukan panduan medis klinis.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 1.A dengan analisis pengulangan jam yang sama.</p>
+  <h4>Kesalahan umum</h4><p>Mengira interval 18 jam hanya akan menyala pada jam yang sama setiap 24 jam.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>E. Pengecekan bentrokan jadwal rapat mingguan vs dwimingguan vs bulanan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan apakah rapat tanggal tetap (misal tanggal 15 tiap bulan) akan berbenturan dengan rapat hari tetap (misal tiap Senin).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian latihan ciri habis-bagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisa hari — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam latihan ciri habis-bagi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisa hari, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa sisa hari) diurai lebih dulu, sebab kekeliruan pada latihan ciri habis-bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisa hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisa hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan ciri habis-bagi yang memuat memeriksa sisa hari: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa sisa hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisa hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisa hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ciri habis-bagi. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan ciri habis-bagi untuk dipakai pada bab berikutnya, "Soal cerita jadwal kegiatan berulang". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah rapat tanggal tetap (misal tanggal 15 tiap bulan) akan berbenturan dengan rapat hari tetap (misal tiap Senin).</p>
+  <h4>Poin bahasan</h4><p>Gunakan tanggal 15 sebagai patokan dan periksa pergeseran hari bulan dari Bab 3.A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila tanggal 15 jatuh pada Senin, rapat pasti bentrok pada bulan tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa berapa kali tanggal 15 jatuh pada hari Rabu sepanjang tahun 2026.</p>
+  <h4>Contoh &amp; latihan</h4><p>2026 (bulan): [4, 7] (April dan Juli). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi multi-tim round-robin (ranah Buku 35).</p>
+  <h4>Keterkaitan</h4><p>Menutup kategori soal cerita dengan kasus nyata perkantoran.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan variasi panjang bulan 28/30/31 saat mengecek jadwal tanggal tetap.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita jadwal kegiatan berulang</h2></summary>
+<summary><h2>Bab 15: Menaksir Sisa Pembagian Besar tanpa Perhitungan Penuh</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca data; Menyusun kongruensi; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jadwal kegiatan berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih teknik mereduksi pangkat besar, faktorial, dan bilangan panjang modulo pembagi kecil menggunakan pola siklus, Fermat kecil, dan dekomposisi blok.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Mereduksi bilangan desimal sangat panjang modulo 7, 9, 11, dan 13</h3></summary>
+  <p><strong>Catatan:</strong> Memakai ciri blok 3 digit (mod 1001) dan jumlah digit (mod 9, 11) untuk menentukan sisa tanpa pembagian panjang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita jadwal kegiatan berulang. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jadwal kegiatan berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita jadwal kegiatan berulang</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal kegiatan berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal kegiatan berulang diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jadwal kegiatan berulang. Ruang subbab berikutnya ("Menyusun kongruensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita jadwal kegiatan berulang. Ke depan, hasilnya diteruskan ke "Menyusun kongruensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal kegiatan berulang dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca data, kekeliruan khas pembaca adalah tertukar antara membaca data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memakai ciri blok 3 digit (mod 1001) dan jumlah digit (mod 9, 11) untuk menentukan sisa tanpa pembagian panjang.</p>
+  <h4>Poin bahasan</h4><p>Kombinasikan blok dari kanan hingga tersisa bilangan ≤ 3 digit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk mod 9 dan 11, proses reduksi bersifat iteratif hingga 1–2 digit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung 123.456.789 mod 9, mod 11, dan mod 7.</p>
+  <h4>Contoh &amp; latihan</h4><p>mod 9: 0; mod 11: 5; mod 7 (blok 789-456+123=456): 1. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aritmetika big-integer berbasis FFT.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung tabel Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah menuliskan urutan tanda blok sehingga memperoleh -456 mod 7 alih-alih +456 mod 7.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyusun kongruensi</h3></summary>
-
+  <summary><h3>B. Taksiran digit terakhir (mod 10) dari perpangkatan besar a^n</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan siklus 4 pada digit satuan pangkat bilangan bulat: a^{k+4} ≡ a^k (mod 10) untuk k ≥ 1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kongruensi secara tepat dalam rangkaian soal cerita jadwal kegiatan berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun kongruensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kongruensi dalam soal cerita jadwal kegiatan berulang</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun kongruensi dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — menyusun kongruensi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal kegiatan berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun kongruensi bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun kongruensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal kegiatan berulang diambil kasus yang memuat menyusun kongruensi, lalu menyusun kongruensi dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun kongruensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun kongruensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal kegiatan berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun kongruensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal kegiatan berulang dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun kongruensi, kekeliruan khas pembaca adalah tertukar antara menyusun kongruensi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan siklus 4 pada digit satuan pangkat bilangan bulat: a^{k+4} ≡ a^k (mod 10) untuk k ≥ 1.</p>
+  <h4>Poin bahasan</h4><p>Digit satuan {0,1,5,6} tetap; {4,9} berperiode 2; {2,3,7,8} berperiode 4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cukup reduksi eksponen n mod 4 (ganti 0 dengan 4 untuk n &gt; 0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan digit terakhir dari 7^2026 dan 3^1000.</p>
+  <h4>Contoh &amp; latihan</h4><p>2026 mod 4 = 2 → 7² ≡ 9; 1000 mod 4 = 0 → 3⁴ ≡ 1 (mod 10). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Eksponen 0 ditangani terpisah (a^0 = 1 untuk a ≠ 0).</p>
+  <h4>Keterkaitan</h4><p>Jembatan cepat menuju teorema Euler di Rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Mereduksi eksponen 1000 mod 4 = 0 lalu menjawab 3^0 = 1 alih-alih 3^4 = 81 ≡ 1 (kebetulan sama untuk 3, salah untuk 2^4 = 6!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Taksiran dua digit terakhir (mod 100) via CRT mod 4 dan mod 25</h3></summary>
+  <p><strong>Catatan:</strong> Memecah masalah a^n mod 100 menjadi sistem mod 4 dan mod 25 (dengan φ(25) = 20).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita jadwal kegiatan berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita jadwal kegiatan berulang</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal kegiatan berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal kegiatan berulang diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal kegiatan berulang. Ruang subbab sebelumnya ("Menyusun kongruensi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kongruensi" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal kegiatan berulang dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memecah masalah a^n mod 100 menjadi sistem mod 4 dan mod 25 (dengan φ(25) = 20).</p>
+  <h4>Poin bahasan</h4><p>Dua digit terakhir ditentukan unik oleh residu mod 4 dan mod 25.</p>
+  <h4>Definisi &amp; notasi</h4><p>Khusus bilangan berakhiran 25, 76, 01, 00 memiliki sifat idempoten atau siklus sangat pendek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan dua digit terakhir dari 7^2026.</p>
+  <h4>Contoh &amp; latihan</h4><p>7^2026 mod 100 = 49 (cek: 7²=49, 7⁴≡1 mod 100 → 2026=4·506+2 → 7^2026≡49 mod 100!). Rujukan: Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan eksponensiasi modular kriptografis.</p>
+  <h4>Keterkaitan</h4><p>Memperluas subbab 15.B ke dua digit terakhir.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan periode 4 untuk semua bilangan mod 100 (contoh tandingan: 2^n memiliki siklus mod 25 sepanjang 20).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Mencari hari dalam seminggu untuk tahun yang sangat jauh</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan sifat siklus 400 tahun (146.097 ≡ 0 mod 7) untuk langsung mereduksi tahun ribuan ke rentang 2000–2399.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jadwal kegiatan berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jadwal kegiatan berulang</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jadwal kegiatan berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal kegiatan berulang. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jadwal kegiatan berulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan sifat siklus 400 tahun (146.097 ≡ 0 mod 7) untuk langsung mereduksi tahun ribuan ke rentang 2000–2399.</p>
+  <h4>Poin bahasan</h4><p>Untuk y = 400q + r, seluruh sifat kalender Gregorian tahun y identik dengan tahun r.</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh: tahun 3026 identik dengan tahun 2226 (selisih 800 = 2 × 400 tahun).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan hari 17 Agustus 2445 dari fakta 17 Agustus 2045.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selisih = 400 tahun tepat → 17 Ags 2445 = 17 Ags 2045 = Kamis (cek Python: Kamis). Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk kalender Gregorian proleptik dengan asumsi tidak ada reformasi baru.</p>
+  <h4>Keterkaitan</h4><p>Memadukan siklus 400 tahun Bab 4.C dengan trik reduksi cepat.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangi kelipatan 100 alih-alih 400 sehingga meleset akibat tahun abad non-kabisat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Penggunaan aritmetika mod 9 dan mod 11 sebagai uji silang kilat</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan kebiasaan menguji hasil perkalian panjang atau faktorial besar menggunakan residu mod 9 dan mod 11 bersamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita jadwal kegiatan berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita jadwal kegiatan berulang</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal kegiatan berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal kegiatan berulang yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal kegiatan berulang. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jadwal kegiatan berulang untuk dipakai pada bab berikutnya, "Menaksir sisa tanpa hitung penuh". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengajarkan kebiasaan menguji hasil perkalian panjang atau faktorial besar menggunakan residu mod 9 dan mod 11 bersamaan.</p>
+  <h4>Poin bahasan</h4><p>Kombinasi mod 9 dan mod 11 setara dengan uji mod 99 — jauh lebih ketat daripada mod 9 saja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gagal pada salah satu uji memastikan 100% adanya kesalahan perhitungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa klaim 135 × 246 = 33.210 menggunakan uji mod 9 dan mod 11.</p>
+  <h4>Contoh &amp; latihan</h4><p>mod 9: 0·3=0 vs 0; mod 11: 3·4=1 vs 1 (keduanya cocok!). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Uji lolos bukan bukti mutlak tetapi menyaring ~99% kesalahan hitung acak.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 8.B dan Bab 8.C sebagai kebiasaan verifikasi.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa digit satuan (mod 10) saat melakukan perkalian ratusan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir sisa tanpa hitung penuh</h2></summary>
+<summary><h2>Bab 16: Kongruensi pada Penomoran Kursi, Baris, dan Tata Letak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir sisa tanpa hitung penuh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan pemetaan satu dimensi ↔ dua dimensi menggunakan pembagian bulat dan modulo untuk penomoran kursi teater, grid parkir, kisi spreadsheet, dan memori komputer.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Konversi nomor urut kursi ke pasangan (baris, kolom)</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan nomor kursi berbasis 1 ke koordinat (r, c) pada ruangan berkapasitas w kursi per baris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir sisa tanpa hitung penuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir sisa tanpa hitung penuh</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir sisa tanpa hitung penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir sisa tanpa hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir sisa tanpa hitung penuh. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pembanding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir sisa tanpa hitung penuh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan nomor kursi berbasis 1 ke koordinat (r, c) pada ruangan berkapasitas w kursi per baris.</p>
+  <h4>Poin bahasan</h4><p>r = ⌊(n - 1)/w⌋ + 1 dan c = ((n - 1) mod w) + 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemetaan balik: n = (r - 1) · w + c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Di auditorium dengan 12 kursi per baris, tentukan baris dan kolom kursi nomor 50 dan 60.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kursi 50: r=⌊49/12⌋+1=5, c=(49 mod 12)+1=2; Kursi 60: r=⌊59/12⌋+1=5, c=(59 mod 12)+1=12. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Asumsikan semua baris memiliki lebar seragam w.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi langsung dari konvensi berbasis 1 Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis c = n mod w sehingga kursi 60 memberi kolom 0 bukan kolom 12.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Tata letak zig-zag (boustrophedon) menggunakan paritas baris</h3></summary>
+  <p><strong>Catatan:</strong> Memodifikasi rumus kolom untuk penomoran berkelok (baris ganjil kiri→kanan, baris genap kanan→kiri).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir sisa tanpa hitung penuh. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir sisa tanpa hitung penuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir sisa tanpa hitung penuh</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir sisa tanpa hitung penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir sisa tanpa hitung penuh diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir sisa tanpa hitung penuh. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir sisa tanpa hitung penuh dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memodifikasi rumus kolom untuk penomoran berkelok (baris ganjil kiri→kanan, baris genap kanan→kiri).</p>
+  <h4>Poin bahasan</h4><p>Jika r ganjil: c = ((n - 1) mod w) + 1; jika r genap: c = w - ((n - 1) mod w).</p>
+  <h4>Definisi &amp; notasi</h4><p>Banyak dipakai pada penomoran kavling perumahan, rak gudang, dan sensor matriks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan w = 10, tentukan koordinat (baris, kolom) untuk nomor 13 pada pola zig-zag.</p>
+  <h4>Contoh &amp; latihan</h4><p>r = ⌊12/10⌋ + 1 = 2 (genap); sisa = 2 → c = 10 - 2 = 8 (baris 2, kolom 8). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pola spiral Ulam (ranah bilangan prima).</p>
+  <h4>Keterkaitan</h4><p>Memperkaya subbab 16.A dengan efek paritas mod 2.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan pembalikan arah kolom pada baris genap.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Penamaan kolom spreadsheet (base-26 bijektif: A..Z, AA..ZZ)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa sistem kolom A..Z, AA..AZ bukan basis-26 biasa melainkan sistem bijektif tanpa digit nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir sisa tanpa hitung penuh. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir sisa tanpa hitung penuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir sisa tanpa hitung penuh</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir sisa tanpa hitung penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir sisa tanpa hitung penuh yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir sisa tanpa hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa sistem kolom A..Z, AA..AZ bukan basis-26 biasa melainkan sistem bijektif tanpa digit nol.</p>
+  <h4>Poin bahasan</h4><p>Tidak ada simbol untuk 0; nilai 26 direpresentasikan sebagai Z, dan 27 sebagai AA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Algoritma konversi: ulangi selama n &gt; 0: n -= 1, ambil huruf chr(65 + (n mod 26)), lalu n //= 26.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan kolom nomor 26, 27, 28, dan 52 ke nama huruf spreadsheet.</p>
+  <h4>Contoh &amp; latihan</h4><p>26→Z; 27→AA; 28→AB; 52→AZ (cek: 52-1=51→51%26=25='Z', 51//26=1→'A'). Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Terkait langsung dengan pemakaian Google Sheets/Excel di alur kerja modern.</p>
+  <h4>Keterkaitan</h4><p>Contoh nyata sistem residu bijektif {1, ..., 26} dibanding {0, ..., 25}.</p>
+  <h4>Kesalahan umum</h4><p>Mengira 52 harus menghasilkan BA karena 52 = 2 × 26.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Pengindeksan melingkar (ring buffer) dan antrean parkir</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan indeks (head + i) mod C untuk mengakses elemen antrean berukuran kapasitas tetap C tanpa menggeser data.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir sisa tanpa hitung penuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir sisa tanpa hitung penuh</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir sisa tanpa hitung penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir sisa tanpa hitung penuh diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir sisa tanpa hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir sisa tanpa hitung penuh dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan indeks (head + i) mod C untuk mengakses elemen antrean berukuran kapasitas tetap C tanpa menggeser data.</p>
+  <h4>Poin bahasan</h4><p>Mencegah pemborosan ruang memori dan menjaga operasi tambah/hapus dalam waktu O(1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah elemen aktif: (tail - head + C) mod C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada ring buffer berkapasitas C = 8 dengan head = 5, hitung indeks slot ke-4 berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>(5 + 4) mod 8 = 1 (membungkus kembali ke awal array). Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Implementasi sinkronisasi thread-safe berada pada bidang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aritmetika mod m Bab 1.A dengan struktur data fundamental.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan indeks melebihi C - 1 sehingga terjadi array out-of-bounds.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung siklus</h3></summary>
-
+  <summary><h3>E. Pola catur dan pewarnaan grid berbasis (r + c) mod k</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan sisa bagi (r + c) mod 2 untuk pewarnaan papan catur dan (r + c) mod 3 untuk masalah penutupan ubin 1×3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung siklus secara tepat dalam rangkaian menaksir sisa tanpa hitung penuh. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung siklus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir sisa tanpa hitung penuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menghitung siklus dalam menaksir sisa tanpa hitung penuh</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung siklus sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir sisa tanpa hitung penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung siklus diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menghitung siklus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung siklus dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada latihan menghitung siklus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung siklus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir sisa tanpa hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung siklus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung siklus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir sisa tanpa hitung penuh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisa hari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian menaksir sisa tanpa hitung penuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisa hari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam menaksir sisa tanpa hitung penuh</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisa hari dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisa hari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir sisa tanpa hitung penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisa hari bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisa hari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir sisa tanpa hitung penuh diambil kasus yang memuat memeriksa sisa hari, lalu memeriksa sisa hari dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisa hari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisa hari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir sisa tanpa hitung penuh. Ruang subbab sebelumnya ("Latihan menghitung siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir sisa tanpa hitung penuh untuk dipakai pada bab berikutnya, "Kongruensi dan penomoran kursi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir sisa tanpa hitung penuh dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan sisa bagi (r + c) mod 2 untuk pewarnaan papan catur dan (r + c) mod 3 untuk masalah penutupan ubin 1×3.</p>
+  <h4>Poin bahasan</h4><p>Invarian pewarnaan membuktikan bahwa dua sudut berlawanan yang dihapus pada papan 8×8 tidak dapat ditutupi domino 1×2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ubin 1×3, setiap ubin menutupi tepat satu sel untuk masing-masing warna 0, 1, dan 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan mengapa papan 8×8 tanpa dua sudut berlawanan (a1 dan h8) mustahil ditutupi 31 domino.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut a1 (1+1=2≡0) dan h8 (8+8=16≡0) sama warna; tersisa 30 putih dan 32 hitam sehingga mustahil dipasangkan. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berupa pengantar invarian pewarnaan; teknik olimpiade lanjutan ada di Buku 37.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Buku 34 dengan pemikiran pembuktian kombinatorika di Buku 37.</p>
+  <h4>Kesalahan umum</h4><p>Mengira argumen luas (62 genap) sudah cukup untuk menjamin penutupan domino.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Kongruensi dan penomoran kursi</h2></summary>
+<summary><h2>Bab 17: Implementasi Komputasional dan Pengujian Regresi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kongruensi dan penomoran kursi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum desain fungsi Python bersih, kasus uji tepi, serta assertion otomatis untuk seluruh algoritma kalender, ciri habis-bagi, dan validasi digit cek dalam Buku 34.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Suite pengujian regresi Kongruensi Zeller 1600–2400</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi fungsi zeller_gregorian(y, m, d) terhadap seluruh tanggal dalam satu siklus penuh 400 tahun Gregorian (146.097 hari).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kongruensi dan penomoran kursi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kongruensi dan penomoran kursi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada kongruensi dan penomoran kursi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kongruensi dan penomoran kursi yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kongruensi dan penomoran kursi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kongruensi dan penomoran kursi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi fungsi zeller_gregorian(y, m, d) terhadap seluruh tanggal dalam satu siklus penuh 400 tahun Gregorian (146.097 hari).</p>
+  <h4>Poin bahasan</h4><p>Uji mencakup tanggal 29 Februari tahun kabisat, tanggal 28 Februari non-kabisat, dan perbatasan abad 1700/1800/1900/2000/2100.</p>
+  <h4>Definisi &amp; notasi</h4><p>assert zeller_to_iso(y, m, d) == datetime.date(y, m, d).isoweekday() untuk seluruh 146.097 tanggal siklus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan 3 kasus uji batas abad yang wajib lolos sebelum deployment.</p>
+  <h4>Contoh &amp; latihan</h4><p>1900-02-28 (Rabu), 2000-02-29 (Selasa), dan 2100-03-01 (Senin). Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan modul datetime standar Python sebagai oracle uji.</p>
+  <h4>Keterkaitan</h4><p>Menjamin ketepatan komputasional penuh untuk Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguji 10 tanggal acak tahun berjalan sehingga bug Januari/Februari lolos.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Pengujian silang Doomsday Conway terhadap Kongruensi Zeller</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kedua algoritma hari dalam seminggu menghasilkan output identik pada seluruh tanggal tahun 1900–2200.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kongruensi dan penomoran kursi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kongruensi dan penomoran kursi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kongruensi dan penomoran kursi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kongruensi dan penomoran kursi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kongruensi dan penomoran kursi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kongruensi dan penomoran kursi dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan kedua algoritma hari dalam seminggu menghasilkan output identik pada seluruh tanggal tahun 1900–2200.</p>
+  <h4>Poin bahasan</h4><p>Differential testing antara metode berbasis tanggal jangkar (Conway) dan rumus tertutup (Zeller).</p>
+  <h4>Definisi &amp; notasi</h4><p>assert doomsday_weekday(y, m, d) == zeller_weekday(y, m, d).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan kecocokan kedua metode pada tanggal 22 Desember 2026 dan 17 Agustus 1945.</p>
+  <h4>Contoh &amp; latihan</h4><p>2026-12-22: keduanya Selasa; 1945-08-17: keduanya Jumat. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kalender Julian pra-1582.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan verifikasi Bab 5 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan konversi indeks 0=Minggu (Conway) ke 0=Sabtu (Zeller) saat membandingkan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Validator otomatis ISBN-10, ISBN-13, dan Luhn dengan deteksi galat</h3></summary>
+  <p><strong>Catatan:</strong> Merancang fungsi validasi boolean untuk masing-masing standar serta pengujian mutasi 1-digit dan transposisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kongruensi dan penomoran kursi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kongruensi dan penomoran kursi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kongruensi dan penomoran kursi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kongruensi dan penomoran kursi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merancang fungsi validasi boolean untuk masing-masing standar serta pengujian mutasi 1-digit dan transposisi.</p>
+  <h4>Poin bahasan</h4><p>Setiap fungsi memeriksa panjang string, hanya menerima karakter valid (0–9, plus X di akhir ISBN-10), lalu mengecek kongruensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk seluruh mutasi 1-digit, tingkat deteksi ketiga fungsi wajib 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji validasi terhadap string valid 9780306406157 dan hasil mutasi satu digitnya 9780306406150.</p>
+  <h4>Contoh &amp; latihan</h4><p>9780306406157 → True (cek 7); 9780306406150 → False (selisih ≠ 0 mod 10). Rujukan: ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</p>
+  <h4>Batas Cakupan</h4><p>Tidak melakukan validasi terhadap basis data registrasi penerbit eksternal.</p>
+  <h4>Keterkaitan</h4><p>Mengubah materi Bab 9 menjadi perangkat lunak siap pakai.</p>
+  <h4>Kesalahan umum</h4><p>Menerima input ISBN-10 berkarakter X di posisi tengah (bukan posisi ke-10).</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Generator dan penguji tabel bobot ciri habis-bagi 10^k mod m</h3></summary>
+  <p><strong>Catatan:</strong> Membuat skrip pembangkit bobot residu terkecil untuk pembagi m koprima dengan 10 (m = 3..99).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kongruensi dan penomoran kursi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kongruensi dan penomoran kursi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kongruensi dan penomoran kursi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kongruensi dan penomoran kursi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kongruensi dan penomoran kursi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kongruensi dan penomoran kursi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisa hari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisa hari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Membuat skrip pembangkit bobot residu terkecil untuk pembagi m koprima dengan 10 (m = 3..99).</p>
+  <h4>Poin bahasan</h4><p>Untuk setiap k, hitung r_k = pow(10, k, m) dan ubah ke rentang simetris (-m/2, m/2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi N mod m == (sum(d_i * r_i)) mod m untuk bilangan uji acak 12 digit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan 6 bobot simetris pertama untuk pembagi m = 7 dan m = 13.</p>
+  <h4>Contoh &amp; latihan</h4><p>m=7: [1, 3, 2, -1, -3, -2]; m=13: [1, -3, -4, -1, 3, 4]. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Pembagi dengan faktor 2 atau 5 dipisahkan karena tidak murni periodik mulai k = 0.</p>
+  <h4>Keterkaitan</h4><p>Mengotomatisasi penyusunan tabel Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan bobot simetris tanpa memetakan residu akhir kembali ke rentang {0, ..., m - 1}.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisa hari</h3></summary>
-
+  <summary><h3>E. Suite assertion konversi tata letak kursi dan kolom spreadsheet</h3></summary>
+  <p><strong>Catatan:</strong> Menguji sifat bijektif pemetaan encode ↔ decode pada nomor kursi (r, c) dan nama kolom Excel/Sheets (A..Z, AA..ZZ).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisa hari secara tepat dalam rangkaian kongruensi dan penomoran kursi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisa hari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisa hari dalam kongruensi dan penomoran kursi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisa hari, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa sisa hari) diurai lebih dulu, sebab kekeliruan pada kongruensi dan penomoran kursi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisa hari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisa hari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kongruensi dan penomoran kursi yang memuat memeriksa sisa hari: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada memeriksa sisa hari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisa hari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisa hari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kongruensi dan penomoran kursi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisa hari kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kongruensi dan penomoran kursi untuk dipakai pada bab berikutnya, "Kajian kasus penanggalan kegiatan tahunan". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisa hari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguji sifat bijektif pemetaan encode ↔ decode pada nomor kursi (r, c) dan nama kolom Excel/Sheets (A..Z, AA..ZZ).</p>
+  <h4>Poin bahasan</h4><p>Uji round-trip: decode(encode(n)) == n untuk seluruh 1 ≤ n ≤ 10.000.</p>
+  <h4>Definisi &amp; notasi</h4><p>Periksa kasus batas kelipatan eksak lebar w dan kelipatan eksak 26.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi round-trip untuk kolom 26 (Z), 27 (AA), 52 (AZ), dan 702 (ZZ).</p>
+  <h4>Contoh &amp; latihan</h4><p>26↔Z, 27↔AA, 52↔AZ, 702↔ZZ (semua lolos round-trip eksak). Rujukan: Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas manipulasi rumus spreadsheet selain penamaan kolom.</p>
+  <h4>Keterkaitan</h4><p>Memastikan kebenaran implementasi Bab 16 sebelum bab studi kasus penutup.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan kasus n = 26, 52, dan 702 saat menguji konversi base-26 bijektif.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penanggalan kegiatan tahunan</h2></summary>
+<summary><h2>Bab 18: Kajian Kasus Terpadu Penanggalan Kegiatan Tahunan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penanggalan kegiatan tahunan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini mengintegrasikan seluruh alat Buku 34 — aritmetika mod 7, tahun kabisat, Kongruensi Zeller, Doomsday Conway, ciri habis-bagi, dan validasi kode — dalam satu skenario operasional tahunan lengkap.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Kajian kasus 1: Menyusun kerangka kalender operasional tahun 2026</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan hari awal tiap bulan, daftar 5-kali hari per bulan, dan seluruh Jumat tanggal 13 pada tahun biasa 2026.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus penanggalan kegiatan tahunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus penanggalan kegiatan tahunan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus penanggalan kegiatan tahunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penanggalan kegiatan tahunan diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penanggalan kegiatan tahunan. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus penanggalan kegiatan tahunan. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus penanggalan kegiatan tahunan dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca data, kekeliruan khas pembaca adalah tertukar antara membaca data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan hari awal tiap bulan, daftar 5-kali hari per bulan, dan seluruh Jumat tanggal 13 pada tahun biasa 2026.</p>
+  <h4>Poin bahasan</h4><p>Seluruh tanggal awal bulan diverifikasi memakai offset kumulatif Bab 3.B dan Kongruensi Zeller Bab 5.</p>
+  <h4>Definisi &amp; notasi</h4><p>2026 adalah tahun biasa dengan 1 Jan = Kamis dan Doomsday = Sabtu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi hari 1 Januari, 1 Mei, 17 Agustus, dan 25 Desember 2026.</p>
+  <h4>Contoh &amp; latihan</h4><p>1 Jan=Kamis; 1 Mei=Jumat; 17 Ags=Senin; 25 Des=Jumat. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Hari libur keagamaan bergerak tidak dihitung dari kalender Gregorian semata.</p>
+  <h4>Keterkaitan</h4><p>Integrasi penuh Bab 2, Bab 3, Bab 4, Bab 5, dan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Memakai offset tahun kabisat pada tahun 2026.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
-
+  <summary><h3>B. Kajian kasus 2: Membandingkan tahun biasa 2026 vs tahun kabisat 2028</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis pergeseran seluruh tanggal penting dan pergeseran Doomsday ketika beralih melewati 29 Februari 2028.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus penanggalan kegiatan tahunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus penanggalan kegiatan tahunan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penanggalan kegiatan tahunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penanggalan kegiatan tahunan yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penanggalan kegiatan tahunan. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis pergeseran seluruh tanggal penting dan pergeseran Doomsday ketika beralih melewati 29 Februari 2028.</p>
+  <h4>Poin bahasan</h4><p>2026→2027 (+1), 2027→2028 (Jan–Feb +1, Mar–Des +2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Doomsday: 2026 (Sabtu) → 2027 (Minggu) → 2028 (Selasa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan hari 1 Januari dan 17 Agustus pada tahun 2026, 2027, dan 2028.</p>
+  <h4>Contoh &amp; latihan</h4><p>1 Jan: 2026=Kamis, 2027=Jumat, 2028=Sabtu; 17 Ags: 2026=Senin, 2027=Selasa, 2028=Kamis. Rujukan: Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membandingkan rentang tiga tahun berurutan.</p>
+  <h4>Keterkaitan</h4><p>Mempertegas dampak praktis satu hari kabisat pada kalender kerja.</p>
+  <h4>Kesalahan umum</h4><p>Menggeser 1 Januari 2028 sebanyak +2 dari 2027 sebelum 29 Februari terlewati.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Kajian kasus 3: Audit otomatis batch 5 kode ISBN-13 dan ISBN-10</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan alur verifikasi digit cek pada contoh katalog buku untuk memisahkan kode valid dan kode salah ketik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus penanggalan kegiatan tahunan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus penanggalan kegiatan tahunan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus penanggalan kegiatan tahunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penanggalan kegiatan tahunan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penanggalan kegiatan tahunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus penanggalan kegiatan tahunan dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan alur verifikasi digit cek pada contoh katalog buku untuk memisahkan kode valid dan kode salah ketik.</p>
+  <h4>Poin bahasan</h4><p>Hitung jumlah berbobot mod 10 (ISBN-13) dan mod 11 (ISBN-10) secara sistematis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identifikasi jenis kesalahan (galat digit tunggal vs transposisi) pada kode yang gagal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Audit ISBN-13: 9780306406157 (valid) vs 9780306406158 (gagal), dan ISBN-10: 0306406152.</p>
+  <h4>Contoh &amp; latihan</h4><p>9780306406157 cek=7 (valid); 9780306406158 gagal (selisih +1 mod 10); 0306406152 cek=2 (valid). Rujukan: ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</p>
+  <h4>Batas Cakupan</h4><p>Kode hanya diuji struktur matematis ceknya, bukan pendaftaran resmi ke agensi ISBN.</p>
+  <h4>Keterkaitan</h4><p>Integrasi penuh Bab 9 dalam skenario penerbitan buku.</p>
+  <h4>Kesalahan umum</h4><p>Menguji ISBN-13 memakai bobot 10..1 alih-alih bobot bergantian 1 dan 3.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Kajian kasus 4: Merancang jadwal audit internal &amp; penomoran kursi seminar</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan kpk multi-periode (Bab 14) dengan pemetaan kursi baris–kolom (Bab 16) untuk satu acara tahunan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus penanggalan kegiatan tahunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus penanggalan kegiatan tahunan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penanggalan kegiatan tahunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penanggalan kegiatan tahunan yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penanggalan kegiatan tahunan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan kpk multi-periode (Bab 14) dengan pemetaan kursi baris–kolom (Bab 16) untuk satu acara tahunan.</p>
+  <h4>Poin bahasan</h4><p>Audit internal tiap 14 hari (Senin) dipadukan dengan laporan bulanan tiap 30 hari → sinkron tiap kpk(14,30)=210 hari.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aula seminar berkapasitas w = 15 kursi per baris dengan 10 baris (total 150 kursi).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan posisi peserta nomor 97 di aula berlebar 15 kursi per baris.</p>
+  <h4>Contoh &amp; latihan</h4><p>r = ⌊96/15⌋ + 1 = 7; c = (96 mod 15) + 1 = 7 → Baris 7, Kursi 7. Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Batas Cakupan</h4><p>Tetap berada di luar ranah turnamen round-robin (Buku 35).</p>
+  <h4>Keterkaitan</h4><p>Integrasi penuh Bab 14 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menulis kursi 97 di Baris 6 karena lupa menambahkan +1 pada hasil pembagian bulat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Kajian kasus 5: Daftar periksa QA akhir &amp; transisi ke Buku 35</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum daftar uji wajib sebelum penulisan naskah Buku 34 serta memetakan peralihan bersih menuju Buku 35.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus penanggalan kegiatan tahunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus penanggalan kegiatan tahunan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penanggalan kegiatan tahunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penanggalan kegiatan tahunan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penanggalan kegiatan tahunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus penanggalan kegiatan tahunan dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merangkum daftar uji wajib sebelum penulisan naskah Buku 34 serta memetakan peralihan bersih menuju Buku 35.</p>
+  <h4>Poin bahasan</h4><p>Seluruh perhitungan tanggal wajib lolos assertion silang antara Zeller, Conway, dan datetime standar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Buku 34 menutup aplikasi kalender, ciri habis-bagi, dan digit cek; Buku 35 membuka penjadwalan round-robin peserta genap/ganjil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis satu kalimat pembeda antara ruang lingkup Buku 34 dan Buku 35.</p>
+  <h4>Contoh &amp; latihan</h4><p>Buku 34 menerapkan kongruensi pada penanggalan, ciri habis-bagi, dan digit cek, sedangkan Buku 35 merancang jadwal pertandingan round-robin dan periode turnamen. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan konstruksi tabel round-robin penuh ke dalam Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 34 secara utuh dan bebas tumpang tindih dengan seluruh buku Rumpun 08.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan algoritma lingkaran round-robin di bab penutup Buku 34.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</li>
+  <li>Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</li>
+  <li>Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</li>
+  <li>Hardy &amp; Wright (2008). An Introduction to the Theory of Numbers (edisi ke-6). Oxford University Press.</li>
+  <li>Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</li>
+  <li>Crandall &amp; Pomerance (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</li>
+  <li>Zeller (1882). Die Grundaufgaben der Kalenderrechnung auf neue und vereinfachte Weise gelöst. Württembergische Vierteljahrshefte für Landesgeschichte, 5, 313–314. Lihat pula Dershowitz &amp; Reingold (2018).</li>
+  <li>Conway (1973). The Doomsday Algorithm (dipopulerkan ulang dalam Winning Ways, 1982). Academic Press.</li>
+  <li>Dershowitz &amp; Reingold (2018). Calendrical Calculations: The Ultimate Edition (edisi ke-4). Cambridge University Press.</li>
+  <li>ISO (2017). ISO 2108: Information and documentation — International Standard Book Number (ISBN).</li>
+</ul>
