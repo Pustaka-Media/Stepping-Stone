@@ -313,7 +313,7 @@
   <p>Prosedur menentukan semua elemen berorde hingga di G₁ ∗ G₂: (1) ambil sembarang kata tereduksi w; (2) konjugasikan w berulang kali dengan huruf pertamanya jika α₁ = α_n hingga diperoleh kata tereduksi secara siklik u; (3) bila panjang u ≥ 2, maka u (dan w) berorde tak-berhingga; (4) bila panjang u ≤ 1, maka u ∈ G₁ atau u ∈ G₂, sehingga w adalah konjugat dari elemen faktor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam ℤ₃ ∗ ℤ₅ = ⟨a | a³ = 1⟩ ∗ ⟨b | b⁵ = 1⟩, kata w = a b a² b² a² tidak tereduksi siklik karena diawali a dan diakhiri a². Konjugasi dengan a² menghasilkan a² w a = b a² b² (berpanjang 3, diawali b, diakhiri b²). Konjugasi lagi dengan b²: b²(b a² b²)b = a² b³ = a² (panjang 1, berorde 3). Maka w berorde 3. Latihan: Tentukan apakah w = a b² a b⁻¹ berorde hingga atau tak-berhingga dalam ℤ₃ ∗ ℤ₅.</p>
+  <p>Dalam ℤ₃ ∗ ℤ₅ = ⟨a | a³ = 1⟩ ∗ ⟨b | b⁵ = 1⟩, kata w = a b a² b⁴ a² tidak tereduksi siklik karena diawali a dan diakhiri a². Konjugasi dengan a² menghasilkan a² w a = b a² b⁴ (berpanjang 3, diawali b, diakhiri b⁴). Konjugasi lagi dengan b⁻¹: b⁻¹(b a² b⁴)b = a² b⁵ = a² (panjang 1, berorde 3). Maka w berorde 3. Latihan: Tentukan apakah w = a b² a b⁻¹ berorde hingga atau tak-berhingga dalam ℤ₃ ∗ ℤ₅.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian lengkap klasifikasi subgrup hingga dalam produk bebas merujuk Lyndon &amp; Schupp (2001) Bab IV; buku ini cukup membuktikan kasus elemen.</p>
@@ -2416,7 +2416,7 @@
   <p>Presentasi G₁ = ⟨c₁, c₂ | c₁²c₂² = 1⟩ isomorfik dengan G₂ = ⟨a, b | abab⁻¹ = 1⟩ (atau setara ⟨a, b | aba⁻¹ = b⁻¹⟩).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur transformasi Tietze eksplisit: (1) mulai dari ⟨c₁, c₂ | c₁²c₂² = 1⟩; (2) tambahkan a = c₁c₂ dan b = c₁ (T3); (3) nyatakan c₁ = b dan c₂ = b⁻¹a; (4) substitusikan ke relator: c₁²c₂² = b² (b⁻¹a)(b⁻¹a) = b a b⁻¹ a = 1; (5) lakukan pergeseran siklik (konjugasi oleh b⁻¹): a b⁻¹ a b = 1; ganti b dengan b⁻¹ (atau tukar nama) → tepat a b a⁻¹ = b⁻¹; (6) hapus c₁, c₂ (T4).</p>
+  <p>Prosedur transformasi Tietze eksplisit: (1) mulai dari ⟨c₁, c₂ | c₁²c₂² = 1⟩; (2) tambahkan a = c₁c₂ dan b = c₁ (T3); (3) nyatakan c₁ = b dan c₂ = b⁻¹a; (4) substitusikan ke relator: c₁²c₂² = b² (b⁻¹a)(b⁻¹a) = b a b⁻¹ a = 1; (5) lakukan pergeseran siklik (konjugasi oleh b⁻¹) untuk memperoleh a b⁻¹ a b = 1 ⇔ b⁻¹ a b = a⁻¹; ganti b dengan b⁻¹ sehingga menjadi b a b⁻¹ = a⁻¹, lalu tukar nama a ↔ b untuk memperoleh tepat a b a⁻¹ = b⁻¹; (6) hapus c₁, c₂ (T4).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Cek substitusi balik: pada ⟨x, y | x y x⁻¹ = y⁻¹⟩, tetapkan c₁ = x dan c₂ = x⁻¹ y. Hitung c₁² c₂² = x² (x⁻¹y)(x⁻¹y) = x y x⁻¹ y = (y⁻¹) y = 1 (tepat). Sebaliknya c₁c₂ = x(x⁻¹y) = y. Latihan: Tunjukkan bahwa botol Klein memiliki presentasi ketiga ⟨u, v | uvu = v⟩ dengan substitusi eksplisit.</p>
