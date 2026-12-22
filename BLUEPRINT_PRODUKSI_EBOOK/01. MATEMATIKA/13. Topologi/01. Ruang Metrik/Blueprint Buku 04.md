@@ -2742,7 +2742,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Barisan fₙ(t) kontinu potongan-linear mendekati fungsi karakteristik χ_{[1/2, 1]}</li>
-    <li>Bukti bahwa d∞(fₙ, f_{2n}) = 1/2 (gagal Cauchy di d∞) tetapi d₁(fₙ, f_{2n}) = 1/(8n) → 0 (Cauchy di d₁)</li>
+    <li>Bukti bahwa d∞(fₙ, f_{2n}) = 1/2 (gagal Cauchy di d∞) tetapi d₁(fₙ, f_{2n}) = 1/(4n) → 0 (Cauchy di d₁)</li>
     <li>Makna praktis penyelesaian numerik dan pengolahan sinyal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
