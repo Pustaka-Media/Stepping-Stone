@@ -2,4923 +2,2232 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> perbandingan trigonometri pada segitiga siku-siku beserta penerapan teorema Pythagoras dan kebalikannya; nilai sudut istimewa menjadi milik Buku 03, sedangkan hukum sinus dan kosinus untuk segitiga sembarang menjadi milik Buku 16-17.</p>
+<p><strong>Batas Cakupan:</strong> enam perbandingan trigonometri pada segitiga siku-siku beserta penerapan teorema Pythagoras dan kebalikannya, fungsi invers dasar sudut lancip, sudut elevasi dan depresi, serta studi kasus survei lereng bukit; ukuran sudut dan busur menjadi milik Buku 01, nilai sudut istimewa dan lingkaran satuan menjadi milik Buku 03, sedangkan hukum sinus dan kosinus untuk segitiga sembarang menjadi milik Buku 16–17.</p>
+
+<p><strong>Daftar Pustaka Utama:</strong></p>
+<ul>
+<li>Abramson, J. (2015). <em>Algebra and Trigonometry</em> (1st ed.). OpenStax College, Rice University. ISBN 978-1-938168-37-6. https://openstax.org/books/algebra-and-trigonometry/pages/index</li>
+<li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-0-8176-3914-3. https://www.abebooks.com/9780817639143/Trigonometry-Gelfand-I.M-Saul-Mark-0817639144/plp</li>
+<li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07175-9. https://www.cengage.com/c/precalculus-mathematics-for-calculus-7e-stewart-redlin-watson/9781305071759</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan perbandingan pada segitiga siku-siku</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui sudut dan sisi yang bersesuaian; Perbandingan tetap; Contoh dua segitiga sebangun; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan perbandingan pada segitiga siku-siku sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperkenalkan invarian nisbah sisi pada segitiga siku-siku sebangun sebagai asal-usul enam perbandingan trigonometri.</p>
   <details>
-  <summary><h3>A. Sudut dan sisi yang bersesuaian</h3></summary>
-
+  <summary><h3>A. Kesebangunan segitiga siku-siku bersudut lancip sama</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa dua segitiga siku-siku yang berbagi satu sudut lancip θ memiliki rasio sisi-sisi yang identik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut dan sisi yang bersesuaian secara tepat dalam rangkaian gagasan perbandingan pada segitiga siku-siku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan mengapa rasio sisi hanya bergantung pada besar sudut θ, bukan ukuran segitiga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut dalam gagasan perbandingan pada segitiga siku-siku</li>
-    <li>Pokok sisi yang bersesuaian pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>ΔABC ~ ΔADE (sudut–sudut AA) ⇒ BC/AB = DE/AD.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut dan sisi yang bersesuaian, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — sudut; sisi yang bersesuaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan pada segitiga siku-siku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika dua segitiga siku-siku memiliki satu sudut lancip sama besar θ, keduanya sebangun (AA) sehingga nisbah ketiga pasang sisinya konstan (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut dan sisi yang bersesuaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut dan sisi yang bersesuaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Bentuk dua segitiga siku-siku berbagi sudut lancip θ. 2. Identifikasi pasangan sisi bersesuaian. 3. Buktikan rasio sisi keduanya sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan perbandingan pada segitiga siku-siku yang memuat sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada sudut dan sisi yang bersesuaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut dan sisi yang bersesuaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Segitiga bersisi (3, 4, 5) dan (6, 8, 10) memiliki rasio depan/miring identik: 3/5 = 6/10 = 0,6. Latihan: periksa apakah segitiga (9, 12, 15) memiliki sudut lancip sama dengan (3, 4, 5).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan perbandingan pada segitiga siku-siku dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Perbandingan tetap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuktian aksioma kesebangunan Euclid.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut dan sisi yang bersesuaian meletakkan bekal bagi seluruh rangkaian gagasan perbandingan pada segitiga siku-siku. Ke depan, hasilnya diteruskan ke "Perbandingan tetap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan tetap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan tetap secara tepat dalam rangkaian gagasan perbandingan pada segitiga siku-siku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan tetap dalam gagasan perbandingan pada segitiga siku-siku</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan tetap, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — perbandingan tetap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan pada segitiga siku-siku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan tetap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan tetap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan perbandingan pada segitiga siku-siku yang memuat perbandingan tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada perbandingan tetap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan tetap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan perbandingan pada segitiga siku-siku. Ruang subbab sebelumnya ("Sudut dan sisi yang bersesuaian") dan subbab berikutnya ("Contoh dua segitiga sebangun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut dan sisi yang bersesuaian" sebagai bekal masuk; tanpa bekal itu, perbandingan tetap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua segitiga sebangun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh dua segitiga sebangun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua segitiga sebangun secara tepat dalam rangkaian gagasan perbandingan pada segitiga siku-siku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua segitiga sebangun tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua segitiga sebangun dalam gagasan perbandingan pada segitiga siku-siku</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua segitiga sebangun dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — contoh dua segitiga sebangun — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan pada segitiga siku-siku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua segitiga sebangun bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua segitiga sebangun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan perbandingan pada segitiga siku-siku diambil kasus yang memuat contoh dua segitiga sebangun, lalu contoh dua segitiga sebangun dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua segitiga sebangun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua segitiga sebangun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan perbandingan pada segitiga siku-siku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan tetap") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan tetap" sebagai bekal masuk; tanpa bekal itu, contoh dua segitiga sebangun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan perbandingan pada segitiga siku-siku dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan perbandingan pada segitiga siku-siku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan perbandingan pada segitiga siku-siku</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan perbandingan pada segitiga siku-siku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan perbandingan pada segitiga siku-siku. Ruang subbab sebelumnya ("Contoh dua segitiga sebangun") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua segitiga sebangun" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian gagasan perbandingan pada segitiga siku-siku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengukur tinggi tak terjangkau tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam gagasan perbandingan pada segitiga siku-siku</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur tinggi tak terjangkau dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — mengukur tinggi tak terjangkau — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan perbandingan pada segitiga siku-siku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur tinggi tak terjangkau bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur tinggi tak terjangkau dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan perbandingan pada segitiga siku-siku diambil kasus yang memuat mengukur tinggi tak terjangkau, lalu mengukur tinggi tak terjangkau dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur tinggi tak terjangkau dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur tinggi tak terjangkau harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan perbandingan pada segitiga siku-siku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan perbandingan pada segitiga siku-siku dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan geometri kesebangunan dengan definisi sinus (Bab 3) (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengukur tinggi tak terjangkau, kekeliruan khas pembaca adalah tertukar antara mengukur tinggi tak terjangkau dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira memperbesar segitiga dua kali lipat juga menggandakan nilai perbandingan sisi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>B. Mengapa perbandingan sisi hanya berlaku bagi segitiga siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan syarat sudut 90° sebelum memakai istilah sisi miring (hipotenusa).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian gagasan perbandingan pada segitiga siku-siku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisi miring — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan rumus dasar Buku 02 dari hukum sinus/kosinus segitiga sembarang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam gagasan perbandingan pada segitiga siku-siku</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Syarat wajib: satu sudut = 90°; dua sudut lain lancip (α + β = 90°).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi miring, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — memeriksa sisi miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan pada segitiga siku-siku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Definisi dasar enam perbandingan trigonometri menggunakan sisi depan, samping, dan miring hanya sah pada segitiga siku-siku (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi miring.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi miring, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cek keberadaan tanda siku-siku 90°. 2. Jika belum siku-siku, tarik garis tinggi tegak lurus untuk memecahnya menjadi dua segitiga siku-siku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan perbandingan pada segitiga siku-siku yang memuat memeriksa sisi miring: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada memeriksa sisi miring baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi miring diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi miring, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Segitiga sama sisi bersisi 6 cm tidak punya sudut 90°; garis tinggi membelahnya menjadi dua segitiga siku-siku (3, 3√3, 6). Latihan: mengapa istilah 'hipotenusa' tidak berlaku pada segitiga tumpul?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan perbandingan pada segitiga siku-siku. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hukum sinus dan kosinus diserahkan ke Buku 16–17.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan perbandingan pada segitiga siku-siku untuk dipakai pada bab berikutnya, "Sisi depan samping dan miring". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membatasi ruang lingkup kerja Bab 2–20 secara tegas (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rasio depan/miring langsung pada segitiga lancip sembarang.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Hubungan kedua sudut lancip komplementer (α + β = 90°)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan sifat ko-fungsi langsung dari pertukaran peran depan dan samping.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaitkan pasangan sinus–kosinus, tangen–kotangen, dan sekan–kosekan.</p>
+  <h4>Poin bahasan</h4>
+  <p>α + β = 90° ⇒ sin α = cos β, tan α = cot β, sec α = csc β.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada segitiga siku-siku ΔABC dengan ∠C = 90°, sisi depan sudut α tepat merupakan sisi samping sudut β = 90° − α (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis α dan β = 90° − α. 2. Bandingkan rasio sisi dari sudut pandang α dan β. 3. Simpulkan tiga identitas ko-fungsi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada segitiga (5, 12, 13): sin α = 5/13 tepat sama dengan cos β = 5/13! Latihan: jika sin 28° ≈ 0,4695, tentukan cos 62° tanpa kalkulator.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Identitas ko-fungsi untuk sudut umum di luar (0°, 90°) dibahas pada Buku 10–11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempermudah pembacaan tabel sudut baku Bab 16 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis sin α = sin(90° − α) alih-alih cos(90° − α).</p>
+  </details>
+  <details>
+  <summary><h3>D. Notasi penamaan segitiga siku-siku baku</h3></summary>
+  <p><strong>Catatan:</strong> Membakukan korespondensi huruf besar sudut (A, B, C) dengan huruf kecil sisi di hadapannya (a, b, c).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjaga konsistensi saat membaca soal dan menyusun sketsa segitiga.</p>
+  <h4>Poin bahasan</h4>
+  <p>∠C = 90° ⇒ sisi miring c; ∠A ↔ sisi a; ∠B ↔ sisi b.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konvensi standar menempatkan C sebagai sudut siku-siku sehingga c menyatakan hipotenusa dan berlaku a² + b² = c² (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar segitiga siku-siku. 2. Beri label C di sudut 90° dan c di sisi di seberangnya. 3. Beri label A–a dan B–b berhadapan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika diketahui a = 6, b = 8, dan ∠C = 90°, maka c = 10 adalah sisi miring. Latihan: gambarlah segitiga siku-siku dengan ∠B = 90° dan tulis bentuk teorema Pythagorasnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk seluruh gambar kerja Buku 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari salah pasang label pada Bab 2–11 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan rumus a² + b² = c² padahal soal menyatakan ∠B = 90°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta jalan 20 bab Buku 02</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan urutan pembelajaran dari label sisi, enam rasio, Pythagoras, hingga studi kasus lereng bukit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan posisi Buku 02 di antara Buku 01 (ukuran sudut) dan Buku 03 (lingkaran satuan).</p>
+  <h4>Poin bahasan</h4>
+  <p>Bab 1–7: definisi rasio; Bab 8–11: Pythagoras & penyelesaian; Bab 12–20: aplikasi & kasus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku 02 berfokus penuh pada trigonometri segitiga siku-siku tanpa memperluas domain sudut ke kuadran II–IV (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pahami penamaan sisi (Bab 2). 2. Kuasai keenam rasio (Bab 3–7). 3. Gabungkan dengan Pythagoras untuk menyelesaikan segitiga (Bab 8–11). 4. Terapkan pada masalah nyata (Bab 12–20).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari tinggi menara dan sudut elevasi, satu perbandingan tangen langsung menghasilkan tinggi bangunan tanpa alat ukur langsung. Latihan: bedakan fokus utama Buku 02 vs Buku 03 dalam satu kalimat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai sudut istimewa penuh menjadi cakupan Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi peta orientasi seluruh isi buku (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal rumus invers sebelum lancar mengenali sisi depan dan samping.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Sisi depan samping dan miring</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui penamaan sisi menurut sudut; Contoh sudut 35 derajat; Memeriksa sisi miring; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sisi depan samping dan miring sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Melatih identifikasi presisi hipotenusa, sisi depan (opposite), dan sisi samping (adjacent) yang selalu relatif terhadap sudut acuan.</p>
   <details>
-  <summary><h3>A. Penamaan sisi menurut sudut</h3></summary>
-
+  <summary><h3>A. Mengenali sisi miring (hipotenusa) yang selalu tetap</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan hipotenusa selalu berada di seberang sudut 90° dan merupakan sisi terpanjang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penamaan sisi menurut sudut secara tepat dalam rangkaian sisi depan samping dan miring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penamaan sisi menurut sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan dua uji cepat: posisi berseberangan dengan 90° dan uji panjang maksimum.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penamaan sisi menurut sudut dalam sisi depan samping dan miring</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hipotenusa (c): sisi terpanjang, tidak menyentuh titik sudut siku-siku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penamaan sisi menurut sudut sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — penamaan sisi menurut sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisi depan samping dan miring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hipotenusa adalah satu-satunya sisi segitiga siku-siku yang letaknya tidak bergantung pada sudut lancip acuan mana yang dipilih (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penamaan sisi menurut sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penamaan sisi menurut sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Temukan tanda kotak sudut 90°. 2. Ikuti arah diagonal menyeberangi segitiga. 3. Tandai sisi tersebut sebagai miring (h).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penamaan sisi menurut sudut dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada penamaan sisi menurut sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penamaan sisi menurut sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penamaan sisi menurut sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada segitiga bersisi 8, 15, 17, sisi 17 selalu merupakan hipotenusa terlepas dari sudut lancip mana yang diamati. Latihan: identifikasi hipotenusa pada segitiga siku-siku terbalik yang sisi alasnya horizontal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisi depan samping dan miring. Ruang subbab berikutnya ("Contoh sudut 35 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan mengandalkan orientasi gambar (misal mengira miring harus selalu diagonal).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penamaan sisi menurut sudut meletakkan bekal bagi seluruh rangkaian sisi depan samping dan miring. Ke depan, hasilnya diteruskan ke "Contoh sudut 35 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penamaan sisi menurut sudut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sudut 35 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 35 derajat secara tepat dalam rangkaian sisi depan samping dan miring. Pada akhir subbab, pembaca sanggup membedakan contoh sudut 35 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sisi depan samping dan miring.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 35 derajat dalam sisi depan samping dan miring</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sudut 35 derajat, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — contoh sudut 35 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisi depan samping dan miring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sudut 35 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sudut 35 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sisi depan samping dan miring yang memuat contoh sudut 35 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada contoh sudut 35 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sudut 35 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sudut 35 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sisi depan samping dan miring. Ruang subbab sebelumnya ("Penamaan sisi menurut sudut") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penamaan sisi menurut sudut" sebagai bekal masuk; tanpa bekal itu, contoh sudut 35 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Langkah nol dalam setiap soal Bab 3–18 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sudut 35 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira sisi yang digambar miring secara visual pasti hipotenusa.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>B. Mengenali sisi depan (opposite) relatif terhadap sudut θ</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan sisi yang tidak menyentuh titik sudut acuan θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian sisi depan samping dan miring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memastikan perubahan sudut acuan dari A ke B menukar sisi depan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam sisi depan samping dan miring</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Sisi depan θ = sisi yang berhadapan langsung dengan sudut θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi miring dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisi miring — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisi depan samping dan miring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sisi depan terhadap sudut lancip θ adalah kaki segitiga siku-siku yang tidak membentuk kedua kaki sudut θ (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi miring bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Letakkan jari pada sudut acuan θ. 2. Tarik garis lurus ke sisi di seberangnya. 3. Beri label 'depan'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisi depan samping dan miring diambil kasus yang memuat memeriksa sisi miring, lalu memeriksa sisi miring dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada ΔABC siku-siku di C, sisi depan ∠A adalah BC (= a), sedangkan sisi depan ∠B adalah AC (= b). Latihan: pada ΔPQR siku-siku di Q, sebutkan sisi depan ∠P dan ∠R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sisi depan samping dan miring. Ruang subbab sebelumnya ("Contoh sudut 35 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku untuk sudut lancip (bukan sudut 90°).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 35 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sisi depan samping dan miring dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sisi depan samping dan miring. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sisi depan samping dan miring.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sisi depan samping dan miring</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisi depan samping dan miring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisi depan samping dan miring diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sisi depan samping dan miring dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa sisi miring") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisi miring" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sisi depan samping dan miring dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian sisi depan samping dan miring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat sudut elevasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam sisi depan samping dan miring</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sudut elevasi dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisi depan samping dan miring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sudut elevasi bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sudut elevasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisi depan samping dan miring diambil kasus yang memuat mencatat sudut elevasi, lalu mencatat sudut elevasi dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sudut elevasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sudut elevasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisi depan samping dan miring. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sisi depan samping dan miring untuk dipakai pada bab berikutnya, "Sinus sebagai perbandingan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sisi depan samping dan miring dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat langsung definisi sinus dan tangen (Bab 3 & 5) (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sudut elevasi, kekeliruan khas pembaca adalah tertukar antara mencatat sudut elevasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan sisi tetap 'tegak' sebagai sisi depan untuk kedua sudut lancip.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Mengenali sisi samping (adjacent) relatif terhadap sudut θ</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kaki siku-siku yang turut membentuk sudut θ bersama hipotenusa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan sisi samping dari hipotenusa agar tidak tertukar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sisi samping θ = kaki sudut 90° yang menyentuh sudut θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sisi samping terhadap sudut lancip θ adalah sisi yang mengapit θ bersama hipotenusa (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai hipotenusa lebih dulu. 2. Tandai sisi depan lebih dulu. 3. Satu sisi tersisa adalah sisi samping.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada ΔABC siku-siku di C dengan a = 5, b = 12, c = 13: bagi ∠A, samping = 12; bagi ∠B, samping = 5. Latihan: sebutkan sisi samping ∠P pada ΔPQR siku-siku di Q dengan PQ = 7, QR = 24, PR = 25.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Selalu lebih pendek dari hipotenusa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat langsung definisi kosinus dan tangen (Bab 4 & 5) (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut hipotenusa sebagai sisi samping karena sama-sama menyentuh sudut θ.</p>
+  </details>
+  <details>
+  <summary><h3>D. Segitiga siku-siku pada orientasi diputar atau terbalik</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca membaca posisi depan–samping–miring ketika alas segitiga tidak mendatar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan metode pelabelan berbasis titik sudut alih-alih kata 'alas' dan 'tinggi'.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rotasi bidang tidak mengubah relasi depan/samping/miring terhadap θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Posisi atas, bawah, kiri, atau kanan pada kertas gambar bersifat aksidental; relasi trigonometri hanya ditentukan oleh keterkaitan titik sudut (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Putar sudut pandang (bukan mengandalkan horizontal). 2. Cari kotak 90° → miring. 3. Cari sudut θ → depan dan samping.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada atap miring yang ditopang rusuk tegak lurus, rusuk miring luar dapat berperan sebagai kaki siku-siku bila puncak atap bernilai 90°! Latihan: identifikasi d, s, m untuk segitiga dengan sudut siku-siku di puncak atas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada geometri bidang datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca menghadapi gambar teknik dan lereng Bab 14 & 20 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kata 'depan' dengan 'sisi vertikal' pada semua gambar.</p>
+  </details>
+  <details>
+  <summary><h3>E. Label tiga sisi pada segitiga majemuk (bertumpuk)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan pasangan (d, s, m) secara terpisah untuk masing-masing segitiga siku-siku dalam satu diagram.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memisahkan satu sisi bersama yang berperan ganda di dua segitiga berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <p>Satu segmen garis dapat menjadi hipotenusa di Δ₁ tetapi sisi depan di Δ₂.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada konstruksi garis tinggi atau dua menara pengamatan, satu segmen garis harus dilabeli ulang setiap kali berganti segitiga siku-siku acuan (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar ulang Δ₁ dan Δ₂ secara terpisah. 2. Labeli d, s, m masing-masing. 3. Tandai segmen penghubung bersama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada ΔABC siku-siku di C dengan garis tinggi CD ke AB: di ΔACD sisi CD berperan sebagai sisi depan ∠A, sedangkan AC hipotenusa; di ΔABC sisi AC berperan sebagai sisi samping ∠A! Latihan: sebutkan dua peran sisi CD di dalam ΔACD dan ΔBCD.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis kesebangunan tiga segitiga dalam satu garis tinggi cukup ringkas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berguna pada soal bayangan dan menara bertingkat Bab 13 & 19 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satu label 'depan' yang sama ketika berpindah dari Δ₁ ke Δ₂.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Sinus sebagai perbandingan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui rumus sisi depan per miring; Contoh hitung sinus 35 derajat; Memeriksa nilai kurang dari satu; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sinus sebagai perbandingan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mendefinisikan sinus sudut lancip sin θ = depan / miring, rentang nilainya (0, 1), serta sifat monoton naiknya.</p>
   <details>
-  <summary><h3>A. Rumus sisi depan per miring</h3></summary>
-
+  <summary><h3>A. Definisi sin θ = depan / miring</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan fungsi sinus sebagai perbandingan panjang sisi depan terhadap hipotenusa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus sisi depan per miring secara tepat dalam rangkaian sinus sebagai perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rumus sisi depan per miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung nilai eksak pecahan sederhana maupun desimal dari data segitiga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus sisi depan per miring dalam sinus sebagai perbandingan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>sin θ = depan / miring = o / h.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus sisi depan per miring sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — rumus sisi depan per miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus sebagai perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk sudut lancip θ dalam segitiga siku-siku, nilai sinus didefinisikan sebagai sin θ = (sisi depan) / (hipotenusa) (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus sisi depan per miring diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rumus sisi depan per miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Labeli depan dan miring terhadap θ. 2. Bagi depan dengan miring. 3. Sederhanakan pecahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus sisi depan per miring dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada rumus sisi depan per miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus sisi depan per miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus sisi depan per miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada segitiga siku-siku (6, 8, 10) dengan θ di depan sisi 6: sin θ = 6/10 = 3/5 = 0,6. Latihan: hitung sin α bila sisi depan 7 dan hipotenusa 25.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus sebagai perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh hitung sinus 35 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Domain dibatasi 0° &lt; θ &lt; 90° pada buku ini; perluasan ke semua kuadran dibahas di Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus sisi depan per miring meletakkan bekal bagi seluruh rangkaian sinus sebagai perbandingan. Ke depan, hasilnya diteruskan ke "Contoh hitung sinus 35 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus sisi depan per miring sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rujukan pertama sebelum kosinus (Bab 4) dan tangen (Bab 5) (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus sisi depan per miring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sinus sebagai perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perbandingan demi-sami-desa pada segitiga siku-siku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membalik perbandingan menjadi miring / depan (itu adalah kosekan!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh hitung sinus 35 derajat</h3></summary>
-
+  <summary><h3>B. Rentang nilai 0 < sin θ < 1 untuk sudut lancip</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan batas atas 1 dari fakta bahwa kaki siku-siku selalu lebih pendek dari hipotenusa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung sinus 35 derajat secara tepat dalam rangkaian sinus sebagai perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh hitung sinus 35 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjadikan batas (0, 1) sebagai uji kewajaran cepat pada setiap soal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh hitung sinus 35 derajat dalam sinus sebagai perbandingan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Panjang kaki depan berada di antara 0 dan miring, sehingga sin θ berada di antara 0 dan 1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh hitung sinus 35 derajat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh hitung sinus 35 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus sebagai perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena dalam setiap segitiga siku-siku panjang kaki depan selalu bernilai positif dan ketat lebih kecil daripada hipotenusa, berlaku 0 < sin θ < 1 (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh hitung sinus 35 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh hitung sinus 35 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Periksa hasil perhitungan sin θ. 2. Bila sin θ ≥ 1 atau ≤ 0 pada sudut lancip, periksa ulang label sisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus sebagai perbandingan yang memuat contoh hitung sinus 35 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada contoh hitung sinus 35 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh hitung sinus 35 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh hitung sinus 35 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika seorang siswa menulis sin θ = 5/4 = 1,25, pasti ia menukar depan dan miring (benar: 4/5 = 0,8)! Latihan: periksa mana nilai yang mustahil sebagai sinus sudut lancip: 0,02; 0,99; 1,05; 7/8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus sebagai perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Rumus sisi depan per miring") dan subbab berikutnya ("Memeriksa nilai kurang dari satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai sin 0° = 0 dan sin 90° = 1 dibahas di Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus sisi depan per miring" sebagai bekal masuk; tanpa bekal itu, contoh hitung sinus 35 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai kurang dari satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai sebagai saringan kesalahan pada Bab 15 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh hitung sinus 35 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perbandingan demi-sami-desa pada segitiga siku-siku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan sin θ boleh bernilai 1,2 saat sisi segitiga sangat curam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa nilai kurang dari satu</h3></summary>
-
+  <summary><h3>C. Mencari sisi depan dari miring dan sin θ</h3></summary>
+  <p><strong>Catatan:</strong> Memakai bentuk aljabar depan = miring × sin θ untuk mencari tinggi atau jarak vertikal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai kurang dari satu secara tepat dalam rangkaian sinus sebagai perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa nilai kurang dari satu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memilih rasio sinus ketika miring dan sudut diketahui serta depan ditanyakan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai kurang dari satu dalam sinus sebagai perbandingan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>depan = miring · sin θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai kurang dari satu dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa nilai kurang dari satu) diurai lebih dulu, sebab kekeliruan pada sinus sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dari sin θ = d/m diperoleh persamaan langsung d = m sin θ (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai kurang dari satu bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa nilai kurang dari satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Identifikasi m dan θ. 2. Evaluasi sin θ. 3. Kalikan m × sin θ dan cantumkan satuan panjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus sebagai perbandingan diambil kasus yang memuat memeriksa nilai kurang dari satu, lalu memeriksa nilai kurang dari satu dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai kurang dari satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai kurang dari satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tangga sepanjang 5 m bersandar membentuk sudut 35° terhadap lantai: tinggi ujung atas = 5 sin 35° ≈ 2,87 m. Latihan: hitung panjang tali vertikal layang-layang bila benang sepanjang 40 m tegang membentuk sudut 50° terhadap tanah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus sebagai perbandingan. Ruang subbab sebelumnya ("Contoh hitung sinus 35 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi benang lurus tanpa lendutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung sinus 35 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai kurang dari satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus sebagai perbandingan dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Langsung dipakai pada soal tangga Bab 14 dan mencari sisi Bab 10 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi miring dengan sin θ alih-alih mengalikannya.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Mencari hipotenusa dari depan dan sin θ</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan bentuk miring = depan / sin θ dengan penekanan bahwa hasilnya harus lebih besar dari depan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sinus sebagai perbandingan. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus sebagai perbandingan.</p>
-
+  <p>Menghindari kesalahan memindahkan variabel di penyebut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sinus sebagai perbandingan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>miring = depan / sin θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada sinus sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Bila d = m sin θ dengan sin θ ∈ (0, 1), maka m = d / sin θ > d (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tulis sin θ = d/m. 2. Kalikan kedua ruas dengan m. 3. Bagi dengan sin θ untuk memperoleh m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus sebagai perbandingan diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah rambu naik 1,5 m vertikal dengan kemiringan 20°; panjang lintasan miringnya m = 1,5 / sin 20° ≈ 4,39 m (> 1,5 m). Latihan: hitung panjang kabel miring penyangga tiang setinggi 8 m jika sudutnya terhadap tanah 40°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus sebagai perbandingan. Ruang subbab sebelumnya ("Memeriksa nilai kurang dari satu") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu lakukan cek kewajaran m > d.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nilai kurang dari satu" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus sebagai perbandingan dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi dua operasi invers sinus sebelum Bab 10 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan d × sin θ sehingga memperoleh hipotenusa yang lebih pendek dari sisi depan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
+  <summary><h3>E. Sifat monoton naik sin θ pada (0°, 90°)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa semakin besar sudut lancip θ, semakin besar pula nilai sin θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian sinus sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sudut elevasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengaitkan pembukaan sudut terhadap kenaikan tinggi sisi depan saat hipotenusa dijaga tetap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam sinus sebagai perbandingan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pada rentang sudut lancip (0°, 90°), bila θ₁ lebih kecil daripada θ₂ maka sin θ₁ lebih kecil daripada sin θ₂.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sudut elevasi sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus sebagai perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada hipotenusa tetap h = 1, memperbesar sudut θ dari 0° menuju 90° secara monoton memperpanjang proyeksi sisi depan dari 0 menuju 1 (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sudut elevasi diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sudut elevasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Bandingkan dua sudut lancip θ₁ dan θ₂. 2. Gunakan fakta θ₁ < θ₂ ⇒ sin θ₁ < sin θ₂ untuk mengurutkan nilai tanpa kalkulator.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sudut elevasi dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat sudut elevasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sudut elevasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sudut elevasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tanpa menghitung desimal, kita tahu pasti sin 25° < sin 40° < sin 72°. Latihan: urutkan dari terkecil ke terbesar: sin 80°, sin 12°, sin 55°, sin 45°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus sebagai perbandingan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengklaim perbandingan ini berlaku di luar (0°, 90°).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinus sebagai perbandingan untuk dipakai pada bab berikutnya, "Kosinus sebagai perbandingan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sudut elevasi sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar estimasi sudut dan nilai antara pada Buku 03 Bab 16 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sinus bersifat linier sehingga sin 60° = 2 sin 30°.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Kosinus sebagai perbandingan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui rumus sisi samping per miring; Contoh hitung kosinus 35 derajat; Memeriksa pasangan sudut; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kosinus sebagai perbandingan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mendefinisikan kosinus sudut lancip cos θ = samping / miring, sifat monoton turunnya, serta identitas dasar sin²θ + cos²θ = 1.</p>
   <details>
-  <summary><h3>A. Rumus sisi samping per miring</h3></summary>
-
+  <summary><h3>A. Definisi cos θ = samping / miring</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan fungsi kosinus sebagai rasio kaki pengapit terhadap hipotenusa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus sisi samping per miring secara tepat dalam rangkaian kosinus sebagai perbandingan. Pada akhir subbab, pembaca sanggup membedakan rumus sisi samping per miring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus sebagai perbandingan.</p>
-
+  <p>Menghitung cos θ langsung dari panjang sisi samping dan miring.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus sisi samping per miring dalam kosinus sebagai perbandingan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>cos θ = samping / miring = a / h.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus sisi samping per miring sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — rumus sisi samping per miring — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus sebagai perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk sudut lancip θ dalam segitiga siku-siku, cos θ didefinisikan sebagai (sisi samping) / (hipotenusa) (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus sisi samping per miring diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rumus sisi samping per miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tandai sisi samping dan hipotenusa relatif terhadap θ. 2. Hitung rasio samping/miring. 3. Pastikan hasil berada di (0, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus sisi samping per miring dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada rumus sisi samping per miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus sisi samping per miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus sisi samping per miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada segitiga (5, 12, 13) dengan θ diapit 12 dan 13: cos θ = 12/13 ≈ 0,9231. Latihan: hitung cos β bila θ = 90° − β.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosinus sebagai perbandingan. Ruang subbab berikutnya ("Contoh hitung kosinus 35 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perluasan ke kuadran II–IV diserahkan ke Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus sisi samping per miring meletakkan bekal bagi seluruh rangkaian kosinus sebagai perbandingan. Ke depan, hasilnya diteruskan ke "Contoh hitung kosinus 35 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus sisi samping per miring sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi pasangan utama bersama sinus (Bab 3) (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus sisi samping per miring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kosinus sebagai perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perbandingan demi-sami-desa pada segitiga siku-siku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menukar samping dan depan saat menghitung cos θ.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh hitung kosinus 35 derajat</h3></summary>
-
+  <summary><h3>B. Rentang dan sifat monoton turun cos θ pada (0°, 90°)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa semakin besar sudut lancip θ, semakin kecil nilai cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung kosinus 35 derajat secara tepat dalam rangkaian kosinus sebagai perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh hitung kosinus 35 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengaitkan pembukaan sudut θ dengan penyusutan alas horizontal saat miring tetap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh hitung kosinus 35 derajat dalam kosinus sebagai perbandingan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>0° < θ₁ < θ₂ < 90° ⇒ 1 > cos θ₁ > cos θ₂ > 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh hitung kosinus 35 derajat sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — contoh hitung kosinus 35 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus sebagai perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena cos θ = sin(90° − θ) dan sinus naik ketat pada (0°, 90°), maka kosinus turun ketat pada (0°, 90°) (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh hitung kosinus 35 derajat diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh hitung kosinus 35 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Bandingkan dua sudut lancip. 2. Balik urutan ketaksamaannya untuk kosinus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh hitung kosinus 35 derajat dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada contoh hitung kosinus 35 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh hitung kosinus 35 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh hitung kosinus 35 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Karena 20° < 65°, berlaku pasti cos 20° > cos 65°. Latihan: manakah yang lebih besar, sin 35° atau cos 35°? (petunjuk: bandingkan 35° dengan 90° − 35° = 55°!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus sebagai perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Rumus sisi samping per miring") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus sudut lancip (0°, 90°).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus sisi samping per miring" sebagai bekal masuk; tanpa bekal itu, contoh hitung kosinus 35 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh hitung kosinus 35 derajat sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan intuisi grafik fungsi kosinus pada Buku 05 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh hitung kosinus 35 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kosinus sebagai perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum kosinus, luas setengah bc sin A, dan Heron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap kosinus juga naik seiring besar sudut seperti sinus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>C. Mencari sisi samping dan hipotenusa memakai cos θ</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan samping = miring × cos θ dan miring = samping / cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian kosinus sebagai perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa pasangan sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyelesaikan perhitungan jarak mendatar (bayangan/bentang alas) dan panjang miring.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa pasangan sudut dalam kosinus sebagai perbandingan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>samping = miring · cos θ; miring = samping / cos θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa pasangan sudut, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa pasangan sudut) diurai lebih dulu, sebab kekeliruan pada kosinus sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dua manipulasi langsung cos θ = s/m menghasilkan rumus alas mendatar dan panjang miring (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa pasangan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa pasangan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Identifikasi apakah yang dicari sisi samping atau miring. 2. Pilih kali cos θ (mencari samping) atau bagi cos θ (mencari miring).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus sebagai perbandingan yang memuat memeriksa pasangan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa pasangan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa pasangan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa pasangan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah tiang kabel sepanjang 10 m membentuk sudut 60° terhadap tanah datar; jarak horizontal alasnya = 10 cos 60° = 5 m. Latihan: bila jarak horizontal ujung tangga ke dinding 1,2 m dengan sudut 72°, hitung panjang tangga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosinus sebagai perbandingan. Ruang subbab sebelumnya ("Contoh hitung kosinus 35 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan satuan panjang konsisten.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung kosinus 35 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kosinus sebagai perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam kosinus sebagai perbandingan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus sebagai perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus sebagai perbandingan diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus sebagai perbandingan. Ruang subbab sebelumnya ("Memeriksa pasangan sudut") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pasangan sudut" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus sebagai perbandingan dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian kosinus sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengukur tinggi tak terjangkau dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam kosinus sebagai perbandingan</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur tinggi tak terjangkau dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (mengukur tinggi tak terjangkau) diurai lebih dulu, sebab kekeliruan pada kosinus sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur tinggi tak terjangkau bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur tinggi tak terjangkau dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus sebagai perbandingan diambil kasus yang memuat mengukur tinggi tak terjangkau, lalu mengukur tinggi tak terjangkau dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur tinggi tak terjangkau dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur tinggi tak terjangkau harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosinus sebagai perbandingan. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus sebagai perbandingan dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan luas pada soal bayangan dan tangga Bab 13–14 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengukur tinggi tak terjangkau, kekeliruan khas pembaca adalah tertukar antara mengukur tinggi tak terjangkau dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi jarak mendatar dengan sin θ padahal yang diketahui sudut terhadap lantai.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>D. Identitas Pythagoras pertama: sin²θ + cos²θ = 1</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan identitas paling terkenal trigonometri langsung dari a² + b² = c² dibagi c².</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian kosinus sebagai perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan identitas ini untuk mencari cos θ bila hanya sin θ diketahui (atau sebaliknya).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam kosinus sebagai perbandingan</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>sin²θ + cos²θ = 1 (notasi sin²θ berarti (sin θ)²).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi miring dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada kosinus sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membagi persamaan Pythagoras o² + a² = h² dengan h² menghasilkan (o/h)² + (a/h)² = 1, yaitu sin²θ + cos²θ = 1 (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi miring bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kuadratkan nilai sin θ yang diketahui. 2. Kurangkan dari 1. 3. Tarik akar kuadrat positif (karena sudut lancip).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus sebagai perbandingan diambil kasus yang memuat memeriksa sisi miring, lalu memeriksa sisi miring dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika sin θ = 7/25, maka cos²θ = 1 − 49/625 = 576/625 sehingga cos θ = 24/25! Latihan: cari nilai eksak sin θ bila cos θ = 0,6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus sebagai perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanda negatif akar kuadrat baru relevan saat membahas kuadran II–IV di Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kosinus sebagai perbandingan untuk dipakai pada bab berikutnya, "Tangen sebagai perbandingan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus sebagai perbandingan dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Fondasi identitas trigonometri Buku 10 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis sin(θ²) alih-alih (sin θ)² saat mengevaluasi sin²θ.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Perbedaan sin²θ vs sin θ untuk sudut yang sama</h3></summary>
+  <p><strong>Catatan:</strong> Melatih manipulasi aljabar eksak tanpa kalkulator memakai hubungan sin θ + cos θ > 1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara geometris menggunakan ketaksamaan segitiga o + a > h.</p>
+  <h4>Poin bahasan</h4>
+  <p>sin θ + cos θ = (o + a) / h > 1 untuk semua θ ∈ (0°, 90°).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Oleh ketaksamaan segitiga o + a > h pada segitiga siku-siku, jumlah sin θ dan cos θ sudut lancip selalu lebih besar dari 1 dan maksimal √2 (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kuadratkan (sin θ + cos θ)² = 1 + 2 sin θ cos θ. 2. Amati nilainya > 1 untuk sudut lancip.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada segitiga (3, 4, 5): sin θ + cos θ = 3/5 + 4/5 = 7/5 = 1,4 > 1, sedangkan sin²θ + cos²θ = 9/25 + 16/25 = 1. Latihan: cek nilai sin θ + cos θ untuk segitiga (5, 12, 13).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas atas √2 muncul tepat di θ = 45°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat pembedaan aljabar antara jumlah vs jumlah kuadrat (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sin θ + cos θ selalu sama dengan 1.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Tangen sebagai perbandingan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui rumus sisi depan per samping; Contoh hitung tangen 35 derajat; Memeriksa kemiringan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tangen sebagai perbandingan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mendefinisikan tangen sudut lancip tan θ = depan / samping, hubungannya dengan kemiringan garis (gradien), serta identitas tan θ = sin θ / cos θ.</p>
   <details>
-  <summary><h3>A. Rumus sisi depan per samping</h3></summary>
-
+  <summary><h3>A. Definisi tan θ = depan / samping</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan fungsi tangen sebagai perbandingan kedua kaki siku-siku tanpa melibatkan hipotenusa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus sisi depan per samping secara tepat dalam rangkaian tangen sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rumus sisi depan per samping dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung tan θ secara langsung ketika kedua sisi siku-siku diketahui.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus sisi depan per samping dalam tangen sebagai perbandingan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>tan θ = depan / samping = o / a.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus sisi depan per samping sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (rumus sisi depan per samping) diurai lebih dulu, sebab kekeliruan pada tangen sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tangen sudut lancip θ didefinisikan sebagai rasio sisi depan terhadap sisi samping: tan θ = o/a (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus sisi depan per samping diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rumus sisi depan per samping pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Labeli depan dan samping terhadap θ. 2. Bagi depan dengan samping. 3. Sederhanakan pecahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus sisi depan per samping dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada rumus sisi depan per samping, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus sisi depan per samping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus sisi depan per samping dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada segitiga (8, 15, 17) dengan θ di depan sisi 8: tan θ = 8/15 ≈ 0,5333. Latihan: hitung tan θ bila kaki depannya 9 cm dan kaki sampingnya 12 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai perbandingan. Ruang subbab berikutnya ("Contoh hitung tangen 35 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Domain sudut lancip (0°, 90°); nilai tangen di 90° tak terdefinisi (Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus sisi depan per samping meletakkan bekal bagi seluruh rangkaian tangen sebagai perbandingan. Ke depan, hasilnya diteruskan ke "Contoh hitung tangen 35 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus sisi depan per samping sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rumus paling sering dipakai pada soal tinggi menara dan bayangan Bab 12–13 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus sisi depan per samping rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tangen sebagai perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan hipotenusa di dalam rumus tangen.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh hitung tangen 35 derajat</h3></summary>
-
+  <summary><h3>B. Rentang tak terbatas (0, ∞) dan sifat monoton naik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa tan θ dapat bernilai lebih besar dari 1 dan melonjak tanpa batas saat θ mendekati 90°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung tangen 35 derajat secara tepat dalam rangkaian tangen sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh hitung tangen 35 derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan tan θ = 1 tepat saat θ = 45° (segitiga sama kaki).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh hitung tangen 35 derajat dalam tangen sebagai perbandingan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>0 < tan θ < ∞; θ < 45° ⇒ tan θ < 1; θ = 45° ⇒ tan θ = 1; θ > 45° ⇒ tan θ > 1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh hitung tangen 35 derajat, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh hitung tangen 35 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tangen sebagai perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Berbeda dari sinus dan kosinus yang terbatas di (0, 1), tangen sudut lancip mengambil seluruh bilangan real positif (0, ∞) (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh hitung tangen 35 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh hitung tangen 35 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Bandingkan panjang sisi depan vs samping. 2. Bila depan > samping, maka tan θ > 1 dan θ > 45°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tangen sebagai perbandingan yang memuat contoh hitung tangen 35 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada contoh hitung tangen 35 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh hitung tangen 35 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh hitung tangen 35 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada sudut 89°, tan 89° ≈ 57,29; ini sah karena sisi depan hampir 57 kali lebih panjang dari alasnya! Latihan: tanpa kalkulator, periksa mana yang lebih besar dari 1: tan 32°, tan 45°, tan 68°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai perbandingan. Ruang subbab sebelumnya ("Rumus sisi depan per samping") dan subbab berikutnya ("Memeriksa kemiringan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asimptot vertikal di 90° dibahas penuh di Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus sisi depan per samping" sebagai bekal masuk; tanpa bekal itu, contoh hitung tangen 35 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kemiringan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghindari salah sangka bahwa semua rasio trigonometri harus < 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh hitung tangen 35 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menolak jawaban tan θ = 3,5 dengan alasan 'trigonometri tidak boleh lebih dari 1'.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa kemiringan</h3></summary>
-
+  <summary><h3>C. Identitas rasio tan θ = sin θ / cos θ</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa tangen merupakan hasil bagi sinus dengan kosinus melalui pencoretan hipotenusa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kemiringan secara tepat dalam rangkaian tangen sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kemiringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan identitas ini saat hanya sin θ dan cos θ yang diketahui.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kemiringan dalam tangen sebagai perbandingan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>tan θ = sin θ / cos θ = (o/h) / (a/h) = o / a.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kemiringan dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kemiringan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tangen sebagai perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk setiap sudut lancip θ berlaku tan θ = sin θ / cos θ (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kemiringan bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kemiringan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tulis pembilang sin θ dan penyebut cos θ. 2. Sederhanakan pecahan bersusun dengan mencoret h.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tangen sebagai perbandingan diambil kasus yang memuat memeriksa kemiringan, lalu memeriksa kemiringan dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kemiringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kemiringan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika sin θ = 5/13 dan cos θ = 12/13, maka tan θ = (5/13)/(12/13) = 5/12. Latihan: hitung tan θ bila sin θ = 0,8 dan θ sudut lancip (cari cos θ dulu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai perbandingan. Ruang subbab sebelumnya ("Contoh hitung tangen 35 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku umum selama cos θ ≠ 0.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung tangen 35 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa kemiringan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tangen sebagai perbandingan dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi identitas dasar pada seluruh Buku 10–12 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tan θ = cos θ / sin θ (itu adalah kotangen!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Tangen sebagai gradien (kemiringan) jalan atau garis</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan rasio Δy / Δx (rise / run) pada koordinat Kartesius langsung dengan tan θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian tangen sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengonversi persentase kemiringan jalan raya (misal 12%) menjadi nilai tan θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam tangen sebagai perbandingan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>m = Δy / Δx = rise / run = tan θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada tangen sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Gradien garis miring yang membentuk sudut elevasi θ terhadap sumbu-x positif tepat sama dengan tan θ (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ubah persen kemiringan menjadi desimal (12% = 0,12). 2. Setarakan dengan tan θ. 3. Cari sudut θ dengan tan⁻¹ bila diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Rambu tanjakan 10% berarti jalan naik 10 m setiap 100 m mendatar (tan θ = 0,10 ⇒ θ ≈ 5,71°). Latihan: berapa sudut kemiringan jalan dengan tanjakan 15%?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai perbandingan. Ruang subbab sebelumnya ("Memeriksa kemiringan") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Persentase tanjakan memakai jarak mendatar (tan), berbeda dari istilah sin yang kadang dipakai untuk jarak miring.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kemiringan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Langsung diterapkan pada Bab 14 (atap & tangga) dan Bab 20 (lereng bukit) (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengartikan tanjakan 100% sebagai sudut 90° (padahal tan 45° = 1 = 100%!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>E. Mencari sisi depan dan samping memakai tan θ</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan depan = samping × tan θ dan samping = depan / tan θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian tangen sebagai perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi miring dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengenali situasi soal ketika hipotenusa tidak disebut dan tidak ditanyakan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam tangen sebagai perbandingan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>depan = samping · tan θ; samping = depan / tan θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi miring sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada tangen sebagai perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika suatu masalah segitiga siku-siku hanya melibatkan kedua kaki tegak lurus dan satu sudut lancip, tangen adalah alat paling langsung (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi miring diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cek bahwa hipotenusa tidak diperlukan. 2. Gunakan kali tan θ untuk depan atau bagi tan θ untuk samping.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi miring dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada memeriksa sisi miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah menara berdiri 50 m dari pengamat dengan sudut elevasi puncak 30°: tinggi = 50 tan 30° ≈ 28,87 m di atas mata. Latihan: berapa panjang bayangan tiang 12 m saat sudut elevasi matahari 55°?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai perbandingan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan lupa menambahkan tinggi mata pengamat pada soal tinggi bangunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tangen sebagai perbandingan untuk dipakai pada bab berikutnya, "Kosekan sekan dan kotangen". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi miring sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rumus kerja utama Bab 12, 13, dan 19 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sin θ yang harus dipakai untuk menghitung bayangan dari tinggi tiang.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Kosekan sekan dan kotangen</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui tiga kebalikan; Contoh kotangen 40 derajat; Memeriksa kapan dipakai; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kosekan sekan dan kotangen sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperkenalkan tiga fungsi kebalikan (resiprokal): kosekan (csc), sekan (sec), dan kotangen (cot), beserta identitas kuadratnya.</p>
   <details>
-  <summary><h3>A. Tiga kebalikan</h3></summary>
-
+  <summary><h3>A. Definisi resiprokal csc, sec, dan cot</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan ketiga fungsi tambahan sebagai kebalikan langsung dari sin, cos, dan tan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga kebalikan secara tepat dalam rangkaian kosekan sekan dan kotangen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tiga kebalikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menuliskan kedua bentuk definisi (lewat sisi segitiga dan lewat kebalikan fungsi utama).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tiga kebalikan dalam kosekan sekan dan kotangen</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>csc θ = 1/sin θ = h/o; sec θ = 1/cos θ = h/a; cot θ = 1/tan θ = a/o.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tiga kebalikan dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — tiga kebalikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosekan sekan dan kotangen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tiga perbandingan resiprokal didefinisikan sebagai csc θ = h/o, sec θ = h/a, dan cot θ = a/o untuk sudut lancip θ (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tiga kebalikan bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tiga kebalikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Hitung sin, cos, dan tan lebih dulu. 2. Balik pembilang dan penyebut masing-masing untuk csc, sec, dan cot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosekan sekan dan kotangen diambil kasus yang memuat tiga kebalikan, lalu tiga kebalikan dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tiga kebalikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tiga kebalikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada segitiga (3, 4, 5) dengan sin θ = 3/5, cos θ = 4/5, tan θ = 3/4 diperoleh csc θ = 5/3, sec θ = 5/4, cot θ = 4/3. Latihan: hitung keenam rasio untuk segitiga (7, 24, 25).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosekan sekan dan kotangen. Ruang subbab berikutnya ("Contoh kotangen 40 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Semua bernilai positif pada sudut lancip.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga kebalikan meletakkan bekal bagi seluruh rangkaian kosekan sekan dan kotangen. Ke depan, hasilnya diteruskan ke "Contoh kotangen 40 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosekan sekan dan kotangen dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi seluruh enam fungsi trigonometri di Buku 02 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada tiga kebalikan, kekeliruan khas pembaca adalah tertukar antara tiga kebalikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira 'csc' adalah kebalikan 'cos' (ingat: co- bertukar pasangan: sin ↔ csc, cos ↔ sec!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kotangen 40 derajat</h3></summary>
-
+  <summary><h3>B. Rentang nilai csc θ > 1, sec θ > 1, dan cot θ > 0</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan batas bawah > 1 bagi kosekan dan sekan langsung dari 0 < sin θ, cos θ < 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kotangen 40 derajat secara tepat dalam rangkaian kosekan sekan dan kotangen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kotangen 40 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memakai batas nilai sebagai uji cepat mendeteksi salah balik pecahan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kotangen 40 derajat dalam kosekan sekan dan kotangen</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>csc θ > 1; sec θ > 1; cot θ > 0 untuk θ ∈ (0°, 90°).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kotangen 40 derajat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (contoh kotangen 40 derajat) diurai lebih dulu, sebab kekeliruan pada kosekan sekan dan kotangen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena hipotenusa selalu lebih panjang dari kedua kakinya, rasio h/o dan h/a pada sudut lancip selalu ketat lebih besar dari 1 (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kotangen 40 derajat bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kotangen 40 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Cek nilai csc θ dan sec θ: keduanya tidak mungkin ≤ 1 pada sudut lancip. 2. Cek cot θ: dapat berupa bilangan positif berapa pun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosekan sekan dan kotangen diambil kasus yang memuat contoh kotangen 40 derajat, lalu contoh kotangen 40 derajat dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kotangen 40 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kotangen 40 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pernyataan 'sec θ = 0,8' mustahil benar karena 0,8 < 1. Latihan: urutkan dari terkecil ke terbesar untuk θ = 30°: sin 30°, tan 30°, cot 30°, sec 30°, csc 30°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosekan sekan dan kotangen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tiga kebalikan") dan subbab berikutnya ("Memeriksa kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di titik sudut kuadrantal (0° dan 90°), nilai 1 dan tak terdefinisi baru muncul (Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga kebalikan" sebagai bekal masuk; tanpa bekal itu, contoh kotangen 40 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kapan dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosekan sekan dan kotangen dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alat validasi kesalahan pada Bab 15 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kotangen 40 derajat, kekeliruan khas pembaca adalah tertukar antara contoh kotangen 40 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menekan tombol cos⁻¹ di kalkulator ketika ingin menghitung sec θ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa kapan dipakai</h3></summary>
-
+  <summary><h3>C. Identitas Pythagoras kedua dan ketiga</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan 1 + tan²θ = sec²θ dan 1 + cot²θ = csc²θ dari identitas pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kapan dipakai secara tepat dalam rangkaian kosekan sekan dan kotangen. Pada akhir subbab, pembaca sanggup membedakan memeriksa kapan dipakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosekan sekan dan kotangen.</p>
-
+  <p>Membagi sin²θ + cos²θ = 1 masing-masing dengan cos²θ dan sin²θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kapan dipakai dalam kosekan sekan dan kotangen</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>1 + tan²θ = sec²θ; 1 + cot²θ = csc²θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kapan dipakai, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa kapan dipakai) diurai lebih dulu, sebab kekeliruan pada kosekan sekan dan kotangen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membagi sin²θ + cos²θ = 1 dengan cos²θ menghasilkan tan²θ + 1 = sec²θ; membaginya dengan sin²θ menghasilkan 1 + cot²θ = csc²θ (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kapan dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kapan dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis sin²θ + cos²θ = 1. 2. Bagi semua suku dengan cos²θ (atau sin²θ). 3. Sederhanakan tiap suku memakai identitas rasio dan resiprokal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosekan sekan dan kotangen yang memuat memeriksa kapan dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada memeriksa kapan dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kapan dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kapan dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika tan θ = 3/4, maka sec²θ = 1 + 9/16 = 25/16 ⇒ sec θ = 5/4 (sehingga cos θ = 4/5!). Latihan: cari nilai eksak csc θ dan sin θ bila cot θ = 15/8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosekan sekan dan kotangen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kotangen 40 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanda akar positif dipilih karena θ sudut lancip.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kotangen 40 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa kapan dipakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempermudah pencarian enam rasio tanpa perlu menggambar segitiga baru (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menuliskan identitas menjadi 1 + sec²θ = tan²θ.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Membedakan notasi resiprokal (1/sin θ) vs invers (sin⁻¹ x)</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan kebingungan paling fatal antara pangkat negatif fungsi vs fungsi invers trigonometri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kosekan sekan dan kotangen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menegaskan bahwa sin⁻¹(x) = arcsin(x) menghasilkan SUDUT, bukan 1/sin(x).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam kosekan sekan dan kotangen</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>csc θ = (sin θ)⁻¹ ≠ sin⁻¹(θ) = arcsin(θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada kosekan sekan dan kotangen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi sin⁻¹(x) dalam konvensi baku menyatakan fungsi invers arcsin(x), bukan kebalikan perkalian 1/sin(x) (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gunakan nama csc, sec, cot untuk kebalikan perkalian. 2. Gunakan arcsin/arccos/arctan atau sin⁻¹/cos⁻¹/tan⁻¹ khusus untuk mencari sudut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>sin⁻¹(0,5) = 30° (sebuah sudut!), sedangkan (sin 30°)⁻¹ = 1/0,5 = 2 = csc 30° (sebuah rasio!). Latihan: hitung nilai (cos 60°)⁻¹ dan bandingkan dengan cos⁻¹(0,5).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosekan sekan dan kotangen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kapan dipakai") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kajian penuh fungsi invers berada pada Buku 08.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kapan dipakai" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan pembaca sebelum memakai invers pada Bab 11 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis csc θ = sin⁻¹ θ atau menekan tombol sin⁻¹ di kalkulator untuk mencari csc.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
+  <summary><h3>E. Menghitung csc, sec, cot pada kalkulator standar</h3></summary>
+  <p><strong>Catatan:</strong> Memberi prosedur praktis karena kalkulator ilmiah tidak memiliki tombol csc, sec, dan cot.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian kosekan sekan dan kotangen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sudut elevasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan tombol 1/sin(θ), 1/cos(θ), dan 1/tan(θ).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam kosekan sekan dan kotangen</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>csc(θ) = 1 / sin(θ); sec(θ) = 1 / cos(θ); cot(θ) = 1 / tan(θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sudut elevasi sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosekan sekan dan kotangen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Evaluasi numerik ketiga fungsi resiprokal selalu dihitung dengan mengambil kebalikan nilai sinus, kosinus, atau tangennya (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sudut elevasi diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sudut elevasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pastikan mode kalkulator benar (DEG). 2. Hitung sin/cos/tan sudut. 3. Ambil kebalikannya (tombol 1/x atau x⁻¹).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sudut elevasi dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat sudut elevasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sudut elevasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sudut elevasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk θ = 40°: sec 40° = 1 / cos 40° ≈ 1 / 0,7660 ≈ 1,3054. Latihan: hitung csc 25°, sec 70°, dan cot 18° sampai 4 angka desimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosekan sekan dan kotangen. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan membulatkan nilai penyebut terlalu awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kosekan sekan dan kotangen untuk dipakai pada bab berikutnya, "Nilai perbandingan untuk sudut kecil". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sudut elevasi sebagai bahan mentahnya.</p>
-
+  <p>Keterampilan teknis langsung untuk Bab 16–17 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tombol x⁻¹ langsung pada sudutnya: cos(40⁻¹) alih-alih (cos 40)⁻¹.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Nilai perbandingan untuk sudut kecil</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui hampiran sudut kecil; Contoh sudut 2 derajat; Memeriksa galat; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai perbandingan untuk sudut kecil sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengamati perilaku numerik sin θ, tan θ, dan cos θ ketika θ mendekati 0 (sudut kecil), termasuk aproksimasi praktis dalam radian.</p>
   <details>
-  <summary><h3>A. Hampiran sudut kecil</h3></summary>
-
+  <summary><h3>A. Aproksimasi sin θ ≈ θ dan tan θ ≈ θ untuk θ kecil (radian)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kedekatan luar biasa antara nilai sinus, tangen, dan ukuran sudut radian saat θ mendekati nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hampiran sudut kecil secara tepat dalam rangkaian nilai perbandingan untuk sudut kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hampiran sudut kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan tabel numerik θ = 0,01; 0,05; 0,1; 0,2 rad.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hampiran sudut kecil dalam nilai perbandingan untuk sudut kecil</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>sin θ ≈ θ ≈ tan θ (θ dalam radian, θ ≪ 1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hampiran sudut kecil dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — hampiran sudut kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai perbandingan untuk sudut kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk sudut lancip kecil θ dalam radian, berlaku ketaksamaan ketat sin θ lebih kecil dari θ dan θ lebih kecil dari tan θ dengan galat relatif kurang dari 1% bila θ ≤ 0,24 rad (≈ 14°) (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hampiran sudut kecil bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hampiran sudut kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pastikan sudut diubah ke radian. 2. Gunakan sin θ ≈ θ dan tan θ ≈ θ. 3. Periksa batas galat yang dapat diterima.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai perbandingan untuk sudut kecil diambil kasus yang memuat hampiran sudut kecil, lalu hampiran sudut kecil dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hampiran sudut kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hampiran sudut kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada θ = 0,05 rad (≈ 2,86°): sin 0,05 ≈ 0,04998 dan tan 0,05 ≈ 0,05004 — keduanya akurat hingga 4 angka di belakang koma! Latihan: taksir sin 3° dan tan 3° dengan mengubah 3° ke radian terlebih dahulu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai perbandingan untuk sudut kecil. Ruang subbab berikutnya ("Contoh sudut 2 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku bila sudut dibiarkan dalam derajat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hampiran sudut kecil meletakkan bekal bagi seluruh rangkaian nilai perbandingan untuk sudut kecil. Ke depan, hasilnya diteruskan ke "Contoh sudut 2 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan nilai perbandingan untuk sudut kecil dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pembahasan sudut kecil busur vs tali busur dari Buku 01 Bab 8C (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hampiran sudut kecil, kekeliruan khas pembaca adalah tertukar antara hampiran sudut kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis sin 5° ≈ 5 alih-alih mengubah 5° menjadi π/36 ≈ 0,0873 rad.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sudut 2 derajat</h3></summary>
-
+  <summary><h3>B. Perilaku cos θ ≈ 1 − θ²/2 untuk sudut kecil</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa kosinus turun jauh lebih lambat daripada naiknya sinus di dekat 0°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 2 derajat secara tepat dalam rangkaian nilai perbandingan untuk sudut kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sudut 2 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan orde galat kuadrat θ² terhadap orde linear θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 2 derajat dalam nilai perbandingan untuk sudut kecil</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>cos θ ≈ 1 − θ²/2 (θ dalam radian).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sudut 2 derajat sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (contoh sudut 2 derajat) diurai lebih dulu, sebab kekeliruan pada nilai perbandingan untuk sudut kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada sudut kecil θ (radian), nilai kosinus mendekati 1 dengan penurunan kuadratik sekitar θ²/2 (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sudut 2 derajat diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sudut 2 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ubah θ ke radian. 2. Hitung θ²/2. 3. Kurangkan dari 1 untuk memperoleh taksiran cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sudut 2 derajat dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada contoh sudut 2 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sudut 2 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sudut 2 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada θ = 0,1 rad (≈ 5,73°): 1 − 0,01/2 = 0,9950 (nilai eksak 0,995004!). Latihan: taksir cos 2° memakai rumus ini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai perbandingan untuk sudut kecil. Ruang subbab sebelumnya ("Hampiran sudut kecil") dan subbab berikutnya ("Memeriksa galat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Deret Taylor formal dipelajari di Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hampiran sudut kecil" sebagai bekal masuk; tanpa bekal itu, contoh sudut 2 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa galat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sudut 2 derajat sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan mengapa bayangan/jarak horizontal hampir tidak berubah untuk kemiringan sangat landai (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sudut 2 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai perbandingan untuk sudut kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan taksiran cos θ ≈ 1 − θ yang terlalu besar galatnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa galat</h3></summary>
-
+  <summary><h3>C. Ketaksamaan sin θ lebih kecil dari θ dan θ lebih kecil dari tan θ pada (0, π/2)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan bukti geometris ringkas melalui perbandingan tiga luas pada lingkaran satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa galat secara tepat dalam rangkaian nilai perbandingan untuk sudut kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa galat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan luas segitiga dalam, juring lingkaran, dan segitiga luar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa galat dalam nilai perbandingan untuk sudut kecil</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>(1/2)sin θ < (1/2)θ < (1/2)tan θ ⇒ sin θ lebih kecil dari θ dan θ lebih kecil dari tan θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa galat sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (memeriksa galat) diurai lebih dulu, sebab kekeliruan pada nilai perbandingan untuk sudut kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Perbandingan luas segitiga siku-siku dalam, juring sudut θ, dan segitiga tangen luar pada lingkaran berjari-jari 1 membuktikan sin θ lebih kecil dari θ dan θ lebih kecil dari tan θ (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa galat diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa galat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis ketiga rumus luas dengan r = 1. 2. Urutkan berdasarkan inklusi bangun. 3. Kalikan 2 untuk menyingkirkan 1/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa galat dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa galat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa galat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa galat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk θ = 0,3 rad (≈ 17,2°): sin 0,3 ≈ 0,2955 < 0,3000 < tan 0,3 ≈ 0,3093. Latihan: periksa urutan ketiga angka tersebut untuk θ = π/6 rad (30°).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai perbandingan untuk sudut kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sudut 2 derajat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukti ini menjadi dasar limit terkenal (sin θ)/θ → 1 di Kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 2 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa galat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa galat sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan geometri juring Buku 01 Bab 6 dengan trigonometri Buku 02 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa galat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai perbandingan untuk sudut kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan nilai derajat ke dalam ketaksamaan (30 < sin 30° tentu salah!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Kapan aproksimasi sudut kecil harus dihentikan</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur persentase galat pada 5°, 10°, 15°, dan 30° agar pembaca tahu ambang batas aman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian nilai perbandingan untuk sudut kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung galat relatif |sin θ − θ| / sin θ dalam persen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam nilai perbandingan untuk sudut kecil</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Ambang aman ~1%: θ ≈ 14° untuk sin θ, θ ≈ 10° untuk tan θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai perbandingan untuk sudut kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada sudut 30° (≈ 0,5236 rad), sin 30° = 0,5000 sehingga aproksimasi linear meleset 4,7% dan tidak lagi memadai untuk perhitungan presisi (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung nilai aproksimasi dan nilai kalkulator. 2. Hitung galat relatif. 3. Pilih nilai eksak/kalkulator bila galat melewati batas soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada θ = 10° (0,1745 rad): sin 10° ≈ 0,1736 (galat hanya 0,5%); pada θ = 20° (0,3491 rad): sin 20° ≈ 0,3420 (galat 2,1%). Latihan: hitung galat relatif tan θ ≈ θ pada θ = 15°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai perbandingan untuk sudut kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa galat") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas galat tergantung pada toleransi konteks rekayasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa galat" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menanamkan disiplin verifikasi numerik (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai perbandingan untuk sudut kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan sin θ ≈ θ untuk sudut 45° atau 60°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
+  <summary><h3>E. Aplikasi praktis: kemiringan rel kereta dan optik tipis</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan penggunaan sudut sangat kecil (0,5°–3°) dalam perhitungan cepat lapangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian nilai perbandingan untuk sudut kecil. Pada akhir subbab, pembaca sanggup membedakan mengukur tinggi tak terjangkau dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai perbandingan untuk sudut kecil.</p>
-
+  <p>Menghitung kenaikan vertikal h ≈ L·θ dan sudut defleksi kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam nilai perbandingan untuk sudut kecil</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>h ≈ L · θ (θ dalam radian).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengukur tinggi tak terjangkau, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (mengukur tinggi tak terjangkau) diurai lebih dulu, sebab kekeliruan pada nilai perbandingan untuk sudut kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kemiringan rel kereta yang umumnya di bawah 2% (≈ 1,15°), jarak tempuh miring dan jarak mendatar berbeda kurang dari 0,02% (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengukur tinggi tak terjangkau.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengukur tinggi tak terjangkau, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ubah sudut kecil ke radian. 2. Kalikan panjang lintasan dengan θ untuk menaksir tinggi. 3. Verifikasi galatnya kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai perbandingan untuk sudut kecil yang memuat mengukur tinggi tak terjangkau: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mengukur tinggi tak terjangkau baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengukur tinggi tak terjangkau diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengukur tinggi tak terjangkau, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Rel kereta sepanjang 500 m dengan kemiringan 0,01 rad (≈ 0,57°) naik setinggi h ≈ 500 × 0,01 = 5 m. Latihan: taksir pergeseran vertikal balok 10 m bila melengkung 0,5°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai perbandingan untuk sudut kecil. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas mekanika lentur bahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberi alasan nyata mengapa nilai sudut kecil patut dipahami (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur tinggi tak terjangkau ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan persen kemiringan 1% dengan 1 derajat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian nilai perbandingan untuk sudut kecil. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi miring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai perbandingan untuk sudut kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam nilai perbandingan untuk sudut kecil</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi miring dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada nilai perbandingan untuk sudut kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi miring bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai perbandingan untuk sudut kecil diambil kasus yang memuat memeriksa sisi miring, lalu memeriksa sisi miring dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai perbandingan untuk sudut kecil. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai perbandingan untuk sudut kecil untuk dipakai pada bab berikutnya, "Teorema Pythagoras sebagai penopang". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan nilai perbandingan untuk sudut kecil dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisi miring, kekeliruan khas pembaca adalah tertukar antara memeriksa sisi miring dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Teorema Pythagoras sebagai penopang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui jumlah kuadrat sisi tegak; Contoh sisi 3 dan 4; Memeriksa sisi miring; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema Pythagoras sebagai penopang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menguatkan penggunaan teorema Pythagoras dan kebalikannya untuk melengkapi sisi ketiga segitiga siku-siku sebelum menghitung rasio.</p>
   <details>
-  <summary><h3>A. Jumlah kuadrat sisi tegak</h3></summary>
-
+  <summary><h3>A. Mencari hipotenusa maupun salah satu kaki siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kedua bentuk rumus Pythagoras: c = √(a² + b²) dan a = √(c² − b²).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah kuadrat sisi tegak secara tepat dalam rangkaian teorema Pythagoras sebagai penopang. Pada akhir subbab, pembaca sanggup membedakan jumlah kuadrat sisi tegak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema Pythagoras sebagai penopang.</p>
-
+  <p>Memastikan operasi tambah hanya untuk mencari hipotenusa dan kurang untuk mencari kaki.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah kuadrat sisi tegak dalam teorema Pythagoras sebagai penopang</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>c = √(a² + b²); a = √(c² − b²).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jumlah kuadrat sisi tegak, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — jumlah kuadrat sisi tegak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema Pythagoras sebagai penopang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam segitiga siku-siku dengan hipotenusa c dan kaki a, b berlaku c² = a² + b² (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jumlah kuadrat sisi tegak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jumlah kuadrat sisi tegak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tentukan apakah sisi dicari hipotenusa atau kaki. 2. Pakai penjumlahan untuk hipotenusa, pengurangan untuk kaki. 3. Ambil akar kuadrat positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Pythagoras sebagai penopang yang memuat jumlah kuadrat sisi tegak: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada jumlah kuadrat sisi tegak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jumlah kuadrat sisi tegak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jumlah kuadrat sisi tegak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika c = 13 dan b = 5, maka a = √(169 − 25) = √144 = 12. Latihan: hitung sisi miring bila kakinya 9 dan 40.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teorema Pythagoras sebagai penopang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sisi 3 dan 4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukti geometri penuh Pythagoras merujuk ke cabang Geometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah kuadrat sisi tegak meletakkan bekal bagi seluruh rangkaian teorema Pythagoras sebagai penopang. Ke depan, hasilnya diteruskan ke "Contoh sisi 3 dan 4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sisi 3 dan 4</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sisi 3 dan 4 secara tepat dalam rangkaian teorema Pythagoras sebagai penopang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sisi 3 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sisi 3 dalam teorema Pythagoras sebagai penopang</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sisi 3 dan 4 sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — contoh sisi 3 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema Pythagoras sebagai penopang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sisi 3 dan 4 diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sisi 3 dan 4 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sisi 3 dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada contoh sisi 3 dan 4, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sisi 3 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sisi 3 dan 4 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teorema Pythagoras sebagai penopang. Ruang subbab sebelumnya ("Jumlah kuadrat sisi tegak") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah kuadrat sisi tegak" sebagai bekal masuk; tanpa bekal itu, contoh sisi 3 dan 4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sisi 3 dan 4 sebagai bahan mentahnya.</p>
-
+  <p>Menjadi langkah awal hampir semua soal Bab 9–11 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sisi 3 dan 4 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema Pythagoras sebagai penopang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan kuadrat saat mencari kaki siku-siku sehingga memperoleh kaki lebih panjang dari miring.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>B. Kebalikan teorema Pythagoras untuk menguji siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah tiga panjang sisi membentuk segitiga siku-siku sebelum memakai sin/cos/tan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian teorema Pythagoras sebagai penopang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi miring dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengurutkan sisi terkecil ke terbesar lalu membandingkan a² + b² dengan c².</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam teorema Pythagoras sebagai penopang</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>a² + b² = c² ⇒ siku-siku; a² + b² > c² ⇒ lancip; a² + b² < c² ⇒ tumpul.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi miring, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada teorema Pythagoras sebagai penopang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika tiga panjang positif a ≤ b ≤ c memenuhi a² + b² = c², maka segitiga tersebut siku-siku di hadapan sisi c (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi miring.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi miring, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Urutkan sisi a ≤ b ≤ c. 2. Hitung a² + b² dan c². 3. Bandingkan kedua nilainya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Pythagoras sebagai penopang yang memuat memeriksa sisi miring: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa sisi miring baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi miring diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi miring, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sisi (9, 12, 15): 81 + 144 = 225 = 15² → siku-siku! Sisi (5, 6, 8): 25 + 36 = 61 < 64 → tumpul (tidak boleh pakai sin = d/m!). Latihan: uji apakah (11, 60, 61) membentuk segitiga siku-siku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teorema Pythagoras sebagai penopang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sisi 3 dan 4") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji ketaksamaan segitiga a + b > c selalu harus lolos lebih dulu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sisi 3 dan 4" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Filter wajib agar rasio trigonometri tidak salah dipakai pada segitiga tumpul (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisi miring ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan a² + b² = c² tanpa mengurutkan sisi terpanjang sebagai c.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Melengkapi keenam rasio dari satu rasio yang diketahui</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun metode segitiga bantu untuk menurunkan lima rasio sisa dari satu pecahan eksak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian teorema Pythagoras sebagai penopang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggunakan nilai pembilang dan penyebut sebagai dua sisi awal lalu Pythagoras untuk sisi ketiga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam teorema Pythagoras sebagai penopang</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Diberikan sin θ = p/q ⇒ d = p, m = q, s = √(q² − p²).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada teorema Pythagoras sebagai penopang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap satu rasio trigonometri eksak menentukan segitiga siku-siku hingga faktor skala sehingga seluruh lima rasio sisanya dapat dihitung eksak (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gambar segitiga siku-siku bantu. 2. Isi dua sisi sesuai rasio diketahui. 3. Hitung sisi ketiga dengan Pythagoras. 4. Baca lima rasio sisanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Diberikan cos θ = 2/3: pasang s = 2, m = 3 → d = √(9 − 4) = √5. Maka sin θ = √5/3 dan tan θ = √5/2! Latihan: cari kelima rasio lain bila tan θ = 4/7.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Pythagoras sebagai penopang. Ruang subbab sebelumnya ("Memeriksa sisi miring") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus sudut lancip (semua nilai positif).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisi miring" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Alternatif visual yang lebih cepat dibanding identitas kuadrat Bab 6C (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teorema Pythagoras sebagai penopang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Merasa perlu mencari sudut θ dengan kalkulator dulu untuk mencari rasio lainnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
+  <summary><h3>D. Menyederhanakan dan merasionalkan bentuk akar</h3></summary>
+  <p><strong>Catatan:</strong> Merapikan hasil rasio berbentuk 1/√5 atau √12/4 agar sesuai standar buku akademik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian teorema Pythagoras sebagai penopang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sudut elevasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengalikan pembilang dan penyebut dengan akar sekawan yang sesuai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam teorema Pythagoras sebagai penopang</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>1 / √k = √k / k.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sudut elevasi, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema Pythagoras sebagai penopang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Hasil eksak rasio trigonometri lazim disajikan dengan penyebut rasional dan akar dalam bentuk paling sederhana (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sudut elevasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sudut elevasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Faktorkan faktor kuadrat sempurna keluar dari akar. 2. Rasionalkan penyebut bila masih memuat akar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema Pythagoras sebagai penopang yang memuat mencatat sudut elevasi: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat sudut elevasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sudut elevasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sudut elevasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika s = √12 = 2√3 dan m = 4, maka cos θ = 2√3/4 = √3/2; jika tan θ = 2/√8 = 2/(2√2) = 1/√2 = √2/2. Latihan: rasionalkan dan sederhanakan 6/√18.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema Pythagoras sebagai penopang. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kalkulator dapat memverifikasi nilai desimal sebelum dan sesudah rasionalisasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema Pythagoras sebagai penopang untuk dipakai pada bab berikutnya, "Tripel Pythagoras dan sudut". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga kerapian jawaban pada Buku 03 (sudut istimewa) (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sudut elevasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengubah nilai eksak √3/2 menjadi 0,87 ketika diminta bentuk eksak.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Menghitung jarak diagonal ruang dan tinggi segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan Pythagoras dua kali berturut-turut untuk geometri ruang sederhana.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan diagonal alas dan tinggi tegak untuk memperoleh sudut kemiringan diagonal.</p>
+  <h4>Poin bahasan</h4>
+  <p>d_ruang = √(p² + l² + t²).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerapan berulang teorema Pythagoras menyelesaikan jarak lurus 3D dan membuka sudut kemiringan garis terhadap bidang alas (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung diagonal bidang alas d_alas = √(p² + l²). 2. Gunakan d_alas dan tinggi t sebagai dua kaki segitiga siku-siku vertikal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Balok berukuran 3 × 4 × 12 m memiliki d_alas = 5 m dan d_ruang = √(25 + 144) = 13 m! Maka sin θ = 12/13 terhadap lantai. Latihan: cari tan θ sudut diagonal ruang kubus bersisi s terhadap bidang alas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: tan θ = s / (s√2) = √2/2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan trigonometri dasar dengan masalah ruang sederhana (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut diagonal ruang kubus terhadap bidang alas adalah 45°.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Tripel Pythagoras dan sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui tripel 3-4-5; Contoh tripel 5-12-13; Memeriksa sudut hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tripel Pythagoras dan sudut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengenali tripel Pythagoras primitif (3-4-5, 5-12-13, 8-15-17, 7-24-25) dan rasio sudut eksaknya tanpa kalkulator.</p>
   <details>
-  <summary><h3>A. Tripel 3-4-5</h3></summary>
-
+  <summary><h3>A. Empat tripel Pythagoras primitif utama</h3></summary>
+  <p><strong>Catatan:</strong> Menghafal dan memverifikasi empat keluarga tripel yang paling sering dipakai dalam soal trigonometri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tripel 3-4-5 secara tepat dalam rangkaian tripel Pythagoras dan sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tripel 3-4-5 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi semua kelipatan skalar k(a, b, c) yang memiliki sudut identik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tripel 3-4-5 dalam tripel Pythagoras dan sudut</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>(3,4,5), (5,12,13), (8,15,17), (7,24,25).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tripel 3-4-5 dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — tripel 3-4-5 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tripel Pythagoras dan sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tripel Pythagoras primitif adalah tiga bilangan bulat positif (a, b, c) dengan FPB(a, b, c) = 1 dan a² + b² = c² (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tripel 3-4-5 bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tripel 3-4-5 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Cek FPB(a, b, c) = 1. 2. Verifikasi a² + b² = c². 3. Kenali kelipatan seperti (6, 8, 10) = 2(3, 4, 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tripel Pythagoras dan sudut diambil kasus yang memuat tripel 3-4-5, lalu tripel 3-4-5 dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tripel 3-4-5 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tripel 3-4-5 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Melihat sisi 15 dan 25 pada segitiga siku-siku langsung dikenali sebagai 5 × (3, ?, 5), sehingga sisi ketiganya 5 × 4 = 20! Latihan: cari sisi ketiga secara mental untuk pasangan kaki (16, 30) dan (21, 72).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tripel Pythagoras dan sudut. Ruang subbab berikutnya ("Contoh tripel 5-12-13") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori pembangkitan umum Euclid m²−n², 2mn, m²+n² disinggung sekilas saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tripel 3-4-5 meletakkan bekal bagi seluruh rangkaian tripel Pythagoras dan sudut. Ke depan, hasilnya diteruskan ke "Contoh tripel 5-12-13", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tripel Pythagoras dan sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempercepat seluruh perhitungan Bab 10–19 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada tripel 3-4-5, kekeliruan khas pembaca adalah tertukar antara tripel 3-4-5 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencoba menyamakan tripel (3, 4, 5) dengan sudut istimewa (30°, 60°, 90°).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tripel 5-12-13</h3></summary>
-
+  <summary><h3>B. Perkiraan sudut lancip pada empat tripel utama</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui perkiraan derajat sudut di dalam tripel (3, 4, 5) ≈ (36,87°, 53,13°, 90°).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tripel 5-12-13 secara tepat dalam rangkaian tripel Pythagoras dan sudut. Pada akhir subbab, pembaca sanggup membedakan contoh tripel 5-12-13 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tripel Pythagoras dan sudut.</p>
-
+  <p>Membedakan sudut tripel bilangan bulat dari sudut istimewa 30°–60°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tripel 5-12-13 dalam tripel Pythagoras dan sudut</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>(3,4,5) → 36,87° & 53,13°; (5,12,13) → 22,62° & 67,38°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tripel 5-12-13 sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — contoh tripel 5-12-13 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tripel Pythagoras dan sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sebagaimana dibuktikan teori bilangan, tidak ada tripel Pythagoras non-degenerat yang sudut lancipnya rasional dalam derajat (selain pendekatan) (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tripel 5-12-13 diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tripel 5-12-13 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gunakan arctan(a/b) untuk mencatat perkiraan sudut. 2. Gunakan patokan 36,87° dan 53,13° saat mengecek kewajaran gambar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tripel 5-12-13 dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada contoh tripel 5-12-13, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tripel 5-12-13 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tripel 5-12-13 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada segitiga (8, 15, 17): sudut depan 8 adalah atan(8/15) ≈ 28,07°, sedangkan sudut depan 15 adalah 61,93°. Latihan: hitung pendekatan derajat sudut terkecil pada tripel (7, 24, 25).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tripel Pythagoras dan sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tripel 3-4-5") dan subbab berikutnya ("Memeriksa sudut hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sebagai angka acuan cepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tripel 3-4-5" sebagai bekal masuk; tanpa bekal itu, contoh tripel 5-12-13 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sudut hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tripel 5-12-13 sebagai bahan mentahnya.</p>
-
+  <p>Mencegah salah kaprah klasik menyamakan segitiga 3–4–5 dengan 30°–60°–90° (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh tripel 5-12-13 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tripel Pythagoras dan sudut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis sin 37° = 3/5 secara eksak padahal sebenarnya ≈ 0,6018 (bukan tepat 0,6!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sudut hasil</h3></summary>
-
+  <summary><h3>C. Mengenali pola kelipatan non-primitif</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan segitiga bersisi besar dengan membagi FPB ketiga sisinya terlebih dahulu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sudut hasil secara tepat dalam rangkaian tripel Pythagoras dan sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sudut hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memastikan rasio trigonometri tetap sama setelah ketiga sisi dibagi k.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sudut hasil dalam tripel Pythagoras dan sudut</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>sin θ = (ka)/(kc) = a/c.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sudut hasil dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa sudut hasil) diurai lebih dulu, sebab kekeliruan pada tripel Pythagoras dan sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Membagi semua sisi segitiga dengan faktor persekutuan k > 0 menghasilkan segitiga sebangun primitif dengan nilai enam rasio identik (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sudut hasil bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sudut hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Cari FPB dari dua sisi diketahui. 2. Bagi keduanya dengan FPB. 3. Cocokkan dengan daftar tripel primitif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tripel Pythagoras dan sudut diambil kasus yang memuat memeriksa sudut hasil, lalu memeriksa sudut hasil dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sudut hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sudut hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kaki 24 dan miring 26 dibagi FPB = 2 menjadi (12, ?, 13) → kaki lain = 5 × 2 = 10; rasio sinus = 5/13. Latihan: cari keenam rasio dari segitiga dengan kaki 45 dan miring 51.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tripel Pythagoras dan sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tripel 5-12-13") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengubah besar sudut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tripel 5-12-13" sebagai bekal masuk; tanpa bekal itu, memeriksa sudut hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tripel Pythagoras dan sudut dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian tripel Pythagoras dan sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam tripel Pythagoras dan sudut</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tripel Pythagoras dan sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tripel Pythagoras dan sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa sudut hasil") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sudut hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian tripel Pythagoras dan sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sudut elevasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam tripel Pythagoras dan sudut</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sudut elevasi sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tripel Pythagoras dan sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sudut elevasi diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sudut elevasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sudut elevasi dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat sudut elevasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sudut elevasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sudut elevasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tripel Pythagoras dan sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tripel Pythagoras dan sudut untuk dipakai pada bab berikutnya, "Menghitung sisi yang belum diketahui". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sudut elevasi sebagai bahan mentahnya.</p>
-
+  <p>Menghemat waktu hitung kuadrat bilangan besar (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat sudut elevasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tripel Pythagoras dan sudut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung menguadratkan 45² dan 51² padahal keduanya habis dibagi 3.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Rumus Euclid untuk membangkitkan tripel sendiri</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan rumus (m² − n², 2mn, m² + n²) untuk membuat soal segitiga siku-siku dengan jawaban eksak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memasukkan bilangan bulat positif m > n untuk menghasilkan segitiga bersisi bulat.</p>
+  <h4>Poin bahasan</h4>
+  <p>a = m² − n², b = 2mn, c = m² + n².</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap m > n ≥ 1, identitas (m² − n²)² + (2mn)² = (m² + n²)² selalu menghasilkan tripel Pythagoras (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih dua bilangan bulat m > n. 2. Hitung a, b, c. 3. Baca rasio sin, cos, tan sebagai pecahan rasional murni.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk m = 4, n = 1: a = 15, b = 8, c = 17 (tripel primitif ketiga!). Latihan: bangun satu tripel Pythagoras baru memakai m = 5, n = 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kajian bukti tuntas pembangkitan tripel milik cabang Teori Bilangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan asal-usul sistematis daftar tripel Bab 9A (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih m = n sehingga menghasilkan sisi a = 0 (segitiga merosot).</p>
+  </details>
+  <details>
+  <summary><h3>E. Peran tripel dalam arsitektur dan konstruksi sudut 90°</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara tukang bangunan memastikan sudut siku ruangan memakai tali 3–4–5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang tali ukur untuk skala ruangan nyata.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kelipatan meter: 3m–4m–5m atau 6m–8m–10m.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggunaan tali rasio 3:4:5 memungkinkan pembuatan sudut tepat 90° di lapangan tanpa alat busur derajat (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan bentang sisi pertama 3k. 2. Sisi tegak lurus 4k. 3. Pastikan jarak diagonal ujung ke ujung tepat 5k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk ruang selebar 4,5 m (3 × 1,5), tandai 6 m di sisi dinding samping dan cek diagonal tepat 7,5 m. Latihan: berapa panjang diagonal jika digunakan tripel (5, 12, 13) berskala 0,5 m?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya aplikasi geometri lapangan sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani teori angka ke aplikasi praktis (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tali rasio 3–4–5 sudah tepat siku meskipun meleset beberapa sentimeter.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Menghitung sisi yang belum diketahui</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui memilih perbandingan; Contoh cari sisi depan; Memeriksa satuan; Menghitung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung sisi yang belum diketahui sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menyusun prosedur sistematis empat langkah (solving a side) memilih antara sin, cos, dan tan saat satu sudut dan satu sisi diketahui.</p>
   <details>
-  <summary><h3>A. Memilih perbandingan</h3></summary>
-
+  <summary><h3>A. Algoritma empat langkah mencari sisi</h3></summary>
+  <p><strong>Catatan:</strong> Membakukan strategi memilih rasio agar pembaca tidak menebak-nebak antara sin, cos, atau tan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih perbandingan secara tepat dalam rangkaian menghitung sisi yang belum diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan sisi diketahui dan sisi dicari ke satu rasio yang tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih perbandingan dalam menghitung sisi yang belum diketahui</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>SOH (sin=o/h), CAH (cos=a/h), TOA (tan=o/a).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih perbandingan, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memilih perbandingan) diurai lebih dulu, sebab kekeliruan pada menghitung sisi yang belum diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prosedur pemilihan rasio bergantung sepenuhnya pada pasangan peran (diketahui, ditanyakan) relatif terhadap sudut lancip yang diberikan (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih perbandingan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih perbandingan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tandai sudut acuan θ. 2. Labeli sisi diketahui & ditanyakan (d, s, atau m). 3. Pilih rasio yang memuat tepat kedua label itu. 4. Selesaikan persamaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung sisi yang belum diketahui yang memuat memilih perbandingan: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada memilih perbandingan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih perbandingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih perbandingan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Diketahui miring m = 20, θ = 42°, dicari samping s → pasangan (s, m) memilih cos 42° = s/20 → s ≈ 14,86. Latihan: pilih rasio tepat bila diketahui depan 7 dan dicari samping.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung sisi yang belum diketahui dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh cari sisi depan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus satu sudut lancip dan satu sisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih perbandingan meletakkan bekal bagi seluruh rangkaian menghitung sisi yang belum diketahui. Ke depan, hasilnya diteruskan ke "Contoh cari sisi depan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi tulang punggung seluruh Bab 12–14 dan 17 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih perbandingan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memilih rasio yang justru memuat sisi ketiga yang tidak diketahui.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh cari sisi depan</h3></summary>
-
+  <summary><h3>B. Kasus variabel di pembilang (operasi perkalian)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan persamaan berbentuk rasio = x / k dengan perkalian langsung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh cari sisi depan secara tepat dalam rangkaian menghitung sisi yang belum diketahui. Pada akhir subbab, pembaca sanggup membedakan contoh cari sisi depan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung sisi yang belum diketahui.</p>
-
+  <p>Mengonfirmasi bahwa kaki siku-siku selalu lebih pendek dari hipotenusa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh cari sisi depan dalam menghitung sisi yang belum diketahui</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>x = k · f(θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh cari sisi depan, dibaca persis dalam pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — contoh cari sisi depan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung sisi yang belum diketahui, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketika sisi dicari berada di pembilang (misal depan atau samping terhadap miring), solusi diperoleh dalam satu langkah perkalian (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh cari sisi depan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh cari sisi depan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis rasio = x/k. 2. Kalikan kedua ruas dengan k. 3. Hitung nilai numerik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung sisi yang belum diketahui yang memuat contoh cari sisi depan: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada contoh cari sisi depan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh cari sisi depan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh cari sisi depan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>tan 58° = x / 15 ⇒ x = 15 tan 58° ≈ 24,01. Latihan: selesaikan sin 28° = x / 30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung sisi yang belum diketahui dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih perbandingan") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jaga minimal 4 desimal selama proses antara.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih perbandingan" sebagai bekal masuk; tanpa bekal itu, contoh cari sisi depan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dibandingkan langsung dengan Bab 10C (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh cari sisi depan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membagi k dengan f(θ) karena lupa arah pindah ruas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa satuan</h3></summary>
-
+  <summary><h3>C. Kasus variabel di penyebut (operasi pembagian)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan persamaan berbentuk rasio = k / x dengan menukar posisi x dan nilai rasio.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian menghitung sisi yang belum diketahui. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghindari kesalahan memindahkan x tanpa membagi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa satuan dalam menghitung sisi yang belum diketahui</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>x = k / f(θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — memeriksa satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung sisi yang belum diketahui, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketika variabel dicari terletak di penyebut (seperti mencari miring dari depan/samping), solusi adalah x = k / f(θ) (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kalikan kedua ruas dengan x. 2. Bagi kedua ruas dengan f(θ). 3. Cek hasil x (miring harus > kaki!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung sisi yang belum diketahui diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>cos 32° = 12 / x ⇒ x = 12 / cos 32° ≈ 14,15 (> 12, masuk akal!). Latihan: selesaikan tan 65° = 18 / x.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung sisi yang belum diketahui. Ruang subbab sebelumnya ("Contoh cari sisi depan") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan penyebut f(θ) ≠ 0.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh cari sisi depan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung sisi yang belum diketahui dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian menghitung sisi yang belum diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam menghitung sisi yang belum diketahui</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung sisi yang belum diketahui, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung sisi yang belum diketahui yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung sisi yang belum diketahui dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa satuan") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa satuan" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghilangkan sumber kesalahan tersering pada Bab 15 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perbandingan demi-sami-desa pada segitiga siku-siku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjawab cos 32° = 12 / x dengan x = 12 cos 32° ≈ 10,18 (< 12, mustahil!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
+  <summary><h3>D. Mencari sisi ketiga: Pythagoras vs perbandingan kedua</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua jalur menyelesaikan segitiga utuh dan cara meminimalkan galat pembulatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian menghitung sisi yang belum diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengukur tinggi tak terjangkau — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyarankan penggunaan data awal soal dibandingkan nilai hasil pembulatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam menghitung sisi yang belum diketahui</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pythagoras vs f₂(θ): hasil harus cocok.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengukur tinggi tak terjangkau dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (mengukur tinggi tak terjangkau) diurai lebih dulu, sebab kekeliruan pada menghitung sisi yang belum diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menggunakan data asli soal pada perhitungan sisi ketiga mencegah penumpukan galat pembulatan dari sisi kedua (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengukur tinggi tak terjangkau bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengukur tinggi tak terjangkau dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Hitung sisi kedua dari data asli. 2. Hitung sisi ketiga juga dari data asli memakai rasio kedua. 3. Verifikasi silang memakai Pythagoras.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung sisi yang belum diketahui diambil kasus yang memuat mengukur tinggi tak terjangkau, lalu mengukur tinggi tak terjangkau dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengukur tinggi tak terjangkau dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengukur tinggi tak terjangkau harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Diketahui c = 10, θ = 37°: a = 10 sin 37° ≈ 6,02, b = 10 cos 37° ≈ 7,99; cek 6,02² + 7,99² ≈ 100,08 ≈ 10²! Latihan: selesaikan semua sisi segitiga bila diketahui a = 14 dan ∠A = 48°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung sisi yang belum diketahui dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Galat kecil ~0,1 wajar karena pembulatan dua desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung sisi yang belum diketahui dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyatukan Bab 8 dan Bab 10 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengukur tinggi tak terjangkau, kekeliruan khas pembaca adalah tertukar antara mengukur tinggi tak terjangkau dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan hasil pembulatan kasar sisi kedua untuk menghitung sisi ketiga.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>E. Pembulatan dan angka penting dalam hasil pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur ketelitian hasil panjang sesuai angka penting data masukan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian menghitung sisi yang belum diketahui. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyelaraskan 1 desimal, 2 desimal, atau 3 angka penting pada pelaporan teknik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam menghitung sisi yang belum diketahui</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Data 2 angka penting ⇒ hasil dibulatkan ke 2 angka penting.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi miring sebagaimana dirumuskan pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisi miring — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung sisi yang belum diketahui, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada perhitungan praktis, ketelitian panjang hasil tidak boleh melampaui ketelitian alat ukur masukan (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi miring diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Simpan seluruh digit kalkulator selama langkah antara. 2. Bulatkan hanya pada hasil akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi miring dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada memeriksa sisi miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika alas terukur 12 m (2 AP) dan sudut 34° (2 AP), tinggi 12 tan 34° = 8,094... m dilaporkan sebagai 8,1 m. Latihan: bulatkan hasil 15 / cos 22° ke dua angka di belakang koma.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung sisi yang belum diketahui. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk tugas matematika murni, ikuti aturan pembulatan yang tertulis di soal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung sisi yang belum diketahui untuk dipakai pada bab berikutnya, "Menghitung sudut yang belum diketahui". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi miring sebagai bahan mentahnya.</p>
-
+  <p>Disiplin mutu laporan menuju Bab 17–20 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 10 digit kalkulator untuk data lapangan berketelitian meter.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Menghitung sudut yang belum diketahui</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui memakai perbandingan balik; Contoh cari sudut 0,6; Memeriksa mode kalkulator; Menghitung. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung sudut yang belum diketahui sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengenalkan penggunaan praktis fungsi invers arcsin, arccos, dan arctan untuk menemukan besar sudut lancip dari rasio dua sisi.</p>
   <details>
-  <summary><h3>A. Memakai perbandingan balik</h3></summary>
-
+  <summary><h3>A. Konsep invers trigonometri untuk mencari sudut lancip</h3></summary>
+  <p><strong>Catatan:</strong> Membalik pertanyaan: dari 'diketahui sudut, cari rasio' menjadi 'diketahui rasio, cari sudut'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai perbandingan balik secara tepat dalam rangkaian menghitung sudut yang belum diketahui. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memakai perbandingan balik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan tombol sin⁻¹, cos⁻¹, dan tan⁻¹ pada kalkulator mode DEG.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai perbandingan balik dalam menghitung sudut yang belum diketahui</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>sin θ = k ⇒ θ = sin⁻¹(k) = arcsin(k).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai perbandingan balik, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memakai perbandingan balik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung sudut yang belum diketahui. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk setiap rasio sah k pada segitiga siku-siku, terdapat tepat satu sudut lancip θ ∈ (0°, 90°) yang memenuhi (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai perbandingan balik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai perbandingan balik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pilih rasio dari dua sisi yang diketahui. 2. Hitung pecahan desimalnya (jangan dibulatkan!). 3. Terapkan fungsi invers di kalkulator.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung sudut yang belum diketahui yang memuat memakai perbandingan balik: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memakai perbandingan balik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai perbandingan balik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai perbandingan balik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada segitiga (5, 12, 13), sin θ = 5/13 ⇒ θ = sin⁻¹(5/13) ≈ 22,62°. Latihan: hitung sudut lancip lainnya dengan memakai arccos(5/13).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung sudut yang belum diketahui. Ruang subbab berikutnya ("Contoh cari sudut 0,6") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kajian lengkap domain dan range utama invers trigonometri berada di Buku 08.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai perbandingan balik meletakkan bekal bagi seluruh rangkaian menghitung sudut yang belum diketahui. Ke depan, hasilnya diteruskan ke "Contoh cari sudut 0,6", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh cari sudut 0,6</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh cari sudut 0,6 secara tepat dalam rangkaian menghitung sudut yang belum diketahui. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh cari sudut 0 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh cari sudut 0 dalam menghitung sudut yang belum diketahui</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh cari sudut 0,6 dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — contoh cari sudut 0 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung sudut yang belum diketahui. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh cari sudut 0,6 bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh cari sudut 0,6 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung sudut yang belum diketahui diambil kasus yang memuat contoh cari sudut 0, lalu contoh cari sudut 0,6 dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh cari sudut 0 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh cari sudut 0,6 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung sudut yang belum diketahui. Ruang subbab sebelumnya ("Memakai perbandingan balik") dan subbab berikutnya ("Memeriksa mode kalkulator") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai perbandingan balik" sebagai bekal masuk; tanpa bekal itu, contoh cari sudut 0,6 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa mode kalkulator", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung sudut yang belum diketahui dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi siklus penyelesaian segitiga penuh bersama Bab 10 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh cari sudut 0,6, kekeliruan khas pembaca adalah tertukar antara contoh cari sudut 0 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan 5/13 menjadi 0,38 sebelum memasukkan ke sin⁻¹ (memperbesar galat!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa mode kalkulator</h3></summary>
-
+  <summary><h3>B. Memilih sin⁻¹, cos⁻¹, atau tan⁻¹ sesuai sisi diketahui</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan fungsi invers paling akurat dari pasangan sisi yang diberikan soal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa mode kalkulator secara tepat dalam rangkaian menghitung sudut yang belum diketahui. Pada akhir subbab, pembaca sanggup membedakan memeriksa mode kalkulator dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung sudut yang belum diketahui.</p>
-
+  <p>Menggunakan aturan SOH–CAH–TOA dengan arah terbalik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa mode kalkulator dalam menghitung sudut yang belum diketahui</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>(d, m) → sin⁻¹; (s, m) → cos⁻¹; (d, s) → tan⁻¹.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa mode kalkulator dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa mode kalkulator) diurai lebih dulu, sebab kekeliruan pada menghitung sudut yang belum diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sama seperti mencari sisi, pemilihan fungsi invers ditentukan semata oleh dua sisi yang diketahui relatif terhadap sudut dicari (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa mode kalkulator bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa mode kalkulator dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Labeli kedua sisi diketahui (d, s, m). 2. Pilih fungsi invers yang sesuai. 3. Pastikan rasio berada dalam domain valid (≤ 1 untuk sin⁻¹ dan cos⁻¹).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung sudut yang belum diketahui diambil kasus yang memuat memeriksa mode kalkulator, lalu memeriksa mode kalkulator dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa mode kalkulator dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa mode kalkulator harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Diketahui depan 9 cm dan samping 14 cm → θ = tan⁻¹(9/14) ≈ 32,73°. Latihan: tentukan sudut α bila samping 11 cm dan miring 16 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung sudut yang belum diketahui. Ruang subbab sebelumnya ("Contoh cari sudut 0,6") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak ada batas atas 1 untuk masukan tan⁻¹.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh cari sudut 0,6" sebagai bekal masuk; tanpa bekal itu, memeriksa mode kalkulator kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menghitung sudut yang belum diketahui dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian menghitung sudut yang belum diketahui. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam menghitung sudut yang belum diketahui</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada menghitung sudut yang belum diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung sudut yang belum diketahui dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa mode kalkulator") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa mode kalkulator" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung pada latihan Bab 18 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung sudut yang belum diketahui. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan angka > 1 ke sin⁻¹ sehingga kalkulator menampilkan 'Math Error'.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>C. Mencari sudut lancip kedua lewat 90° − α</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan seluruh sudut segitiga siku-siku menggunakan jumlah sudut segitiga 180°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian menghitung sudut yang belum diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisi miring — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memverifikasi hasil dengan menghitung sudut kedua secara langsung memakai fungsi lain.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam menghitung sudut yang belum diketahui</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>α + β = 90° ⇒ β = 90° − α.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi miring, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada menghitung sudut yang belum diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena sudut siku-siku sudah bernilai 90°, kedua sudut lancip selalu berjumlah tepat 90° (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi miring.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi miring, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung α memakai fungsi invers. 2. Hitung β = 90° − α. 3. Cek ulang dengan menghitung β memakai pasangan rasio terbalik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung sudut yang belum diketahui yang memuat memeriksa sisi miring: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa sisi miring baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi miring diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi miring, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika α = tan⁻¹(8/15) ≈ 28,07°, maka β = 90° − 28,07° = 61,93° (cocok dengan tan⁻¹(15/8) ≈ 61,93°!). Latihan: cari kedua sudut lancip pada segitiga (7, 24, 25).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung sudut yang belum diketahui. Ruang subbab sebelumnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk segitiga siku-siku bidang datar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung sudut yang belum diketahui untuk dipakai pada bab berikutnya, "Sudut elevasi dan depresi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi verifikasi konsistensi seluruh sudut segitiga (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisi miring ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira sudut lancip kedua adalah 180° − α (lupa mengurangkan 90°!).</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menyatakan hasil sudut dalam derajat desimal dan DMS</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi keluaran kalkulator (derajat desimal) ke format derajat, menit, detik (DMS).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaitkan kembali keterampilan konversi Buku 01 Bab 2C.</p>
+  <h4>Poin bahasan</h4>
+  <p>θ = 36,8699° = 36° 52′ 12″.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam survei lapangan dan gambar mesin, hasil sudut invers sering dilaporkan dalam format DMS untuk pembacaan teodolit atau busur presisi (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat sudut desimal hasil invers. 2. Kalikan sisa pecahan dengan 60 untuk menit dan ulangi untuk detik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>sin⁻¹(3/5) ≈ 36,8699° → 0,8699 × 60 = 52,19′ → 0,19 × 60 ≈ 12″, yaitu 36° 52′ 12″. Latihan: ubah hasil tan⁻¹(2) ke format DMS.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan kalkulator mode DEG (bukan RAD).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 01 Bab 2 langsung ke Buku 02 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan mode kalkulator berada di RAD sehingga mendapat jawaban 0,64 rad dan membacanya sebagai 0,64°!</p>
+  </details>
+  <details>
+  <summary><h3>E. Menyelesaikan segitiga siku-siku utuh (solving a triangle)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan Pythagoras, rasio, invers, dan 90° − α untuk menemukan keenam unsur segitiga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun tabel verifikasi akhir (3 sisi, 3 sudut).</p>
+  <h4>Poin bahasan</h4>
+  <p>Input minimal: 2 sisi, atau 1 sisi + 1 sudut lancip.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap segitiga siku-siku ditentukan unik oleh satu sisi dan satu unsur tambahan (sisi lain atau sudut lancip) (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek kecukupan data (minimal 1 sisi harus diketahui!). 2. Cari sisi/sudut hilang satu per satu. 3. Verifikasi dengan Pythagoras dan jumlah sudut 180°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika hanya diketahui sudut 30° dan 60° tanpa satu pun sisi, ada tak hingga segitiga sebangun! Latihan: selesaikan penuh ΔABC siku-siku di C dengan a = 9 dan c = 15.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dua sudut tanpa sisi tidak cukup menentukan panjang sisi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Rangkuman penuh seluruh teori Bab 1–11 sebelum masuk aplikasi Bab 12–20 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berusaha mencari panjang sisi hanya dari informasi dua sudut.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Sudut elevasi dan depresi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui garis pandang ke atas; Garis pandang ke bawah; Contoh pengamat dan menara; Mencatat sudut. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut elevasi dan depresi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mendefinisikan sudut elevasi dan sudut depresi terhadap garis pandang mendatar serta sifat kesamaan sudut dalam berseberangan.</p>
   <details>
-  <summary><h3>A. Garis pandang ke atas</h3></summary>
-
+  <summary><h3>A. Definisi sudut elevasi dari garis horizontal</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur sudut pandang ke atas dari garis mendatar mata pengamat menuju objek tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis pandang ke atas secara tepat dalam rangkaian sudut elevasi dan depresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil garis pandang ke atas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan sisi awal sudut selalu horizontal, bukan dinding vertikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis pandang ke atas dalam sudut elevasi dan depresi</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Elevasi = sudut antara garis horizontal ke atas menuju garis pandang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah garis pandang ke atas, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — garis pandang ke atas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut elevasi dan depresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut elevasi selalu diukur di atas garis horizontal yang ditarik dari titik pengamat ke arah sasaran (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks garis pandang ke atas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada garis pandang ke atas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Gambar garis mendatar sejajar tanah dari mata pengamat. 2. Tarik garis pandang ke puncak objek. 3. Tandai sudut di antara keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut elevasi dan depresi yang memuat garis pandang ke atas: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada garis pandang ke atas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada garis pandang ke atas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada garis pandang ke atas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pengamat melihat puncak menara sejauh 40 m pada sudut elevasi 38° → tinggi di atas mata = 40 tan 38° ≈ 31,25 m. Latihan: gambar sketsa sudut elevasi 50° dari tanah ke balkon gedung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut elevasi dan depresi. Ruang subbab berikutnya ("Garis pandang ke bawah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Abaikan kelengkungan bumi untuk jarak pendek.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis pandang ke atas meletakkan bekal bagi seluruh rangkaian sudut elevasi dan depresi. Ke depan, hasilnya diteruskan ke "Garis pandang ke bawah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Garis pandang ke bawah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis pandang ke bawah secara tepat dalam rangkaian sudut elevasi dan depresi. Pada akhir subbab, pembaca sanggup membedakan garis pandang ke bawah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut elevasi dan depresi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis pandang ke bawah dalam sudut elevasi dan depresi</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis pandang ke bawah dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — garis pandang ke bawah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut elevasi dan depresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis pandang ke bawah bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis pandang ke bawah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut elevasi dan depresi diambil kasus yang memuat garis pandang ke bawah, lalu garis pandang ke bawah dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis pandang ke bawah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis pandang ke bawah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut elevasi dan depresi. Ruang subbab sebelumnya ("Garis pandang ke atas") dan subbab berikutnya ("Contoh pengamat dan menara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis pandang ke atas" sebagai bekal masuk; tanpa bekal itu, garis pandang ke bawah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengamat dan menara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut elevasi dan depresi dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengamat dan menara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengamat dan menara secara tepat dalam rangkaian sudut elevasi dan depresi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengamat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengamat dalam sudut elevasi dan depresi</li>
-    <li>Pokok menara pada subbab ini</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengamat dan menara dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (contoh pengamat; menara) diurai lebih dulu, sebab kekeliruan pada sudut elevasi dan depresi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengamat dan menara bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengamat dan menara dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut elevasi dan depresi diambil kasus yang memuat contoh pengamat, lalu contoh pengamat dan menara dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengamat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengamat dan menara harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut elevasi dan depresi. Ruang subbab sebelumnya ("Garis pandang ke bawah") dan subbab berikutnya ("Mencatat sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis pandang ke bawah" sebagai bekal masuk; tanpa bekal itu, contoh pengamat dan menara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut elevasi dan depresi dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut secara tepat dalam rangkaian sudut elevasi dan depresi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut dalam sudut elevasi dan depresi</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sudut, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (mencatat sudut) diurai lebih dulu, sebab kekeliruan pada sudut elevasi dan depresi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut elevasi dan depresi yang memuat mencatat sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut elevasi dan depresi. Ruang subbab sebelumnya ("Contoh pengamat dan menara") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengamat dan menara" sebagai bekal masuk; tanpa bekal itu, mencatat sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar soal cerita tinggi menara Bab 19 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggambar sudut elevasi terhadap garis vertikal dinding gedung.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
+  <summary><h3>B. Definisi sudut depresi dari garis horizontal atas</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur sudut pandang ke bawah dari garis mendatar pengamat yang berada di posisi tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian sudut elevasi dan depresi. Pada akhir subbab, pembaca sanggup membedakan mencatat sudut elevasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut elevasi dan depresi.</p>
-
+  <p>Menghindari salah menempatkan sudut depresi di antara garis pandang dan dinding vertikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam sudut elevasi dan depresi</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Depresi = sudut antara garis horizontal atas ke bawah menuju garis pandang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sudut elevasi dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat sudut elevasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut elevasi dan depresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sudut depresi diukur ke bawah dari garis horizontal pengamat, bukan diukur dari sisi tegak menara (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sudut elevasi bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sudut elevasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tarik garis horizontal di puncak menara/tebing. 2. Tarik garis pandang miring ke objek di bawah. 3. Tandai sudut depresi di luar segitiga utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut elevasi dan depresi diambil kasus yang memuat mencatat sudut elevasi, lalu mencatat sudut elevasi dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sudut elevasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sudut elevasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari mercusuar setinggi 60 m, kapal terlihat pada sudut depresi 18° → sudut elevasi dari kapal juga 18° → jarak kapal = 60 / tan 18° ≈ 184,66 m. Latihan: jelaskan mengapa menaruh 18° di sebelah dinding menghasilkan jawaban terbalik 19,5 m!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut elevasi dan depresi. Ruang subbab sebelumnya ("Mencatat sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kesalahan paling klasik pada soal navigasi pantai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sudut" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut elevasi dan depresi untuk dipakai pada bab berikutnya, "Bayangan dan tinggi benda". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut elevasi dan depresi dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berpasangan erat dengan sifat sudut berseberangan Bab 12C (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sudut elevasi, kekeliruan khas pembaca adalah tertukar antara mencatat sudut elevasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menaruh sudut depresi tepat di puncak dalam segitiga (itu komplemennya 90° − θ!).</p>
   </details>
-
+  <details>
+  <summary><h3>C. Kesamaan sudut elevasi dan sudut depresi (garis sejajar)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa sudut depresi dari A ke B sama persis dengan sudut elevasi dari B ke A.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan teorema sudut dalam berseberangan pada dua garis horizontal sejajar.</p>
+  <h4>Poin bahasan</h4>
+  <p>θ_depresi(A → B) = θ_elevasi(B → A).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena kedua garis acuan horizontal sejajar dan garis pandang bertindak sebagai garis potong transversal, sudut depresi dan elevasi merupakan pasangan sudut dalam berseberangan yang kongruen (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar dua garis horizontal sejajar melalui A dan B. 2. Hubungkan garis pandang AB. 3. Tandai pasangan sudut sama besar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila pilot di ketinggian 3.000 m melihat landasan pada sudut depresi 12°, maka petugas di landasan melihat pesawat pada sudut elevasi tepat 12°. Latihan: hitung jarak lurus miring dari pesawat ke landasan tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada bidang datar tanpa memperhitungkan kelengkungan bumi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan menggambar segitiga siku-siku yang benar (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut elevasi dan depresi saling berpenyiku (jumlah 90°).</p>
+  </details>
+  <details>
+  <summary><h3>D. Memperhitungkan tinggi mata pengamat</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan atau mengurangkan tinggi pengamat (h_mata) agar hasil tinggi gedung akurat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan tinggi segitiga hasil rumus dengan tinggi total dari permukaan tanah.</p>
+  <h4>Poin bahasan</h4>
+  <p>H_total = h_mata + d · tan θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengukuran memakai klinometer dari posisi berdiri menghasilkan tinggi relatif di atas ketinggian mata, sehingga h_mata wajib ditambahkan (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung h_segitiga = d·tan θ. 2. Tambahkan h_mata untuk tinggi total bangunan. 3. Untuk sudut depresi dari puncak, kurangkan atau gabungkan sesuai posisi pengamat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika h_mata = 1,6 m, jarak d = 25 m, dan elevasi 42°, maka H_total = 1,6 + 25 tan 42° ≈ 1,6 + 22,51 = 24,11 m. Latihan: berapa galat relatif bila tinggi mata diabaikan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jika soal menyebutkan 'dari permukaan tanah', h_mata = 0.</p>
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan ketelitian soal cerita Bab 19 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan tinggi mata ketika tinggi pengamat disebutkan di soal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Dua titik pengamatan pada garis lurus (sistem dua persamaan)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tinggi menara yang jarak pangkalnya tidak diketahui dengan berpindah maju sejauh Δd.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun dua persamaan tangen dan mengeliminasi jarak x.</p>
+  <h4>Poin bahasan</h4>
+  <p>h = x tan β = (x + Δd) tan α.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila kaki bangunan tidak dapat dijangkau langsung, dua pengukuran elevasi α ≤ β (α lebih kecil dari β) terpisah jarak Δd pada garis lurus sudah cukup menentukan tinggi h (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis x = h / tan β dan x + Δd = h / tan α. 2. Kurangkan keduanya: Δd = h(cot α − cot β). 3. Selesaikan untuk h.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Maju Δd = 30 m menaikkan elevasi dari 30° ke 45°: h = 30 / (cot 30° − cot 45°) = 30 / (√3 − 1) ≈ 40,98 m! Latihan: hitung tinggi menara bila elevasi naik dari 25° ke 40° setelah maju 50 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi kedua titik pengamatan segaris dengan kaki menara pada tanah datar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan langsung bagi Bab 19 (soal cerita tinggi menara) (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan sudut (45° − 30° = 15°) lalu memakai tan 15° langsung dengan Δd.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Bayangan dan tinggi benda</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui panjang bayangan; Contoh tongkat dan bayangannya; Memeriksa perbandingan; Menghitung tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bayangan dan tinggi benda sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan rasio tangen dan kesebangunan bayangan matahari untuk mengukur tinggi pohon, tiang, dan gedung secara tidak langsung.</p>
   <details>
-  <summary><h3>A. Panjang bayangan</h3></summary>
-
+  <summary><h3>A. Hubungan tinggi tiang, panjang bayangan, dan elevasi matahari</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan ketiga besaran melalui tan θ = tinggi / bayangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang bayangan secara tepat dalam rangkaian bayangan dan tinggi benda. Pada akhir subbab, pembaca sanggup membedakan panjang bayangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bayangan dan tinggi benda.</p>
-
+  <p>Menghitung tinggi benda dari panjang bayangan atau sebaliknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang bayangan dalam bayangan dan tinggi benda</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>tan θ = h / L_bayangan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: panjang bayangan dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (panjang bayangan) diurai lebih dulu, sebab kekeliruan pada bayangan dan tinggi benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena sinar matahari datang nyaris sejajar pada area lokal, sudut elevasi θ sama bagi semua benda tegak lurus tanah di waktu bersamaan (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada panjang bayangan bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal panjang bayangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ukur panjang bayangan mendatar L. 2. Ukur sudut elevasi θ. 3. Hitung h = L·tan θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bayangan dan tinggi benda diambil kasus yang memuat panjang bayangan, lalu panjang bayangan dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data panjang bayangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga panjang bayangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pohon melempar bayangan 18 m saat matahari berada pada sudut 36°: tinggi pohon = 18 tan 36° ≈ 13,08 m. Latihan: berapakah panjang bayangan gedung 45 m saat sudut elevasi matahari 52°?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayangan dan tinggi benda. Ruang subbab berikutnya ("Contoh tongkat dan bayangannya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi tanah mendatar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panjang bayangan meletakkan bekal bagi seluruh rangkaian bayangan dan tinggi benda. Ke depan, hasilnya diteruskan ke "Contoh tongkat dan bayangannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan bayangan dan tinggi benda dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan langsung Bab 5E dan Bab 12 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada panjang bayangan, kekeliruan khas pembaca adalah tertukar antara panjang bayangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menaruh tinggi sebagai penyebut sehingga memperoleh bayangan lebih panjang saat sudut besar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tongkat dan bayangannya</h3></summary>
-
+  <summary><h3>B. Perubahan panjang bayangan sepanjang hari</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa bayangan terpanjang terjadi pagi/sore dan terpendek di siang hari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tongkat dan bayangannya secara tepat dalam rangkaian bayangan dan tinggi benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tongkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengamati sifat cot θ yang turun saat θ naik menuju 90°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tongkat dalam bayangan dan tinggi benda</li>
-    <li>Pokok bayangannya pada subbab ini</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>L = h / tan θ = h cot θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tongkat dan bayangannya, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — contoh tongkat; bayangannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayangan dan tinggi benda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Panjang bayangan berbanding terbalik terhadap tangen sudut elevasi matahari: ketika θ naik dari 15° ke 75°, bayangan menyusut drastis (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tongkat dan bayangannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tongkat dan bayangannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Bandingkan dua sudut elevasi θ₁ < θ₂. 2. Hitung selisih panjang bayangan ΔL = h(cot θ₁ − cot θ₂).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bayangan dan tinggi benda yang memuat contoh tongkat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada contoh tongkat dan bayangannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tongkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tongkat dan bayangannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tiang setinggi 10 m memiliki bayangan 17,32 m pada θ = 30° dan menyusut menjadi 5,77 m pada θ = 60° (berkurang 11,55 m!). Latihan: berapa panjang bayangan tepat saat θ = 45°?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayangan dan tinggi benda. Ruang subbab sebelumnya ("Panjang bayangan") dan subbab berikutnya ("Memeriksa perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada tepat 90° di ekuinoks/zenit, bayangan lenyap (L = 0).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang bayangan" sebagai bekal masuk; tanpa bekal itu, contoh tongkat dan bayangannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan intuisi grafik cotangent untuk buku berikutnya (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh tongkat dan bayangannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira perubahan sudut 30° ke 60° selalu memotong bayangan tepat separuh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa perbandingan</h3></summary>
-
+  <summary><h3>C. Metode pembanding tongkat vertikal (tanpa busur derajat)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan dua segitiga siku-siku sebangun (tongkat + bayangan vs pohon + bayangan).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perbandingan secara tepat dalam rangkaian bayangan dan tinggi benda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa perbandingan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan kesetaraan tan θ = h₁/L₁ = h₂/L₂.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perbandingan dalam bayangan dan tinggi benda</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>h_benda = h_tongkat × (L_benda / L_tongkat).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa perbandingan, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — memeriksa perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayangan dan tinggi benda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Prinsip klasik Thales menyamakan perbandingan tan θ dua benda vertikal di bawah sinar matahari yang sama (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa perbandingan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa perbandingan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tegakkan tongkat berpanjang diketahui h₁. 2. Ukur L₁ dan bayangan benda L₂ bersamaan. 3. Hitung h₂ = h₁(L₂/L₁).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bayangan dan tinggi benda yang memuat memeriksa perbandingan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada memeriksa perbandingan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa perbandingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa perbandingan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tongkat 1,5 m melempar bayangan 2 m saat gedung melempar bayangan 28 m → tinggi gedung = 1,5 × (28/2) = 21 m! Latihan: cari tinggi tiang bendera jika tongkat 1 m berbayangan 0,8 m dan tiang berbayangan 9,6 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayangan dan tinggi benda. Ruang subbab sebelumnya ("Contoh tongkat dan bayangannya") dan subbab berikutnya ("Menghitung tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Harus diukur pada waktu yang berdekatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tongkat dan bayangannya" sebagai bekal masuk; tanpa bekal itu, memeriksa perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan kembali Bab 1A (kesebangunan) dengan Bab 13 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa perbandingan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengukur bayangan tongkat pagi hari lalu memakainya untuk bayangan gedung siang hari.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menghitung tinggi</h3></summary>
-
+  <summary><h3>D. Menghitung sudut elevasi matahari dari tiang dan bayangan</h3></summary>
+  <p><strong>Catatan:</strong> Memakai arctan(h/L) untuk mencari ketinggian sudut matahari pada jam tertentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung tinggi secara tepat dalam rangkaian bayangan dan tinggi benda. Pada akhir subbab, pembaca sanggup membedakan menghitung tinggi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bayangan dan tinggi benda.</p>
-
+  <p>Membedakan jam ketika bayangan lebih panjang dari tiang (θ < 45°) vs lebih pendek (θ > 45°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung tinggi dalam bayangan dan tinggi benda</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>θ = tan⁻¹(h / L).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung tinggi dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (menghitung tinggi) diurai lebih dulu, sebab kekeliruan pada bayangan dan tinggi benda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ketinggian sudut matahari di atas cakrawala pada jam tertentu ditentukan langsung dari rasio tinggi terhadap bayangan benda tegak (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung tinggi bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ukur h dan L dengan satuan sama. 2. Hitung θ = tan⁻¹(h/L). 3. Periksa posisi relatif terhadap 45°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bayangan dan tinggi benda diambil kasus yang memuat menghitung tinggi, lalu menghitung tinggi dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bila tiang 8 m melempar bayangan 12 m (< 45°), maka θ = tan⁻¹(8/12) ≈ 33,69°. Latihan: berapa sudut elevasi matahari jika bayangan sama persis dengan tinggi tiang?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bayangan dan tinggi benda. Ruang subbab sebelumnya ("Memeriksa perbandingan") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup koreksi refraksi atmosfer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa perbandingan" sebagai bekal masuk; tanpa bekal itu, menghitung tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan bayangan dan tinggi benda dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan invers Bab 11 dalam konteks fisika bumi (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung tinggi, kekeliruan khas pembaca adalah tertukar antara menghitung tinggi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis θ = tan⁻¹(L/h) sehingga memperoleh sudut komplemennya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
+  <summary><h3>E. Bayangan pada tanah miring sebagai catatan batas</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa rumus L = h/tan θ berubah bila tanah di sekitar benda tidak datar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian bayangan dan tinggi benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengukur tinggi tak terjangkau dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengenali kapan segitiga tidak lagi siku-siku sehingga memerlukan Buku 16–17.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam bayangan dan tinggi benda</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Bila permukaan miring bersudut φ ≠ 0°, segitiga menjadi sembarang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengukur tinggi tak terjangkau, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mengukur tinggi tak terjangkau — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bayangan dan tinggi benda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada permukaan tanah miring, sudut antara benda vertikal dan bidang bayangan tidak lagi 90° melainkan 90° ± φ (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengukur tinggi tak terjangkau.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengukur tinggi tak terjangkau, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Periksa kemiringan permukaan tanah. 2. Bila miring, tandai bahwa rumus Buku 02 tidak berlaku langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bayangan dan tinggi benda yang memuat mengukur tinggi tak terjangkau: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada mengukur tinggi tak terjangkau baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengukur tinggi tak terjangkau diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengukur tinggi tak terjangkau, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tiang lampu vertikal di lereng menanjak 10° membentuk sudut 80° (bukan 90°!) dengan lereng di belakangnya. Latihan: jelaskan mengapa bayangan tampak lebih pendek bila jatuh ke arah lereng menanjak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayangan dan tinggi benda. Ruang subbab sebelumnya ("Menghitung tinggi") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penyelesaian segitiga miring diserahkan ke Buku 16 (Hukum Sinus).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung tinggi" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga disiplin batas cakupan antara Buku 02 dan Buku 16 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur tinggi tak terjangkau ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tetap memakai h = L·tan θ pada lereng miring curam.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian bayangan dan tinggi benda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi miring dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam bayangan dan tinggi benda</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi miring, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — memeriksa sisi miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayangan dan tinggi benda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi miring.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi miring, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bayangan dan tinggi benda yang memuat memeriksa sisi miring: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa sisi miring baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi miring diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi miring, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bayangan dan tinggi benda. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bayangan dan tinggi benda untuk dipakai pada bab berikutnya, "Kemiringan atap dan tangga". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisi miring ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Kemiringan atap dan tangga</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui sudut kemiringan; Contoh tangga bersandar; Memeriksa syarat aman; Menghitung panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kemiringan atap dan tangga sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan sin, cos, dan tan pada keselamatan tangga sandar, rasio kemiringan atap (roof pitch), dan desain ramp akses.</p>
   <details>
-  <summary><h3>A. Sudut kemiringan</h3></summary>
-
+  <summary><h3>A. Geometri dasar kemiringan atap (rise over run)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah istilah tukang 'pitch 6:12' menjadi sudut kemiringan derajat memakai arctan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut kemiringan secara tepat dalam rangkaian kemiringan atap dan tangga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sudut kemiringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung panjang kasau (rafter/miring) dari setengah bentang atap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut kemiringan dalam kemiringan atap dan tangga</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>θ = tan⁻¹(rise / run); L_kasau = √(rise² + run²).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut kemiringan, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (sudut kemiringan) diurai lebih dulu, sebab kekeliruan pada kemiringan atap dan tangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kemiringan atap (pitch) dalam konstruksi dinyatakan sebagai kenaikan vertikal per satuan bentang horizontal, identik dengan tan θ (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut kemiringan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut kemiringan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tentukan setengah lebar bangunan (run). 2. Kalikan dengan rasio pitch untuk rise. 3. Hitung L_kasau dengan Pythagoras atau run/cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kemiringan atap dan tangga yang memuat sudut kemiringan: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada sudut kemiringan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut kemiringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut kemiringan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Atap pitch 4:12 memiliki sudut tan⁻¹(4/12) ≈ 18,43°; untuk rumah lebar 8 m (run = 4 m), tinggi nok = 1,33 m dan panjang kasau ≈ 4,22 m! Latihan: hitung sudut dan tinggi nok untuk atap pitch 6:12 dengan lebar rumah 10 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kemiringan atap dan tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tangga bersandar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Abaikan kelebihan ujung atap (overhang) kecuali disebutkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut kemiringan meletakkan bekal bagi seluruh rangkaian kemiringan atap dan tangga. Ke depan, hasilnya diteruskan ke "Contoh tangga bersandar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh tangga bersandar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tangga bersandar secara tepat dalam rangkaian kemiringan atap dan tangga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tangga bersandar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tangga bersandar dalam kemiringan atap dan tangga</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tangga bersandar dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — contoh tangga bersandar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kemiringan atap dan tangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tangga bersandar bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tangga bersandar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kemiringan atap dan tangga diambil kasus yang memuat contoh tangga bersandar, lalu contoh tangga bersandar dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tangga bersandar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tangga bersandar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kemiringan atap dan tangga. Ruang subbab sebelumnya ("Sudut kemiringan") dan subbab berikutnya ("Memeriksa syarat aman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut kemiringan" sebagai bekal masuk; tanpa bekal itu, contoh tangga bersandar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat aman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kemiringan atap dan tangga dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa syarat aman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat aman secara tepat dalam rangkaian kemiringan atap dan tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat aman dalam kemiringan atap dan tangga</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat aman sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kemiringan atap dan tangga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat aman diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat aman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat aman dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa syarat aman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat aman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kemiringan atap dan tangga. Ruang subbab sebelumnya ("Contoh tangga bersandar") dan subbab berikutnya ("Menghitung panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tangga bersandar" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat aman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat aman sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghitung panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung panjang secara tepat dalam rangkaian kemiringan atap dan tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung panjang dalam kemiringan atap dan tangga</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung panjang, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menghitung panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kemiringan atap dan tangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kemiringan atap dan tangga yang memuat menghitung panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada menghitung panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kemiringan atap dan tangga. Ruang subbab sebelumnya ("Memeriksa syarat aman") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa syarat aman" sebagai bekal masuk; tanpa bekal itu, menghitung panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi langsung Bab 5D (tangen sebagai gradien) (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai lebar rumah penuh 8 m sebagai run alih-alih setengahnya (4 m).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>B. Sudut aman tangga sandar (aturan 75° / rasio 4:1)</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa keselarasan aturan praktis 'jarak kaki = 1/4 tinggi sandar' dengan sudut ~75,96°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian kemiringan atap dan tangga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisi miring — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung jarak kaki ke dinding dan tinggi jangkauan aman untuk tangga panjang L.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam kemiringan atap dan tangga</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>tan θ = 4/1 ⇒ θ ≈ 75,96°; jarak kaki ≈ L·cos 75°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi miring dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — memeriksa sisi miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kemiringan atap dan tangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Aturan keselamatan kerja tangga sandar 4:1 menghasilkan sudut sekitar 76° terhadap lantai datar agar tangga tidak tergelincir maupun terguling ke belakang (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi miring bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tetapkan sudut aman ≈ 75°–76°. 2. Hitung alas = L·cos θ dan tinggi = L·sin θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kemiringan atap dan tangga diambil kasus yang memuat memeriksa sisi miring, lalu memeriksa sisi miring dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tangga sepanjang 4 m pada sudut 75° memiliki jarak kaki 4 cos 75° ≈ 1,04 m dari dinding dan mencapai tinggi 4 sin 75° ≈ 3,86 m. Latihan: cek apakah tangga 5 m yang diletakkan 2 m dari dinding terlalu landai.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kemiringan atap dan tangga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: cos θ = 2/5 ⇒ θ ≈ 66,42° (terlalu landai, risiko tergelincir!).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung panjang" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kemiringan atap dan tangga untuk dipakai pada bab berikutnya, "Kesalahan umum perbandingan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kemiringan atap dan tangga dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Contoh keselamatan rekayasa berbasis rasio sederhana (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tinggi ujung tangga sama dengan panjang tangga 4 m.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Desain ramp kursi roda (gradien 1:12)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sudut kemiringan dan panjang bidang miring yang diperlukan untuk naik tinggi h dengan rasio 1:12.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan panjang horizontal (12h) dan panjang lintasan miring.</p>
+  <h4>Poin bahasan</h4>
+  <p>tan θ = 1/12 ⇒ θ ≈ 4,76°; L_miring = √(h² + (12h)²).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio kemiringan ramp aksesibilitas 1:12 setara dengan sudut sekitar 4,76° di atas bidang datar (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kalikan tinggi undakan h dengan 12 untuk bentang mendatar. 2. Gunakan Pythagoras untuk panjang papan miring.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk naik tinggi 0,6 m dengan rasio 1:12, dibutuhkan jarak mendatar 7,2 m dan panjang lintasan √(0,36 + 51,84) ≈ 7,225 m! Latihan: hitung panjang mendatar untuk tinggi 0,8 m pada rasio 1:12.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas area datar pendaratan (landing) standar bangunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kedekatan L_miring dan run pada sudut kecil (Bab 7) (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat ramp sepanjang 1 m untuk tinggi 0,5 m (sudut 26,6° — sangat berbahaya!).</p>
+  </details>
+  <details>
+  <summary><h3>D. Kabel penguat tiang (guy wire) dan titik tambat</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan panjang kabel baja miring dan posisi jangkar agar sudut aman terpenuhi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang total tiga kabel simetris sekaligus.</p>
+  <h4>Poin bahasan</h4>
+  <p>L_kabel = h / sin θ; x_jangkar = h / tan θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggunaan sudut kabel 45°–60° terhadap tanah membagi beban horizontal dan vertikal tiang secara terkontrol (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan tinggi titik ikat h pada tiang. 2. Hitung L_kabel = h/sin θ dan x = h/tan θ. 3. Kalikan banyak kabel bila diminta total.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tiang antena ditambatkan pada ketinggian 12 m dengan sudut 60° terhadap tanah: tiap kabel sepanjang 12 / sin 60° ≈ 13,86 m, jarak jangkar ≈ 6,93 m. Latihan: bila tersedia 3 kabel, berapa total panjang minimum kabelnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas tegangan tali atau beban angin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan sin dan tan pada satu objek teknik (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jarak jangkar sama dengan panjang kabel.</p>
+  </details>
+  <details>
+  <summary><h3>E. Membandingkan perubahan panjang tangga saat sudut diubah</h3></summary>
+  <p><strong>Catatan:</strong> Menilai berapa meter jangkauan tinggi bertambah atau berkurang saat kaki tangga digeser.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan selisih tinggi Δh = L(sin θ₂ − sin θ₁).</p>
+  <h4>Poin bahasan</h4>
+  <p>Δh = L (sin θ₂ − sin θ₁).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena L tetap, pergeseran kaki tangga membentuk dua segitiga siku-siku dengan hipotenusa konstan L (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung tinggi awal h₁ = √(L² − x₁²). 2. Hitung tinggi baru h₂ = √(L² − x₂²). 3. Hitung Δh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tangga 5 m awalnya berjarak 3 m dari dinding (tinggi 4 m). Bila kaki digeser 1 m menjauh menjadi 4 m, tinggi turun menjadi 3 m (turun 1 m!). Latihan: bila digeser lagi menjadi 4,8 m, berapa tinggi ujung atasnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada pergerakan kaku tanpa gesekan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup lima aplikasi fisik utama sebelum daftar kesalahan Bab 15 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menggeser kaki tangga 1 m keluar selalu menurunkan ujung atas tepat 1 m (kebetulan saja di kasus 3–4–5!).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Kesalahan umum perbandingan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui menukar depan dan samping; Lupa mode derajat; Salah memilih sisi miring; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum perbandingan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Merangkum lima jebakan paling sering muncul pada trigonometri segitiga siku-siku beserta cara mendeteksinya seketika.</p>
   <details>
-  <summary><h3>A. Menukar depan dan samping</h3></summary>
-
+  <summary><h3>A. Menggunakan rasio segitiga siku-siku pada segitiga sembarang</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar kebiasaan memaksakan sin = d/m pada segitiga tumpul atau lancip biasa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar depan dan samping secara tepat dalam rangkaian kesalahan umum perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menukar depan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Wajib mencari tanda siku-siku 90° sebelum menulis rasio.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menukar depan dalam kesalahan umum perbandingan</li>
-    <li>Pokok samping pada subbab ini</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uji awal: sudut = 90° atau a² + b² = c²?</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menukar depan dan samping, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menukar depan; samping — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio depan/miring hanya sah pada segitiga siku-siku; pada segitiga sembarang digunakan hukum sinus atau kosinus (Buku 16–17) (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menukar depan dan samping.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menukar depan dan samping, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Periksa sudut terbesar segitiga. 2. Bila ≠ 90°, jangan pakai sin = d/m; tarik garis tinggi dulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum perbandingan yang memuat menukar depan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada menukar depan dan samping baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menukar depan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menukar depan dan samping, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada segitiga sama sisi bersisi 6 cm, tinggi bukan 6 sin 90° melainkan 6 sin 60° = 3√3 cm! Latihan: identifikasi apakah segitiga bersisi (6, 7, 10) boleh langsung diselesaikan memakai Bab 10.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum perbandingan. Ruang subbab berikutnya ("Lupa mode derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Peringatan langsung terhadap batas cakupan Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menukar depan dan samping meletakkan bekal bagi seluruh rangkaian kesalahan umum perbandingan. Ke depan, hasilnya diteruskan ke "Lupa mode derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Lupa mode derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa mode derajat secara tepat dalam rangkaian kesalahan umum perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa mode derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa mode derajat dalam kesalahan umum perbandingan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa mode derajat, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — lupa mode derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa mode derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa mode derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum perbandingan yang memuat lupa mode derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada lupa mode derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa mode derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa mode derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum perbandingan. Ruang subbab sebelumnya ("Menukar depan dan samping") dan subbab berikutnya ("Salah memilih sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar depan dan samping" sebagai bekal masuk; tanpa bekal itu, lupa mode derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah memilih sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah memilih sisi miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memilih sisi miring secara tepat dalam rangkaian kesalahan umum perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah memilih sisi miring — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memilih sisi miring dalam kesalahan umum perbandingan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah memilih sisi miring sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — salah memilih sisi miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah memilih sisi miring diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah memilih sisi miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah memilih sisi miring dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada salah memilih sisi miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah memilih sisi miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah memilih sisi miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa mode derajat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa mode derajat" sebagai bekal masuk; tanpa bekal itu, salah memilih sisi miring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah memilih sisi miring sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum perbandingan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum perbandingan diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum perbandingan. Ruang subbab sebelumnya ("Salah memilih sisi miring") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memilih sisi miring" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum perbandingan dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 1B dan Bab 8B (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyebut sisi terpanjang segitiga tumpul sebagai 'hipotenusa'.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
+  <summary><h3>B. Salah memasangkan sisi depan dan sisi samping</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan uji cepat 'tutup titik sudut θ' untuk memastikan sisi depan tidak pernah tertukar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian kesalahan umum perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sudut elevasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Selalu melakukan pelabelan ulang ketika sudut acuan berpindah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam kesalahan umum perbandingan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sisi depan = satu-satunya sisi yang tidak memuat huruf sudut θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sudut elevasi dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada ΔABC siku-siku di C, sisi depan sudut A adalah BC (tanpa huruf A!), dan sisi depan sudut B adalah AC (tanpa huruf B!) (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sudut elevasi bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sudut elevasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Lingkari huruf sudut acuan. 2. Sisi yang tidak mengandung huruf itu adalah sisi depan. 3. Sisi miring tetap berhadapan dengan 90°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum perbandingan diambil kasus yang memuat mencatat sudut elevasi, lalu mencatat sudut elevasi dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sudut elevasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sudut elevasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada ΔXYZ siku-siku di Y: sisi depan ∠X adalah YZ (tidak ada huruf X!). Latihan: pakai trik huruf untuk menentukan sisi depan ∠Z pada ΔXYZ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode pelabelan bebas orientasi gambar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum perbandingan untuk dipakai pada bab berikutnya, "Tabel perbandingan sudut baku". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum perbandingan dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat Bab 2 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sudut elevasi, kekeliruan khas pembaca adalah tertukar antara mencatat sudut elevasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan sisi mendatar selalu sebagai sisi samping meski gambarnya diputar.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Mode kalkulator DEG vs RAD tertukar</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan perbedaan nilai drastis sin(30) di mode RAD vs DEG.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyarankan uji cepat sin(30) = 0,5 sebelum mengerjakan soal.</p>
+  <h4>Poin bahasan</h4>
+  <p>DEG: sin(30°) = 0,5; RAD: sin(30) ≈ −0,9880.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Salah mode kalkulator adalah penyebab tunggal terbesar hasil negatif atau tidak masuk akal pada soal segitiga siku-siku (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek layar kalkulator: pastikan muncul 'D' atau 'DEG'. 2. Uji sin(30) → harus 0,5.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada segitiga siku-siku mencari tinggi h = 10 sin 45°, mode RAD memberi 8,51 m (salah 20%!) alih-alih 7,07 m! Latihan: periksa apakah cos(60) = 0,5 pada mode DEG kalkulator Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pada Buku 02 hampir semua soal sudut segitiga memakai derajat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengingatkan kembali peringatan Buku 01 Bab 15 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengganti kalkulator kembali ke DEG setelah mengerjakan soal radian Buku 01.</p>
+  </details>
+  <details>
+  <summary><h3>D. Tertukar pasangan kebalikan sin/csc dan cos/sec</h3></summary>
+  <p><strong>Catatan:</strong> Memberi jembatan keledai huruf awal: S berpasangan dengan C (sin↔csc, cos↔sec).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa melalui contoh 3–4–5.</p>
+  <h4>Poin bahasan</h4>
+  <p>sin ↔ csc; cos ↔ sec; tan ↔ cot.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan fungsi resiprokal selalu mempertemukan satu nama tanpa awalan 'co-' dengan satu nama berawalan 'co-' (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis sin, cos, tan di kiri. 2. Pasangkan sin→csc (bukan sec!), cos→sec (bukan csc!).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila cos θ = 4/5, maka sec θ = 5/4 (bukan csc θ!). Latihan: sebutkan nilai sin θ bila csc θ = 13/5.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jangan dikacaukan dengan pasangan ko-fungsi sin α = cos(90°−α).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan Bab 6A (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan sec θ = 1/sin θ karena sama-sama berawalan 's'.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kesalahan aljabar mencoret 'sin' atau menulis sin(2θ) = 2 sin θ</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa sin, cos, dan tan adalah fungsi (bukan faktor pengali yang bisa dicoret).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bukti angka bahwa sin 60° ≠ 2 sin 30°.</p>
+  <h4>Poin bahasan</h4>
+  <p>sin(30°)/sin(60°) ≠ 30/60; sin(2·30°) = 0,866 ≠ 2(0,5) = 1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol sin θ berarti fungsi sinus dievaluasi pada input θ, sehingga sifat distributif perkalian tidak berlaku pada nama fungsi (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Perlakukan sin θ sebagai satu kesatuan bilangan utuh. 2. Jangan pernah mencoret huruf 'sin' dari pembilang dan penyebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh salah: sin(60°)/60° = sin → tidak bermakna! Nilai sebenarnya ≈ 0,8660/60° ≈ 0,0144/derajat. Latihan: uji dengan angka apakah cos(20° + 40°) = cos 20° + cos 40°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus sudut ganda dan jumlah sudut dipelajari di Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan ketelitian aljabar untuk identitas trigonometri lanjut (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret 'n' pada ekspresi sin(x)/n menjadi 'six' atau mencoret 'sin' di sin(60°)/sin(30°).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Tabel perbandingan sudut baku</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui kolom sudut; Kolom tiga perbandingan; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel perbandingan sudut baku sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menyediakan tabel nilai perbandingan enam fungsi pada sudut-sudut lancip representatif (10°–80° dalam langkah 10°) serta tripel Pythagoras utama.</p>
   <details>
-  <summary><h3>A. Kolom sudut</h3></summary>
-
+  <summary><h3>A. Tabel nilai sin, cos, tan untuk sudut 10° hingga 45°</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan nilai numerik 4 desimal untuk perbandingan cepat tanpa kalkulator.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sudut secara tepat dalam rangkaian tabel perbandingan sudut baku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menampilkan pola naik sin/tan dan turun cos.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom sudut dalam tabel perbandingan sudut baku</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>10°, 20°, 30°, 40°, 45°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom sudut dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — kolom sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan sudut baku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tabel empat desimal diperoleh dari evaluasi standar fungsi trigonometri mode derajat (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom sudut bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pilih baris sudut. 2. Baca kolom sin, cos, atau tan. 3. Periksa batas 0 < sin, cos < 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan sudut baku diambil kasus yang memuat kolom sudut, lalu kolom sudut dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>sin 30° = 0,5000; cos 30° ≈ 0,8660; tan 30° ≈ 0,5774. Latihan: taksir sin 25° menggunakan rata-rata baris 20° dan 30°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel perbandingan sudut baku. Ruang subbab berikutnya ("Kolom tiga perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai eksak akar 30°, 45°, 60° dibahas tuntas di Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom sudut meletakkan bekal bagi seluruh rangkaian tabel perbandingan sudut baku. Ke depan, hasilnya diteruskan ke "Kolom tiga perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel perbandingan sudut baku dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom tiga perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom tiga perbandingan secara tepat dalam rangkaian tabel perbandingan sudut baku. Pada akhir subbab, pembaca sanggup membedakan kolom tiga perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel perbandingan sudut baku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom tiga perbandingan dalam tabel perbandingan sudut baku</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom tiga perbandingan dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (kolom tiga perbandingan) diurai lebih dulu, sebab kekeliruan pada tabel perbandingan sudut baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom tiga perbandingan bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom tiga perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan sudut baku diambil kasus yang memuat kolom tiga perbandingan, lalu kolom tiga perbandingan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom tiga perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom tiga perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel perbandingan sudut baku. Ruang subbab sebelumnya ("Kolom sudut") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sudut" sebagai bekal masuk; tanpa bekal itu, kolom tiga perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel perbandingan sudut baku dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel perbandingan sudut baku. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel perbandingan sudut baku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel perbandingan sudut baku</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan sudut baku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan sudut baku diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan sudut baku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom tiga perbandingan") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom tiga perbandingan" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel perbandingan sudut baku dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel perbandingan sudut baku. Pada akhir subbab, pembaca sanggup membedakan memeriksa ketelitian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel perbandingan sudut baku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel perbandingan sudut baku</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketelitian dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa ketelitian) diurai lebih dulu, sebab kekeliruan pada tabel perbandingan sudut baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketelitian bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketelitian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan sudut baku diambil kasus yang memuat memeriksa ketelitian, lalu memeriksa ketelitian dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketelitian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketelitian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel perbandingan sudut baku. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel perbandingan sudut baku dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian tabel perbandingan sudut baku. Pada akhir subbab, pembaca sanggup membedakan mengukur tinggi tak terjangkau dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel perbandingan sudut baku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam tabel perbandingan sudut baku</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengukur tinggi tak terjangkau sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mengukur tinggi tak terjangkau — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan sudut baku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengukur tinggi tak terjangkau diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengukur tinggi tak terjangkau pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengukur tinggi tak terjangkau dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mengukur tinggi tak terjangkau, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengukur tinggi tak terjangkau yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengukur tinggi tak terjangkau dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan sudut baku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa ketelitian") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengukur tinggi tak terjangkau sebagai bahan mentahnya.</p>
-
+  <p>Alat bantu hitung cepat saat mengerjakan Bab 17–19 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengukur tinggi tak terjangkau rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel perbandingan sudut baku. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membaca nilai sin 40° dari kolom cos 40°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>B. Tabel nilai sin, cos, tan untuk sudut 50° hingga 80°</h3></summary>
+  <p><strong>Catatan:</strong> Melengkapi setengah atas rentang sudut lancip sekaligus memperlihatkan simetri ko-fungsi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian tabel perbandingan sudut baku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi miring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mencocokkan baris 50° dengan 40°, 60° dengan 30°, 70° dengan 20°, 80° dengan 10°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam tabel perbandingan sudut baku</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>sin 60° = cos 30°; tan 70° = 1 / tan 20°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi miring sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisi miring — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan sudut baku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena α + (90° − α) = 90°, nilai baris atas merupakan pencerminan tepat kolom sin–cos dari baris bawah (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi miring diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Untuk sudut > 45°, cek pasangan komplemennya. 2. Tukar kolom sin dan cos.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi miring dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa sisi miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>tan 70° ≈ 2,7475 = 1 / 0,3640 ≈ 1 / tan 20°. Latihan: verifikasi sin 80° = cos 10° ≈ 0,9848.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan sudut baku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sudut lancip kelipatan 10°.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel perbandingan sudut baku untuk dipakai pada bab berikutnya, "Latihan mencari sisi". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi miring sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan mengapa tabel klasik hanya dicetak dari 0° sampai 45° (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tan 80° adalah kebalikan dari tan 20° (sebenarnya tan 10°!).</p>
   </details>
-
+  <details>
+  <summary><h3>C. Tabel enam rasio pada empat tripel Pythagoras utama</h3></summary>
+  <p><strong>Catatan:</strong> Merekap pecahan eksak sin, cos, tan, csc, sec, cot untuk sudut terkecil tiap tripel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan pecahan eksak tanpa pembulatan.</p>
+  <h4>Poin bahasan</h4>
+  <p>(3,4,5), (5,12,13), (8,15,17), (7,24,25).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyajian pecahan eksak memudahkan verifikasi identitas Pythagoras pertama hingga ketiga secara manual (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih tripel. 2. Gunakan sudut di depan kaki terkecil. 3. Baca keenam kolom rasio.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada (7, 24, 25): sin = 7/25, cos = 24/25, tan = 7/24, csc = 25/7, sec = 25/24, cot = 24/7. Latihan: cek bahwa 1 + tan² = sec² pada baris tripel (8, 15, 17).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan pembulatan desimal agar tetap eksak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Rujukan cepat soal tanpa kalkulator Bab 17–18 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar kolom sec dan csc saat menyalin tabel.</p>
+  </details>
+  <details>
+  <summary><h3>D. Cara membaca tabel secara terbalik (interpolasi linear sederhana)</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir sudut θ dari nilai sinus atau tangen yang jatuh di antara dua baris tabel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan proporsi linear di antara dua sudut berdekatan.</p>
+  <h4>Poin bahasan</h4>
+  <p>θ ≈ θ₁ + (θ₂ − θ₁) · (y − y₁) / (y₂ − y₁).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Interpolasi linear memberikan taksiran sudut akurat sekitar 0,1° pada rentang langkah tabel 10° untuk sinus di daerah tengah (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Apit nilai y di antara y₁ dan y₂. 2. Hitung rasio posisi (y − y₁)/(y₂ − y₁). 3. Kalikan dengan jarak sudut (θ₂ − θ₁).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cari θ bila sin θ = 0,42: antara sin 20° (0,3420) dan sin 30° (0,5000); posisi ≈ (0,42 − 0,342)/0,158 ≈ 0,494 → θ ≈ 24,9° (kalkulator: 24,83°!). Latihan: taksir sudut bila cos θ = 0,75.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi kurang akurat dekat 80°–90° untuk tangen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan intuisi penaksiran nilai antara Buku 03 Bab 16 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan interpolasi linear secara membabi buta pada tan 75°–89°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengapa tabel 0°–45° cukup untuk seluruh segitiga siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum keanggunan simetri ko-fungsi sehingga tidak perlu menyimpan data ganda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengubah setiap pencarian sudut θ > 45° menjadi 90° − θ ≤ 45°.</p>
+  <h4>Poin bahasan</h4>
+  <p>f(θ) = co-f(90° − θ).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penghematan tabel melalui identitas ko-fungsi telah menjadi prinsip penyusunan tabel astronomi dan trigonometri selama berabad-abad (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bila sudut > 45°, hitung komplemennya β = 90° − θ. 2. Baca ko-fungsi dari β.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk mencari sin 68°, cukup cari cos 22° ≈ 0,9272. Latihan: nyatakan cot 77° dan sec 53° memakai sudut ≤ 45°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus sudut lancip.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup konseptual Bab 16 sebelum masuk paket latihan Bab 17–18 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengganti nama fungsi ke ko-fungsi saat mengganti sudut ke 90° − θ.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Latihan mencari sisi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui soal sinus; Soal tangen; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan mencari sisi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Kumpulan latihan terstruktur mencari sisi hilang pada segitiga tunggal, segitiga bertumpuk, dan bangun datar beraturan.</p>
   <details>
-  <summary><h3>A. Soal sinus</h3></summary>
-
+  <summary><h3>A. Latihan dasar satu segitiga (variasi sin, cos, tan)</h3></summary>
+  <p><strong>Catatan:</strong> Paket latihan campuran variabel di pembilang maupun penyebut dengan variasi orientasi gambar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sinus secara tepat dalam rangkaian latihan mencari sisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal sinus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan sendiri rasio yang tepat sebelum menghitung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sinus dalam latihan mencari sisi</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>SOH–CAH–TOA.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal sinus dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal sinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mencari sisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pencampuran soal pembilang dan penyebut menguji penguasaan aljabar Bab 10 secara nyata (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal sinus bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal sinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Labeli d, s, m. 2. Tulis persamaan rasio. 3. Selesaikan dan uji kewajaran (miring > kaki).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mencari sisi diambil kasus yang memuat soal sinus, lalu soal sinus dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal sinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal sinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ∠A = 28°, sisi samping = 14 m → hipotenusa c = 14 / cos 28° ≈ 15,86 m. Latihan: cari sisi depan dan miring bila samping = 9 cm dan θ = 62°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mencari sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal tangen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan pembulatan dua angka di belakang koma.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sinus meletakkan bekal bagi seluruh rangkaian latihan mencari sisi. Ke depan, hasilnya diteruskan ke "Soal tangen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan mencari sisi dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan utama Bab 10 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal sinus, kekeliruan khas pembaca adalah tertukar antara soal sinus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai nilai hasil pembulatan sisi kedua untuk sisi ketiga.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal tangen</h3></summary>
-
+  <summary><h3>B. Latihan melengkapi dua sisi dari satu rasio eksak dan satu sisi</h3></summary>
+  <p><strong>Catatan:</strong> Soal gabungan Bab 8C dan Bab 10 tanpa menggunakan kalkulator.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tangen secara tepat dalam rangkaian latihan mencari sisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tangen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memakai bentuk pecahan eksak dan akar sederhana.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tangen dalam latihan mencari sisi</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>tan θ = 3/4, depan = 15 ⇒ samping = 20, miring = 25.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tangen, dibaca persis dalam pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — soal tangen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mencari sisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menyelesaikan segitiga memakai faktor skala kesebangunan lebih cepat dan eksak dibandingkan invers sudut (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tangen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tangen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Bangun segitiga bantu dari rasio diketahui. 2. Tentukan faktor skala k = sisi_nyata / sisi_bantu. 3. Kalikan dua sisi lain dengan k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mencari sisi yang memuat soal tangen: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada soal tangen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tangen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tangen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika cos θ = 5/13 dan hipotenusa = 39 cm, faktor skala k = 39/13 = 3, sehingga samping = 15 cm dan depan = 36 cm! Latihan: cari dua sisi lainnya bila sin θ = 8/17 dan miring = 51 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sisi. Ruang subbab sebelumnya ("Soal sinus") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai kalkulator sama sekali.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sinus" sebagai bekal masuk; tanpa bekal itu, soal tangen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan mencari sisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan mencari sisi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan mencari sisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mencari sisi yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sisi. Ruang subbab sebelumnya ("Soal tangen") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tangen" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan mencari sisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan mencari sisi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mencari sisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mencari sisi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sisi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan pemahaman rasio sebagai kesebangunan (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung sudut dengan arctan lalu membulatkan sehingga kehilangan jawaban eksak bulat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>C. Latihan segitiga siku-siku bertumpuk</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sisi akhir yang terhubung melalui dua segitiga siku-siku berbagi satu sisi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian latihan mencari sisi. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi miring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan mencari sisi.</p>
-
+  <p>Menuliskan solusi dalam bentuk simbolis dulu sebelum substitusi desimal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam latihan mencari sisi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>x = (k · f₁(α)) · f₂(β).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi miring dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada latihan mencari sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menyimpan ekspresi simbolis sampai langkah terakhir mencegah galat pembulatan bertahap (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi miring bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi miring dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pisahkan Δ₁ dan Δ₂. 2. Nyatakan sisi penghubung dalam data asli. 3. Substitusikan ke Δ₂.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mencari sisi diambil kasus yang memuat memeriksa sisi miring, lalu memeriksa sisi miring dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi miring dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi miring harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada ΔABC siku-siku di C dengan garis tinggi CD, jika AB = 20 dan ∠A = 35°, maka AC = 20 cos 35° dan CD = AC sin 35° = 20 cos 35° sin 35° ≈ 9,40. Latihan: cari panjang segmen AD.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sisi. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi semua titik terletak pada satu bidang datar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan mencari sisi untuk dipakai pada bab berikutnya, "Latihan mencari sudut". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan mencari sisi dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan langsung Bab 2E (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan AC terlebih dahulu sebelum mengalikannya dengan sin 35°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Latihan menghitung keliling dan luas persegi panjang/jajaran genjang</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan sin dan cos untuk menemukan lebar dan tinggi dari diagonal dan sudut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung luas dari sisi miring dan sudut alas.</p>
+  <h4>Poin bahasan</h4>
+  <p>L = p·l = d² sin θ cos θ; L_jg = a·b·sin θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap bangun datar miring dengan sudut lancip diketahui dapat dipecah garis tingginya menjadi segitiga siku-siku (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tarik garis tinggi tegak lurus alas. 2. Hitung tinggi t = b·sin θ. 3. Gunakan rumus luas bangun datar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jajaran genjang bersisi 10 cm dan 7 cm dengan sudut apit 40° memiliki tinggi 7 sin 40° ≈ 4,50 cm dan luas 10 × 4,50 = 45,00 cm². Latihan: cari luas dan keliling persegi panjang berdiagonal 20 cm dengan sudut 30°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas rumus luas segitiga Heron.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas aplikasi geometri bidang Buku 02 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan dua sisi jajaran genjang langsung tanpa sin θ.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan apotema dan luas segi-n beraturan</h3></summary>
+  <p><strong>Catatan:</strong> Memecah segi-n beraturan menjadi 2n segitiga siku-siku kongruen untuk menghitung apotema dan luas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan sudut pusat separuh π/n (atau 180°/n).</p>
+  <h4>Poin bahasan</h4>
+  <p>a = R cos(180°/n); s = 2R sin(180°/n); L = (1/2) n s a.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap sisi segi-n beraturan berjari-jari luar R membentuk segitiga sama kaki bersudut puncak 360°/n yang terbagi dua oleh apotema (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung sudut separuh = 180°/n. 2. Cari apotema a dan setengah sisi s/2. 3. Hitung luas total 2n segitiga siku-siku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Segi enam beraturan (n = 6) dengan R = 10 cm: 180°/6 = 30° → s = 20 sin 30° = 10 cm, a = 10 cos 30° ≈ 8,66 cm, luas ≈ 259,81 cm². Latihan: hitung keliling segi delapan beraturan (n = 8) dengan R = 12 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memanfaatkan segitiga siku-siku di dalam lingkaran.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pembagian lingkaran Buku 01 Bab 14E dengan trigonometri Buku 02 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan 360°/n alih-alih 180°/n saat menghitung setengah sisi.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Latihan mencari sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui soal kosinus balik; Soal tangen balik; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan mencari sudut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Kumpulan latihan khusus memakai sin⁻¹, cos⁻¹, dan tan⁻¹ untuk menentukan sudut dalam geometri bidang, bayangan, dan tangga.</p>
   <details>
-  <summary><h3>A. Soal kosinus balik</h3></summary>
-
+  <summary><h3>A. Latihan dasar mencari sudut dari dua sisi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kedua sudut lancip sekaligus mengecek jumlahnya tepat 90°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kosinus balik secara tepat dalam rangkaian latihan mencari sudut. Pada akhir subbab, pembaca sanggup membedakan soal kosinus balik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan mencari sudut.</p>
-
+  <p>Menyajikan hasil dalam derajat desimal maupun DMS.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kosinus balik dalam latihan mencari sudut</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>θ = f⁻¹(rasio).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal kosinus balik dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — soal kosinus balik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mencari sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap pasang sisi segitiga siku-siku menentukan tepat satu sudut lancip (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal kosinus balik bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal kosinus balik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Labeli kedua sisi diketahui. 2. Pilih sin⁻¹, cos⁻¹, atau tan⁻¹. 3. Hitung sudut kedua dengan 90° − α.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mencari sudut diambil kasus yang memuat soal kosinus balik, lalu soal kosinus balik dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal kosinus balik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal kosinus balik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kaki 7 cm dan miring 20 cm → sin⁻¹(7/20) ≈ 20,49°, sudut lainnya 69,51°. Latihan: cari kedua sudut lancip bila kedua kaki adalah 11 cm dan 14 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan mencari sudut. Ruang subbab berikutnya ("Soal tangen balik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mode kalkulator wajib DEG.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kosinus balik meletakkan bekal bagi seluruh rangkaian latihan mencari sudut. Ke depan, hasilnya diteruskan ke "Soal tangen balik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan mencari sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal tangen balik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tangen balik secara tepat dalam rangkaian latihan mencari sudut. Pada akhir subbab, pembaca sanggup membedakan soal tangen balik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan mencari sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tangen balik dalam latihan mencari sudut</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tangen balik dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (soal tangen balik) diurai lebih dulu, sebab kekeliruan pada latihan mencari sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tangen balik bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tangen balik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan mencari sudut diambil kasus yang memuat soal tangen balik, lalu soal tangen balik dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tangen balik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tangen balik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sudut. Ruang subbab sebelumnya ("Soal kosinus balik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kosinus balik" sebagai bekal masuk; tanpa bekal itu, soal tangen balik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan mencari sudut dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan mencari sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan mencari sudut</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan mencari sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mencari sudut yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sudut. Ruang subbab sebelumnya ("Soal tangen balik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tangen balik" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan mencari sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan mencari sudut</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan mencari sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan mencari sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat sudut elevasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut elevasi secara tepat dalam rangkaian latihan mencari sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sudut elevasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut elevasi dalam latihan mencari sudut</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sudut elevasi, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat sudut elevasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan mencari sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sudut elevasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sudut elevasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan mencari sudut yang memuat mencatat sudut elevasi: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat sudut elevasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sudut elevasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sudut elevasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan mencari sudut. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat sudut elevasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan mencari sudut untuk dipakai pada bab berikutnya, "Soal cerita tinggi menara". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 11 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sudut elevasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membulatkan rasio 7/20? Tidak masalah di sini (0,35 eksak), tetapi hati-hati untuk 7/19!</p>
   </details>
-
+  <details>
+  <summary><h3>B. Latihan mencari sudut dari identitas dua syarat</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan sudut θ yang memenuhi syarat seperti sin θ = 2 cos θ.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengubah persamaan sin/cos menjadi tan θ = k lalu memakai tan⁻¹.</p>
+  <h4>Poin bahasan</h4>
+  <p>sin θ = k cos θ ⇒ tan θ = k ⇒ θ = tan⁻¹(k).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membagi kedua ruas dengan cos θ (sah karena cos θ > 0 untuk sudut lancip) mengubah persamaan menjadi tangen tunggal (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi kedua ruas dengan cos θ. 2. Sederhanakan menjadi tan θ = k. 3. Terapkan tan⁻¹(k).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sin θ = 2 cos θ pada segitiga siku-siku, maka tan θ = 2 ⇒ θ = tan⁻¹(2) ≈ 63,43°. Latihan: tentukan θ bila 3 sin θ = 5 cos θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus domain (0°, 90°).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkenalkan sedikit persamaan trigonometri dasar menuju Buku 14 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menguadratkan kedua ruas alih-alih langsung membagi dengan cos θ.</p>
+  </details>
+  <details>
+  <summary><h3>C. Latihan mencari sudut pada belah ketupat dan trapesium sama kaki</h3></summary>
+  <p><strong>Catatan:</strong> Memecah diagonal belah ketupat dan garis tinggi trapesium untuk memperoleh sudut dalamnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengenali dua pasang segitiga siku-siku kongruen di tiap bangun.</p>
+  <h4>Poin bahasan</h4>
+  <p>tan(θ/2) = d₁ / d₂ (belah ketupat).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diagonal belah ketupat berpotongan tegak lurus dan membelah sudut puncak menjadi dua sama besar (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar kedua diagonal atau dua garis tinggi. 2. Isolasi satu segitiga siku-siku. 3. Cari setengah sudut lalu kalikan 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Belah ketupat dengan diagonal 12 cm dan 16 cm membentuk segitiga siku-siku (6, 8, 10) → setengah sudut = tan⁻¹(6/8) ≈ 36,87° → sudut lancip penuh ≈ 73,74°! Latihan: cari sudut alas trapesium sama kaki dengan alas atas 10, bawah 18, dan tinggi 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ingat sudut tumpul belah ketupat adalah 180° − 73,74° = 106,26°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas latihan sudut ke bangun segi empat (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan hasil tan⁻¹(6/8) dengan 2 pada belah ketupat.</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan evaluasi sudut dari gradien dan koordinat dua titik</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan sudut inklinasi garis yang melalui (x₁, y₁) dan (x₂, y₂).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung Δy dan Δx lalu menerapkan tan⁻¹(|Δy/Δx|).</p>
+  <h4>Poin bahasan</h4>
+  <p>θ = tan⁻¹(|(y₂ − y₁) / (x₂ − x₁)|).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut lancip yang dibentuk garis bergradien positif m terhadap sumbu-x adalah tan⁻¹(m) (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Δy = y₂ − y₁ dan Δx = x₂ − x₁. 2. Hitung rasio kemiringan. 3. Terapkan tan⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Garis melalui (1, 2) dan (6, 5) memiliki Δy = 3, Δx = 5 → sudut = tan⁻¹(3/5) ≈ 30,96°. Latihan: cari sudut kemiringan garis melalui (0, 0) dan (4, 9).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Garis bergradien negatif cukup dibahas sudut lancip terhadap horizontalnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke geometri analitik dan vektor (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik Δx/Δy saat menghitung kemiringan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan membaca sudut pandang dan kemiringan layar/bidang</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis soal praktis sudut kamera, lampu sorot, dan kemiringan bidang miring.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan sudut setengah bukaan kerucut cahaya dari lebar sorotan dan jarak.</p>
+  <h4>Poin bahasan</h4>
+  <p>tan(θ/2) = (lebar/2) / jarak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bukaan total suatu berkas sorot simetris sama dengan dua kali sudut segitiga siku-siku yang dibentuk sumbu tengah dan tepi sorot (Stewart dkk., 2016, Bab 6.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi dua lebar total sorotan. 2. Gunakan tan⁻¹ untuk setengah sudut. 3. Kalikan 2 untuk sudut bukaan penuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lampu sorot pada jarak 8 m membentuk lingkaran cahaya berdiameter 4 m (jari-jari 2 m): setengah sudut = tan⁻¹(2/8) ≈ 14,04°, sudut bukaan total ≈ 28,07°. Latihan: hitung sudut bukaan kamera bila bidang pandang selebar 6 m pada jarak 5 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model optik berkas lurus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup latihan invers Bab 18 (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghitung tan⁻¹(4/8) tanpa membagi dua lebar lingkaran cahaya.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 19: Soal cerita tinggi menara</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui membaca jarak pengamat; Membaca sudut elevasi; Menghitung tinggi; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita tinggi menara sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Kumpulan masalah terpadu penentuan tinggi menara, gedung, tebing, dan pesawat menggunakan elevasi, depresi, dan dua titik pengamatan.</p>
   <details>
-  <summary><h3>A. Membaca jarak pengamat</h3></summary>
-
+  <summary><h3>A. Mengukur tinggi menara dari satu titik pengamatan</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan perhitungan klasik tinggi menara lengkap dengan tinggi mata pengamat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jarak pengamat secara tepat dalam rangkaian soal cerita tinggi menara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca jarak pengamat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung tinggi menara dan jarak miring pandang ke puncak sekaligus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca jarak pengamat dalam soal cerita tinggi menara</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>H = h_mata + d·tan θ; L = d / cos θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca jarak pengamat, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (membaca jarak pengamat) diurai lebih dulu, sebab kekeliruan pada soal cerita tinggi menara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model standar survei menggunakan klinometer menggabungkan tinggi instrumen (tripod/mata) dengan kenaikan d·tan θ (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca jarak pengamat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca jarak pengamat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Sketsa menara dan pengamat. 2. Hitung kenaikan Δh = d·tan θ. 3. Tambahkan tinggi mata/tripod.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita tinggi menara yang memuat membaca jarak pengamat: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada membaca jarak pengamat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca jarak pengamat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca jarak pengamat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tripod setinggi 1,5 m berdiri 35 m dari menara; elevasi puncak 48° → tinggi menara = 1,5 + 35 tan 48° ≈ 40,37 m. Latihan: cari jarak lurus dari lensa tripod ke puncak menara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita tinggi menara. Ruang subbab berikutnya ("Membaca sudut elevasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi menara tegak lurus tanah datar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca jarak pengamat meletakkan bekal bagi seluruh rangkaian soal cerita tinggi menara. Ke depan, hasilnya diteruskan ke "Membaca sudut elevasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan penuh Bab 12A & 12D (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca jarak pengamat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa menambahkan tinggi tripod 1,5 m.</p>
   </details>
-
   <details>
-  <summary><h3>B. Membaca sudut elevasi</h3></summary>
-
+  <summary><h3>B. Mengukur tinggi menara dengan dua pengamatan segaris</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan kasus klasik di mana jarak ke kaki menara terhalang sungai atau pagar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca sudut elevasi secara tepat dalam rangkaian soal cerita tinggi menara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca sudut elevasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan rumus tertutup h = Δd / (cot α − cot β).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca sudut elevasi dalam soal cerita tinggi menara</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>h = Δd / (cot α − cot β) untuk α ≤ β (α lebih kecil dari β).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca sudut elevasi sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — membaca sudut elevasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita tinggi menara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua pengukuran elevasi terpisah jarak Δd pada garis lurus menuju kaki menara menghilangkan variabel jarak tak diketahui x (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca sudut elevasi diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca sudut elevasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis x + Δd = h cot α dan x = h cot β. 2. Kurangkan kedua persamaan. 3. Selesaikan untuk h.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca sudut elevasi dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada membaca sudut elevasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca sudut elevasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca sudut elevasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pengamat berjalan 40 m mendekati menara sehingga elevasi naik dari 24° ke 38°: h = 40 / (cot 24° − cot 38°) = 40 / (2,2460 − 1,2799) ≈ 41,40 m! Latihan: cari pula jarak tersisa x dari posisi kedua ke kaki menara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita tinggi menara. Ruang subbab sebelumnya ("Membaca jarak pengamat") dan subbab berikutnya ("Menghitung tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kedua titik pengamatan harus sejajar elevasi tanah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jarak pengamat" sebagai bekal masuk; tanpa bekal itu, membaca sudut elevasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca sudut elevasi sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung Bab 12E (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca sudut elevasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita tinggi menara. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis h = Δd tan(β − α) yang salah secara aljabar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung tinggi</h3></summary>
-
+  <summary><h3>C. Menentukan tinggi antena di atas gedung bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Memakai dua sudut elevasi dari satu titik pengamatan (ke dasar antena dan ke puncak antena).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung tinggi secara tepat dalam rangkaian soal cerita tinggi menara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung selisih dua tinggi h_antena = d(tan β − tan α).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung tinggi dalam soal cerita tinggi menara</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>h_antena = d (tan β − tan α).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung tinggi dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — menghitung tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita tinggi menara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengukuran objek bertumpuk di atas bangunan dilakukan dengan mengurangkan elevasi dasar dari elevasi puncak pada jarak mendatar d yang sama (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung tinggi bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Hitung tinggi gedung d·tan α. 2. Hitung tinggi total d·tan β. 3. Kurangkan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita tinggi menara diambil kasus yang memuat menghitung tinggi, lalu menghitung tinggi dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari jarak 50 m, atap gedung terlihat di 32° dan ujung tiang bendera di 41°: tinggi tiang = 50(tan 41° − tan 32°) ≈ 50(0,8693 − 0,6249) ≈ 12,22 m! Latihan: hitung berapa meter tinggi tiang jika sudut puncaknya 45°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita tinggi menara. Ruang subbab sebelumnya ("Membaca sudut elevasi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tiang harus berada tepat di garis vertikal tepi gedung menghadap pengamat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca sudut elevasi" sebagai bekal masuk; tanpa bekal itu, menghitung tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita tinggi menara dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Variasi penting pada soal survei menara (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung tinggi, kekeliruan khas pembaca adalah tertukar antara menghitung tinggi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung 50 tan(41° − 32°) = 50 tan 9° ≈ 7,92 m (salah!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Pengamatan dari puncak gedung ke dua objek di tanah</h3></summary>
+  <p><strong>Catatan:</strong> Memakai dua sudut depresi berbeda untuk mencari jarak pemisah di antara dua mobil atau kapal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita tinggi menara. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita tinggi menara.</p>
-
+  <p>Menghitung d_jarak = H(cot α − cot β).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita tinggi menara</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>d_jarak = H (cot α − cot β) untuk α ≤ β (α lebih kecil dari β).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita tinggi menara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengubah kedua sudut depresi menjadi sudut elevasi dari tanah mempermudah sketsa dan mencegah salah penempatan sudut (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pindahkan sudut depresi α dan β ke posisi tanah. 2. Hitung x_jauh = H/tan α dan x_dekat = H/tan β. 3. Kurangkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari tebing setinggi 80 m, dua kapal segaris terlihat pada depresi 20° dan 35°: jarak antarkapal = 80/tan 20° − 80/tan 35° ≈ 219,80 − 114,25 = 105,55 m. Latihan: berapa jarak kapal terdekat ke dasar tebing?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita tinggi menara. Ruang subbab sebelumnya ("Menghitung tinggi") dan subbab berikutnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Objek dianggap berada di satu garis arah pandang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung tinggi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengukur tinggi tak terjangkau", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Membalik peran sudut pada Bab 19B (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita tinggi menara. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap sudut depresi lebih besar berarti objek lebih jauh.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mengukur tinggi tak terjangkau</h3></summary>
-
+  <summary><h3>E. Pengukuran dari jendela gedung ke dasar dan puncak menara seberang</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan sudut depresi ke dasar menara (untuk mencari lebar jalan d) dengan sudut elevasi ke puncak menara.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengukur tinggi tak terjangkau secara tepat dalam rangkaian soal cerita tinggi menara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengukur tinggi tak terjangkau tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan dua segitiga siku-siku yang berbagi sisi mendatar d.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengukur tinggi tak terjangkau dalam soal cerita tinggi menara</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>d = h_jendela / tan α; H_menara = h_jendela + d·tan β.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengukur tinggi tak terjangkau, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — mengukur tinggi tak terjangkau — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita tinggi menara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Mengetahui ketinggian pengamat h_jendela cukup untuk menentukan baik jarak antarbangunan maupun tinggi total menara di seberangnya (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengukur tinggi tak terjangkau.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengukur tinggi tak terjangkau, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cari lebar jalan d dari sudut depresi α ke dasar menara. 2. Gunakan d dan sudut elevasi β untuk mencari tinggi tambahan di atas jendela. 3. Jumlahkan dengan h_jendela.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita tinggi menara yang memuat mengukur tinggi tak terjangkau: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mengukur tinggi tak terjangkau baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengukur tinggi tak terjangkau diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengukur tinggi tak terjangkau, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari jendela setinggi 18 m, dasar menara di seberang berdepresi 25° (d = 18/tan 25° ≈ 38,60 m) dan puncaknya berelevasi 40° (tambahan 38,60 tan 40° ≈ 32,39 m) → H_menara ≈ 50,39 m! Latihan: cari jarak miring dari jendela ke puncak menara.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita tinggi menara. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas ketidakpastian pengukuran klinometer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mengukur tinggi tak terjangkau kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Puncak variasi soal menara sebelum studi kasus lereng Bab 20 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengukur tinggi tak terjangkau ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira sudut depresi ke dasar dan elevasi ke puncak menggunakan tinggi gedung yang sama.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisi miring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian soal cerita tinggi menara. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisi miring — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam soal cerita tinggi menara</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi miring sebagaimana dirumuskan pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (memeriksa sisi miring) diurai lebih dulu, sebab kekeliruan pada soal cerita tinggi menara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi miring diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi miring dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa sisi miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita tinggi menara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengukur tinggi tak terjangkau") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengukur tinggi tak terjangkau" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita tinggi menara untuk dipakai pada bab berikutnya, "Kajian kasus pengukuran lereng bukit". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi miring sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisi miring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita tinggi menara. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 20: Kajian kasus pengukuran lereng bukit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perbandingan Trigonometri dan Segitiga Siku-Siku" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui membaca data lapangan; Menyusun segitiga bantu; Menghitung kemiringan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pengukuran lereng bukit sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Studi kasus terpadu survei topografi lereng bukit: profil kemiringan, jarak miring vs horizontal, persen gradien, elevasi puncak, dan evaluasi galat ukur.</p>
   <details>
-  <summary><h3>A. Membaca data lapangan</h3></summary>
-
+  <summary><h3>A. Data survei lapangan dan sketsa profil lereng</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan parameter survei: tiga segmen lereng berurutan dengan panjang lintasan miring dan sudut kemiringan masing-masing.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data lapangan secara tepat dalam rangkaian kajian kasus pengukuran lereng bukit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data lapangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memetakan segmen miring menjadi pasangan (Δx, Δy) mendatar dan vertikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data lapangan dalam kajian kasus pengukuran lereng bukit</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Segmen 1: L₁=80 m, θ₁=12°; Segmen 2: L₂=120 m, θ₂=20°; Segmen 3: L₃=60 m, θ₃=8°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data lapangan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — membaca data lapangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran lereng bukit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Survei jalur pendakian atau jalan pegunungan mencatat panjang pita ukur miring L_i beserta sudut klinometer θ_i pada tiap segmen seragam (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data lapangan diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data lapangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gambar profil bertahap dari dasar ke puncak. 2. Pisahkan tiap segmen menjadi satu segitiga siku-siku. 3. Susun tabel kolom (L, θ, Δx, Δy).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data lapangan dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada membaca data lapangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data lapangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data lapangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk segmen 1 (80 m, 12°): Δx₁ = 80 cos 12° ≈ 78,25 m; Δy₁ = 80 sin 12° ≈ 16,63 m. Latihan: hitung Δx₂ dan Δy₂ untuk segmen 2 (120 m, 20°).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pengukuran lereng bukit dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun segitiga bantu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup survei azimut belokan horizontal (hanya potongan vertikal 2D).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data lapangan meletakkan bekal bagi seluruh rangkaian kajian kasus pengukuran lereng bukit. Ke depan, hasilnya diteruskan ke "Menyusun segitiga bantu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data lapangan sebagai bahan mentahnya.</p>
-
+  <p>Integrasi penuh Bab 3, 4, dan 10 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data lapangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengukuran lereng bukit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan total panjang miring L₁ + L₂ + L₃ sebagai jarak horizontal pada peta.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun segitiga bantu</h3></summary>
-
+  <summary><h3>B. Menghitung elevasi total puncak dan jarak peta mendatar</h3></summary>
+  <p><strong>Catatan:</strong> Menjumlahkan seluruh komponen Δx dan Δy untuk memperoleh posisi akhir puncak relatif terhadap dasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun segitiga bantu secara tepat dalam rangkaian kajian kasus pengukuran lereng bukit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun segitiga bantu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung sudut kemiringan rata-rata (efektif) dari dasar langsung ke puncak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun segitiga bantu dalam kajian kasus pengukuran lereng bukit</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>X_tot = ∑ Δx_i; Y_tot = ∑ Δy_i; θ_rata = tan⁻¹(Y_tot / X_tot).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun segitiga bantu sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun segitiga bantu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran lereng bukit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak peta datar X_tot selalu lebih pendek daripada panjang lintasan berjalan L_tot karena cos θ_i < 1 pada setiap segmen miring (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun segitiga bantu diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun segitiga bantu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung Δx_i dan Δy_i tiap segmen. 2. Jumlahkan masing-masing kolom. 3. Hitung θ_rata = tan⁻¹(Y_tot/X_tot) — bukan rata-rata aritmetika sudut!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun segitiga bantu dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada menyusun segitiga bantu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun segitiga bantu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun segitiga bantu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hasil total: X_tot ≈ 78,25 + 112,76 + 59,42 = 250,43 m; Y_tot ≈ 16,63 + 41,04 + 8,35 = 66,02 m; L_tot = 260 m; θ_rata = tan⁻¹(66,02/250,43) ≈ 14,77°! Latihan: bandingkan θ_rata tersebut dengan rata-rata biasa (12 + 20 + 8)/3 = 13,33°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pengukuran lereng bukit. Ruang subbab sebelumnya ("Membaca data lapangan") dan subbab berikutnya ("Menghitung kemiringan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbedaan θ_rata berbobot panjang vs rata-rata aritmetika sangat penting.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data lapangan" sebagai bekal masuk; tanpa bekal itu, menyusun segitiga bantu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung kemiringan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun segitiga bantu sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan Bab 11 dan analisis vektor 2D awal (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun segitiga bantu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengukuran lereng bukit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perbandingan demi-sami-desa pada segitiga siku-siku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan langsung persentase kemiringan ketiga segmen.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung kemiringan</h3></summary>
-
+  <summary><h3>C. Persentase kemiringan jalan dan evaluasi batas kendaraan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah sudut tiap segmen menjadi persentase tanjakan (100% × tan θ_i) dan membandingkannya dengan standar jalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kemiringan secara tepat dalam rangkaian kajian kasus pengukuran lereng bukit. Pada akhir subbab, pembaca sanggup membedakan menghitung kemiringan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pengukuran lereng bukit.</p>
-
+  <p>Menilai segmen mana yang paling curam dan memerlukan penggalian/kelokan (switchback).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung kemiringan dalam kajian kasus pengukuran lereng bukit</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Grade (%) = 100 × tan θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung kemiringan, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menghitung kemiringan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran lereng bukit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam rekayasa jalan, kemiringan dinyatakan sebagai persen tan θ = rise/run × 100% (Abramson, 2015, Bab 7.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung kemiringan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung kemiringan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung tan θ_i tiap segmen. 2. Kalikan 100%. 3. Tandai segmen yang melampaui ambang batas (misal 15%).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengukuran lereng bukit yang memuat menghitung kemiringan: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada menghitung kemiringan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung kemiringan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung kemiringan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Segmen 1: 21,26%; Segmen 2: 36,40% (sangat curam!); Segmen 3: 14,05%. Jika batas jalan aman adalah 12%, diperlukan lintasan kelok sepanjang minimal 66,02/0,12 ≈ 550 m! Latihan: hitung panjang lintasan miring untuk grade tepat 10% pada kenaikan 66 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pengukuran lereng bukit. Ruang subbab sebelumnya ("Menyusun segitiga bantu") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya analisis geometri dasar tanpa aspek geoteknik tanah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun segitiga bantu" sebagai bekal masuk; tanpa bekal itu, menghitung kemiringan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 5D dan Bab 14C (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung kemiringan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung grade memakai sin θ bukan tan θ.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Analisis sensitivitas galat pembacaan klinometer ±1°</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung seberapa jauh elevasi puncak bergeser bila sudut tiap segmen meleset ±1°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pengukuran lereng bukit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan hasil Y_tot pada θ_i + 1° dan θ_i − 1°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pengukuran lereng bukit</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>ΔY ≈ ∑ L_i · cos θ_i · (π/180 rad).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pengukuran lereng bukit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada pita ukur sepanjang 260 m, kesalahan sistematis klinometer sebesar ±1° menggeser perhitungan elevasi puncak sekitar ±4,4 meter (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung ulang Y_tot memakai sudut +1° pada ketiga segmen. 2. Bandingkan selisihnya dengan nilai nominal 66,02 m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada sudut (+1°): 80 sin 13° + 120 sin 21° + 60 sin 9° ≈ 18,00 + 43,00 + 9,39 = 70,39 m (+4,37 m!). Latihan: hitung dampak galat −1° pada ketiga segmen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pengukuran lereng bukit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung kemiringan") dan subbab berikutnya ("Memeriksa sisi miring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menekankan pentingnya alat ukur sudut terkalibrasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kemiringan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi miring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
+  <p>Menguatkan kembali hubungan toleransi sudut dengan jarak dari Buku 01 Bab 19E (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengukuran lereng bukit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira galat 1° pada jarak 260 m hanya menggeser tinggi beberapa sentimeter.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa sisi miring</h3></summary>
-
+  <summary><h3>E. Daftar periksa penuntasan Buku 02 dan transisi ke Buku 03</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum kompetensi penuh trigonometri segitiga siku-siku sebelum memperluasnya ke lingkaran satuan di Buku 03.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi miring secara tepat dalam rangkaian kajian kasus pengukuran lereng bukit. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi miring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pengukuran lereng bukit.</p>
-
+  <p>Memverifikasi penguasaan label sisi, enam rasio, Pythagoras, invers, dan aplikasi nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi miring dalam kajian kasus pengukuran lereng bukit</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kesiapan: SOH–CAH–TOA, Pythagoras, resiprokal, invers, dan batas siku-siku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi miring sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa sisi miring — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pengukuran lereng bukit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Buku 02 selesai ketika pembaca dapat menyelesaikan segitiga siku-siku secara tepat tanpa kesalahan label sisi maupun mode kalkulator (Abramson, 2015; Gelfand & Saul, 2001; Stewart dkk., 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi miring diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi miring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cek ulang 1 soal mencari sisi di penyebut. 2. Cek ulang 1 soal invers sudut depresi. 3. Pastikan semua 6 rasio tripel (5, 12, 13) dikuasai di luar kepala.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi miring dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada memeriksa sisi miring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi miring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi miring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Uji akhir: sebuah pesawat terbang lurus pada ketinggian 2 km melintasi pengamat dan 1 menit kemudian berada pada elevasi 30°. Berapakah jarak horizontal pesawat saat itu? (Jawab: 2√3 ≈ 3,46 km). Latihan: hitung kelajuan pesawat dalam km/jam!</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran lereng bukit. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas akhir Buku 02; nilai eksak sudut istimewa dan kuadran I–IV dimulai pada Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi miring kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Dasar Sudut dan Nilai Trigonometri. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi miring sebagai bahan mentahnya.</p>
-
+  <p>Transisi resmi dari Buku 02 ke Buku 03 (Abramson, 2015, Bab 7.2).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisi miring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengukuran lereng bukit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Masuk ke lingkaran satuan Buku 03 sebelum mantap membedakan depan, samping, dan miring.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Verifikasi silang hasil survei dengan teodolit mundur (backsight)</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa konsistensi elevasi puncak dengan melakukan bidikan balik dari puncak ke dasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan selisih elevasi maju dan balik mendekati nol sebagai kendali mutu lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <p>|Δy_maju − Δy_balik| ≤ toleransi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengukuran balik (backsight) dari puncak ke dasar meniadakan sebagian besar galat nol instrumen dan menegaskan kesamaan elevasi dan depresi (Abramson, 2015, Bab 7.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca sudut depresi dari puncak ke titik awal. 2. Hitung tinggi memakai jarak peta X_tot. 3. Bandingkan dengan Y_tot awal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari puncak (X_tot = 250,43 m), bidikan balik memberi depresi 14,90° → Y_balik = 250,43 tan 14,90° ≈ 66,64 m (selisih 0,62 m terhadap 66,02 m). Latihan: hitung nilai rata-rata terbaik dari kedua pengukuran tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode perataan survei geodetik lanjutan berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan sifat kesamaan elevasi–depresi Bab 12C ke penutupan studi kasus (Abramson, 2015, Bab 7.2).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pengukuran balik sehingga galat nol alat ukur tidak pernah terdeteksi.</p>
+  </details>
 </details>
