@@ -148,7 +148,7 @@
   <h4>Poin bahasan</h4><p>Identitas (a + 1)(b + 1) dan perluasannya ke 3 dan k variabel; penerapan pada masalah papan tulis (mengganti a, b dengan a + b + ab). Rujukan: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
   <h4>Definisi &amp; notasi</h4><p>Identitas multivariabel prod_{i=1}^k (x_i + 1) - 1; asosiasi operasi a * b = a + b + ab dengan perkalian biasa pada x_i + 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika sebuah soal memuat operasi x, y -&gt; xy + x + y, geser setiap elemen menjadi z = x + 1 sehingga operasi berubah menjadi perkalian biasa z_1 * z_2. Hasil akhir selalu invarian terhadap urutan penggabungan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika pada papan tertulis 1, 2, 3 dan setiap langkah mengganti dua angka a, b dengan a + b + ab, maka hasil akhir selalu (1+1)(2+1)(3+1) - 1 = 24 - 1 = 23. Latihan: tentukan nilai akhir bila dimulai dari 1/2, 1/3, 1/4, ..., 1/10 dengan operasi a + b + ab.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika pada papan tertulis 1, 2, 3 dan setiap langkah mengganti dua angka a, b dengan a + b + ab, maka hasil akhir selalu (1+1)(2+1)(3+1) - 1 = 24 - 1 = 23. Latihan: tentukan nilai akhir bila dimulai dari 1/3, 1/4, 1/5, ..., 1/12 dengan operasi a + b + ab (cek: 10/3).</p>
   <h4>Batas Cakupan</h4><p>Contoh invarian penuh dibahas pada Bab 13; subbab ini berfokus pada trik aljabar faktorisasi penggeseran (+1).</p>
   <h4>Keterkaitan</h4><p>Dasar dari Bab 1 Subbab A; terhubung langsung ke invarian perkalian Bab 13 Subbab C.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengurangkan 1 kembali setelah menghitung hasil kali seluruh (x_i + 1).</p>
@@ -288,7 +288,7 @@
   <h4>Poin bahasan</h4><p>Transformasi x^n + y^n ke dalam u, v; syarat keberadaan x, y bulat yaitu u^2 - 4v = d^2; pengurutan ukuran v ≤ u^2/4. Rujukan: Larson (1983), ISBN 0-387-90803-X.</p>
   <h4>Definisi &amp; notasi</h4><p>u = x + y, v = xy; akar kuadratik t^2 - ut + v = 0 dengan Delta = u^2 - 4v.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Nyatakan persamaan dalam u dan v. 2. Cari pasangan (u, v) bulat yang memenuhi persamaan dan ketaksamaan u^2 &gt;= 4v. 3. Periksa pasangan mana yang membuat u^2 - 4v berupa kuadrat sempurna di Z. 4. Hitung x, y = (u ± d)/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada x^2 + y^2 + xy = 7 di Z, tulis u^2 - v = 7 sehingga v = u^2 - 7. Syarat u^2 - 4v &gt;= 0 memberi u^2 - 4(u^2 - 7) &gt;= 0 &lt;=&gt; 3u^2 &lt;= 28 &lt;=&gt; |u| &lt;= 3. Uji u in {-3, -2, -1, 0, 1, 2, 3}: nilai (u, v, Delta) memberi Delta = 28 - 3u^2 yang kuadrat sempurna hanya pada u = ±2 (Delta = 16, v = -3) dan u = ±3 (Delta = 1, v = 2). Latihan: temukan seluruh pasangan bulat (x, y) dari hasil tersebut (6 pasangan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada x^2 + y^2 + xy = 7 di Z, tulis u^2 - v = 7 sehingga v = u^2 - 7. Syarat u^2 - 4v &gt;= 0 memberi u^2 - 4(u^2 - 7) &gt;= 0 &lt;=&gt; 3u^2 &lt;= 28 &lt;=&gt; |u| &lt;= 3. Uji u in {-3, -2, -1, 0, 1, 2, 3}: nilai (u, v, Delta) memberi Delta = 28 - 3u^2 yang kuadrat sempurna pada u = ±1 (Delta = 25, v = -6), u = ±2 (Delta = 16, v = -3), dan u = ±3 (Delta = 1, v = 2). Latihan: temukan seluruh pasangan bulat (x, y) dari hasil tersebut (12 pasangan).</p>
   <h4>Batas Cakupan</h4><p>Untuk persamaan derajat &gt; 4 atau asimetris, substitusi (u, v) tidak berlaku dan harus beralih ke Bab 5.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Subbab 4B; menjadi jembatan langsung ke teknik diskriminan di Bab 5 Subbab C.</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah d = sqrt(u^2 - 4v) dan u memiliki paritas sama (walau otomatis sama karena d^2 ≡ u^2 mod 4).</p>
@@ -1294,7 +1294,7 @@
   <h4>Poin bahasan</h4><p>Reduksi dua lapis: lapis 1 (ukuran/diskriminan → rentang [a, b]); lapis 2 (mod 3, 4, 8 → buang 80% kandidat); lapis 3 (uji nilai tersisa). Rujukan: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
   <h4>Definisi &amp; notasi</h4><p>Kombinasi himpunan solusi: S = S_batas irisan S_mod.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Dapatkan batas atas/bawah dengan Bab 5. 2. Hitung residu mod 3, 4, atau 8 yang sah dari persamaan asli. 3. Hanya substitusi nilai di rentang yang memenuhi residu sah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: selesaikan n^2 + 3n + 10 = y^2 di bulat positif dengan cepat. Apit: (n+1)^2 &lt; E &lt; (n+3)^2 untuk n &gt;= 1 sehingga wajib y = n + 2, atau perhatikan n = 6 memberi 64 = 8^2 (satu-satunya!). Dengan mod 4: n^2 + 3n + 2 ≡ (n+1)(n+2) ≡ 0 atau 2 (mod 4). Karena kuadrat tak mungkin 2 (mod 4), n ≡ 2 atau 3 (mod 4) langsung membuang setengah kandidat. Latihan: gabungkan metode apitan kuadrat dan residu mod 4 untuk mencari semua bilangan bulat positif x sehingga x^2 + 5x + 12 = y^2 (cek satu-satunya solusi x = 3, y = 6).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: selesaikan n^2 + 3n + 10 = y^2 di bulat positif dengan cepat. Apit: (n+1)^2 &lt; E &lt; (n+3)^2 untuk n &gt;= 1 sehingga wajib y = n + 2, atau perhatikan n = 6 memberi 64 = 8^2 (satu-satunya!). Dengan mod 4: n^2 + 3n + 2 ≡ (n+1)(n+2) ≡ 0 atau 2 (mod 4). Karena kuadrat tak mungkin 2 (mod 4), kasus n ≡ 0 atau 1 (mod 4) langsung gugur sehingga membuang setengah kandidat (menyisakan hanya n ≡ 2 atau 3 mod 4). Latihan: gabungkan metode apitan kuadrat dan residu mod 4 untuk mencari semua bilangan bulat positif x sehingga x^2 + 5x + 12 = y^2 (cek satu-satunya solusi x = 3, y = 6).</p>
   <h4>Batas Cakupan</h4><p>Pastikan rentang pengecualian N_0 tetap diperiksa terpisah agar solusi kecil tidak terbuang.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan Bab 5 dengan Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menguji mod pada nilai yang tidak memenuhi persamaan asli setelah salah mereduksi tanda.</p>
@@ -1373,22 +1373,22 @@
   <summary><h3>C. Kajian Kasus 2 — Pemetaan klaim eksistensi-konstruksi dan eksperimen kecil</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab 19C adalah kajian kasus 2 — pemetaan klaim eksistensi-konstruksi dan eksperimen kecil dalam kerangka kajian kasus menyeluruh dua klaim olimpiade bilangan. Rujukan utama: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu membedah klaim optimasi dan konstruksi: 'untuk setiap bilangan asli n &gt;= 1, buktikan ada n bilangan bulat positif berurutan yang setiap unsurnya habis dibagi suatu bilangan p^2 dengan p prima, dan konstruksikan contoh eksplisit untuk n = 2'.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi jenis klaim (eksistensi konstruktif); pemilihan alat utama (CRT pada p_i^2); perumusan strategi untuk contoh eksplisit terkecil. Rujukan: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target: blok x + 1, x + 2, ..., x + n sehingga tiap x + i memuat faktor p_i^2.</p>
+  <h4>Tujuan</h4><p>Mampu membedah klaim optimasi dan konstruksi: 'untuk setiap bilangan asli n &gt;= 1, buktikan ada n bilangan bulat positif berurutan yang setiap unsurnya habis dibagi suatu bilangan p^3 dengan p prima, dan konstruksikan contoh eksplisit untuk n = 2'.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi jenis klaim (eksistensi konstruktif); pemilihan alat utama (CRT pada p_i^3); perumusan strategi untuk contoh eksplisit terkecil. Rujukan: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target: blok x + 1, x + 2, ..., x + n sehingga tiap x + i memuat faktor p_i^3.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih n bilangan prima berbeda p_1 &lt; p_2 &lt; ... &lt; p_n. 2. Pastikan modulus m_i = p_i^3 saling koprima berpasangan. 3. Rancang sistem x + i ≡ 0 (mod p_i^3). 4. Uji secara manual untuk n = 2 dengan p_1 = 2 (m_1 = 8), p_2 = 3 (m_2 = 27).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: untuk n = 2 dengan m_1 = 2^3 = 8 dan m_2 = 3^3 = 27, sistemnya x ≡ -1 ≡ 7 (mod 8) dan x ≡ -2 ≡ 25 (mod 27). Solusi terkecil positif adalah x = 79 (karena 79 mod 8 = 7 dan 79 mod 27 = 25). Bloknya adalah (80, 81), dengan 8 | 80 dan 27 | 81! Latihan: cari solusi terkecil untuk urutan terbalik x ≡ -1 (mod 27) dan x ≡ -2 (mod 8) lalu periksa kedua bilangannya (cek: x = 134 memberi (135, 136)).</p>
   <h4>Batas Cakupan</h4><p>Konstruksi CRT untuk pembagi kubik prima p_i^3 menjamin eksistensi tetapi bukan blok terkecil global untuk setiap n; verifikasi tetap dipisahkan dari pembahasan blok terkecil.</p>
   <h4>Keterkaitan</h4><p>Menggunakan alur konstruksi Bab 16 Subbab B.</p>
-  <h4>Kesalahan umum</h4><p>Mengira dua solusi kongruensi x ≡ 3 (mod 4) dan x ≡ 7 (mod 9) memberikan x = 3 * 7 = 21 alih-alih menyelesaikannya secara benar.</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua solusi kongruensi x ≡ 7 (mod 8) dan x ≡ 25 (mod 27) cukup dikalikan langsung alih-alih diselesaikan dengan CRT secara benar.</p>
   </details>
   <details>
   <summary><h3>D. Kajian Kasus 2 — Verifikasi bukti lengkap dan audit kebenaran setiap langkah</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab 19D adalah kajian kasus 2 — verifikasi bukti lengkap dan audit kebenaran setiap langkah dalam kerangka kajian kasus menyeluruh dua klaim olimpiade bilangan. Rujukan utama: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menuliskan bukti formal yang kebal terhadap sanggahan juri, mencakup sifat koprima, jaminan solusi positif, serta bukti tiap elemen tidak prima.</p>
-  <h4>Poin bahasan</h4><p>Pemeriksaan syarat CRT; penulisan bukti eksistensi x &gt; 0; bukti setiap x + i memiliki pembagi sejati p_i dan p_i^2. Rujukan: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk i = 1..n: p_i^2 | (x + i) dan x + i &gt;= p_i^2 &gt; 1.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan syarat CRT; penulisan bukti eksistensi x &gt; 0; bukti setiap x + i memiliki pembagi sejati p_i, p_i^2, dan p_i^3. Rujukan: Andreescu, Andrica, &amp; Feng (2007), ISBN 978-0-8176-4527-4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk i = 1..n: p_i^3 | (x + i) dan x + i &gt;= p_i^3 &gt; 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Nyatakan pemilihan prima p_1, ..., p_n berbeda. 2. Buktikan gcd(p_i^3, p_j^3) = 1 untuk i != j. 3. Panggil CRT untuk menjamin eksistensi solusi x_0 (mod M) dengan M = prod p_i^3, lalu pilih x = x_0 dengan x &gt;= 0 agar x + i &gt;= 1. 4. Verifikasi tiap x + i komposit dan habis dibagi kubik prima p_i^3.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dari x &gt;= 0, diperoleh x + i &gt;= p_i^3 (karena x + i positif dan habis dibagi p_i^3). Karena p_i &gt;= 2, maka p_i^3 &gt;= 8, sehingga tiap bilangan dalam blok berurutan tersebut jelas komposit dan habis dibagi kubik prima berbeda. Latihan: adaptasi bukti audit yang sama untuk syarat n bilangan berurutan yang masing-masing habis dibagi pangkat ke-k prima berbeda.</p>
   <h4>Batas Cakupan</h4><p>Penulisan tidak boleh melewati langkah pembuktian bahwa gcd(p_i^3, p_j^3) = 1.</p>
