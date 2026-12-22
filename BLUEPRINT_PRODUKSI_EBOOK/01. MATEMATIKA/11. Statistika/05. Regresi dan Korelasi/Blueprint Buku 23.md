@@ -4,12 +4,12 @@
 
 <p><strong>Posisi Seri:</strong> 01. Matematika / 11. Statistika / 05. Regresi dan Korelasi (Buku 23).</p>
 <p><strong>Batas Cakupan:</strong> regresi polinomial, transformasi variabel, dan kurva tumbuh nonlinier untuk data tunggal. Regresi linier baku menjadi milik Buku 19 sampai 21, sedangkan optimasi dan pemodelan deterministik menjadi milik cabang Matematika Terapan.</p>
-<p><strong>Ringkasan Dataset Terverifikasi:</strong> Dataset A (Kuadratik pupuk kg/ha vs hasil panen ton/ha, $n=7$, $\hat{y}=2{,}1357+0{,}10125x-0{,}000655x^2$, $R^2=0{,}9989$, $SSE=0{,}0143$, optimum $x^*=77{,}32$ kg/ha dengan $y^*=6{,}05$ ton/ha); Dataset B (Eksponensial, $n=6$, $\ln(y)=2{,}3028+0{,}2999x$, $R^2_{\log}=1{,}0000$, $a=10{,}002$, $b=0{,}2999$, $t_2=2{,}31$); Dataset C (Michaelis-Menten / resiprokal Lineweaver-Burk, $n=5$, $1/y=0{,}1002+3{,}9958(1/x)$, $V_{\max}=9{,}98$, $K_m=39{,}88$); Dataset D (Pemusatan $x_c=x-60$, $\hat{y}=5{,}8529+0{,}02268x_c-0{,}000655x_c^2$, $R^2=0{,}9989$).</p>
+<p><strong>Ringkasan Dataset Terverifikasi:</strong> Dataset A (Kuadratik pupuk kg/ha vs hasil panen ton/ha, $n=7$, $\hat{y}=2{,}0429+0{,}10446x-0{,}000670x^2$, $R^2=0{,}9985$, $SSE=0{,}0186$, optimum $x^*=78{,}00$ kg/ha dengan $y^*=6{,}12$ ton/ha); Dataset B (Eksponensial, $n=6$, $\ln(y)=2{,}3024+0{,}3000x$, $R^2_{\log}=1{,}0000$, $a=9{,}9985$, $b=0{,}3000$, $t_2=2{,}31$); Dataset C (Michaelis-Menten / resiprokal Lineweaver-Burk, $n=5$, $1/y=0{,}1001+4{,}0092(1/x)$, $V_{\max}=9{,}99$, $K_m=40{,}05$); Dataset D (Pemusatan $x_c=x-60$, $\hat{y}=5{,}9000+0{,}02411x_c-0{,}000670x_c^2$, $R^2=0{,}9985$).</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan regresi tak lurus</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memperkenalkan cara mengenali pola melengkung, memahami keterbatasan regresi linear, dan memilih pendekatan nonlinier yang sesuai.</p>
-<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 5 subbab terstruktur mengenai gagasan regresi tak lurus.</p>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 6 subbab terstruktur mengenai gagasan regresi tak lurus.</p>
 <details>
 <summary><h3>A. Pola melengkung pada data</h3></summary>
 <p><strong>Catatan:</strong> Pola melengkung muncul ketika perubahan respons tidak konstan sepanjang rentang prediktor.</p>
@@ -77,7 +77,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Polinomial: $\hat y=\beta_0+\beta_1x+\beta_2x^2$; transformasi: $\ln(\hat y)=\alpha+\beta x$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset A menghasilkan y_hat = 2,1357 + 0,10125x - 0,000655x^2; R^2=0,9989, SSE=0,0143, dengan puncak x*=77,32 kg/ha dan y*=6,05 ton/ha. Dataset B memiliki ln(y)=2,3028 + 0,2999x (R^2_log=1,0000), a=10,002, b=0,2999, t_2=2,31. <strong>Latihan pembaca (1C):</strong> Untuk x=[0,1,2,3] dan y=[4,6,9,14], bandingkan secara konseptual model kuadratik dengan model log respons.</p>
+<p>Dataset A menghasilkan y_hat = 2,1357 + 0,10125x - 0,000655x^2; R^2=0,9989, SSE=0,0143, dengan puncak x*=77,32 kg/ha dan y*=6,05 ton/ha. Dataset B memiliki ln(y)=2,3024 + 0,3000x (R^2_log=1,0000), a=9,9985, b=0,3000, t_2=2,31. <strong>Latihan pembaca (1C):</strong> Untuk x=[0,1,2,3] dan y=[4,6,9,14], bandingkan secara konseptual model kuadratik dengan model log respons.</p>
 <h4>Batas Cakupan</h4>
 <p>Transformasi dapat mengubah bobot kesalahan dan memerlukan interpretasi kembali pada skala asli.</p>
 <h4>Keterkaitan</h4>
@@ -131,15 +131,40 @@
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak merinci inferensi, pemilihan otomatis, atau validasi model tingkat lanjut.</p>
 <h4>Keterkaitan</h4>
-<p>Batas tersebut mengarahkan pembaca ke materi khusus Buku 19-21.</p>
+<p>Bagian ini berdiri di atas fondasi regresi linear sederhana dan berganda pada Buku 19–21 serta menyiapkan pembaca menuju bab-bab pemodelan nonlinier berikutnya.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap pengenalan bentuk kurva sudah mencakup seluruh analisis nonlinier.</p>
+</details>
+<details>
+<summary><h3>F. Diagnostik visual awal sebelum memilih keluarga kurva</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan visual terstruktur mencegah pemaksaan model polinomial pada pola yang sebenarnya asimtotik atau eksponensial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Membedakan gejala kelengkungan kuadratik, eksponensial, dan kejenuhan secara kualitatif dari grafik sebar sebelum memasang persamaan.</p>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Periksa apakah kurva berbalik arah (titik puncak atau lembah) atau naik monotonik.</li>
+  <li>Amati apakah laju kenaikan melambat mendekati batas mendatar (asimtot) atau justru melejit cepat.</li>
+  <li>Catat keberadaan pencilan tunggal yang dapat menciptakan ilusi kelengkungan pada data kecil.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Secara kualitatif, pola puncak tunggal mengisyaratkan bentuk kuadratik, perubahan multiplikatif mengisyaratkan eksponensial, sedangkan pendekatan batas mendatar mengisyaratkan model saturasi seperti Michaelis-Menten atau logistik (Montgomery, Peck &amp; Vining, 2021).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Buat diagram pencar $(x_i,y_i)$ dengan skala sumbu yang proporsional. Langkah 2: Tandai apakah arah kemiringan berubah tanda di dalam rentang data. Langkah 3: Bandingkan pola kanan-ujung apakah melandai, terus menanjak, atau turun kembali. Langkah 4: Catat 2 kandidat keluarga model untuk dibandingkan pada bab berikutnya.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika hasil panen meningkat pada dosis pupuk 0–80 kg/ha lalu mulai menurun pada 100–120 kg/ha, kandidat pertama yang wajar adalah kuadratik, bukan eksponensial. <strong>Latihan pembaca (1F):</strong> Sebuah data menunjukkan pertumbuhan jumlah bakteri melesat dua kali lipat setiap 2 jam tanpa melambat; keluarga kurva apa yang paling sesuai sebagai kandidat awal?</p>
+<h4>Batas Cakupan</h4>
+<p>Subbab ini berhenti pada penyaringan visual awal; estimasi parameter dan uji statistik formal dibahas pada bab-bab selanjutnya.</p>
+<h4>Keterkaitan</h4>
+<p>Subbab ini memperluas Bab 1/A–E dan menjembatani keputusan pemilihan model menuju Bab 2 (polinomial) dan Bab 9–10 (eksponensial serta logistik).</p>
+<h4>Kesalahan umum</h4>
+<p>Langsung memasang polinom derajat tinggi hanya untuk mengejar titik data tanpa memahami pola substantifnya.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 2: Regresi polinomial derajat dua</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas pemodelan kuadratik, estimasi koefisien, optimasi, pemusatan peubah, dan interpretasi bentuk kurva.</p>
-<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 5 subbab terstruktur mengenai regresi polinomial derajat dua.</p>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 6 subbab terstruktur mengenai regresi polinomial derajat dua.</p>
 <details>
 <summary><h3>A. Bentuk fungsi kuadratik dan maknanya</h3></summary>
 <p><strong>Catatan:</strong> Fungsi kuadratik memodelkan respons yang dapat meningkat lalu menurun, atau sebaliknya.</p>
@@ -157,7 +182,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\hat{y}=\beta_0+\beta_1x+\beta_2x^2$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, $\hat{y}=2{,}1357+0{,}10125x-0{,}000655x^2$ dengan $R^2=0{,}9989$ dan $SSE=0{,}0143$. <strong>Latihan pembaca (2A):</strong> Gunakan model $\hat{y}=1+0{,}08x-0{,}0005x^2$ untuk menghitung prediksi saat $x=40$.</p>
+<p>Pada Dataset A, $\hat{y}=2{,}0429+0{,}10446x-0{,}000670x^2$ dengan $R^2=0{,}9985$ dan $SSE=0{,}0186$. <strong>Latihan pembaca (2A):</strong> Gunakan model $\hat{y}=1+0{,}08x-0{,}0005x^2$ untuk menghitung prediksi saat $x=40$.</p>
 <h4>Batas Cakupan</h4>
 <p>Model kuadratik tidak menjamin prediksi akurat di luar rentang pengamatan.</p>
 <h4>Keterkaitan</h4>
@@ -207,7 +232,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$x^*=-\frac{\hat\beta_1}{2\hat\beta_2},\qquad \hat{y}^*=\hat\beta_0+\hat\beta_1x^*+\hat\beta_2(x^*)^2$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset A memberikan titik puncak optimum $x^*=77{,}32$ kg/ha dan $y^*=6{,}05$ ton/ha. <strong>Latihan pembaca (2C):</strong> Untuk $\hat{y}=4+0{,}6x-0{,}015x^2$, hitung lokasi dan nilai maksimum.</p>
+<p>Dataset A memberikan titik puncak optimum $x^*=78{,}00$ kg/ha dan $y^*=6{,}12$ ton/ha. <strong>Latihan pembaca (2C):</strong> Untuk $\hat{y}=4+0{,}6x-0{,}015x^2$, hitung lokasi dan nilai maksimum.</p>
 <h4>Batas Cakupan</h4>
 <p>Titik puncak bermakna praktis hanya jika relevan terhadap rentang data dan konteks.</p>
 <h4>Keterkaitan</h4>
@@ -232,7 +257,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\hat{y}=\gamma_0+\gamma_1x_c+\gamma_2x_c^2,\qquad x_c=x-c$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset D memakai $x_c=x-60$ dan menghasilkan $\hat{y}=5{,}8529+0{,}02268x_c-0{,}000655x_c^2$, dengan $R^2=0{,}9989$. <strong>Latihan pembaca (2D):</strong> Pusatkan nilai $x=(10,20,30)$ menggunakan $c=20$, lalu tuliskan seluruh nilai $x_c$.</p>
+<p>Dataset D memakai $x_c=x-60$ dan menghasilkan $\hat{y}=5{,}9000+0{,}02411x_c-0{,}000670x_c^2$, dengan $R^2=0{,}9985$. <strong>Latihan pembaca (2D):</strong> Pusatkan nilai $x=(10,20,30)$ menggunakan $c=20$, lalu tuliskan seluruh nilai $x_c$.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemusatan tidak menghilangkan seluruh kolinearitas atau memperbaiki bentuk model yang keliru.</p>
 <h4>Keterkaitan</h4>
@@ -257,13 +282,38 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\frac{d\hat{y}}{dx}=\hat\beta_1+2\hat\beta_2x,\qquad \frac{d^2\hat{y}}{dx^2}=2\hat\beta_2$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, kemiringan lokal berubah terhadap $x$ karena $\hat\beta_2=-0{,}000655$. <strong>Latihan pembaca (2E):</strong> Untuk $\hat{y}=7+0{,}4x-0{,}01x^2$, hitung kemiringan lokal saat $x=10$.</p>
+<p>Pada Dataset A, kemiringan lokal berubah terhadap $x$ karena $\hat\beta_2=-0{,}000670$. <strong>Latihan pembaca (2E):</strong> Untuk $\hat{y}=7+0{,}4x-0{,}01x^2$, hitung kemiringan lokal saat $x=10$.</p>
 <h4>Batas Cakupan</h4>
 <p>Tafsiran koefisien bergantung pada satuan peubah dan rentang pengamatan yang digunakan.</p>
 <h4>Keterkaitan</h4>
 <p>Interpretasi koefisien melengkapi analisis titik puncak dan hasil pemusatan peubah.</p>
 <h4>Kesalahan umum</h4>
 <p>Menafsirkan koefisien linier sebagai kenaikan respons yang sama pada setiap nilai peubah.</p>
+</details>
+<details>
+<summary><h3>F. Menafsirkan titik puncak dan batas rentang pengamatan</h3></summary>
+<p><strong>Catatan:</strong> Titik optimum kuadratik hanya bermakna secara praktis apabila berada di dalam rentang data yang benar-benar diamati.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menghitung lokasi puncak $x^*=-\hat{\beta}_1/(2\hat{\beta}_2)$ sekaligus menilai apakah nilai tersebut merupakan interpolasi yang aman atau ekstrapolasi berisiko.</p>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Gunakan tanda $\hat{\beta}_2$ untuk memastikan titik ekstrem berupa maksimum (negatif) atau minimum (positif).</li>
+  <li>Bandingkan $x^*$ terhadap nilai minimum dan maksimum prediktor pada sampel.</li>
+  <li>Hitung selang prediksi di sekitar $x^*$ sebelum menjadikannya rekomendasi operasional.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Untuk model kuadratik $\hat{y}=\hat{\beta}_0+\hat{\beta}_1x+\hat{\beta}_2x^2$ dengan $\hat{\beta}_2\neq 0$, turunan pertama nol terjadi pada $x^*=-\hat{\beta}_1/(2\hat{\beta}_2)$ (Kutner dkk., 2005).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Pastikan $\hat{\beta}_2$ signifikan dan bertanda sesuai konteks (negatif untuk hasil maksimum). Langkah 2: Hitung $x^*=-\hat{\beta}_1/(2\hat{\beta}_2)$. Langkah 3: Evaluasi $\hat{y}^*=\hat{y}(x^*)$. Langkah 4: Periksa apakah $\min(x_i)\le x^*\le \max(x_i)$; jika di luar rentang, beri peringatan ekstrapolasi.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada Dataset A ($\hat{y}=2{,}0429+0{,}10446x-0{,}000670x^2$), diperoleh $x^*=-0{,}10446/(2\times(-0{,}000670))\approx 78{,}00$ kg/ha dengan $\hat{y}^*\approx 6{,}12$ ton/ha, yang masih berada di dalam rentang pengamatan 0–120 kg/ha. <strong>Latihan pembaca (2F):</strong> Jika suatu model biaya memiliki $\hat{y}=50-2{,}4x+0{,}03x^2$ pada data $x\in[10,50]$, tentukan titik biaya minimum dan periksa apakah titik itu termasuk interpolasi.</p>
+<h4>Batas Cakupan</h4>
+<p>Penafsiran di sini tidak mencakup selang kepercayaan untuk titik stasioner (metode Fieller atau delta).</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi Bab 2/A–E tentang estimasi kuadratik dan menjadi dasar kehati-hatian ekstrapolasi pada Bab 13 dan Bab 18.</p>
+<h4>Kesalahan umum</h4>
+<p>Menyatakan dosis optimum hasil rumus kuadratik sebagai kebenaran mutlak walaupun berada jauh di luar rentang data eksperimen.</p>
 </details>
 </details>
 <details>
@@ -647,7 +697,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\ln(y)=\ln(a)+bx,\quad t_2=\frac{\ln 2}{b}$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset B memberikan ln(y)=2,3028+0,2999x, a=10,002, b=0,2999, dan t₂=2,31. Dataset C memberikan V_max=9,98 dan K_m=39,88. <strong>Latihan pembaca (5E):</strong> Pada Dataset C, gunakan x=40 dan parameter V_max=9,98 serta K_m=39,88 untuk menghitung prediksi Michaelis-Menten.</p>
+<p>Dataset B memberikan ln(y)=2,3028+0,2999x, a=9,9985, b=0,3000, dan t₂=2,31. Dataset C memberikan V_max=9,98 dan K_m=39,88. <strong>Latihan pembaca (5E):</strong> Pada Dataset C, gunakan x=40 dan parameter V_max=9,98 serta K_m=39,88 untuk menghitung prediksi Michaelis-Menten.</p>
 <h4>Batas Cakupan</h4>
 <p>Model fisik hanya tepat jika mekanisme dan kondisi pengukuran yang diasumsikan memang berlaku.</p>
 <h4>Keterkaitan</h4>
@@ -658,8 +708,8 @@
 </details>
 <details>
 <summary><h2>Bab 6: Transformasi logaritma</h2></summary>
-<p><strong>Catatan:</strong> Transformasi logaritma membantu memodelkan ragam tidak konstan dan hubungan pertumbuhan, tetapi memerlukan perhatian terhadap skala, retransfomasi, serta nilai nol atau negatif.</p>
-<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 5 subbab terstruktur mengenai transformasi logaritma.</p>
+<p><strong>Catatan:</strong> Transformasi logaritma membantu memodelkan ragam tidak konstan dan hubungan pertumbuhan, tetapi memerlukan perhatian terhadap skala, retransformasi, serta nilai nol atau negatif.</p>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 6 subbab terstruktur mengenai transformasi logaritma.</p>
 <details>
 <summary><h3>A. Menstabilkan ragam yang membesar</h3></summary>
 <p><strong>Catatan:</strong> Penskalaan logaritmik dapat mengurangi pengaruh sebaran yang meningkat bersama besar respons.</p>
@@ -702,7 +752,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\hat y=\exp(\hat\beta_0+\hat\beta_1x)$; perubahan persentase eksak per satu unit $x$ adalah $100[\exp(\hat\beta_1)-1]\%$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset B memberi ln(y)=2,3028 + 0,2999x, a=10,002, b=0,2999, dan t_2=2,31; laju eksak sekitar 34,95% per unit. <strong>Latihan pembaca (6B):</strong> Gunakan b=0,2999 untuk menghitung prediksi respons pada x=3 dengan a=10,002.</p>
+<p>Dataset B memberi ln(y)=2,3024 + 0,3000x, a=9,9985, b=0,3000, dan t_2=2,31; laju eksak sekitar 34,99% per unit. <strong>Latihan pembaca (6B):</strong> Gunakan b=0,3000 untuk menghitung prediksi respons pada x=3 dengan a=9,9985.</p>
 <h4>Batas Cakupan</h4>
 <p>Interpretasi pertumbuhan konstan berlaku pada rentang prediktor yang didukung pengamatan.</p>
 <h4>Keterkaitan</h4>
@@ -740,12 +790,12 @@
 <p><strong>Catatan:</strong> Prediksi pada skala log perlu dikembalikan dengan memperhitungkan distribusi galat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Membedakan prediksi median bersyarat dari rataan bersyarat setelah retransfomasi.</p>
+<p>Membedakan prediksi median bersyarat dari rataan bersyarat setelah retransformasi.</p>
 <h4>Poin bahasan</h4>
 <ul>
   <li>Eksponensial prediksi log menghasilkan median bersyarat ketika galat simetris berskala log.</li>
   <li>Rataan skala asli dapat melebihi eksponensial prediksi akibat ragam galat.</li>
-  <li>Koreksi smearing mengestimasi faktor retransfomasi menggunakan residu log teramati.</li>
+  <li>Koreksi smearing mengestimasi faktor retransformasi menggunakan residu log teramati.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>$E(Y\mid X)=\exp(\eta+\sigma^2/2)$ jika galat log normal dengan ragam $\sigma^2$ (Montgomery, Peck &amp; Vining, 2021).</p>
@@ -758,7 +808,7 @@
 <h4>Keterkaitan</h4>
 <p>Retransformasi melengkapi model log-linier dan log-log agar prediksi dapat dilaporkan pada skala asli.</p>
 <h4>Kesalahan umum</h4>
-<p>Melaporkan eksponensial nilai prediksi log sebagai rataan tanpa mempertimbangkan bias retransfomasi.</p>
+<p>Melaporkan eksponensial nilai prediksi log sebagai rataan tanpa mempertimbangkan bias retransformasi.</p>
 </details>
 <details>
 <summary><h3>E. Batasan data nol dan nilai negatif</h3></summary>
@@ -781,9 +831,34 @@
 <h4>Batas Cakupan</h4>
 <p>Penggantian nilai nonpositif atau penambahan konstanta dapat mengubah inferensi dan tidak netral.</p>
 <h4>Keterkaitan</h4>
-<p>Kelayakan data harus diperiksa sebelum memilih model log-linier, log-log, atau retransfomasi.</p>
+<p>Kelayakan data harus diperiksa sebelum memilih model log-linier, log-log, atau retransformasi.</p>
 <h4>Kesalahan umum</h4>
 <p>Menghapus nilai nol atau negatif secara otomatis tanpa menilai mekanisme pembentukan data.</p>
+</details>
+<details>
+<summary><h3>F. Membandingkan interpretasi koefisien pada skala log dan skala asli</h3></summary>
+<p><strong>Catatan:</strong> Koefisien model log-linear dibaca secara multiplikatif dalam persen, bukan sebagai tambahan satuan konstan seperti regresi linear.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menerjemahkan kemiringan $\hat{\beta}_1$ pada model $\ln(y)=\beta_0+\beta_1x+\varepsilon$ menjadi faktor pengali dan perubahan persentase yang akurat.</p>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Bedakan pendekatan linier cepat ($100\hat{\beta}_1\%$) dari rumus eksak ($100(e^{\hat{\beta}_1}-1)\%$).</li>
+  <li>Tandai bahwa galat pendekatan membesar tajam saat $|\hat{\beta}_1|>0{,}10$.</li>
+  <li>Sertakan selang kepercayaan pada skala log lalu transformasikan kedua ujungnya dengan fungsi eksponensial.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Pada model $\ln(Y)=\beta_0+\beta_1x+\varepsilon$, kenaikan 1 unit pada $x$ mengalikan median respons bersyarat dengan faktor $e^{\beta_1}$, atau mengubahnya sebesar $100(e^{\beta_1}-1)\%$ (Walpole dkk., 2017).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Ekstrak taksiran $\hat{\beta}_1$ dari regresi pada $\ln(y)$. Langkah 2: Hitung faktor pengali $e^{\hat{\beta}_1}$. Langkah 3: Ubah ke persen perubahan eksak $100(e^{\hat{\beta}_1}-1)\%$. Langkah 4: Laporkan apakah interpretasi merujuk pada median (tanpa koreksi) atau rerata (dengan koreksi lognormal).</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada Dataset B dengan $\hat{\beta}_1=0{,}3000$, pendekatan cepat $30{,}0\%$ jauh meleset di bawah nilai eksak $100(e^{0{,}3000}-1)\approx 34{,}99\%$ per unit. <strong>Latihan pembaca (6F):</strong> Suatu model peluruhan memberi $\hat{\beta}_1=-0{,}25$; hitung persentase penurunan eksak per unit dan bandingkan dengan aproksimasi $-25\%$.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus subbab ini hanya pada interpretasi satu prediktor dalam model semilog, bukan interaksi antar-variabel pada skala log.</p>
+<h4>Keterkaitan</h4>
+<p>Menghubungkan hasil retransformasi pada Bab 6/D–E dengan praktik pelaporan model pada Bab 12 dan Bab 14.</p>
+<h4>Kesalahan umum</h4>
+<p>Membaca $\hat{\beta}_1=0{,}30$ sebagai kenaikan rata-rata sebesar $0{,}30$ satuan asli atau menganggap aproksimasi $30\%$ selalu akurat.</p>
 </details>
 </details>
 <details>
@@ -1063,11 +1138,11 @@
   <li>Model peluruhan memakai laju negatif, sementara respons tetap bernilai positif.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>$y=a\exp(bx),\ a>0,\ b>0$ menyatakan pertumbuhan, sedangkan $b&lt;0$ menyatakan peluruhan (Devore, 2016).</p>
+<p>$y=a\exp(bx),\ a>0,\ b>0$ menyatakan pertumbuhan, sedangkan nilai $b$ negatif menyatakan peluruhan (Devore, 2016).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$y=a\exp(bx)$, dengan $a$ sebagai respons saat $x=0$ dan $b$ sebagai laju kontinu.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Dataset B, model taksiran memiliki $a=10,002$ dan $b=0,2999$, sehingga respons diperkirakan tumbuh. <strong>Latihan pembaca (9A):</strong> Tuliskan model eksponensial untuk respons awal 24 dan laju peluruhan kontinu 0,08 per jam.</p>
+<p>Untuk Dataset B, model taksiran memiliki $a=9,9985$ dan $b=0,3000$, sehingga respons diperkirakan tumbuh. <strong>Latihan pembaca (9A):</strong> Tuliskan model eksponensial untuk respons awal 24 dan laju peluruhan kontinu 0,08 per jam.</p>
 <h4>Batas Cakupan</h4>
 <p>Model mengasumsikan laju proporsional konstan dan respons positif pada rentang pengamatan.</p>
 <h4>Keterkaitan</h4>
@@ -1092,7 +1167,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\widehat{\ln(y)}=\widehat{\alpha}+\widehat{b}x$, dengan $\widehat{a}=\exp(\widehat{\alpha})$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset B menghasilkan $\ln(y)=2,3028+0,2999x$, dengan $R^2_{\text{log}}=1,0000$ dan $a=10,002$. <strong>Latihan pembaca (9B):</strong> Untuk data dengan intersep log 1,6094 dan kemiringan 0,12, hitung taksiran $a$ dan $b$.</p>
+<p>Dataset B menghasilkan $\ln(y)=2,3028+0,2999x$, dengan $R^2_{\text{log}}=1,0000$ dan $a=9,9985$. <strong>Latihan pembaca (9B):</strong> Untuk data dengan intersep log 1,6094 dan kemiringan 0,12, hitung taksiran $a$ dan $b$.</p>
 <h4>Batas Cakupan</h4>
 <p>Transformasi ini memerlukan nilai respons positif dan mengubah sasaran peminimuman galat.</p>
 <h4>Keterkaitan</h4>
@@ -1117,7 +1192,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$t_2=\ln(2)/b$ jika $b>0$; $t_{1/2}=\ln(2)/|b|$ jika $b&lt;0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset B, $b=0,2999$ menghasilkan waktu penggandaan $t_2=2,31$ satuan $x$. <strong>Latihan pembaca (9C):</strong> Jika laju peluruhan kontinu sebesar 0,15 per hari, hitung waktu paruhnya.</p>
+<p>Pada Dataset B, $b=0,3000$ menghasilkan waktu penggandaan $t_2=2,31$ satuan $x$. <strong>Latihan pembaca (9C):</strong> Jika laju peluruhan kontinu sebesar 0,15 per hari, hitung waktu paruhnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Interpretasi durasi mengandaikan laju tetap pada rentang waktu yang dianalisis.</p>
 <h4>Keterkaitan</h4>
@@ -1167,7 +1242,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\widehat{y}_i=\exp(\widehat{\alpha}+\widehat{b}x_i)$ dan $e_i=y_i-\widehat{y}_i$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Dataset B pada $x=5$, substitusi $a=10,002$ dan $b=0,2999$ memberi prediksi sekitar 44,8. <strong>Latihan pembaca (9E):</strong> Dengan model $\widehat{y}=12\exp(0,2x)$, hitung prediksi skala asli saat $x=3$.</p>
+<p>Untuk Dataset B pada $x=5$, substitusi $a=9,9985$ dan $b=0,3000$ memberi prediksi sekitar 44,8. <strong>Latihan pembaca (9E):</strong> Dengan model $\widehat{y}=12\exp(0,2x)$, hitung prediksi skala asli saat $x=3$.</p>
 <h4>Batas Cakupan</h4>
 <p>Eksponensiasi prediksi log tidak otomatis menghasilkan taksiran rerata respons tanpa koreksi bias.</p>
 <h4>Keterkaitan</h4>
@@ -1179,7 +1254,7 @@
 <details>
 <summary><h2>Bab 10: Kurva tumbuh dan batas jenuh</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas kurva pertumbuhan yang mendekati batas jenuh melalui model logistik, Michaelis-Menten, von Bertalanffy, dan Gompertz.</p>
-<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 5 subbab terstruktur mengenai kurva tumbuh dan batas jenuh.</p>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 6 subbab terstruktur mengenai kurva tumbuh dan batas jenuh.</p>
 <details>
 <summary><h3>A. Konsep daya dukung dan asimtot atas</h3></summary>
 <p><strong>Catatan:</strong> Daya dukung menyatakan batas teoritis yang didekati respons ketika prediktor meningkat.</p>
@@ -1222,7 +1297,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$f(x)=\dfrac{K}{1+Ae^{-r(x-x_0)}}$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan $K=100$, $A=9$, dan $r=0,5$, model memprediksi $f(x)=10$ saat $x=x_0-\ln(9)/0,5$. <strong>Latihan pembaca (10B):</strong> Untuk $K=80$, $A=3$, dan $r=0,4$, hitung prediksi model pada $x=x_0$.</p>
+<p>Dengan $K=100$, $A=9$, dan $r=0,5$, model memprediksi $f(x)=10$ saat $x=x_0$ (karena $e^0=1$, sehingga $f(x_0)=100/(1+9)=10$). <strong>Latihan pembaca (10B):</strong> Untuk $K=80$, $A=3$, dan $r=0,4$, hitung prediksi model pada $x=x_0$.</p>
 <h4>Batas Cakupan</h4>
 <p>Bentuk S logistik mengasumsikan batas atas dan pola pertumbuhan yang teratur.</p>
 <h4>Keterkaitan</h4>
@@ -1305,6 +1380,31 @@
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan kejenuhan dari beberapa titik datar tanpa memeriksa rentang prediktor berisiko.</p>
 </details>
+<details>
+<summary><h3>F. Menilai sensitivitas parameter awal pada kurva logistik</h3></summary>
+<p><strong>Catatan:</strong> Estimasi numerik kurva logistik tiga parameter sangat bergantung pada nilai awal $(K_0, A_0, r_0)$ yang masuk akal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menyusun tebakan awal praktis untuk kapasitas daya dukung $K$, parameter posisi $A$, dan laju pertumbuhan $r$ agar algoritma iteratif konvergen stabil.</p>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Tebak $K_0$ sedikit di atas nilai maksimum pengamatan apabila data sudah tampak melandai.</li>
+  <li>Perkirakan titik belok $x_0$ di area tempat kemiringan kurva tampak paling curam.</li>
+  <li>Uji beberapa kombinasi nilai awal berbeda untuk memastikan solusi tidak terjebak di optimum lokal.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Model logistik $f(x)=K/[1+Ae^{-r(x-x_0)}]$ bersifat nonlinier pada parameter $A$, $r$, dan $x_0$, sehingga pendugaan kuadrat terkecil dilakukan secara iteratif (Montgomery, Peck &amp; Vining, 2021).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Plot data untuk membaca batas atas sementara ($K_0$). Langkah 2: Linearisasi kasar lewat $\ln[(K_0-y)/y]$ terhadap $x$ untuk memperoleh tebakan awal $r_0$ dan $x_0$. Langkah 3: Jalankan estimasi nonlinier dengan dua atau tiga titik awal berbeda. Langkah 4: Bandingkan nilai SSE akhir untuk memastikan konvergensi ke solusi global.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Jika data populasi mendekati 95 individu dan tampak melandai, menetapkan $K_0=100$ lebih aman daripada $K_0=200$, karena nilai $K_0$ terlalu tinggi dapat membuat estimasi $r$ tidak stabil. <strong>Latihan pembaca (10F):</strong> Data pangsa pasar naik dari 8% (bulan 1) ke 45% (bulan 5) dan 82% (bulan 10); usulkan nilai awal $(K_0, x_0)$ yang rasional sebelum optimasi.</p>
+<h4>Batas Cakupan</h4>
+<p>Tidak membahas metode algoritmik spesifik seperti rincian derivatif Levenberg-Marquardt.</p>
+<h4>Keterkaitan</h4>
+<p>Menyiapkan tahap komputasi sebelum perbandingan kecocokan model dan validasi pada Bab 11 serta Bab 17.</p>
+<h4>Kesalahan umum</h4>
+<p>Memakai nilai awal sembarang seperti $(1,1,1)$ lalu menerima hasil akhir yang tidak konvergen.</p>
+</details>
 </details>
 <details>
 <summary><h2>Bab 11: Membandingkan beberapa bentuk model</h2></summary>
@@ -1320,7 +1420,7 @@
 <ul>
   <li>Transformasi log mengubah jarak residual dan bobot relatif pengamatan pada skala respons.</li>
   <li>Galat pada skala log menggambarkan kecocokan relatif, bukan selisih absolut satuan pengukuran.</li>
-  <li>Koreksi bias retransfomasi diperlukan ketika prediksi rata-rata respons asli menjadi sasaran analisis.</li>
+  <li>Koreksi bias retransformasi diperlukan ketika prediksi rata-rata respons asli menjadi sasaran analisis.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Jika $e_i=y_i-\hat{y}_i$, maka residual pada skala respons asli menyatakan selisih pengamatan dan prediksi dalam satuan yang sama (Kutner dkk., 2005).</p>
@@ -1482,7 +1582,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk galat lognormal, ubah prediksi linear log $\hat\eta$ menjadi $\hat Y=\exp(\hat\eta+\hat\sigma^2/2)$. Estimasikan $\hat\sigma^2$ dari residual pada skala log.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset B, taksiran parameter awal adalah $9{,}9985$; jika ragam residual log diasumsikan $0{,}04$, koreksi faktor adalah $\exp(0{,}02)\approx1{,}0202$, sehingga taksiran terkoreksi sekitar $10{,}2005$. <strong>Latihan pembaca (12B):</strong> Prediksi log suatu model adalah $1{,}5$ dengan ragam residual log $0{,}09$; hitung prediksi balik tanpa koreksi dan dengan koreksi lognormal.</p>
+<p>Pada Dataset B, taksiran parameter awal adalah $9{,}9985$; jika ragam residual log diasumsikan $0{,}04$, koreksi faktor adalah $\exp(0{,}02)\approx1{,}0202$, sehingga taksiran terkoreksi sekitar $10{,}2005$. <strong>Latihan pembaca (12B):</strong> Suatu model log-linear biaya produksi menghasilkan prediksi $\hat{w}=\ln(\text{biaya})=2{,}4$ dengan ragam residual log $\hat{\sigma}^2=0{,}16$; hitung taksiran biaya naif $\exp(\hat{w})$ dan taksiran terkoreksi $\exp(\hat{w}+\hat{\sigma}^2/2)$, lalu bandingkan persentase biasnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Koreksi lognormal ini mengandaikan galat log normal dan ragamnya terestimasi secara memadai.</p>
 <h4>Keterkaitan</h4>
@@ -1587,7 +1687,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Estimasi koefisien dengan kuadrat terkecil, lalu substitusikan dosis yang ditanyakan ke model taksiran.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Dataset A, modelnya $\hat{y}=2.0429+0.10446x-0.000670x^2$; pada $x=80$, prediksi $6.1949$ ton/ha. <strong>Latihan pembaca (13A):</strong> Gunakan Dataset A untuk menghitung prediksi hasil panen pada dosis 40 kg/ha dan bandingkan dengan pengamatan 5,1 ton/ha.</p>
+<p>Untuk Dataset A, modelnya $\hat{y}=2{,}0429+0{,}10446x-0{,}000670x^2$; pada $x=80$, prediksi $6{,}1117$ ton/ha (dari koefisien terbulatkan; perhitungan tanpa pembulatan memberi sekitar $6{,}1143$ ton/ha). <strong>Latihan pembaca (13A):</strong> Gunakan Dataset A untuk menghitung prediksi hasil panen pada dosis 40 kg/ha dan bandingkan dengan pengamatan 5,1 ton/ha.</p>
 <h4>Batas Cakupan</h4>
 <p>Latihan ini membatasi pemodelan pada polinom kuadratik dan tidak membahas inferensi koefisien.</p>
 <h4>Keterkaitan</h4>
@@ -1637,7 +1737,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kurangi 60 dari setiap nilai $x$, lalu estimasi model menggunakan $x_c$ dan $x_c^2$ sebagai prediktor.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Dataset D, $x=80$ menghasilkan $x_c=20$; model terpusat memprediksi $5.9000+0.02411(20)-0.000670(20^2)=6.1142$ ton/ha. <strong>Latihan pembaca (13C):</strong> Pada Dataset A, hitung $x_c$ untuk dosis 20 kg/ha dan tentukan prediksi menggunakan model Dataset D.</p>
+<p>Untuk Dataset D, $x=80$ menghasilkan $x_c=20$; model terpusat memprediksi $5.9000+0.02411(20)-0{,}000670(20^2)=6.1142$ ton/ha. <strong>Latihan pembaca (13C):</strong> Pada Dataset A, hitung $x_c$ untuk dosis 20 kg/ha dan tentukan prediksi menggunakan model Dataset D.</p>
 <h4>Batas Cakupan</h4>
 <p>Latihan ini membahas pemusatan pada 60 dan tidak membandingkan pusat alternatif.</p>
 <h4>Keterkaitan</h4>
@@ -2219,7 +2319,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus kurva serapan pupuk</h2></summary>
 <p><strong>Catatan:</strong> Bab 18 mengaudit data serapan pupuk dan membandingkan model untuk mendukung keputusan dosis optimum yang terukur.</p>
-<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 5 subbab terstruktur mengenai kajian kasus kurva serapan pupuk.</p>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini mencakup 6 subbab terstruktur mengenai kajian kasus kurva serapan pupuk.</p>
 <details>
 <summary><h3>A. Audit data lapangan serapan pupuk Dataset A</h3></summary>
 <p><strong>Catatan:</strong> Dataset A memuat tujuh pasangan dosis pupuk dan hasil panen dengan respons yang meningkat lalu menurun.</p>
@@ -2262,7 +2362,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pasang ketiga bentuk pada data yang sesuai, kemudian bandingkan pola prediksi, sisa, dan kecocokan pada rentang pengamatan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, kurva kuadratik terpasang ialah $\hat{y}=2.0429+0.10446x-0.000670x^2$ dengan $R^2=0.9985$ dan SSE=0.0186. <strong>Latihan pembaca (18B):</strong> Pada Dataset B, hitung prediksi eksponensial untuk x=3 menggunakan $\hat{y}=9.9985e^{0.3000x}$, lalu bandingkan dengan observasi 24,6.</p>
+<p>Pada Dataset A, kurva kuadratik terpasang ialah $\hat{y}=2{,}0429+0{,}10446x-0{,}000670x^2$ dengan $R^2=0.9985$ dan SSE=0.0186. <strong>Latihan pembaca (18B):</strong> Pada Dataset B, hitung prediksi eksponensial untuk x=3 menggunakan $\hat{y}=9.9985e^{0.3000x}$, lalu bandingkan dengan observasi 24,6.</p>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan ini tidak menetapkan bahwa satu bentuk model berlaku di luar rentang data.</p>
 <h4>Keterkaitan</h4>
@@ -2312,7 +2412,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $e_i=y_i-\hat{y}_i$ untuk setiap dosis, lalu plotkan sisa terhadap dosis dan periksa pola yang tersisa.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A terpusat, $x_c=x-60$ dan kurva menjadi $\hat{y}=5.9000+0.02411x_c-0.000670x_c^2$; $R^2$ tetap 0.9985. <strong>Latihan pembaca (18D):</strong> Jika hasil teramati pada 100 kg/ha adalah 5,8 dan prediksi model 5,85 ton/ha, hitung sisanya.</p>
+<p>Pada Dataset A terpusat, $x_c=x-60$ dan kurva menjadi $\hat{y}=5.9000+0.02411x_c-0{,}000670x_c^2$; $R^2$ tetap 0.9985. <strong>Latihan pembaca (18D):</strong> Jika hasil teramati pada 100 kg/ha adalah 5,8 dan prediksi model 5,85 ton/ha, hitung sisanya.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan visual sisa tidak membuktikan bahwa seluruh asumsi model telah terpenuhi.</p>
 <h4>Keterkaitan</h4>
@@ -2345,6 +2445,31 @@
 <h4>Kesalahan umum</h4>
 <p>Menyajikan satu dosis optimum tanpa menyebut rentang pengamatan atau syarat penerapannya.</p>
 </details>
+<details>
+<summary><h3>F. Daftar periksa transparansi sebelum melaporkan model nonlinier</h3></summary>
+<p><strong>Catatan:</strong> Pelaporan model nonlinier yang dapat diaudit wajib mencantumkan domain validitas, skala variabel, serta peringatan ekstrapolasi secara eksplisit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menyusun ringkasan teknis lengkap sehingga pembaca dapat memverifikasi ulang prediksi tanpa salah menafsirkan koefisien atau batas rentang.</p>
+<h4>Poin bahasan</h4>
+<ul>
+  <li>Cantumkan jumlah pengamatan, rentang min–maks prediktor, serta bentuk transformasi jika ada.</li>
+  <li>Laporkan koefisien dengan ketelitian memadai (minimal 4 angka signifikan pada suku derajat tinggi).</li>
+  <li>Tulis pernyataan eksplisit bahwa prediksi di luar rentang data bersifat ekstrapolasi spekulatif.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p>Penggunaan angka pembulatan berlebih pada suku $x^2$ atau $x^3$ dapat menimbulkan galat prediksi besar akibat perkalian dengan $x^2$ yang bernilai ribuan (Devore, 2016).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah 1: Nyatakan rumus akhir beserta satuan $x$ dan $y$. Langkah 2: Lampirkan rentang data pelatihan $[x_{\min}, x_{\max}]$. Langkah 3: Laporkan $SSE$, $R^2$ (atau $R^2_{\text{semu}}$ untuk model nonlinier), serta ringkasan plot sisa. Langkah 4: Tandai setiap rekomendasi keputusan yang mendekati atau melewati batas rentang.</p>
+<h4>Contoh &amp; latihan</h4>
+<p>Pada Dataset A, pembulatan $-0{,}000670$ menjadi $-0{,}0007$ pada $x=100$ mengubah suku kuadratik dari $-6{,}70$ menjadi $-7{,}00$ ton/ha (galat $0{,}30$ ton/ha, jauh melampaui akar MSE model). <strong>Latihan pembaca (18F):</strong> Susun daftar periksa 4 butir untuk meninjau laporan model polinomial derajat dua dari rekan kerja sebelum dipublikasikan.</p>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada kelengkapan pelaporan hasil analisis, bukan pada desain kuesioner atau pengumpulan data lapangan.</p>
+<h4>Keterkaitan</h4>
+<p>Menjadi penutup praktis bagi Bab 18 dan menghubungkan ke pemeriksaan sisa mendalam pada Bab 19.</p>
+<h4>Kesalahan umum</h4>
+<p>Hanya menampilkan satu angka $R^2$ tinggi tanpa menyebut satuan, rentang pengamatan, atau pola residual.</p>
+</details>
 </details>
 <details>
 <summary><h2>Bab 19: Menimbang bentuk model lewat sisa</h2></summary>
@@ -2367,7 +2492,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $\hat{y}_i$ dari model terpasang, lalu plot pasangan $(\hat{y}_i,e_i)$ untuk seluruh pengamatan. Tambahkan garis $e=0$ dan amati apakah titik tersebar tanpa arah sistematis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, untuk $x=0$, nilai ramalan $2{,}0429$ menghasilkan sisa $2{,}0-2{,}0429=-0{,}0429$. <strong>Latihan pembaca (19A):</strong> Untuk model yang meramalkan 12,4 saat nilai teramati 13,1, hitung sisa dan tentukan posisinya terhadap garis nol.</p>
+<p>Pada Dataset A, untuk $x=0$, nilai ramalan $2{,}0429$ dengan nilai teramati $2{,}1$ menghasilkan sisa $2{,}1-2{,}0429=0{,}0571$. <strong>Latihan pembaca (19A):</strong> Untuk model yang meramalkan 12,4 saat nilai teramati 13,1, hitung sisa dan tentukan posisinya terhadap garis nol.</p>
 <h4>Batas Cakupan</h4>
 <p>Plot ini menunjukkan pola, tetapi tidak dengan sendirinya membuktikan bahwa suatu model benar.</p>
 <h4>Keterkaitan</h4>
@@ -2392,7 +2517,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Urutkan pasangan $(x_i,e_i)$ menurut $x_i$ dan tandai garis nol. Periksa apakah sisa berturut-turut membentuk lengkungan dengan arah perubahan yang konsisten.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, $x=80$ memberi ramalan $6{,}110?$, sehingga jangan gunakan koefisien pembulatan untuk menyimpulkan pola; bandingkan seluruh sisa terhadap garis nol. <strong>Latihan pembaca (19B):</strong> Sisa berurutan pada $x=1,2,3,4,5$ adalah $0{,}8$, $0{,}3$, $-0{,}4$, $-0{,}2$, dan $0{,}6$; jelaskan pola yang tampak.</p>
+<p>Pada Dataset A, $x=80$ memberi ramalan $6{,}1117$ ton/ha dari koefisien terbulatkan (atau sekitar $6{,}1143$ ton/ha dari koefisien penuh); gunakan ketelitian penuh sebelum menyimpulkan pola sisa; bandingkan seluruh sisa terhadap garis nol. <strong>Latihan pembaca (19B):</strong> Sisa berurutan pada $x=1,2,3,4,5$ adalah $0{,}8$, $0{,}3$, $-0{,}4$, $-0{,}2$, dan $0{,}6$; jelaskan pola yang tampak.</p>
 <h4>Batas Cakupan</h4>
 <p>Pola lengkung visual perlu ditafsirkan bersama konteks data dan kemungkinan variasi acak.</p>
 <h4>Keterkaitan</h4>
