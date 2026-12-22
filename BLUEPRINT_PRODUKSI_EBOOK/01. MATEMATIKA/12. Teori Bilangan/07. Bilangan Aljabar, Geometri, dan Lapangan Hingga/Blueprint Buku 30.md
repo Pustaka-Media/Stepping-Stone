@@ -46,7 +46,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aksioma gelanggang abstrak penuh (cabang Aljabar) maupun keunikan faktorisasi Z[i] (Buku 29).</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka landasan seluruh buku menuju gelanggang kuadrat konkret pada Subbab 1.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Membuka landasan seluruh buku menuju gelanggang kuadrat konkret pada Subbab 1.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap himpunan yang memuat akar persamaan otomatis tertutup terhadap pembagian.</p>
   </details>
@@ -109,7 +109,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas struktur unit lapangan kuadrat riil secara penuh (Buku 31).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pendefinisian elemen tak teruraikan dan prima pada Bab 3. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menjadi dasar pendefinisian elemen tak teruraikan dan prima pada Bab 3. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyebut dua faktorisasi berbeda hanya karena urutan faktor atau tanda unit berbeda.</p>
   </details>
@@ -177,7 +177,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konstruksi basis integral untuk ekstensi berderajat ≥ 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Membedakan Z[√(-3)] dari Z[(1 + √(-3))/2] sebelum Subbab 2.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Membedakan Z[√(-3)] dari Z[(1 + √(-3))/2] sebelum Subbab 2.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan rumus a^2 - db^2 tanpa membagi 4 pada elemen setengah bulat.</p>
   </details>
@@ -219,7 +219,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pecahan berlanjut untuk persamaan Pell (Buku 31).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2.A dengan kegagalan di gelanggang riil pada Bab 4.D. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menghubungkan Bab 2.A dengan kegagalan di gelanggang riil pada Bab 4.D. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan solusi N(ε) = -1 saat mencari unit gelanggang kuadrat riil.</p>
   </details>
@@ -261,7 +261,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan Teorema Terakhir Fermat kasus reguler Kummer secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2 ke motivasi ideal pada Bab 9 dan perspektif Bab 17.E. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menghubungkan Bab 2 ke motivasi ideal pada Bab 9 dan perspektif Bab 17.E. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira Z[ζ_p] baru gagal untuk prima sangat besar, padahal sudah gagal pada p = 23.</p>
   </details>
@@ -308,7 +308,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji ketakteruraikan gelanggang berderajat ≥ 3.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat Subbab 3.A dan menjadi alat inti Bab 4–6. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Memperkuat Subbab 3.A dan menjadi alat inti Bab 4–6. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira elemen tak teruraikan wajib memiliki norma berupa bilangan prima.</p>
   </details>
@@ -371,7 +371,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas karakterisasi UFD melalui teorema Nagata.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 3 sebagai jembatan ke contoh-contoh kegagalan pada Bab 4. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 3 sebagai jembatan ke contoh-contoh kegagalan pada Bab 4. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira pembuktian non-UFD memerlukan tak hingga contoh tandingan.</p>
   </details>
@@ -418,7 +418,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sifat half-factorial dari Z[√(-5)] (Bab 7.B).</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas Subbab 4.A menuju analisis norma sama non-asosiasi di Bab 5. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Memperluas Subbab 4.A menuju analisis norma sama non-asosiasi di Bab 5. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira dua elemen bernorma sama pasti saling asosiasi atau konjugat.</p>
   </details>
@@ -460,7 +460,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan unit fundamental Z[√10] secara penuh (Buku 31).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2.D dengan contoh kegagalan dan menekankan tanda ±k. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menghubungkan Bab 2.D dengan contoh kegagalan dan menekankan tanda ±k. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya menolak N = +2 dan lupa menolak N = -2 di gelanggang riil.</p>
   </details>
@@ -507,7 +507,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pencarian unit fundamental untuk d > 0 besar (Buku 31).</p>
   <h4>Keterkaitan</h4>
-  <p>Memperketat verifikasi contoh Bab 4 dan mencegah kesalahan di Bab 12. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Memperketat verifikasi contoh Bab 4 dan mencegah kesalahan di Bab 12. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan α ~ β hanya karena |N(α)| = |N(β)|.</p>
   </details>
@@ -570,7 +570,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma faktorisasi bilangan bulat besar.</p>
   <h4>Keterkaitan</h4>
-  <p>SOP verifikasi untuk Bab 13. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>SOP verifikasi untuk Bab 13. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa memeriksa k = √|N(α)| saat |N(α)| berupa kuadrat sempurna.</p>
   </details>
@@ -617,7 +617,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas norma umum sebagai determinan matriks pada ekstensi derajat n.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat pemakaian norma di Bab 3–5 menuju Subbab 6.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Memperkuat pemakaian norma di Bab 3–5 menuju Subbab 6.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira norma bersifat aditif N(α + β) = N(α) + N(β).</p>
   </details>
@@ -672,7 +672,7 @@
   <h4>Poin bahasan</h4>
   <p>Sapuan b ∈ [0, ⌊√(M/|d|)⌋]; penandaan prima absen (2, 3, 7) dan komposit representable (6, 9, 14, 21).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar a^2 + 5b^2 ≤ 30: 0, 1, 4, 5, 6, 9, 14, 16, 20, 21, 25, 29, 30.</p>
+  <p>Daftar a^2 + 5b^2 ≤ 30: 0, 1, 4, 5, 6, 9, 14, 16, 20, 21, 24, 25, 29, 30.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Daftarkan a^2 ≤ M untuk b = 0; tambahkan 5b^2 untuk b ≥ 1; urutkan dan tandai nilai k yang absen.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -680,7 +680,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas cacah asimtotik titik kisi bernorma ≤ X (Buku 33).</p>
   <h4>Keterkaitan</h4>
-  <p>Persiapan langsung menuju tabel Bab 11. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Persiapan langsung menuju tabel Bab 11. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan kasus b = 0 (kuadrat biasa) saat mendata nilai norma kecil.</p>
   </details>
@@ -748,7 +748,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan Teorema Carlitz secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 7.A menuju makna bilangan kelas pada Subbab 7.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Melanjutkan Subbab 7.A menuju makna bilangan kelas pada Subbab 7.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira jumlah faktor berbeda selalu terjadi pada setiap gelanggang non-UFD.</p>
   </details>
@@ -811,7 +811,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode Minkowski untuk menghitung h(K) (Buku 33).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 menuju dampak pada persamaan Diophantine di Bab 8. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 7 menuju dampak pada persamaan Diophantine di Bab 8. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai kegagalan hanya dari besar |d| tanpa memeriksa nilai h(K).</p>
   </details>
@@ -837,7 +837,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode kurva eliptik umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Kontras langsung bagi kegagalan argumen serupa di Subbab 8.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Kontras langsung bagi kegagalan argumen serupa di Subbab 8.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan bukti y ganjil sehingga klaim koprima tidak berdasar.</p>
   </details>
@@ -879,7 +879,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penuh grup kelas ideal pada y^2 + 23 = x^3.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 8.B dari sisi risiko kehilangan solusi. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Melengkapi Subbab 8.B dari sisi risiko kehilangan solusi. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap gcd(α, β) = 1 otomatis berlaku tanpa mengecek prima pembagi selisihnya.</p>
   </details>
@@ -947,7 +947,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ideal kiri/kanan pada gelanggang non-komutatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjawab kebuntuan Bab 8 menuju perkalian ideal di Subbab 9.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menjawab kebuntuan Bab 8 menuju perkalian ideal di Subbab 9.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan ideal ⟨2, 1 + √(-5)⟩ dengan himpunan beranggota dua {2, 1 + √(-5)}.</p>
   </details>
@@ -989,7 +989,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan teorema umum Dedekind tentang keunikan faktorisasi ideal.</p>
   <h4>Keterkaitan</h4>
-  <p>Inti penawar bagi Bab 4.A dan studi kasus Bab 18.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Inti penawar bagi Bab 4.A dan studi kasus Bab 18.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis IJ hanya sebagai {ab} tanpa mengambil jumlah berhingga dari hasil kali.</p>
   </details>
@@ -1031,7 +1031,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teorema struktur grup abelian hingga bagi Cl(K).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 menuju tafsiran konseptual Bab 10. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 9 menuju tafsiran konseptual Bab 10. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat ke ideal pecahan tanpa menguasai bukti ketakteruraikan elemen.</p>
   </details>
@@ -1078,7 +1078,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas dekomposisi primer di gelanggang Noetherian umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 3.C dan Bab 9.D. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menyatukan Bab 3.C dan Bab 9.D. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Membawa intuisi pembagian Z secara otomatis ke gelanggang non-UFD.</p>
   </details>
@@ -1120,7 +1120,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma norm-Euclidean untuk d > 0 (Buku 31 dan 33).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 10.C dengan geometri kisi (Buku 33). Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menghubungkan Bab 10.C dengan geometri kisi (Buku 33). Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira kegagalan algoritma Euclid hanya karena fungsi norma standar belum diganti.</p>
   </details>
@@ -1188,7 +1188,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan bukti tertulis lengkap di Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas koleksi contoh dari Bab 4. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Memperluas koleksi contoh dari Bab 4. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyalin faktor komposit seperti 9 dalam 18 = 2·9 sebagai faktor tak teruraikan.</p>
   </details>
@@ -1251,7 +1251,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak memakai perangkat lunak aljabar komputer seperti PARI/GP.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 menuju diagnosis kesalahan pada Bab 12. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 11 menuju diagnosis kesalahan pada Bab 12. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membuang faktor kuadrat sempurna dari d sebelum menganalisis O_K.</p>
   </details>
@@ -1298,7 +1298,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas elemen primer di gelanggang non-domain.</p>
   <h4>Keterkaitan</h4>
-  <p>Menautkan langsung ke Bab 3.C dan Bab 8.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menautkan langsung ke Bab 3.C dan Bab 8.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Tetap mencoret faktor tak teruraikan pada persamaan pangkat di Z[√(-5)].</p>
   </details>
@@ -1361,7 +1361,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klasifikasi lengkap semua prima split/inert/ramified.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 menuju latihan Bab 13–14. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 12 menuju latihan Bab 13–14. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan Z[√(-5)] sama sekali tidak memuat elemen prima.</p>
   </details>
@@ -1429,7 +1429,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pecahan berlanjut untuk unit fundamental.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Subbab 4.D dan Subbab 12.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menghubungkan Subbab 4.D dan Subbab 12.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Berhenti pada mod 3 yang masih meloloskan salah satu tanda dari ±5.</p>
   </details>
@@ -1471,7 +1471,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan hukum resiprokusi kuadratik (lihat Rumpun 04).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 3.C dengan Rumpun 04. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menghubungkan Bab 3.C dengan Rumpun 04. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan prima biasa otomatis prima di Z[√(-5)] bila (-5/p) ≠ 0.</p>
   </details>
@@ -1539,7 +1539,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung elastisitas penuh supremum gelanggang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguatkan Bab 7.A–7.B dan Subbab 11.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menguatkan Bab 7.A–7.B dan Subbab 11.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira semua contoh kegagalan di h = 3 harus berbeda panjang.</p>
   </details>
@@ -1581,7 +1581,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengaudit gelanggang non-kuadrat.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14 dengan keterampilan audit bukti. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 14 dengan keterampilan audit bukti. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima klaim kegagalan di Z[√(-3)] hanya karena perhitungannya benar.</p>
   </details>
@@ -1649,7 +1649,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyelesaikan penuh kasus y genap sebelum Bab 17.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti Bab 8.B dan menyiapkan penutup Bab 17.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menindaklanjuti Bab 8.B dan menyiapkan penutup Bab 17.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung memfaktorkan di Z[√(-5)] tanpa menyaring paritas lewat mod 8.</p>
   </details>
@@ -1691,7 +1691,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menyusun perangkat ajar kurikulum sekolah penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 sebagai sintesis kreatif sebelum Bab 16. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 15 sebagai sintesis kreatif sebelum Bab 16. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa menyebutkan gelanggang mana yang berlaku sehingga soal menjadi ambigu.</p>
   </details>
@@ -1759,7 +1759,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung seluruh nilai antara dalam L(8^n).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 7.D. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Melanjutkan Bab 7.D. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 4.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira rasio ρ(8^n) ikut tumbuh tak terbatas seperti selisih mutlaknya.</p>
   </details>
@@ -1827,7 +1827,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan Teorema Lagrange pada grup kelas ideal penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyempurnakan Bab 8.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menyempurnakan Bab 8.B. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira h(K) > 1 otomatis melumpuhkan metode pemfaktoran untuk semua eksponen n.</p>
   </details>
@@ -1890,7 +1890,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma pecahan berlanjut untuk mencari ε (Buku 31).</p>
   <h4>Keterkaitan</h4>
-  <p>Jembatan langsung dari Buku 30 ke Buku 31. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Jembatan langsung dari Buku 30 ke Buku 31. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan solusi N = +6 dengan ε^1 sehingga tandanya berubah menjadi -6.</p>
   </details>
@@ -1958,7 +1958,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung kelas ideal semua prima ≤ 100.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggenapkan Bab 4.A–4.B dan Bab 9.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menggenapkan Bab 4.A–4.B dan Bab 9.C. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis pasangan P_3 P_7 secara tebakan tanpa uji kongruensi pembangkit.</p>
   </details>
@@ -2021,7 +2021,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas ulang daftar bab Buku 31–33.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 18 dan seluruh Buku 30 secara utuh. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 2–5.</p>
+  <p>Menutup Bab 18 dan seluruh Buku 30 secara utuh. Sumber: Stewart, I., &amp; Tall, D. (2016), Algebraic Number Theory and Fermat's Last Theorem (Ed. 4), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Melompat ke teori kelas lanjut tanpa menguasai pembedaan gagal UFD versus tak hingga unit.</p>
   </details>
