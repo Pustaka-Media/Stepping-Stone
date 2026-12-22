@@ -401,7 +401,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tunjukkan $S \ne \emptyset$. 2) Ambil elemen terkecil $d = ax_0 + by_0$. 3) Buktikan $d \mid a$ dan $d \mid b$ lewat sisa pembagian (jika $r \gt  0$, maka $r \in S$ kontradiksi). 4) Tunjukkan setiap pembagi bersama membagi $d$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $(252, 198)$, kombinasi terkecil positif adalah $252(-3) + 198(4) = 36$? Cek: $-756+792=36$, bukan $18$; kombinasi $18$ adalah $252(4)+198(-5)=1008-990=18$. Latihan: Verifikasi $1071(3) + 462(-7) = -21$ sehingga $1071(-3)+462(7)=21$.</p>
+  <p>Untuk $(252, 198)$, kombinasi linier positif terkecil adalah $252(4) + 198(-5) = 1008 - 990 = 18 = \gcd(252, 198)$. Latihan: Verifikasi $1071(3) + 462(-7) = -21$ sehingga $1071(-3)+462(7)=21$.</p>
   <h4>Batas Cakupan</h4>
   <p>Koefisien $(x,y)$ tidak tunggal; karakterisasi penuh dibahas di Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -677,7 +677,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung langkah $dx = b/d$ dan $dy = a/d$. 2) Pastikan tanda $dx$ dan $dy$ berlawanan. 3) Substitusi balik ke $ax+by$ untuk mengonfirmasi $c$ konstan untuk semua $t$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $252x+198y=54$ ($d=18, b/d=11, a/d=14$): $x=12+11t, y=-15-14t$. Cek $t=-1$: $x=1, y=-1 	o 252-198=54$. Latihan: Tulis solusi umum $6x+10y=14$.</p>
+  <p>Untuk $252x+198y=54$ ($d=18, b/d=11, a/d=14$): $x=12+11t, y=-15-14t$. Cek $t=-1$: $x=1, y=-1 \implies 252-198=54$. Latihan: Tulis solusi umum $6x+10y=14$.</p>
   <h4>Batas Cakupan</h4>
   <p>Jika $a$ dan $b$ berbeda tanda, tetap jaga agar $ax+by$ konstan.</p>
   <h4>Keterkaitan</h4>
@@ -1069,7 +1069,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Keluarkan faktor $2^k$ persekutuan di awal. 2) Saat nilai genap dibagi 2, jika $(x,y)$ tidak keduanya genap, tambahkan $(b', -a')$ terlebih dahulu. 3) Bagi $(x,y)$ dengan 2 untuk menjaga kesetaraan. 4) Hentikan ketika nilai tersisa sama dengan FPB.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $15x+9y=3$ (awalnya dibagi 3? Tidak, gunakan $(5,3)$): $5(2)+3(-3)=1$. Jika perlu dibagi 2 dari $(x,y)=(1,0)$ pada $(2,3)$: geser ke $(1+3, 0-2)=(4,-2)$ lalu bagi 2 menjadi $(2,-1)$. Latihan: Hitung invers $7^{-1} \bmod 16$ dengan Stein diperluas.</p>
+  <p>Pada pasangan $(2,3)$ dengan kombinasi awal $1(2)+0(3)=2$: untuk membagi $2$ dengan $2$, geser $(x,y)=(1,0)$ menjadi $(1+3, 0-2)=(4,-2)$, lalu bagi $2$ menjadi $(2,-1)$ sehingga $2(2)+(-1)(3)=1$. Latihan: Hitung invers $7^{-1} \bmod 16$ dengan Stein diperluas.</p>
   <h4>Batas Cakupan</h4>
   <p>Lebih rumit dari Extended Euclid standar jika tidak dioptimalkan.</p>
   <h4>Keterkaitan</h4>
@@ -1671,7 +1671,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Asumsikan ada solusi dan pilih yang meminimalkan satu ukuran positif. 2) Gunakan keterbagian/FPB untuk membentuk solusi lebih kecil. 3) Simpulkan kontradiksi terhadap sifat minimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk membuktikan $\sqrt{2}$ irasional: jika $a/b$ paling sederhana ($\gcd=1$) dan $a^2=2b^2$, maka $2\mid a$ dan $2\mid b$, kontradiksi. Latihan: Buktikan tidak ada solusi bilangan bulat positif $x^3+2y^3+4z^3=0$.</p>
+  <p>Untuk membuktikan $\sqrt{2}$ irasional: jika $a/b$ paling sederhana ($\gcd=1$) dan $a^2=2b^2$, maka $2\mid a$ dan $2\mid b$, kontradiksi. Latihan: Buktikan tidak ada solusi bilangan bulat tak nol $x^3+2y^3+4z^3=0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Bentuk <em>descent</em> lanjutan digunakan di Persamaan Diophantine Rumpun 05.</p>
   <h4>Keterkaitan</h4>
@@ -1697,9 +1697,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p><code>extgcd(a, b) -> (g, x, y)</code> dengan $ax + by = g$ dan $g \ge 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$1) Inisialisasi `old_r, r = a, b`, `old_s, s = 1, 0`, `old_t, t = 0, 1`. 2) Selama `r != 0`, hitung `q = old_r // r` dan perbarui tiga pasangan serentak. 3) Bila `old_r \lt  0`, balik tanda ketiganya.$</p>
+  <p><span>1) Inisialisasi <code>old_r, r = a, b</code>, <code>old_s, s = 1, 0</code>, <code>old_t, t = 0, 1</code>. 2) Selama <code>r != 0</code>, hitung <code>q = old_r // r</code> dan perbarui tiga pasangan serentak. 3) Bila <code>old_r &lt; 0</code>, balik tanda ketiganya.</span></p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menjalankan <code>extgcd(252, 198)</code> mengembalikan <code>(18, 4, -5)</code>; cek <code>252<em>4 + 198</em>(-5) == 18</code>. Latihan: Tulis fungsi <code>modinv(a, m)</code> yang memunculkan galat jika <code>g != 1</code>.</p>
+  <p>Menjalankan <code>extgcd(252, 198)</code> mengembalikan <code>(18, 4, -5)</code>; cek <code>252&ast;4 + 198&ast;(-5) == 18</code>. Latihan: Tulis fungsi <code>modinv(a, m)</code> yang memunculkan galat jika <code>g != 1</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada logika matematika; optimalisasi tingkat rendah CPU di Ilmu Komputer.</p>
   <h4>Keterkaitan</h4>
@@ -1719,7 +1719,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$a = b \cdot \lfloor a/b \rfloor + r, \quad 0 \le r \lt  b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$1) Selalu ambil `a = abs(a), b = abs(b)` sebelum loop utama, lalu simpan tanda asli `sa, sb`. 2) Setelah mendapat `(g, x, y)` positif, kalikan `x *= sa` dan `y *= sb`.$</p>
+  <p><span>1) Selalu ambil <code>a = abs(a), b = abs(b)</code> sebelum loop utama, lalu simpan tanda asli <code>sa, sb</code>. 2) Setelah mendapat <code>(g, x, y)</code> positif, kalikan <code>x &ast;= sa</code> dan <code>y &ast;= sb</code>.</span></p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan teknik pisah tanda, <code>extgcd(-252, 198)</code> mengembalikan <code>(18, -4, -5)</code> karena <code>(-252)(-4)+(198)(-5)=1008-990=18</code>. Latihan: Uji <code>extgcd(-17, -43)</code>.</p>
   <h4>Batas Cakupan</h4>
@@ -1741,9 +1741,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{Pass} \iff (g \ge 0) \land (a\%g==0) \land (b\%g==0) \land (ax+by==g)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$1) Sertakan kasus tepi: `(0,0)`, `(0,5)`, `(5,0)`, `(1,1)`, `(a, -b)`. 2) Uji pasangan Fibonacci berurutan `(F_50, F_49)`. 3) Jalankan 10.000 pasangan acak dengan *assert* empat invarian.$</p>
+  <p><span>1) Sertakan kasus tepi: <code>(0,0)</code>, <code>(0,5)</code>, <code>(5,0)</code>, <code>(1,1)</code>, <code>(a, -b)</code>. 2) Uji pasangan Fibonacci berurutan <code>(F_50, F_49)</code>. 3) Jalankan 10.000 pasangan acak dengan <em>assert</em> empat invarian.</span></p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk <code>(0, 7)</code>, fungsi mengembalikan <code>(7, 0, 1)</code>; cek <code>0<em>0 + 7</em>1 == 7</code>. Latihan: Tambahkan <em>assert</em> <code>abs(x) <= abs(b)</code> saat <code>|b| > 1</code>.</p>
+  <p>Untuk <code>(0, 7)</code>, fungsi mengembalikan <code>(7, 0, 1)</code>; cek <code>0&ast;0 + 7&ast;1 == 7</code>. Latihan: Tambahkan <em>assert</em> <code>abs(x) <= abs(b)</code> saat <code>|b| > 1</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Pola uji ini dapat diadaptasi ke algoritma polinomial maupun Gauss.</p>
   <h4>Keterkaitan</h4>
@@ -1754,7 +1754,7 @@
 
   <details>
   <summary><h3>D. Menghindari <em>integer overflow</em> saat menghitung KPK</h3></summary>
-  <p><strong>Catatan:</strong> Mengapa <code>(a // gcd(a, b)) <em> b</code> lebih aman daripada <code>(a </em> b) // gcd(a, b)</code>.</p>
+  <p><strong>Catatan:</strong> Mengapa <code>(a // gcd(a, b)) &ast; b</code> lebih aman daripada <code>(a &ast; b) // gcd(a, b)</code>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mencegah luapan tipe bilangan bulat 64-bit saat menghitung KPK.</p>
@@ -1763,7 +1763,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$\operatorname{lcm}(a, b) = (a / \gcd(a, b)) \cdot b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cek apakah $a=0$ atau $b=0$ (kembalikan 0). 2) Hitung $g = \gcd(a,b)$. 3) Lakukan <code>abs(a // g) * abs(b)</code>.</p>
+  <p>1) Cek apakah $a=0$ atau $b=0$ (kembalikan 0). 2) Hitung $g = \gcd(a,b)$. 3) Lakukan <code>abs(a // g) &ast; abs(b)</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada tipe 64-bit bertanda, dua angka dekat $10^{12}$ akan meluap saat dikalikan dulu (<code>10^24 > 9.2e18</code>), tetapi pembagian lebih dulu bila $\gcd=10^6$ menjaga hasil tetap di $10^{18}$. Latihan: Tulis kode aman KPK untuk daftar bilangan.</p>
   <h4>Batas Cakupan</h4>
