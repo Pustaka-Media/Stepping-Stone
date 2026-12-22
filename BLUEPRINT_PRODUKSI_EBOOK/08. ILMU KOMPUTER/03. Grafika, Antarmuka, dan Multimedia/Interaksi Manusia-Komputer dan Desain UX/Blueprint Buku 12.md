@@ -820,7 +820,7 @@
   <p>Pilih skala sesuai tujuan: (1) pakai 5-poin untuk survei mobile singkat agar layar ponsel tidak penuh sesak; (2) pakai 7-poin untuk sensitivitas analisis lebih tinggi pada studi desktop/evaluasi skala baku; (3) jaga arah kutub tetap konsisten (kiri = negatif, kanan = positif) kecuali sengaja memakai <em>reverse-coded items</em>; (4) laporkan distribusi frekuensi tiap poin, bukan hanya rata-rata.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua fitur sama-sama memiliki rata-rata <code>x̄ = 3,6</code> pada skala 5-poin (<code>N=100</code>), tetapi Fitur A memiliki 80 orang memilih skor 3–4 (stabil), sedangkan Fitur B terbelah (40 orang skor 1, 50 orang skor 5 — polarisasi). Latihan: rancang 3 butir <em>semantic differential</em> untuk mengevaluasi proses verifikasi KTP.</p>
+  <p>Dua fitur sama-sama memiliki rata-rata <code>x̄ = 3,6</code> pada skala 5-poin (<code>N=100</code>), tetapi Fitur A memiliki 80 orang memilih skor 3–4 (stabil), sedangkan Fitur B terbelah (35 orang skor 1, 65 orang skor 5 — polarisasi). Latihan: rancang 3 butir <em>semantic differential</em> untuk mengevaluasi proses verifikasi KTP.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas validitas faktor konfirmatori (CFA) atau pemodelan IRT tingkat lanjut.</p>
