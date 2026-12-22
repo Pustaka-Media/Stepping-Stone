@@ -376,7 +376,7 @@
   <ul>
     <li>Kasus d < 0: a + b√−|d| ↦ (a, b√|d|)</li>
     <li>Kasus d > 0: a + b√d ↦ (a + b√d, a − b√d) (Minkowski embedding)</li>
-    <li>Hubungan det(Λ) dengan akar diskriminan: det(Λ) = √|D|/2 (d>0) atau √|D|/2 (d<0)</li>
+    <li>Hubungan det(Λ) dengan akar diskriminan: det(Λ) = √|D| (d&gt;0) atau √|D|/2 (d&lt;0)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Melalui embedding Minkowski, gelanggang bilangan bulat O_{Q(√d)} membentuk kisi di R² dengan determinan √|D|/2 (untuk d < 0) atau √|D| (untuk d > 0) (Stewart &amp; Tall, 2025, Bab 8).</p>
@@ -685,7 +685,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>λ₁ = panjang vektor kisi tak nol terpendek</li>
-    <li>Teorema II Minkowski: λ₁···λ_n det(B) ≤ 2ⁿ det(Λ)</li>
+    <li>Teorema II Minkowski: λ₁···λ_n vol(B) ≤ 2ⁿ det(Λ)</li>
     <li>Kegunaan dalam kriptografi berbasis kisi (pengantar singkat)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1528,7 +1528,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cek −x ∈ K untuk setiap x ∈ K. 2. Cek ruas garis di dalam K. 3. Baru hitung vol(K) dan bandingkan dengan 2ⁿ det(Λ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Daerah berbentuk salib (|x| ≤ 0,5 atau |y| ≤ 0,5) berluas tak hingga dan simetris pusat namun memuat nol titik kisi tak nol karena tidak cembung! Latihan: identifikasi syarat mana yang gagal pada segitiga sama sisi berpusat di titik asal.</p>
+  <p>Daerah berbentuk salib terbatas (|x| ≤ 0,5 dan |y| &lt; 1) atau (|y| ≤ 0,5 dan |x| &lt; 1) berluas 3 dan simetris pusat, namun memuat nol titik kisi tak nol karena tidak cembung. Latihan: identifikasi syarat mana yang gagal pada segitiga sama sisi berpusat di titik asal.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya merangkum syarat wajib.</p>
   <h4>Keterkaitan</h4>
