@@ -514,37 +514,37 @@
   </details>
 
   <details>
-  <summary><h3>D. Himpunan meager ber-ukuran Lebesgue penuh</h3></summary>
+  <summary><h3>D. Gabungan terhitung himpunan meager dan ketertutupan ideal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mendemonstrasikan dekomposisi ℝ = M ∪ N (meager vs ukuran 0). (Carothers, 2000)</p>
+  <p>Membuktikan bahwa keluarga himpunan kategori pertama tertutup terhadap subhimpunan dan gabungan terhitung. (Carothers, 2000)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembungkus terbuka rapat Uₙ untuk ℚ ber-ukuran ≤ 1/n</li>
-    <li>N = ⋂ Uₙ (comeager, λ = 0)</li>
-    <li>M = ℝ \ N (meager, ukuran penuh) (Carothers, 2000)</li>
+    <li>Pewarisan ke subhimpunan dari himpunan meager (Carothers, 2000)</li>
+    <li>Bukti gabungan terhitung meager tetap meager</li>
+    <li>Konsekuensi awal: ℚ ∪ C tetap kategori pertama di ℝ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Uₙ = ⋃_{k=1}^∞ (q_k − 1/(n·2^{k+1}), q_k + 1/(n·2^{k+1})) memiliki λ(Uₙ) ≤ 1/n.</p>
+  <p>Jika A ⊂ B dan B kategori pertama, maka A juga kategori pertama karena setiap potongan nowhere dense yang memotong A tetap nowhere dense.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>N = ⋂ Uₙ adalah G_δ rapat (comeager) namun λ(N) ≤ 1/n → 0.</p>
+  <p>Prosedur: (1) Tulis setiap M_k = ⋃_{n=1}^∞ F_{k,n} dengan F_{k,n} nowhere dense; (2) Gabungkan menjadi ⋃_{k=1}^∞ M_k = ⋃_{(k,n)∈ℕ×ℕ} F_{k,n}; (3) Karena ℕ × ℕ terhitung, hasilnya tetap kategori pertama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk n = 10, panjang maksimal U₁₀ adalah ∑ 1/(10·2^k) = 0,1. Jawaban: ℝ terpecah menjadi meager ukuran penuh dan comeager ukuran 0. Latihan: Hitung batas atas λ(U₅).</p>
+  <p>Contoh: Gabungan himpunan rasional ℚ dan himpunan Cantor tengah-sepertiga C di [0, 1] tetap merupakan himpunan kategori pertama di ℝ meskipun C tak terhitung. Jawaban: ℚ ∪ C bersifat meager di ℝ. Latihan: Buktikan bahwa himpunan bilangan aljabar 𝔸 yang digabung dengan C tetap kategori pertama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ukuran Lebesgue hanya sebagai pembanding.</p>
+  <p>Perbandingan mendalam antara kategori pertama dan ukuran Lebesgue disajikan khusus pada Bab 12.D tanpa diulang di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Meluruskan intuisi kategori vs ukuran.</p>
+  <p>Memperkuat sifat dasar himpunan meager sebelum masuk ke Teorema Baire di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira meager otomatis berukuran 0.</p>
+  <p>Mengira gabungan tak terhitung himpunan kategori pertama pasti tetap kategori pertama.</p>
 
   </details>
 
@@ -732,72 +732,72 @@
   </details>
 
   <details>
-  <summary><h3>E. Sifat Baire pada subruang terbuka dan irisan G_δ</h3></summary>
+  <summary><h3>E. Sifat Baire pada subruang terbuka tak kosong</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan subruang terbuka tak kosong dari ruang Baire tetap Baire. (Munkres, 2000)</p>
+  <p>Membuktikan bahwa setiap subruang terbuka tak kosong dari ruang Baire tetap merupakan ruang Baire. (Munkres, 2000)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konstruksi Vₙ = Uₙ ∪ (X \ cl(G))</li>
-    <li>Pewarisan ke G_δ rapat di ruang lengkap (Munkres, 2000)</li>
-    <li>Subruang tertutup belum tentu Baire</li>
+    <li>Identifikasi terbuka rapat di subruang terbuka U (Munkres, 2000)</li>
+    <li>Penggabungan dengan komplemen tertutup V_n = W_n ∪ (X \ cl(U))</li>
+    <li>Pewarisan lokal sifat Baire</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Bila G terbuka tak kosong di Baire X dan Uₙ terbuka rapat di G, maka Vₙ = Uₙ ∪ (X \ cl(G)) terbuka rapat di X.</p>
+  <p>Misalkan X ruang Baire, U ⊂ X terbuka tak kosong, dan {W_n}_{n=1}^∞ himpunan terbuka rapat relatif di U.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Irisan G ∩ (⋂ Vₙ) = ⋂ Uₙ tetap rapat di G.</p>
+  <p>Bukti: (1) Tetapkan V_n = W_n ∪ (X \ cl(U)) yang terbuka dan rapat di X; (2) Menurut sifat Baire X, ⋂_{n=1}^∞ V_n rapat di X; (3) Karena U terbuka, (⋂ V_n) ∩ U = ⋂ W_n rapat di U.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: (0, 1) terbuka di ℝ sehingga ruang Baire meski tak lengkap di metrik biasa; ℝ \ ℚ adalah G_δ rapat sehingga Baire. Jawaban: keduanya ruang Baire. Latihan: Tunjukkan (0, 1) ∪ (2, 3) adalah ruang Baire.</p>
+  <p>Contoh: Interval terbuka (0, 1) sebagai subruang terbuka dari ruang Baire ℝ pasti merupakan ruang Baire tanpa perlu memakai metrisasi ulang. Jawaban: setiap interval terbuka (a, b) adalah ruang Baire. Latihan: Tunjukkan bahwa himpunan terbuka tak kosong W ⊂ ℝ² selalu merupakan ruang Baire.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teorema Alexandrov dibahas di Bab 17.C.</p>
+  <p>Kasus subruang G_δ rapat (seperti ℝ \ ℚ) serta ruang Čech-complete dibahas tersendiri pada Bab 7.A dan Bab 7.E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan katalog Bab 5.</p>
+  <p>Menjadi pijakan langsung bagi karakterisasi ruang Baire lokal di Bab 7.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira setiap subruang tertutup ruang Baire pasti Baire.</p>
+  <p>Lupa menambahkan X \ cl(U) ke W_n sehingga V_n gagal rapat di luar U.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Peran Aksioma Pemilihan Terhitung dalam bukti Baire</h3></summary>
+  <summary><h3>F. Invariansi sifat Baire di bawah homeomorfisme</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menelaah penggunaan Dependent Choice dalam pemilihan Dₙ. (Willard, 1970)</p>
+  <p>Membuktikan bahwa sifat ruang Baire adalah invariansi topologis murni yang tahan terhadap homeomorfisme. (Willard, 1970)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan satu bola per langkah n</li>
-    <li>Kasus ruang separabel: pemilihan eksplisit dari basis terhitung</li>
-    <li>Catatan DC dalam ZF (Willard, 1970)</li>
+    <li>Citra terbuka rapat di bawah homeomorfisme tetap terbuka rapat (Willard, 1970)</li>
+    <li>Komutasi fungsi bijektif dengan irisan terhitung</li>
+    <li>Contoh penerapan: (0, 1) ≅ ℝ dan S¹ \ {p} ≅ ℝ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada ruang separabel dengan basis terhitung {B_k}, cukup pilih k terkecil dengan cl(B_k) ⊂ B_{n−1} ∩ Uₙ.</p>
+  <p>Jika h : X → Y merupakan homeomorfisme, maka U terbuka rapat di Y jika dan hanya jika h⁻¹(U) terbuka rapat di X.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada ℝ, gunakan interval terbuka berujung rasional yang diurutkan.</p>
+  <p>Bukti: (1) Ambil {U_n} terbuka rapat di Y; (2) Setiap h⁻¹(U_n) terbuka rapat di X; (3) Bila X ruang Baire, ⋂ h⁻¹(U_n) = h⁻¹(⋂ U_n) rapat di X; (4) Karena h homeomorfisme, ⋂ U_n rapat di Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ℝ, indeks k terkecil menjamin bukti Baire sepenuhnya konstruktif tanpa AC. Jawaban: bukti di ℝ bebas AC. Latihan: Sebutkan satu ruang Baire non-separabel.</p>
+  <p>Contoh: Fungsi h(x) = tan(π(x − 1/2)) adalah homeomorfisme dari (0, 1) ke ℝ, sehingga sifat Baire ℝ langsung diturunkan ke (0, 1) dan sebaliknya. Jawaban: sifat Baire tidak bergantung pada metrik tertentu melainkan murni topologi. Latihan: Gunakan proyeksi stereografik untuk menunjukkan S¹ \ {N} adalah ruang Baire.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>ZF vs ZFC tidak dibahas teknis.</p>
+  <p>Tinjauan aksiomatik mengenai Aksioma Pilihan Bergantung (DC) dan ZF ditempatkan utuh pada Bab 19.A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Penutup reflektif Bab 4.</p>
+  <p>Menegaskan mengapa metrisasi ulang pada Bab 14 tetap mempertahankan sifat Baire.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bukti Baire di ℝ wajib memakai AC penuh.</p>
+  <p>Mengira bijeksi kontinu saja (tanpa keterbukaan/invers kontinu) sudah cukup menjaga sifat Baire.</p>
 
   </details>
 
@@ -1053,7 +1053,7 @@
   <p>Penyempurnaan L¹([0, 1]) yang lengkap bersifat ruang Baire dan menjadi bagian analisis fungsional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menegaskan peran kelengkapan metrik dari Bab 4.A.</p>
+  <p>Menegaskan peran kelengkapan metrik dari Bab 4.B.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira himpunan tertutup dalam d_∞ otomatis memiliki interior yang sama dalam d₁.</p>
@@ -1120,7 +1120,7 @@
   <p>Contoh: Pada X = ℚ ⊔ [0, 1], komponen terbuka ℚ adalah kategori pertama sehingga X gagal menjadi ruang Baire meskipun memuat subruang terbuka kompak [0, 1]. Jawaban: X bukan ruang Baire global. Latihan: Tentukan himpunan titik kategori pertama pada ruang {0} ∪ (ℚ ∩ (0, 1)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teorema dekomposisi Banach đầy đủ akan diperdalam pada Bab 8.</p>
+  <p>Teorema dekomposisi Banach lengkap akan diperdalam pada Bab 8.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjembatani contoh lokal dengan klasifikasi ruang global.</p>
@@ -1411,7 +1411,7 @@
   <p>Prosedur: (1) Bangun M(X) dari Teorema Kategori Banach; (2) Ambil W terbuka di X dengan W ∩ B(X) ≠ ∅; (3) Pastikan W ∩ B(X) bukan kategori pertama di B(X); (4) Simpulkan B(X) ruang Baire.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada X = ℚ ⊔ [0, 1], M(X) = ℚ merupakan terbuka meager terbesar dan B(X) = [0, 1] adalah bagian ruang Bairenya. Jawaban: dekomposisi menghasilkan ℚ ⊔ [0, 1] tepat pada batas komponen. Latihan: Tentukan M(X) dan B(X) untuk X = ℝ \ {0} yang disatukan secara lokal dengan ℚ pada titik 0 (jika terpisah).</p>
+  <p>Contoh: Pada X = ℚ ⊔ [0, 1], M(X) = ℚ merupakan terbuka meager terbesar dan B(X) = [0, 1] adalah bagian ruang Bairenya. Jawaban: dekomposisi menghasilkan ℚ ⊔ [0, 1] tepat pada batas komponen. Latihan: Tentukan M(X) dan B(X) untuk X = ((−∞, 0) ∪ (0, ∞)) ⊔ (ℚ ∩ [−1, 1]).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada ruang Baire murni, M(X) = ∅ dan B(X) = X.</p>
@@ -1772,7 +1772,7 @@
   <p>Misalkan χ_ℚ(x) = 1 untuk x ∈ ℚ dan 0 untuk x ∈ 𝕀. Jika χ_ℚ = lim fₙ dengan fₙ kontinu, maka himpunan titik kontinuitasnya harus rapat (subbab C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kontradiksi cepat: (1) Pada ℝ, jika Cont(χ_ℚ) harus memuat G_δ rapat, sedangkan kenyataannya Cont(χ_ℚ) = ∅; (2) Atau gunakan kenyataan bahwa ℚ tidak dapat ditulis sebagai G_δ rapat karena ℝ \ ℚ sendiri F_σ? Tidak, ℚ F_σ sehingga jika ℚ = G_δ maka ℚ ∩ (ℝ \ ℚ) = ∅ bertentangan dengan sifat Baire ℝ.</p>
+  <p>Kontradiksi cepat: (1) Jika Cont(χ_ℚ) harus memuat G_δ rapat, sedangkan kenyataannya Cont(χ_ℚ) = ∅, terjadi kontradiksi; (2) Atau andaikan ℚ bertipe G_δ; karena ℚ rapat di ℝ, maka ℚ ∩ (ℝ \ ℚ) = ∅ merupakan irisan dua himpunan G_δ rapat, bertentangan dengan sifat Baire ℝ.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tidak ada barisan fungsi kontinu fₙ : ℝ → ℝ yang memenuhi lim_{n→∞} fₙ(x) = 1 untuk semua x rasional dan 0 untuk semua x irasional. Jawaban: χ_ℚ bukan fungsi kelas Baire 1. Latihan: Buktikan bahwa ℚ bukan himpunan G_δ di ℝ memakai Teorema Baire.</p>
@@ -1922,7 +1922,7 @@
   <p>Langkah bukti: (1) Tetapkan Fₙ = ⋂_α {x ∈ X : ||T_α(x)|| ≤ n}; (2) Karena tiap T_α kontinu, Fₙ tertutup; (3) Menurut hipotesis, X = ⋃ Fₙ; (4) Dengan Baire I pada X, terdapat N dan bola tertutup B(x₀, r) ⊂ F_N; (5) Untuk ||u|| ≤ 1, tulis r·u = (x₀ + r·u) − x₀ sehingga ||T_α(u)|| ≤ 2N/r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ruang ℓ², fungsional Tₙ(x) = ∑_{k=1}^n x_k memenuhi sup_n |Tₙ(x)| terhingga? Untuk x = (1/k), |Tₙ(x)| → ∞ sehingga tidak memenuhi hipotesis, sementara ||Tₙ|| = √n → ∞. Jawaban: kegagalan batas seragam memaksa adanya x tempat sup |Tₙ(x)| = ∞. Latihan: Buktikan tidak ada konstanta M yang membatasi ||Tₙ|| jika Tₙ(x) = n·xₙ di c₀₀, lalu jelaskan mengapa c₀₀ bukan ruang Banach.</p>
+  <p>Contoh: Pada ruang ℓ², fungsional T_n(x) = ∑_{k=1}^n x_k memiliki norma operator ||T_n|| = √n → ∞. Untuk barisan x = (1/k) ∈ ℓ², nilai T_n(x) divergen ke ∞ sehingga hipotesis keterbatasan titik demi titik tidak terpenuhi. Jawaban: ketidakberbatasan seragam ||T_n|| memaksa adanya x ∈ ℓ² dengan sup_n |T_n(x)| = ∞. Latihan: Buktikan tidak ada konstanta M yang membatasi ||T_n|| jika T_n(x) = n·x_n di c₀₀, lalu jelaskan mengapa c₀₀ bukan ruang Banach.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memerlukan kelengkapan ruang kodomain Y.</p>
@@ -2027,7 +2027,7 @@
   <p>Bukti: (1) Tinjau operator identitas I : (X, ||·||₂) → (X, ||·||₁); (2) Ketaksamaan ||x||₁ ≤ C||x||₂ menjamin I kontinu; (3) I jelas bijektif antar-ruang Banach; (4) Dengan Teorema Invers Terbatas, I⁻¹ kontinu sehingga ada c dengan ||x||₂ ≤ c||x||₁.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada C([0, 1]), norma ||f||_∞ dan norma C¹ ||f||_∞ + ||f'||_∞ keduanya sebanding? Tidak pada C([0, 1]) karena tidak semua f terdiferensialkan; tetapi pada C¹([0, 1]), ||f||_∞ tidak lengkap sehingga teorema tidak dapat dipakai. Jawaban: kelengkapan kedua norma wajib diverifikasi. Latihan: Terapkan pada dua norma sebanding di ruang Banach L¹([0, 1]).</p>
+  <p>Contoh: Pada ruang Banach C([0, 1]) dengan bobot positif kontinu w(x) = 1 + x, dua norma ||f||_∞ dan ||f||_w = sup_{x∈[0,1]} w(x)|f(x)| keduanya lengkap dan memenuhi ||f||_∞ ≤ ||f||_w, sehingga Teorema Invers Terbatas menjamin adanya c lebih dari 0 dengan ||f||_w ≤ c||f||_∞ (secara eksplisit c = 2). Jawaban: kelengkapan kedua norma menjamin ekuivalensi keduanya. Latihan: Terapkan pada dua norma sebanding di ruang Banach L¹([0, 1]) dengan bobot positif kontinu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk norma yang keduanya lengkap pada himpunan yang sama.</p>
@@ -3007,7 +3007,7 @@
   <p>Implikasi: (1) Ruang Baire tidak dapat dipecah menjadi potongan tertutup terhitung yang semuanya 'lebih kecil secara topologis'; (2) Pada ℝⁿ, minimal satu F_N harus memuat bola terbuka sehingga memiliki dimensi minimal n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Interval [0, 1] tidak dapat ditulis sebagai gabungan terhitung himpunan Cantor Cₙ karena setiap Cₙ tertutup dengan interior kosong. Jawaban: [0, 1] tidak dapat ditutupi gabungan terhitung himpunan nol-dimensi yang tertutup. Latihan: Jelaskan mengapa [0, 1] dapat ditulis sebagai gabungan dua himpunan (tidak tertutup) yang keduanya nowhere dense? Tidak—gabungan dua nowhere dense tetap nowhere dense!</p>
+  <p>Contoh: Interval [0, 1] tidak dapat ditulis sebagai gabungan terhitung himpunan Cantor Cₙ karena setiap Cₙ tertutup dengan interior kosong. Jawaban: [0, 1] tidak dapat ditutupi gabungan terhitung himpunan nol-dimensi yang tertutup. Latihan: Jelaskan mengapa gabungan dua himpunan nowhere dense di ℝ tidak pernah memuat interval terbuka.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teorema penjumlahan dimensi penuh (Countable Sum Theorem) menjadi bagian Buku 23.</p>
@@ -3063,37 +3063,37 @@
   </details>
 
   <details>
-  <summary><h3>B. Konstruksi titik tetap melalui barisan bersarang dan kontraksi</h3></summary>
+  <summary><h3>B. Eksistensi titik tetap non-konstruktif dan keterbatasan iterasi pada ruang Baire</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan peran irisan tertutup bersarang Cantor dalam Teorema Titik Tetap Banach dan Teorema Baire. (Kreyszig, 1978)</p>
+  <p>Membedakan argumen kategori Baire dari metode iterasi kontraktif yang dibahas penuh di Buku 20. (Kreyszig, 1978)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prinsip pemetaan kontraksi d(f(x), f(y)) ≤ L d(x, y) dengan L kurang dari 1 (Kreyszig, 1978)</li>
-    <li>Pemakaian kelengkapan yang sama dengan bukti Baire I</li>
-    <li>Perbedaan bukti eksistensi konstruktif vs non-konstruktif</li>
+    <li>Sifat generik pemetaan yang gagal atau berhasil memiliki titik tetap di ruang fungsi (Kreyszig, 1978)</li>
+    <li>Peran irisan tertutup bersarang Cantor sebagai akar bersama Baire I dan metode iterasi</li>
+    <li>Batas tegas: bukti Prinsip Pemetaan Kontraksi Banach diserahkan ke Buku 20</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan f : X → X pada ruang metrik lengkap (X, d) adalah kontraksi jika ada L ∈ [0, 1) sehingga d(f(x), f(y)) ≤ L d(x, y) untuk semua x, y ∈ X.</p>
+  <p>Untuk ruang metrik lengkap (X, d) dan barisan himpunan tertutup bersarang F₁ ⊃ F₂ ⊃ … dengan diam(Fₙ) → 0, irisan ⋂_{n=1}^∞ Fₙ terdiri dari tepat satu titik x*.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perbandingan metode: (1) Teorema Titik Tetap Banach membangun barisan eksplisit x_{n+1} = f(xₙ) dengan diam({x_k : k ≥ n}) → 0; (2) Teorema Baire I memilih bola bersarang cl(Bₙ) tanpa konstruksi iteratif deterministik.</p>
+  <p>Perbandingan metodologis: (1) Argumen iteratif (Buku 20) membangun barisan Cauchy eksplisit untuk menemukan titik tetap x*; (2) Argumen kategori Baire memakai irisan bola bersarang untuk membuktikan keberadaan himpunan residual tanpa memilih satu titik tunggal secara algoritmik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk f(x) = cos(x) pada [0, 1], |f'(x)| = |sin(x)| ≤ sin(1) ≈ 0,8415 kurang dari 1, sehingga iterasi x_{n+1} = cos(xₙ) konvergen ke titik tetap unik ≈ 0,739085. Jawaban: kelengkapan [0, 1] menjamin eksistensi dan ketunggalan limit. Latihan: Bandingkan kecepatan konvergensi iterasi Banach pada L = 0,5 vs L = 0,9.</p>
+  <p>Contoh: Himpunan pemetaan kontinu f ∈ C([0, 1], [0, 1]) yang memiliki titik tetap unik vs banyak titik tetap dapat diuji stabilitasnya melalui himpunan terbuka rapat {f : terdapat x dengan |f(x) − x| kurang dari 1/n}. Jawaban: kerapatan titik mendekati tetap muncul langsung dari struktur lengkap ruang fungsi. Latihan: Jelaskan perbedaan antara bukti eksistensi konstruktif dan bukti eksistensi berbasis kategori Baire.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teorema titik tetap Brouwer/Schauder berada di luar cakupan buku ini.</p>
+  <p>Bukti lengkap Prinsip Pemetaan Kontraksi Banach beserta contoh iterasi d(f(x), f(y)) ≤ L d(x, y) menjadi milik Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperjelas posisi teorema Cantor di Bab 4.A.</p>
+  <p>Memperjelas posisi teorema Cantor di Bab 4.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira syarat d(f(x), f(y)) kurang dari d(x, y) saja sudah cukup menjamin titik tetap pada ruang metrik lengkap.</p>
+  <p>Mengira argumen kategori Baire menghasilkan laju konvergensi numerik eksplisit seperti halnya pemetaan kontraksi.</p>
 
   </details>
 
@@ -3298,7 +3298,7 @@
   <p>Himpunan E ⊂ ℝ disebut porous di titik x bila terdapat c lebih dari 0 dan barisan rₙ → 0⁺ sehingga di setiap bola B(x, rₙ) terdapat bola terbuka B(yₙ, c·rₙ) yang disjoint dari E.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Implikasi: (1) Jika E porous di semua titiknya, E clearly nowhere dense; (2) Dengan teorema titik densitas Lebesgue, E juga berukuran nol; (3) Gabungan terhitung E disebut σ-porous.</p>
+  <p>Implikasi: (1) Jika E porous di semua titiknya, E jelas bersifat nowhere dense; (2) Dengan teorema titik densitas Lebesgue, E juga berukuran nol; (3) Gabungan terhitung E disebut σ-porous.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Himpunan Cantor tengah-sepertiga C bersifat porous di setiap titiknya dengan konstanta c = 1/6, sehingga C merupakan himpunan σ-porous. Jawaban: C kecil dalam ketiga pengertian sekaligus (meager, measure zero, σ-porous). Latihan: Mengapa himpunan Cantor gemuk (Smith–Volterra–Cantor) tidak porous?</p>
@@ -3419,7 +3419,7 @@
   <p>Hanya pengantar fondasi logika; detail model set theory di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperdalam kesadaran aksiomatik terhadap Bab 4.A.</p>
+  <p>Memperdalam kesadaran aksiomatik terhadap Bab 4.B.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira semua versi Teorema Baire memerlukan Lemma Zorn penuh.</p>
@@ -3427,37 +3427,37 @@
   </details>
 
   <details>
-  <summary><h3>B. Ruang Baire non-Hausdorff dan contoh topologi Zariski/kofinit</h3></summary>
+  <summary><h3>B. Ruang Baire non-Hausdorff: topologi particular point dan excluded point</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menguji sifat Baire pada ruang topologis dengan aksioma pemisahan lemah. (Steen &amp; Seebach, 1978)</p>
+  <p>Menguji sifat Baire pada ruang topologis non-Hausdorff selain topologi kofinit. (Steen &amp; Seebach, 1978)</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang tak terhitung bertopologi kofinit (Steen &amp; Seebach, 1978)</li>
-    <li>Setiap terbuka tak kosong otomatis rapat</li>
-    <li>Bukti bahwa ruang kofinit tak terhitung adalah ruang Baire</li>
+    <li>Topologi particular point τ_p pada himpunan tak kosong X (Steen &amp; Seebach, 1978)</li>
+    <li>Topologi excluded point τ_{¬p} pada himpunan tak terhitung X</li>
+    <li>Bukti bahwa keduanya ruang Baire tanpa aksioma Hausdorff</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan tak terhitung X dengan topologi kofinit, himpunan U ≠ ∅ terbuka ⇔ X \ U berhingga.</p>
+  <p>Pada topologi particular point τ_p, himpunan U ≠ ∅ terbuka ⇔ p ∈ U. Setiap terbuka tak kosong otomatis memotong semua terbuka tak kosong lainnya di titik p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji Baire: (1) Bila {Uₙ} barisan terbuka tak kosong, maka X \ (⋂ Uₙ) = ⋃ (X \ Uₙ) adalah gabungan terhitung himpunan berhingga (jadi terhitung); (2) Karena X tak terhitung, setiap terbuka tak kosong V (yang komplemennya berhingga) wajib memotong ⋂ Uₙ secara tak terhitung.</p>
+  <p>Uji Baire: (1) Untuk sembarang barisan {U_n} terbuka rapat di (X, τ_p), setiap U_n wajib memuat p; (2) Oleh karena itu p ∈ ⋂_{n=1}^∞ U_n; (3) Untuk setiap terbuka tak kosong V, p ∈ V sehingga V ∩ (⋂ U_n) memuat p ≠ ∅.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada ℝ bertopologi kofinit, ⋂_{n=1}^∞ (ℝ \ {n}) = ℝ \ ℕ tetap rapat di setiap terbuka tak kosong. Jawaban: ℝ kofinit adalah ruang Baire meskipun gagal Hausdorff (bahkan tidak memenuhi T₂). Latihan: Tentukan apakah ℕ bertopologi kofinit merupakan ruang Baire.</p>
+  <p>Contoh: Pada (ℝ, τ_0) (topologi particular point dengan titik khusus 0), satu-satunya titik yang wajib ada di setiap terbuka tak kosong adalah 0, sehingga setiap irisan terbuka rapat memuat 0 dan rapat. Jawaban: (ℝ, τ_0) adalah ruang Baire non-Hausdorff. Latihan: Buktikan bahwa topologi excluded point pada ℝ (U terbuka ⇔ U = ℝ atau 0 ∉ U) juga merupakan ruang Baire.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas topologi spektrum gelanggang (Zariski) secara aljabar.</p>
+  <p>Topologi kofinit (ℝ, τ_cf) telah dibahas di Bab 5.C sehingga tidak diulang di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji apakah aksioma Hausdorff diperlukan dalam definisi ruang Baire.</p>
+  <p>Memperluas variasi contoh ruang Baire di luar ranah Hausdorff dan metris.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira semua ruang Baire harus Hausdorff atau metrisabel.</p>
+  <p>Mengira setiap ruang Baire harus memenuhi aksioma pemisahan T₂ (Hausdorff).</p>
 
   </details>
 
@@ -3583,7 +3583,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jalur metrik lengkap → Baire I (Bab 4.A)</li>
+    <li>Jalur metrik lengkap → Baire I (Bab 4.B)</li>
     <li>Jalur LCH / kompak Hausdorff → Baire II (Bab 4.C)</li>
     <li>Jalur G_δ rapat / Čech-complete / α-favorable (Bab 7 &amp; 13–14)</li>
   </ul>
@@ -3735,7 +3735,7 @@
   <p>Rubrik penilaian mandiri: periksa keutuhan asumsi, ketepatan notasi (cl, int, Δ, G_δ, F_σ), keabsahan langkah limit, dan kehadiran batas cakupan pada setiap jawaban.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal puncak: Buktikan bahwa himpunan fungsi kontinu f ∈ C([0, 1]) yang memiliki minimal satu titik x di mana deret ∑ |f(x+h_k) − f(x)| terbatas? Tidak—gunakan soal bersih: buktikan himpunan polinomial ℝ[x] adalah himpunan kategori pertama (meager) di dalam C([0, 1]). Jawaban: tulis ℝ[x] = ⋃_{n=1}^∞ Vₙ dengan Vₙ ruang polinomial berderajat ≤ n; tiap Vₙ berdimensi hingga sehingga tertutup dan nowhere dense. Latihan: Buktikan bahwa himpunan fungsi C¹([0, 1]) juga merupakan himpunan kategori pertama di C([0, 1]).</p>
+  <p>Contoh soal puncak: Buktikan bahwa himpunan fungsi terdiferensialkan kontinu C¹([0, 1]) merupakan himpunan kategori pertama (meager) di dalam ruang Banach (C([0, 1]), ||·||_∞). Jawaban: tulis C¹([0, 1]) ⊂ ⋃_{n=1}^∞ L_n dengan L_n = {f ∈ C([0, 1]) : ∀x, y ∈ [0, 1], |f(x) − f(y)| ≤ n|x − y|} adalah himpunan fungsi n-Lipschitz. Setiap L_n tertutup di bawah konvergensi seragam dan memiliki interior kosong (tambahkan fungsi gigi gergaji kecil beramplitudo ε/2 dengan kemiringan lebih dari n); maka C¹([0, 1]) adalah subhimpunan dari himpunan kategori pertama sehingga meager. Latihan: Tunjukkan bahwa himpunan semua fungsi Lipschitz di [0, 1] juga kategori pertama di C([0, 1]).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kunci jawaban ringkas disediakan untuk verifikasi mandiri tanpa memperpanjang naskah menjadi buku solusi penuh.</p>
