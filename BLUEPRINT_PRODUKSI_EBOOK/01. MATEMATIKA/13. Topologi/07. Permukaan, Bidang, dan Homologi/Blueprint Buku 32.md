@@ -946,7 +946,7 @@
   <p><strong>Catatan:</strong> Unit 14.1 — A. Soal memotong bola berlubang dan silinder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung homologi ruang S² ∪ D² (bola dengan bidang ekuator menutup bagian dalam) memakai Mayer-Vietoris.</p>
-  <h4>Poin bahasan</h4><p>A = belahan atas + D² (kontraktibel!); B = belahan bawah + D² (kontraktibel!); A ∩ B ≃ D² (kontraktibel!).</p>
+  <h4>Poin bahasan</h4><p>A = belahan atas + D² (≃ S²); B = belahan bawah + D² (≃ S²); A ∩ B ≃ D² (kontraktibel!).</p>
   <h4>Definisi &amp; notasi</h4><p>Bola S² yang diberi sekat cakram D² di ekuatornya homotopi ekuivalen terhadap baji dua bola S² ∨ S², sehingga H₂ = ℤ² dan H₁ = 0 (Hatcher, 2002, Bab 2, §2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tebalkan belahan atas A dan belahan bawah B sedikit melewati cakram D² agar keduanya menutupi D² secara terbuka; maka A ≃ S², B ≃ S², dan A ∩ B ≃ D² ≃ pt!</p>
   <h4>Contoh &amp; latihan</h4><p>Karena H̃_k(A ∩ B) = 0 di seluruh dimensi, Mayer-Vietoris langsung memberi H₂(S² ∪ D²) ≅ H₂(S²) ⊕ H₂(S²) = ℤ² dan H₁ = 0! Latihan: Hitung seluruh grup homologi S² yang ditambah satu diameter lurus dari kutub utara ke kutub selatan.</p>
