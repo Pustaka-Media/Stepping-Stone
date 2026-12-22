@@ -1,4415 +1,1848 @@
 <h1>Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya</h1>
 
+<p>Cetak biru ini merancang buku <strong>Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya</strong> (Buku 19, Bidang 01. Matematika, Cabang 12. Teori Bilangan, Rumpun 04. Residu Kuadratik dan Resiprokusi). Fokus buku ini meliputi Lemma Gauss, geometri titik kisi persegi panjang Eisenstein, bukti lengkap hukum resiprokusi kuadratik beserta kedua hukum tambahannya, perluasan ringkas ke modulus ganjil komposit (simbol Jacobi), klasifikasi karakter kuadratik, aplikasi kongruensi dan bentuk kuadrat biner, tinjauan jumlah Gauss, katalog kesalahan umum, analisis efisiensi, dan kajian kasus terpadu.</p>
+
+<p><strong>Batas Cakupan:</strong> Lemma Gauss, teorema resiprokusi kuadratik beserta rantai buktinya, serta penerapan pada kongruensi bersyarat; residu kuadratik dasar menjadi milik Buku 15, sifat dasar simbol Legendre menjadi milik Buku 16&ndash;17, simbol Jacobi formal dan uji Solovay-Strassen menjadi milik Buku 18, jumlah dua serta empat kuadrat sebagai hasil bangunannya menjadi milik Buku 22, teknik olimpiadenya menjadi milik Buku 36&ndash;37.</p>
+
 <h2>Daftar Bab Buku 19</h2>
-
-<p><strong>Batas Cakupan:</strong> Lemma Gauss, teorema resiprokusi kuadratik beserta rantai buktinya, serta penerapan pada kongruensi bersyarat; simbol Legendre dan Jacobi perangkatnya menjadi milik Buku 17-18, jumlah dua serta empat kuadrat sebagai hasil bangunannya menjadi milik Buku 22, teknik olimpiadenya menjadi milik Buku 36-37.</p>
+<ol>
+  <li>Bab 1: Intuisi dan Motivasi Pertukaran Modulus Prima</li>
+  <li>Bab 2: Sistem Residu Setengah dan Perumusan Lemma Gauss</li>
+  <li>Bab 3: Perhitungan Eksplisit Lemma Gauss dan Hukum Tambahan Kedua</li>
+  <li>Bab 4: Pernyataan Formal dan Geometri Titik Kisi Eisenstein</li>
+  <li>Bab 5: Bukti Utama Teorema Resiprokusi Kuadratik (Eisenstein)</li>
+  <li>Bab 6: Algoritma Evaluasi dan Rantai Penerapan Berulang</li>
+  <li>Bab 7: Resiprokusi dengan Modulus Ganjil Komposit (Tinjauan Jacobi)</li>
+  <li>Bab 8: Klasifikasi Nilai (a/p) sebagai Fungsi dari Kelas Prima p</li>
+  <li>Bab 9: Menentukan Keterjadian Akar Kuadratik dan Sistem Kongruensi</li>
+  <li>Bab 10: Resiprokusi dan Bentuk Kuadrat Biner</li>
+  <li>Bab 11: Interpretasi Hasil, Tabel Langkah, dan Katalog Pola</li>
+  <li>Bab 12: Sekilas Bukti Aljabar (Jumlah Gauss) dan Koneksi Lanjut</li>
+  <li>Bab 13: Katalog Kesalahan Umum dalam Resiprokusi Kuadratik</li>
+  <li>Bab 14: Paket Latihan Terstruktur Lemma Gauss</li>
+  <li>Bab 15: Paket Latihan Terstruktur Teorema Resiprokusi</li>
+  <li>Bab 16: Soal Cerita dan Aplikasi Kongruensi Kuadratik</li>
+  <li>Bab 17: Analisis Kerja Hitung dan Efisiensi Resiprokusi</li>
+  <li>Bab 18: Kajian Kasus Terpadu: Penentuan Sisa Kuadratik Besar</li>
+  <li>Bab 19: Sintesis Teoretis dan Persiapan ke Materi Lanjutan</li>
+  <li>Bab 20: Refleksi, Ringkasan Rumus Inti, dan Daftar Pustaka</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Gagasan resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui menukar peran dua modulus prima; Contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 1: Intuisi dan Motivasi Pertukaran Modulus Prima</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengamati pola empiris antara (p/q) dan (q/p) pada prima ganjil kecil serta merumuskan dugaan Euler dan simbolisasi Legendre.</p>
 
   <details>
-  <summary><h3>A. Menukar peran dua modulus prima</h3></summary>
-
+  <summary><h3>A. Observasi Tabel Residu untuk Pasangan Prima Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel tanda (p/q) dan (q/p) untuk prima ganjil p, q &le; 19.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar peran dua modulus prima secara tepat dalam rangkaian gagasan resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menukar peran dua modulus prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menukar peran dua modulus prima dalam gagasan resiprokusi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali pasangan prima yang bertanda sama dan berlawanan pada tabel residu kecil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menghitung keterjadian x&sup2; &equiv; p (mod q) dan x&sup2; &equiv; q (mod p) untuk p, q &isin; {3,5,7,11,13,17,19}.</li>
+    <li>Mengelompokkan pasangan menurut kelas p mod 4 dan q mod 4 (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
+    <li>Mencatat bahwa perbedaan tanda hanya muncul saat p &equiv; q &equiv; 3 (mod 4).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menukar peran dua modulus prima, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — menukar peran dua modulus prima — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menukar peran dua modulus prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menukar peran dua modulus prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan resiprokusi yang memuat menukar peran dua modulus prima: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada menukar peran dua modulus prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menukar peran dua modulus prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menukar peran dua modulus prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sepasang prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menukar peran dua modulus prima meletakkan bekal bagi seluruh rangkaian gagasan resiprokusi. Ke depan, hasilnya diteruskan ke "Contoh sepasang prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Pasangan prima ganjil berbeda (p, q); simbol Legendre (a/p) bernilai 1 untuk residu dan &minus;1 untuk non-residu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan sel (p, q) dan (q, p) dalam matriks 7&times;7; tandai pasangan dengan (p/q)(q/p) = &minus;1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk (3, 7): (3/7) = &minus;1 dan (7/3) = (1/3) = 1 sehingga produknya &minus;1. Latihan: periksa pasangan (11, 13).</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengamatan induktif; bukti formal dibahas di Bab 4&ndash;5, sedangkan sifat dasar Legendre milik Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Berangkat dari residu kuadratik Buku 15 dan mendahului pengelompokan mod 4 pada Subbab 1B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pola pada tabel kecil sudah cukup menjadi bukti umum.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>B. Kelas Residu Modulo 4 dan Paritas ((p&minus;1)/2)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kelas p mod 4 dengan paritas bilangan bulat (p&minus;1)/2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian gagasan resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sepasang prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam gagasan resiprokusi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan kondisi tanda (&minus;1)<sup>((p&minus;1)/2)((q&minus;1)/2)</sup> dari kelas mod 4.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menulis prima ganjil sebagai 4k+1 atau 4k+3 sehingga (p&minus;1)/2 berturut-turut genap atau ganjil.</li>
+    <li>Membuktikan produk ((p&minus;1)/2)((q&minus;1)/2) ganjil &hArr; p &equiv; q &equiv; 3 (mod 4) (Niven dkk., 1991, Bab 3, &sect;3.1).</li>
+    <li>Menautkan ekspresi ini ke hukum tambahan pertama (&minus;1/p).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sepasang prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (contoh sepasang prima) diurai lebih dulu, sebab kekeliruan pada gagasan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sepasang prima bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sepasang prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan resiprokusi diambil kasus yang memuat contoh sepasang prima, lalu contoh sepasang prima dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sepasang prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sepasang prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan resiprokusi. Ruang subbab sebelumnya ("Menukar peran dua modulus prima") dan subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar peran dua modulus prima" sebagai bekal masuk; tanpa bekal itu, contoh sepasang prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan resiprokusi dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh sepasang prima, kekeliruan khas pembaca adalah tertukar antara contoh sepasang prima dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&epsilon;(p) = (p&minus;1)/2; paritas produk dua bilangan bulat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(&minus;1)<sup>(p&minus;1)(q&minus;1)/4</sup> = &minus;1 &hArr; kedua faktor (p&minus;1)/2 dan (q&minus;1)/2 ganjil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk (13, 19): &epsilon;(13)=6 (genap), &epsilon;(19)=9 (ganjil), produk 54 (genap) &rArr; tanda +. Latihan: hitung untuk (7, 23).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembagian prima dalam &Zopf;[i] atau jumlah dua kuadrat (milik Buku 22).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan 1A menuju formulasi dugaan Euler di 1C.</p>
+  <h4>Kesalahan umum</h4><p>Menukar syarat p &equiv; q &equiv; 3 (mod 4) dengan p &equiv; q (mod 4).</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>C. Dugaan Awal Euler tentang Periodisitas mod 4|a|</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana Euler merumuskan syarat (a/p) = 1 sebagai sifat kelas prima p mod 4|a|.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian gagasan resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda suku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam gagasan resiprokusi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerjemahkan dugaan Euler menjadi daftar kelas residu mod 4|a| pada contoh kecil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Merumuskan bahwa nilai (a/p) hanya bergantung pada kelas p mod 4|a| (Lemmermeyer, 2000, Bab 1).</li>
+    <li>Menjelaskan kasus a = &minus;1, 2, dan 3 dari pengamatan empiris Euler.</li>
+    <li>Menunjukkan perlunya pembuktian formal karena pola dapat mengecoh.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (memeriksa tanda suku) diurai lebih dulu, sebab kekeliruan pada gagasan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan resiprokusi diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan resiprokusi dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Periodisitas modulus 4|a| pada fungsi p &rarr; (a/p) untuk p &nmid; 2a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk a = 3, periksa p &equiv; &plusmn;1 (mod 12) memberi +1, sedangkan p &equiv; &plusmn;5 (mod 12) memberi &minus;1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji p = 11 (&equiv; &minus;1 mod 12): 5&sup2; &equiv; 3 (mod 11). Uji p = 17 (&equiv; 5 mod 12): (3/17) = &minus;1. Latihan: daftar kelas p mod 20 sehingga (5/p) = 1.</p>
+  <h4>Batas Cakupan</h4><p>Tinjauan historis singkat; bukti klasifikasi penuh berada di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan 1B ke notasi simbolik Legendre di 1D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira periodisitas selalu cukup modulo |a| tanpa faktor 4.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>D. Formulasi Simbolik Legendre dan Notasi Modern</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan rumusan klasik Legendre (1798) dan bentuk modern Theorema Aureum Gauss.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian gagasan resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan tukar peran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam gagasan resiprokusi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis dua bentuk ekuivalen hukum resiprokusi kuadratik secara akurat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menuliskan bentuk hasil kali (p/q)(q/p) = (&minus;1)<sup>(p&minus;1)(q&minus;1)/4</sup> (Burton, 2011, Bab 9, &sect;9.2).</li>
+    <li>Menuliskan bentuk terpecah (p/q) = (q/p)&middot;(&minus;1)<sup>(p&minus;1)(q&minus;1)/4</sup>.</li>
+    <li>Membedakan status bukti tak lengkap Legendre dan bukti lengkap pertama Gauss (1801).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — menyimpulkan tukar peran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan resiprokusi diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan resiprokusi. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan resiprokusi dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tukar peran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tukar peran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p &ne; q prima ganjil; (q/p)&sup2; = 1 karena q &nmid; p.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan kedua ruas bentuk hasil kali dengan (q/p) untuk memperoleh bentuk terpecah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk (11, 17): (11/17) = (17/11) = (6/11) = (2/11)(3/11) = (&minus;1)(1) = &minus;1. Latihan: ubah kedua bentuk untuk (13, 23).</p>
+  <h4>Batas Cakupan</h4><p>Delapan bukti historis Gauss tidak diuraikan penuh; buku ini berfokus pada bukti Eisenstein dan tinjauan jumlah Gauss.</p>
+  <h4>Keterkaitan</h4><p>Menetapkan notasi baku untuk Bab 2&ndash;20.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus pertukaran ketika p = q sehingga menghasilkan (p/p) = 0.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Posisi Teorema dalam Peta Teori Bilangan</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan resiprokusi kuadratik di antara prasyarat dan aplikasi lintas-buku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian gagasan resiprokusi. Pada akhir subbab, pembaca sanggup membedakan latihan memakai resiprokusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam gagasan resiprokusi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan ketergantungan searah antara Kriteria Euler, Lemma Gauss, dan Resiprokusi Kuadratik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Memetakan rantai: Kriteria Euler &rarr; Lemma Gauss &rarr; Eisenstein &rarr; Resiprokusi (Hardy &amp; Wright, 2008, Bab 6).</li>
+    <li>Menegaskan pembagian cakupan Buku 15&ndash;18 (alat dasar), Buku 19 (teorema &amp; bukti), Buku 22 (jumlah kuadrat), dan Buku 36&ndash;37 (olimpiade).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memakai resiprokusi dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (latihan memakai resiprokusi) diurai lebih dulu, sebab kekeliruan pada gagasan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memakai resiprokusi bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memakai resiprokusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan resiprokusi diambil kasus yang memuat latihan memakai resiprokusi, lalu latihan memakai resiprokusi dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memakai resiprokusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memakai resiprokusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan resiprokusi dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Relasi implikasi A &rArr; B pada teori bilangan elementer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun daftar terurut lima langkah pembuktian tanpa membuat siklus logika.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (10/101) selesai dalam tiga reduksi dengan resiprokusi tanpa menghitung 10<sup>50</sup> mod 101. Latihan: petakan prasyarat kongruensi ax&sup2;+bx+c&equiv;0 (mod n).</p>
+  <h4>Batas Cakupan</h4><p>Hanya peta konseptual; uji prima Solovay-Strassen tetap di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar masuk ke Lemma Gauss pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Memakai resiprokusi kuadratik untuk membuktikan kriteria Euler (sirkular).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian gagasan resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam gagasan resiprokusi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (memeriksa tanda) diurai lebih dulu, sebab kekeliruan pada gagasan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan resiprokusi diambil kasus yang memuat memeriksa tanda, lalu memeriksa tanda dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memakai resiprokusi" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan resiprokusi untuk dipakai pada bab berikutnya, "Lemma Gauss". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan resiprokusi dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Lemma Gauss</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui menghitung tanda melalui bilangan tertentu; Contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lemma Gauss sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 2: Sistem Residu Setengah dan Perumusan Lemma Gauss</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun sistem residu absolut terkecil, membuktikan bijeksi nilai mutlak pada aP, dan menurunkan Lemma Gauss secara ketat.</p>
 
   <details>
-  <summary><h3>A. Menghitung tanda melalui bilangan tertentu</h3></summary>
-
+  <summary><h3>A. Sistem Residu Absolut Terkecil Modulo Prima Ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Mempartisi residu tak nol modulo p menjadi paruh positif P dan paruh negatif &minus;P.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung tanda melalui bilangan tertentu secara tepat dalam rangkaian lemma Gauss. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanda melalui bilangan tertentu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung tanda melalui bilangan tertentu dalam lemma Gauss</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan wakil residu absolut terkecil setiap bilangan tak nol modulo prima ganjil p.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mendefinisikan S<sub>p</sub> = {&minus;m,&hellip;,&minus;1,0,1,&hellip;,m} dengan m = (p&minus;1)/2 (Niven dkk., 1991, Bab 3, &sect;3.2).</li>
+    <li>Membuktikan bahwa P dan &minus;P saling lepas dan berukuran sama |P| = m.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung tanda melalui bilangan tertentu sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — menghitung tanda melalui bilangan tertentu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lemma Gauss. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung tanda melalui bilangan tertentu diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung tanda melalui bilangan tertentu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung tanda melalui bilangan tertentu dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada menghitung tanda melalui bilangan tertentu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung tanda melalui bilangan tertentu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung tanda melalui bilangan tertentu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sepasang prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung tanda melalui bilangan tertentu meletakkan bekal bagi seluruh rangkaian lemma Gauss. Ke depan, hasilnya diteruskan ke "Contoh sepasang prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung tanda melalui bilangan tertentu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung tanda melalui bilangan tertentu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lemma Gauss. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>m = (p&minus;1)/2; P = {1,&hellip;,m}; &minus;P = {&minus;1,&hellip;,&minus;m}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk r = x mod p &isin; {1,&hellip;,p&minus;1}: bila r &le; m ambil r &isin; P; bila r &gt; m ambil r &minus; p &isin; &minus;P.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p = 11 (m = 5), angka 8 memberi r = 8 &gt; 5 sehingga wakilnya &minus;3 &isin; &minus;P. Latihan: tentukan wakil 14, 25, dan 31 mod 17.</p>
+  <h4>Batas Cakupan</h4><p>Khusus modulus prima ganjil; tidak berlaku untuk p = 2.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar konstruksi himpunan a&middot;P pada Subbab 2B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira r = m + 1 masih berada di P.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>B. Aksi Perkalian aP dan Ketiadaan Tanda Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa {|r<sub>1</sub>|,&hellip;,|r<sub>m</sub>|} adalah permutasi tepat dari P.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian lemma Gauss. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sepasang prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam lemma Gauss</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan tidak ada dua elemen a&middot;j dan a&middot;k berbeda di a&middot;P yang berimpit atau saling menegasikan mod p.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menyingkirkan a&middot;j &equiv; a&middot;k (mod p) dengan pembatalan a (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
+    <li>Menyingkirkan a&middot;j &equiv; &minus;a&middot;k (mod p) karena 2 &le; j + k &le; p &minus; 1.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sepasang prima sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (contoh sepasang prima) diurai lebih dulu, sebab kekeliruan pada lemma Gauss umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sepasang prima diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sepasang prima pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sepasang prima dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada contoh sepasang prima, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sepasang prima yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sepasang prima dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung tanda melalui bilangan tertentu") dan subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung tanda melalui bilangan tertentu" sebagai bekal masuk; tanpa bekal itu, contoh sepasang prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sepasang prima sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>gcd(a, p) = 1; r<sub>k</sub> wakil unik a&middot;k dalam P &cup; (&minus;P).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji r<sub>j</sub> = r<sub>k</sub> &rArr; j = k; uji r<sub>j</sub> = &minus;r<sub>k</sub> &rArr; p | (j+k), mustahil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p = 11, a = 3: 3&middot;{1,2,3,4,5} &equiv; {3,&minus;5,&minus;2,1,4} (mod 11); nilai mutlaknya {3,5,2,1,4}=P. Latihan: uji a = 5, p = 13.</p>
+  <h4>Batas Cakupan</h4><p>Wajib mengasumsikan gcd(a, p) = 1.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai pada perkalian beruntun di Subbab 2C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa kemungkinan r<sub>j</sub> = &minus;r<sub>k</sub>.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>C. Derivasi Formal Lemma Gauss dari Kriteria Euler</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan seluruh wakil a&middot;P dan membatalkan m! untuk mendapatkan (a/p) = (&minus;1)<sup>&mu;</sup>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian lemma Gauss. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda suku dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam lemma Gauss</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan Lemma Gauss langkah demi langkah beserta justifikasi pembatalan m!.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menulis &Pi;<sub>k=1</sub><sup>m</sup>(a&middot;k) = a<sup>m</sup>m! dan &Pi;<sub>k=1</sub><sup>m</sup>r<sub>k</sub> = (&minus;1)<sup>&mu;</sup>m! (Burton, 2011, Bab 9, &sect;9.2).</li>
+    <li>Membatalkan m! karena gcd(m!, p) = 1 lalu menerapkan kriteria Euler.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda suku sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lemma Gauss. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda suku diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda suku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda suku dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa tanda suku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda suku yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda suku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda suku sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa tanda suku rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lemma Gauss. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&mu; = |{k &isin; P : (a&middot;k mod p) &gt; m}|; (a/p) &equiv; a<sup>m</sup> (mod p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>a<sup>m</sup>m! &equiv; (&minus;1)<sup>&mu;</sup>m! (mod p) &rArr; a<sup>m</sup> &equiv; (&minus;1)<sup>&mu;</sup> (mod p) &rArr; (a/p) = (&minus;1)<sup>&mu;</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji a = 3, p = 11: 3<sup>5</sup> = 243 &equiv; 1 (mod 11) dan &mu; = 2 memberi (&minus;1)<sup>2</sup> = 1. Latihan: turunkan untuk a = 5, p = 17.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang bukti kriteria Euler (milik Buku 15).</p>
+  <h4>Keterkaitan</h4><p>Menjadi teorema sentral bagi Bab 3&ndash;5.</p>
+  <h4>Kesalahan umum</h4><p>Membatalkan m! tanpa menyebut syarat gcd(m!, p) = 1.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>D. Paritas &mu; dengan Notasi Fungsi Lantai</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah pencacahan &mu; ke paritas jumlah lantai &Sigma;&lfloor;ak/p&rfloor; untuk a ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian lemma Gauss. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan tukar peran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam lemma Gauss</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan &mu; &equiv; &Sigma;<sub>k=1</sub><sup>m</sup> &lfloor;ak/p&rfloor; (mod 2) saat a ganjil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menulis ak = p&lfloor;ak/p&rfloor; + s<sub>k</sub> dan memisahkan sisa kecil u<sub>i</sub> serta besar v<sub>j</sub> (Niven dkk., 1991, Bab 3, &sect;3.2).</li>
+    <li>Mengurangkan jumlah wakil absolut dari jumlah ak untuk memperoleh (a&minus;1)&Sigma;k = p(t&minus;&mu;) + 2&Sigma;v<sub>j</sub>.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan tukar peran sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lemma Gauss, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan tukar peran diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan tukar peran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan tukar peran dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada menyimpulkan tukar peran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan tukar peran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan tukar peran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lemma Gauss. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan tukar peran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan tukar peran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lemma Gauss. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>t = S(a, p) = &Sigma;<sub>k=1</sub><sup>m</sup> &lfloor;ak/p&rfloor;; v<sub>j</sub> &gt; m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk a ganjil, a&minus;1 genap dan p ganjil &rArr; t &minus; &mu; &equiv; 0 (mod 2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji a=3, p=11: S(3,11)=0+0+0+1+1=2 &equiv; &mu;=2 (mod 2). Latihan: uji a=5, p=13.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk a ganjil; tidak berlaku langsung untuk a = 2.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2 ke geometri Eisenstein Bab 4&ndash;5.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus ini pada a = 2.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda</h3></summary>
-
+  <summary><h3>E. Kasus Khusus a = &minus;1 (Hukum Tambahan Pertama)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung &mu; secara langsung untuk a = &minus;1 guna menurunkan (&minus;1/p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian lemma Gauss. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam lemma Gauss</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan (&minus;1/p) = (&minus;1)<sup>(p&minus;1)/2</sup> dari Lemma Gauss.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Seluruh elemen (&minus;1)&middot;P berada di &minus;P sehingga &mu; = m = (p&minus;1)/2 (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
+    <li>Menyimpulkan &minus;1 residu kuadratik mod p &hArr; p &equiv; 1 (mod 4).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lemma Gauss. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lemma Gauss yang memuat memeriksa tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada memeriksa tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lemma Gauss. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lemma Gauss untuk dipakai pada bab berikutnya, "Bukti lemma Gauss pada contoh". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>a = &minus;1; &mu; = (p&minus;1)/2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi langsung &mu; = (p&minus;1)/2 ke dalam (a/p) = (&minus;1)<sup>&mu;</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p = 13: m = 6 &rArr; (&minus;1/13) = 1 (5&sup2; &equiv; &minus;1 mod 13). Latihan: cek p = 37, 43, 59, 61.</p>
+  <h4>Batas Cakupan</h4><p>Bukti memakai teorema Wilson berada di luar bahasan ini (Buku 15).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pasangan hukum tambahan sebelum a = 2 di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menulis &mu; = p &minus; 1 alih-alih (p&minus;1)/2.</p>
   </details>
 
+  <details>
+  <summary><h3>F. Visualisasi Lompatan Tanda pada aP</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan perpindahan elemen P ke &minus;P untuk membandingkan p &equiv; 1 dan p &equiv; 3 (mod 4).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuat tabel dua baris lompatan tanda untuk sembarang a dan prima kecil p.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menandai tanda + untuk r<sub>k</sub> &le; m dan &minus; untuk r<sub>k</sub> &gt; m (Niven dkk., 1991, Bab 3).</li>
+    <li>Menghubungkan cacah tanda &minus; langsung dengan nilai &mu;.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>&epsilon;(k) = +1 bila r<sub>k</sub> &le; m; &minus;1 bila r<sub>k</sub> &gt; m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung total tanda &minus; pada baris k = 1..m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a=2, p=13 (m=6): {1,2,3} tetap (+), {4,5,6} pindah ke &minus;P (&minus;), sehingga &mu;=3. Latihan: buat peta untuk a=3, p=13.</p>
+  <h4>Batas Cakupan</h4><p>Ilustrasi konseptual sebelum hitungan penuh Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dengan intuisi visual.</p>
+  <h4>Kesalahan umum</h4><p>Mengira &mu; selalu kurang dari setengah m.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti lemma Gauss pada contoh</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti lemma Gauss pada contoh sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 3: Perhitungan Eksplisit Lemma Gauss dan Hukum Tambahan Kedua</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penerapan Lemma Gauss pada contoh kanonik serta menurunkan hukum tambahan kedua untuk (2/p).</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Pengerjaan Lengkap (3/11) dan (2/13)</h3></summary>
+  <p><strong>Catatan:</strong> Membedah dua contoh penuh yang memperlihatkan kasus &mu; genap dan &mu; ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian bukti lemma Gauss pada contoh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sepasang prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam bukti lemma Gauss pada contoh</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan Lemma Gauss dari awal sampai akhir tanpa satu pun kesalahan hitung.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mencantumkan seluruh produk ak mod p untuk k = 1..m (Burton, 2011, Bab 9, &sect;9.2).</li>
+    <li>Memastikan kesesuaian nilai (&minus;1)<sup>&mu;</sup> dengan pencarian kuadrat langsung.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sepasang prima, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — contoh sepasang prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti lemma Gauss pada contoh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sepasang prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sepasang prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti lemma Gauss pada contoh yang memuat contoh sepasang prima: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada contoh sepasang prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sepasang prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sepasang prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti lemma Gauss pada contoh. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian bukti lemma Gauss pada contoh. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>m = (p&minus;1)/2; sisa positif r<sub>k</sub> &isin; {1,&hellip;,p&minus;1}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis daftar lengkap produk, lingkari yang &gt; m, cacah &mu;, lalu hitung (&minus;1)<sup>&mu;</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>p=11, a=3, m=5: 3&middot;1&equiv;3, 3&middot;2&equiv;6, 3&middot;3&equiv;9, 3&middot;4&equiv;1, 3&middot;5&equiv;4 (mod 11); sisa &gt;5: 6(&equiv;-5), 9(&equiv;-2), &mu;=2, (3/11)=(&minus;1)<sup>2</sup>=1. p=13, a=2, m=6: 2&middot;1&equiv;2, 2&middot;2&equiv;4, 2&middot;3&equiv;6, 2&middot;4&equiv;8, 2&middot;5&equiv;10, 2&middot;6&equiv;12 (mod 13); sisa &gt;6: 8(&equiv;-5), 10(&equiv;-3), 12(&equiv;-1), &mu;=3, (2/13)=(&minus;1)<sup>3</sup>=-1. Latihan: buktikan (3/13) = 1.</p>
+  <h4>Batas Cakupan</h4><p>Dikhususkan untuk prima kecil agar seluruh anggota himpunan dapat ditulis.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 2 sebelum pembuktian pola mod 8 di Subbab 3C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mereduksi hasil kali ke rentang [1, p&minus;1].</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Penerapan pada (5/17), (3/19), dan (7/23)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas latihan pencacahan &mu; dan verifikasi silang paritas S(a, p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian bukti lemma Gauss pada contoh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda suku dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam bukti lemma Gauss pada contoh</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi bahwa paritas S(a, p) identik dengan &mu; untuk a ganjil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menyusun tabel (k, ak mod p, tanda) untuk tiga pasangan prima sedang (Niven dkk., 1991, Bab 3, &sect;3.2).</li>
+    <li>Mengamati kenaikan beban hitung manual ketika p membesar.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda suku sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (memeriksa tanda suku) diurai lebih dulu, sebab kekeliruan pada bukti lemma Gauss pada contoh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda suku diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda suku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda suku dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada memeriksa tanda suku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda suku yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda suku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti lemma Gauss pada contoh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda suku sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S(a, p) = &Sigma;<sub>k=1</sub><sup>m</sup> &lfloor;ak/p&rfloor; untuk a ganjil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat hasil bagi q<sub>k</sub> = &lfloor;ak/p&rfloor; dan sisa r<sub>k</sub> secara bersamaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>p=17, a=5, m=8: 5&middot;1&equiv;5, 5&middot;2&equiv;10, 5&middot;3&equiv;15, 5&middot;4&equiv;3, 5&middot;5&equiv;8, 5&middot;6&equiv;13, 5&middot;7&equiv;1, 5&middot;8&equiv;6 (mod 17); sisa &gt;8: 10(&equiv;-7), 15(&equiv;-2), 13(&equiv;-4), &mu;=3, (5/17)=(&minus;1)<sup>3</sup>=-1. p=19, a=3, m=9: 3&middot;1&equiv;3, 3&middot;2&equiv;6, 3&middot;3&equiv;9, 3&middot;4&equiv;12, 3&middot;5&equiv;15, 3&middot;6&equiv;18, 3&middot;7&equiv;2, 3&middot;8&equiv;5, 3&middot;9&equiv;8 (mod 19); sisa &gt;9: 12(&equiv;-7), 15(&equiv;-4), 18(&equiv;-1), &mu;=3, (3/19)=(&minus;1)<sup>3</sup>=-1. p=23, a=7, m=11: 7&middot;1&equiv;7, 7&middot;2&equiv;14, 7&middot;3&equiv;21, 7&middot;4&equiv;5, 7&middot;5&equiv;12, 7&middot;6&equiv;19, 7&middot;7&equiv;3, 7&middot;8&equiv;10, 7&middot;9&equiv;17, 7&middot;10&equiv;1, 7&middot;11&equiv;8 (mod 23); sisa &gt;11: 14(&equiv;-9), 21(&equiv;-2), 12(&equiv;-11), 19(&equiv;-4), 17(&equiv;-6), &mu;=5, (7/23)=(&minus;1)<sup>5</sup>=-1. Latihan: cek S(7,23)=15 (ganjil) &equiv; &mu;=5 (mod 2).</p>
+  <h4>Batas Cakupan</h4><p>Belum menggunakan pertukaran resiprokusi.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kebutuhan algoritma cepat pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Salah hitung satu nilai ak mod p sehingga membalik paritas &mu;.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Penurunan Hukum Tambahan Kedua untuk (2/p)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan (2/p) = (&minus;1)<sup>(p&sup2;&minus;1)/8</sup> dari pencacahan 2k &gt; (p&minus;1)/2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian bukti lemma Gauss pada contoh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan tukar peran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam bukti lemma Gauss pada contoh</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan rumus karakter kuadratik 2 untuk keempat kelas p mod 8.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menemukan bahwa 2k &gt; (p&minus;1)/2 &hArr; k &gt; p/4 (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
+    <li>Menghitung &mu; = &lfloor;(p&minus;1)/2&rfloor; &minus; &lfloor;p/4&rfloor; pada p = 8t+1, 8t+3, 8t+5, 8t+7.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti lemma Gauss pada contoh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti lemma Gauss pada contoh diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti lemma Gauss pada contoh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bukti lemma Gauss pada contoh dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Indeks (p&sup2;&minus;1)/8 selalu bulat untuk p ganjil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi p = 8t+r: r=1 (&mu;=2t, +1); r=3 (&mu;=2t+1, &minus;1); r=5 (&mu;=2t+1, &minus;1); r=7 (&mu;=2t+2, +1).</p>
+  <h4>Contoh &amp; latihan</h4><p>p=7, a=2, m=3: 2&middot;1&equiv;2, 2&middot;2&equiv;4, 2&middot;3&equiv;6 (mod 7); sisa &gt;3: 4(&equiv;-3), 6(&equiv;-1), &mu;=2, (2/7)=(&minus;1)<sup>2</sup>=1. p=17, a=2, m=8: 2&middot;1&equiv;2, 2&middot;2&equiv;4, 2&middot;3&equiv;6, 2&middot;4&equiv;8, 2&middot;5&equiv;10, 2&middot;6&equiv;12, 2&middot;7&equiv;14, 2&middot;8&equiv;16 (mod 17); sisa &gt;8: 10(&equiv;-7), 12(&equiv;-5), 14(&equiv;-3), 16(&equiv;-1), &mu;=4, (2/17)=(&minus;1)<sup>4</sup>=1. Latihan: buktikan kasus p = 8t+5 dengan contoh p = 13.</p>
+  <h4>Batas Cakupan</h4><p>Khusus a = 2; kasus a = 3 dan 5 memakai resiprokusi pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Syarat wajib sebelum mereduksi faktor 2 pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan kondisi p &equiv; &plusmn;1 (mod 8) dengan p &equiv; 1 (mod 4).</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Tabel Ringkas Karakter a = &minus;1, 2, dan &minus;2</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan kedua hukum tambahan lewat sifat multiplikatif untuk memperoleh (&minus;2/p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian bukti lemma Gauss pada contoh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat rantai simbol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam bukti lemma Gauss pada contoh</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membaca tanda (&minus;1/p), (2/p), dan (&minus;2/p) langsung dari kelas p mod 8.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menerapkan (&minus;2/p) = (&minus;1/p)(2/p) pada kelas 1, 3, 5, 7 (mod 8) (Niven dkk., 1991, Bab 3, &sect;3.1).</li>
+    <li>Mencatat (&minus;2/p) = 1 &hArr; p &equiv; 1, 3 (mod 8).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat rantai simbol dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — mencatat rantai simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti lemma Gauss pada contoh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat rantai simbol bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat rantai simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti lemma Gauss pada contoh diambil kasus yang memuat mencatat rantai simbol, lalu mencatat rantai simbol dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat rantai simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat rantai simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti lemma Gauss pada contoh. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bukti lemma Gauss pada contoh dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat rantai simbol, kekeliruan khas pembaca adalah tertukar antara mencatat rantai simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Multiplikativitas: (&minus;2/p) = (&minus;1/p)(2/p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mod 8: 1&rarr;+1, 3&rarr;+1, 5&rarr;&minus;1, 7&rarr;&minus;1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p = 19 (&equiv; 3 mod 8): (&minus;1/19)=&minus;1, (2/19)=&minus;1 &rArr; (&minus;2/19)=+1 (6&sup2;=36&equiv;&minus;2 mod 19). Latihan: uji p = 29, 31, 41, 43.</p>
+  <h4>Batas Cakupan</h4><p>Keterwakilan prima x&sup2;+2y&sup2; dibuktikan pada Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Mempercepat reduksi faktor negatif dan faktor 2 di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira (&minus;2/p) = &minus;(2/p) untuk semua prima p.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Validasi Nilai Kecil melalui Audit Tiga Arah</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan hasil Lemma Gauss, kriteria Euler, dan daftar kuadrat langsung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian bukti lemma Gauss pada contoh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memakai resiprokusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam bukti lemma Gauss pada contoh</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi nilai (a/p) secara independen dari tiga metode berbeda.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menjalankan v<sub>1</sub> = (&minus;1)<sup>&mu;</sup>, v<sub>2</sub> = a<sup>(p&minus;1)/2</sup> mod p, dan pencarian kuadrat x&sup2; &equiv; a (Burton, 2011, Bab 9).</li>
+    <li>Menyoroti biaya O(p) pada Lemma Gauss.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memakai resiprokusi dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (latihan memakai resiprokusi) diurai lebih dulu, sebab kekeliruan pada bukti lemma Gauss pada contoh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memakai resiprokusi bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memakai resiprokusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti lemma Gauss pada contoh diambil kasus yang memuat latihan memakai resiprokusi, lalu latihan memakai resiprokusi dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memakai resiprokusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memakai resiprokusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti lemma Gauss pada contoh. Ruang subbab sebelumnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti lemma Gauss pada contoh untuk dipakai pada bab berikutnya, "Pernyataan teorema resiprokusi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bukti lemma Gauss pada contoh dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memakai resiprokusi, kekeliruan khas pembaca adalah tertukar antara latihan memakai resiprokusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Tiga jalur verifikasi independen harus menghasilkan nilai identik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ketiga indikator; jika salah satu berbeda, periksa langkah hitung terakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>p=13, a=3, m=6: 3&middot;1&equiv;3, 3&middot;2&equiv;6, 3&middot;3&equiv;9, 3&middot;4&equiv;12, 3&middot;5&equiv;2, 3&middot;6&equiv;5 (mod 13); sisa &gt;6: 9(&equiv;-4), 12(&equiv;-1), &mu;=2, (3/13)=(&minus;1)<sup>2</sup>=1. Euler: 3<sup>6</sup>=729&equiv;1 (mod 13); kuadrat langsung: 4&sup2;=16&equiv;3 (mod 13). Latihan: audit 3 arah untuk (2, 23).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas bahasa pemrograman tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab perhitungan Lemma Gauss sebelum geometri titik kisi Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Menguji pasangan dengan p | a tanpa menetapkan nilai 0.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pernyataan teorema resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pernyataan teorema resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 4: Pernyataan Formal dan Geometri Titik Kisi Eisenstein</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan teorema resiprokusi kuadratik beserta persegi panjang titik kisi terbuka (0, p/2) &times; (0, q/2) sebagai landasan bukti Eisenstein.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Pernyataan Lengkap Teorema Resiprokusi Kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan hukum utama dan kedua hukum tambahan ke dalam satu pernyataan teorema formal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian pernyataan teorema resiprokusi. Pada akhir subbab, pembaca sanggup membedakan contoh sepasang prima dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pernyataan teorema resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam pernyataan teorema resiprokusi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan hipotesis, simpulan, dan hukum tambahan secara akurat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Syarat p, q prima ganjil berbeda (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
+    <li>Menyatukan (p/q)(q/p) = (&minus;1)<sup>((p&minus;1)/2)((q&minus;1)/2)</sup> dengan (&minus;1/p) dan (2/p).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sepasang prima sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — contoh sepasang prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pernyataan teorema resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sepasang prima diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sepasang prima pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sepasang prima dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada contoh sepasang prima, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sepasang prima yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sepasang prima dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pernyataan teorema resiprokusi. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian pernyataan teorema resiprokusi. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sepasang prima sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&sigma;(p, q) = (&minus;1)<sup>((p&minus;1)/2)((q&minus;1)/2)</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanda berubah menjadi &minus; hanya jika p &equiv; 3 (mod 4) dan q &equiv; 3 (mod 4).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji (19, 103): keduanya &equiv; 3 (mod 4), maka (19/103) = &minus;(103/19) = &minus;(8/19) = &minus;(2/19) = +1. Latihan: nyatakan untuk (29, 31).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk prima ganjil berbeda; komposit dibahas di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Target utama pembuktian di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memberi tanda minus saat p &equiv; q &equiv; 1 (mod 4).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Konstruksi Persegi Panjang Titik Kisi (0, p/2) &times; (0, q/2)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan S(q, p) dan S(p, q) sebagai cacah titik bulat pada dua segitiga di dalam persegi panjang R.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian pernyataan teorema resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda suku — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam pernyataan teorema resiprokusi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung ukuran |R|, |T<sub>1</sub>|, dan |T<sub>2</sub>| dari koordinat titik kisi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mendefinisikan R = {(x, y) &isin; &Zopf;&sup2; : 1 &le; x &le; (p&minus;1)/2, 1 &le; y &le; (q&minus;1)/2} (Hardy &amp; Wright, 2008, Bab 6, &sect;6.13).</li>
+    <li>Membagi R oleh diagonal y = (q/p)x menjadi T<sub>1</sub> (bawah) dan T<sub>2</sub> (atas).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pernyataan teorema resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pernyataan teorema resiprokusi diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pernyataan teorema resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan pernyataan teorema resiprokusi dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa tanda suku, kekeliruan khas pembaca adalah tertukar antara memeriksa tanda suku dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>|R| = ((p&minus;1)/2)((q&minus;1)/2); |T<sub>1</sub>| = S(q, p); |T<sub>2</sub>| = S(p, q).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap x tetap, cacah y bulat dengan 1 &le; y &lt; qx/p adalah &lfloor;qx/p&rfloor;; jumlahkan atas x.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk (3, 11): |R| = 1&times;5 = 5; T<sub>1</sub> berisi {(1,1),(1,2),(1,3)} (3 titik), T<sub>2</sub> berisi {(1,4),(1,5)} (2 titik). Latihan: daftar titik untuk (5, 7).</p>
+  <h4>Batas Cakupan</h4><p>Geometri koordinat elementer; tidak memakai teorema Minkowski.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pemeriksaan diagonal di Subbab 4C.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan batas x = p/2 atau y = q/2 ke dalam R.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Ketiadaan Titik Kisi pada Diagonal Utama</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa garis qx = py tidak melewati titik bulat di dalam R.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian pernyataan teorema resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan tukar peran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam pernyataan teorema resiprokusi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara ketat bahwa R = T<sub>1</sub> &cup; T<sub>2</sub> adalah partisi saling lepas.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mengandaikan qx = py dengan (x, y) &isin; R (Niven dkk., 1991, Bab 3, &sect;3.2).</li>
+    <li>Memakai gcd(p, q) = 1 &rArr; p | x, kontradiksi dengan 1 &le; x &lt; p/2.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan tukar peran, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pernyataan teorema resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan tukar peran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan tukar peran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pernyataan teorema resiprokusi yang memuat menyimpulkan tukar peran: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada menyimpulkan tukar peran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan tukar peran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan tukar peran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pernyataan teorema resiprokusi. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>T<sub>1</sub> &cap; T<sub>2</sub> = &empty; &rArr; |R| = |T<sub>1</sub>| + |T<sub>2</sub>|.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bukti langsung 3 baris menggunakan sifat prima berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus gagal bila tidak koprima: untuk (6, 9), titik (2, 3) tepat berada di diagonal y = (3/2)x. Latihan: cek (5, 13).</p>
+  <h4>Batas Cakupan</h4><p>Titik asal (0, 0) berada di luar R terbuka.</p>
+  <h4>Keterkaitan</h4><p>Menjamin sahnya identitas penjumlahan di Subbab 4D.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyebut syarat p &ne; q.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Verifikasi Numerik Identitas Jumlah Eisenstein</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa identitas S(q, p) + S(p, q) = ((p&minus;1)/2)((q&minus;1)/2) pada beberapa pasangan prima.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian pernyataan teorema resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat rantai simbol dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam pernyataan teorema resiprokusi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung dan memverifikasi identitas Eisenstein dengan tepat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menghitung S(q, p) dan S(p, q) menggunakan fungsi lantai (Burton, 2011, Bab 9, &sect;9.2).</li>
+    <li>Membandingkan jumlahnya dengan |R|.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat rantai simbol dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (mencatat rantai simbol) diurai lebih dulu, sebab kekeliruan pada pernyataan teorema resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat rantai simbol bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat rantai simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pernyataan teorema resiprokusi diambil kasus yang memuat mencatat rantai simbol, lalu mencatat rantai simbol dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat rantai simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat rantai simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pernyataan teorema resiprokusi. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan pernyataan teorema resiprokusi dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat rantai simbol, kekeliruan khas pembaca adalah tertukar antara mencatat rantai simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S(q, p) = &Sigma;<sub>k=1</sub><sup>(p&minus;1)/2</sup> &lfloor;kq/p&rfloor;.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlahkan kedua nilai terpisah dan cocokkan dengan ((p&minus;1)/2)((q&minus;1)/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>(3,11): S(11,3)=3, S(3,11)=2, jumlah 3+2=5=1&middot;5=((p&minus;1)/2)((q&minus;1)/2). (5,13): S(13,5)=7, S(5,13)=5, jumlah 7+5=12=2&middot;6=((p&minus;1)/2)((q&minus;1)/2). Latihan: verifikasi (7, 19) dan (11, 17).</p>
+  <h4>Batas Cakupan</h4><p>Paritas S(q,p) sama dengan &mu;(q,p), tetapi nilai bulatnya dapat berbeda.</p>
+  <h4>Keterkaitan</h4><p>Persiapan langsung untuk bukti lengkap Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan nilai eksak S(q,p) dengan &mu;(q,p).</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Perbandingan Notasi Persegi Panjang dan Segitiga Alternatif</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penyajian persegi panjang terbuka versus paruh persegi di berbagai buku teks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian pernyataan teorema resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memakai resiprokusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam pernyataan teorema resiprokusi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu berpindah antar-notasi bukti titik kisi tanpa kebingungan batas indeks.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Membandingkan batas indeks (Niven/Burton) dengan (Hardy &amp; Wright) (Lemmermeyer, 2000, Bab 1).</li>
+    <li>Menunjukkan simetri x &harr; y pada versi persegi panjang.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memakai resiprokusi dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — latihan memakai resiprokusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pernyataan teorema resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memakai resiprokusi bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memakai resiprokusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pernyataan teorema resiprokusi diambil kasus yang memuat latihan memakai resiprokusi, lalu latihan memakai resiprokusi dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memakai resiprokusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memakai resiprokusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pernyataan teorema resiprokusi. Ruang subbab sebelumnya ("Mencatat rantai simbol") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan pernyataan teorema resiprokusi dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>1 &le; x &le; (p&minus;1)/2 &hArr; 0 &lt; x &lt; p/2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persegi panjang penuh (0,p)&times;(0,q) berisi (p&minus;1)(q&minus;1) titik; paruh persegi panjang menyederhanakannya langsung menjadi |R|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek (7,19): S(19,7)=15, S(7,19)=12, jumlah 15+12=27=3&middot;9=((p&minus;1)/2)((q&minus;1)/2). Latihan: jelaskan keabsahan untuk kasus p &gt; q dan p &lt; q.</p>
+  <h4>Batas Cakupan</h4><p>Bukti trigonometri Eisenstein tidak diuraikan di sini.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi persiapan menuju bukti Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengira titik batas x = p/2 ikut dihitung.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian pernyataan teorema resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pernyataan teorema resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam pernyataan teorema resiprokusi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pernyataan teorema resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pernyataan teorema resiprokusi. Ruang subbab sebelumnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memakai resiprokusi" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pernyataan teorema resiprokusi untuk dipakai pada bab berikutnya, "Menerapkan resiprokusi". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa tanda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pernyataan teorema resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Menerapkan resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menerapkan resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 5: Bukti Utama Teorema Resiprokusi Kuadratik (Eisenstein)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkai bukti lengkap teorema resiprokusi kuadratik dari Lemma Gauss melalui identitas titik kisi Eisenstein serta membandingkannya dengan bukti Zolotarev.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Lemma Paritas Eisenstein untuk Bilangan Ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan ulang (a/p) = (&minus;1)<sup>S(a,p)</sup> untuk setiap a ganjil coprime p.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian menerapkan resiprokusi. Pada akhir subbab, pembaca sanggup membedakan contoh sepasang prima dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menerapkan resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam menerapkan resiprokusi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan kesamaan paritas S(a, p) dan &mu;(a, p) secara mandiri.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menuliskan pembagian ak = p&lfloor;ak/p&rfloor; + r<sub>k</sub> (Niven dkk., 1991, Bab 3, &sect;3.2).</li>
+    <li>Mengurangkan dua ekspresi jumlah dan mereduksi modulo 2 ketika a ganjil.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sepasang prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — contoh sepasang prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerapkan resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sepasang prima bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sepasang prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menerapkan resiprokusi diambil kasus yang memuat contoh sepasang prima, lalu contoh sepasang prima dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sepasang prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sepasang prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian menerapkan resiprokusi. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menerapkan resiprokusi dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>a ganjil, gcd(a, p) = 1; S(a, p) = &Sigma;&lfloor;ak/p&rfloor;.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(a&minus;1)&Sigma;k = p(S &minus; &mu;) + 2&Sigma;B &rArr; S &equiv; &mu; (mod 2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a=11, p=17: S(11,17)=19 (ganjil), &mu;(11,17)=5 (ganjil) &rArr; (11/17)=&minus;1. Latihan: uji a=7, p=13.</p>
+  <h4>Batas Cakupan</h4><p>Khusus a ganjil; a genap memerlukan hukum tambahan kedua.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2 ke Subbab 5B.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan lemma untuk a genap.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Rantai Lengkap Bukti Resiprokusi Kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan Lemma Eisenstein untuk (p, q) dan (q, p) dengan partisi titik kisi R.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian menerapkan resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda suku — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam menerapkan resiprokusi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis seluruh bukti lengkap dalam 8&ndash;10 baris ketat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menulis (q/p) = (&minus;1)<sup>S(q,p)</sup> dan (p/q) = (&minus;1)<sup>S(p,q)</sup> (Hardy &amp; Wright, 2008, Bab 6, &sect;6.13).</li>
+    <li>Mengalikan keduanya dan menyubstitusi S(q,p)+S(p,q) = ((p&minus;1)/2)((q&minus;1)/2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda suku, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerapkan resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda suku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda suku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerapkan resiprokusi yang memuat memeriksa tanda suku: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada memeriksa tanda suku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda suku diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda suku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p, q prima ganjil berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(p/q)(q/p) = (&minus;1)<sup>S(q,p)+S(p,q)</sup> = (&minus;1)<sup>((p&minus;1)/2)((q&minus;1)/2)</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi (11,17): S(17,11)=21, S(11,17)=19, jumlah 21+19=40=5&middot;8=((p&minus;1)/2)((q&minus;1)/2). &rArr; (11/17)(17/11) = (&minus;1)<sup>40</sup> = +1. Latihan: tulis ulang bukti penuh tanpa melihat catatan.</p>
+  <h4>Batas Cakupan</h4><p>Bukti elementer bebas bilangan kompleks; jalur jumlah Gauss dibahas di Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Puncak teoretis paruh pertama buku.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan justifikasi mengapa tidak ada titik kisi di diagonal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Uji Ketat terhadap Seluruh Asumsi Bukti</h3></summary>
+  <p><strong>Catatan:</strong> Mengaudit tempat persis di mana asumsi prima, ganjil, dan berbeda digunakan dalam bukti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian menerapkan resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tukar peran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam menerapkan resiprokusi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menunjukkan contoh tandingan ketika satu asumsi dicabut.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Prima: dipakai pada kriteria Euler dan pembatalan m! (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
+    <li>Ganjil: dipakai pada S(q,p)&equiv;&mu;(q,p) mod 2.</li>
+    <li>Berbeda: dipakai untuk ketiadaan titik kisi pada diagonal.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (menyimpulkan tukar peran) diurai lebih dulu, sebab kekeliruan pada menerapkan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menerapkan resiprokusi diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerapkan resiprokusi. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menerapkan resiprokusi dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Peta asumsi &hArr; langkah pembuktian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel 3 kolom: Asumsi, Langkah pemakai, Contoh tandingan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa q ganjil: ambil q = 2, p = 13 &rArr; S(2,13) = 0 tetapi (2/13) = &minus;1. Latihan: berikan contoh tandingan jika p = q.</p>
+  <h4>Batas Cakupan</h4><p>Perumuman ke komposit ganjil (Jacobi) dikaji pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Mempertajam ketelitian bukti sebelum membandingkan metode Zolotarev di 5D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bukti langsung berlaku untuk semua bilangan bulat ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Perbandingan Strategi Bukti: Eisenstein vs Zolotarev</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan metode titik kisi dengan tanda permutasi perkalian &pi;<sub>a</sub>(x) = ax mod p.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian menerapkan resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat rantai simbol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam menerapkan resiprokusi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah inversi permutasi &pi;<sub>a</sub> dan mencocokkan tandanya dengan (a/p).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mendefinisikan &pi;<sub>a</sub> &isin; S<sub>p&minus;1</sub> oleh &pi;<sub>a</sub>(x) = ax mod p (Lemmermeyer, 2000, Bab 1, &sect;1.4).</li>
+    <li>Menyatakan Lemma Zolotarev: sgn(&pi;<sub>a</sub>) = (a/p).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat rantai simbol sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — mencatat rantai simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat rantai simbol diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat rantai simbol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat rantai simbol dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada mencatat rantai simbol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat rantai simbol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat rantai simbol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menerapkan resiprokusi. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat rantai simbol sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Inv(&pi;) = |{(i,j) : i &lt; j dan &pi;(i) &gt; &pi;(j)}|; sgn(&pi;) = (&minus;1)<sup>Inv(&pi;)</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun barisan &pi;<sub>a</sub>(1),&hellip;,&pi;<sub>a</sub>(p&minus;1), hitung pasangan terbalik, ambil (&minus;1)<sup>Inv</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>a=3, p=7: &pi;=[3, 6, 2, 5, 1, 4], Inv=9, sgn=-1=(3/7). a=5, p=11: Inv=30, sgn=1=(5/11). Latihan: hitung Inv(&pi;<sub>2</sub>) pada p=5.</p>
+  <h4>Batas Cakupan</h4><p>Bukti matriks CRT Zolotarev tidak diuraikan penuh.</p>
+  <h4>Keterkaitan</h4><p>Memberikan sudut pandang struktural kedua dari teori grup.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan elemen 0 ke dalam permutasi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda</h3></summary>
-
+  <summary><h3>E. Peta Empat Pendekatan Bukti Historis</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan bukti Eisenstein di antara ragam bukti Gauss dan penerusnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian menerapkan resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menerapkan resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam menerapkan resiprokusi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan prasyarat dari empat keluarga bukti utama resiprokusi kuadratik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Gauss ke-1 (induksi kuat), Eisenstein (titik kisi), Zolotarev (permutasi), dan jumlah Gauss (aljabar siklotomik) (Lemmermeyer, 2000, Bab 1).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerapkan resiprokusi yang memuat memeriksa tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada memeriksa tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menerapkan resiprokusi untuk dipakai pada bab berikutnya, "Rantaian penerapan berulang". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi bukti berdasarkan alat utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan prasyarat aljabar, panjang relatif, dan kemampuan generalisasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jumlah Gauss lebih mudah diperluas ke resiprokusi kubik daripada metode titik kisi. Latihan: sebutkan perbedaan utama bukti Eisenstein dan Zolotarev.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pemetaan; resiprokusi pangkat tinggi di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Menutup fondasi teoretis Bab 1&ndash;5 menuju algoritma Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap bukti pertama Gauss paling ringkas.</p>
   </details>
 
+  <details>
+  <summary><h3>F. Refleksi Simetri Persegi Panjang Titik Kisi</h3></summary>
+  <p><strong>Catatan:</strong> Menyintesis mengapa pencerminan diagonal langsung menukar peran p dan q.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara ringkas inti geometris dari bukti Eisenstein.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pencerminan (x, y) &harr; (y, x) memetakan T<sub>1</sub>(p, q) ke T<sub>2</sub>(q, p) (Hardy &amp; Wright, 2008, Bab 6).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Simetri diagonal y = (q/p)x.</p>
+  <h4>Rumus &amp; prosedur</h4><p>|T<sub>1</sub>| + |T<sub>2</sub>| = |R| &rArr; (q/p)(p/q) = (&minus;1)<sup>|R|</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada (3,11), 3 + 2 = 5 (ganjil &rArr; minus). Latihan: cek (5, 7) dengan cara serupa.</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan kualitatif pelengkap bukti formal 5B.</p>
+  <h4>Keterkaitan</h4><p>Mengukuhkan pemahaman geometris sebelum masuk ke aplikasi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira besarnya S(q,p) sendiri menentukan tanda (q/p).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Rantaian penerapan berulang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rantaian penerapan berulang sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 6: Algoritma Evaluasi dan Rantai Penerapan Berulang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah resiprokusi kuadratik menjadi empat aturan evaluasi cepat yang bebas salah tanda.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Empat Aturan Baku Rantai Reduksi</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan urutan baku: reduksi modulo, keluarkan faktor 2, tukar resiprokusi, dan berhenti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian rantaian penerapan berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sepasang prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam rantaian penerapan berulang</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan keempat aturan secara berurutan pada sebarang pasangan prima.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Aturan 1: reduksi a &larr; a mod n; Aturan 2: keluarkan 2<sup>e</sup>; Aturan 3: tukar bila ganjil &gt; 1; Aturan 4: berhenti saat 0 atau 1 (Burton, 2011, Bab 9, &sect;9.2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sepasang prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (contoh sepasang prima) diurai lebih dulu, sebab kekeliruan pada rantaian penerapan berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sepasang prima bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sepasang prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rantaian penerapan berulang diambil kasus yang memuat contoh sepasang prima, lalu contoh sepasang prima dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sepasang prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sepasang prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantaian penerapan berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian rantaian penerapan berulang. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan rantaian penerapan berulang dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh sepasang prima, kekeliruan khas pembaca adalah tertukar antara contoh sepasang prima dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Invarian: tanda akumulasi s &times; (a/n) tetap konstan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat perubahan s hanya saat e ganjil bertemu n &equiv; 3,5 (mod 8) atau saat tukar a &equiv; n &equiv; 3 (mod 4).</p>
+  <h4>Contoh &amp; latihan</h4><p>tukar (37/101)=+(101/37) (s=1); reduksi (101/37)=(27/37); tukar (27/37)=+(37/27) (s=1); reduksi (37/27)=(10/27); faktor 2<sup>1</sup> mod 27 (n&equiv;3 mod 8, s=-1)&rarr;(5/27); tukar (5/27)=+(27/5) (s=-1); reduksi (27/5)=(2/5); faktor 2<sup>1</sup> mod 5 (n&equiv;5 mod 8, s=1)&rarr;(1/5); hasil (37/101)=1. Latihan: evaluasi (19/103).</p>
+  <h4>Batas Cakupan</h4><p>Penyebut prima pada bab ini; komposit di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Memakai Bab 3 dan Bab 5 dalam bentuk prosedural.</p>
+  <h4>Kesalahan umum</h4><p>Menukar posisi (a/p) sebelum mengeluarkan faktor 2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Penanganan Bilangan Negatif dan Pembilang Majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur evaluasi untuk a &lt; 0 dan a ganjil komposit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian rantaian penerapan berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda suku dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam rantaian penerapan berulang</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih antara reduksi langsung a mod p atau mengeluarkan (&minus;1/p).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mengeluarkan (&minus;1/p) untuk a &lt; 0 dan membandingkan faktorisasi pembilang versus pertukaran Jacobi (Niven dkk., 1991, Bab 3, &sect;3.3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda suku sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa tanda suku) diurai lebih dulu, sebab kekeliruan pada rantaian penerapan berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda suku diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda suku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda suku dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada memeriksa tanda suku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda suku yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda suku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam rantaian penerapan berulang. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda suku sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>a &lt; 0 &rArr; (a/p) = (&minus;1/p)(|a|/p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila a &lt; 0, perbarui s dengan (&minus;1)<sup>(p&minus;1)/2</sup> lalu lanjutkan dengan |a|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi (&minus;46/101): (&minus;1/101)=1, (2/101)=&minus;1, (23/101)=(101/23)=(9/23)=1 &rArr; hasil &minus;1. Latihan: cek lewat (55/101).</p>
+  <h4>Batas Cakupan</h4><p>Uji keprimaan besar berada di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan intuisi penukaran Jacobi pada Bab 7 (Niven dkk., 1991, Bab 3, &sect;3.3).</p>
+  <h4>Kesalahan umum</h4><p>Mengira (&minus;1/p) selalu bernilai &minus;1.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Studi Rantai Panjang: (219/383) dan (113/127)</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan evaluasi 4&ndash;6 langkah secara rapi dengan pencatatan tanda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian rantaian penerapan berulang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rantaian penerapan berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam rantaian penerapan berulang</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan rantai panjang tanpa kehilangan jejak tanda s.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menuliskan tabel jejak langkah demi langkah dan melakukan cek ulang lewat faktorisasi (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan tukar peran, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (menyimpulkan tukar peran) diurai lebih dulu, sebab kekeliruan pada rantaian penerapan berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan tukar peran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan tukar peran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rantaian penerapan berulang yang memuat menyimpulkan tukar peran: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada menyimpulkan tukar peran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan tukar peran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan tukar peran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantaian penerapan berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan tukar peran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Format baris: Langkah | Operasi | s | (a/n).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan a &lt; n setelah setiap reduksi sebelum melangkah ke baris berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>tukar (219/383)=&minus;(383/219) (s=-1); reduksi (383/219)=(164/219); faktor 2<sup>2</sup> mod 219 (s=-1)&rarr;(41/219); tukar (41/219)=+(219/41) (s=-1); reduksi (219/41)=(14/41); faktor 2<sup>1</sup> mod 41 (s=-1)&rarr;(7/41); tukar (7/41)=+(41/7) (s=-1); reduksi (41/7)=(6/7); faktor 2<sup>1</sup> mod 7 (s=-1)&rarr;(3/7); tukar (3/7)=&minus;(7/3) (s=1); reduksi (7/3)=(1/3); hasil (219/383)=1. tukar (113/127)=+(127/113) (s=1); reduksi (127/113)=(14/113); faktor 2<sup>1</sup> mod 113 (s=1)&rarr;(7/113); tukar (7/113)=+(113/7) (s=1); reduksi (113/7)=(1/7); hasil (113/127)=1. Latihan: cek (219/383) lewat 219=3&middot;73.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memakai pangkat modular manual.</p>
+  <h4>Keterkaitan</h4><p>Melatih ketahanan hitung menuju Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menulis (1/n) = n alih-alih 1 pada baris akhir.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Ketelitian Tanda pada Pengeluaran 2<sup>e</sup></h3></summary>
+  <p><strong>Catatan:</strong> Membedakan perlakuan pangkat e genap dan ganjil pada faktor 2<sup>e</sup>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian rantaian penerapan berulang. Pada akhir subbab, pembaca sanggup membedakan mencatat rantai simbol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rantaian penerapan berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam rantaian penerapan berulang</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghilangkan kesalahan tanda akibat faktor 2<sup>2</sup>, 2<sup>3</sup>, dan 2<sup>4</sup>.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Memakai (2<sup>e</sup>/n) = (2<sup>e mod 2</sup>/n) karena (4/n) = 1 untuk n ganjil (Niven dkk., 1991, Bab 3, &sect;3.1).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat rantai simbol dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (mencatat rantai simbol) diurai lebih dulu, sebab kekeliruan pada rantaian penerapan berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat rantai simbol bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat rantai simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rantaian penerapan berulang diambil kasus yang memuat mencatat rantai simbol, lalu mencatat rantai simbol dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat rantai simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat rantai simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantaian penerapan berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan rantaian penerapan berulang dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat rantai simbol, kekeliruan khas pembaca adalah tertukar antara mencatat rantai simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>e = v<sub>2</sub>(a); tabel kilat mod 8: {1,7}&rarr;+1, {3,5}&rarr;&minus;1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buang pasangan 2<sup>2</sup> dulu; periksa n mod 8 hanya bila e ganjil.</p>
+  <h4>Contoh &amp; latihan</h4><p>tukar (209/311)=+(311/209) (s=1); reduksi (311/209)=(102/209); faktor 2<sup>1</sup> mod 209 (s=1)&rarr;(51/209); tukar (51/209)=+(209/51) (s=1); reduksi (209/51)=(5/51); tukar (5/51)=+(51/5) (s=1); reduksi (51/5)=(1/5); hasil (209/311)=1. Latihan: hitung (48/103) dan (64/103).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas valuasi p-adik umum.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Aturan 2 dari Subbab 6A.</p>
+  <h4>Kesalahan umum</h4><p>Membalik tanda berulang-ulang tanpa menyederhanakan e mod 2.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Rekonstruksi Mundur untuk Memeriksa Rantai</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan faktorisasi titik tengah untuk melacak satu kesalahan tanda di rantai panjang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian rantaian penerapan berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memakai resiprokusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam rantaian penerapan berulang</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit hasil evaluasi sendiri melalui jalur pemecahan faktor.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Memecah bilangan tengah memakai multiplikativitas (ab/n)=(a/n)(b/n) (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memakai resiprokusi dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (latihan memakai resiprokusi) diurai lebih dulu, sebab kekeliruan pada rantaian penerapan berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memakai resiprokusi bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memakai resiprokusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rantaian penerapan berulang diambil kasus yang memuat latihan memakai resiprokusi, lalu latihan memakai resiprokusi dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memakai resiprokusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memakai resiprokusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rantaian penerapan berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rantaian penerapan berulang untuk dipakai pada bab berikutnya, "Resiprokusi dengan modulus gabungan". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan rantaian penerapan berulang dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memakai resiprokusi, kekeliruan khas pembaca adalah tertukar antara latihan memakai resiprokusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Invarian titik tengah: bila (a<sub>k</sub>/n<sub>k</sub>) valid, galat hanya berada sebelum atau sesudah k.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dua jalur berbeda pada angka antara yang mudah difaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>tukar (341/503)=+(503/341) (s=1); reduksi (503/341)=(162/341); faktor 2<sup>1</sup> mod 341 (n&equiv;5 mod 8, s=-1)&rarr;(81/341); tukar (81/341)=+(341/81) (s=-1); reduksi (341/81)=(17/81); tukar (17/81)=+(81/17) (s=-1); reduksi (81/17)=(13/17); tukar (13/17)=+(17/13) (s=-1); reduksi (17/13)=(4/13); faktor 2<sup>2</sup> mod 13 (s=-1)&rarr;(1/13); hasil (341/503)=-1. Verifikasi cabang tengah memakai pemfaktoran 341 = 11 &times; 31: (11/503) dan (31/503) harus menghasilkan produk yang sama. Latihan: cek ulang (19/103) dengan kriteria Euler.</p>
+  <h4>Batas Cakupan</h4><p>Prosedur kendali mutu manual.</p>
+  <h4>Keterkaitan</h4><p>Menutup rantai evaluasi prima menuju modulus komposit Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengulang jalur hitung identik sehingga mengulang kesalahan yang sama.</p>
   </details>
 
+  <details>
+  <summary><h3>F. Latihan Sintesis Rantai Evaluasi Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan refleks keempat aturan baku lewat dua soal latihan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengerjakan evaluasi tiga digit tanpa melihat daftar aturan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mengerjakan (41/103) dan (59/127) menggunakan urutan reduksi baku (Burton, 2011, Bab 9).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Empat aturan baku tanpa jalan pintas berisiko.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebutkan kondisi mod 4/mod 8 di setiap baris perubahan tanda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji (41/103): +(103/41)=(21/41)=+(41/21)=(20/21)=(5/21)=+(21/5)=(1/5)=+1. Latihan: evaluasi (59/127).</p>
+  <h4>Batas Cakupan</h4><p>Penyebut dijamin prima.</p>
+  <h4>Keterkaitan</h4><p>Transisi mulus ke Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa (4/21)=1 saat mereduksi 20.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Resiprokusi dengan modulus gabungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan resiprokusi dengan modulus gabungan sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 7: Resiprokusi dengan Modulus Ganjil Komposit (Tinjauan Jacobi)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menunjukkan bagaimana resiprokusi kuadratik tetap berlaku untuk penyebut ganjil komposit melalui simbol Jacobi beserta batas tafsirannya.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Motivasi Menghindari Faktorisasi Pembilang</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan efisiensi pertukaran langsung tanpa memfaktorkan pembilang komposit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian resiprokusi dengan modulus gabungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sepasang prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam resiprokusi dengan modulus gabungan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa resiprokusi Jacobi mempercepat algoritma Euclid-Jacobi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Meninjau ringkas (a/n) = &Pi;(a/p<sub>i</sub>)<sup>e<sub>i</sub></sup> (detail penuh milik Buku 18) (Niven dkk., 1991, Bab 3, &sect;3.3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sepasang prima dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (contoh sepasang prima) diurai lebih dulu, sebab kekeliruan pada resiprokusi dengan modulus gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sepasang prima bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sepasang prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dengan modulus gabungan diambil kasus yang memuat contoh sepasang prima, lalu contoh sepasang prima dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sepasang prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sepasang prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dengan modulus gabungan. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian resiprokusi dengan modulus gabungan. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dengan modulus gabungan dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>m, n ganjil positif, gcd(m, n) = 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan hukum tambahan dan resiprokusi berlaku identik dengan simbol Legendre.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada (1001/9907), tukar langsung +(9907/1001) menghindari faktorisasi 1001=7&middot;11&middot;13. Latihan: evaluasi (45/101) tanpa memfaktorkan 45.</p>
+  <h4>Batas Cakupan</h4><p>Karakter Dirichlet dan uji Solovay-Strassen tetap di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Langsung menjawab kebutuhan efisiensi dari Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira (a/n) = 1 menjamin akar kuadrat mod n untuk n komposit.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Sketsa Bukti Resiprokusi untuk Dua Bilangan Ganjil Koprima</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan sifat aditivitas paritas f(ab) &equiv; f(a)+f(b) dan g(ab) &equiv; g(a)+g(b) mod 2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian resiprokusi dengan modulus gabungan. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda suku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam resiprokusi dengan modulus gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam resiprokusi dengan modulus gabungan</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mewariskan hukum resiprokusi dari prima ke bilangan ganjil komposit.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Membuktikan f(n)=(n&minus;1)/2 dan g(n)=(n&sup2;&minus;1)/8 bersifat aditif mod 2 (Ireland &amp; Rosen, 1990, Bab 5).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa tanda suku) diurai lebih dulu, sebab kekeliruan pada resiprokusi dengan modulus gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dengan modulus gabungan diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resiprokusi dengan modulus gabungan. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dengan modulus gabungan dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>ab&minus;1 = (a&minus;1)(b&minus;1)+(a&minus;1)+(b&minus;1), suku pertama habis dibagi 4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi kedua ruas dengan 2 lalu reduksi mod 2 untuk f; ulangi untuk a&sup2;b&sup2;&minus;1 pada g.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji a=3, b=5: f(15)=7 &equiv; 1+2=3 (mod 2); g(15)=28 &equiv; 1+3=4 (mod 2). Latihan: perluas dengan induksi untuk r faktor.</p>
+  <h4>Batas Cakupan</h4><p>Hanya bagian yang mengaitkan resiprokusi ke komposit.</p>
+  <h4>Keterkaitan</h4><p>Memvalidasi langkah pertukaran Bab 6 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menulis f(ab)=f(a)+f(b) sebagai kesamaan eksak.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Peringatan Interpretasi: Pseudoresidu Kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Mengilustrasikan contoh klasik di mana (a/n) = 1 tetapi x&sup2; &equiv; a (mod n) tak bersolusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian resiprokusi dengan modulus gabungan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam resiprokusi dengan modulus gabungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam resiprokusi dengan modulus gabungan</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memberikan contoh tandingan pseudoresidu dan menjelaskan penyebabnya.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Produk (&minus;1)(&minus;1) = +1 menutupi dua faktor prima non-residu (Burton, 2011, Bab 9, &sect;9.4).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dengan modulus gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dengan modulus gabungan diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resiprokusi dengan modulus gabungan. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dengan modulus gabungan dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tukar peran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tukar peran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Pseudoresidu: (a/n) = 1 namun &exist; p | n dengan (a/p) = &minus;1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa (a/p) pada setiap faktor prima p | n sebelum menyatakan ada akar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil a=2, n=15=3&middot;5: (2/3)=&minus;1 dan (2/5)=&minus;1 &rArr; (2/15)=+1, padahal kuadrat mod 15 hanya {0,1,4,6,9,10}. Latihan: cari contoh dengan n=21.</p>
+  <h4>Batas Cakupan</h4><p>Katalog lengkap pseudoresidu menjadi milik Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Mencegah salah tafsir di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memakai implikasi dua arah dari modulus prima pada modulus komposit.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Kasus Nilai 0 dan Faktor Persekutuan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penghentian dini ketika gcd(a, n) &gt; 1 selama reduksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian resiprokusi dengan modulus gabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat rantai simbol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam resiprokusi dengan modulus gabungan</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan nilai simbol (a/n) = 0 dari ketiadaan solusi kongruensi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menegaskan gcd(a, n) &gt; 1 &rArr; (a/n) = 0 (Niven dkk., 1991, Bab 3, &sect;3.3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat rantai simbol sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — mencatat rantai simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dengan modulus gabungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat rantai simbol diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat rantai simbol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat rantai simbol dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada mencatat rantai simbol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat rantai simbol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat rantai simbol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resiprokusi dengan modulus gabungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat rantai simbol sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>x&sup2; &equiv; 0 (mod p&sup2;) bersolusi walau (0/p&sup2;) = 0; x&sup2; &equiv; p (mod p&sup2;) tidak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hentikan rantai Jacobi segera bila ditemukan FPB &gt; 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada (21/35), FPB=7 &gt; 1 &rArr; (21/35)=0. Latihan: uji eksistensi x&sup2; &equiv; 21 (mod 35) lewat CRT.</p>
+  <h4>Batas Cakupan</h4><p>Solusi kasus tak koprima dibahas lewat CRT dan Hensel di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan penghentian dengan syarat eksistensi solusi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira (a/n) = 0 berarti tidak pernah ada solusi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Perbandingan Sifat Bertahan vs Gugur (Legendre vs Jacobi)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum batas pasti saat berpindah dari prima p ke ganjil komposit n.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian resiprokusi dengan modulus gabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memakai resiprokusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam resiprokusi dengan modulus gabungan</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan lima sifat yang bertahan dan dua sifat yang gugur.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bertahan: periodisitas, multiplikativitas ganda, hukum tambahan 1&ndash;2, resiprokusi. Gugur: uji akar dua arah dan kriteria Euler (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memakai resiprokusi, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — latihan memakai resiprokusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resiprokusi dengan modulus gabungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memakai resiprokusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memakai resiprokusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resiprokusi dengan modulus gabungan yang memuat latihan memakai resiprokusi: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada latihan memakai resiprokusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memakai resiprokusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memakai resiprokusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resiprokusi dengan modulus gabungan. Ruang subbab sebelumnya ("Mencatat rantai simbol") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memakai resiprokusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Tabel perbandingan 2 kolom Legendre vs Jacobi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri tanda &lsquo;Berlaku&rsquo; atau &lsquo;Gugur + contoh tandingan&rsquo;.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a=2, n=9: 2<sup>4</sup>=16&equiv;7&ne;&plusmn;1 (mod 9) padahal (2/9)=1. Latihan: cari satu pasangan bohong Euler.</p>
+  <h4>Batas Cakupan</h4><p>Bilangan Carmichael dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Menutup tinjauan komposit menuju klasifikasi Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kriteria Euler selalu benar untuk simbol Jacobi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian resiprokusi dengan modulus gabungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam resiprokusi dengan modulus gabungan</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa tanda) diurai lebih dulu, sebab kekeliruan pada resiprokusi dengan modulus gabungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resiprokusi dengan modulus gabungan yang memuat memeriksa tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada memeriksa tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dengan modulus gabungan. Ruang subbab sebelumnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memakai resiprokusi" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resiprokusi dengan modulus gabungan untuk dipakai pada bab berikutnya, "Menentukan keterjadian akar kuadrat". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Menentukan keterjadian akar kuadrat</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan keterjadian akar kuadrat sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 8: Klasifikasi Nilai (a/p) sebagai Fungsi dari Kelas Prima p</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membalik arah pertanyaan: menentukan semua kelas residu prima p mod 4|a| sehingga (a/p) = 1.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Metode Umum Menentukan Kelas Prima p mod 4|a|</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan prosedur CRT untuk mengubah (a/p) = 1 menjadi syarat kongruensi pada p.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian menentukan keterjadian akar kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sepasang prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam menentukan keterjadian akar kuadrat</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan kriteria kelas prima untuk sebarang a bebas kuadrat kecil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Faktorkan a, balik tiap faktor ganjil memakai resiprokusi, gabungkan dengan CRT (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sepasang prima, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — contoh sepasang prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan keterjadian akar kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sepasang prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sepasang prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan keterjadian akar kuadrat yang memuat contoh sepasang prima: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada contoh sepasang prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sepasang prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sepasang prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan keterjadian akar kuadrat. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian menentukan keterjadian akar kuadrat. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sepasang prima ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Modulus M = 4|a| (dapat diringkas ke |a| bila a &equiv; 1 mod 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftar seluruh kombinasi tanda yang menghasilkan produk +1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a = 5 (&equiv; 1 mod 4): (5/p) = (p/5), sehingga (5/p) = 1 &hArr; p &equiv; 1, 4 (mod 5). Latihan: ubah ke kelas mod 20.</p>
+  <h4>Batas Cakupan</h4><p>Teori umum konduktor karakter Dirichlet berada di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Menjawab tuntas dugaan Euler dari Bab 1 Subbab 1C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai modulus 4|a| tanpa menyederhanakan saat a &equiv; 1 (mod 4).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Karakter Kuadratik untuk a = 3 dan a = &minus;3</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan kriteria lengkap bagi (3/p) dan (&minus;3/p) modulo 12 dan modulo 3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian menentukan keterjadian akar kuadrat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda suku — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam menentukan keterjadian akar kuadrat</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan (3/p)=1 &hArr; p&equiv;&plusmn;1 (mod 12) dan (&minus;3/p)=1 &hArr; p&equiv;1 (mod 3).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Evaluasi (&minus;1)<sup>(p&minus;1)/2</sup>(p/3) pada empat kelas mod 12 (Burton, 2011, Bab 9, &sect;9.2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan keterjadian akar kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan keterjadian akar kuadrat diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan keterjadian akar kuadrat. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menentukan keterjadian akar kuadrat dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kelas koprima mod 12: {1, 5, 7, 11}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1&rarr;+1, 5&rarr;&minus;1, 7&rarr;&minus;1, 11&rarr;+1; untuk &minus;3 faktor (&minus;1/p) saling meniadakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek p=13 (4&sup2;&equiv;3), p=11 (5&sup2;&equiv;3), p=7 (2&sup2;&equiv;&minus;3). Latihan: uji p=23, 29, 31.</p>
+  <h4>Batas Cakupan</h4><p>Keterwakilan x&sup2;+3y&sup2; menjadi milik Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Pola kerja bagi Subbab 8C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira (&minus;3/p) bergantung pada kelas p mod 4.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Karakter Kuadratik untuk a = &minus;5, 7, dan &minus;7</h3></summary>
+  <p><strong>Catatan:</strong> Merakit kelas prima mod 20 dan mod 28 dengan CRT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian menentukan keterjadian akar kuadrat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan tukar peran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam menentukan keterjadian akar kuadrat</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan seluruh kelas p mod 28 untuk (7/p)=1 dan (&minus;7/p)=1.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>(&minus;7/p)=(p/7) karena &minus;7&equiv;1 (mod 4); (7/p)=1 &hArr; p&equiv;&plusmn;1,&plusmn;3,&plusmn;9 (mod 28) (Niven dkk., 1991, Bab 3, &sect;3.1).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan tukar peran sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (menyimpulkan tukar peran) diurai lebih dulu, sebab kekeliruan pada menentukan keterjadian akar kuadrat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan tukar peran diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan tukar peran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan tukar peran dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada menyimpulkan tukar peran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan tukar peran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan tukar peran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan keterjadian akar kuadrat. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan tukar peran sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Residu mod 7: {1,2,4}; non-residu: {3,5,6}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gabungkan (1 mod 4 &amp; {1,2,4} mod 7) dan (3 mod 4 &amp; {3,5,6} mod 7).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji p=19 (8&sup2;&equiv;7 mod 19) dan p=29 (6&sup2;&equiv;7 mod 29). Latihan: turunkan semua kelas p mod 20 untuk (&minus;5/p)=1.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas seri L Dirichlet.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis simetri 8D.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan cabang tanda (&minus;, &minus;) pada CRT.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Simetri Kelas Residu: a &gt; 0 vs a &lt; 0</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa daftar kelas p solusi selalu berpasangan &plusmn;r saat a &gt; 0.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian menentukan keterjadian akar kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat rantai simbol dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam menentukan keterjadian akar kuadrat</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi simetri daftar kelas residu hanya dari tanda a.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Untuk a &gt; 0, (a/4a&minus;p)=(a/p); untuk a &lt; 0, himpunan solusi asimetris (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat rantai simbol sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — mencatat rantai simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan keterjadian akar kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat rantai simbol diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat rantai simbol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat rantai simbol dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada mencatat rantai simbol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat rantai simbol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat rantai simbol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan keterjadian akar kuadrat. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat rantai simbol sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S(a) = &minus;S(a) mod 4|a| bila a &gt; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi p &rarr; 4|a| &minus; p dan periksa perubahan tanda faktor (&minus;1/p) dan (p/q<sub>i</sub>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan a=3 (&plusmn;1 mod 12, simetris) vs a=&minus;3 (1,7 mod 12, tidak simetris). Latihan: uji a=6 dan a=&minus;6 mod 24.</p>
+  <h4>Batas Cakupan</h4><p>Untuk a bebas kuadrat kecil.</p>
+  <h4>Keterkaitan</h4><p>Mempermudah cek cepat tabel Bab 11 (Ireland &amp; Rosen, 1990, Bab 5, &sect;2).</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua himpunan solusi selalu simetris &plusmn;r.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda</h3></summary>
-
+  <summary><h3>E. Tak Hingga Banyak Prima pada Deret Khusus</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan (&minus;1/p), (&minus;3/p), dan (5/p) dalam bukti gaya Euclid.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian menentukan keterjadian akar kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam menentukan keterjadian akar kuadrat</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan ketakhinggaan prima berbentuk 4k+1, 3k+1, dan 5k&plusmn;1.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pakai N=(2M)&sup2;+1 untuk 4k+1; N=(2M)&sup2;+3 untuk 3k+1; N=5M&sup2;&minus;1 untuk 5k&plusmn;1 (Hardy &amp; Wright, 2008, Bab 2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan keterjadian akar kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan keterjadian akar kuadrat diambil kasus yang memuat memeriksa tanda, lalu memeriksa tanda dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan keterjadian akar kuadrat. Ruang subbab sebelumnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan keterjadian akar kuadrat untuk dipakai pada bab berikutnya, "Resiprokusi dan bentuk kuadrat". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menentukan keterjadian akar kuadrat dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p | (x&sup2;&minus;a) dengan p &nmid; x &rArr; (a/p) = 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Andaikan berhingga, bentuk N yang tak habis dibagi prima terdaftar, ambil faktor prima p dari N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 4M&sup2;+1, setiap pembagi prima p memenuhi (&minus;1/p)=1 &rArr; p&equiv;1 (mod 4). Latihan: buktikan tak hingga prima 8k&plusmn;1 memakai 2M&sup2;&minus;1.</p>
+  <h4>Batas Cakupan</h4><p>Teorema Dirichlet penuh berada di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Memperluas kegunaan resiprokusi melampaui kongruensi.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecualikan faktor prima pembagi 2a.</p>
   </details>
 
+  <details>
+  <summary><h3>F. Verifikasi Empiris Rumus Karakter pada Prima &lt; 100</h3></summary>
+  <p><strong>Catatan:</strong> Menguji rumus kelas Bab 8 terhadap daftar prima awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kesalahan batas kelas menggunakan sampel prima kecil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Uji (3/p), (5/p), (7/p), (&minus;7/p) pada {11,13,17,19,23} (Niven dkk., 1991, Bab 3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Validasi silang tabel kelas vs perhitungan langsung.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan p ke rumus mod 4|a|, lalu cek nilai (a/p).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a=7, p=23 (&equiv;23 mod 28): prediksi &minus;1; cek (7/23)=&minus;(23/7)=&minus;(2/7)=&minus;1. Latihan: uji p=29, 31, 37, 41.</p>
+  <h4>Batas Cakupan</h4><p>Sampel penguat, bukan pengganti bukti.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 menuju Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecualikan p | a.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Resiprokusi dan bentuk kuadrat</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan resiprokusi dan bentuk kuadrat sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 9: Menentukan Keterjadian Akar Kuadratik dan Sistem Kongruensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan resiprokusi kuadratik untuk menyelesaikan ax&sup2;+bx+c&equiv;0 (mod n), pengangkatan Hensel, dan pengantar Tonelli-Shanks.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Persamaan Kuadrat Umum Modulo Prima Ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Melengkapkan kuadrat untuk mereduksi ax&sup2;+bx+c&equiv;0 (mod p) menjadi y&sup2;&equiv;&Delta; (mod p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian resiprokusi dan bentuk kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sepasang prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam resiprokusi dan bentuk kuadrat</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah solusi (0, 1, atau 2) menggunakan diskriminan &Delta;.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kalikan 4a (p &nmid; 2a) untuk mendapat (2ax+b)&sup2;&equiv;b&sup2;&minus;4ac=&Delta; (mod p) (Burton, 2011, Bab 9, &sect;9.1).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sepasang prima dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — contoh sepasang prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resiprokusi dan bentuk kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sepasang prima bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sepasang prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dan bentuk kuadrat diambil kasus yang memuat contoh sepasang prima, lalu contoh sepasang prima dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sepasang prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sepasang prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dan bentuk kuadrat. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian resiprokusi dan bentuk kuadrat. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dan bentuk kuadrat dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&Delta; = b&sup2;&minus;4ac; jumlah solusi N = 1 + (&Delta;/p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung &Delta; mod p lalu evaluasi (&Delta;/p) dengan resiprokusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji x&sup2;+x+5&equiv;0 (mod 31): &Delta;=&minus;19&equiv;12; (12/31)=(3/31)=&minus;(31/3)=&minus;1 &rArr; 0 solusi. Latihan: uji 2x&sup2;+7x+1&equiv;0 (mod 43).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus p=2 atau p|a.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan Bab 6 sebagai subrutin.</p>
+  <h4>Kesalahan umum</h4><p>Lupa syarat p &nmid; a sebelum memakai diskriminan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Eksistensi Akar Modulo Komposit Bebas Kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan uji resiprokusi tiap faktor prima dengan CRT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian resiprokusi dan bentuk kuadrat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda suku tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam resiprokusi dan bentuk kuadrat</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah solusi pasti x&sup2;&equiv;a (mod p<sub>1</sub>&hellip;p<sub>k</sub>).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pecah ke tiap prima ganjil, hitung N<sub>i</sub>=1+(a/p<sub>i</sub>), lalu kalikan (Niven dkk., 1991, Bab 2, &sect;2.3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resiprokusi dan bentuk kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dan bentuk kuadrat diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dan bentuk kuadrat. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dan bentuk kuadrat dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>N = &Pi;<sub>i=1</sub><sup>k</sup>(1 + (a/p<sub>i</sub>)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Berhenti dengan 0 solusi begitu satu faktor prima memberi (a/p<sub>i</sub>) = &minus;1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x&sup2;&equiv;11 (mod 105), 105=3&middot;5&middot;7 dan (11/3)=(2/3)=&minus;1 &rArr; 0 solusi. Pada x&sup2;&equiv;16 (mod 105), ada 2<sup>3</sup>=8 solusi. Latihan: cek x&sup2;&equiv;29 (mod 77).</p>
+  <h4>Batas Cakupan</h4><p>Kasus berpangkat p<sup>e</sup> ditangani di 9C.</p>
+  <h4>Keterkaitan</h4><p>Koreksi langsung atas jebakan pseudoresidu Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan N<sub>i</sub> alih-alih mengalikannya.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Pengangkatan Akar ke Modulus Pangkat Prima (Hensel)</h3></summary>
+  <p><strong>Catatan:</strong> Mengangkat solusi x<sub>1</sub> mod p ke mod p<sup>2</sup> dan p<sup>3</sup> menggunakan turunan f'(x)=2x.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian resiprokusi dan bentuk kuadrat. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam resiprokusi dan bentuk kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam resiprokusi dan bentuk kuadrat</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan iterasi Newton-Hensel untuk prima ganjil p.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Untuk p ganjil dan p &nmid; a, f'(x<sub>1</sub>)=2x<sub>1</sub>&not;&equiv;0 (mod p) sehingga angkatan unik (Niven dkk., 1991, Bab 2, &sect;2.6).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dan bentuk kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dan bentuk kuadrat diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dan bentuk kuadrat. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dan bentuk kuadrat dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tukar peran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tukar peran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>x<sub>k+1</sub> = x<sub>k</sub> + t&middot;p<sup>k</sup> dengan t &equiv; &minus;[(x<sub>k</sub>&sup2;&minus;a)/p<sup>k</sup>](2x<sub>k</sub>)<sup>&minus;1</sup> (mod p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji (a/p)=1, cari x<sub>1</sub>, lalu terapkan rumus pengangkatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Angkat x&sup2;&equiv;2 (mod 7) dari x<sub>1</sub>=3: t&equiv;&minus;1&middot;6<sup>&minus;1</sup>&equiv;1 (mod 7) &rArr; x<sub>2</sub>=10 (mod 49), lalu x<sub>3</sub>=108 (mod 343). Latihan: angkat x<sub>1</sub>=4 ke mod 49.</p>
+  <h4>Batas Cakupan</h4><p>Kasus p=2 dibahas di 9D.</p>
+  <h4>Keterkaitan</h4><p>Mengubah uji eksistensi menjadi akar nyata mod p<sup>e</sup>.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil invers terhadap p<sup>k</sup> bukan p.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Kasus Khusus Modulus Pangkat Dua (2<sup>e</sup>)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan syarat solusi x&sup2;&equiv;a (mod 2<sup>e</sup>) untuk a ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian resiprokusi dan bentuk kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat rantai simbol dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam resiprokusi dan bentuk kuadrat</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung N(2<sup>e</sup>) dan menggabungkannya dengan faktor ganjil lewat CRT.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>e=1: 1 solusi; e=2: 2 solusi &hArr; a&equiv;1 (mod 4); e&ge;3: 4 solusi &hArr; a&equiv;1 (mod 8) (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat rantai simbol, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — mencatat rantai simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resiprokusi dan bentuk kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat rantai simbol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat rantai simbol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resiprokusi dan bentuk kuadrat yang memuat mencatat rantai simbol: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada mencatat rantai simbol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat rantai simbol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat rantai simbol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dan bentuk kuadrat. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat rantai simbol ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>N(2<sup>e</sup>) &isin; {0, 1, 2, 4}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek a mod 8 terlebih dahulu untuk e &ge; 3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x&sup2;&equiv;17 (mod 40): 17&equiv;1 (mod 8) memberi 4 solusi, (17/5)=&minus;1 memberi 0 &rArr; total 0. Pada x&sup2;&equiv;1 (mod 40), ada 8 solusi. Latihan: cek x&sup2;&equiv;9 (mod 56).</p>
+  <h4>Batas Cakupan</h4><p>Struktur grup unit mod 2<sup>e</sup> berada di Buku 13&ndash;14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi seluruh bilangan bulat positif n.</p>
+  <h4>Kesalahan umum</h4><p>Mengira x&sup2;&equiv;a (mod 2<sup>e</sup>) hanya punya 2 solusi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Algoritma Tonelli-Shanks Singkat</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan penarikan akar langsung saat p&equiv;3 (mod 4) dan iterasi Tonelli-Shanks saat p&equiv;1 (mod 4).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian resiprokusi dan bentuk kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memakai resiprokusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam resiprokusi dan bentuk kuadrat</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung akar x&sup2;&equiv;a (mod p) pada kedua kelas prima.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Untuk p&equiv;3 (mod 4): x=&plusmn;a<sup>(p+1)/4</sup> mod p; untuk p&equiv;1 (mod 4): faktorisasi p&minus;1=Q&middot;2<sup>S</sup> (Ireland &amp; Rosen, 1990, Bab 5).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memakai resiprokusi sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — latihan memakai resiprokusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dan bentuk kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memakai resiprokusi diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memakai resiprokusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memakai resiprokusi dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada latihan memakai resiprokusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memakai resiprokusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memakai resiprokusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resiprokusi dan bentuk kuadrat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resiprokusi dan bentuk kuadrat untuk dipakai pada bab berikutnya, "Tafsiran hasil resiprokusi". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memakai resiprokusi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memakai resiprokusi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam resiprokusi dan bentuk kuadrat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Invarian r&sup2;&equiv;a&middot;t (mod p); z non-residu kuadratik mod p.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Inisialisasi c=z<sup>Q</sup>, r=a<sup>(Q+1)/2</sup>, t=a<sup>Q</sup>, m=S; iterasi sampai t=1.</p>
+  <h4>Contoh &amp; latihan</h4><p>a=10, p=13: z=2, Q=3, S=2, akar &plusmn;7. a=5, p=41: akar &plusmn;28. Latihan: hitung akar x&sup2;&equiv;7 (mod 19).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma Cipolla dan analisis probabilistik penuh di Buku 38.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju komputasi kriptografi.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus a<sup>(p+1)/4</sup> pada p&equiv;1 (mod 4).</p>
   </details>
 
+  <details>
+  <summary><h3>F. Biaya Deterministik Uji Eksistensi vs Hitung Akar</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan sifat deterministik uji resiprokusi dari pencarian non-residu z.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa uji (a/p) selalu dijalankan sebelum Tonelli-Shanks.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pencarian z berjalan cepat secara probabilistik (rata-rata 2 percobaan) (Ireland &amp; Rosen, 1990, Bab 5).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Uji (a/p): deterministik O(log&sup2; p); cari z: Las Vegas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan (a/p) = 1 dulu sebelum menjalankan iterasi akar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada a=5, p=41: uji (5/41)=+1 tuntas dalam 2 langkah, baru cari z=3. Latihan: jelaskan mengapa z=2 selalu bekerja saat p&equiv;3,5 (mod 8).</p>
+  <h4>Batas Cakupan</h4><p>Hipotesis Riemann Umum (GRH) di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 menuju Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan Tonelli-Shanks pada non-residu kuadratik.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Tafsiran hasil resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran hasil resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 10: Resiprokusi dan Bentuk Kuadrat Biner</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan resiprokusi untuk menyaring pembagi prima dari bentuk kuadrat ax&sup2;+bxy+cy&sup2;.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Diskriminan dan Syarat Pembagi Prima</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan p | (x&sup2;&minus;dy&sup2;) dengan p &nmid; 2dy &rArr; (d/p) = 1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian tafsiran hasil resiprokusi. Pada akhir subbab, pembaca sanggup membedakan contoh sepasang prima dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam tafsiran hasil resiprokusi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan syarat perlu kelas prima pembagi x&sup2;+ny&sup2;.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kalikan x&sup2;&equiv;dy&sup2; (mod p) dengan y<sup>&minus;2</sup> sehingga (d/p)=1 (Ireland &amp; Rosen, 1990, Bab 5).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sepasang prima sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — contoh sepasang prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hasil resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sepasang prima diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sepasang prima pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sepasang prima dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada contoh sepasang prima, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sepasang prima yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sepasang prima dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran hasil resiprokusi. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian tafsiran hasil resiprokusi. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sepasang prima sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sepasang prima rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Diskriminan D = b&sup2;&minus;4ac.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika p &nmid; 2aD membagi f(x, y) secara primitif, maka (D/p) = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x&sup2;+2y&sup2;, D=&minus;8 &rArr; (&minus;2/p)=1 &hArr; p&equiv;1,3 (mod 8). Latihan: tentukan syarat perlu p mod 20 untuk x&sup2;+5y&sup2;.</p>
+  <h4>Batas Cakupan</h4><p>Kecukupan keterwakilan prima adalah topik Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan klasifikasi Bab 8 ke bentuk kuadrat.</p>
+  <h4>Kesalahan umum</h4><p>Mengira (D/p)=1 selalu cukup untuk keterwakilan p = x&sup2;+ny&sup2;.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Pembagi Prima x&sup2;+y&sup2; dan x&sup2;+xy+y&sup2;</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan tidak ada prima 4k+3 membagi x&sup2;+y&sup2; secara primitif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian tafsiran hasil resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda suku dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam tafsiran hasil resiprokusi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan syarat pembagi prima untuk D=&minus;4 dan D=&minus;3.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pakai (&minus;1/p)=1 &hArr; p&equiv;1 (mod 4) dan (&minus;3/p)=1 &hArr; p&equiv;1 (mod 3) (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hasil resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hasil resiprokusi diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran hasil resiprokusi dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa tanda suku, kekeliruan khas pembaca adalah tertukar antara memeriksa tanda suku dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>x&sup2;+xy+y&sup2; &rArr; (2x+y)&sup2; &equiv; &minus;3y&sup2; (mod p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji p mod 4 atau mod 3 untuk menyaring pembagi.</p>
+  <h4>Contoh &amp; latihan</h4><p>19 &equiv; 1 (mod 3) dapat membagi (2&sup2;+2&middot;3+3&sup2;=19), sedangkan 17 &equiv; 2 (mod 3) mustahil. Latihan: uji p = 23 pada x&sup2;+y&sup2;.</p>
+  <h4>Batas Cakupan</h4><p>Teorema dua kuadrat Fermat utuh berada di Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Dasar menuju Buku 22.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan kasus trivial p | x dan p | y.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Batas Resiprokusi pada n = 5 (Pengantar Class Number)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa p=3 dan 7 membagi x&sup2;+5y&sup2; namun tak terwakili olehnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian tafsiran hasil resiprokusi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam tafsiran hasil resiprokusi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan syarat keterbagian dari syarat keterwakilan langsung.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Dua kelas bentuk tereduksi pada D=&minus;20: x&sup2;+5y&sup2; dan 2x&sup2;+2xy+3y&sup2; (Lemmermeyer, 2000, Bab 1).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (menyimpulkan tukar peran) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hasil resiprokusi diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran hasil resiprokusi. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran hasil resiprokusi dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tukar peran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tukar peran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>(&minus;5/p)=1 &hArr; p&equiv;1,3,7,9 (mod 20).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk y &ge; 1, x&sup2;+5y&sup2; &ge; 5 sehingga 3 tak terwakili.</p>
+  <h4>Contoh &amp; latihan</h4><p>29 = 3&sup2;+5&middot;2&sup2;, sedangkan 23 = 2(&minus;1)&sup2;+2(&minus;1)(3)+3(3)&sup2;. Latihan: buktikan 13 bukan pembagi primitif x&sup2;+5y&sup2;.</p>
+  <h4>Batas Cakupan</h4><p>Teori genus penuh di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan batas alamiah alat resiprokusi.</p>
+  <h4>Kesalahan umum</h4><p>Mengklaim setiap p dengan (&minus;5/p)=1 berbentuk x&sup2;+5y&sup2;.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Bentuk Indefinit x&sup2;&minus;2y&sup2; dan x&sup2;&minus;3y&sup2;</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan karakter (2/p) dan (3/p) pada diskriminan positif D=8 dan D=12.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian tafsiran hasil resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat rantai simbol dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam tafsiran hasil resiprokusi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyaring pembagi prima bentuk indefinit.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>(2/p)=1 &hArr; p&equiv;&plusmn;1 (mod 8); (3/p)=1 &hArr; p&equiv;&plusmn;1 (mod 12) (Hardy &amp; Wright, 2008, Bab 14).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat rantai simbol, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — mencatat rantai simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat rantai simbol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat rantai simbol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil resiprokusi yang memuat mencatat rantai simbol: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada mencatat rantai simbol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat rantai simbol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat rantai simbol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat rantai simbol ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>D=+8 dan D=+12.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sama seperti bentuk definit: p | (x&sup2;&minus;dy&sup2;) &rArr; (d/p)=1.</p>
+  <h4>Contoh &amp; latihan</h4><p>17 = 5&sup2;&minus;2&middot;2&sup2; (17&equiv;1 mod 8); 13 = 4&sup2;&minus;3&middot;1&sup2; (13&equiv;1 mod 12). Latihan: uji p=19 pada x&sup2;&minus;3y&sup2;.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan Pell berada di rumpun 05.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan simetri Subbab 8D.</p>
+  <h4>Kesalahan umum</h4><p>Lupa bahwa bentuk indefinit dapat bernilai negatif.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Ringkasan Penyaring Prima Bentuk Kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun tabel cepat untuk 6 bentuk kuadrat standar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian tafsiran hasil resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memakai resiprokusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam tafsiran hasil resiprokusi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mempercepat pemeriksaan faktor prima barisan n&sup2;+d.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tabel penyaring untuk d &isin; {1,2,3,&minus;2,&minus;3,5} (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memakai resiprokusi sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (latihan memakai resiprokusi) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memakai resiprokusi diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memakai resiprokusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memakai resiprokusi dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada latihan memakai resiprokusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memakai resiprokusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memakai resiprokusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat rantai simbol") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memakai resiprokusi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memakai resiprokusi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Calon faktor ganjil p dari n&sup2;+d memenuhi (&minus;d/p)=1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lewati setiap prima uji dengan (&minus;d/p)=&minus;1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek 10&sup2;+1=101: hanya uji prima 4k+1 &le; &radic;101 (hanya p=5) &rArr; 101 prima! Latihan: periksa 11&sup2;+2=123.</p>
+  <h4>Batas Cakupan</h4><p>Bukan pengganti GNFS/ECM.</p>
+  <h4>Keterkaitan</h4><p>Menutup aplikasi bentuk kuadrat menuju tabel Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menguji prima pembagi diskriminan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian tafsiran hasil resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam tafsiran hasil resiprokusi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (memeriksa tanda) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hasil resiprokusi diambil kasus yang memuat memeriksa tanda, lalu memeriksa tanda dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran hasil resiprokusi. Ruang subbab sebelumnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memakai resiprokusi" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran hasil resiprokusi untuk dipakai pada bab berikutnya, "Tabel langkah resiprokusi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran hasil resiprokusi dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Tabel langkah resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui kolom langkah; Kolom simbol antara; Contoh pengisian; Memeriksa tanda suku. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel langkah resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 11: Interpretasi Hasil, Tabel Langkah, dan Katalog Pola</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan matriks tanda, templat tabel 5 kolom, katalog karakter kecil, dan daftar periksa 5 butir.</p>
 
   <details>
-  <summary><h3>A. Kolom langkah</h3></summary>
-
+  <summary><h3>A. Matriks Tanda (p/q) untuk Prima p, q &le; 29</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel silang 9&times;9 guna memvalidasi simetri dan asimetri tanda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom langkah secara tepat dalam rangkaian tabel langkah resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom langkah dalam tabel langkah resiprokusi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membaca blok asimetris 4k+3 pada tabel prima kecil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mencantumkan {3,5,7,11,13,17,19,23,29} dengan diagonal bernilai 0 (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom langkah dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — kolom langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel langkah resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom langkah bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel langkah resiprokusi diambil kasus yang memuat kolom langkah, lalu kolom langkah dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel langkah resiprokusi. Ruang subbab berikutnya ("Kolom simbol antara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom langkah meletakkan bekal bagi seluruh rangkaian tabel langkah resiprokusi. Ke depan, hasilnya diteruskan ke "Kolom simbol antara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel langkah resiprokusi dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom langkah, kekeliruan khas pembaca adalah tertukar antara kolom langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>M<sub>p,q</sub> = (p/q) &isin; {&minus;1,0,1}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Isi segitiga atas lalu cerminkan ke segitiga bawah memakai tanda mod 4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Subblok {3,7,11,19}: (3/7)=&minus;(7/3), (7/11)=&minus;(11/7), (11/19)=&minus;(19/11). Latihan: lengkapi baris p=29.</p>
+  <h4>Batas Cakupan</h4><p>Khusus prima kecil sebagai rujukan.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan tabel intuisi Bab 1A.</p>
+  <h4>Kesalahan umum</h4><p>Membaca indeks (p/q) terbalik pada entri asimetris.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom simbol antara</h3></summary>
-
+  <summary><h3>B. Templat Tabel Langkah 5 Kolom</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan format audit konsisten untuk evaluasi simbol panjang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom simbol antara secara tepat dalam rangkaian tabel langkah resiprokusi. Pada akhir subbab, pembaca sanggup membedakan kolom simbol antara dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel langkah resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom simbol antara dalam tabel langkah resiprokusi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun jejak 5 kolom tanpa menggabungkan dua aturan dalam satu baris.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kolom: No, Aturan, Kondisi mod 4/8, s, Simbol tersisa (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom simbol antara, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Unsur istilah yang menyusunnya (kolom simbol antara) diurai lebih dulu, sebab kekeliruan pada tabel langkah resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom simbol antara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom simbol antara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel langkah resiprokusi yang memuat kolom simbol antara: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada kolom simbol antara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom simbol antara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom simbol antara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel langkah resiprokusi. Ruang subbab sebelumnya ("Kolom langkah") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom langkah" sebagai bekal masuk; tanpa bekal itu, kolom simbol antara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Invarian baris: s<sub>i</sub>(a<sub>i</sub>/n<sub>i</sub>)=(a<sub>0</sub>/n<sub>0</sub>).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Satu aturan tunggal per baris agar mudah diaudit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris contoh pada (103/19): Reduksi | 103 mod 19=8 | s=&minus;1 | (8/19). Latihan: buat tabel 5 kolom untuk (211/317).</p>
+  <h4>Batas Cakupan</h4><p>Tidak wajib pada soal 2 langkah.</p>
+  <h4>Keterkaitan</h4><p>Menopang disiplin kerja Bab 14&ndash;18.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan reduksi dan penukaran pada satu baris.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Katalog Karakter Periodik |a| &le; 10</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun kriteria (a/p)=1 untuk bilangan bebas kuadrat kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel langkah resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel langkah resiprokusi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu merujuk kondisi mod 4, 8, 12, 20, 24, 28, dan 40.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mencakup a=&minus;1, 2, &minus;2, 3, &minus;3, 5, &minus;5, 6, &minus;6, 7, &minus;7, 10, &minus;10 (Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel langkah resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel langkah resiprokusi. Ruang subbab sebelumnya ("Kolom simbol antara") dan subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom simbol antara" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Pasangan (a, M, himpunan kelas residu p mod M).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan tanda faktor primanya pada KPK modulus masing-masing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk a=6: (6/p)=1 &hArr; p&equiv;&plusmn;1,&plusmn;5 (mod 24); uji p=29 (8&sup2;&equiv;6 mod 29). Latihan: verifikasi a=10 mod 40.</p>
+  <h4>Batas Cakupan</h4><p>Bilangan kuadrat dilewati karena trivial.</p>
+  <h4>Keterkaitan</h4><p>Rujukan cepat untuk Bab 14&ndash;16.</p>
+  <h4>Kesalahan umum</h4><p>Lupa syarat p &nmid; 2a pada prima kecil.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>D. Distribusi Residu pada Interval Setengah</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan cacah residu di (0, p/2) vs (p/2, p) untuk p&equiv;1 dan p&equiv;3 (mod 4).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian tabel langkah resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda suku dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam tabel langkah resiprokusi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan simetri residu kuadratik dari nilai (&minus;1/p).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>p&equiv;1 (mod 4): simetris (R<sub>1</sub>=R<sub>2</sub>); p&equiv;3 (mod 4): anti-simetris (R<sub>1</sub>&gt;R<sub>2</sub>) (Ireland &amp; Rosen, 1990, Bab 5).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda suku dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa tanda suku) diurai lebih dulu, sebab kekeliruan pada tabel langkah resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda suku bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda suku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel langkah resiprokusi diambil kasus yang memuat memeriksa tanda suku, lalu memeriksa tanda suku dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda suku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda suku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel langkah resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel langkah resiprokusi dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa tanda suku, kekeliruan khas pembaca adalah tertukar antara memeriksa tanda suku dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>R<sub>1</sub> = |Q(p) &cap; (0, p/2)|.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji dengan mendaftar himpunan {x&sup2; mod p : 1 &le; x &le; (p&minus;1)/2}.</p>
+  <h4>Contoh &amp; latihan</h4><p>p=11: R<sub>1</sub>=4 ({1,3,4,5}), R<sub>2</sub>=1 ({9}). p=13: R<sub>1</sub>=3, R<sub>2</sub>=3. Latihan: hitung untuk p=17 dan 19.</p>
+  <h4>Batas Cakupan</h4><p>Rumus bilangan kelas Dirichlet berada di luar buku.</p>
+  <h4>Keterkaitan</h4><p>Penafsiran struktural atas Lemma Gauss.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sebaran residu selalu 50-50.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda</h3></summary>
-
+  <summary><h3>E. Checklist Verifikasi 5 Butir Pra-Klaim</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum 5 pengecekan wajib sebelum menyatakan hasil akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian tabel langkah resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam tabel langkah resiprokusi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit jawaban sendiri dalam 30 detik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Cek penyebut ganjil positif, FPB awal, faktor 2, tanda s, dan batas tafsir Jacobi (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel langkah resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel langkah resiprokusi. Ruang subbab sebelumnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel langkah resiprokusi untuk dipakai pada bab berikutnya, "Kesalahan umum resiprokusi". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa tanda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel langkah resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Lima cek wajib sebelum kesimpulan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jangan terbitkan hasil bila satu butir belum tercentang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada (2/15)=+1, mengklaim akar ada adalah gagal cek ke-5. Latihan: terapkan 5 cek pada (&minus;15/97).</p>
+  <h4>Batas Cakupan</h4><p>Alat disiplin pengerjaan manual.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani katalog kesalahan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mempercayai angka akhir tanpa cek konvensi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui salah tanda saat kedua prima bersisa tiga modulo empat; Lupa menguraikan pembilang; Salah memakai hukum tambahan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Sekilas Bukti Aljabar (Jumlah Gauss) dan Koneksi Lanjut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengenalkan bukti alternatif berbasis jumlah Gauss g<sub>a</sub> dan menjembatani pembaca menuju resiprokusi pangkat tinggi.</p>
 
   <details>
-  <summary><h3>A. Salah tanda saat kedua prima bersisa tiga modulo empat</h3></summary>
-
+  <summary><h3>A. Definisi Jumlah Gauss Kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan g<sub>a</sub> = &Sigma;<sub>t=0</sub><sup>p&minus;1</sup>(t/p)&zeta;<sup>at</sup> dengan akar satuan ke-p.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda saat kedua prima bersisa tiga modulo empat secara tepat dalam rangkaian kesalahan umum resiprokusi. Pada akhir subbab, pembaca sanggup membedakan salah tanda saat kedua prima bersisa tiga modulo empat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tanda saat kedua prima bersisa tiga modulo empat dalam kesalahan umum resiprokusi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan hubungan g<sub>a</sub> = (a/p)g<sub>1</sub> untuk p &nmid; a.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Gunakan &zeta;=e<sup>2&pi;i/p</sup> dan substitusi u=at mod p (Ireland &amp; Rosen, 1990, Bab 6, &sect;3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tanda saat kedua prima bersisa tiga modulo empat dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — salah tanda saat kedua prima bersisa tiga modulo empat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tanda saat kedua prima bersisa tiga modulo empat bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah tanda saat kedua prima bersisa tiga modulo empat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum resiprokusi diambil kasus yang memuat salah tanda saat kedua prima bersisa tiga modulo empat, lalu salah tanda saat kedua prima bersisa tiga modulo empat dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah tanda saat kedua prima bersisa tiga modulo empat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah tanda saat kedua prima bersisa tiga modulo empat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum resiprokusi. Ruang subbab berikutnya ("Lupa menguraikan pembilang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah tanda saat kedua prima bersisa tiga modulo empat meletakkan bekal bagi seluruh rangkaian kesalahan umum resiprokusi. Ke depan, hasilnya diteruskan ke "Lupa menguraikan pembilang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum resiprokusi dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>g = g<sub>1</sub>; g<sub>0</sub> = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>g<sub>a</sub> = (a<sup>&minus;1</sup>/p)g = (a/p)g.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p=3: g=&zeta;&minus;&zeta;&sup2;=i&radic;3 &rArr; g&sup2;=&minus;3. Latihan: hitung g dan g&sup2; untuk p=5.</p>
+  <h4>Batas Cakupan</h4><p>Tanda eksak g tidak dibahas penuh.</p>
+  <h4>Keterkaitan</h4><p>Dasar menuju teorema g&sup2;=p* di 12B.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan suku t=0 atau mengira &zeta; real.</p>
   </details>
 
   <details>
-  <summary><h3>B. Lupa menguraikan pembilang</h3></summary>
-
+  <summary><h3>B. Kuadrat Jumlah Gauss: g&sup2; = (&minus;1)<sup>(p&minus;1)/2</sup>p</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan identitas g&sup2; = p* lewat ortogonalitas akar satuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menguraikan pembilang secara tepat dalam rangkaian kesalahan umum resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa menguraikan pembilang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa menguraikan pembilang dalam kesalahan umum resiprokusi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengikuti bukti penjumlahan &Sigma;g<sub>a</sub>g<sub>&minus;a</sub>.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pakai &Sigma;<sub>a=0</sub><sup>p&minus;1</sup>&zeta;<sup>a(x+y)</sup>=p bila x&equiv;&minus;y mod p (Ireland &amp; Rosen, 1990, Bab 6, &sect;3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa menguraikan pembilang dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Pembaca dikenalkan pada kosakata pokoknya — lupa menguraikan pembilang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa menguraikan pembilang bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa menguraikan pembilang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum resiprokusi diambil kasus yang memuat lupa menguraikan pembilang, lalu lupa menguraikan pembilang dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa menguraikan pembilang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa menguraikan pembilang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum resiprokusi. Ruang subbab sebelumnya ("Salah tanda saat kedua prima bersisa tiga modulo empat") dan subbab berikutnya ("Salah memakai hukum tambahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda saat kedua prima bersisa tiga modulo empat" sebagai bekal masuk; tanpa bekal itu, lupa menguraikan pembilang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah memakai hukum tambahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum resiprokusi dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada lupa menguraikan pembilang, kekeliruan khas pembaca adalah tertukar antara lupa menguraikan pembilang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p* = (&minus;1)<sup>(p&minus;1)/2</sup>p.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Samakan (p&minus;1)(&minus;1/p)g&sup2; = p(p&minus;1) lalu coret (p&minus;1).</p>
+  <h4>Contoh &amp; latihan</h4><p>p=7 &rArr; g&sup2;=&minus;7; p=13 &rArr; g&sup2;=+13. Latihan: verifikasi p=11.</p>
+  <h4>Batas Cakupan</h4><p>Penentuan tanda Gauss berada di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai pada kongruensi g<sup>q</sup> mod q di 12C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis g&sup2;=p tanpa faktor tanda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Salah memakai hukum tambahan</h3></summary>
-
+  <summary><h3>C. Sketsa Bukti Resiprokusi dari g<sup>q</sup> mod q</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan kongruensi Frobenius (x+y)<sup>q</sup>&equiv;x<sup>q</sup>+y<sup>q</sup> (mod q) di &Zopf;[&zeta;].</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memakai hukum tambahan secara tepat dalam rangkaian kesalahan umum resiprokusi. Pada akhir subbab, pembaca sanggup membedakan salah memakai hukum tambahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memakai hukum tambahan dalam kesalahan umum resiprokusi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan 5 baris inti bukti resiprokusi via jumlah Gauss.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Samakan g<sup>q</sup>&equiv;(q/p)g dan g<sup>q</sup>=(p*)<sup>(q&minus;1)/2</sup>g&equiv;(p*/q)g (mod q) (Ireland &amp; Rosen, 1990, Bab 6, &sect;3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah memakai hukum tambahan, dibaca persis dalam pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — salah memakai hukum tambahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah memakai hukum tambahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah memakai hukum tambahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum resiprokusi yang memuat salah memakai hukum tambahan: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada salah memakai hukum tambahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah memakai hukum tambahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah memakai hukum tambahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum resiprokusi. Ruang subbab sebelumnya ("Lupa menguraikan pembilang") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menguraikan pembilang" sebagai bekal masuk; tanpa bekal itu, salah memakai hukum tambahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kongruensi dalam gelanggang &Zopf;[&zeta;].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan dengan g untuk mencoret g&sup2;=p* yang koprima terhadap q, lalu simpulkan (q/p)=(p*/q).</p>
+  <h4>Contoh &amp; latihan</h4><p>p=7, q=11: p*=&minus;7, (&minus;7/11)=(4/11)=1 dan (11/7)=(4/7)=1. Latihan: uji p=5, q=13.</p>
+  <h4>Batas Cakupan</h4><p>Detail teori ideal di &Zopf;[&zeta;] di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan mengapa p* begitu fundamental.</p>
+  <h4>Kesalahan umum</h4><p>Mencoret g langsung tanpa mengalikan g terlebih dahulu.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Bukti Cepat (2/p) Lewat Akar Satuan ke-8</h3></summary>
+  <p><strong>Catatan:</strong> Memakai &tau;=&alpha;+&alpha;<sup>&minus;1</sup>=&radic;2 dengan &alpha;=e<sup>&pi;i/4</sup>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum resiprokusi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan (2/p)=(&minus;1)<sup>(p&sup2;&minus;1)/8</sup> dalam 4 baris.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>&tau;&sup2;=2 &rArr; &tau;<sup>p</sup>&equiv;(2/p)&tau; dan &tau;<sup>p</sup>&equiv;&alpha;<sup>p</sup>+&alpha;<sup>&minus;p</sup> (mod p) (Ireland &amp; Rosen, 1990, Bab 6, &sect;2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah memakai hukum tambahan") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memakai hukum tambahan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&alpha;<sup>4</sup>=&minus;1; &alpha;<sup>8</sup>=1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan tanda &alpha;<sup>p</sup>+&alpha;<sup>&minus;p</sup> untuk p&equiv;&plusmn;1 vs &plusmn;3 (mod 8).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p&equiv;3 (mod 8): &alpha;<sup>3</sup>+&alpha;<sup>5</sup>=&minus;&tau; &rArr; (2/p)=&minus;1. Latihan: cek p&equiv;5 (mod 8).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang bukti titik kisi Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Paralel aljabar atas hukum tambahan kedua.</p>
+  <h4>Kesalahan umum</h4><p>Mengira &alpha;<sup>4</sup> = +1.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>E. Jembatan ke Resiprokusi Kubik dan Bikuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan gelanggang alamiah resiprokusi pangkat lebih tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian kesalahan umum resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat rantai simbol — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam kesalahan umum resiprokusi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyebut &Zopf;[&omega;] untuk kubik dan &Zopf;[i] untuk bikuadratik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pangkat 3 hidup di bilangan Eisenstein &Zopf;[&omega;], pangkat 4 di bilangan Gauss &Zopf;[i] (Lemmermeyer, 2000, Bab 5&ndash;7).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat rantai simbol dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Istilah penyusunnya — mencatat rantai simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat rantai simbol bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat rantai simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum resiprokusi diambil kasus yang memuat mencatat rantai simbol, lalu mencatat rantai simbol dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat rantai simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat rantai simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum resiprokusi. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum resiprokusi untuk dipakai pada bab berikutnya, "Latihan lemma Gauss". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum resiprokusi dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat rantai simbol, kekeliruan khas pembaca adalah tertukar antara mencatat rantai simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>2&rarr;&Zopf;; 3&rarr;&Zopf;[&omega;]; 4&rarr;&Zopf;[i].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karakter bernilai akar satuan ke-n menggantikan {&plusmn;1}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di &Zopf;[i], bilangan 2 beramifikasi sebagai &minus;i(1+i)&sup2;. Latihan: bandingkan p&equiv;1 (mod 4) dengan p=a&sup2;+b&sup2;.</p>
+  <h4>Batas Cakupan</h4><p>Resiprokusi Artin berada di luar lingkup seri elementer.</p>
+  <h4>Keterkaitan</h4><p>Menutup bab teoretis menuju katalog kesalahan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mengira resiprokusi kubik berbentuk sederhana di &Zopf;.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan lemma Gauss</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui soal prima kecil; Soal prima sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan lemma Gauss sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 13: Katalog Kesalahan Umum dalam Resiprokusi Kuadratik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum lima jebakan utama dalam perhitungan dan pembuktian resiprokusi kuadratik beserta cara mencegahnya.</p>
 
   <details>
-  <summary><h3>A. Soal prima kecil</h3></summary>
-
+  <summary><h3>A. Salah Tanda pada Pertukaran Prima (3 mod 4 vs 1 mod 4)</h3></summary>
+  <p><strong>Catatan:</strong> Membedah kesalahan memberi tanda minus hanya karena kedua prima kongruen mod 4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal prima kecil secara tepat dalam rangkaian latihan lemma Gauss. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal prima kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal prima kecil dalam latihan lemma Gauss</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi dan memperbaiki kesalahan tanda resiprokusi secara cepat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tanda berubah HANYA bila keduanya &equiv; 3 (mod 4) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal prima kecil dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — soal prima kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lemma Gauss. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal prima kecil bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal prima kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lemma Gauss diambil kasus yang memuat soal prima kecil, lalu soal prima kecil dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal prima kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal prima kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal prima sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal prima kecil meletakkan bekal bagi seluruh rangkaian latihan lemma Gauss. Ke depan, hasilnya diteruskan ke "Soal prima sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan lemma Gauss dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kombinasi (1,1), (1,3), (3,1) &rarr; +; hanya (3,3) &rarr; &minus;.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis pasangan (a mod 4, n mod 4) secara eksplisit sebelum menukar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Salah: (5/13)=&minus;(13/5). Benar: +(13/5)=(3/5)=&minus;1. Latihan: perbaiki tanda pada (17/29), (11/23), (7/13).</p>
+  <h4>Batas Cakupan</h4><p>Khusus kesalahan aturan utama.</p>
+  <h4>Keterkaitan</h4><p>Pencegahan bagi latihan Bab 14&ndash;15.</p>
+  <h4>Kesalahan umum</h4><p>Menaksir mod 4 secara sepintas pada bilangan multi-digit.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal prima sedang</h3></summary>
-
+  <summary><h3>B. Menukar Pembilang Genap Sebelum Mengeluarkan 2</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa (6/19)=&minus;(19/6) tidak sah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal prima sedang secara tepat dalam rangkaian latihan lemma Gauss. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal prima sedang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal prima sedang dalam latihan lemma Gauss</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu selalu mengecek paritas pembilang setelah tiap reduksi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Simbol dengan penyebut genap tidak terdefinisi pada Legendre maupun Jacobi (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal prima sedang dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — soal prima sedang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lemma Gauss. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal prima sedang bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal prima sedang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lemma Gauss diambil kasus yang memuat soal prima sedang, lalu soal prima sedang dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal prima sedang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal prima sedang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan lemma Gauss. Ruang subbab sebelumnya ("Soal prima kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal prima kecil" sebagai bekal masuk; tanpa bekal itu, soal prima sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan lemma Gauss dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Syarat penyebut wajib: ganjil positif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika a genap, wajib jalankan Aturan 2 sampai a ganjil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Benar: (14/19)=(2/19)(7/19)=(&minus;1)[&minus;(19/7)]=+(5/7)=+(7/5)=(2/5)=&minus;1. Latihan: perbaiki (22/37)=+(37/22).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin urutan algoritma.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan Aturan 2 dari Bab 6A.</p>
+  <h4>Kesalahan umum</h4><p>Tergesa-gesa membalik karena pembilang lebih kecil.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Salah Menghitung Kelas mod 8 pada (2/p)</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi kesalahan menukar kelas 3, 5, dan 7 mod 8.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan lemma Gauss. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan lemma Gauss</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan (2/p) tanpa ragu memakai patokan prima kecil.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Patokan cepat: (2/3)=&minus;1, (2/5)=&minus;1, (2/7)=+1 (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan lemma Gauss umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan lemma Gauss yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal prima sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal prima sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p&equiv;1,7 (mod 8) &rarr; +1; p&equiv;3,5 (mod 8) &rarr; &minus;1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kurangi p dengan kelipatan 8 terdekat sebelum menentukan tanda.</p>
+  <h4>Contoh &amp; latihan</h4><p>37=32+5&equiv;5 (mod 8) &rArr; (2/37)=&minus;1 (sering keliru dikira 1 mod 8). Latihan: uji p=53, 59, 67, 73.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pula pada simbol Jacobi.</p>
+  <h4>Keterkaitan</h4><p>Mencegah galat berantai Bab 15 dan 18.</p>
+  <h4>Kesalahan umum</h4><p>Memakai kelas mod 4 untuk menentukan (2/p).</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Salah Tafsir (a/n) = 1 untuk Modulus Komposit</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi anggapan bahwa nilai Jacobi +1 menjamin eksistensi akar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan lemma Gauss. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan lemma Gauss</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menuntut pemeriksaan tiap faktor prima p | n.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Uji eksistensi akar &hArr; &forall; p | n, (a/p) = 1 (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan lemma Gauss, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lemma Gauss diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan lemma Gauss dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Pseudoresidu: (a/n)=1 tetapi ada p|n dengan (a/p)=&minus;1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Faktorkan modulus sebelum menyimpulkan ada solusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>(2/15)=1 namun tidak ada akar karena (2/3)=&minus;1. Latihan: uji x&sup2;&equiv;3 (mod 35).</p>
+  <h4>Batas Cakupan</h4><p>Pseudoprima Euler dibahas di Buku 18.</p>
+  <h4>Keterkaitan</h4><p>Konsistensi batas Bab 7 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menarik kesimpulan akar ada dari nilai Jacobi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Kesalahan Konvensi Nilai 0 Saat p | a</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan (a/p) = 0 dari ketiadaan solusi kongruensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian latihan lemma Gauss. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memakai resiprokusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam latihan lemma Gauss</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghentikan rantai segera setelah a mod p = 0.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konvensi baku: a&equiv;0 (mod p) &rArr; (a/p)=0 walau x=0 adalah solusi (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memakai resiprokusi dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (latihan memakai resiprokusi) diurai lebih dulu, sebab kekeliruan pada latihan lemma Gauss umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memakai resiprokusi bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memakai resiprokusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lemma Gauss diambil kasus yang memuat latihan memakai resiprokusi, lalu latihan memakai resiprokusi dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memakai resiprokusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memakai resiprokusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan lemma Gauss dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memakai resiprokusi, kekeliruan khas pembaca adalah tertukar antara latihan memakai resiprokusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>(0/p) = 0 (bukan 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek a = 0 tepat setelah setiap langkah reduksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>(102/17)=0 karena 102=6&middot;17. Latihan: hitung (91/13) dan banyaknya solusi x&sup2;&equiv;91 (mod 13).</p>
+  <h4>Batas Cakupan</h4><p>Khusus definisi nilai batas 0.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kekeliruan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan nilai simbol 0 dengan 0 solusi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian latihan lemma Gauss. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam latihan lemma Gauss</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lemma Gauss. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lemma Gauss diambil kasus yang memuat memeriksa tanda, lalu memeriksa tanda dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lemma Gauss dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memakai resiprokusi" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan lemma Gauss untuk dipakai pada bab berikutnya, "Latihan resiprokusi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan lemma Gauss dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui soal dua prima; Soal rantai tiga prima; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 14: Paket Latihan Terstruktur Lemma Gauss</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pencacahan &mu;, paritas jumlah lantai S(a, p), dan bukti mini langsung dari Lemma Gauss.</p>
 
   <details>
-  <summary><h3>A. Soal dua prima</h3></summary>
-
+  <summary><h3>A. Latihan Dasar Pencacahan &mu; (p &le; 17)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun himpunan produk mod p untuk enam pasangan kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua prima secara tepat dalam rangkaian latihan resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua prima — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua prima dalam latihan resiprokusi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung &mu; dengan ketelitian 100% pada p &le; 17.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kerjakan (2/7), (3/7), (2/11), (5/11), (3/13), dan (5/17) murni dengan Lemma Gauss (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua prima, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal dua prima) diurai lebih dulu, sebab kekeliruan pada latihan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan resiprokusi yang memuat soal dua prima: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada soal dua prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan resiprokusi. Ruang subbab berikutnya ("Soal rantai tiga prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua prima meletakkan bekal bagi seluruh rangkaian latihan resiprokusi. Ke depan, hasilnya diteruskan ke "Soal rantai tiga prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>m=(p&minus;1)/2; tandai sisa &gt; m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan baris k, baris ak mod p, dan total tanda bintang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sampel (5/11): produk {5,10,4,9,3}, sisa &gt;5 adalah {10,9}, &mu;=2, nilai +1. Latihan: kerjakan 5 pasangan lain.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa memakai resiprokusi.</p>
+  <h4>Keterkaitan</h4><p>Mengokohkan Bab 2 dan Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti di k=m&minus;1 atau memasukkan k=m+1.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal rantai tiga prima</h3></summary>
-
+  <summary><h3>B. Latihan Paritas Jumlah Lantai S(a, p)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung S(a, p) untuk lima pasangan dengan a ganjil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal rantai tiga prima secara tepat dalam rangkaian latihan resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal rantai tiga prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal rantai tiga prima dalam latihan resiprokusi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi S(a, p) &equiv; &mu;(a, p) (mod 2).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Hitung S(3,13), S(5,19), S(7,17), S(3,23), dan S(11,13) (Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal rantai tiga prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — soal rantai tiga prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal rantai tiga prima bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal rantai tiga prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan resiprokusi diambil kasus yang memuat soal rantai tiga prima, lalu soal rantai tiga prima dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal rantai tiga prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal rantai tiga prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan resiprokusi. Ruang subbab sebelumnya ("Soal dua prima") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua prima" sebagai bekal masuk; tanpa bekal itu, soal rantai tiga prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan resiprokusi dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S(a,p) = &Sigma;<sub>k=1</sub><sup>(p&minus;1)/2</sup> &lfloor;ak/p&rfloor;.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlahkan hasil bagi bulat ak // p lalu ambil paritas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sampel S(3,13)=0+0+0+0+1+1=2 (genap &rArr; +1). Latihan: selesaikan 4 soal sisanya.</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk a ganjil.</p>
+  <h4>Keterkaitan</h4><p>Mengukuhkan Lemma Eisenstein Bab 5A.</p>
+  <h4>Kesalahan umum</h4><p>Memakai S(a,p) untuk a genap.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan Bukti Mini (3/p) dari Lemma Gauss</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan karakter p mod 12 secara langsung tanpa resiprokusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan resiprokusi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membagi interval [1, (p&minus;1)/2] dengan batas p/6 dan p/3.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Subinterval (p/6, p/3] dan (p/3, p/2] menentukan elemen penyumbang &mu;(3,p) (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan resiprokusi diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan resiprokusi. Ruang subbab sebelumnya ("Soal rantai tiga prima") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal rantai tiga prima" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan resiprokusi dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Batas p/6 dan p/3 untuk a=3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cacah integer k pada subinterval tempat 3k mod p &gt; (p&minus;1)/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p=13: (2,17; 4,33] memuat {3,4} &rArr; &mu;=2, nilai +1. Latihan: buktikan kasus p=12t+5 dan 12t+11.</p>
+  <h4>Batas Cakupan</h4><p>Khusus a kecil seperti 3 dan 5.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam intuisi asli Gauss.</p>
+  <h4>Kesalahan umum</h4><p>Salah membulatkan ujung interval.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan Komplemen &mu;(&minus;a, p) + &mu;(a, p) = m</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan pemetaan r<sub>k</sub>(&minus;a)=&minus;r<sub>k</sub>(a) untuk menghitung karakter negatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan resiprokusi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan (&minus;a/p) langsung dari nilai &mu;(a, p).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bila r<sub>k</sub> &isin; P maka &minus;r<sub>k</sub> &isin; &minus;P (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan resiprokusi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan resiprokusi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&mu;(&minus;a, p) = m &minus; &mu;(a, p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung &mu;(a, p), lalu kurangkan dari m=(p&minus;1)/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada a=3, p=11: &mu;(3,11)=2, m=5 &rArr; &mu;(&minus;3,11)=3 &rArr; (&minus;3/11)=&minus;1. Latihan: uji p=17 dan 19 untuk a=&minus;2.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengubah syarat p &nmid; a.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2E ke multiplikativitas.</p>
+  <h4>Kesalahan umum</h4><p>Mengira &mu;(&minus;a, p) = &minus;&mu;(a, p).</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda</h3></summary>
-
+  <summary><h3>E. Latihan Mandiri Berpenilaian Diri</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan empat soal Lemma Gauss dengan verifikasi silang memakai resiprokusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian latihan resiprokusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam latihan resiprokusi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji ketepatan pengerjaan sendiri tanpa kunci lengkap.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Soal: (7/19), (5/23), (2/29), dan (&minus;3/17) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa tanda) diurai lebih dulu, sebab kekeliruan pada latihan resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan resiprokusi yang memuat memeriksa tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada memeriksa tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan resiprokusi untuk dipakai pada bab berikutnya, "Soal cerita menentukan akar kuadrat ada". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Cek silang: hasil Gauss harus identik dengan resiprokusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan dengan Lemma Gauss lebih dulu baru verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Target cek (7/19)=&minus;(19/7)=&minus;(5/7)=&minus;(7/5)=&minus;(2/5)=+1. Latihan: cek tiga soal lainnya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memakai kalkulator pangkat besar.</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan Gauss menuju Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Langsung melompat ke resiprokusi sebelum berlatih &mu;.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita menentukan akar kuadrat ada</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui membaca data; Menghitung simbol; Menyimpulkan tukar peran; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita menentukan akar kuadrat ada sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 15: Paket Latihan Terstruktur Teorema Resiprokusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan soal latihan resiprokusi berjenjang dari prima dua digit hingga perbandingan jalur Jacobi.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Evaluasi Dua Langkah (Prima Dua Digit)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kecepatan hitung pada enam pasangan prima dua digit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita menentukan akar kuadrat ada. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita menentukan akar kuadrat ada.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita menentukan akar kuadrat ada</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan tiap soal dalam kurang dari 45 detik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kerjakan (13/29), (17/31), (19/41), (23/47), (29/53), (31/59) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita menentukan akar kuadrat ada. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita menentukan akar kuadrat ada yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita menentukan akar kuadrat ada dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita menentukan akar kuadrat ada. Ke depan, hasilnya diteruskan ke "Menghitung simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Cek mod 4 pada setiap pertukaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis alasan perubahan tanda di tepi baris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sampel: (19/41)=+(41/19)=(3/19)=&minus;(19/3)=&minus;(1/3)=&minus;1. Latihan: kerjakan lima pasangan lain.</p>
+  <h4>Batas Cakupan</h4><p>Seluruh penyebut prima.</p>
+  <h4>Keterkaitan</h4><p>Persiapan ke prima tiga digit Bab 15B.</p>
+  <h4>Kesalahan umum</h4><p>Salah mereduksi 41 mod 19.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menghitung simbol</h3></summary>
-
+  <summary><h3>B. Evaluasi Multi-Langkah (Prima Tiga Digit)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih rantai panjang 4&ndash;6 langkah memakai tabel 5 kolom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung simbol secara tepat dalam rangkaian soal cerita menentukan akar kuadrat ada. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung simbol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung simbol dalam soal cerita menentukan akar kuadrat ada</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu melacak tanda s tanpa galat pada lima soal tiga digit.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kerjakan (103/211), (127/307), (151/257), (193/401), (229/389) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung simbol dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — menghitung simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menentukan akar kuadrat ada, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung simbol bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita menentukan akar kuadrat ada diambil kasus yang memuat menghitung simbol, lalu menghitung simbol dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menentukan akar kuadrat ada. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita menentukan akar kuadrat ada dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung simbol, kekeliruan khas pembaca adalah tertukar antara menghitung simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Templat tabel 5 kolom dari Bab 11B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi minimal dua soal memakai jalur faktorisasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek (103/211)=&minus;(211/103)=&minus;(5/103)=&minus;(103/5)=&minus;(3/5)=+1. Latihan: kerjakan empat soal tersisa.</p>
+  <h4>Batas Cakupan</h4><p>Masih dalam jangkauan hitung kertas.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani menuju kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memperbarui s pada langkah pertengahan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Pembilang Negatif dan Faktor 2 Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Memangkas faktor kuadrat sempurna sebelum memproses tanda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian soal cerita menentukan akar kuadrat ada. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita menentukan akar kuadrat ada.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam soal cerita menentukan akar kuadrat ada</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi (&minus;48/127), (&minus;72/191), (&minus;96/223), dan (&minus;160/311).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tulis a=(&minus;1)&middot;2<sup>e</sup>&middot;b&sup2;&middot;c dan buang faktor b&sup2; coprime p (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menentukan akar kuadrat ada, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita menentukan akar kuadrat ada diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita menentukan akar kuadrat ada dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung simbol") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung simbol" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita menentukan akar kuadrat ada dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tukar peran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tukar peran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>gcd(b, p)=1 &rArr; (b&sup2;/p)=1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Keluarkan tanda negatif lalu faktorkan kuadrat terbesar.</p>
+  <h4>Contoh &amp; latihan</h4><p>(&minus;48/127)=(&minus;3/127)=(&minus;1/127)(3/127)=(&minus;1)(&minus;1)=+1. Latihan: selesaikan tiga soal sisanya.</p>
+  <h4>Batas Cakupan</h4><p>Wajib cek gcd(b, p)=1.</p>
+  <h4>Keterkaitan</h4><p>Mengoptimalkan kecepatan hitung manual.</p>
+  <h4>Kesalahan umum</h4><p>Membuang faktor kuadrat yang habis dibagi p.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Mencari Parameter Tak Diketahui pada (a/p)</h3></summary>
+  <p><strong>Catatan:</strong> Memecahkan sistem dua kondisi simbol kuadratik secara serentak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita menentukan akar kuadrat ada. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita menentukan akar kuadrat ada</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengambil irisan kelas prima menggunakan CRT.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Cari prima p &lt; 100 dengan (5/p)=(7/p)=1 (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita menentukan akar kuadrat ada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita menentukan akar kuadrat ada dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita menentukan akar kuadrat ada. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Irisan kongruensi modulo KPK.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah tiap simbol ke daftar kelas residu lalu ambil irisannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: p=19, 29, 31 memenuhi (5/p)=(7/p)=1. Latihan: cari semua prima p &lt; 100 dengan (3/p)=1 dan (&minus;1/p)=&minus;1.</p>
+  <h4>Batas Cakupan</h4><p>Dibatasi pada rentang yang diminta.</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 8 dan Bab 11 (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</p>
+  <h4>Kesalahan umum</h4><p>Mengambil gabungan alih-alih irisan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>E. Perbandingan Jalur Faktorisasi vs Jalur Jacobi</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur selisih langkah pada evaluasi (357/1009) lewat dua cara.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian soal cerita menentukan akar kuadrat ada. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat rantai simbol dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam soal cerita menentukan akar kuadrat ada</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan konsistensi hasil pada kedua jalur.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Jalur 1: faktorkan 357=3&middot;7&middot;17; Jalur 2: tukar langsung Jacobi (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat rantai simbol sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (mencatat rantai simbol) diurai lebih dulu, sebab kekeliruan pada soal cerita menentukan akar kuadrat ada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat rantai simbol diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat rantai simbol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat rantai simbol dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada mencatat rantai simbol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat rantai simbol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat rantai simbol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menentukan akar kuadrat ada. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita menentukan akar kuadrat ada untuk dipakai pada bab berikutnya, "Menaksir kerja hitung resiprokusi". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat rantai simbol sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rantai simbol rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita menentukan akar kuadrat ada. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Metrik efisiensi: jumlah reduksi dan pertukaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung dan cocokkan hasil akhir kedua jalur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jalur 2: +(1009/357)=(295/357)=&minus;(357/295)=&minus;(62/295)=&minus;(2/295)(31/295)=+(295/31)=(16/31)=+1. Latihan: konfirmasi lewat Jalur 1.</p>
+  <h4>Batas Cakupan</h4><p>Analisis asimtotik lengkap berada di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan murni menuju soal cerita Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Salah tanda di salah satu faktor kecil Jalur 1.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir kerja hitung resiprokusi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh dua tanda; Memeriksa kewajaran; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kerja hitung resiprokusi sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 16: Soal Cerita dan Aplikasi Kongruensi Kuadratik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memodelkan masalah kontekstual ke bentuk x&sup2;&equiv;a (mod n) untuk diputuskan lewat resiprokusi kuadratik.</p>
 
   <details>
-  <summary><h3>A. Contoh dua tanda</h3></summary>
-
+  <summary><h3>A. Pemodelan Keterbagian Persegi dan Pola Ubin</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan sisa pembagian luas persegi menjadi uji (r/p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua tanda secara tepat dalam rangkaian menaksir kerja hitung resiprokusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua tanda dalam menaksir kerja hitung resiprokusi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan kelayakan suatu sisa kuadrat modulo prima.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Modelkan n&sup2;&equiv;r (mod p) lalu uji (r/p) (Burton, 2011, Bab 9).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua tanda sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — contoh dua tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kerja hitung resiprokusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua tanda diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua tanda dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada contoh dua tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kerja hitung resiprokusi. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua tanda meletakkan bekal bagi seluruh rangkaian menaksir kerja hitung resiprokusi. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua tanda sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Ada solusi &hArr; (r/p) &isin; {0, 1}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi modulus prima lalu evaluasi simbol Legendre.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mungkinkah n&sup2; bersisa 17 mod 103? (17/103)=+(103/17)=(1/17)=+1 &rArr; mungkin. Latihan: uji sisa 19 mod 107.</p>
+  <h4>Batas Cakupan</h4><p>Eksistensi mod p belum memberi n terkecil secara otomatis.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 6 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kasus trivial r = 0.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Diskriminan Bilangan Segitiga T<sub>n</sub></h3></summary>
+  <p><strong>Catatan:</strong> Mengubah n(n+1)/2&equiv;c (mod p) menjadi (2n+1)&sup2;&equiv;8c+1 (mod p).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir kerja hitung resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir kerja hitung resiprokusi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji kemunculan suatu sisa pada barisan bilangan segitiga.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kalikan 8 lalu tambah 1 untuk p ganjil (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Teori Bilangan: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir kerja hitung resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kerja hitung resiprokusi yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kerja hitung resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua tanda") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua tanda" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kewajaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>&Delta; = 8c + 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi ((8c+1)/p) dengan resiprokusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk c=15, p=101: &Delta;=121=11&sup2; &rArr; pasti muncul. Latihan: cek c=7 mod 43.</p>
+  <h4>Batas Cakupan</h4><p>Khusus p ganjil.</p>
+  <h4>Keterkaitan</h4><p>Perluasan Bab 9A.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan faktor 2 pada pecahan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Uji Sisa pada Barisan Polinomial Kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan suatu prima tidak pernah membagi suku P(n)=an&sup2;+bn+c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian menaksir kerja hitung resiprokusi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kerja hitung resiprokusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam menaksir kerja hitung resiprokusi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan ketidakmungkinan keterbagian memakai (&Delta;/p)=&minus;1.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Hitung &Delta;=b&sup2;&minus;4ac dan periksa kelas p (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (menyimpulkan tukar peran) diurai lebih dulu, sebab kekeliruan pada menaksir kerja hitung resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kerja hitung resiprokusi diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kerja hitung resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir kerja hitung resiprokusi dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p | P(n) &rArr; (&Delta;/p) &ge; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan (&Delta;/p) = &minus;1 untuk menyimpulkan tidak pernah terbagi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Prima 199&equiv;3 (mod 4) memberi (&minus;1/199)=&minus;1 sehingga tak pernah membagi n&sup2;+1. Latihan: daftar prima p&lt;30 pembagi n&sup2;+n+2.</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk pembagi prima tunggal.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 8 dan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecek kasus p | &Delta;.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Ilustrasi Pengodean Satu Bit (Goldwasser-Micali)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan pemanfaatan pseudoresidu dalam pembedaan bit 0 dan bit 1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian menaksir kerja hitung resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat rantai simbol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam menaksir kerja hitung resiprokusi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan cara pemilik faktor p, q mendekripsi ciphertext memakai (c/p).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bit 0 disandikan sebagai x&sup2; mod n; bit 1 sebagai z&middot;x&sup2; mod n dengan (z/p)=(z/q)=&minus;1 (Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat rantai simbol sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (mencatat rantai simbol) diurai lebih dulu, sebab kekeliruan pada menaksir kerja hitung resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat rantai simbol diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat rantai simbol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat rantai simbol dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada mencatat rantai simbol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat rantai simbol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat rantai simbol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kerja hitung resiprokusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memakai resiprokusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat rantai simbol sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rantai simbol rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir kerja hitung resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n=pq; (z/n)=+1 tetapi (z/p)=&minus;1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Penerima menghitung (c/p): +1 &rarr; bit 0, &minus;1 &rarr; bit 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>n=33, z=2: kirim bit 1 dengan x=4 &rarr; c=32 mod 33; cek (32/3)=(2/3)=&minus;1 &rArr; bit 1. Latihan: sandikan bit 0 dengan x=5.</p>
+  <h4>Batas Cakupan</h4><p>Ilustrasi matematis dasar; keamanan kriptografi di bidang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi positif dari peringatan pseudoresidu Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Memilih z dengan (z/n)=&minus;1 sehingga langsung terbaca publik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memakai resiprokusi</h3></summary>
-
+  <summary><h3>E. Sintesis Soal Cerita Dua Modulus (CRT)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung banyaknya residu x mod pq yang memenuhi dua kendala kuadratik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memakai resiprokusi secara tepat dalam rangkaian menaksir kerja hitung resiprokusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memakai resiprokusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memakai resiprokusi dalam menaksir kerja hitung resiprokusi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan eksistensi dan jumlah solusi simultan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>N<sub>pq</sub>=(1+(a/p))(1+(b/q)) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memakai resiprokusi sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (latihan memakai resiprokusi) diurai lebih dulu, sebab kekeliruan pada menaksir kerja hitung resiprokusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memakai resiprokusi diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memakai resiprokusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memakai resiprokusi dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada latihan memakai resiprokusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memakai resiprokusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memakai resiprokusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kerja hitung resiprokusi. Ruang subbab sebelumnya ("Mencatat rantai simbol") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, latihan memakai resiprokusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memakai resiprokusi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memakai resiprokusi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir kerja hitung resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Dua syarat independen modulo p dan q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa tiap modulus secara terpisah lalu kalikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>x&sup2;&equiv;2 (mod 7) dan x&sup2;&equiv;4 (mod 11) memberi 2&times;2=4 solusi mod 77. Latihan: ubah syarat kedua menjadi 6 mod 11.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada eksistensi dan pencacahan.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 menuju efisiensi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa nilai gabungan (a/pq).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa tanda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian menaksir kerja hitung resiprokusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam menaksir kerja hitung resiprokusi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kerja hitung resiprokusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kerja hitung resiprokusi. Ruang subbab sebelumnya ("Latihan memakai resiprokusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memakai resiprokusi" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir kerja hitung resiprokusi untuk dipakai pada bab berikutnya, "Resiprokusi dan jumlah kuadrat". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa tanda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir kerja hitung resiprokusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Resiprokusi dan jumlah kuadrat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui contoh sepasang prima; Memeriksa tanda suku; Menyimpulkan tukar peran; Mencatat rantai simbol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan resiprokusi dan jumlah kuadrat sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 17: Analisis Kerja Hitung dan Efisiensi Resiprokusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan kompleksitas Lemma Gauss, kriteria Euler, dan algoritma Euclid-Jacobi.</p>
 
   <details>
-  <summary><h3>A. Contoh sepasang prima</h3></summary>
-
+  <summary><h3>A. Biaya Eksponensial Lemma Gauss</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung biaya &Theta;(p)=&Theta;(2<sup>k</sup>) dalam panjang bit k.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sepasang prima secara tepat dalam rangkaian resiprokusi dan jumlah kuadrat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sepasang prima — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sepasang prima dalam resiprokusi dan jumlah kuadrat</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa Lemma Gauss mustahil dipakai untuk prima besar.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Jumlah suku (p&minus;1)/2 tumbuh eksponensial terhadap digit biner k (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sepasang prima, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — contoh sepasang prima — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dan jumlah kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sepasang prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sepasang prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resiprokusi dan jumlah kuadrat yang memuat contoh sepasang prima: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada contoh sepasang prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sepasang prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sepasang prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resiprokusi dan jumlah kuadrat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa tanda suku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sepasang prima meletakkan bekal bagi seluruh rangkaian resiprokusi dan jumlah kuadrat. Ke depan, hasilnya diteruskan ke "Memeriksa tanda suku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>k = log<sub>2</sub> p; biaya = &Theta;(2<sup>k</sup>).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nilai (p&minus;1)/2 untuk p=1009 vs p&approx;10<sup>100</sup>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p=1009, Lemma Gauss memeriksa 504 suku; resiprokusi hanya ~4 reduksi. Latihan: taksir langkah untuk prima 15 digit.</p>
+  <h4>Batas Cakupan</h4><p>Analisis diskret pengantar.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan motivasi historis pencarian algoritma cepat.</p>
+  <h4>Kesalahan umum</h4><p>Mengira biaya Lemma Gauss linear terhadap jumlah digit.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa tanda suku</h3></summary>
-
+  <summary><h3>B. Batas O(log n) Pertukaran Euclid-Jacobi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa tiap dua langkah memangkas argumen minimal setengahnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda suku secara tepat dalam rangkaian resiprokusi dan jumlah kuadrat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda suku tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda suku dalam resiprokusi dan jumlah kuadrat</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan batas bit O((log n)&sup2;) untuk algoritma resiprokusi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Invarian penyusutan n<sub>i+2</sub> &lt; n<sub>i</sub>/2 (Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda suku, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — memeriksa tanda suku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resiprokusi dan jumlah kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda suku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda suku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resiprokusi dan jumlah kuadrat yang memuat memeriksa tanda suku: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa tanda suku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda suku diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda suku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dan jumlah kuadrat. Ruang subbab sebelumnya ("Contoh sepasang prima") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sepasang prima" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda suku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa tanda suku ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kompleksitas pertukaran O(k); bit O(k&sup2;).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan log<sub>2</sub> n dengan 2 sebagai batas atas kasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Prima 300 digit selesai dalam ratusan reduksi saja. Latihan: catat jumlah pertukaran pada (89, 144) setelah mengeluarkan faktor 2.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma sub-kuadratik di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4><p>Dasar kuantitatif kecepatan Bab 6 dan 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung pergeseran bit 2<sup>e</sup> sebagai pertukaran baru.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Perbandingan Resiprokusi vs Eksponensiasi Modular Euler</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan O(k&sup2;) algoritma resiprokusi melawan O(k&sup3;) pangkat modular naif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian resiprokusi dan jumlah kuadrat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tukar peran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam resiprokusi dan jumlah kuadrat</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan kapan resiprokusi lebih hemat dibanding kriteria Euler.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Eksponensiasi biner perlu ~1,5 k perkalian penuh k-bit (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dan jumlah kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resiprokusi dan jumlah kuadrat diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resiprokusi dan jumlah kuadrat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa tanda suku") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda suku" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan resiprokusi dan jumlah kuadrat dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Euler: O(k&sup3;); Resiprokusi: O(k&sup2;).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah perkalian besar pada (37/101).</p>
+  <h4>Contoh &amp; latihan</h4><p>Manual: 37<sup>50</sup> mod 101 butuh ~7 kuadratisasi, resiprokusi hanya 4 reduksi. Latihan: bandingkan pada (11/107).</p>
+  <h4>Batas Cakupan</h4><p>Untuk angka sangat kecil keduanya instan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan tiga metode utama.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rumus satu baris berarti lebih cepat dihitung.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>D. Heuristik Manual Tercepat: Wakil Negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan (p&minus;k/p)=(&minus;k/p) ketika pembilang dekat dengan penyebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian resiprokusi dan jumlah kuadrat. Pada akhir subbab, pembaca sanggup membedakan mencatat rantai simbol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam resiprokusi dan jumlah kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam resiprokusi dan jumlah kuadrat</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memangkas panjang rantai evaluasi manual.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Buang kuadrat kecil dan ganti angka dekat p dengan &minus;k (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat rantai simbol, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — mencatat rantai simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dan jumlah kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat rantai simbol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat rantai simbol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resiprokusi dan jumlah kuadrat yang memuat mencatat rantai simbol: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada mencatat rantai simbol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat rantai simbol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat rantai simbol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resiprokusi dan jumlah kuadrat. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat rantai simbol ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>(p&minus;k/p) = (&minus;1/p)(k/p).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan bila k &le; 5 agar selesai dalam satu langkah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada (98/101): lihat 98&equiv;&minus;3 (mod 101), jadi (&minus;3/101)=(101/3)=(2/3)=&minus;1. Latihan: hitung (124/127) dan (208/211).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi khusus kerja manual.</p>
+  <h4>Keterkaitan</h4><p>Membantu kecepatan studi kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memfaktorkan bilangan 4 digit sebelum menukar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa tanda</h3></summary>
-
+  <summary><h3>E. Taksiran Peluang Salah Tanda pada Rantai Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan penurunan keandalan (1&minus;r)<sup>L</sup> dan manfaat cek silang dua jalur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian resiprokusi dan jumlah kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam resiprokusi dan jumlah kuadrat</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memitigasi risiko salah tanda tunggal lewat verifikasi independen.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Dua jalur independen menurunkan peluang salah dari r menjadi ~r&sup2; (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resiprokusi dan jumlah kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resiprokusi dan jumlah kuadrat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat rantai simbol" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resiprokusi dan jumlah kuadrat untuk dipakai pada bab berikutnya, "Kajian kasus penentuan sisa kuadratik besar". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>P(benar tanpa cek) = (1 &minus; r)<sup>L</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kerjakan jalur utama Jacobi lalu cek memakai jalur faktorisasi/wakil negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila r=0,05 dan L=8, peluang benar turun ke 0,663. Latihan: verifikasi (1001/9907) lewat dua jalur.</p>
+  <h4>Batas Cakupan</h4><p>Model probabilistik ilustratif.</p>
+  <h4>Keterkaitan</h4><p>Disiplin mutu menuju Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua salah tanda selalu saling menghapus secara kebetulan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penentuan sisa kuadratik besar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya" (Bidang Matematika, cabang Teori Bilangan, kelompok 04. Residu Kuadratik dan Resiprokusi). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan tukar peran; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penentuan sisa kuadratik besar sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 18: Kajian Kasus Terpadu: Penentuan Sisa Kuadratik Besar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyelesaikan tiga kajian kasus utuh dengan verifikasi silang dua jalur dan audit checklist 5 butir.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Kajian Kasus 1: Evaluasi (1001/9907) Dua Jalur</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi simbol empat digit melalui jalur Jacobi dan jalur faktorisasi 7&middot;11&middot;13.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus penentuan sisa kuadratik besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus penentuan sisa kuadratik besar</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil evaluasi empat digit tanpa celah.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Jalur 1: reduksi-tukar langsung; Jalur 2: (7/9907)(11/9907)(13/9907) (Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penentuan sisa kuadratik besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus penentuan sisa kuadratik besar. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus penentuan sisa kuadratik besar. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus penentuan sisa kuadratik besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>1001=7&middot;11&middot;13; 9907&equiv;3 (mod 4) &amp; (mod 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan tanda akhir kedua jalur.</p>
+  <h4>Contoh &amp; latihan</h4><p>tukar (1001/9907)=+(9907/1001) (s=1); reduksi (9907/1001)=(898/1001); faktor 2<sup>1</sup> mod 1001 (s=1)&rarr;(449/1001); tukar (449/1001)=+(1001/449) (s=1); reduksi (1001/449)=(103/449); tukar (103/449)=+(449/103) (s=1); reduksi (449/103)=(37/103); tukar (37/103)=+(103/37) (s=1); reduksi (103/37)=(29/37); tukar (29/37)=+(37/29) (s=1); reduksi (37/29)=(8/29); faktor 2<sup>3</sup> mod 29 (n&equiv;5 mod 8, s=-1)&rarr;(1/29); hasil (1001/9907)=-1. Jalur 2: (&minus;1)(+1)(+1)=&minus;1. Latihan: ganti 9907 dengan 9901.</p>
+  <h4>Batas Cakupan</h4><p>Keprimaan 9907 tidak memengaruhi nilai Jacobi.</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 6, 7, dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Salah hitung 9907 mod 13 (benar: 1).</p>
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
-
+  <summary><h3>B. Kajian Kasus 2: Pseudoresidu x&sup2;&equiv;29 (mod 1463)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jumlah solusi eksak pada modulus komposit 1463=7&middot;11&middot;19.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus penentuan sisa kuadratik besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus penentuan sisa kuadratik besar</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menunjukkan kasus (29/1463)=+1 namun memiliki 0 solusi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Uji (29/7)=+1, (29/11)=&minus;1, (29/19)=&minus;1 (Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penentuan sisa kuadratik besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penentuan sisa kuadratik besar yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus penentuan sisa kuadratik besar. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan tukar peran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tukar peran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>N = &Pi;(1+(29/p<sub>i</sub>)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jangan berhenti pada nilai Jacobi +1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Produk Jacobi = (+1)(&minus;1)(&minus;1)=+1, tetapi <strong>jumlah solusi = 0</strong>. Latihan: ganti 29 menjadi 43.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada eksistensi dan pencacahan.</p>
+  <h4>Keterkaitan</h4><p>Ilustrasi paling jelas dari Bab 7C.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan ada 8 solusi karena (29/1463)=+1.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan tukar peran</h3></summary>
-
+  <summary><h3>C. Kajian Kasus 3: Kelas Prima untuk 5x&sup2;+4x+2&equiv;0 (mod p)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan diskriminan &Delta;=&minus;24 dan CRT mod 24.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tukar peran secara tepat dalam rangkaian kajian kasus penentuan sisa kuadratik besar. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan tukar peran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penentuan sisa kuadratik besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan tukar peran dalam kajian kasus penentuan sisa kuadratik besar</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mencari seluruh kelas prima p mod 24 yang memberi dua solusi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>&Delta;=16&minus;40=&minus;24=&minus;4&middot;6 &rArr; syarat (&minus;6/p)=1 (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan tukar peran dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan tukar peran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penentuan sisa kuadratik besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan tukar peran bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan tukar peran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penentuan sisa kuadratik besar diambil kasus yang memuat menyimpulkan tukar peran, lalu menyimpulkan tukar peran dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan tukar peran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan tukar peran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penentuan sisa kuadratik besar. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tukar peran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus penentuan sisa kuadratik besar dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan tukar peran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan tukar peran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Pengecualian prima p | 2a&Delta; (yaitu 2, 3, 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel tanda mod 24 pada {1,5,7,11,13,17,19,23}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: p&equiv;1,5,7,11 (mod 24); cek p=11: &minus;6&equiv;5&equiv;4&sup2; (mod 11). Latihan: uji 2x&sup2;+6x+7&equiv;0 (mod p).</p>
+  <h4>Batas Cakupan</h4><p>Periksa p=5 secara terpisah (linear).</p>
+  <h4>Keterkaitan</h4><p>Integrasi Bab 8 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecualikan p pembagi koefisien utama.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Audit Mandiri Studi Kasus dengan Checklist 5 Butir</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa ketiga kajian kasus memakai daftar periksa Bab 11E.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus penentuan sisa kuadratik besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus penentuan sisa kuadratik besar</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuat catatan audit ringkas atas setiap kasus.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Format: Kasus | Nilai Akhir | Jalur Verifikasi | Status Cek (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penentuan sisa kuadratik besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penentuan sisa kuadratik besar yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penentuan sisa kuadratik besar. Ruang subbab sebelumnya ("Menyimpulkan tukar peran") dan subbab berikutnya ("Mencatat rantai simbol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tukar peran" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat rantai simbol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Lima cek: penyebut, FPB, faktor 2, tanda s, batas Jacobi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai lulus hanya bila kelima cek terpenuhi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus 2 LULUS karena nilai Jacobi (+1) dipisahkan dari jumlah solusi (0). Latihan: audit x&sup2;&equiv;13 (mod 357).</p>
+  <h4>Batas Cakupan</h4><p>Kendali mutu prosedural.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan cek kasus batas p | a.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat rantai simbol</h3></summary>
-
+  <summary><h3>E. Soal Evaluasi Mandiri Skala Penuh</h3></summary>
+  <p><strong>Catatan:</strong> Tiga soal setara kajian kasus sebagai ujian penguasaan penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat rantai simbol secara tepat dalam rangkaian kajian kasus penentuan sisa kuadratik besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat rantai simbol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat rantai simbol dalam kajian kasus penentuan sisa kuadratik besar</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menguji kesiapan menyeluruhnya atas seluruh metode buku.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Soal A: (1234/9973) dua jalur; Soal B: jumlah solusi x&sup2;&equiv;37 (mod 1155); Soal C: buktikan tak ada p&equiv;5,7 (mod 12) membagi n&sup2;&minus;3 (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat rantai simbol dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — mencatat rantai simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penentuan sisa kuadratik besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat rantai simbol bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat rantai simbol dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penentuan sisa kuadratik besar diambil kasus yang memuat mencatat rantai simbol, lalu mencatat rantai simbol dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat rantai simbol dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat rantai simbol harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penentuan sisa kuadratik besar. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat rantai simbol kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Residu Kuadratik dan Resiprokusi. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus penentuan sisa kuadratik besar dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat rantai simbol, kekeliruan khas pembaca adalah tertukar antara mencatat rantai simbol dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Standar lulus: tiga soal benar beserta cek silang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pakai tabel 5 kolom untuk Soal A dan faktorkan 1155=3&middot;5&middot;7&middot;11 untuk Soal B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Petunjuk Soal C: gunakan karakter (3/p) dari Bab 8. Latihan: selesaikan ketiganya tanpa kalkulator.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa kunci penuh agar berfungsi sebagai ujian mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca menuju sintesis Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor 3 saat memfaktorkan 1155.</p>
   </details>
-
 </details>
+
+<details>
+<summary><h2>Bab 19: Sintesis Teoretis dan Persiapan ke Materi Lanjutan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merajut rantai bukti utuh serta menghubungkan Buku 19 ke rumpun dan buku lanjutan.</p>
+
+  <details>
+  <summary><h3>A. Rantai Bukti Penuh (DAG Teorema)</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau ketergantungan searah dari kriteria Euler hingga simbol Jacobi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyajikan alur bukti utuh tanpa siklus logika.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kriteria Euler &rarr; Lemma Gauss &rarr; Hukum Tambahan &rarr; Eisenstein &rarr; Resiprokusi &rarr; Jacobi (Ireland &amp; Rosen, 1990, Bab 5).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Graf berarah asiklik (DAG).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebutkan satu alasan formal pada tiap panah ketergantungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Panah Gauss&rarr;Eisenstein memakai pengurangan jumlah untuk a ganjil. Latihan: gambar ulang tanpa catatan.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan konseptual tanpa ulang bukti penuh.</p>
+  <h4>Keterkaitan</h4><p>Menutup sintesis internal Buku 19.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan Jacobi sebelum bukti prima.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Keterkaitan dengan Persamaan Diophantine (Rumpun 05)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan pemakaian resiprokusi untuk menyaring kontradiksi modular.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan simbol Legendre dalam analisis awal persamaan Mordell.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Contoh klasik: y&sup2;=x&sup3;&minus;5 disaring lewat kelas mod 4 dan (&minus;4/p) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Syarat perlu solusi bulat: bersolusi di setiap mod m &ge; 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Reduksi ke modulus tepat lalu evaluasi simbol Legendre.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x&equiv;1 (mod 4), y&sup2;+4=(x&minus;1)(x&sup2;+x+1) memicu kontradiksi faktor prima 4k+3. Latihan: cari kontradiksi pada y&sup2;=x&sup3;+7.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan penuh berada di Buku 20&ndash;23.</p>
+  <h4>Keterkaitan</h4><p>Jembatan rumpun 04 ke rumpun 05.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa semua kelas paritas x.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Keterkaitan dengan Jumlah Dua dan Empat Kuadrat (Buku 22)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana (&minus;1/p)=1 dan (&minus;3/p)=1 menjadi langkah awal teorema Fermat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyebut prasyarat dari Buku 19 yang dipakai Buku 22.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>(&minus;1/p)=1 menjamin s dengan p|(s&sup2;+1) untuk p&equiv;1 (mod 4) (Hardy &amp; Wright, 2008, Bab 20).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Langkah awal eksistensi sebelum descent/Minkowski.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan s&sup2;&equiv;&minus;1 (mod p) lalu teruskan ke metode Buku 22.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p=29: s=12 memberi 145=5&middot;29 &rarr; 29=5&sup2;+2&sup2;. Latihan: cari s terkecil untuk p=37.</p>
+  <h4>Batas Cakupan</h4><p>Bukti lengkap jumlah dua dan empat kuadrat milik Buku 22.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung ke Buku 22.</p>
+  <h4>Kesalahan umum</h4><p>Mengira s&sup2;&equiv;&minus;1 (mod p) sudah membuktikan p=x&sup2;+y&sup2;.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Keterkaitan dengan Teknik Olimpiade (Buku 36&ndash;37)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan fondasi sistematis Buku 19 dari strategi kompetisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali gabungan resiprokusi dengan orden dan LTE pada soal kompetisi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Aplikasi khas pada pembagi prima bilangan Fermat F<sub>n</sub> dan Mersenne M<sub>p</sub> (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>F<sub>n</sub>=2<sup>2<sup>n</sup></sup>+1; M<sub>p</sub>=2<sup>p</sup>&minus;1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat orden untuk membatasi q mod 8 sehingga (2/q)=1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n&ge;2, pembagi prima q | F<sub>n</sub> memenuhi q&equiv;1 (mod 8) &rArr; (2/q)=1. Latihan: cek calon faktor prima F<sub>5</sub>.</p>
+  <h4>Batas Cakupan</h4><p>Trik ekstrem dan soal IMO milik Buku 36&ndash;37.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan batas rumpun 04.</p>
+  <h4>Kesalahan umum</h4><p>Memakai trik kompetisi tanpa bukti dasar.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Rute Bacaan Primer Lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Mengarahkan pembaca memilih bab lanjutan dari lima rujukan utama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih jalur bacaan sesuai minat (aljabar, sejarah, klasik).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Aljabar: Ireland &amp; Rosen (1990, Bab 8&ndash;9); Sejarah: Lemmermeyer (2000, Bab 1&ndash;4); Klasik: Hardy &amp; Wright (2008, Bab 12&ndash;15).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Lima rujukan primer terverifikasi ISBN/DOI.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih satu jalur dan kerjakan latihan akhir bab sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bagi peminat komputasi, pelajari Niven dkk. (1991, Bab 2&ndash;3). Latihan: rangkum satu bukti alternatif dari Lemmermeyer.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa sumber sekunder tak terverifikasi.</p>
+  <h4>Keterkaitan</h4><p>Menutup sintesis menuju Bab 20.</p>
+  <h4>Kesalahan umum</h4><p>Melompat ke teori medan kelas sebelum menguasai Bab 6&ndash;9.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Refleksi, Ringkasan Rumus Inti, dan Daftar Pustaka</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menghimpun rumus inti, alur keputusan, ujian komprehensif, glosarium, dan bibliografi terverifikasi.</p>
+
+  <details>
+  <summary><h3>A. Lembar Referensi Cepat Teorema dan Hukum Tambahan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh persamaan formal Buku 19 tanpa duplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengakses rumus utama dari satu lembar referensi padat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kriteria Euler, Lemma Gauss, Lemma Eisenstein, Hukum Tambahan 1&ndash;2, dan Resiprokusi Utama (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>p, q prima ganjil berbeda; m, n ganjil positif koprima untuk Jacobi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan untuk pengecekan cepat setelah penurunan formal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek cepat: (3/p)=1 &hArr; p&equiv;&plusmn;1 (mod 12); (5/p)=1 &hArr; p&equiv;&plusmn;1 (mod 5). Latihan: verifikasi untuk p=47.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang bukti.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 1&ndash;12.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal rumus tanpa memeriksa syarat keberlakuan.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Alur Keputusan Kongruensi Kuadratik Umum</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan prosedur end-to-end penyelesaian ax&sup2;+bx+c&equiv;0 (mod n).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengeksekusi langkah dari faktorisasi hingga CRT.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Faktorkan n &rarr; selesaikan tiap pangkat prima (2<sup>e</sup> atau Hensel) &rarr; kalikan N<sub>i</sub> (Niven dkk., 1991, Bab 2&ndash;3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Alur deterministik bebas tebakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hentikan segera dengan 0 solusi jika satu faktor prima memberi N<sub>i</sub>=0.</p>
+  <h4>Contoh &amp; latihan</h4><p>x&sup2;&equiv;1 (mod 24) &rarr; mod 8 (4 solusi) &times; mod 3 (2 solusi) = 8 solusi. Latihan: jalankan pada 2x&sup2;+3x+1&equiv;0 (mod 35).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat kode program.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 6, 7, dan 9.</p>
+  <h4>Kesalahan umum</h4><p>Lupa kasus p = 2 atau p | a.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Ujian Komprehensif Akhir (5 Butir)</h3></summary>
+  <p><strong>Catatan:</strong> Evaluasi sumatif berimbang teori, bukti, hitung, klasifikasi, dan aplikasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengukur penguasaan utuh atas seluruh bab.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bukti Gauss, bukti Eisenstein, evaluasi (239/571), kelas (7/p)=1 mod 28, analisis x&sup2;&equiv;17 (mod 105) (Burton, 2011, Bab 9; Niven dkk., 1991, Bab 3).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Lima butir berimbang dalam 60 menit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa hasil akhir memakai checklist Bab 11E.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek cepat butir 5: 105=3&middot;5&middot;7; (17/3)=(2/3)=&minus;1 &rArr; 0 solusi. Latihan: kerjakan butir 1&ndash;4.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa kunci lengkap untuk evaluasi mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menguji integrasi Bab 1&ndash;19.</p>
+  <h4>Kesalahan umum</h4><p>Lupa justifikasi gcd(m!, p)=1 pada butir 1.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Glosarium Ringkas Istilah dan Notasi Baku</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga konsistensi terminologi Bahasa Indonesia baku di seluruh naskah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memakai istilah dan notasi baku secara seragam.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Residu kuadratik, simbol Legendre/Jacobi, Lemma Gauss, jumlah Eisenstein, pseudoresidu, jumlah Gauss (Ireland &amp; Rosen, 1990, Bab 5).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Notasi baku: (a/p), (a/n), &mu;, S(a,p), p*, &zeta;.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan padanan Inggris dalam kurung pada kemunculan pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan &lsquo;teorema resiprokusi kuadratik&rsquo; selaras nama folder rumpun. Latihan: audit tiga bukti sendiri untuk definisi simbol.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada istilah inti Buku 19.</p>
+  <h4>Keterkaitan</h4><p>Kerapian editorial akhir.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan &lsquo;sisa kuadratik&rsquo; dengan &lsquo;akar kuadrat mod p&rsquo;.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar Pustaka dan Panduan Sitasi Terverifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan keterlacakan bibliografis seluruh klaim ke lima sumber primer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menelusuri tiap teorema dengan ISBN/DOI akurat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Burton (2011), Hardy &amp; Wright (2008), Ireland &amp; Rosen (1990), Lemmermeyer (2000), Niven dkk. (1991).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Format sitasi dalam teks: (Penulis, Tahun, Bab/Bagian).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan setiap sitasi Brief dengan entri Daftar Pustaka Utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (Ireland &amp; Rosen, 1990, Bab 5, &sect;2) merujuk bukti utama GTM 84. Latihan: telusuri satu teorema Bab 5 ke sumber aslinya.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa sumber daring tak terverifikasi.</p>
+  <h4>Keterkaitan</h4><p>Menutup berkas Blueprint Buku 19 siap produksi.</p>
+  <h4>Kesalahan umum</h4><p>Mencantumkan edisi atau ISBN keliru.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+  <li>Burton, D. M. (2011). <em>Elementary Number Theory</em> (7th ed.). New York: McGraw-Hill. ISBN 978-0-07-338314-9. Khususnya Bab 9 (<em>The Quadratic Reciprocity Law</em>, &sect;9.1&ndash;&sect;9.4).</li>
+  <li>Hardy, G. H., &amp; Wright, E. M. (2008). <em>An Introduction to the Theory of Numbers</em> (6th ed., disunting oleh D. R. Heath-Brown, J. H. Silverman, dan A. Wiles). Oxford: Oxford University Press. ISBN 978-0-19-921986-5. Khususnya Bab 6, Bab 14, dan Bab 20.</li>
+  <li>Ireland, K., &amp; Rosen, M. (1990). <em>A Classical Introduction to Modern Number Theory</em> (2nd ed., Graduate Texts in Mathematics 84). New York: Springer-Verlag. ISBN 978-1-4419-3094-1 (eBook ISBN 978-1-4757-2103-4; DOI: https://doi.org/10.1007/978-1-4757-2103-4). Khususnya Bab 5 dan Bab 6.</li>
+  <li>Lemmermeyer, F. (2000). <em>Reciprocity Laws: From Euler to Eisenstein</em>. Springer Monographs in Mathematics. Berlin: Springer-Verlag. ISBN 3-540-66957-4 (ISBN-13: 978-3-540-66957-9). Khususnya Bab 1 serta pengantar resiprokusi lanjut.</li>
+  <li>Niven, I., Zuckerman, H. S., &amp; Montgomery, H. L. (1991). <em>An Introduction to the Theory of Numbers</em> (5th ed.). New York: John Wiley &amp; Sons. ISBN 0-471-62546-9. Khususnya &sect;2.3, &sect;2.6 (Hensel), dan Bab 3 (&sect;3.1&ndash;&sect;3.3).</li>
+</ol>
