@@ -100,7 +100,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan pemisahan di Y (oleh himpunan terbuka di Y) dari pemisahan oleh himpunan terbuka di ruang induk X.</p>
   <h4>Poin bahasan</h4>
-  <p>Lemma pemisahan di X: U, V terbuka di X, Y ⊆ U ∪ V, U ∩ V ∩ Y = ∅, namun cukup U ∩ V = ∅ jika diganti cl_X(A) ∩ B = ∅ dan A ∩ cl_X(B) = ∅.</p>
+  <p>Lemma pemisahan di X: U, V terbuka di X, Y ⊆ U ∪ V, dan U ∩ V ∩ Y = ∅ (tidak harus U ∩ V = ∅ di X); secara ekuivalen, pemisahan Y = A ∪ B memenuhi cl_X(A) ∩ B = ∅ dan A ∩ cl_X(B) = ∅.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pemisahan Y = A ∪ B (A, B ≠ ∅, disjoin) memenuhi cl_X(A) ∩ B = ∅ dan A ∩ cl_X(B) = ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -567,7 +567,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan fakta bahwa untuk γ injektif, γ^{-1}(F) untuk F berhingga di X selalu berhingga sehingga tertutup di [0, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: R dengan topologi kofinit terhubung-jalur karena kardinalitas R ≥ |[0, 1]|. Latihan: periksa mengapa ruang kofinit terhitung (seperti N) tidak memuat jalur non-konstan? (Ya, terhitung pun bisa punya jalur jika [0,1] bisa dipetakan kontinu — periksa prapeta himpunan berhingga!).</p>
+  <p>Contoh: R dengan topologi kofinit terhubung-jalur karena kardinalitas R ≥ |[0, 1]|. Latihan: buktikan bahwa (N, T_kofinit) yang terhitung tidak memuat jalur non-konstan (setiap singleton {n} tertutup, sehingga menurut Teorema Sierpiński [0, 1] tidak dapat dipartisi menjadi terhitung banyak himpunan tertutup tak kosong saling lepas).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas garis panjang (long line) secara lengkap.</p>
   <h4>Keterkaitan</h4>
@@ -1378,7 +1378,7 @@
   <h4>Tujuan</h4>
   <p>Menyelesaikan bukti keterhubungan 3 ruang geometri menggunakan teorema konstruktif.</p>
   <h4>Poin bahasan</h4>
-  <p>Buktikan terhubung: (1) R^2 \ (lingkaran S^1)? Tidak — pisahkan! (2) R^2 \ {(0, 0)}, (3) R^2 \ {(x, 0) : x ∈ Q}?</p>
+  <p>Buktikan terhubung: (1) R^2 \ {(0, 0)}, (2) R^2 \ (Q × {0}), dan (3) R^2 \ {(x, 0) : x ≥ 0}; sebagai soal pengecoh, tunjukkan mengapa R^2 \ S^1 justru tak terhubung.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gunakan penutup A ⊆ B ⊆ cl(A) atau gabungan keluarga ⋃ A_α dengan irisan tak kosong.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1509,13 +1509,13 @@
   <h4>Tujuan</h4>
   <p>Menyelesaikan perhitungan C(x) dan P(x) pada variasi kurva sinus topologis.</p>
   <h4>Poin bahasan</h4>
-  <p>Bandingkan: (1) S̄ = S ∪ ({0} × [-1, 1]), (2) Warsaw circle W (S̄ ditutup busur luar menghubungkan (0, 0) ke (1, sin 1)).</p>
+  <p>Bandingkan: (1) kurva sinus topologis terpotong S_1 = {(x, sin(1/x)) : 0 &lt; x ≤ 1/π} ∪ ({0} × [-1, 1]), dan (2) kurva sinus ganda simetris S_2 = {(x, sin(1/x)) : 0 &lt; |x| ≤ 1} ∪ ({0} × [-1, 1]).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada W, semua titik terhubung oleh satu komponen terhubung dan juga satu komponen jalur! Periksa mengapa W tetap gagal terhubung lokal.</p>
+  <p>Pada S_2, seluruh ruang membentuk 1 komponen terhubung namun terpecah menjadi 3 komponen jalur (cabang kiri, segmen vertikal tengah, dan cabang kanan).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu periksa keberadaan jalur menuju segmen vertikal {0} × [-1, 1] dari luar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kunci: pada S̄, |komponen| = 1 tetapi |komponen jalur| = 2; pada dua kurva sinus berhadapan, |komponen| = 1 tetapi |komponen jalur| = 3. Latihan: periksa apakah W terhubung-jalur (ya!).</p>
+  <p>Contoh kunci: pada S_1, |komponen| = 1 tetapi |komponen jalur| = 2; pada S_2, |komponen| = 1 tetapi |komponen jalur| = 3. Latihan: selidiki keterhubungan-jalur gabungan S_1 dengan titik (0, 2).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas grup fundamental Warsaw circle.</p>
   <h4>Keterkaitan</h4>
@@ -1816,7 +1816,7 @@
   <p><strong>Catatan:</strong> Menjelaskan kondisi tambahan (homeomorfisma atau sifat peta terbuka dan tertutup) bagi kesamaan f(C) = D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membuktikan bahwa jika f peta klopen (terbuka sekaligus tertutup) dan surjektif, apakah komponen tetap terpetakan ke komponen penuh.</p>
+  <p>Membuktikan bahwa jika f peta klopen kontinu dan surjektif, maka setiap komponen klopen di X dipetakan ke satu komponen penuh di Y.</p>
   <h4>Poin bahasan</h4>
   <p>Pada peta homeomorfisma, kesamaan jelas; jika f: X → Y kontinu terbuka sekaligus tertutup dan C komponen klopen di X, maka f(C) klopen dan terhubung di Y sehingga harus merupakan komponen penuh!</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1854,13 +1854,13 @@
   <p>Lupa memeriksa bahwa U dan V harus jenuh sebelum menyatakan q(U) terbuka di Y.</p>
   </details>
   <details>
-  <summary><h3>D. Ruang kuotien atas komponen X / ~ menjadi terputus total</h3></summary>
+  <summary><h3>D. Ruang kuotien atas komponen klopen X / ~ menjadi terputus total</h3></summary>
   <p><strong>Catatan:</strong> Menunjukkan bahwa menciutkan setiap komponen terhubung menjadi satu titik menghasilkan ruang terputus total.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membuktikan bahwa untuk sembarang ruang X, ruang kuotien komponen X/~ selalu terputus total.</p>
+  <p>Membuktikan bahwa bila setiap komponen terhubung di X bersifat klopen (misalnya X terhubung lokal atau berhingga komponen), maka ruang kuotien komponen X/~ terputus total (bahkan diskret).</p>
   <h4>Poin bahasan</h4>
-  <p>Misalkan q: X → X/~ peta kuotien; untuk sebarang dua titik berbeda [x] ≠ [y] di X/~, jika keduanya berada dalam satu komponen di X/~, tinjau kasus khususnya pada ruang dengan komponen klopen.</p>
+  <p>Misalkan q: X → X/~ peta kuotien; bila setiap komponen C di X bersifat klopen dan jenuh terhadap ~, maka {[x]} = q(C(x)) terbuka sekaligus tertutup di X/~ sehingga setiap dua titik berbeda terpisah dan X/~ terputus total (bahkan diskret).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap komponen dari X dipetakan ke satu titik di X/~.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1928,7 +1928,7 @@
   <h4>Tujuan</h4>
   <p>Menghitung semua komponen B dan memeriksa keterbukaan maupun ketertutupan masing-masing.</p>
   <h4>Poin bahasan</h4>
-  <p>B memiliki ℵ_0 + 1 komponen: tiap lingkaran S^1(0, 1/n) adalah komponen yang klopen di B, sedangkan singleton {(0, 0)} adalah komponen yang tertutup tetapi TIDAK terbuka di B!</p>
+  <p>B memiliki ℵ_0 (tak hingga terhitung) komponen: ℵ_0 buah lingkaran S^1(0, 1/n) yang masing-masing klopen di B, ditambah 1 singleton {(0, 0)} yang tertutup tetapi TIDAK terbuka di B!</p>
   <h4>Definisi &amp; notasi</h4>
   <p>B = {(0, 0)} ∪ ⋃_{n=1}^∞ {(x, y) : x^2 + y^2 = 1/n^2}.</p>
   <h4>Rumus &amp; prosedur</h4>
