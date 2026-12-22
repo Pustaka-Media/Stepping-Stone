@@ -51,7 +51,7 @@
   <h4>Definisi &amp; notasi</h4><p>Simpul $A,B,C$; sudut interior $\alpha=\angle BAC$, $\beta=\angle ABC$, $\gamma=\angle ACB$; ruas $a=\overline{BC}$, $b=\overline{CA}$, $c=\overline{AB}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pemetaan tabel pasangan: tulis tiga pasangan berindeks $(a,A),(b,B),(c,C)$, cek jumlah $A+B+C=180^\circ$, tandai nilai diketahui vs dicari [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Diberi $\triangle PQR$ dengan $PQ=14\text{ m}$, $\angle P=42^\circ$, $\angle R=67^\circ$; petakan $r=14$, $q$ berhadapan dengan $Q=71^\circ$, $p$ berhadapan dengan $P=42^\circ$. Latihan: labeli $\triangle KLM$ jika $KM=9{,}2$, $\angle L=112^\circ$, $\angle K=29^\circ$.</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada segitiga tak-merosot ($a,b,c \gt 0$ dan setiap sudut strictly positif); segitiga sferis dibahas di kelompok 05.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada segitiga tak-merosot ($a,b,c \gt 0$ dan setiap sudut positif murni ($A,B,C \gt 0^\circ$)); segitiga sferis dibahas di kelompok 05.</p>
   <h4>Keterkaitan</h4><p>Menopang semua penurunan dan sketsa dari Bab 2 sampai Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Memasang $PQ$ sebagai sisi lawan $\angle P$ padahal $PQ$ berhadapan dengan $\angle R$.</p>
   </details>
@@ -107,7 +107,7 @@
   <h4>Poin bahasan</h4><p>Konstruksi garis tinggi $h_c$ dari $C$ tegak lurus ke sisi $AB$; dua segitiga siku-siku internal; penyamaan dua ekspresi $h_c$.</p>
   <h4>Definisi &amp; notasi</h4><p>Kaki tinggi $D$ berada pada ruas terbuka $\overline{AB}$; panjang $h_c=CD$, $h_c=b\sin A=a\sin B$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dari $b\sin A=a\sin B$, bagi kedua ruas dengan $ab$ (sah karena $a,b \gt 0$) hingga diperoleh $\frac{\sin A}{a}=\frac{\sin B}{b}$; ulangi untuk tinggi $h_a$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji pada segitiga lancip $A=50^\circ, B=62^\circ, C=68^\circ, c=15$: $a\approx 12{,}392$, $b\approx 14{,}282$, tinggi $h_c\approx 10{,}940$ dari kedua rumus. Latihan: tulis langkah serupa untuk tinggi $h_b$ dari titik $B$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji pada segitiga lancip $A=50^\circ, B=62^\circ, C=68^\circ, c=15$: $a\approx 12{,}393$, $b\approx 14{,}284$, tinggi $h_c\approx 10{,}942$ dari kedua rumus. Latihan: tulis langkah serupa untuk tinggi $h_b$ dari titik $B$.</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup segitiga lancip; kaki tinggi di luar sisi ditangani pada Subbab B.</p>
   <h4>Keterkaitan</h4><p>Memperluas verifikasi numerik Bab 1 menjadi teorema umum segitiga lancip.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan $h_c$ selalu membagi sisi $c$ menjadi dua bagian sama panjang.</p>
@@ -247,7 +247,7 @@
   <h4>Poin bahasan</h4><p>Urutan elemen berputar pada keliling segitiga; penentuan otomatis sudut ketiga $C=180^\circ-(A+B)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Konfigurasi AAS: diketahui $(A,B,a)$ atau $(A,B,b)$; syarat eksistensi $A+B \lt 180^\circ$ dan $a \gt 0$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek $A+B \lt 180^\circ$. Langkah 2: hitung $C$. Langkah 3: pakai pasangan $(a,A)$ untuk $b$ dan $c$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Segitiga $A=38^\circ, B=74^\circ, a=18\text{ cm}$: $C=68^\circ$; $b=18\sin 74^\circ/\sin 38^\circ\approx 28{,}106\text{ cm}$; $c=18\sin 68^\circ/\sin 38^\circ\approx 27{,}109\text{ cm}$. Latihan: selesaikan $A=52^\circ, C=61^\circ, c=24\text{ m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Segitiga $A=38^\circ, B=74^\circ, a=18\text{ cm}$: $C=68^\circ$; $b=18\sin 74^\circ/\sin 38^\circ\approx 28{,}104\text{ cm}$; $c=18\sin 68^\circ/\sin 38^\circ\approx 27{,}108\text{ cm}$. Latihan: selesaikan $A=52^\circ, C=61^\circ, c=24\text{ m}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya segitiga dengan dua sudut dalam derajat/radian dan satu sisi non-apit; ASA diuraikan terpisah di Bab 5.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan kerangka keputusan Bab 1/E menuju penerapan langsung pertama.</p>
   <h4>Kesalahan umum</h4><p>Salah mengira sisi diketahui diapit kedua sudut sehingga memakai sudut ketiga sebagai lawan sisi awal.</p>
@@ -260,7 +260,7 @@
   <h4>Poin bahasan</h4><p>Menghitung $b$ dan $c$ masing-masing dari pasangan asli $(a,A)$ agar tidak terjadi akumulasi galat.</p>
   <h4>Definisi &amp; notasi</h4><p>$b = \frac{a\sin B}{\sin A}$ dan $c = \frac{a\sin(180^\circ-A-B)}{\sin A}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan konstanta asli $a/\sin A$ untuk kedua sisi; hindari mencari $c$ melalui $b/\sin B$ bila $b$ sudah dibulatkan [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberi $B=26^\circ, C=112^\circ, b=14{,}5\text{ m}$: $A=42^\circ$, $a=14{,}5\sin 42^\circ/\sin 26^\circ\approx 22{,}134\text{ m}$, $c=14{,}5\sin 112^\circ/\sin 26^\circ\approx 30{,}669\text{ m}$. Latihan: hitung $a,b$ untuk $A=118^\circ, B=34^\circ, c=9{,}8$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $B=26^\circ, C=112^\circ, b=14{,}5\text{ m}$: $A=42^\circ$, $a=14{,}5\sin 42^\circ/\sin 26^\circ\approx 22{,}133\text{ m}$, $c=14{,}5\sin 112^\circ/\sin 26^\circ\approx 30{,}668\text{ m}$. Latihan: hitung $a,b$ untuk $A=118^\circ, B=34^\circ, c=9{,}8$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada komputasi bidang Euclidean; satuan derajat/radian wajib konsisten.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan verifikasi silang terhadap proyeksi Pythagoras pada Bab 16 dan 17.</p>
   <h4>Kesalahan umum</h4><p>Memakai mode radian pada kalkulator saat memasukkan angka derajat seperti $38^\circ$.</p>
@@ -273,7 +273,7 @@
   <h4>Poin bahasan</h4><p>Perhitungan $\sin$ sudut tumpul pada kalkulator; verifikasi sisi di hadapan sudut tumpul wajib terpanjang.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika $B \gt 90^\circ$, maka $A+C \lt 90^\circ$ dan $b \gt \max(a,c)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung $C=180^\circ-A-B$; evaluasi kedua sisi dari pasangan asli; konfirmasi sisi terbesar menghadap sudut tumpul [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberi $A=22^\circ, B=134^\circ, a=11\text{ km}$: $C=24^\circ$, $b=11\sin 134^\circ/\sin 22^\circ\approx 21{,}125\text{ km}$, $c=11\sin 24^\circ/\sin 22^\circ\approx 11{,}943\text{ km}$. Latihan: selesaikan $A=127^\circ, C=19^\circ, c=6{,}4\text{ m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=22^\circ, B=134^\circ, a=11\text{ km}$: $C=24^\circ$, $b=11\sin 134^\circ/\sin 22^\circ\approx 21{,}123\text{ km}$, $c=11\sin 24^\circ/\sin 22^\circ\approx 11{,}943\text{ km}$. Latihan: selesaikan $A=127^\circ, C=19^\circ, c=6{,}4\text{ m}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kasus SSA bersudut tumpul (Bab 6).</p>
   <h4>Keterkaitan</h4><p>Memperluas keterampilan Subbab B dengan sifat kuadran II dari Bab 2/B.</p>
   <h4>Kesalahan umum</h4><p>Keliru mengubah tanda negatif pada $\sin 134^\circ$ akibat mencampurkannya dengan sifat $\cos 134^\circ$.</p>
@@ -299,7 +299,7 @@
   <h4>Poin bahasan</h4><p>Uji konsistensi independen di luar hukum sinus; cek batas ketaksamaan segitiga dan toleransi pembulatan.</p>
   <h4>Definisi &amp; notasi</h4><p>Identitas proyeksi: $c = a\cos B + b\cos A$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Masukkan $(a,b,A,B)$ hasil akhir ke $a\cos B + b\cos A$; terima jawaban bila selisih terhadap $c$ kurang dari $0{,}01$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari Subbab A ($A=38^\circ, B=74^\circ, a=18, b=28{,}106, c=27{,}109$): $18\cos 74^\circ + 28{,}106\cos 38^\circ \approx 4{,}961 + 22{,}148 = 27{,}109$ (cocok!). Latihan: verifikasi hasil Subbab C dengan identitas proyeksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Subbab A ($A=38^\circ, B=74^\circ, a=18, b=28{,}104, c=27{,}108$): $18\cos 74^\circ + 28{,}104\cos 38^\circ \approx 4{,}961 + 22{,}146 = 27{,}108$ (cocok!). Latihan: verifikasi hasil Subbab C dengan identitas proyeksi.</p>
   <h4>Batas Cakupan</h4><p>Identitas proyeksi dipakai sebagai pemeriksa numerik, bukan sebagai pengganti hukum kosinus di Buku 17.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kerangka pemeriksaan hasil komprehensif di Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Hanya memeriksa ulang memakai hukum sinus yang sama sehingga kesalahan input awal tidak terdeteksi.</p>
@@ -317,7 +317,7 @@
   <h4>Poin bahasan</h4><p>Tidak adanya pasangan $(sisi, sudut lawan)$ secara langsung pada data awal; keunikan solusi saat $A+B \lt 180^\circ$.</p>
   <h4>Definisi &amp; notasi</h4><p>Konfigurasi ASA: diketahui $(A, c, B)$; sudut lawan sisi diketahui adalah $C=180^\circ-(A+B)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung $C$ terlebih dahulu; pastikan $C \gt 0^\circ$; bentuk pasangan utama $(c, C)$ lalu cari $a$ dan $b$ [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberi $A=46^\circ, c=32\text{ m}, B=71^\circ$: $C=63^\circ$, $a=32\sin 46^\circ/\sin 63^\circ\approx 25{,}834\text{ m}$, $b=32\sin 71^\circ/\sin 63^\circ\approx 33{,}957\text{ m}$. Latihan: selesaikan $A=35^\circ, b=40\text{ cm}, C=82^\circ$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=46^\circ, c=32\text{ m}, B=71^\circ$: $C=63^\circ$, $a=32\sin 46^\circ/\sin 63^\circ\approx 25{,}835\text{ m}$, $b=32\sin 71^\circ/\sin 63^\circ\approx 33{,}958\text{ m}$. Latihan: selesaikan $A=35^\circ, b=40\text{ cm}, C=82^\circ$.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada data sudut bidang datar; koreksi kelengkungan bumi dikecualikan.</p>
   <h4>Keterkaitan</h4><p>Berpasangan langsung dengan Bab 4 sebagai dua kasus unik non-ambigu.</p>
   <h4>Kesalahan umum</h4><p>Langsung memasangkan sisi apit $c$ dengan sudut $A$ atau $B$ tanpa menghitung $C$.</p>
@@ -719,7 +719,7 @@
   <h4>Poin bahasan</h4><p>Pola salah: $\sin(A+B)=\sin A+\sin B$; $a/\sin A = b/\sin B \implies a=\sin A/(b\sin B)$; mencampurkan hukum sinus dengan rasio derajat.</p>
   <h4>Definisi &amp; notasi</h4><p>Isolasi benar: $a = \frac{b\sin A}{\sin B}$, $\sin B = \frac{b\sin A}{a}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa konsistensi satuan ruas kiri dan kanan (panjang = panjang; tak berdimensi = tak berdimensi) [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\frac{a}{\sin 40^\circ}=\frac{12}{\sin 65^\circ}$, kalikan silang menjadi $a=12\sin 40^\circ/\sin 65^\circ\approx 8{,}510$ (perhatikan $40^\circ \lt 65^\circ \implies a \lt 12$). Latihan: perbaiki 3 langkah isolasi aljabar yang melanggar dimensi satuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\frac{a}{\sin 40^\circ}=\frac{12}{\sin 65^\circ}$, kalikan silang menjadi $a=12\sin 40^\circ/\sin 65^\circ\approx 8{,}510$ (perhatikan $40^\circ \lt 65^\circ \\implies a \lt 12$). Latihan: perbaiki 3 langkah isolasi aljabar yang melanggar dimensi satuan.</p>
   <h4>Batas Cakupan</h4><p>Hanya audit aljabar proporsi dasar.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan ketelitian penuh memasuki rangkaian latihan Bab 11–14.</p>
   <h4>Kesalahan umum</h4><p>Menerima hasil $a=16{,}92$ untuk sudut $40^\circ$ padahal sisi lawan $65^\circ$ hanya $12$.</p>
@@ -986,7 +986,7 @@
   <h4>Poin bahasan</h4><p>Perilaku cabang $c_2 \to 0$ saat $a \to b^-$, dan peleburan $B_1=B_2=90^\circ$ saat $a \to h^+$.</p>
   <h4>Definisi &amp; notasi</h4><p>Limit kasus batas: $\lim_{a\to h^+} (c_1-c_2)=0$; $\lim_{a\to b^-} c_2=0$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Buat tabel 4 baris nilai $a$ meningkat dan amati konvergensi $c_1, c_2, B_1, B_2$ [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $A=30^\circ, b=10$ ($h=5$): saat $a=5{,}1$, $c_1\approx 10{,}07, c_2\approx 7{,}25$ (selisih mengecil); saat $a=9{,}9$, $c_2\approx 0{,}20$ hampir lenyap! Latihan: susun tabel serupa untuk $A=40^\circ, b=10$ dengan $a=6{,}5; 7{,}5; 9{,}8$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=30^\circ, b=10$ ($h=5$): saat $a=5{,}1$, $c_1\approx 9{,}67, c_2\approx 7{,}66$ (selisih mengecil); saat $a=9{,}9$, $c_2\approx 0{,}12$ hampir lenyap! Latihan: susun tabel serupa untuk $A=40^\circ, b=10$ dengan $a=6{,}5; 7{,}5; 9{,}8$.</p>
   <h4>Batas Cakupan</h4><p>Eksplorasi numerik tanpa teknik limit formal kalkulus.</p>
   <h4>Keterkaitan</h4><p>Menguatkan intuisi geometris untuk stabilitas solusi Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mengira kedua solusi menghilang secara mendadak tanpa melalui peleburan atau penyusutan ke nol.</p>
@@ -1030,7 +1030,7 @@
   <h4>Poin bahasan</h4><p>Dua segitiga terhubung berbagi sisi basis $AB$: hitung $AP$ dan $AQ$ dengan hukum sinus.</p>
   <h4>Definisi &amp; notasi</h4><p>Geometri segiempat planar $ABQP$; penguraian sudut bertingkat di $A$ dan $B$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan $\triangle ABP$ untuk $AP$, selesaikan $\triangle ABQ$ untuk $AQ$; jika sudut apit $\angle PAQ$ diketahui, serahkan ke Buku 17 untuk $PQ$ [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Basis $AB=100\text{ m}$: di $A$, sudut ke $P$ adalah $78^\circ$ dan ke $Q$ adalah $42^\circ$; di $B$, sudut ke $P$ adalah $60^\circ$ dan ke $Q$ adalah $85^\circ$. Diperoleh $AP\approx 129{,}69\text{ m}$ dan $AQ\approx 124{,}87\text{ m}$. Latihan: hitung pula panjang $BP$ dan $BQ$ memakai hukum sinus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Basis $AB=100\text{ m}$: di $A$, sudut ke $P$ adalah $78^\circ$ dan ke $Q$ adalah $42^\circ$; di $B$, sudut ke $P$ adalah $60^\circ$ dan ke $Q$ adalah $85^\circ$. Diperoleh $AP\approx 129{,}43\text{ m}$ dan $AQ\approx 124{,}74\text{ m}$. Latihan: hitung pula panjang $BP$ dan $BQ$ memakai hukum sinus.</p>
   <h4>Batas Cakupan</h4><p>Langkah terakhir mencari $PQ$ melalui SAS dialihkan ke Buku 17 sesuai batas cakupan.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan cara kerja triangulasi survei profesional.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan sudut ke $P$ dan $Q$ di satu titik tanpa memperhatikan apakah keduanya sepihak atau berlawanan pihak.</p>
@@ -1310,7 +1310,7 @@
   <h4>Poin bahasan</h4><p>Perhitungan sudut puncak $\angle ACB$; evaluasi sisi menggunakan konstanta memori penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>$\angle C = 180^\circ - 58{,}5^\circ - 64{,}25^\circ = 57{,}25^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung $AC = 85\sin 64{,}25^\circ/\sin 57{,}25^\circ$ dan $BC = 85\sin 58{,}5^\circ/\sin 57{,}25^\circ$ [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil: $AC\approx 91{,}03\text{ m}$ dan $BC\approx 86{,}16\text{ m}$. Nilai keliling pagar miring total $P = 85{,}0+91{,}03+86{,}16=262{,}19\text{ m}$. Latihan: hitung ulang jika patok $B$ bergeser sehingga $\angle CBA$ menjadi $66^\circ 15'$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: $AC\approx 91{,}03\text{ m}$ dan $BC\approx 86{,}17\text{ m}$. Nilai keliling pagar miring total $P = 85{,}0+91{,}03+86{,}17=262{,}20\text{ m}$. Latihan: hitung ulang jika patok $B$ bergeser sehingga $\angle CBA$ menjadi $66^\circ 15'$.</p>
   <h4>Batas Cakupan</h4><p>Hanya menentukan keliling dan panjang batas; perhitungan luas lahan dialihkan ke Buku 17.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 5 dan 11 pada kasus batas tanah nyata.</p>
   <h4>Kesalahan umum</h4><p>Membulatkan $\angle C$ ke $57^\circ$ sehingga keliling batas bergeser lebih dari $1\text{ m}$.</p>
@@ -1349,7 +1349,7 @@
   <h4>Poin bahasan</h4><p>Cek jumlah sudut, urutan sisi-sudut, persamaan proyeksi $b\cos C+c\cos B=a$, kesamaan $2R$, dan toleransi alat.</p>
   <h4>Definisi &amp; notasi</h4><p>Standar verifikasi residu proyeksi $\lt 0{,}05\text{ m}$ dan kesamaan $2R$ dalam $0{,}1\%$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun tabel verifikasi satu halaman berisi nilai uji, hasil perhitungan, dan status Lulus/Ulang [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Subbab B ($a=BC=86{,}16, b=AC=91{,}03, c=AB=85{,}00$): cek $b\cos A+a\cos B = 91{,}03\cos 58{,}5^\circ+86{,}16\cos 64{,}25^\circ \approx 47{,}56+37{,}44=85{,}00\text{ m}$ (residu $0{,}00\text{ m}$!). Latihan: lakukan uji kesamaan $2R$ untuk ketiga sisi pada Solusi 1 dan 2 Subbab D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Subbab B ($a=BC=86{,}17, b=AC=91{,}03, c=AB=85{,}00$): cek $b\cos A+a\cos B = 91{,}03\cos 58{,}5^\circ+86{,}17\cos 64{,}25^\circ \approx 47{,}56+37{,}44=85{,}00\text{ m}$ (residu $0{,}00\text{ m}$!). Latihan: lakukan uji kesamaan $2R$ untuk ketiga sisi pada Solusi 1 dan 2 Subbab D.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada validasi matematis internal, bukan kalibrasi pabrikan teodolit.</p>
   <h4>Keterkaitan</h4><p>Menerapkan penuh protokol mutu Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengecek ulang salah satu persamaan hukum sinus yang dipakai saat mencari hasil.</p>
@@ -1362,7 +1362,7 @@
   <h4>Poin bahasan</h4><p>Format ringkasan eksekutif teknis: batas pagar, elevasi, peta datar, dan batas ketidakpastian $\pm 0{,}5^\circ$; kebutuhan perhitungan luas.</p>
   <h4>Definisi &amp; notasi</h4><p>Daftar serah terima: panjang sisi $(AB,AC,BC)$, sudut dalam, proyeksi datar, $\Delta z$, dan catatan batas $2R$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tampilkan semua angka final dengan satuan baku, tandai masalah yang memerlukan rumus luas atau hukum kosinus (SAS/SSS) untuk dirujuk ke Buku 17 [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesimpulan lahan: keliling pagar $262{,}19\text{ m}$, beda tinggi puncak $22{,}02\text{ m}$, diameter lingkaran luar bidang $2R\approx 101{,}07\text{ m}$; untuk menentukan luas permukaan miring guna perhitungan kebutuhan bibit/rumput, rujuk rumus luas segitiga di Buku 17. Latihan akhir: susun laporan ringkas serupa untuk data tapak segitiga tumpul pilihan sendiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesimpulan lahan: keliling pagar $262{,}20\text{ m}$, beda tinggi puncak $22{,}02\text{ m}$, diameter lingkaran luar bidang $2R\approx 101{,}07\text{ m}$; untuk menentukan luas permukaan miring guna perhitungan kebutuhan bibit/rumput, rujuk rumus luas segitiga di Buku 17. Latihan akhir: susun laporan ringkas serupa untuk data tapak segitiga tumpul pilihan sendiri.</p>
   <h4>Batas Cakupan</h4><p>Menutup seluruh ruang lingkup Buku 16; hukum kosinus, rumus luas $\frac{1}{2}ab\sin C$, dan Heron dibahas penuh di Buku 17.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan secara rapi akhir Buku 16 dengan pembuka Buku 17 dan aplikasi vektor Buku 18.</p>
   <h4>Kesalahan umum</h4><p>Menambahkan estimasi luas menggunakan rumus $\frac{1}{2}\times\text{alas}\times\text{sisi miring}$ sebagai pengganti tinggi tegak lurus.</p>
