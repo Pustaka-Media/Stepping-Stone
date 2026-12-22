@@ -1298,7 +1298,7 @@
   <p>Bukti gagal semilokal: (1) Ambil sembarang lingkungan terbuka U ∋ (0, 0) di H; (2) Pilih n cukup besar sehingga lingkaran penuh C_n termuat di U; (3) Peta retraksi r_n : H → C_n yang meruntuhkan semua lingkaran lain ke (0, 0) menunjukkan inklusi C_n ↪ H menginduksi monomorfisme pada π₁; (4) Maka C_n tidak nullhomotopik di H.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk lingkungan bola B((0, 0), 0,05) ∩ H, seluruh lingkaran C₂₅ berdiameter 0,04 termuat penuh di dalamnya dan mewakili elemen tak trivial di π₁(H). Jawaban: H tidak memiliki kover universal. Latihan: Jelaskan mengapa H tetap terhubung jalan dan terhubung jalan lokal.</p>
+  <p>Contoh: Untuk lingkungan bola B((0, 0), 0,05) ∩ H, seluruh lingkaran C₅₀ berjari-jari 0,02 dan berdiameter 0,04 termuat penuh di dalamnya dan mewakili elemen tak trivial di π₁(H). Jawaban: H tidak memiliki kover universal. Latihan: Jelaskan mengapa H tetap terhubung jalan dan terhubung jalan lokal.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konstruksi grup pokok π₁(H) yang tak terhitung.</p>
@@ -1627,7 +1627,7 @@
   <p>Prosedur hitung π₁ via Deck: (1) Bangun atau kenali kover universal X̃ → X; (2) Daftar seluruh homeomorfisme φ : X̃ → X yang mengawetkan serat (p ∘ φ = p); (3) Identifikasi struktur grup komposisi dari transformasi tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kover universal torus T² adalah ℝ² dengan p(x, y) = (e^{2πix}, e^{2πiy}). Transformasi deck adalah seluruh translasi T_{m,n}(x, y) = (x + m, y + n) untuk (m, n) ∈ ℤ². Jawaban: π₁(T²) ≅ Deck(ℝ²/T²) ≅ ℤ². Latihan: Hitung π₁(ℝPⁿ) (n ≥ 2) memakai Deck(Sⁿ/ℝP²).</p>
+  <p>Contoh: Kover universal torus T² adalah ℝ² dengan p(x, y) = (e^{2πix}, e^{2πiy}). Transformasi deck adalah seluruh translasi T_{m,n}(x, y) = (x + m, y + n) untuk (m, n) ∈ ℤ². Jawaban: π₁(T²) ≅ Deck(ℝ²/T²) ≅ ℤ². Latihan: Hitung π₁(ℝPⁿ) (n ≥ 2) memakai Deck(Sⁿ/ℝPⁿ).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode ini menuntut kita mengetahui terlebih dahulu bahwa X̃ benar-benar terhubung sederhana.</p>
@@ -1798,7 +1798,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Generator a(x, y) = (x + 1, −y) dan b(x, y) = (x, y + 1) di ℝ² (Hatcher, 2002)</li>
-    <li>Hubungan ab = ba⁻¹ (grup G = ℤ ⋊ ℤ)</li>
+    <li>Hubungan ab = b⁻¹a (grup G = ℤ ⋊ ℤ)</li>
     <li>Kover ganda orientabel T² → K dari subgrup indeks 2</li>
   </ul>
 
@@ -1806,7 +1806,7 @@
   <p>Grup G pada ℝ² dibangkitkan oleh translasi vertikal b(x, y) = (x, y + 1) dan glide reflection a(x, y) = (x + 1, −y). Verifikasi: a(b(x, y)) = (x + 1, −y − 1) = b⁻¹(a(x, y)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) Periksa bahwa setiap elemen g = a^m b^n memetakan (x, y) ke (x + m, (−1)^m y + n); (2) Aksi adalah covering space action karena bola jari-jari 1/4 saling lepas di bawah g ≠ id; (3) Kuosien ℝ²/G adalah botol Klein K sehingga π₁(K) ≅ ⟨a, b | ab = ba⁻¹⟩; (4) Subgrup ⟨a², b⟩ ≅ ℤ² berindeks 2 menghasilkan kover ganda orientabel T² → K.</p>
+  <p>Langkah: (1) Periksa bahwa setiap elemen g = a^m b^n memetakan (x, y) ke (x + m, (−1)^m(y + n)); (2) Aksi adalah covering space action karena bola jari-jari 1/4 saling lepas di bawah g ≠ id; (3) Kuosien ℝ²/G adalah botol Klein K sehingga π₁(K) ≅ ⟨a, b | ab = b⁻¹a⟩; (4) Subgrup ⟨a², b⟩ ≅ ℤ² berindeks 2 menghasilkan kover ganda orientabel T² → K.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jarak antara (x, y) dan a(x, y) = (x + 1, −y) minimal 1 pada koordinat x, sehingga bola terbuka jari-jari 1/4 di sekitar setiap titik tidak pernah memotong bayangannya di bawah a^m b^n untuk (m, n) ≠ (0, 0). Jawaban: π₁(K) ≅ ℤ ⋊ ℤ dan T² menutupi K secara 2-lembar. Latihan: Tunjukkan bahwa ⟨a², b⟩ adalah subgrup normal berindeks 2 di π₁(K).</p>
@@ -3412,7 +3412,7 @@
   <p>Gunakan urutan ini pada setiap soal baru di cabang Topologi untuk menghindari loncatan logika.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk menganalisis botol Klein K, mulai dari kover universal ℝ² → K (kuosien G = ⟨a, b | ab = ba⁻¹⟩), periksa subgrup indeks 2 (ada 3 subgrup normal), dan simpulkan kover 2-lembar terhubung atas K terdiri dari 1 torus T² dan 2 botol Klein K (salah satunya via ⟨a, b²⟩). Jawaban: satu alur kerja menghasilkan klasifikasi penuh kover indeks 2 atas K. Latihan: Terapkan alur yang sama untuk menghitung seluruh kover terhubung atas ℝP² × S¹ berderajat ≤ 2.</p>
+  <p>Contoh: Untuk menganalisis botol Klein K, mulai dari kover universal ℝ² → K (kuosien G = ⟨a, b | ab = b⁻¹a⟩), periksa subgrup indeks 2 (ada 3 subgrup normal), dan simpulkan kover 2-lembar terhubung atas K terdiri dari 1 torus T² dan 2 botol Klein K (salah satunya via ⟨a, b²⟩). Jawaban: satu alur kerja menghasilkan klasifikasi penuh kover indeks 2 atas K. Latihan: Terapkan alur yang sama untuk menghitung seluruh kover terhubung atas ℝP² × S¹ berderajat ≤ 2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup ruang berkover di luar asumsi terhubung jalan lokal.</p>
