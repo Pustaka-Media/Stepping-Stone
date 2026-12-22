@@ -318,7 +318,7 @@
   <h4>Tujuan</h4><p>Membuktikan kesamaan jumlah bergantian cacah sel dan jumlah bergantian bilangan Betti memakai teorema rank-nulitas.</p>
   <h4>Poin bahasan</h4><p>c_n = rank(ker d_n) + rank(im d_n); β_n = rank(ker d_n) − rank(im d_{n+1}); teleskop saling meniadakan.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap kompleks rantai grup abelian bebas terhingga-pembangkit 0 → C_d → ... → C₀ → 0, berlaku Σ (−1)ⁿ rank(C_n) = Σ (−1)ⁿ rank(H_n) (Hatcher, 2002, Bab 2, Teorema 2.44).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Substitusi c_n = z_n + b_n dan β_n = z_n − b_{n−1} (z_n = rank ker d_n, b_n = rank im d_n), lalu amati suku b_n saling menghapus secara teleskop!</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi c_n = z_n + b_n dan β_n = z_n − b_{n+1} (z_n = rank ker d_n, b_n = rank im d_n), lalu amati suku b_n saling menghapus secara teleskop!</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kompleks ℝP² (0 → ℤ →^{×2} ℤ → 0 → ℤ → 0): Σ(−1)ⁿ c_n = 1 − 1 + 1 = 1, dan bilangan Betti (β₀, β₁, β₂) = (1, 0, 0) juga memberi 1 − 0 + 0 = 1! Latihan: Verifikasi kesamaan teleskop serupa pada ℝP³ dan botol Klein K.</p>
   <h4>Batas Cakupan</h4><p>Bukti 4 baris yang berlaku bagi semua dimensi.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara penuh hasil Bab 4.B.</p>
@@ -876,7 +876,7 @@
   <p><strong>Catatan:</strong> Unit 13.1 — A. Soal mencacah sel minimal pada empat ruang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan (c₀, c₁, c₂, c₃) bagi pita Möbius, S¹ ∨ S², T² \ {pt}, dan S² dengan satu sekat cakram.</p>
-  <h4>Poin bahasan</h4><p>Pita Möbius: (1, 2, 1); S¹ ∨ S²: (1, 1, 1); T² \ {pt}: (1, 2, 0); S² ∪ D²: (1, 0, 2)? (cek!).</p>
+  <h4>Poin bahasan</h4><p>Pita Möbius: (1, 2, 1); S¹ ∨ S²: (1, 1, 1); T² \ {pt}: (1, 2, 0); S² ∪ D²: (1, 1, 3).</p>
   <h4>Definisi &amp; notasi</h4><p>Pada T² \ {pt}, torus berlubang satu berdeformasi retrak ke rangka-1 nya S¹ ∨ S¹ sehingga hanya butuh 1 sel-0 dan 2 sel-1 (Hatcher, 2002, Bab 2, §2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cobalah terlebih dahulu menyederhanakan ruang dengan retraksi deformasi (bila boleh) untuk meminimalkan banyaknya sel.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada S² ∪ D² (bola dengan sekat ekuator): pakai 1 titik di ekuator (e⁰), 1 lingkaran ekuator (e¹), dan 3 cakram (belahan atas, belahan bawah, sekat tengah → 3 sel-2) → (1, 1, 3) → χ = 1 − 1 + 3 = 3! (Cek Betti: S² ∨ S² punya 1 − 0 + 2 = 3!). Latihan: Tentukan struktur sel minimal bagi ℝP² \ {pt} (pita Möbius).</p>
@@ -1058,7 +1058,7 @@
   <h4>Poin bahasan</h4><p>Batas dua wilayah = rusuk; simpang tiga = simpul; negara = muka.</p>
   <h4>Definisi &amp; notasi</h4><p>Peta politis tertutup yang melapisi seluruh bola bumi S² memenuhi V − E + F = 2, sedangkan peta yang melapisi permukaan torus memenuhi V − E + F = 0 (Hatcher, 2002, Bab 2, §2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cacah seluruh wilayah tertutup (termasuk samudra) sebagai F, garis batas sebagai E, dan titik temu batas sebagai V, lalu cocokkan dengan χ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peta sederhana di permukaan bumi yang membagi planet menjadi 3 buah zona vertikal (utara ke selatan) dan 1 garis ekuator memiliki V = 6, E = 9, F = 6? Cek ulang: 2 kutub + 3 titik ekuator = V = 5, E = 9, F = 6 → 5 − 9 + 6 = 2! Latihan: Hitung V, E, F bila bumi hanya dibagi menjadi 4 juring vertikal bertemu di dua kutub.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peta sederhana di permukaan bumi yang membagi planet menjadi 3 buah zona vertikal (utara ke selatan) dan 1 garis ekuator memiliki 2 kutub + 3 titik ekuator = V = 5 simpul, E = 9 rusuk, dan F = 6 muka → 5 − 9 + 6 = 2! Latihan: Hitung V, E, F bila bumi hanya dibagi menjadi 4 juring vertikal bertemu di dua kutub.</p>
   <h4>Batas Cakupan</h4><p>Visualisasi klasik Euler pada bola bumi.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 6.A dan 6.C.</p>
   <h4>Kesalahan umum</h4><p>Lupa menghitung lautan/bagian luar sebagai salah satu muka F saat menerapkan Euler pada peta planar.</p>
@@ -1279,7 +1279,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan seluruh kompetensi homologi sel, karakteristik Euler, derajat, dan Lefschetz telah tuntas sebelum melangkah ke manifold topologis (Buku 34).</p>
   <h4>Poin bahasan</h4><p>Checklist 3 butir akhir; rangkuman CW + χ + deg + τ(f); pratinjau manifold topologis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penguasaan homologi lokal, karakteristik Euler, dan invariansi dimensi memberi fondasi kokoh untuk mempelajari manifold topologis beserta batasnya pada Buku 34 (Munkres, 1984, Bab 3, §31).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penguasaan homologi lokal, karakteristik Euler, dan invariansi dimensi memberi fondasi kokoh untuk mempelajari manifold topologis beserta batasnya pada Buku 34 (Munkres, 1984, Bab 3, §35–§36).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan daftar periksa penutup: (1) bangun kompleks CW dan hitung H_k dengan cek χ_sel = χ_hom; (2) kuasai rumus Euler permukaan dan bangun ruang; (3) terapkan sifat derajat dan Lefschetz.</p>
   <h4>Contoh &amp; latihan</h4><p>Jembatan ke Buku 34: saat memasuki Pengantar Manifold Topologis, kita akan memakai homologi lokal untuk membedakan titik dalam (H_n = ℤ) dari titik batas (H_k = 0) serta menjaga invariansi dimensi! Latihan: Sebutkan mengapa χ(S²) = 2 dan χ(T²) = 0 menjamin bola dan torus tidak mungkin homeomorfik.</p>
   <h4>Batas Cakupan</h4><p>Penutup resmi Buku 33.</p>
