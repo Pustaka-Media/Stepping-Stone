@@ -2,4408 +2,1464 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> keprimaan, Teorema Dasar Aritmatika, uji bagi, serta sifat distribusi prima dasar; uji bagi dan pohon faktor hitungan sekolahnya menjadi milik cabang Aritmatika Buku 12, distribusi serta batas prima tingkat lanjutnya menjadi milik Buku 04, faktorisasi algoritmik komputasionalnya menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> keprimaan, Teorema Dasar Aritmatika, Lemma Euclid, uji bagi hingga akar kuadrat, serta banyak pembagi; pohon faktor hitungan sekolahnya menjadi milik cabang Aritmatika Buku 12, distribusi prima lanjutan menjadi milik Buku 04, dan faktorisasi algoritmik komputasionalnya menjadi milik cabang Ilmu Komputer.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan bilangan prima</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui hanya dua pembagi positif; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan bilangan prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memperkenalkan bilangan prima p lebih dari 1 yang hanya memiliki pembagi positif 1 dan dirinya sendiri.</p>
 
   <details>
   <summary><h3>A. Hanya dua pembagi positif</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 1.1 — Hanya dua pembagi positif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hanya dua pembagi positif secara tepat dalam rangkaian gagasan bilangan prima. Pada akhir subbab, pembaca sanggup membedakan hanya dua pembagi positif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan bilangan prima.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hanya dua pembagi positif dalam gagasan bilangan prima</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hanya dua pembagi positif, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — hanya dua pembagi positif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan bilangan prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hanya dua pembagi positif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hanya dua pembagi positif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bilangan prima yang memuat hanya dua pembagi positif: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada hanya dua pembagi positif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hanya dua pembagi positif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hanya dua pembagi positif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bilangan prima. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hanya dua pembagi positif meletakkan bekal bagi seluruh rangkaian gagasan bilangan prima. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menghitung Hanya dua pembagi positif pada Gagasan bilangan prima secara tepat (unit 1.1).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut mengilustrasikan langkah kerja Hanya dua pembagi positif pada soal Gagasan bilangan prima (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Teorema Dasar Aritmatika pada Hanya dua pembagi positif menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Hanya dua pembagi positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 1.1: Faktorisasi prima kanonik 24 = 2^3 · 3; maka banyaknya pembagi positifnya τ(24) = 8 dengan batas uji prima √24 ≈ 4.90. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 36.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Hanya dua pembagi positif merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Hanya dua pembagi positif mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Hanya dua pembagi positif.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 1.2 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan bilangan prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan bilangan prima</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan bilangan prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bilangan prima diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bilangan prima. Ruang subbab sebelumnya ("Hanya dua pembagi positif") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hanya dua pembagi positif" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan bilangan prima dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Target utama 1.2: menguraikan gagasan Contoh kasus guna mendukung Gagasan bilangan prima.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menelaah struktur Contoh kasus serta kaitannya pada Gagasan bilangan prima (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Fungsi banyak pembagi τ(n) pada Contoh kasus menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 1.2: Faktorisasi prima kanonik 27 = 3^3; maka banyaknya pembagi positifnya τ(27) = 4 dengan batas uji prima √27 ≈ 5.20. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 41.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Contoh kasus menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 1.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan bilangan prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan bilangan prima</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan bilangan prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bilangan prima yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan bilangan prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 1.3, mahasiswa dapat menghitung Memeriksa hasil di lingkungan Gagasan bilangan prima.</p>
+  <h4>Poin bahasan</h4><p>Diskusi menyelidiki contoh konkret Memeriksa hasil sesuai panduan (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Lemma Euclid pada Memeriksa hasil menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 1.3: Faktorisasi prima kanonik 30 = 2 · 3 · 5; maka banyaknya pembagi positifnya τ(30) = 8 dengan batas uji prima √30 ≈ 5.48. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 46.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Memeriksa hasil menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Memeriksa hasil menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 1.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan bilangan prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan bilangan prima</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan bilangan prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bilangan prima diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bilangan prima. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan bilangan prima dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menguraikan Menyimpulkan pada Gagasan bilangan prima secara tepat (unit 1.4).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut mengilustrasikan langkah kerja Menyimpulkan pada soal Gagasan bilangan prima (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Teorema Dasar Aritmatika pada Menyimpulkan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 1.4: Faktorisasi prima kanonik 33 = 3 · 11; maka banyaknya pembagi positifnya τ(33) = 4 dengan batas uji prima √33 ≈ 5.74. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 51.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Menyimpulkan menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Tahap Menyimpulkan memperkuat konsistensi notasi antarunit sejak Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 1.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian gagasan bilangan prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memfaktorkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam gagasan bilangan prima</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memfaktorkan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (latihan memfaktorkan) diurai lebih dulu, sebab kekeliruan pada gagasan bilangan prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memfaktorkan diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memfaktorkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memfaktorkan dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada latihan memfaktorkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memfaktorkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memfaktorkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan bilangan prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memfaktorkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memfaktorkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan bilangan prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menguraikan Latihan memfaktorkan pada Gagasan bilangan prima secara tepat (unit 1.5).</p>
+  <h4>Poin bahasan</h4><p>Penjelasan mengukur peran Latihan memfaktorkan dalam kerangka Gagasan bilangan prima menurut (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Eksponen p-adik v_p(n) dalam Latihan memfaktorkan mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 1.5: Faktorisasi prima kanonik 36 = 2^2 · 3^2; maka banyaknya pembagi positifnya τ(36) = 9 dengan batas uji prima √36 ≈ 6.00. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 56.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Latihan memfaktorkan terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Latihan memfaktorkan memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka 1 sebagai bilangan prima pada Latihan memfaktorkan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 1.6 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian gagasan bilangan prima. Pada akhir subbab, pembaca sanggup membedakan memeriksa keprimaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan bilangan prima.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam gagasan bilangan prima</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keprimaan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa keprimaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bilangan prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keprimaan diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keprimaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keprimaan dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa keprimaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keprimaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keprimaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan bilangan prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memfaktorkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan bilangan prima untuk dipakai pada bab berikutnya, "Uji keprimaan sederhana". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keprimaan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 1.6: membuktikan gagasan Memeriksa keprimaan guna mendukung Gagasan bilangan prima.</p>
+  <h4>Poin bahasan</h4><p>Diskusi membedakan contoh konkret Memeriksa keprimaan sesuai panduan (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Eksponen p-adik v_p(n) dalam Memeriksa keprimaan mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 1.6: Faktorisasi prima kanonik 39 = 3 · 13; maka banyaknya pembagi positifnya τ(39) = 4 dengan batas uji prima √39 ≈ 6.24. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 61.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Memeriksa keprimaan menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Memeriksa keprimaan mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Uji keprimaan sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui mencoba pembagi sampai akar; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uji keprimaan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan uji pembagian percobaan (trial division) cukup hingga √n untuk menentukan keprimaan n.</p>
 
   <details>
   <summary><h3>A. Mencoba pembagi sampai akar</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 2.1 — Mencoba pembagi sampai akar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencoba pembagi sampai akar secara tepat dalam rangkaian uji keprimaan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencoba pembagi sampai akar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencoba pembagi sampai akar dalam uji keprimaan sederhana</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencoba pembagi sampai akar, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (mencoba pembagi sampai akar) diurai lebih dulu, sebab kekeliruan pada uji keprimaan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencoba pembagi sampai akar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencoba pembagi sampai akar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keprimaan sederhana yang memuat mencoba pembagi sampai akar: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada mencoba pembagi sampai akar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencoba pembagi sampai akar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencoba pembagi sampai akar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji keprimaan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencoba pembagi sampai akar meletakkan bekal bagi seluruh rangkaian uji keprimaan sederhana. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencoba pembagi sampai akar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menguji Mencoba pembagi sampai akar pada Uji keprimaan sederhana secara tepat (unit 2.1).</p>
+  <h4>Poin bahasan</h4><p>Penjelasan mengilustrasikan peran Mencoba pembagi sampai akar dalam kerangka Uji keprimaan sederhana menurut (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas uji √n pada Mencoba pembagi sampai akar didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Mencoba pembagi sampai akar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 2.1: Faktorisasi prima kanonik 42 = 2 · 3 · 7; maka banyaknya pembagi positifnya τ(42) = 8 dengan batas uji prima √42 ≈ 6.48. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 66.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Mencoba pembagi sampai akar terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Hasil Mencoba pembagi sampai akar menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memasukkan angka 1 sebagai bilangan prima pada Mencoba pembagi sampai akar, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 2.2 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian uji keprimaan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam uji keprimaan sederhana</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji keprimaan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keprimaan sederhana yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji keprimaan sederhana. Ruang subbab sebelumnya ("Mencoba pembagi sampai akar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencoba pembagi sampai akar" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Target utama 2.2: menaksir gagasan Contoh kasus guna mendukung Uji keprimaan sederhana.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini merinci struktur Contoh kasus serta kaitannya pada Uji keprimaan sederhana (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Eksponen p-adik v_p(n) dalam Contoh kasus mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 2.2: Faktorisasi prima kanonik 45 = 3^2 · 5; maka banyaknya pembagi positifnya τ(45) = 6 dengan batas uji prima √45 ≈ 6.71. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 71.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Contoh kasus bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 2.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian uji keprimaan sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji keprimaan sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam uji keprimaan sederhana</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji keprimaan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji keprimaan sederhana diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji keprimaan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan uji keprimaan sederhana dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 2.3 mencakup kecakapan menguraikan aspek Memeriksa hasil tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menegaskan struktur Memeriksa hasil serta kaitannya pada Uji keprimaan sederhana (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas uji √n pada Memeriksa hasil didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 2.3: Faktorisasi prima kanonik 48 = 2^4 · 3; maka banyaknya pembagi positifnya τ(48) = 10 dengan batas uji prima √48 ≈ 6.93. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 76.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Alur penalaran Memeriksa hasil melengkapi keseluruhan rangkaian materi menuju Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 2.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian uji keprimaan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam uji keprimaan sederhana</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji keprimaan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji keprimaan sederhana diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji keprimaan sederhana. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan uji keprimaan sederhana dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menguraikan Menyimpulkan pada Uji keprimaan sederhana secara tepat (unit 2.4).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menegaskan langkah kerja Menyimpulkan pada soal Uji keprimaan sederhana (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Lemma Euclid pada Menyimpulkan menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 2.4: Faktorisasi prima kanonik 51 = 3 · 17; maka banyaknya pembagi positifnya τ(51) = 4 dengan batas uji prima √51 ≈ 7.14. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 81.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Menyimpulkan dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Menyimpulkan menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 2.5 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian uji keprimaan sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa keprimaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji keprimaan sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam uji keprimaan sederhana</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — memeriksa keprimaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji keprimaan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji keprimaan sederhana yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji keprimaan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji keprimaan sederhana untuk dipakai pada bab berikutnya, "Banyaknya pembagi". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa keprimaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 2.5 mencakup kecakapan menguraikan aspek Memeriksa keprimaan tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut merinci langkah kerja Memeriksa keprimaan pada soal Uji keprimaan sederhana (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Teorema Dasar Aritmatika pada Memeriksa keprimaan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Untuk bukti Euclid tak berhingga prima pada Memeriksa keprimaan, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 2.5: Faktorisasi prima kanonik 54 = 2 · 3^3; maka banyaknya pembagi positifnya τ(54) = 8 dengan batas uji prima √54 ≈ 7.35. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 86.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Memeriksa keprimaan menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Tahap Memeriksa keprimaan memperkuat konsistensi notasi antarunit sejak Bab 1.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Banyaknya pembagi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui mengapa cukup sampai akar; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan banyaknya pembagi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menurunkan rumus banyaknya pembagi positif τ(n) = Π(e_i + 1) dari faktorisasi prima n.</p>
 
   <details>
   <summary><h3>A. Mengapa cukup sampai akar</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 3.1 — Mengapa cukup sampai akar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa cukup sampai akar secara tepat dalam rangkaian banyaknya pembagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa cukup sampai akar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengapa cukup sampai akar dalam banyaknya pembagi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa cukup sampai akar dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (mengapa cukup sampai akar) diurai lebih dulu, sebab kekeliruan pada banyaknya pembagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa cukup sampai akar bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa cukup sampai akar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pembagi diambil kasus yang memuat mengapa cukup sampai akar, lalu mengapa cukup sampai akar dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa cukup sampai akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa cukup sampai akar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa cukup sampai akar meletakkan bekal bagi seluruh rangkaian banyaknya pembagi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan banyaknya pembagi dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengapa cukup sampai akar, kekeliruan khas pembaca adalah tertukar antara mengapa cukup sampai akar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menaksir Mengapa cukup sampai akar untuk kasus Banyaknya pembagi (3.1).</p>
+  <h4>Poin bahasan</h4><p>Bahasan memperkuat Mengapa cukup sampai akar di Banyaknya pembagi, disertai rujukan ringkas (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Teorema Dasar Aritmatika pada Mengapa cukup sampai akar menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Untuk bukti Euclid tak berhingga prima pada Mengapa cukup sampai akar, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 3.1: Faktorisasi prima kanonik 57 = 3 · 19; maka banyaknya pembagi positifnya τ(57) = 4 dengan batas uji prima √57 ≈ 7.55. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 91.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Mengapa cukup sampai akar.</p>
+  <h4>Keterkaitan</h4><p>Latihan Mengapa cukup sampai akar menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka 1 sebagai bilangan prima pada Mengapa cukup sampai akar, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 3.2 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian banyaknya pembagi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam banyaknya pembagi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam banyaknya pembagi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam banyaknya pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam banyaknya pembagi. Ruang subbab sebelumnya ("Mengapa cukup sampai akar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengapa cukup sampai akar" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam banyaknya pembagi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 3.2 mencakup kecakapan merumuskan aspek Contoh kasus tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Penjelasan menjabarkan peran Contoh kasus dalam kerangka Banyaknya pembagi menurut (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Lemma Euclid pada Contoh kasus menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 3.2: Faktorisasi prima kanonik 60 = 2^2 · 3 · 5; maka banyaknya pembagi positifnya τ(60) = 12 dengan batas uji prima √60 ≈ 7.75. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 96.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Contoh kasus terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Contoh kasus menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Memasukkan angka 1 sebagai bilangan prima pada Contoh kasus, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 3.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian banyaknya pembagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam banyaknya pembagi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam banyaknya pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pembagi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan banyaknya pembagi dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 3.3 mencakup kecakapan menguraikan aspek Memeriksa hasil tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menyelidiki langkah kerja Memeriksa hasil pada soal Banyaknya pembagi (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Teorema Dasar Aritmatika pada Memeriksa hasil menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 3.3: Faktorisasi prima kanonik 63 = 3^2 · 7; maka banyaknya pembagi positifnya τ(63) = 6 dengan batas uji prima √63 ≈ 7.94. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 101.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Memeriksa hasil terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan Memeriksa hasil berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 3.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian banyaknya pembagi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam banyaknya pembagi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam banyaknya pembagi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada banyaknya pembagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pembagi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan banyaknya pembagi dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menentukan Menyimpulkan pada Banyaknya pembagi secara tepat (unit 3.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian ini mengukur struktur Menyimpulkan serta kaitannya pada Banyaknya pembagi (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Fungsi banyak pembagi τ(n) pada Menyimpulkan menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 3.4: Faktorisasi prima kanonik 66 = 2 · 3 · 11; maka banyaknya pembagi positifnya τ(66) = 8 dengan batas uji prima √66 ≈ 8.12. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 106.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan Menyimpulkan berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memasukkan angka 1 sebagai bilangan prima pada Menyimpulkan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 3.5 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian banyaknya pembagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam banyaknya pembagi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam banyaknya pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal banyaknya pembagi untuk dipakai pada bab berikutnya, "Lemma Euclid". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih merumuskan Mencatat hasil untuk kasus Banyaknya pembagi (3.5).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menjelaskan langkah kerja Mencatat hasil pada soal Banyaknya pembagi (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Fungsi banyak pembagi τ(n) pada Mencatat hasil menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 3.5: Faktorisasi prima kanonik 69 = 3 · 23; maka banyaknya pembagi positifnya τ(69) = 4 dengan batas uji prima √69 ≈ 8.31. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 111.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Mencatat hasil terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Tahap Mencatat hasil memperkuat konsistensi notasi antarunit sejak Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Memasukkan angka 1 sebagai bilangan prima pada Mencatat hasil, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Lemma Euclid</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui bila prima membagi hasil kali; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lemma Euclid sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membuktikan Lemma Euclid: jika p prima dan p | ab, maka p | a atau p | b.</p>
 
   <details>
   <summary><h3>A. Bila prima membagi hasil kali</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 4.1 — Bila prima membagi hasil kali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bila prima membagi hasil kali secara tepat dalam rangkaian lemma Euclid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bila prima membagi hasil kali dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bila prima membagi hasil kali dalam lemma Euclid</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bila prima membagi hasil kali sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — bila prima membagi hasil kali — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lemma Euclid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bila prima membagi hasil kali diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bila prima membagi hasil kali pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bila prima membagi hasil kali dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada bila prima membagi hasil kali, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bila prima membagi hasil kali yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bila prima membagi hasil kali dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lemma Euclid. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bila prima membagi hasil kali meletakkan bekal bagi seluruh rangkaian lemma Euclid. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bila prima membagi hasil kali sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bila prima membagi hasil kali rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lemma Euclid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Target utama 4.1: menganalisis gagasan Bila prima membagi hasil kali guna mendukung Lemma Euclid.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menjelaskan langkah kerja Bila prima membagi hasil kali pada soal Lemma Euclid (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Batas uji √n pada Bila prima membagi hasil kali didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Bila prima membagi hasil kali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 4.1: Faktorisasi prima kanonik 72 = 2^3 · 3^2; maka banyaknya pembagi positifnya τ(72) = 12 dengan batas uji prima √72 ≈ 8.49. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 116.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Bila prima membagi hasil kali menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan Bila prima membagi hasil kali berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka 1 sebagai bilangan prima pada Bila prima membagi hasil kali, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 4.2 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian lemma Euclid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam lemma Euclid</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lemma Euclid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lemma Euclid diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lemma Euclid. Ruang subbab sebelumnya ("Bila prima membagi hasil kali") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bila prima membagi hasil kali" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan lemma Euclid dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 4.2 mencakup kecakapan memverifikasi aspek Contoh kasus tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Diskusi membandingkan contoh konkret Contoh kasus sesuai panduan (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Bilangan prima p dalam Contoh kasus ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 4.2: Faktorisasi prima kanonik 75 = 3 · 5^2; maka banyaknya pembagi positifnya τ(75) = 6 dengan batas uji prima √75 ≈ 8.66. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 121.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 4.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian lemma Euclid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam lemma Euclid</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lemma Euclid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lemma Euclid diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lemma Euclid. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan lemma Euclid dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menguraikan Memeriksa hasil untuk kasus Lemma Euclid (4.3).</p>
+  <h4>Poin bahasan</h4><p>Bahasan membandingkan Memeriksa hasil di Lemma Euclid, disertai rujukan ringkas (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas uji √n pada Memeriksa hasil didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Untuk bukti Euclid tak berhingga prima pada Memeriksa hasil, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 4.3: Faktorisasi prima kanonik 78 = 2 · 3 · 13; maka banyaknya pembagi positifnya τ(78) = 8 dengan batas uji prima √78 ≈ 8.83. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 126.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Memeriksa hasil merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Memeriksa hasil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Memasukkan angka 1 sebagai bilangan prima pada Memeriksa hasil, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 4.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian lemma Euclid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam lemma Euclid</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada lemma Euclid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lemma Euclid. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menguraikan Menyimpulkan pada Lemma Euclid secara tepat (unit 4.4).</p>
+  <h4>Poin bahasan</h4><p>Bahasan menjelaskan Menyimpulkan di Lemma Euclid, disertai rujukan ringkas (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Teorema Dasar Aritmatika pada Menyimpulkan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 4.4: Faktorisasi prima kanonik 81 = 3^4; maka banyaknya pembagi positifnya τ(81) = 5 dengan batas uji prima √81 ≈ 9.00. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 131.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Menyimpulkan merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Alur penalaran Menyimpulkan melengkapi keseluruhan rangkaian materi menuju Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 4.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian lemma Euclid. Pada akhir subbab, pembaca sanggup membedakan latihan memfaktorkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lemma Euclid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam lemma Euclid</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memfaktorkan, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — latihan memfaktorkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lemma Euclid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memfaktorkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memfaktorkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lemma Euclid yang memuat latihan memfaktorkan: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada latihan memfaktorkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memfaktorkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memfaktorkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lemma Euclid. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memfaktorkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktorisasi prima unik dan Euclid-Bezout substitusi mundur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 4.5 menuntut kemampuan menjelaskan Latihan memfaktorkan secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi menyelidiki sifat inti Latihan memfaktorkan untuk kebutuhan Lemma Euclid (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan prima p dalam Latihan memfaktorkan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 4.5: Faktorisasi prima kanonik 84 = 2^2 · 3 · 7; maka banyaknya pembagi positifnya τ(84) = 12 dengan batas uji prima √84 ≈ 9.17. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 136.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Latihan memfaktorkan menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Latihan memfaktorkan menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Latihan memfaktorkan.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 4.6 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian lemma Euclid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keprimaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam lemma Euclid</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keprimaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lemma Euclid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lemma Euclid yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini lemma Euclid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memfaktorkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lemma Euclid untuk dipakai pada bab berikutnya, "Teorema dasar aritmatika". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 4.6 mencakup kecakapan menguji aspek Memeriksa keprimaan tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menegaskan langkah kerja Memeriksa keprimaan pada soal Lemma Euclid (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Eksponen p-adik v_p(n) dalam Memeriksa keprimaan mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 4.6: Faktorisasi prima kanonik 87 = 3 · 29; maka banyaknya pembagi positifnya τ(87) = 4 dengan batas uji prima √87 ≈ 9.33. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 141.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Memeriksa keprimaan ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Tahap Memeriksa keprimaan memperkuat konsistensi notasi antarunit sejak Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Teorema dasar aritmatika</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui keberadaan faktorisasi; Ketunggalan faktorisasi; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teorema dasar aritmatika sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merumuskan dan membuktikan keberadaan serta ketunggalan Teorema Dasar Aritmatika (TDA).</p>
 
   <details>
   <summary><h3>A. Keberadaan faktorisasi</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 5.1 — Keberadaan faktorisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keberadaan faktorisasi secara tepat dalam rangkaian teorema dasar aritmatika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keberadaan faktorisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok keberadaan faktorisasi dalam teorema dasar aritmatika</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keberadaan faktorisasi sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (keberadaan faktorisasi) diurai lebih dulu, sebab kekeliruan pada teorema dasar aritmatika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keberadaan faktorisasi diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keberadaan faktorisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keberadaan faktorisasi dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada keberadaan faktorisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keberadaan faktorisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keberadaan faktorisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema dasar aritmatika dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Ketunggalan faktorisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keberadaan faktorisasi meletakkan bekal bagi seluruh rangkaian teorema dasar aritmatika. Ke depan, hasilnya diteruskan ke "Ketunggalan faktorisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keberadaan faktorisasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih memetakan Keberadaan faktorisasi untuk kasus Teorema dasar aritmatika (5.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menelaah struktur Keberadaan faktorisasi serta kaitannya pada Teorema dasar aritmatika (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Teorema Dasar Aritmatika pada Keberadaan faktorisasi menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Keberadaan faktorisasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 5.1: Faktorisasi prima kanonik 90 = 2 · 3^2 · 5; maka banyaknya pembagi positifnya τ(90) = 12 dengan batas uji prima √90 ≈ 9.49. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 146.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Keberadaan faktorisasi bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Keberadaan faktorisasi memberi jembatan logis dari pengantar menuju pendalaman pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Keberadaan faktorisasi.</p>
   </details>
 
   <details>
   <summary><h3>B. Ketunggalan faktorisasi</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 5.2 — Ketunggalan faktorisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketunggalan faktorisasi secara tepat dalam rangkaian teorema dasar aritmatika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketunggalan faktorisasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ketunggalan faktorisasi dalam teorema dasar aritmatika</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketunggalan faktorisasi sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (ketunggalan faktorisasi) diurai lebih dulu, sebab kekeliruan pada teorema dasar aritmatika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketunggalan faktorisasi diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketunggalan faktorisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketunggalan faktorisasi dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada ketunggalan faktorisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketunggalan faktorisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketunggalan faktorisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema dasar aritmatika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Keberadaan faktorisasi") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keberadaan faktorisasi" sebagai bekal masuk; tanpa bekal itu, ketunggalan faktorisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketunggalan faktorisasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 5.2 mencakup kecakapan merumuskan aspek Ketunggalan faktorisasi tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menegaskan langkah kerja Ketunggalan faktorisasi pada soal Teorema dasar aritmatika (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan prima p dalam Ketunggalan faktorisasi ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Ketunggalan faktorisasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 5.2: Faktorisasi prima kanonik 93 = 3 · 31; maka banyaknya pembagi positifnya τ(93) = 4 dengan batas uji prima √93 ≈ 9.64. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 151.</p>
+  <h4>Batas Cakupan</h4><p>Unit Ketunggalan faktorisasi dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Ketunggalan faktorisasi melanjutkan Bab 4 dan langsung dipakai pada pengerjaan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Ketunggalan faktorisasi.</p>
   </details>
 
   <details>
   <summary><h3>C. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 5.3 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian teorema dasar aritmatika. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema dasar aritmatika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam teorema dasar aritmatika</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teorema dasar aritmatika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema dasar aritmatika yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teorema dasar aritmatika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ketunggalan faktorisasi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketunggalan faktorisasi" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Target utama 5.3: memverifikasi gagasan Contoh kasus guna mendukung Teorema dasar aritmatika.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menjelaskan struktur Contoh kasus serta kaitannya pada Teorema dasar aritmatika (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Eksponen p-adik v_p(n) dalam Contoh kasus mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Untuk bukti Euclid tak berhingga prima pada Contoh kasus, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 5.3: Faktorisasi prima kanonik 96 = 2^5 · 3; maka banyaknya pembagi positifnya τ(96) = 12 dengan batas uji prima √96 ≈ 9.80. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 156.</p>
+  <h4>Batas Cakupan</h4><p>Unit Contoh kasus dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 5.4 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teorema dasar aritmatika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teorema dasar aritmatika</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teorema dasar aritmatika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teorema dasar aritmatika diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema dasar aritmatika. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teorema dasar aritmatika dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih mengevaluasi Memeriksa hasil untuk kasus Teorema dasar aritmatika (5.4).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut membedakan langkah kerja Memeriksa hasil pada soal Teorema dasar aritmatika (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Teorema Dasar Aritmatika pada Memeriksa hasil menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Untuk bukti Euclid tak berhingga prima pada Memeriksa hasil, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 5.4: Faktorisasi prima kanonik 99 = 3^2 · 11; maka banyaknya pembagi positifnya τ(99) = 6 dengan batas uji prima √99 ≈ 9.95. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 161.</p>
+  <h4>Batas Cakupan</h4><p>Unit Memeriksa hasil dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Memeriksa hasil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 5.5 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian teorema dasar aritmatika. Pada akhir subbab, pembaca sanggup membedakan memeriksa keprimaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teorema dasar aritmatika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam teorema dasar aritmatika</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa keprimaan) diurai lebih dulu, sebab kekeliruan pada teorema dasar aritmatika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teorema dasar aritmatika yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teorema dasar aritmatika. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teorema dasar aritmatika untuk dipakai pada bab berikutnya, "Faktorisasi contoh bilangan". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa keprimaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 5.5, mahasiswa dapat merumuskan Memeriksa keprimaan di lingkungan Teorema dasar aritmatika.</p>
+  <h4>Poin bahasan</h4><p>Penjelasan menelaah peran Memeriksa keprimaan dalam kerangka Teorema dasar aritmatika menurut (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Batas uji √n pada Memeriksa keprimaan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 5.5: Faktorisasi prima kanonik 102 = 2 · 3 · 17; maka banyaknya pembagi positifnya τ(102) = 8 dengan batas uji prima √102 ≈ 10.10. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 166.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Memeriksa keprimaan merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Memeriksa keprimaan memberi jembatan logis dari pengantar menuju pendalaman pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Faktorisasi contoh bilangan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui contoh bilangan kecil; Contoh bilangan sedang; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan faktorisasi contoh bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Melatih faktorisasi prima kanonik pada berbagai bilangan komposit kecil hingga menengah.</p>
 
   <details>
   <summary><h3>A. Contoh bilangan kecil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 6.1 — Contoh bilangan kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan kecil secara tepat dalam rangkaian faktorisasi contoh bilangan. Pada akhir subbab, pembaca sanggup membedakan contoh bilangan kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam faktorisasi contoh bilangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bilangan kecil dalam faktorisasi contoh bilangan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh bilangan kecil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — contoh bilangan kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktorisasi contoh bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh bilangan kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh bilangan kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorisasi contoh bilangan yang memuat contoh bilangan kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada contoh bilangan kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh bilangan kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh bilangan kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktorisasi contoh bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh bilangan sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh bilangan kecil meletakkan bekal bagi seluruh rangkaian faktorisasi contoh bilangan. Ke depan, hasilnya diteruskan ke "Contoh bilangan sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 6.1 mencakup kecakapan membuktikan aspek Contoh bilangan kecil tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengilustrasikan sifat inti Contoh bilangan kecil untuk kebutuhan Faktorisasi contoh bilangan (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Bilangan prima p dalam Contoh bilangan kecil ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Contoh bilangan kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 6.1: Faktorisasi prima kanonik 105 = 3 · 5 · 7; maka banyaknya pembagi positifnya τ(105) = 8 dengan batas uji prima √105 ≈ 10.25. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 171.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Contoh bilangan kecil merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan Contoh bilangan kecil membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Contoh bilangan kecil.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh bilangan sedang</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 6.2 — Contoh bilangan sedang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bilangan sedang secara tepat dalam rangkaian faktorisasi contoh bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh bilangan sedang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bilangan sedang dalam faktorisasi contoh bilangan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh bilangan sedang dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — contoh bilangan sedang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktorisasi contoh bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bilangan sedang bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh bilangan sedang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktorisasi contoh bilangan diambil kasus yang memuat contoh bilangan sedang, lalu contoh bilangan sedang dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh bilangan sedang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh bilangan sedang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktorisasi contoh bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh bilangan kecil") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan kecil" sebagai bekal masuk; tanpa bekal itu, contoh bilangan sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan faktorisasi contoh bilangan dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menguji Contoh bilangan sedang pada Faktorisasi contoh bilangan secara tepat (unit 6.2).</p>
+  <h4>Poin bahasan</h4><p>Bahasan memeriksa Contoh bilangan sedang di Faktorisasi contoh bilangan, disertai rujukan ringkas (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Teorema Dasar Aritmatika pada Contoh bilangan sedang menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Contoh bilangan sedang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 6.2: Faktorisasi prima kanonik 108 = 2^2 · 3^3; maka banyaknya pembagi positifnya τ(108) = 12 dengan batas uji prima √108 ≈ 10.39. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 176.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Contoh bilangan sedang menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Contoh bilangan sedang menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Contoh bilangan sedang.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 6.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian faktorisasi contoh bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam faktorisasi contoh bilangan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktorisasi contoh bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorisasi contoh bilangan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktorisasi contoh bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh bilangan sedang") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bilangan sedang" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menjelaskan Memeriksa hasil pada Faktorisasi contoh bilangan secara tepat (unit 6.3).</p>
+  <h4>Poin bahasan</h4><p>Bahasan mengilustrasikan Memeriksa hasil di Faktorisasi contoh bilangan, disertai rujukan ringkas (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi banyak pembagi τ(n) pada Memeriksa hasil menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 6.3: Faktorisasi prima kanonik 111 = 3 · 37; maka banyaknya pembagi positifnya τ(111) = 4 dengan batas uji prima √111 ≈ 10.54. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 181.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Memeriksa hasil menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Memeriksa hasil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 6.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian faktorisasi contoh bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam faktorisasi contoh bilangan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktorisasi contoh bilangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorisasi contoh bilangan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktorisasi contoh bilangan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menguji Menyimpulkan untuk kasus Faktorisasi contoh bilangan (6.4).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut memperkuat langkah kerja Menyimpulkan pada soal Faktorisasi contoh bilangan (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Bilangan prima p dalam Menyimpulkan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 6.4: Faktorisasi prima kanonik 114 = 2 · 3 · 19; maka banyaknya pembagi positifnya τ(114) = 8 dengan batas uji prima √114 ≈ 10.68. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 186.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menyimpulkan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Memasukkan angka 1 sebagai bilangan prima pada Menyimpulkan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 6.5 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian faktorisasi contoh bilangan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam faktorisasi contoh bilangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam faktorisasi contoh bilangan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada faktorisasi contoh bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktorisasi contoh bilangan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktorisasi contoh bilangan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktorisasi contoh bilangan untuk dipakai pada bab berikutnya, "Membandingkan dua faktorisasi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan faktorisasi contoh bilangan dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 6.5: mengevaluasi gagasan Mencatat hasil guna mendukung Faktorisasi contoh bilangan.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengilustrasikan sifat inti Mencatat hasil untuk kebutuhan Faktorisasi contoh bilangan (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Lemma Euclid pada Mencatat hasil menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Untuk bukti Euclid tak berhingga prima pada Mencatat hasil, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 6.5: Faktorisasi prima kanonik 117 = 3^2 · 13; maka banyaknya pembagi positifnya τ(117) = 6 dengan batas uji prima √117 ≈ 10.82. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 191.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Mencatat hasil dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Mencatat hasil menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Mencatat hasil.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Membandingkan dua faktorisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui menggunakan ketunggalan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dua faktorisasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan dua bentuk faktorisasi prima untuk mencari FPB (eksponen minimum) dan KPK (eksponen maksimum).</p>
 
   <details>
   <summary><h3>A. Menggunakan ketunggalan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 7.1 — Menggunakan ketunggalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggunakan ketunggalan secara tepat dalam rangkaian membandingkan dua faktorisasi. Pada akhir subbab, pembaca sanggup membedakan menggunakan ketunggalan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dua faktorisasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggunakan ketunggalan dalam membandingkan dua faktorisasi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggunakan ketunggalan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menggunakan ketunggalan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dua faktorisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggunakan ketunggalan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggunakan ketunggalan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggunakan ketunggalan dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada menggunakan ketunggalan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggunakan ketunggalan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggunakan ketunggalan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua faktorisasi. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggunakan ketunggalan meletakkan bekal bagi seluruh rangkaian membandingkan dua faktorisasi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggunakan ketunggalan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggunakan ketunggalan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan dua faktorisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 7.1 mencakup kecakapan menjelaskan aspek Menggunakan ketunggalan tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini mengkritisi struktur Menggunakan ketunggalan serta kaitannya pada Membandingkan dua faktorisasi (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Teorema Dasar Aritmatika pada Menggunakan ketunggalan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Menggunakan ketunggalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 7.1: Faktorisasi prima kanonik 120 = 2^3 · 3 · 5; maka banyaknya pembagi positifnya τ(120) = 16 dengan batas uji prima √120 ≈ 10.95. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 196.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Menggunakan ketunggalan merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Menggunakan ketunggalan memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Menggunakan ketunggalan.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 7.2 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian membandingkan dua faktorisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam membandingkan dua faktorisasi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dua faktorisasi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua faktorisasi. Ruang subbab sebelumnya ("Menggunakan ketunggalan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggunakan ketunggalan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan membandingkan dua faktorisasi dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 7.2, mahasiswa dapat memverifikasi Contoh kasus di lingkungan Membandingkan dua faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut membandingkan langkah kerja Contoh kasus pada soal Membandingkan dua faktorisasi (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Bilangan prima p dalam Contoh kasus ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 7.2: Faktorisasi prima kanonik 123 = 3 · 41; maka banyaknya pembagi positifnya τ(123) = 4 dengan batas uji prima √123 ≈ 11.09. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 201.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Contoh kasus bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Hasil Contoh kasus menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 7.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan dua faktorisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan dua faktorisasi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua faktorisasi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua faktorisasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 7.3, mahasiswa dapat menyusun Memeriksa hasil di lingkungan Membandingkan dua faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut menjelaskan langkah kerja Memeriksa hasil pada soal Membandingkan dua faktorisasi (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Lemma Euclid pada Memeriksa hasil menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 7.3: Faktorisasi prima kanonik 126 = 2 · 3^2 · 7; maka banyaknya pembagi positifnya τ(126) = 12 dengan batas uji prima √126 ≈ 11.22. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 206.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Memeriksa hasil ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Konsep Memeriksa hasil mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 7.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membandingkan dua faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membandingkan dua faktorisasi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua faktorisasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dua faktorisasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menghitung Menyimpulkan pada Membandingkan dua faktorisasi secara tepat (unit 7.4).</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengkritisi sifat inti Menyimpulkan untuk kebutuhan Membandingkan dua faktorisasi (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan prima p dalam Menyimpulkan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 7.4: Faktorisasi prima kanonik 129 = 3 · 43; maka banyaknya pembagi positifnya τ(129) = 4 dengan batas uji prima √129 ≈ 11.36. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 211.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Menyimpulkan dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Menyimpulkan mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 7.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian membandingkan dua faktorisasi. Pada akhir subbab, pembaca sanggup membedakan latihan memfaktorkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membandingkan dua faktorisasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam membandingkan dua faktorisasi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memfaktorkan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — latihan memfaktorkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memfaktorkan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memfaktorkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memfaktorkan dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada latihan memfaktorkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memfaktorkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memfaktorkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dua faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memfaktorkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memfaktorkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan dua faktorisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 7.5 mencakup kecakapan menguraikan aspek Latihan memfaktorkan tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menjabarkan struktur Latihan memfaktorkan serta kaitannya pada Membandingkan dua faktorisasi (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Batas uji √n pada Latihan memfaktorkan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 7.5: Faktorisasi prima kanonik 132 = 2^2 · 3 · 11; maka banyaknya pembagi positifnya τ(132) = 12 dengan batas uji prima √132 ≈ 11.49. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 216.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Latihan memfaktorkan terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Alur penalaran Latihan memfaktorkan melengkapi keseluruhan rangkaian materi menuju Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Latihan memfaktorkan.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 7.6 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian membandingkan dua faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa keprimaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam membandingkan dua faktorisasi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keprimaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dua faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dua faktorisasi yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dua faktorisasi. Ruang subbab sebelumnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memfaktorkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dua faktorisasi untuk dipakai pada bab berikutnya, "Bentuk faktorisasi dan pembagi". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa keprimaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih mengevaluasi Memeriksa keprimaan untuk kasus Membandingkan dua faktorisasi (7.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian ini memperkuat struktur Memeriksa keprimaan serta kaitannya pada Membandingkan dua faktorisasi (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan prima p dalam Memeriksa keprimaan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 7.6: Faktorisasi prima kanonik 135 = 3^3 · 5; maka banyaknya pembagi positifnya τ(135) = 8 dengan batas uji prima √135 ≈ 11.62. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 221.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Memeriksa keprimaan menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Konsep Memeriksa keprimaan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Bentuk faktorisasi dan pembagi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui menyusun semua pembagi; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bentuk faktorisasi dan pembagi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menentukan seluruh daftar pembagi positif suatu bilangan bulat dari bentuk faktorisasi kanoniknya.</p>
 
   <details>
   <summary><h3>A. Menyusun semua pembagi</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 8.1 — Menyusun semua pembagi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun semua pembagi secara tepat dalam rangkaian bentuk faktorisasi dan pembagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun semua pembagi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun semua pembagi dalam bentuk faktorisasi dan pembagi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun semua pembagi dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — menyusun semua pembagi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk faktorisasi dan pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun semua pembagi bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun semua pembagi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk faktorisasi dan pembagi diambil kasus yang memuat menyusun semua pembagi, lalu menyusun semua pembagi dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun semua pembagi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun semua pembagi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk faktorisasi dan pembagi. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun semua pembagi meletakkan bekal bagi seluruh rangkaian bentuk faktorisasi dan pembagi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bentuk faktorisasi dan pembagi dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun semua pembagi, kekeliruan khas pembaca adalah tertukar antara menyusun semua pembagi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 8.1 menuntut kemampuan menentukan Menyusun semua pembagi secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Diskusi memeriksa contoh konkret Menyusun semua pembagi sesuai panduan (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Fungsi banyak pembagi τ(n) pada Menyusun semua pembagi menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Menyusun semua pembagi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 8.1: Faktorisasi prima kanonik 138 = 2 · 3 · 23; maka banyaknya pembagi positifnya τ(138) = 8 dengan batas uji prima √138 ≈ 11.75. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 226.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Menyusun semua pembagi menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Menyusun semua pembagi menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Menyusun semua pembagi.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 8.2 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bentuk faktorisasi dan pembagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bentuk faktorisasi dan pembagi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada bentuk faktorisasi dan pembagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk faktorisasi dan pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun semua pembagi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun semua pembagi" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 8.2 menuntut kemampuan memetakan Contoh kasus secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengilustrasikan sifat inti Contoh kasus untuk kebutuhan Bentuk faktorisasi dan pembagi (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Bilangan prima p dalam Contoh kasus ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 8.2: Faktorisasi prima kanonik 141 = 3 · 47; maka banyaknya pembagi positifnya τ(141) = 4 dengan batas uji prima √141 ≈ 11.87. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 231.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Contoh kasus menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Tahap Contoh kasus memperkuat konsistensi notasi antarunit sejak Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 8.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bentuk faktorisasi dan pembagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bentuk faktorisasi dan pembagi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk faktorisasi dan pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk faktorisasi dan pembagi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk faktorisasi dan pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Target utama 8.3: menaksir gagasan Memeriksa hasil guna mendukung Bentuk faktorisasi dan pembagi.</p>
+  <h4>Poin bahasan</h4><p>Diskusi menjelaskan contoh konkret Memeriksa hasil sesuai panduan (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Fungsi banyak pembagi τ(n) pada Memeriksa hasil menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 8.3: Faktorisasi prima kanonik 144 = 2^4 · 3^2; maka banyaknya pembagi positifnya τ(144) = 15 dengan batas uji prima √144 ≈ 12.00. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 236.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Memeriksa hasil ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Memeriksa hasil melanjutkan Bab 7 dan langsung dipakai pada pengerjaan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 8.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bentuk faktorisasi dan pembagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bentuk faktorisasi dan pembagi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk faktorisasi dan pembagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk faktorisasi dan pembagi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk faktorisasi dan pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bentuk faktorisasi dan pembagi dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Target utama 8.4: menganalisis gagasan Menyimpulkan guna mendukung Bentuk faktorisasi dan pembagi.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini mengilustrasikan struktur Menyimpulkan serta kaitannya pada Bentuk faktorisasi dan pembagi (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Batas uji √n pada Menyimpulkan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 8.4: Faktorisasi prima kanonik 147 = 3 · 7^2; maka banyaknya pembagi positifnya τ(147) = 6 dengan batas uji prima √147 ≈ 12.12. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 241.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menyimpulkan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 8.5 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian bentuk faktorisasi dan pembagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa keprimaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam bentuk faktorisasi dan pembagi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keprimaan sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — memeriksa keprimaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk faktorisasi dan pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keprimaan diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keprimaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keprimaan dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada memeriksa keprimaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keprimaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keprimaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk faktorisasi dan pembagi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bentuk faktorisasi dan pembagi untuk dipakai pada bab berikutnya, "Bilangan prima tak berhingga". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keprimaan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 8.5, mahasiswa dapat menganalisis Memeriksa keprimaan di lingkungan Bentuk faktorisasi dan pembagi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi merinci sifat inti Memeriksa keprimaan untuk kebutuhan Bentuk faktorisasi dan pembagi (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Batas uji √n pada Memeriksa keprimaan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 8.5: Faktorisasi prima kanonik 150 = 2 · 3 · 5^2; maka banyaknya pembagi positifnya τ(150) = 12 dengan batas uji prima √150 ≈ 12.25. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 246.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Memeriksa keprimaan.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Memeriksa keprimaan memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Bilangan prima tak berhingga</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui bukti Euclid; Contoh gagasan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan prima tak berhingga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membuktikan secara klasik (bukti Euclid) bahwa banyaknya bilangan prima adalah tak berhingga.</p>
 
   <details>
   <summary><h3>A. Bukti Euclid</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 9.1 — Bukti Euclid.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukti Euclid secara tepat dalam rangkaian bilangan prima tak berhingga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bukti Euclid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti Euclid dalam bilangan prima tak berhingga</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bukti Euclid dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (bukti Euclid) diurai lebih dulu, sebab kekeliruan pada bilangan prima tak berhingga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bukti Euclid bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bukti Euclid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan prima tak berhingga diambil kasus yang memuat bukti Euclid, lalu bukti Euclid dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bukti Euclid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bukti Euclid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan prima tak berhingga. Ruang subbab berikutnya ("Contoh gagasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bukti Euclid meletakkan bekal bagi seluruh rangkaian bilangan prima tak berhingga. Ke depan, hasilnya diteruskan ke "Contoh gagasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bilangan prima tak berhingga dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Target utama 9.1: menguraikan gagasan Bukti Euclid guna mendukung Bilangan prima tak berhingga.</p>
+  <h4>Poin bahasan</h4><p>Penjelasan memperkuat peran Bukti Euclid dalam kerangka Bilangan prima tak berhingga menurut (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Batas uji √n pada Bukti Euclid didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Bukti Euclid.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 9.1: Faktorisasi prima kanonik 153 = 3^2 · 17; maka banyaknya pembagi positifnya τ(153) = 6 dengan batas uji prima √153 ≈ 12.37. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 251.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Bukti Euclid terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Latihan Bukti Euclid menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Bukti Euclid.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh gagasan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 9.2 — Contoh gagasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh gagasan secara tepat dalam rangkaian bilangan prima tak berhingga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh gagasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh gagasan dalam bilangan prima tak berhingga</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh gagasan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — contoh gagasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan prima tak berhingga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh gagasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh gagasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan prima tak berhingga yang memuat contoh gagasan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada contoh gagasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh gagasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh gagasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan prima tak berhingga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti Euclid") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti Euclid" sebagai bekal masuk; tanpa bekal itu, contoh gagasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 9.2, mahasiswa dapat menaksir Contoh gagasan di lingkungan Bilangan prima tak berhingga.</p>
+  <h4>Poin bahasan</h4><p>Bahasan mengilustrasikan Contoh gagasan di Bilangan prima tak berhingga, disertai rujukan ringkas (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Fungsi banyak pembagi τ(n) pada Contoh gagasan menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Contoh gagasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 9.2: Faktorisasi prima kanonik 156 = 2^2 · 3 · 13; maka banyaknya pembagi positifnya τ(156) = 12 dengan batas uji prima √156 ≈ 12.49. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 256.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Contoh gagasan dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Contoh gagasan memberi jembatan logis dari pengantar menuju pendalaman pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Contoh gagasan.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 9.3 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bilangan prima tak berhingga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bilangan prima tak berhingga</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan prima tak berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan prima tak berhingga. Ruang subbab sebelumnya ("Contoh gagasan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh gagasan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 9.3 menuntut kemampuan menguraikan Memeriksa hasil secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Bahasan menjelaskan Memeriksa hasil di Bilangan prima tak berhingga, disertai rujukan ringkas (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Bilangan prima p dalam Memeriksa hasil ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 9.3: Faktorisasi prima kanonik 159 = 3 · 53; maka banyaknya pembagi positifnya τ(159) = 4 dengan batas uji prima √159 ≈ 12.61. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 261.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Memeriksa hasil menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Memeriksa hasil mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Memasukkan angka 1 sebagai bilangan prima pada Memeriksa hasil, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 9.4 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bilangan prima tak berhingga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bilangan prima tak berhingga</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan prima tak berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan prima tak berhingga. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 9.4: membuktikan gagasan Menyimpulkan guna mendukung Bilangan prima tak berhingga.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini merinci struktur Menyimpulkan serta kaitannya pada Bilangan prima tak berhingga (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Fungsi banyak pembagi τ(n) pada Menyimpulkan menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 9.4: Faktorisasi prima kanonik 162 = 2 · 3^4; maka banyaknya pembagi positifnya τ(162) = 10 dengan batas uji prima √162 ≈ 12.73. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 266.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Menyimpulkan menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Konsep Menyimpulkan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 9.5 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bilangan prima tak berhingga. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan prima tak berhingga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam bilangan prima tak berhingga</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada bilangan prima tak berhingga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan prima tak berhingga diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan prima tak berhingga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan prima tak berhingga untuk dipakai pada bab berikutnya, "Pohon faktor". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan bilangan prima tak berhingga dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menguji Mencatat hasil untuk kasus Bilangan prima tak berhingga (9.5).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut merinci langkah kerja Mencatat hasil pada soal Bilangan prima tak berhingga (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Eksponen p-adik v_p(n) dalam Mencatat hasil mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Untuk bukti Euclid tak berhingga prima pada Mencatat hasil, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 9.5: Faktorisasi prima kanonik 165 = 3 · 5 · 11; maka banyaknya pembagi positifnya τ(165) = 8 dengan batas uji prima √165 ≈ 12.85. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 271.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Mencatat hasil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Mencatat hasil.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Pohon faktor</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon faktor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menggunakan pohon faktor secara sistematis dan membuktikan bahwa hasil akhirnya selalu identik.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 10.1 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon faktor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pohon faktor</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon faktor diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon faktor. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pohon faktor. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan pohon faktor dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Target utama 10.1: membandingkan gagasan Contoh kasus guna mendukung Pohon faktor.</p>
+  <h4>Poin bahasan</h4><p>Diskusi mengkritisi contoh konkret Contoh kasus sesuai panduan (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Teorema Dasar Aritmatika pada Contoh kasus menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 10.1: Faktorisasi prima kanonik 168 = 2^3 · 3 · 7; maka banyaknya pembagi positifnya τ(168) = 16 dengan batas uji prima √168 ≈ 12.96. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 276.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Contoh kasus menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 10.2 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon faktor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pohon faktor</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pohon faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon faktor diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon faktor. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan pohon faktor dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 10.2, mahasiswa dapat menaksir Memeriksa hasil di lingkungan Pohon faktor.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini memperkuat struktur Memeriksa hasil serta kaitannya pada Pohon faktor (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Fungsi banyak pembagi τ(n) pada Memeriksa hasil menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 10.2: Faktorisasi prima kanonik 171 = 3^2 · 19; maka banyaknya pembagi positifnya τ(171) = 6 dengan batas uji prima √171 ≈ 13.08. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 281.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Memeriksa hasil merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Tahap Memeriksa hasil memperkuat konsistensi notasi antarunit sejak Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 10.3 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon faktor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pohon faktor</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pohon faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon faktor. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pohon faktor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 10.3, mahasiswa dapat menjelaskan Menyimpulkan di lingkungan Pohon faktor.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengaitkan sifat inti Menyimpulkan untuk kebutuhan Pohon faktor (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan prima p dalam Menyimpulkan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Untuk bukti Euclid tak berhingga prima pada Menyimpulkan, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 10.3: Faktorisasi prima kanonik 174 = 2 · 3 · 29; maka banyaknya pembagi positifnya τ(174) = 8 dengan batas uji prima √174 ≈ 13.19. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 286.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Menyimpulkan bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Menyimpulkan memberi jembatan logis dari pengantar menuju pendalaman pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 10.4 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pohon faktor. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon faktor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pohon faktor</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon faktor diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pohon faktor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan pohon faktor dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 10.4: menguraikan gagasan Mencatat hasil guna mendukung Pohon faktor.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi merinci sifat inti Mencatat hasil untuk kebutuhan Pohon faktor (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Teorema Dasar Aritmatika pada Mencatat hasil menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 10.4: Faktorisasi prima kanonik 177 = 3 · 59; maka banyaknya pembagi positifnya τ(177) = 4 dengan batas uji prima √177 ≈ 13.30. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 291.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Mencatat hasil menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Mencatat hasil melanjutkan Bab 9 dan langsung dipakai pada pengerjaan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Mencatat hasil.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 10.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian pohon faktor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memfaktorkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam pohon faktor</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memfaktorkan, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Istilah penyusunnya — latihan memfaktorkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memfaktorkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memfaktorkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon faktor yang memuat latihan memfaktorkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada latihan memfaktorkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memfaktorkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memfaktorkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon faktor. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memfaktorkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 10.5 menuntut kemampuan menguji Latihan memfaktorkan secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut memperkuat langkah kerja Latihan memfaktorkan pada soal Pohon faktor (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Lemma Euclid pada Latihan memfaktorkan menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 10.5: Faktorisasi prima kanonik 180 = 2^2 · 3^2 · 5; maka banyaknya pembagi positifnya τ(180) = 18 dengan batas uji prima √180 ≈ 13.42. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 296.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Latihan memfaktorkan dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Latihan Latihan memfaktorkan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Latihan memfaktorkan.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 10.6 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian pohon faktor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keprimaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam pohon faktor</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — memeriksa keprimaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon faktor yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon faktor. Ruang subbab sebelumnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memfaktorkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon faktor untuk dipakai pada bab berikutnya, "Kesalahan umum keprimaan". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa keprimaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menghitung Memeriksa keprimaan pada Pohon faktor secara tepat (unit 10.6).</p>
+  <h4>Poin bahasan</h4><p>Penjelasan mengaitkan peran Memeriksa keprimaan dalam kerangka Pohon faktor menurut (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Teorema Dasar Aritmatika pada Memeriksa keprimaan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 10.6: Faktorisasi prima kanonik 183 = 3 · 61; maka banyaknya pembagi positifnya τ(183) = 4 dengan batas uji prima √183 ≈ 13.53. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 301.</p>
+  <h4>Batas Cakupan</h4><p>Unit Memeriksa keprimaan dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Memeriksa keprimaan mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan umum keprimaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui menganggap satu sebagai prima; Berhenti menguji terlalu cepat; Menyimpulkan ketunggalan tanpa lemma; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum keprimaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedah kesalahan umum seperti menganggap 1 prima atau berhenti menguji pembagi terlalu cepat.</p>
 
   <details>
   <summary><h3>A. Menganggap satu sebagai prima</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 11.1 — Menganggap satu sebagai prima.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap satu sebagai prima secara tepat dalam rangkaian kesalahan umum keprimaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menganggap satu sebagai prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganggap satu sebagai prima dalam kesalahan umum keprimaan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menganggap satu sebagai prima sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menganggap satu sebagai prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keprimaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menganggap satu sebagai prima diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menganggap satu sebagai prima pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menganggap satu sebagai prima dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada menganggap satu sebagai prima, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menganggap satu sebagai prima yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menganggap satu sebagai prima dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keprimaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Berhenti menguji terlalu cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menganggap satu sebagai prima meletakkan bekal bagi seluruh rangkaian kesalahan umum keprimaan. Ke depan, hasilnya diteruskan ke "Berhenti menguji terlalu cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menganggap satu sebagai prima sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menganggap satu sebagai prima rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum keprimaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup membandingkan Menganggap satu sebagai prima pada Kesalahan umum keprimaan secara tepat (unit 11.1).</p>
+  <h4>Poin bahasan</h4><p>Bahasan membedakan Menganggap satu sebagai prima di Kesalahan umum keprimaan, disertai rujukan ringkas (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Dasar Aritmatika pada Menganggap satu sebagai prima menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Untuk bukti Euclid tak berhingga prima pada Menganggap satu sebagai prima, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 11.1: Faktorisasi prima kanonik 186 = 2 · 3 · 31; maka banyaknya pembagi positifnya τ(186) = 8 dengan batas uji prima √186 ≈ 13.64. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 306.</p>
+  <h4>Batas Cakupan</h4><p>Unit Menganggap satu sebagai prima dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menganggap satu sebagai prima menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Menganggap satu sebagai prima.</p>
   </details>
 
   <details>
   <summary><h3>B. Berhenti menguji terlalu cepat</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 11.2 — Berhenti menguji terlalu cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu berhenti menguji terlalu cepat secara tepat dalam rangkaian kesalahan umum keprimaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok berhenti menguji terlalu cepat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok berhenti menguji terlalu cepat dalam kesalahan umum keprimaan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: berhenti menguji terlalu cepat dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — berhenti menguji terlalu cepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keprimaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada berhenti menguji terlalu cepat bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal berhenti menguji terlalu cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keprimaan diambil kasus yang memuat berhenti menguji terlalu cepat, lalu berhenti menguji terlalu cepat dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data berhenti menguji terlalu cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga berhenti menguji terlalu cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum keprimaan. Ruang subbab sebelumnya ("Menganggap satu sebagai prima") dan subbab berikutnya ("Menyimpulkan ketunggalan tanpa lemma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap satu sebagai prima" sebagai bekal masuk; tanpa bekal itu, berhenti menguji terlalu cepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan ketunggalan tanpa lemma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum keprimaan dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada berhenti menguji terlalu cepat, kekeliruan khas pembaca adalah tertukar antara berhenti menguji terlalu cepat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 11.2: menguraikan gagasan Berhenti menguji terlalu cepat guna mendukung Kesalahan umum keprimaan.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini memperkuat struktur Berhenti menguji terlalu cepat serta kaitannya pada Kesalahan umum keprimaan (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas uji √n pada Berhenti menguji terlalu cepat didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Berhenti menguji terlalu cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 11.2: Faktorisasi prima kanonik 189 = 3^3 · 7; maka banyaknya pembagi positifnya τ(189) = 8 dengan batas uji prima √189 ≈ 13.75. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 311.</p>
+  <h4>Batas Cakupan</h4><p>Unit Berhenti menguji terlalu cepat dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Tahap Berhenti menguji terlalu cepat memperkuat konsistensi notasi antarunit sejak Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Berhenti menguji terlalu cepat.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan ketunggalan tanpa lemma</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 11.3 — Menyimpulkan ketunggalan tanpa lemma.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan ketunggalan tanpa lemma secara tepat dalam rangkaian kesalahan umum keprimaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan ketunggalan tanpa lemma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan ketunggalan tanpa lemma dalam kesalahan umum keprimaan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan ketunggalan tanpa lemma dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan ketunggalan tanpa lemma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keprimaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan ketunggalan tanpa lemma bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan ketunggalan tanpa lemma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keprimaan diambil kasus yang memuat menyimpulkan ketunggalan tanpa lemma, lalu menyimpulkan ketunggalan tanpa lemma dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan ketunggalan tanpa lemma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan ketunggalan tanpa lemma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keprimaan. Ruang subbab sebelumnya ("Berhenti menguji terlalu cepat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Berhenti menguji terlalu cepat" sebagai bekal masuk; tanpa bekal itu, menyimpulkan ketunggalan tanpa lemma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum keprimaan dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan ketunggalan tanpa lemma, kekeliruan khas pembaca adalah tertukar antara menyimpulkan ketunggalan tanpa lemma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 11.3 menuntut kemampuan menguji Menyimpulkan ketunggalan tanpa lemma secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Bahasan menjelaskan Menyimpulkan ketunggalan tanpa lemma di Kesalahan umum keprimaan, disertai rujukan ringkas (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas uji √n pada Menyimpulkan ketunggalan tanpa lemma didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Menyimpulkan ketunggalan tanpa lemma.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 11.3: Faktorisasi prima kanonik 192 = 2^6 · 3; maka banyaknya pembagi positifnya τ(192) = 14 dengan batas uji prima √192 ≈ 13.86. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 316.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Menyimpulkan ketunggalan tanpa lemma ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menyimpulkan ketunggalan tanpa lemma menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memasukkan angka 1 sebagai bilangan prima pada Menyimpulkan ketunggalan tanpa lemma, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 11.4 — Cara memperbaiki.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum keprimaan. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum keprimaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum keprimaan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keprimaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keprimaan diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum keprimaan. Ruang subbab sebelumnya ("Menyimpulkan ketunggalan tanpa lemma") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan ketunggalan tanpa lemma" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum keprimaan dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menganalisis Cara memperbaiki untuk kasus Kesalahan umum keprimaan (11.4).</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengaitkan sifat inti Cara memperbaiki untuk kebutuhan Kesalahan umum keprimaan (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Lemma Euclid pada Cara memperbaiki menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Cara memperbaiki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 11.4: Faktorisasi prima kanonik 195 = 3 · 5 · 13; maka banyaknya pembagi positifnya τ(195) = 8 dengan batas uji prima √195 ≈ 13.96. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 321.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Cara memperbaiki menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Hasil Cara memperbaiki menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Cara memperbaiki.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 11.5 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian kesalahan umum keprimaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa keprimaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum keprimaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam kesalahan umum keprimaan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keprimaan sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (memeriksa keprimaan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum keprimaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keprimaan diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keprimaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keprimaan dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada memeriksa keprimaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keprimaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keprimaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum keprimaan. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum keprimaan untuk dipakai pada bab berikutnya, "Latihan uji prima". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keprimaan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 11.5, mahasiswa dapat mengevaluasi Memeriksa keprimaan di lingkungan Kesalahan umum keprimaan.</p>
+  <h4>Poin bahasan</h4><p>Diskusi menegaskan contoh konkret Memeriksa keprimaan sesuai panduan (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Teorema Dasar Aritmatika pada Memeriksa keprimaan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 11.5: Faktorisasi prima kanonik 198 = 2 · 3^2 · 11; maka banyaknya pembagi positifnya τ(198) = 12 dengan batas uji prima √198 ≈ 14.07. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 326.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Memeriksa keprimaan bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Memeriksa keprimaan menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Latihan uji prima</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui soal kecil; Soal sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan uji prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Paket latihan uji keprimaan hingga √n untuk bilangan dua dan tiga digit.</p>
 
   <details>
   <summary><h3>A. Soal kecil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 12.1 — Soal kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecil secara tepat dalam rangkaian latihan uji prima. Pada akhir subbab, pembaca sanggup membedakan soal kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan uji prima.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kecil dalam latihan uji prima</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kecil, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (soal kecil) diurai lebih dulu, sebab kekeliruan pada latihan uji prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji prima yang memuat soal kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada soal kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji prima. Ruang subbab berikutnya ("Soal sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kecil meletakkan bekal bagi seluruh rangkaian latihan uji prima. Ke depan, hasilnya diteruskan ke "Soal sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Target utama 12.1: mengevaluasi gagasan Soal kecil guna mendukung Latihan uji prima.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menegaskan struktur Soal kecil serta kaitannya pada Latihan uji prima (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Fungsi banyak pembagi τ(n) pada Soal kecil menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Soal kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 12.1: Faktorisasi prima kanonik 201 = 3 · 67; maka banyaknya pembagi positifnya τ(201) = 4 dengan batas uji prima √201 ≈ 14.18. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 331.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Soal kecil menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Soal kecil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Soal kecil.</p>
   </details>
 
   <details>
   <summary><h3>B. Soal sedang</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 12.2 — Soal sedang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sedang secara tepat dalam rangkaian latihan uji prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal sedang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sedang dalam latihan uji prima</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal sedang, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — soal sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal sedang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal sedang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji prima yang memuat soal sedang: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada soal sedang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal sedang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal sedang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecil" sebagai bekal masuk; tanpa bekal itu, soal sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal sedang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 12.2 menuntut kemampuan menyusun Soal sedang secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Bahasan mengaitkan Soal sedang di Latihan uji prima, disertai rujukan ringkas (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Eksponen p-adik v_p(n) dalam Soal sedang mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Soal sedang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 12.2: Faktorisasi prima kanonik 204 = 2^2 · 3 · 17; maka banyaknya pembagi positifnya τ(204) = 12 dengan batas uji prima √204 ≈ 14.28. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 336.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Soal sedang merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Soal sedang menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Soal sedang.</p>
   </details>
 
   <details>
   <summary><h3>C. Soal campuran</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 12.3 — Soal campuran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan uji prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan uji prima</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan uji prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji prima yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji prima. Ruang subbab sebelumnya ("Soal sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Soal campuran untuk kasus Latihan uji prima (12.3).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut mengaitkan langkah kerja Soal campuran pada soal Latihan uji prima (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Batas uji √n pada Soal campuran didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Untuk bukti Euclid tak berhingga prima pada Soal campuran, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 12.3: Faktorisasi prima kanonik 207 = 3^2 · 23; maka banyaknya pembagi positifnya τ(207) = 6 dengan batas uji prima √207 ≈ 14.39. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 341.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Soal campuran menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Konsep Soal campuran mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Soal campuran.</p>
   </details>
 
   <details>
   <summary><h3>D. Pembahasan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 12.4 — Pembahasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan uji prima. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan uji prima.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan uji prima</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan uji prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 12.4: menaksir gagasan Pembahasan guna mendukung Latihan uji prima.</p>
+  <h4>Poin bahasan</h4><p>Bahasan mengilustrasikan Pembahasan di Latihan uji prima, disertai rujukan ringkas (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Eksponen p-adik v_p(n) dalam Pembahasan mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Untuk bukti Euclid tak berhingga prima pada Pembahasan, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 12.4: Faktorisasi prima kanonik 210 = 2 · 3 · 5 · 7; maka banyaknya pembagi positifnya τ(210) = 16 dengan batas uji prima √210 ≈ 14.49. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 346.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Pembahasan ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Pembahasan mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Pembahasan.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 12.5 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan uji prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan uji prima</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan uji prima diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji prima. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan uji prima untuk dipakai pada bab berikutnya, "Latihan faktorisasi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan uji prima dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 12.5 menuntut kemampuan menguji Mencatat hasil secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini mengaitkan struktur Mencatat hasil serta kaitannya pada Latihan uji prima (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Batas uji √n pada Mencatat hasil didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 12.5: Faktorisasi prima kanonik 213 = 3 · 71; maka banyaknya pembagi positifnya τ(213) = 4 dengan batas uji prima √213 ≈ 14.59. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 351.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Mencatat hasil ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Tahap Mencatat hasil memperkuat konsistensi notasi antarunit sejak Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Mencatat hasil.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan faktorisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui soal bilangan majemuk; Soal bentuk pangkat; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan faktorisasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Paket latihan menuliskan faktorisasi prima kanonik lengkap dengan eksponen.</p>
 
   <details>
   <summary><h3>A. Soal bilangan majemuk</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 13.1 — Soal bilangan majemuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bilangan majemuk secara tepat dalam rangkaian latihan faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal bilangan majemuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bilangan majemuk dalam latihan faktorisasi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal bilangan majemuk dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — soal bilangan majemuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal bilangan majemuk bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal bilangan majemuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan faktorisasi diambil kasus yang memuat soal bilangan majemuk, lalu soal bilangan majemuk dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal bilangan majemuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal bilangan majemuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal bentuk pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal bilangan majemuk meletakkan bekal bagi seluruh rangkaian latihan faktorisasi. Ke depan, hasilnya diteruskan ke "Soal bentuk pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan faktorisasi dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 13.1 menuntut kemampuan menaksir Soal bilangan majemuk secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini membedakan struktur Soal bilangan majemuk serta kaitannya pada Latihan faktorisasi (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Teorema Dasar Aritmatika pada Soal bilangan majemuk menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Soal bilangan majemuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 13.1: Faktorisasi prima kanonik 216 = 2^3 · 3^3; maka banyaknya pembagi positifnya τ(216) = 16 dengan batas uji prima √216 ≈ 14.70. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 356.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Soal bilangan majemuk bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan Soal bilangan majemuk membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Soal bilangan majemuk.</p>
   </details>
 
   <details>
   <summary><h3>B. Soal bentuk pangkat</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 13.2 — Soal bentuk pangkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bentuk pangkat secara tepat dalam rangkaian latihan faktorisasi. Pada akhir subbab, pembaca sanggup membedakan soal bentuk pangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan faktorisasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bentuk pangkat dalam latihan faktorisasi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal bentuk pangkat dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (soal bentuk pangkat) diurai lebih dulu, sebab kekeliruan pada latihan faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal bentuk pangkat bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal bentuk pangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan faktorisasi diambil kasus yang memuat soal bentuk pangkat, lalu soal bentuk pangkat dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal bentuk pangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal bentuk pangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan faktorisasi. Ruang subbab sebelumnya ("Soal bilangan majemuk") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bilangan majemuk" sebagai bekal masuk; tanpa bekal itu, soal bentuk pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan faktorisasi dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 13.2 mencakup kecakapan merumuskan aspek Soal bentuk pangkat tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Diskusi menjelaskan contoh konkret Soal bentuk pangkat sesuai panduan (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Eksponen p-adik v_p(n) dalam Soal bentuk pangkat mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Soal bentuk pangkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 13.2: Faktorisasi prima kanonik 219 = 3 · 73; maka banyaknya pembagi positifnya τ(219) = 4 dengan batas uji prima √219 ≈ 14.80. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 361.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Soal bentuk pangkat ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan Soal bentuk pangkat membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Soal bentuk pangkat.</p>
   </details>
 
   <details>
   <summary><h3>C. Soal campuran</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 13.3 — Soal campuran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan faktorisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan faktorisasi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan faktorisasi diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal bentuk pangkat") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bentuk pangkat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan faktorisasi dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 13.3, mahasiswa dapat menjelaskan Soal campuran di lingkungan Latihan faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Bahasan mengilustrasikan Soal campuran di Latihan faktorisasi, disertai rujukan ringkas (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Lemma Euclid pada Soal campuran menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Soal campuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 13.3: Faktorisasi prima kanonik 222 = 2 · 3 · 37; maka banyaknya pembagi positifnya τ(222) = 8 dengan batas uji prima √222 ≈ 14.90. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 366.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Soal campuran.</p>
+  <h4>Keterkaitan</h4><p>Konsep Soal campuran mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Soal campuran.</p>
   </details>
 
   <details>
   <summary><h3>D. Pembahasan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 13.4 — Pembahasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan faktorisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan faktorisasi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan faktorisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan faktorisasi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan faktorisasi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Pembahasan untuk kasus Latihan faktorisasi (13.4).</p>
+  <h4>Poin bahasan</h4><p>Bahasan menegaskan Pembahasan di Latihan faktorisasi, disertai rujukan ringkas (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Bilangan prima p dalam Pembahasan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Pembahasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 13.4: Faktorisasi prima kanonik 225 = 3^2 · 5^2; maka banyaknya pembagi positifnya τ(225) = 9 dengan batas uji prima √225 ≈ 15.00. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 371.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Pembahasan bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Alur penalaran Pembahasan melengkapi keseluruhan rangkaian materi menuju Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memasukkan angka 1 sebagai bilangan prima pada Pembahasan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 13.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian latihan faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memfaktorkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam latihan faktorisasi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memfaktorkan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (latihan memfaktorkan) diurai lebih dulu, sebab kekeliruan pada latihan faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memfaktorkan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memfaktorkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memfaktorkan dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada latihan memfaktorkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memfaktorkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memfaktorkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan faktorisasi. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memfaktorkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memfaktorkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan faktorisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 13.5 menuntut kemampuan membandingkan Latihan memfaktorkan secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Penjelasan membedakan peran Latihan memfaktorkan dalam kerangka Latihan faktorisasi menurut (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Fungsi banyak pembagi τ(n) pada Latihan memfaktorkan menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 13.5: Faktorisasi prima kanonik 228 = 2^2 · 3 · 19; maka banyaknya pembagi positifnya τ(228) = 12 dengan batas uji prima √228 ≈ 15.10. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 376.</p>
+  <h4>Batas Cakupan</h4><p>Unit Latihan memfaktorkan dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Kerangka Latihan memfaktorkan menyatukan definisi awal dengan persoalan terpadu di Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Latihan memfaktorkan.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 13.6 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian latihan faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa keprimaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam latihan faktorisasi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keprimaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan faktorisasi yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memfaktorkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan faktorisasi untuk dipakai pada bab berikutnya, "Soal cerita pengelompokan barang". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih membandingkan Memeriksa keprimaan untuk kasus Latihan faktorisasi (13.6).</p>
+  <h4>Poin bahasan</h4><p>Bahasan memperkuat Memeriksa keprimaan di Latihan faktorisasi, disertai rujukan ringkas (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Lemma Euclid pada Memeriksa keprimaan menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 13.6: Faktorisasi prima kanonik 231 = 3 · 7 · 11; maka banyaknya pembagi positifnya τ(231) = 8 dengan batas uji prima √231 ≈ 15.20. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 381.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Memeriksa keprimaan menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Memeriksa keprimaan melanjutkan Bab 12 dan langsung dipakai pada pengerjaan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Soal cerita pengelompokan barang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui membaca data; Memfaktorkan; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pengelompokan barang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Soal cerita mengelompokkan objek secara merata memakai sifat pembagi dan faktorisasi prima.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 14.1 — Membaca data.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita pengelompokan barang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita pengelompokan barang</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada soal cerita pengelompokan barang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pengelompokan barang diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pengelompokan barang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita pengelompokan barang. Ke depan, hasilnya diteruskan ke "Memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita pengelompokan barang dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menaksir Membaca data untuk kasus Soal cerita pengelompokan barang (14.1).</p>
+  <h4>Poin bahasan</h4><p>Penjelasan menegaskan peran Membaca data dalam kerangka Soal cerita pengelompokan barang menurut (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Lemma Euclid pada Membaca data menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Membaca data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 14.1: Faktorisasi prima kanonik 234 = 2 · 3^2 · 13; maka banyaknya pembagi positifnya τ(234) = 12 dengan batas uji prima √234 ≈ 15.30. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 386.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Membaca data menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Membaca data memberi jembatan logis dari pengantar menuju pendalaman pada Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Memasukkan angka 1 sebagai bilangan prima pada Membaca data, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>B. Memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 14.2 — Memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memfaktorkan secara tepat dalam rangkaian soal cerita pengelompokan barang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memfaktorkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memfaktorkan dalam soal cerita pengelompokan barang</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memfaktorkan dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (memfaktorkan) diurai lebih dulu, sebab kekeliruan pada soal cerita pengelompokan barang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memfaktorkan bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memfaktorkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pengelompokan barang diambil kasus yang memuat memfaktorkan, lalu memfaktorkan dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memfaktorkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memfaktorkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pengelompokan barang. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita pengelompokan barang dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memfaktorkan, kekeliruan khas pembaca adalah tertukar antara memfaktorkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 14.2, mahasiswa dapat menguraikan Memfaktorkan di lingkungan Soal cerita pengelompokan barang.</p>
+  <h4>Poin bahasan</h4><p>Penjelasan menjelaskan peran Memfaktorkan dalam kerangka Soal cerita pengelompokan barang menurut (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Lemma Euclid pada Memfaktorkan menyatakan bila p prima membagi a·b, maka p wajib membagi a atau membagi b (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Untuk bukti Euclid tak berhingga prima pada Memfaktorkan, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 14.2: Faktorisasi prima kanonik 237 = 3 · 79; maka banyaknya pembagi positifnya τ(237) = 4 dengan batas uji prima √237 ≈ 15.39. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 391.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Memfaktorkan menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Konsep Memfaktorkan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Memasukkan angka 1 sebagai bilangan prima pada Memfaktorkan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 14.3 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita pengelompokan barang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita pengelompokan barang</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita pengelompokan barang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pengelompokan barang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pengelompokan barang. Ruang subbab sebelumnya ("Memfaktorkan") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memfaktorkan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita pengelompokan barang dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menguji Menyimpulkan untuk kasus Soal cerita pengelompokan barang (14.3).</p>
+  <h4>Poin bahasan</h4><p>Bahasan mengukur Menyimpulkan di Soal cerita pengelompokan barang, disertai rujukan ringkas (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Dasar Aritmatika pada Menyimpulkan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 14.3: Faktorisasi prima kanonik 240 = 2^4 · 3 · 5; maka banyaknya pembagi positifnya τ(240) = 20 dengan batas uji prima √240 ≈ 15.49. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 396.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Menyimpulkan merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan Menyimpulkan membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Memeriksa</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 14.4 — Memeriksa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita pengelompokan barang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita pengelompokan barang</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita pengelompokan barang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pengelompokan barang diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pengelompokan barang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita pengelompokan barang dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Target utama 14.4: membuktikan gagasan Memeriksa guna mendukung Soal cerita pengelompokan barang.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut mengukur langkah kerja Memeriksa pada soal Soal cerita pengelompokan barang (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Batas uji √n pada Memeriksa didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 14.4: Faktorisasi prima kanonik 243 = 3^5; maka banyaknya pembagi positifnya τ(243) = 6 dengan batas uji prima √243 ≈ 15.59. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 401.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Memeriksa menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman Memeriksa mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Memeriksa.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 14.5 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian soal cerita pengelompokan barang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa keprimaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam soal cerita pengelompokan barang</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keprimaan sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (memeriksa keprimaan) diurai lebih dulu, sebab kekeliruan pada soal cerita pengelompokan barang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keprimaan diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keprimaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keprimaan dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada memeriksa keprimaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keprimaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keprimaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pengelompokan barang. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita pengelompokan barang untuk dipakai pada bab berikutnya, "Menaksir banyak pembagi". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keprimaan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menganalisis Memeriksa keprimaan pada Soal cerita pengelompokan barang secara tepat (unit 14.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian ini mengilustrasikan struktur Memeriksa keprimaan serta kaitannya pada Soal cerita pengelompokan barang (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Eksponen p-adik v_p(n) dalam Memeriksa keprimaan mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk bukti Euclid tak berhingga prima pada Memeriksa keprimaan, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 14.5: Faktorisasi prima kanonik 246 = 2 · 3 · 41; maka banyaknya pembagi positifnya τ(246) = 8 dengan batas uji prima √246 ≈ 15.68. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 406.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Memeriksa keprimaan terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Memeriksa keprimaan melanjutkan Bab 13 dan langsung dipakai pada pengerjaan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memasukkan angka 1 sebagai bilangan prima pada Memeriksa keprimaan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Menaksir banyak pembagi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak pembagi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menaksir jumlah pembagi positif dan memeriksa apakah suatu bilangan kuadrat sempurna.</p>
 
   <details>
   <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 15.1 — Contoh pembanding.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir banyak pembagi. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak pembagi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir banyak pembagi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir banyak pembagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak pembagi yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir banyak pembagi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir banyak pembagi. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Target utama 15.1: menguji gagasan Contoh pembanding guna mendukung Menaksir banyak pembagi.</p>
+  <h4>Poin bahasan</h4><p>Penjelasan memeriksa peran Contoh pembanding dalam kerangka Menaksir banyak pembagi menurut (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Eksponen p-adik v_p(n) dalam Contoh pembanding mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Contoh pembanding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 15.1: Faktorisasi prima kanonik 249 = 3 · 83; maka banyaknya pembagi positifnya τ(249) = 4 dengan batas uji prima √249 ≈ 15.78. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 411.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Contoh pembanding ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan Contoh pembanding berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Contoh pembanding.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 15.2 — Memeriksa kewajaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir banyak pembagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir banyak pembagi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak pembagi. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kewajaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir banyak pembagi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Target utama 15.2: menjelaskan gagasan Memeriksa kewajaran guna mendukung Menaksir banyak pembagi.</p>
+  <h4>Poin bahasan</h4><p>Diskusi menelaah contoh konkret Memeriksa kewajaran sesuai panduan (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Fungsi banyak pembagi τ(n) pada Memeriksa kewajaran menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk bukti Euclid tak berhingga prima pada Memeriksa kewajaran, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 15.2: Faktorisasi prima kanonik 252 = 2^2 · 3^2 · 7; maka banyaknya pembagi positifnya τ(252) = 18 dengan batas uji prima √252 ≈ 15.87. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 416.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Memeriksa kewajaran terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Memeriksa kewajaran memberi jembatan logis dari pengantar menuju pendalaman pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Memeriksa kewajaran.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 15.3 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir banyak pembagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir banyak pembagi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir banyak pembagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak pembagi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak pembagi. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih menganalisis Menyimpulkan untuk kasus Menaksir banyak pembagi (15.3).</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi menjabarkan sifat inti Menyimpulkan untuk kebutuhan Menaksir banyak pembagi (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Batas uji √n pada Menyimpulkan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 15.3: Faktorisasi prima kanonik 255 = 3 · 5 · 17; maka banyaknya pembagi positifnya τ(255) = 8 dengan batas uji prima √255 ≈ 15.97. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 421.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Menyimpulkan menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Tahap Menyimpulkan memperkuat konsistensi notasi antarunit sejak Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memasukkan angka 1 sebagai bilangan prima pada Menyimpulkan, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 15.4 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir banyak pembagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir banyak pembagi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak pembagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak pembagi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak pembagi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir banyak pembagi dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 15.4, mahasiswa dapat menyusun Mencatat hasil di lingkungan Menaksir banyak pembagi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi menjelaskan sifat inti Mencatat hasil untuk kebutuhan Menaksir banyak pembagi (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Eksponen p-adik v_p(n) dalam Mencatat hasil mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 15.4: Faktorisasi prima kanonik 258 = 2 · 3 · 43; maka banyaknya pembagi positifnya τ(258) = 8 dengan batas uji prima √258 ≈ 16.06. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 426.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Mencatat hasil dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Konsep Mencatat hasil mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Mencatat hasil.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 15.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian menaksir banyak pembagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memfaktorkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam menaksir banyak pembagi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memfaktorkan, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — latihan memfaktorkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak pembagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memfaktorkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memfaktorkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak pembagi yang memuat latihan memfaktorkan: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada latihan memfaktorkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memfaktorkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memfaktorkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak pembagi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak pembagi untuk dipakai pada bab berikutnya, "Tabel faktorisasi". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memfaktorkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Target utama 15.5: menentukan gagasan Latihan memfaktorkan guna mendukung Menaksir banyak pembagi.</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut memeriksa langkah kerja Latihan memfaktorkan pada soal Menaksir banyak pembagi (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Fungsi banyak pembagi τ(n) pada Latihan memfaktorkan menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 15.5: Faktorisasi prima kanonik 261 = 3^2 · 29; maka banyaknya pembagi positifnya τ(261) = 6 dengan batas uji prima √261 ≈ 16.16. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 431.</p>
+  <h4>Batas Cakupan</h4><p>Fokus Latihan memfaktorkan terbatas pada keprimaan dasar dan Teorema Dasar Aritmatika.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan Latihan memfaktorkan berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Latihan memfaktorkan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Tabel faktorisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui kolom bilangan; Kolom faktorisasi prima; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel faktorisasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Tabel faktorisasi prima kanonik sebagai referensi cepat pemeriksaan mandiri.</p>
 
   <details>
   <summary><h3>A. Kolom bilangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 16.1 — Kolom bilangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bilangan secara tepat dalam rangkaian tabel faktorisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom bilangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom bilangan dalam tabel faktorisasi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom bilangan dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — kolom bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom bilangan bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel faktorisasi diambil kasus yang memuat kolom bilangan, lalu kolom bilangan dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom faktorisasi prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom bilangan meletakkan bekal bagi seluruh rangkaian tabel faktorisasi. Ke depan, hasilnya diteruskan ke "Kolom faktorisasi prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel faktorisasi dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 16.1, mahasiswa dapat menjelaskan Kolom bilangan di lingkungan Tabel faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi menegaskan sifat inti Kolom bilangan untuk kebutuhan Tabel faktorisasi (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Bilangan prima p dalam Kolom bilangan ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Untuk bukti Euclid tak berhingga prima pada Kolom bilangan, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 16.1: Faktorisasi prima kanonik 264 = 2^3 · 3 · 11; maka banyaknya pembagi positifnya τ(264) = 16 dengan batas uji prima √264 ≈ 16.25. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 436.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Kolom bilangan menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Kolom bilangan melanjutkan Bab 15 dan langsung dipakai pada pengerjaan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Kolom bilangan.</p>
   </details>
 
   <details>
   <summary><h3>B. Kolom faktorisasi prima</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 16.2 — Kolom faktorisasi prima.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom faktorisasi prima secara tepat dalam rangkaian tabel faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom faktorisasi prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom faktorisasi prima dalam tabel faktorisasi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom faktorisasi prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (kolom faktorisasi prima) diurai lebih dulu, sebab kekeliruan pada tabel faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom faktorisasi prima bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom faktorisasi prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel faktorisasi diambil kasus yang memuat kolom faktorisasi prima, lalu kolom faktorisasi prima dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom faktorisasi prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom faktorisasi prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom bilangan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bilangan" sebagai bekal masuk; tanpa bekal itu, kolom faktorisasi prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel faktorisasi dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom faktorisasi prima, kekeliruan khas pembaca adalah tertukar antara kolom faktorisasi prima dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 16.2 mencakup kecakapan menyusun aspek Kolom faktorisasi prima tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi membedakan sifat inti Kolom faktorisasi prima untuk kebutuhan Tabel faktorisasi (Rosen, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Eksponen p-adik v_p(n) dalam Kolom faktorisasi prima mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Rosen, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Kolom faktorisasi prima.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 16.2: Faktorisasi prima kanonik 267 = 3 · 89; maka banyaknya pembagi positifnya τ(267) = 4 dengan batas uji prima √267 ≈ 16.34. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 441.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma faktorisasi komputer cepat (RSA/Pollard) di luar Kolom faktorisasi prima menjadi milik Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Gagasan Kolom faktorisasi prima melanjutkan Bab 15 dan langsung dipakai pada pengerjaan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Kolom faktorisasi prima.</p>
   </details>
 
   <details>
   <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 16.3 — Contoh pengisian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel faktorisasi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel faktorisasi diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel faktorisasi. Ruang subbab sebelumnya ("Kolom faktorisasi prima") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom faktorisasi prima" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel faktorisasi dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Kompetensi 16.3 mencakup kecakapan menguraikan aspek Contoh pengisian tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Bahasan menjabarkan Contoh pengisian di Tabel faktorisasi, disertai rujukan ringkas (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Batas uji √n pada Contoh pengisian didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Contoh pengisian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 16.3: Faktorisasi prima kanonik 270 = 2 · 3^3 · 5; maka banyaknya pembagi positifnya τ(270) = 16 dengan batas uji prima √270 ≈ 16.43. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 446.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Contoh pengisian merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Penerapan Contoh pengisian memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Contoh pengisian.</p>
   </details>
 
   <details>
   <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 16.4 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel faktorisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel faktorisasi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel faktorisasi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel faktorisasi. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memfaktorkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Target utama 16.4: menguraikan gagasan Memeriksa hasil guna mendukung Tabel faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menyelidiki struktur Memeriksa hasil serta kaitannya pada Tabel faktorisasi (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan prima p dalam Memeriksa hasil ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 16.4: Faktorisasi prima kanonik 273 = 3 · 7 · 13; maka banyaknya pembagi positifnya τ(273) = 8 dengan batas uji prima √273 ≈ 16.52. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 451.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Alur penalaran Memeriksa hasil melengkapi keseluruhan rangkaian materi menuju Buku 03 (Keterbagian, Keprimaan, dan Faktorisasi).</p>
+  <h4>Kesalahan umum</h4><p>Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan memfaktorkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 16.5 — Latihan memfaktorkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memfaktorkan secara tepat dalam rangkaian tabel faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memfaktorkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memfaktorkan dalam tabel faktorisasi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memfaktorkan dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — latihan memfaktorkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memfaktorkan bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memfaktorkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel faktorisasi diambil kasus yang memuat latihan memfaktorkan, lalu latihan memfaktorkan dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memfaktorkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memfaktorkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel faktorisasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memfaktorkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel faktorisasi dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan memfaktorkan, kekeliruan khas pembaca adalah tertukar antara latihan memfaktorkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Latihan memfaktorkan untuk kasus Tabel faktorisasi (16.5).</p>
+  <h4>Poin bahasan</h4><p>Penjelasan mengilustrasikan peran Latihan memfaktorkan dalam kerangka Tabel faktorisasi menurut (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Dasar Aritmatika pada Latihan memfaktorkan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Latihan memfaktorkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 16.5: Faktorisasi prima kanonik 276 = 2^2 · 3 · 23; maka banyaknya pembagi positifnya τ(276) = 12 dengan batas uji prima √276 ≈ 16.61. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 456.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan Latihan memfaktorkan menghindari analisis kompleks serta hipotesis Riemann.</p>
+  <h4>Keterkaitan</h4><p>Tahap Latihan memfaktorkan memperkuat konsistensi notasi antarunit sejak Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Latihan memfaktorkan.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 16.6 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian tabel faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa keprimaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam tabel faktorisasi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keprimaan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keprimaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keprimaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keprimaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel faktorisasi yang memuat memeriksa keprimaan: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada memeriksa keprimaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keprimaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keprimaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel faktorisasi. Ruang subbab sebelumnya ("Latihan memfaktorkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memfaktorkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel faktorisasi untuk dipakai pada bab berikutnya, "Ketunggalan dan pembuktian". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa keprimaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Target utama 16.6: merumuskan gagasan Memeriksa keprimaan guna mendukung Tabel faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi memeriksa sifat inti Memeriksa keprimaan untuk kebutuhan Tabel faktorisasi (Silverman, 2012, Bab 7).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Fungsi banyak pembagi τ(n) pada Memeriksa keprimaan menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Silverman, 2012, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji pembagian oleh seluruh bilangan prima p ≤ √n; jika tak ada yang membagi habis, simpulkan n prima pada Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 16.6: Faktorisasi prima kanonik 279 = 3^2 · 31; maka banyaknya pembagi positifnya τ(279) = 6 dengan batas uji prima √279 ≈ 16.70. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 461.</p>
+  <h4>Batas Cakupan</h4><p>Unit Memeriksa keprimaan dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Latihan Memeriksa keprimaan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Menganggap dua pohon faktor berbeda untuk bilangan yang sama bisa menghasilkan kumpulan prima berbeda pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Ketunggalan dan pembuktian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketunggalan dan pembuktian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan struktur bukti ketunggalan TDA dan mengapa angka 1 dikecualikan dari bilangan prima.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 17.1 — Contoh kasus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ketunggalan dan pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ketunggalan dan pembuktian</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketunggalan dan pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketunggalan dan pembuktian. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian ketunggalan dan pembuktian. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketunggalan dan pembuktian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 17.1 menuntut kemampuan membandingkan Contoh kasus secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Bahasan memeriksa Contoh kasus di Ketunggalan dan pembuktian, disertai rujukan ringkas (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Batas uji √n pada Contoh kasus didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Untuk bukti Euclid tak berhingga prima pada Contoh kasus, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 17.1: Faktorisasi prima kanonik 282 = 2 · 3 · 47; maka banyaknya pembagi positifnya τ(282) = 8 dengan batas uji prima √282 ≈ 16.79. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 466.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Contoh kasus dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Contoh kasus memberi jembatan logis dari pengantar menuju pendalaman pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Periksa kembali: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 17.2 — Memeriksa hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ketunggalan dan pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ketunggalan dan pembuktian</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada ketunggalan dan pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketunggalan dan pembuktian diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketunggalan dan pembuktian. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan ketunggalan dan pembuktian dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca sanggup menyusun Memeriksa hasil pada Ketunggalan dan pembuktian secara tepat (unit 17.2).</p>
+  <h4>Poin bahasan</h4><p>Bagian berikut mengaitkan langkah kerja Memeriksa hasil pada soal Ketunggalan dan pembuktian (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Teorema Dasar Aritmatika pada Memeriksa hasil menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 17.2: Faktorisasi prima kanonik 285 = 3 · 5 · 19; maka banyaknya pembagi positifnya τ(285) = 8 dengan batas uji prima √285 ≈ 16.88. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 471.</p>
+  <h4>Batas Cakupan</h4><p>Topik fungsi aritmetika multiplikatif penuh di luar Memeriksa hasil ditangani pada rumpun lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Tahap Memeriksa hasil memperkuat konsistensi notasi antarunit sejak Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka 1 sebagai bilangan prima pada Memeriksa hasil, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 17.3 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ketunggalan dan pembuktian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ketunggalan dan pembuktian</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketunggalan dan pembuktian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketunggalan dan pembuktian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 17.3: mengevaluasi gagasan Menyimpulkan guna mendukung Ketunggalan dan pembuktian.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menyelidiki struktur Menyimpulkan serta kaitannya pada Ketunggalan dan pembuktian (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Eksponen p-adik v_p(n) dalam Menyimpulkan mencatat pangkat tertinggi prima p yang membagi habis bilangan bulat n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun pohon faktor dengan urutan cabang bebas lalu urutkan faktor prima menaik untuk menguji ketunggalan Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 17.3: Faktorisasi prima kanonik 288 = 2^5 · 3^2; maka banyaknya pembagi positifnya τ(288) = 18 dengan batas uji prima √288 ≈ 16.97. Tugas mandiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 476.</p>
+  <h4>Batas Cakupan</h4><p>Pohon faktor hitungan sekolah dasar di luar bukti Menyimpulkan merujuk ke Aritmatika Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menyimpulkan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 17.4 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ketunggalan dan pembuktian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ketunggalan dan pembuktian</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada ketunggalan dan pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketunggalan dan pembuktian yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketunggalan dan pembuktian. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keprimaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keprimaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Setelah unit 17.4, mahasiswa dapat membuktikan Mencatat hasil di lingkungan Ketunggalan dan pembuktian.</p>
+  <h4>Poin bahasan</h4><p>Uraian ini menelaah struktur Mencatat hasil serta kaitannya pada Ketunggalan dan pembuktian (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Teorema Dasar Aritmatika pada Mencatat hasil menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Untuk bukti Euclid tak berhingga prima pada Mencatat hasil, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 17.4: Faktorisasi prima kanonik 291 = 3 · 97; maka banyaknya pembagi positifnya τ(291) = 4 dengan batas uji prima √291 ≈ 17.06. Latihan: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 481.</p>
+  <h4>Batas Cakupan</h4><p>Kajian Mencatat hasil bekerja pada bilangan bulat positif lebih dari 1 tanpa domain faktorisasi unik lain.</p>
+  <h4>Keterkaitan</h4><p>Tahap Mencatat hasil memperkuat konsistensi notasi antarunit sejak Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Memasukkan angka 1 sebagai bilangan prima pada Mencatat hasil, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa keprimaan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 17.5 — Memeriksa keprimaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keprimaan secara tepat dalam rangkaian ketunggalan dan pembuktian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa keprimaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keprimaan dalam ketunggalan dan pembuktian</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa keprimaan dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa keprimaan) diurai lebih dulu, sebab kekeliruan pada ketunggalan dan pembuktian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa keprimaan bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa keprimaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketunggalan dan pembuktian diambil kasus yang memuat memeriksa keprimaan, lalu memeriksa keprimaan dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa keprimaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa keprimaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketunggalan dan pembuktian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa keprimaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketunggalan dan pembuktian untuk dipakai pada bab berikutnya, "Kajian kasus pembagi persekutuan dari faktorisasi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan ketunggalan dan pembuktian dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Fokus capaian 17.5 menuntut kemampuan membuktikan Memeriksa keprimaan secara runtut.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengilustrasikan sifat inti Memeriksa keprimaan untuk kebutuhan Ketunggalan dan pembuktian (Burton, 2011, Bab 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Teorema Dasar Aritmatika pada Memeriksa keprimaan menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Burton, 2011, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Ambil min(e_i, f_i) untuk memperoleh FPB dan max(e_i, f_i) untuk memperoleh KPK dari faktorisasi pada Memeriksa keprimaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 17.5: Faktorisasi prima kanonik 294 = 2 · 3 · 7^2; maka banyaknya pembagi positifnya τ(294) = 12 dengan batas uji prima √294 ≈ 17.15. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 486.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Memeriksa keprimaan menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Memeriksa keprimaan memberi jembatan logis dari pengantar menuju pendalaman pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Memeriksa keprimaan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus pembagi persekutuan dari faktorisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Keprimaan dan Teorema Dasar Aritmatika" (Bidang Matematika, cabang Teori Bilangan, kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pembagi persekutuan dari faktorisasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kajian kasus menghitung FPB dan KPK tiga bilangan sekaligus dari faktorisasi kanoniknya.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 18.1 — Membaca data.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus pembagi persekutuan dari faktorisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus pembagi persekutuan dari faktorisasi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembagi persekutuan dari faktorisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagi persekutuan dari faktorisasi yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembagi persekutuan dari faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus pembagi persekutuan dari faktorisasi. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Target utama 18.1: menguraikan gagasan Membaca data guna mendukung Kajian kasus pembagi persekutuan dari faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengkritisi sifat inti Membaca data untuk kebutuhan Kajian kasus pembagi persekutuan dari faktorisasi (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Teorema Dasar Aritmatika pada Membaca data menjamin setiap n lebih dari 1 memiliki faktorisasi prima kanonik tunggal (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Membaca data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 18.1: Faktorisasi prima kanonik 297 = 3^3 · 11; maka banyaknya pembagi positifnya τ(297) = 8 dengan batas uji prima √297 ≈ 17.23. Coba sendiri: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 491.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Membaca data dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Latihan Membaca data menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menukar rumus eksponen min dan max saat mencari FPB serta KPK dari faktorisasi pada Membaca data.</p>
   </details>
 
   <details>
   <summary><h3>B. Menghitung</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 18.2 — Menghitung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus pembagi persekutuan dari faktorisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus pembagi persekutuan dari faktorisasi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembagi persekutuan dari faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagi persekutuan dari faktorisasi yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembagi persekutuan dari faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktorisasi prima unik dan Euclid-Bezout substitusi mundur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Menghitung untuk kasus Kajian kasus pembagi persekutuan dari faktorisasi (18.2).</p>
+  <h4>Poin bahasan</h4><p>Penjelasan mengukur peran Menghitung dalam kerangka Kajian kasus pembagi persekutuan dari faktorisasi menurut (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Bilangan prima p dalam Menghitung ialah bilangan bulat lebih dari 1 yang tepat memiliki dua pembagi positif: 1 dan p (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk bukti Euclid tak berhingga prima pada Menghitung, bentuk N = p₁p₂…p_k + 1 dan tunjukkan faktor primanya di luar daftar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 18.2: Faktorisasi prima kanonik 300 = 2^2 · 3 · 5^2; maka banyaknya pembagi positifnya τ(300) = 18 dengan batas uji prima √300 ≈ 17.32. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 496.</p>
+  <h4>Batas Cakupan</h4><p>Distribusi prima asimtotik tingkat lanjut di luar Menghitung dibahas pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menghitung menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memasukkan angka 1 sebagai bilangan prima pada Menghitung, yang akan merusak sifat ketunggalan Teorema Dasar Aritmatika.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 18.3 — Menyimpulkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pembagi persekutuan dari faktorisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pembagi persekutuan dari faktorisasi</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembagi persekutuan dari faktorisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagi persekutuan dari faktorisasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembagi persekutuan dari faktorisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta didik terlatih mengevaluasi Menyimpulkan untuk kasus Kajian kasus pembagi persekutuan dari faktorisasi (18.3).</p>
+  <h4>Poin bahasan</h4><p>Bahasan merinci Menyimpulkan di Kajian kasus pembagi persekutuan dari faktorisasi, disertai rujukan ringkas (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Batas uji √n pada Menyimpulkan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 ke setiap eksponen faktorisasi lalu kalikan semuanya guna menghitung τ(n) pada Menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 18.3: Faktorisasi prima kanonik 303 = 3 · 101; maka banyaknya pembagi positifnya τ(303) = 4 dengan batas uji prima √303 ≈ 17.41. Soal uji: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 501.</p>
+  <h4>Batas Cakupan</h4><p>Unit Menyimpulkan dirancang agar setiap langkah faktorisasi mudah diverifikasi manual.</p>
+  <h4>Keterkaitan</h4><p>Hasil Menyimpulkan menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Mengira n = p₁p₂…p_k + 1 selalu berupa bilangan prima dalam bukti Euclid pada Menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 18.4 — Menyusun laporan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pembagi persekutuan dari faktorisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pembagi persekutuan dari faktorisasi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pembagi persekutuan dari faktorisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembagi persekutuan dari faktorisasi diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pembagi persekutuan dari faktorisasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus pembagi persekutuan dari faktorisasi dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Target utama 18.4: menguji gagasan Menyusun laporan guna mendukung Kajian kasus pembagi persekutuan dari faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi mengukur sifat inti Menyusun laporan untuk kebutuhan Kajian kasus pembagi persekutuan dari faktorisasi (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Batas uji √n pada Menyusun laporan didasari fakta bahwa setiap bilangan komposit n wajib memiliki faktor prima ≤ √n (Hardy dan Wright, 2008, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Menyusun laporan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 18.4: Faktorisasi prima kanonik 306 = 2 · 3^2 · 17; maka banyaknya pembagi positifnya τ(306) = 12 dengan batas uji prima √306 ≈ 17.49. Uji pemahaman: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 506.</p>
+  <h4>Batas Cakupan</h4><p>Penggunaan komputer skala besar untuk prima raksasa di luar batas Menyusun laporan.</p>
+  <h4>Keterkaitan</h4><p>Latihan Menyusun laporan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Titik rawan: Berhenti melakukan uji pembagian prima sebelum mencapai batas √n pada pemeriksaan Menyusun laporan.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <p><strong>Catatan:</strong> Unit 18.5 — Mencatat hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus pembagi persekutuan dari faktorisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus pembagi persekutuan dari faktorisasi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembagi persekutuan dari faktorisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembagi persekutuan dari faktorisasi. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Keterbagian, Keprimaan, dan Faktorisasi. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pembagi persekutuan dari faktorisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Target utama 18.5: mengevaluasi gagasan Mencatat hasil guna mendukung Kajian kasus pembagi persekutuan dari faktorisasi.</p>
+  <h4>Poin bahasan</h4><p>Cakupan materi menyelidiki sifat inti Mencatat hasil untuk kebutuhan Kajian kasus pembagi persekutuan dari faktorisasi (Niven et al., 1991, Bab 1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Fungsi banyak pembagi τ(n) pada Mencatat hasil menghitung jumlah seluruh pembagi positif n lewat Π(e_i + 1) (Niven et al., 1991, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Bagi n terus menerus oleh prima terkecil 2, 3, 5, … hingga hasil bagi 1 guna memperoleh bentuk kanonik Mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 18.5: Faktorisasi prima kanonik 309 = 3 · 103; maka banyaknya pembagi positifnya τ(309) = 4 dengan batas uji prima √309 ≈ 17.58. Latihan cepat: Tentukan faktorisasi prima kanonik, jumlah pembagi τ(n), dan daftar prima uji hingga √n untuk n = 511.</p>
+  <h4>Batas Cakupan</h4><p>Uraian Mencatat hasil menekankan ketelitian bukti ketunggalan serta uji pembagi hingga akar kuadrat.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan Mencatat hasil berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim: Lupa menambahkan +1 ke setiap eksponen prima saat menghitung τ(n) pada Mencatat hasil.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2><ul>
+<li>Burton, D. M. (2011). <em>Elementary Number Theory</em> (Edisi ke-7). New York: McGraw-Hill.</li>
+<li>Hardy, G. H., &amp; Wright, E. M. (2008). <em>An Introduction to the Theory of Numbers</em> (Edisi ke-6). Oxford: Oxford University Press.</li>
+<li>Niven, I., Zuckerman, H. S., &amp; Montgomery, H. L. (1991). <em>An Introduction to the Theory of Numbers</em> (Edisi ke-5). New York: John Wiley &amp; Sons.</li>
+<li>Rosen, K. H. (2011). <em>Elementary Number Theory and Its Applications</em> (Edisi ke-6). Boston, MA: Addison-Wesley.</li>
+<li>Silverman, J. H. (2012). <em>A Friendly Introduction to Number Theory</em> (Edisi ke-4). Boston, MA: Pearson.</li>
+</ul>
