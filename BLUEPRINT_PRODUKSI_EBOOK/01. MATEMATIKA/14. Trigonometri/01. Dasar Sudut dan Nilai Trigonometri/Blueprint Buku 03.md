@@ -2,4449 +2,2033 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> koordinat lingkaran satuan dan nilai eksak enam fungsi pada sudut istimewa; sifat periodik serta paritas fungsi dan grafiknya menjadi milik Buku 05-07, identitas mendalam menjadi milik Buku 10-13.</p>
+<p><strong>Batas Cakupan:</strong> koordinat lingkaran satuan x² + y² = 1, definisi umum enam fungsi trigonometri pada seluruh kuadran I–IV, nilai eksak sudut istimewa (0°–360°), pola tanda ASTC, penaksiran nilai antara, serta studi kasus vektor gaya pada tiga arah; ukuran sudut dan busur menjadi milik Buku 01, perbandingan segitiga siku-siku menjadi milik Buku 02, sifat periodik serta grafik fungsi menjadi milik Buku 05–07, dan identitas mendalam menjadi milik Buku 10–13.</p>
+
+<p><strong>Daftar Pustaka Utama:</strong></p>
+<ul>
+<li>Abramson, J. (2015). <em>Algebra and Trigonometry</em> (1st ed.). OpenStax College, Rice University. ISBN 978-1-938168-37-6. https://openstax.org/books/algebra-and-trigonometry/pages/index</li>
+<li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-0-8176-3914-3. https://www.abebooks.com/9780817639143/Trigonometry-Gelfand-I.M-Saul-Mark-0817639144/plp</li>
+<li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07175-9. https://www.cengage.com/c/precalculus-mathematics-for-calculus-7e-stewart-redlin-watson/9781305071759</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan lingkaran satuan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui jari-jari satu; Titik pada lingkaran; Contoh titik sudut 60 derajat; Mencatat koordinat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan lingkaran satuan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperluas definisi trigonometri dari segitiga siku-siku (0°–90°) menuju seluruh sudut real menggunakan lingkaran berjari-jari 1.</p>
   <details>
-  <summary><h3>A. Jari-jari satu</h3></summary>
-
+  <summary><h3>A. Definisi lingkaran satuan x² + y² = 1</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan persamaan lingkaran berpusat di titik asal (0, 0) dengan jari-jari tepat 1 satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari satu secara tepat dalam rangkaian gagasan lingkaran satuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jari-jari satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memverifikasi apakah suatu titik (x, y) terletak tepat pada keliling lingkaran satuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jari-jari satu dalam gagasan lingkaran satuan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pusat O(0, 0); jari-jari r = 1; persamaan x² + y² = 1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jari-jari satu dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — jari-jari satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lingkaran satuan adalah tempat kedudukan seluruh titik (x, y) ∈ R² yang berjarak tepat satu satuan dari titik asal (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jari-jari satu bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jari-jari satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kuadratkan absis x dan ordinat y. 2. Jumlahkan x² + y². 3. Titik berada di lingkaran satuan tepat bila hasilnya 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan lingkaran satuan diambil kasus yang memuat jari-jari satu, lalu jari-jari satu dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jari-jari satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jari-jari satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Titik (3/5, −4/5) berada di lingkaran satuan karena 9/25 + 16/25 = 1; sedangkan (1/2, 1/2) tidak (1/4 + 1/4 = 1/2). Latihan: tentukan nilai y positif agar (5/13, y) terletak pada lingkaran satuan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan lingkaran satuan. Ruang subbab berikutnya ("Titik pada lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus hanya pada lingkaran berjari-jari r = 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jari-jari satu meletakkan bekal bagi seluruh rangkaian gagasan lingkaran satuan. Ke depan, hasilnya diteruskan ke "Titik pada lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan lingkaran satuan dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Fondasi bagi definisi koordinat sinus dan kosinus Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jari-jari satu, kekeliruan khas pembaca adalah tertukar antara jari-jari satu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira titik (1, 1) berada pada lingkaran satuan karena x = 1 dan y = 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Titik pada lingkaran</h3></summary>
-
+  <summary><h3>B. Mengapa segitiga siku-siku tidak cukup untuk sudut umum</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keterbatasan Buku 02 saat sudut bernilai 0°, 90°, tumpul, refleks, atau negatif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik pada lingkaran secara tepat dalam rangkaian gagasan lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan titik pada lingkaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan lingkaran satuan.</p>
-
+  <p>Membandingkan kebutuhan definisi koordinat dengan definisi sisi segitiga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok titik pada lingkaran dalam gagasan lingkaran satuan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Segitiga siku-siku hanya memuat θ di antara 0° dan 90°; lingkaran satuan memuat semua θ ∈ R.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik pada lingkaran sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — titik pada lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Definisi trigonometri berbasis segitiga siku-siku tidak dapat memaknai sin 120° atau cos(−45°), sehingga diperlukan lingkaran satuan (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik pada lingkaran diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik pada lingkaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tempatkan sudut θ dalam posisi baku. 2. Cari titik potong sisi akhir dengan x² + y² = 1. 3. Baca koordinatnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik pada lingkaran dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada titik pada lingkaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik pada lingkaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik pada lingkaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sudut 180° memotong lingkaran satuan di (−1, 0), memberi makna jelas bagi sin 180° = 0 dan cos 180° = −1. Latihan: sebutkan titik potong sisi akhir sudut 270° dan 360°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan lingkaran satuan. Ruang subbab sebelumnya ("Jari-jari satu") dan subbab berikutnya ("Contoh titik sudut 60 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang materi konversi derajat–radian (Buku 01).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari satu" sebagai bekal masuk; tanpa bekal itu, titik pada lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh titik sudut 60 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik pada lingkaran sebagai bahan mentahnya.</p>
-
+  <p>Jembatan langsung dari Buku 02 menuju seluruh kuadran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada titik pada lingkaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan lingkaran satuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencoba menggambar segitiga siku-siku bersudut lancip 120°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh titik sudut 60 derajat</h3></summary>
-
+  <summary><h3>C. Panjang busur t tepat sama dengan sudut radian</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan keistimewaan r = 1 sehingga rumus s = rθ runtuh menjadi s = t.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh titik sudut 60 derajat secara tepat dalam rangkaian gagasan lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan contoh titik sudut 60 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan lingkaran satuan.</p>
-
+  <p>Mengaitkan parameter jarak tempuh t sepanjang keliling dengan sudut pusat θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh titik sudut 60 derajat dalam gagasan lingkaran satuan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>r = 1 ⇒ s = 1·t = t; keliling penuh = 2π.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh titik sudut 60 derajat, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — contoh titik sudut 60 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan lingkaran satuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada lingkaran satuan, jarak berarah t yang ditempuh dari titik (1, 0) berlawanan arah jarum jam tepat sama dengan besar sudut pusatnya dalam radian (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh titik sudut 60 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh titik sudut 60 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Mulai dari titik (1, 0). 2. Melangkah sepanjang busur t (CCW untuk positif, CW untuk negatif). 3. Tentukan titik terminal P(t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan lingkaran satuan yang memuat contoh titik sudut 60 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada contoh titik sudut 60 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh titik sudut 60 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh titik sudut 60 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Melangkah sejauh t = π/2 dari (1, 0) berakhir di (0, 1); sejauh t = −π/2 berakhir di (0, −1). Latihan: di titik manakah langkah sejauh t = 3π berakhir?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan lingkaran satuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Titik pada lingkaran") dan subbab berikutnya ("Mencatat koordinat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan formal fungsi periodik t → P(t) diperdalam di Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik pada lingkaran" sebagai bekal masuk; tanpa bekal itu, contoh titik sudut 60 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat koordinat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan Buku 01 Bab 3 dengan lingkaran satuan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh titik sudut 60 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira titik awal pengukuran busur berada di puncak (0, 1).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat koordinat</h3></summary>
-
+  <summary><h3>D. Kesesuaian penuh dengan definisi segitiga siku-siku kuadran I</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa untuk sudut lancip di kuadran I, nilai (x, y) tepat sama dengan (cos θ, sin θ).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat koordinat secara tepat dalam rangkaian gagasan lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan mencatat koordinat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan lingkaran satuan.</p>
-
+  <p>Menurunkan garis tegak lurus dari P(x, y) ke sumbu-x untuk membentuk hipotenusa h = 1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat koordinat dalam gagasan lingkaran satuan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>sin θ = y/1 = y; cos θ = x/1 = x.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat koordinat dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (mencatat koordinat) diurai lebih dulu, sebab kekeliruan pada gagasan lingkaran satuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada kuadran I lingkaran satuan, proyeksi tegak lurus titik P(x, y) ke sumbu-x membentuk segitiga siku-siku bersisi alas x, tinggi y, dan miring 1 (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat koordinat bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat koordinat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tarik garis vertikal dari P(x, y) ke titik (x, 0). 2. Terapkan definisi Buku 02 dengan h = 1. 3. Peroleh cos θ = x dan sin θ = y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan lingkaran satuan diambil kasus yang memuat mencatat koordinat, lalu mencatat koordinat dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat koordinat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat koordinat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada θ = 30° di kuadran I, tinggi segitiga bernilai y = 1/2 dan alas x = √3/2 sehingga P(30°) = (√3/2, 1/2). Latihan: verifikasi x² + y² = 1 untuk titik tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan lingkaran satuan. Ruang subbab sebelumnya ("Contoh titik sudut 60 derajat") dan subbab berikutnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memastikan tidak ada kontradiksi antara Buku 02 dan Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh titik sudut 60 derajat" sebagai bekal masuk; tanpa bekal itu, mencatat koordinat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koordinat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan lingkaran satuan dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambungkan definisi lama ke definisi baru.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat koordinat, kekeliruan khas pembaca adalah tertukar antara mencatat koordinat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar koordinat menjadi (sin θ, cos θ) karena terbiasa mendengar 'sin' lebih dulu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa koordinat titik</h3></summary>
-
+  <summary><h3>E. Peta cakupan 18 bab Buku 03</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan urutan kerja dari definisi koordinat, sudut istimewa kuadran I–IV, tabel eksak, hingga studi kasus vektor gaya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koordinat titik secara tepat dalam rangkaian gagasan lingkaran satuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa koordinat titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menegaskan batas Buku 03 terhadap Buku 05–07 (grafik & periodisitas) dan Buku 10–13 (identitas lanjut).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa koordinat titik dalam gagasan lingkaran satuan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bab 1–4: koordinat; Bab 5–10: sudut istimewa & kuadran; Bab 11–18: tabel, latihan, kasus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koordinat titik sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koordinat titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan lingkaran satuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Buku 03 memfokuskan diri pada nilai eksak enam fungsi trigonometri pada seluruh sudut istimewa 0°–360° dan penerapan komponen vektor (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koordinat titik diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koordinat titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pahami definisi koordinat (Bab 1–4). 2. Kuasai sudut istimewa kuadran I (Bab 5–6). 3. Perluas ke kuadran II–IV lewat sudut acuan (Bab 7–10). 4. Terapkan pada komponen gaya (Bab 15–18).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koordinat titik dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa koordinat titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koordinat titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koordinat titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari sudut 150° dan gaya 100 N, koordinat (−√3/2, 1/2) langsung memberi komponen (−50√3, 50) N! Latihan: sebutkan dua topik yang diserahkan ke Buku 05–07.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan lingkaran satuan. Ruang subbab sebelumnya ("Mencatat koordinat") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Grafik gelombang sinus/kosinus dipelajari pada Buku 05–06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat koordinat" sebagai bekal masuk; tanpa bekal itu, memeriksa koordinat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koordinat titik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian gagasan lingkaran satuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir nilai eksak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam gagasan lingkaran satuan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir nilai eksak dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — menaksir nilai eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir nilai eksak bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir nilai eksak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan lingkaran satuan diambil kasus yang memuat menaksir nilai eksak, lalu menaksir nilai eksak dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir nilai eksak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir nilai eksak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan lingkaran satuan. Ruang subbab sebelumnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa koordinat titik" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan lingkaran satuan untuk dipakai pada bab berikutnya, "Koordinat titik pada lingkaran satuan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan lingkaran satuan dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi orientasi menyeluruh sepanjang Buku 03.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir nilai eksak, kekeliruan khas pembaca adalah tertukar antara menaksir nilai eksak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghafal seluruh 16 baris tabel tanpa memahami simetri kuadran I.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Koordinat titik pada lingkaran satuan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui kosinus sebagai absis; Sinus sebagai ordinat; Contoh sudut 30 derajat; Memeriksa panjang vektor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan koordinat titik pada lingkaran satuan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Melatih penentuan tanda, sumbu simetri, dan perhitungan koordinat (x, y) pada lingkaran satuan x² + y² = 1.</p>
   <details>
-  <summary><h3>A. Kosinus sebagai absis</h3></summary>
-
+  <summary><h3>A. Empat titik kuadrantal utama</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan sudut 0°, 90°, 180°, 270°, dan 360° dengan empat titik potong sumbu koordinat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kosinus sebagai absis secara tepat dalam rangkaian koordinat titik pada lingkaran satuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kosinus sebagai absis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali posisi (1, 0), (0, 1), (−1, 0), dan (0, −1) tanpa ragu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kosinus sebagai absis dalam koordinat titik pada lingkaran satuan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>0°→(1,0); 90°→(0,1); 180°→(−1,0); 270°→(0,−1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kosinus sebagai absis, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — kosinus sebagai absis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koordinat titik pada lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keempat titik potong lingkaran satuan dengan sumbu koordinat menentukan nilai eksak semua sudut kelipatan π/2 (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kosinus sebagai absis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kosinus sebagai absis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Mulai di (1, 0). 2. Berpindah seperempat putaran berlawanan jarum jam untuk tiap tambahan π/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koordinat titik pada lingkaran satuan yang memuat kosinus sebagai absis: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada kosinus sebagai absis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kosinus sebagai absis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kosinus sebagai absis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sudut −π/2 berakhir di (0, −1), sama dengan +3π/2 (270°). Latihan: tentukan koordinat titik lingkaran satuan untuk sudut 5π/2 dan −π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam koordinat titik pada lingkaran satuan. Ruang subbab berikutnya ("Sinus sebagai ordinat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Titik ini tidak berada di dalam kuadran mana pun.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kosinus sebagai absis meletakkan bekal bagi seluruh rangkaian koordinat titik pada lingkaran satuan. Ke depan, hasilnya diteruskan ke "Sinus sebagai ordinat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sinus sebagai ordinat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinus sebagai ordinat secara tepat dalam rangkaian koordinat titik pada lingkaran satuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sinus sebagai ordinat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sinus sebagai ordinat dalam koordinat titik pada lingkaran satuan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sinus sebagai ordinat, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — sinus sebagai ordinat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koordinat titik pada lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sinus sebagai ordinat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sinus sebagai ordinat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koordinat titik pada lingkaran satuan yang memuat sinus sebagai ordinat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada sinus sebagai ordinat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sinus sebagai ordinat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sinus sebagai ordinat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam koordinat titik pada lingkaran satuan. Ruang subbab sebelumnya ("Kosinus sebagai absis") dan subbab berikutnya ("Contoh sudut 30 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kosinus sebagai absis" sebagai bekal masuk; tanpa bekal itu, sinus sebagai ordinat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh sudut 30 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh sudut 30 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 30 derajat secara tepat dalam rangkaian koordinat titik pada lingkaran satuan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sudut 30 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 30 derajat dalam koordinat titik pada lingkaran satuan</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sudut 30 derajat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — contoh sudut 30 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koordinat titik pada lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sudut 30 derajat diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sudut 30 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sudut 30 derajat dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada contoh sudut 30 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sudut 30 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sudut 30 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam koordinat titik pada lingkaran satuan. Ruang subbab sebelumnya ("Sinus sebagai ordinat") dan subbab berikutnya ("Memeriksa panjang vektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinus sebagai ordinat" sebagai bekal masuk; tanpa bekal itu, contoh sudut 30 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang vektor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sudut 30 derajat sebagai bahan mentahnya.</p>
-
+  <p>Dasar nilai sudut kuadrantal pada Bab 5–6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sudut 30 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam koordinat titik pada lingkaran satuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menuliskan koordinat 90° sebagai (1, 0) alih-alih (0, 1).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa panjang vektor</h3></summary>
-
+  <summary><h3>B. Mencari koordinat yang hilang dengan x² + y² = 1</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung x atau y dari satu koordinat diketahui dan informasi kuadran titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang vektor secara tepat dalam rangkaian koordinat titik pada lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan memeriksa panjang vektor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam koordinat titik pada lingkaran satuan.</p>
-
+  <p>Memilih tanda positif atau negatif yang benar dari informasi kuadran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang vektor dalam koordinat titik pada lingkaran satuan</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>y = ±√(1 − x²); x = ±√(1 − y²).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang vektor, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang vektor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koordinat titik pada lingkaran satuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Persamaan x² + y² = 1 menyisakan dua pilihan tanda bagi koordinat kedua, sehingga kuadran titik wajib diketahui untuk menentukan tanda tunggal (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang vektor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang vektor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Kuadratkan koordinat diketahui. 2. Kurangkan dari 1 dan tarik akar. 3. Pilih tanda + atau − sesuai kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koordinat titik pada lingkaran satuan yang memuat memeriksa panjang vektor: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada memeriksa panjang vektor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang vektor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang vektor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Titik di kuadran III dengan x = −3/5 memiliki y = −√(1 − 9/25) = −4/5. Latihan: cari koordinat x bila y = 12/13 dan titik terletak di kuadran II.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam koordinat titik pada lingkaran satuan. Ruang subbab sebelumnya ("Contoh sudut 30 derajat") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila kuadran tidak disebut, tulis kedua nilai ±.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 30 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang vektor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Analog aljabar dari identitas Pythagoras sin²θ + cos²θ = 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa panjang vektor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Otomatis memilih tanda positif saat kuadran berada di II, III, atau IV.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menaksir nilai eksak</h3></summary>
-
+  <summary><h3>C. Simetri terhadap sumbu-x, sumbu-y, dan titik asal</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan pencerminan geometris untuk menemukan tiga titik pasangan dari satu titik P(a, b) di kuadran I.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian koordinat titik pada lingkaran satuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir nilai eksak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan θ di kuadran I dengan π − θ, π + θ, dan 2π − θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam koordinat titik pada lingkaran satuan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>(a, b) → (−a, b), (−a, −b), (a, −b).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir nilai eksak, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — menaksir nilai eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koordinat titik pada lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap titik P(a, b) pada lingkaran satuan memiliki tiga titik cerminan kongruen di tiga kuadran lainnya dengan nilai mutlak koordinat identik (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir nilai eksak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir nilai eksak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cermin sumbu-y: ganti tanda x. 2. Cermin titik asal: ganti tanda keduanya. 3. Cermin sumbu-x: ganti tanda y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koordinat titik pada lingkaran satuan yang memuat menaksir nilai eksak: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada menaksir nilai eksak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir nilai eksak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir nilai eksak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari P(π/6) = (√3/2, 1/2), langsung diperoleh (−√3/2, 1/2) di 5π/6, (−√3/2, −1/2) di 7π/6, dan (√3/2, −1/2) di 11π/6! Latihan: tuliskan keempat titik simetris dari P(√2/2, √2/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini koordinat titik pada lingkaran satuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa panjang vektor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memanfaatkan simetri dasar bidang Kartesius.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa panjang vektor" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koordinat titik pada lingkaran satuan untuk dipakai pada bab berikutnya, "Sinus dan kosinus sebagai koordinat". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci utama Bab 8–10 untuk memperluas nilai kuadran I tanpa menghafal ulang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir nilai eksak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira pencerminan terhadap sumbu-x mengubah tanda x.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Mencari koordinat pada lingkaran berjari-jari umum r</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan titik (x, y) pada x² + y² = r² dengan titik satuan (x/r, y/r).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengubah koordinat sembarang menjadi koordinat ter-normalisasi pada lingkaran satuan.</p>
+  <h4>Poin bahasan</h4>
+  <p>P(x, y) di lingkaran r ⇒ cos θ = x/r, sin θ = y/r.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika sisi akhir sudut θ melalui titik (x, y) ≠ (0, 0) berjarak r = √(x² + y²) dari asal, maka titik potong lingkaran satuannya adalah (x/r, y/r) (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung r = √(x² + y²). 2. Bagi x dan y masing-masing dengan r. 3. Gunakan hasil sebagai (cos θ, sin θ).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Titik (−6, 8) berada pada lingkaran r = √(36 + 64) = 10; titik satuannya (−3/5, 4/5). Latihan: normalisasi titik (7, −24) ke lingkaran satuan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menunjukkan sifat umum tanpa mengubah definisi lingkaran satuan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berguna pada soal komponen gaya dan vektor Bab 15 & 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca langsung sin θ = 8 dan cos θ = −6 tanpa membagi r = 10.</p>
+  </details>
+  <details>
+  <summary><h3>E. Uji batas rentang koordinat −1 ≤ x ≤ 1 dan −1 ≤ y ≤ 1</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan batas tertutup [−1, 1] untuk setiap titik pada lingkaran satuan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyaring nilai x atau y yang mustahil berada pada lingkaran satuan.</p>
+  <h4>Poin bahasan</h4>
+  <p>x² = 1 − y² ≤ 1 ⇒ −1 ≤ x ≤ 1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena kuadrat bilangan real selalu non-negatif (y² ≥ 0), setiap koordinat titik di lingkaran satuan selalu terbatas di [−1, 1] (Abramson, 2015, Bab 7.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa |x| ≤ 1 dan |y| ≤ 1. 2. Bila ada nilai di luar [−1, 1], simpulkan titik tidak ada pada lingkaran satuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Titik dengan absis x = 1,02 tidak mungkin terletak pada lingkaran satuan (karena x² = 1,0404 > 1!). Latihan: sebutkan mana yang mustahil: x = −1, x = −0,99, y = √2, y = −√3/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai ekstrem ±1 tercapai tepat pada sudut kuadrantal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar batas rentang fungsi sin θ dan cos θ di Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap √2 ≈ 1,414 merupakan nilai sah untuk sinus atau kosinus.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Sinus dan kosinus sebagai koordinat</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui hubungan langsung; Contoh sudut 90 derajat; Memeriksa nilai nol dan satu; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sinus dan kosinus sebagai koordinat sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menetapkan definisi umum cos θ = x dan sin θ = y untuk seluruh sudut real θ serta akibat aljabarnya.</p>
   <details>
-  <summary><h3>A. Hubungan langsung</h3></summary>
-
+  <summary><h3>A. Definisi umum cos θ = x dan sin θ = y</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan secara resmi bahwa absis titik lingkaran satuan adalah kosinus dan ordinatnya adalah sinus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan langsung secara tepat dalam rangkaian sinus dan kosinus sebagai koordinat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan langsung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memakai pasangan (cos θ, sin θ) secara konsisten di semua kuadran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hubungan langsung dalam sinus dan kosinus sebagai koordinat</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>P(θ) = (cos θ, sin θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan langsung sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — hubungan langsung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus dan kosinus sebagai koordinat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk sebarang bilangan real θ (dalam radian), bila P(x, y) adalah titik terminal pada lingkaran satuan, maka cos θ = x dan sin θ = y (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan langsung diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan langsung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tentukan posisi sudut θ pada lingkaran satuan. 2. Baca koordinat x sebagai cos θ. 3. Baca koordinat y sebagai sin θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan langsung dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada hubungan langsung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan langsung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan langsung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Karena P(180°) = (−1, 0), langsung diperoleh cos 180° = −1 dan sin 180° = 0. Latihan: tentukan nilai cos 270° dan sin 270°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus dan kosinus sebagai koordinat. Ruang subbab berikutnya ("Contoh sudut 90 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Domain sin dan cos kini mencakup seluruh bilangan real (−∞, ∞).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan langsung meletakkan bekal bagi seluruh rangkaian sinus dan kosinus sebagai koordinat. Ke depan, hasilnya diteruskan ke "Contoh sudut 90 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan langsung sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sudut 90 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 90 derajat secara tepat dalam rangkaian sinus dan kosinus sebagai koordinat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sudut 90 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 90 derajat dalam sinus dan kosinus sebagai koordinat</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sudut 90 derajat sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh sudut 90 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus dan kosinus sebagai koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sudut 90 derajat diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sudut 90 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sudut 90 derajat dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada contoh sudut 90 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sudut 90 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sudut 90 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus dan kosinus sebagai koordinat. Ruang subbab sebelumnya ("Hubungan langsung") dan subbab berikutnya ("Memeriksa nilai nol dan satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan langsung" sebagai bekal masuk; tanpa bekal itu, contoh sudut 90 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai nol dan satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sudut 90 derajat sebagai bahan mentahnya.</p>
-
+  <p>Perluasan penuh dari Buku 02 Bab 3–4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sudut 90 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sinus dan kosinus sebagai koordinat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Tertukar urutan pasangan menjadi (sin θ, cos θ).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa nilai nol dan satu</h3></summary>
-
+  <summary><h3>B. Domain dan daerah hasil (range) pada seluruh R</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa sin dan cos terdefinisi di setiap θ ∈ R dan menghasilkan nilai pada [−1, 1].</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai nol dan satu secara tepat dalam rangkaian sinus dan kosinus sebagai koordinat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa nilai nol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan rentang sudut lancip (0, 1) dari rentang penuh [−1, 1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai nol dalam sinus dan kosinus sebagai koordinat</li>
-    <li>Pokok satu pada subbab ini</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Domain: R; Range: [−1, 1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa nilai nol dan satu, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (memeriksa nilai nol; satu) diurai lebih dulu, sebab kekeliruan pada sinus dan kosinus sebagai koordinat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap sudut θ ∈ R memiliki tepat satu titik terminal pada lingkaran satuan sehingga sin θ dan cos θ terdefinisi di seluruh R dengan nilai di [−1, 1] (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa nilai nol dan satu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa nilai nol dan satu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Uji sembarang input θ (besar/negatif). 2. Cek output selalu berada dalam [−1, 1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus dan kosinus sebagai koordinat yang memuat memeriksa nilai nol: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa nilai nol dan satu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa nilai nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa nilai nol dan satu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tidak ada sudut real θ yang memenuhi sin θ = 1,5 atau cos θ = −1,2. Latihan: periksa apakah persamaan sin θ = −√2/2 memiliki solusi real.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus dan kosinus sebagai koordinat. Ruang subbab sebelumnya ("Contoh sudut 90 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bentuk grafik gelombang sinus/kosinus dibahas di Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 90 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai nol dan satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan tidak adanya asimptot pada sinus dan kosinus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa nilai nol dan satu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira sinus tetap bernilai positif ketika θ menjadi sudut negatif.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Identitas Pythagoras berlaku untuk semua sudut real</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi sin²θ + cos²θ = 1 langsung dari substitusi P(cos θ, sin θ) ke x² + y² = 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sinus dan kosinus sebagai koordinat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung sin θ dari cos θ di kuadran II, III, dan IV dengan tanda akurat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sinus dan kosinus sebagai koordinat</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>cos²θ + sin²θ = 1 ∀ θ ∈ R.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada sinus dan kosinus sebagai koordinat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Substitusi x = cos θ dan y = sin θ ke persamaan lingkaran satuan membuktikan identitas Pythagoras berlaku universal untuk seluruh θ ∈ R (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Substitusi nilai diketahui ke sin²θ + cos²θ = 1. 2. Tarik akar kuadrat. 3. Tentukan tanda +/− berdasarkan kuadran θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika cos θ = −4/5 dan θ di kuadran II (y > 0), maka sin θ = +3/5; bila θ di kuadran III (y < 0), maka sin θ = −3/5! Latihan: cari cos θ bila sin θ = −5/13 dan θ di kuadran IV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus dan kosinus sebagai koordinat. Ruang subbab sebelumnya ("Memeriksa nilai nol dan satu") dan subbab berikutnya ("Mencatat tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup identitas penjumlahan sudut (Buku 11).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nilai nol dan satu" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 2B dengan definisi fungsi Bab 3A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih akar positif secara otomatis pada kuadran III.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda kuadran</h3></summary>
-
+  <summary><h3>D. Sudut koterminal memiliki nilai sinus dan kosinus sama</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa menambahkan 360° (atau 2π) tidak mengubah titik P(x, y).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda kuadran secara tepat dalam rangkaian sinus dan kosinus sebagai koordinat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat tanda kuadran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan reduksi sudut Buku 01 Bab 12 untuk mengevaluasi sudut ratusan derajat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda kuadran dalam sinus dan kosinus sebagai koordinat</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>sin(θ + 2πk) = sin θ; cos(θ + 2πk) = cos θ (k ∈ Z).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat tanda kuadran sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat tanda kuadran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus dan kosinus sebagai koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena θ dan θ + 2πk berbagi titik terminal yang sama pada lingkaran satuan, nilai sinus dan kosinusnya identik (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat tanda kuadran diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat tanda kuadran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Reduksi θ modulo 360° (atau 2π). 2. Baca koordinat titik sisa tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat tanda kuadran dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat tanda kuadran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat tanda kuadran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat tanda kuadran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>cos(750°) = cos(750° − 720°) = cos(30°) = √3/2; sin(−330°) = sin(30°) = 1/2. Latihan: hitung sin(1.170°) dan cos(−9π/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus dan kosinus sebagai koordinat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kajian lengkap sifat periodik dibahas di Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda kuadran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinus dan kosinus sebagai koordinat untuk dipakai pada bab berikutnya, "Tangen sebagai nisbah koordinat". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat tanda kuadran sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung sudut koterminal Buku 01 Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mereduksi sudut dengan modulo 180° alih-alih 360° (mengubah tanda!).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Sudut negatif: bayangan sin(−θ) dan cos(−θ) pada lingkaran satuan</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati simetri pencerminan sumbu-x (Buku 01 Bab 10B) langsung pada koordinat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan aturan tanda cepat untuk sudut negatif.</p>
+  <h4>Poin bahasan</h4>
+  <p>cos(−θ) = cos θ; sin(−θ) = −sin θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik P(−θ) adalah cerminan P(θ) terhadap sumbu-x, sehingga absis (cos) tetap sama dan ordinat (sin) berlawanan tanda (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bila menemukan sudut negatif, pertahankan tanda untuk cos. 2. Keluarkan tanda minus ke depan untuk sin.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>cos(−60°) = cos 60° = 1/2; sin(−60°) = −sin 60° = −√3/2. Latihan: hitung nilai eksak cos(−π/4) dan sin(−π/3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi formal fungsi genap dan ganjil dibahas di Buku 05.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempermudah pengerjaan sudut kuadran IV.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira cos(−θ) juga menjadi −cos θ seperti sinus.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Tangen sebagai nisbah koordinat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui ordinat per absis; Contoh sudut 45 derajat; Memeriksa titik absis nol; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tangen sebagai nisbah koordinat sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperluas tangen dan tiga fungsi resiprokal ke seluruh lingkaran satuan, lengkap dengan identifikasi titik-titik tak terdefinisi.</p>
   <details>
-  <summary><h3>A. Ordinat per absis</h3></summary>
-
+  <summary><h3>A. Definisi umum tan θ = y / x</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan tangen sebagai hasil bagi ordinat dan absis titik terminal pada lingkaran satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ordinat per absis secara tepat dalam rangkaian tangen sebagai nisbah koordinat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ordinat per absis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memaknai tan θ secara geometris sebagai kemiringan (gradien) garis dari asal ke P(θ).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ordinat per absis dalam tangen sebagai nisbah koordinat</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>tan θ = y / x = sin θ / cos θ (syarat x ≠ 0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ordinat per absis, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — ordinat per absis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tangen sebagai nisbah koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada lingkaran satuan, tangen sudut θ didefinisikan sebagai tan θ = y/x selama x = cos θ ≠ 0 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ordinat per absis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ordinat per absis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Baca koordinat (x, y) titik P(θ). 2. Cek bahwa x ≠ 0. 3. Hitung nisbah y/x dan rasionalkan penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tangen sebagai nisbah koordinat yang memuat ordinat per absis: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada ordinat per absis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ordinat per absis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ordinat per absis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk θ = 135° di (−√2/2, √2/2): tan 135° = (√2/2)/(−√2/2) = −1. Latihan: hitung tan 210° langsung dari koordinat (−√3/2, −1/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tangen sebagai nisbah koordinat. Ruang subbab berikutnya ("Contoh sudut 45 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Domain tangen mengecualikan seluruh sudut kelipatan ganjil 90°.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ordinat per absis meletakkan bekal bagi seluruh rangkaian tangen sebagai nisbah koordinat. Ke depan, hasilnya diteruskan ke "Contoh sudut 45 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi definisi Buku 02 Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ordinat per absis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung tan 90° = 1/0 = 0 (salah: pembagian nol tidak terdefinisi!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sudut 45 derajat</h3></summary>
-
+  <summary><h3>B. Sudut-sudut tempat tan θ bernilai 0 vs tak terdefinisi</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan titik potong sumbu-x (y = 0 → tan = 0) dari titik potong sumbu-y (x = 0 → tak terdefinisi).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 45 derajat secara tepat dalam rangkaian tangen sebagai nisbah koordinat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sudut 45 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun daftar sudut nol dan sudut asimptot tangen pada [0°, 360°].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 45 derajat dalam tangen sebagai nisbah koordinat</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>tan θ = 0 di 0°, 180°, 360°; tan θ tak terdefinisi di 90°, 270°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sudut 45 derajat sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — contoh sudut 45 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tangen sebagai nisbah koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Fungsi tan θ bernilai nol tepat saat sin θ = 0 (θ = kπ) dan tidak terdefinisi tepat saat cos θ = 0 (θ = π/2 + kπ) (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sudut 45 derajat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sudut 45 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cek pembilang (y = 0 → hasil 0). 2. Cek penyebut (x = 0 → tak terdefinisi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sudut 45 derajat dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada contoh sudut 45 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sudut 45 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sudut 45 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada θ = 180°, P = (−1, 0) memberi tan 180° = 0/(−1) = 0; pada θ = 270°, P = (0, −1) memberi −1/0 (tak terdefinisi). Latihan: uji status tan 450° dan tan(−180°).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tangen sebagai nisbah koordinat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ordinat per absis") dan subbab berikutnya ("Memeriksa titik absis nol") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asimptot grafik tangen dibahas pada Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ordinat per absis" sebagai bekal masuk; tanpa bekal itu, contoh sudut 45 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik absis nol", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sudut 45 derajat sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rujukan cepat saat mengisi tabel Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sudut 45 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tangen sebagai nisbah koordinat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menukar sudut nol dan sudut tak terdefinisi antara tan θ dan cot θ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa titik absis nol</h3></summary>
-
+  <summary><h3>C. Definisi umum csc θ, sec θ, dan cot θ lewat koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan ketiga fungsi resiprokal langsung dari (x, y) beserta syarat penyebut tak nolnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik absis nol secara tepat dalam rangkaian tangen sebagai nisbah koordinat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik absis nol tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi seluruh sudut kuadrantal di mana masing-masing fungsi tak terdefinisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik absis nol dalam tangen sebagai nisbah koordinat</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>csc θ = 1/y (y ≠ 0); sec θ = 1/x (x ≠ 0); cot θ = x/y (y ≠ 0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik absis nol, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik absis nol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tangen sebagai nisbah koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tiga fungsi resiprokal pada lingkaran satuan adalah csc θ = 1/y, sec θ = 1/x, dan cot θ = x/y dengan domain mengecualikan pembuat nol penyebut masing-masing (Abramson, 2015, Bab 7.4).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik absis nol.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik absis nol, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Gunakan nilai (x, y) dari P(θ). 2. Cek apakah penyebut = 0. 3. Bila tak nol, hitung kebalikan atau nisbah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tangen sebagai nisbah koordinat yang memuat memeriksa titik absis nol: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa titik absis nol baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik absis nol diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik absis nol, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada θ = 90° di (0, 1): csc 90° = 1, sec 90° tak terdefinisi, cot 90° = 0! Latihan: hitung csc, sec, dan cot untuk θ = 180° dan θ = 270°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tangen sebagai nisbah koordinat. Ruang subbab sebelumnya ("Contoh sudut 45 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya mengecualikan titik sumbu yang membuat penyebut nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 45 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa titik absis nol kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi seluruh enam fungsi pada lingkaran satuan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa titik absis nol ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menuliskan cot 90° tak terdefinisi karena menyamakannya dengan tan 90°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Interpretasi geometris garis singgung (tangen) di x = 1</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan panjang segmen vertikal pada garis singgung x = 1 dengan nilai tan θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian tangen sebagai nisbah koordinat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan asal-usul kata 'tangen' (menyinggung) dari geometri lingkaran satuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam tangen sebagai nisbah koordinat</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Garis x = 1 berpotongan dengan sinar θ di titik (1, tan θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tangen sebagai nisbah koordinat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Perpanjangan sinar sudut θ (untuk cos θ ≠ 0) memotong garis singgung vertikal x = 1 tepat di koordinat (1, tan θ) (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gambar garis vertikal x = 1. 2. Perpanjang sinar OP melewati lingkaran sampai memotong x = 1. 3. Tinggi titik potong itu adalah tan θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tangen sebagai nisbah koordinat diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada θ = 45°, sinar memotong garis x = 1 di (1, 1) → tan 45° = 1! Pada θ = 90°, sinar sejajar garis x = 1 sehingga tidak pernah berpotongan (tak terdefinisi!). Latihan: jelaskan secara visual mengapa tan 135° = −1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai nisbah koordinat. Ruang subbab sebelumnya ("Memeriksa titik absis nol") dan subbab berikutnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Visualisasi geometris saja, bukan bukti aljabar baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa titik absis nol" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koordinat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tangen sebagai nisbah koordinat dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi alasan intuitif kuat mengapa tan θ melonjak ke ∞ saat mendekati 90°.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira titik potong selalu jatuh di sisi kanan lingkaran untuk sudut kuadran II.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa koordinat titik</h3></summary>
-
+  <summary><h3>E. Menghitung enam fungsi dari satu rasio dan satu informasi tanda</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penentuan seluruh 6 nilai trigonometri saat diketahui satu rasio (misal tan θ = −3/4) dan satu syarat tanda (misal sin θ > 0).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koordinat titik secara tepat dalam rangkaian tangen sebagai nisbah koordinat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa koordinat titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggabungkan identifikasi kuadran dengan segitiga acuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa koordinat titik dalam tangen sebagai nisbah koordinat</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>tan θ = −3/4 dan sin θ > 0 ⇒ kuadran II ⇒ x = −4/5, y = 3/5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koordinat titik sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koordinat titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tangen sebagai nisbah koordinat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sepasang informasi berupa nilai satu fungsi (bukan ±1) dan tanda fungsi lain (bukan resiprokalnya) secara unik mengunci satu kuadran dan seluruh 6 nilai fungsi (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koordinat titik diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koordinat titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cari kuadran yang memenuhi kedua syarat tanda. 2. Gunakan nilai mutlak rasio untuk membentuk segitiga bantu. 3. Pasang tanda sesuai kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koordinat titik dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa koordinat titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koordinat titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koordinat titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika sec θ = −13/5 dan tan θ > 0, maka cos θ < 0 dan tan θ > 0 → kuadran III! Segitiga bantu (5, 12, 13) memberi sin θ = −12/13, cos θ = −5/13, tan θ = 12/5. Latihan: cari keenam fungsi bila cot θ = −8/15 dan cos θ > 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tangen sebagai nisbah koordinat. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan tanda fungsi kedua konsisten sebelum menulis hasil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa koordinat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koordinat titik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian tangen sebagai nisbah koordinat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir nilai eksak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam tangen sebagai nisbah koordinat</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir nilai eksak sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (menaksir nilai eksak) diurai lebih dulu, sebab kekeliruan pada tangen sebagai nisbah koordinat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir nilai eksak diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir nilai eksak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir nilai eksak dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada menaksir nilai eksak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir nilai eksak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir nilai eksak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tangen sebagai nisbah koordinat. Ruang subbab sebelumnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa koordinat titik" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tangen sebagai nisbah koordinat untuk dipakai pada bab berikutnya, "Sudut 0 30 45 60 dan 90". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir nilai eksak sebagai bahan mentahnya.</p>
-
+  <p>Keterampilan inti latihan Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir nilai eksak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tangen sebagai nisbah koordinat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai tanda dari fungsi pertama untuk semua lima fungsi sisanya.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Sudut 0 30 45 60 dan 90</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui lima sudut dasar; Contoh 45 derajat; Memeriksa pola akar; Mencatat nilai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut 0 30 45 60 dan 90 sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menurunkan nilai eksak sinus dan kosinus untuk kelima sudut istimewa kuadran I langsung dari geometri segitiga sama sisi dan persegi.</p>
   <details>
-  <summary><h3>A. Lima sudut dasar</h3></summary>
-
+  <summary><h3>A. Nilai eksak 0° (0) dan 90° (π/2) dari sumbu</h3></summary>
+  <p><strong>Catatan:</strong> Membaca nilai eksak sudut batas kuadran I langsung dari titik (1, 0) dan (0, 1).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lima sudut dasar secara tepat dalam rangkaian sudut 0 30 45 60 dan 90. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lima sudut dasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengamati pertukaran nilai 0 dan 1 antara sinus dan kosinus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lima sudut dasar dalam sudut 0 30 45 60 dan 90</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>0°: cos=1, sin=0; 90°: cos=0, sin=1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lima sudut dasar sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (lima sudut dasar) diurai lebih dulu, sebab kekeliruan pada sudut 0 30 45 60 dan 90 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kedua sudut batas kuadran I memiliki koordinat lingkaran satuan tepat (1, 0) dan (0, 1) tanpa melibatkan bentuk akar (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lima sudut dasar diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lima sudut dasar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Plot 0° di (1, 0). 2. Plot 90° di (0, 1). 3. Baca x = cos dan y = sin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lima sudut dasar dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada lima sudut dasar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lima sudut dasar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lima sudut dasar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>cos 0° + sin 90° = 1 + 1 = 2; sin 0° · cos 90° = 0. Latihan: hitung 3 sin 90° − 4 cos 0°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut 0 30 45 60 dan 90. Ruang subbab berikutnya ("Contoh 45 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang tabel lengkap enam fungsi (Bab 6).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lima sudut dasar meletakkan bekal bagi seluruh rangkaian sudut 0 30 45 60 dan 90. Ke depan, hasilnya diteruskan ke "Contoh 45 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lima sudut dasar sebagai bahan mentahnya.</p>
-
+  <p>Pelengkap awal bagi sudut 30°, 45°, dan 60°.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada lima sudut dasar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut 0 30 45 60 dan 90. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis sin 0° = 1 dan cos 0° = 0.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh 45 derajat</h3></summary>
-
+  <summary><h3>B. Penurunan nilai eksak 45° (π/4) dari persegi satuan</h3></summary>
+  <p><strong>Catatan:</strong> Membelah persegi bersisi 1 sepanjang diagonalnya untuk memperoleh segitiga siku-siku sama kaki (1, 1, √2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 45 derajat secara tepat dalam rangkaian sudut 0 30 45 60 dan 90. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 45 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Merasionalkan 1/√2 menjadi √2/2.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh 45 derajat dalam sudut 0 30 45 60 dan 90</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>sin 45° = cos 45° = √2/2 ≈ 0,7071; tan 45° = 1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh 45 derajat, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — contoh 45 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut 0 30 45 60 dan 90, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Segitiga siku-siku sama kaki memiliki dua sudut lancip kongruen 45° dengan rasio sisi 1 : 1 : √2 (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh 45 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh 45 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Gambar persegi bersisi 1. 2. Tarik diagonal berpanjang √2. 3. Hitung rasio 1/√2 lalu rasionalkan menjadi √2/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut 0 30 45 60 dan 90 yang memuat contoh 45 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada contoh 45 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh 45 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh 45 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada lingkaran satuan, P(π/4) = (√2/2, √2/2). Cek: (√2/2)² + (√2/2)² = 1/2 + 1/2 = 1! Latihan: hitung nilai eksak 2 sin 45° · cos 45°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut 0 30 45 60 dan 90. Ruang subbab sebelumnya ("Lima sudut dasar") dan subbab berikutnya ("Memeriksa pola akar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: 2(1/2) = 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lima sudut dasar" sebagai bekal masuk; tanpa bekal itu, contoh 45 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pola akar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi acuan semua kelipatan ganjil π/4 di kuadran II–IV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh 45 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa merasionalkan atau salah menguadratkan √2/2 menjadi 1/4.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa pola akar</h3></summary>
-
+  <summary><h3>C. Penurunan nilai eksak 30° (π/6) dan 60° (π/3) dari segitiga sama sisi</h3></summary>
+  <p><strong>Catatan:</strong> Membelah segitiga sama sisi bersisi 2 menjadi dua segitiga siku-siku kongruen (1, √3, 2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pola akar secara tepat dalam rangkaian sudut 0 30 45 60 dan 90. Pada akhir subbab, pembaca sanggup membedakan memeriksa pola akar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut 0 30 45 60 dan 90.</p>
-
+  <p>Membaca nilai sinus, kosinus, dan tangen untuk kedua sudut sekaligus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa pola akar dalam sudut 0 30 45 60 dan 90</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>30°: sin=1/2, cos=√3/2; 60°: sin=√3/2, cos=1/2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa pola akar sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memeriksa pola akar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut 0 30 45 60 dan 90. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Garis tinggi pada segitiga sama sisi bersisi 2 membagi alas menjadi 1 dan memiliki panjang √(2² − 1²) = √3, menghasilkan segitiga baku 30°–60°–90° (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa pola akar diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pola akar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gambar segitiga sama sisi bersisi 2. 2. Tarik garis tinggi tegak lurus alas. 3. Baca rasio untuk 30° (depan 1) dan 60° (depan √3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa pola akar dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa pola akar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa pola akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa pola akar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Perhatikan bahwa sin 30° = cos 60° = 1/2 dan sin 60° = cos 30° = √3/2. Latihan: hitung nilai eksak sin²30° + sin²60° + sin²45°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut 0 30 45 60 dan 90. Ruang subbab sebelumnya ("Contoh 45 derajat") dan subbab berikutnya ("Mencatat nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: 1/4 + 3/4 + 1/2 = 3/2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 45 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa pola akar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa pola akar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat nilai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai secara tepat dalam rangkaian sudut 0 30 45 60 dan 90. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat nilai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai dalam sudut 0 30 45 60 dan 90</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat nilai sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat nilai) diurai lebih dulu, sebab kekeliruan pada sudut 0 30 45 60 dan 90 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat nilai diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat nilai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat nilai dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat nilai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat nilai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat nilai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut 0 30 45 60 dan 90 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa pola akar") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pola akar" sebagai bekal masuk; tanpa bekal itu, mencatat nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat nilai sebagai bahan mentahnya.</p>
-
+  <p>Menjadi acuan semua kelipatan π/6 dan π/3 di kuadran II–IV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat nilai rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut 0 30 45 60 dan 90. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menukar nilai 1/2 dan √3/2 antara sudut 30° dan 60°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menaksir nilai eksak</h3></summary>
-
+  <summary><h3>D. Pola jembatan akar: √0/2, √1/2, √2/2, √3/2, √4/2</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan pola barisan naik √k/2 (k = 0, 1, 2, 3, 4) sebagai alat verifikasi ingatan kuadran I.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian sudut 0 30 45 60 dan 90. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir nilai eksak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membalik urutan (k = 4, 3, 2, 1, 0) untuk kosinus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam sudut 0 30 45 60 dan 90</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>sin: 0, 1/2, √2/2, √3/2, 1; cos: kebalikannya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir nilai eksak, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — menaksir nilai eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut 0 30 45 60 dan 90. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lima nilai sinus kuadran I tepat mengikuti barisan √k/2 untuk k = 0, 1, 2, 3, 4 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir nilai eksak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir nilai eksak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis sudut 0°, 30°, 45°, 60°, 90°. 2. Isi sin berurut √0/2 hingga √4/2. 3. Isi cos mundur √4/2 hingga √0/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut 0 30 45 60 dan 90 yang memuat menaksir nilai eksak: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada menaksir nilai eksak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir nilai eksak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir nilai eksak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Cek √4/2 = 2/2 = 1 (sin 90°) dan √1/2 = 1/2 (sin 30°). Latihan: gunakan pola ini untuk menguji kembali nilai cos 45° dan cos 60°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut 0 30 45 60 dan 90 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Alat bantu mengingat saja — bukti geometrisnya tetap Bab 5B–C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut 0 30 45 60 dan 90 untuk dipakai pada bab berikutnya, "Nilai eksak enam fungsi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempercepat pengisian seluruh kolom tabel Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir nilai eksak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira pola ini berlanjut untuk sudut 120° dengan √5/2 (salah!).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Mengapa sudut 30°, 45°, 60° disebut sudut istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara ringkas mengapa sudut lain seperti 10° atau 20° tidak memiliki bentuk akar sederhana serupa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan nilai eksak bentuk akar dengan pendekatan desimal kalkulator.</p>
+  <h4>Poin bahasan</h4>
+  <p>Istimewa: rasio sederhana {1/2, √2/2, √3/2}.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai trigonometri 30°, 45°, dan 60° muncul langsung dari dua poligon beraturan paling sederhana (persegi dan segitiga sama sisi) (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selalu pertahankan bentuk akar eksak saat sudut adalah kelipatan 30° atau 45°. 2. Gunakan kalkulator hanya bila soal meminta pendekatan desimal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai √3/2 ≈ 0,866025... bersifat irasional sehingga penulisan 0,87 selalu kehilangan ketelitian. Latihan: bandingkan galat (0,87)² + (0,5)² terhadap nilai eksak 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai sudut 15° dan 75° dapat diturunkan memakai rumus selisih sudut pada Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar untuk seluruh Bab 6–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan bentuk eksak √2/2 menjadi 0,7 tanpa alasan.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Nilai eksak enam fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui melengkapi kebalikan; Contoh sekan 60 derajat; Memeriksa bentuk akar; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai eksak enam fungsi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Melengkapi nilai eksak tangen, kotangen, sekan, dan kosekan untuk lima sudut istimewa kuadran I.</p>
   <details>
-  <summary><h3>A. Melengkapi kebalikan</h3></summary>
-
+  <summary><h3>A. Nilai eksak tangen pada 0°, 30°, 45°, 60°, 90°</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tan θ = sin θ / cos θ untuk kelima sudut kuadran I beserta rasionalisasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melengkapi kebalikan secara tepat dalam rangkaian nilai eksak enam fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai melengkapi kebalikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyederhanakan tan 30° = 1/√3 = √3/3 dan tan 60° = √3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melengkapi kebalikan dalam nilai eksak enam fungsi</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>tan: 0, √3/3, 1, √3, tak terdefinisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: melengkapi kebalikan dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — melengkapi kebalikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai eksak enam fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dari nisbah sin θ / cos θ diperoleh tan 30° = √3/3, tan 45° = 1, tan 60° = √3, dan tan 90° tidak terdefinisi (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada melengkapi kebalikan bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal melengkapi kebalikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Bagi baris sin dengan baris cos. 2. Rasionalkan penyebut akar bila muncul. 3. Tandai 90° tak terdefinisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai eksak enam fungsi diambil kasus yang memuat melengkapi kebalikan, lalu melengkapi kebalikan dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data melengkapi kebalikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga melengkapi kebalikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>tan 30° = (1/2)/(√3/2) = 1/√3 = √3/3 ≈ 0,5774. Latihan: hitung nilai eksak tan 30° · tan 60° + tan 45°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai eksak enam fungsi. Ruang subbab berikutnya ("Contoh sekan 60 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: 1 + 1 = 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melengkapi kebalikan meletakkan bekal bagi seluruh rangkaian nilai eksak enam fungsi. Ke depan, hasilnya diteruskan ke "Contoh sekan 60 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan nilai eksak enam fungsi dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sekan 60 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sekan 60 derajat secara tepat dalam rangkaian nilai eksak enam fungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sekan 60 derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sekan 60 derajat dalam nilai eksak enam fungsi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sekan 60 derajat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (contoh sekan 60 derajat) diurai lebih dulu, sebab kekeliruan pada nilai eksak enam fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sekan 60 derajat bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sekan 60 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai eksak enam fungsi diambil kasus yang memuat contoh sekan 60 derajat, lalu contoh sekan 60 derajat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sekan 60 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sekan 60 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini nilai eksak enam fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Melengkapi kebalikan") dan subbab berikutnya ("Memeriksa bentuk akar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melengkapi kebalikan" sebagai bekal masuk; tanpa bekal itu, contoh sekan 60 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bentuk akar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan nilai eksak enam fungsi dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan latihan nilai eksak Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh sekan 60 derajat, kekeliruan khas pembaca adalah tertukar antara contoh sekan 60 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tertukar antara √3/3 (30°) dan √3 (60°).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa bentuk akar</h3></summary>
-
+  <summary><h3>B. Nilai eksak kotangen pada 0°, 30°, 45°, 60°, 90°</h3></summary>
+  <p><strong>Catatan:</strong> Membalik nilai tangen (dan menghitung cos θ / sin θ pada batas 0° dan 90°).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bentuk akar secara tepat dalam rangkaian nilai eksak enam fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa bentuk akar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menegaskan cot 0° tak terdefinisi dan cot 90° = 0.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bentuk akar dalam nilai eksak enam fungsi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>cot: tak terdefinisi, √3, 1, √3/3, 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bentuk akar dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa bentuk akar) diurai lebih dulu, sebab kekeliruan pada nilai eksak enam fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kotangen membalik seluruh nilai tangen kuadran I sehingga urutan barisnya tepat cerminan ko-fungsi dari tangen (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bentuk akar bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bentuk akar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan cot θ = cos θ / sin θ agar 90° tidak salah. 2. Balik nilai tan untuk 30°, 45°, 60°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai eksak enam fungsi diambil kasus yang memuat memeriksa bentuk akar, lalu memeriksa bentuk akar dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bentuk akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bentuk akar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>cot 90° = cos 90° / sin 90° = 0/1 = 0! Latihan: hitung nilai eksak cot²30° − 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai eksak enam fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sekan 60 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: 3 − 1 = 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sekan 60 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa bentuk akar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan nilai eksak enam fungsi dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pasangan ko-fungsi tan–cot.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa bentuk akar, kekeliruan khas pembaca adalah tertukar antara memeriksa bentuk akar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis cot 90° tak terdefinisi karena hanya membalik simbol ∞.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Nilai eksak sekan pada 0°, 30°, 45°, 60°, 90°</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sec θ = 1 / cos θ untuk kelima sudut kuadran I.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian nilai eksak enam fungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merasionalkan sec 30° = 2/√3 = 2√3/3 dan sec 45° = √2.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam nilai eksak enam fungsi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>sec: 1, 2√3/3, √2, 2, tak terdefinisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai eksak enam fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sekan adalah kebalikan kosinus sehingga bernilai 1 di 0°, meningkat hingga 2 di 60°, dan tidak terdefinisi di 90° (Abramson, 2015, Bab 7.4).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ambil nilai cos θ. 2. Balik pecahan. 3. Rasionalkan akar di penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>sec 45° = 1 / (√2/2) = 2/√2 = √2 ≈ 1,4142. Latihan: verifikasi identitas 1 + tan²30° = sec²30° secara eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai eksak enam fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa bentuk akar") dan subbab berikutnya ("Mencatat tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bentuk rasional 2√3/3 maupun 2/√3 bernilai sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa bentuk akar" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi baris sekan untuk tabel Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai eksak enam fungsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah menuliskan sec 60° = 1/2 (itu cos 60°!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda kuadran</h3></summary>
-
+  <summary><h3>D. Nilai eksak kosekan pada 0°, 30°, 45°, 60°, 90°</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung csc θ = 1 / sin θ dan mengamati simetri cermin dengan sekan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda kuadran secara tepat dalam rangkaian nilai eksak enam fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanda kuadran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menegaskan csc 0° tak terdefinisi dan csc 90° = 1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda kuadran dalam nilai eksak enam fungsi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>csc: tak terdefinisi, 2, √2, 2√3/3, 1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat tanda kuadran dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat tanda kuadran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai eksak enam fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kosekan membalik seluruh nilai sinus kuadran I dan berkorespondensi dengan sekan melalui csc α = sec(90° − α) (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat tanda kuadran bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat tanda kuadran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ambil nilai sin θ. 2. Balik pecahan. 3. Rasionalkan penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai eksak enam fungsi diambil kasus yang memuat mencatat tanda kuadran, lalu mencatat tanda kuadran dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat tanda kuadran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat tanda kuadran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>csc 30° = 1/(1/2) = 2; csc 60° = 2√3/3. Latihan: verifikasi 1 + cot²60° = csc²60° secara eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai eksak enam fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Semua nilai di kuadran I selalu ≥ 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda kuadran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai eksak enam fungsi untuk dipakai pada bab berikutnya, "Pola tanda di tiap sumbu". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan nilai eksak enam fungsi dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup seluruh 6 fungsi pada kuadran I.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat tanda kuadran, kekeliruan khas pembaca adalah tertukar antara mencatat tanda kuadran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan csc 0° = 0 karena lupa pembagian dengan nol.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Latihan ekspresi aritmetika campuran enam fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan nilai eksak keenam fungsi dalam operasi pecahan dan pangkat tanpa kalkulator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyederhanakan penyebut bersama dan faktor akar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh: (sin 30° + cos 60°) / (sec 60° − tan 45°).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi ekspresi eksak melatih ketelitian mengingat sekaligus manipulasi pecahan akar (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ganti tiap fungsi dengan nilai eksaknya. 2. Sederhanakan pangkat lebih dulu. 3. Samakan penyebut pecahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung (sin 30° + cos 60°) / (sec 60° − tan 45°) = (1/2 + 1/2) / (2 − 1) = 1/1 = 1! Latihan: hitung nilai eksak (csc 30° · tan 60°) / (sec 45° · cos 45°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: (2√3) / (√2 · √2/2) = 2√3 / 1 = 2√3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan langsung untuk Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan nilai di dalam tanda kurung sebelum menguadratkan fungsi.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Pola tanda di tiap sumbu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui tanda per kuadran; Contoh sinus negatif; Memeriksa urutan kuadran; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pola tanda di tiap sumbu sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menentukan tanda positif dan negatif keenam fungsi trigonometri di kuadran I, II, III, dan IV secara sistematis.</p>
   <details>
-  <summary><h3>A. Tanda per kuadran</h3></summary>
-
+  <summary><h3>A. Pola tanda (x, y) di keempat kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan tanda absis (cos) dan ordinat (sin) langsung dengan bidang Kartesius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda per kuadran secara tepat dalam rangkaian pola tanda di tiap sumbu. Pada akhir subbab, pembaca sanggup membedakan tanda per kuadran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola tanda di tiap sumbu.</p>
-
+  <p>Memetakan (+,+), (−,+), (−,−), (+,−).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tanda per kuadran dalam pola tanda di tiap sumbu</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>I: (+,+); II: (−,+); III: (−,−); IV: (+,−).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tanda per kuadran, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — tanda per kuadran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola tanda di tiap sumbu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda cos θ dan sin θ mengikuti langsung tanda koordinat x dan y di masing-masing kuadran bidang Kartesius (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tanda per kuadran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tanda per kuadran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tandai kuadran sudut. 2. Cek apakah posisi ada di kanan/kiri sumbu-y (cos) dan atas/bawah sumbu-x (sin).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola tanda di tiap sumbu yang memuat tanda per kuadran: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada tanda per kuadran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tanda per kuadran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tanda per kuadran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Di kuadran II (90° sampai 180°), titik berada di kiri atas sehingga cos negatif dan sin positif. Latihan: tentukan tanda sin dan cos pada kuadran III dan IV.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola tanda di tiap sumbu. Ruang subbab berikutnya ("Contoh sinus negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sudut batas sumbu tidak termasuk tanda kuadran interior.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tanda per kuadran meletakkan bekal bagi seluruh rangkaian pola tanda di tiap sumbu. Ke depan, hasilnya diteruskan ke "Contoh sinus negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi aturan paling fundamental bagi Bab 8–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tanda per kuadran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menentukan tanda dari sudut negatif tanpa mengecek posisi kuadran sebenarnya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sinus negatif</h3></summary>
-
+  <summary><h3>B. Aturan tanda tangen dari hasil bagi tanda y/x</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa tan θ positif di kuadran I dan III, serta negatif di kuadran II dan IV.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus negatif secara tepat dalam rangkaian pola tanda di tiap sumbu. Pada akhir subbab, pembaca sanggup membedakan contoh sinus negatif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola tanda di tiap sumbu.</p>
-
+  <p>Memakai aturan tanda pembagian bilangan (+)/(+) = (+), (−)/(−) = (+).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus negatif dalam pola tanda di tiap sumbu</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>tan θ > 0 di I & III; tan θ < 0 di II & IV.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sinus negatif, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh sinus negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola tanda di tiap sumbu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena tan θ = y/x, nilainya positif tepat bila x dan y bertanda sama (kuadran I dan III) (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sinus negatif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sinus negatif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ambil tanda sin dan cos di kuadran terkait. 2. Jika tanda sama → tan positif; jika beda → tan negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola tanda di tiap sumbu yang memuat contoh sinus negatif: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada contoh sinus negatif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sinus negatif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sinus negatif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Di kuadran III, sin (−) dan cos (−) menghasilkan tan = (−)/(−) = (+)! Latihan: sebutkan dua kuadran di mana tan θ bernilai negatif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola tanda di tiap sumbu. Ruang subbab sebelumnya ("Tanda per kuadran") dan subbab berikutnya ("Memeriksa urutan kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjelaskan periode dasar tangen 180° (Buku 06).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda per kuadran" sebagai bekal masuk; tanpa bekal itu, contoh sinus negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi aturan ASTC pada Bab 7C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sinus negatif ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira tangen bernilai negatif di kuadran III karena x dan y keduanya negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa urutan kuadran</h3></summary>
-
+  <summary><h3>C. Jembatan keledai kuadran: 'All Students Take Calculus' (ASTC)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum fungsi mana yang bernilai positif di tiap kuadran I–IV.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan kuadran secara tepat dalam rangkaian pola tanda di tiap sumbu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa urutan kuadran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengaitkan tiap huruf dengan fungsi utama sekaligus resiprokalnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan kuadran dalam pola tanda di tiap sumbu</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>I: Semua (+); II: Sin/Csc (+); III: Tan/Cot (+); IV: Cos/Sec (+).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan kuadran, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa urutan kuadran) diurai lebih dulu, sebab kekeliruan pada pola tanda di tiap sumbu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mnemonic kuadran ASTC (All–Sin–Tan–Cos) merangkum urutan kuadran I→II→III→IV fungsi yang bernilai positif (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan kuadran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan kuadran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cek kuadran I (All), II (Sin), III (Tan), IV (Cos). 2. Ingat fungsi resiprokal selalu bertanda sama dengan fungsi induknya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pola tanda di tiap sumbu yang memuat memeriksa urutan kuadran: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa urutan kuadran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan kuadran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan kuadran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Di kuadran IV hanya cos dan sec yang positif; keempat lainnya (sin, csc, tan, cot) negatif! Latihan: tentukan tanda keenam fungsi untuk sudut 200°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pola tanda di tiap sumbu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sinus negatif") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu pahami alasannya lewat (x, y), bukan sekadar menghafal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus negatif" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kuadran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pola tanda di tiap sumbu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pola tanda di tiap sumbu</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pola tanda di tiap sumbu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola tanda di tiap sumbu diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola tanda di tiap sumbu. Ruang subbab sebelumnya ("Memeriksa urutan kuadran") dan subbab berikutnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa urutan kuadran" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koordinat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pola tanda di tiap sumbu dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alat cek cepat pada seluruh latihan Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa bahwa csc juga positif di kuadran II dan sec positif di kuadran IV.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa koordinat titik</h3></summary>
-
+  <summary><h3>D. Menentukan kuadran unik dari dua syarat tanda</h3></summary>
+  <p><strong>Catatan:</strong> Mengiris dua himpunan kuadran (misal 'sin < 0' ∩ 'cos > 0') untuk mengunci tepat satu kuadran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koordinat titik secara tepat dalam rangkaian pola tanda di tiap sumbu. Pada akhir subbab, pembaca sanggup membedakan memeriksa koordinat titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola tanda di tiap sumbu.</p>
-
+  <p>Memakai irisan himpunan kuadran secara sistematis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa koordinat titik dalam pola tanda di tiap sumbu</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>sin < 0 ({III, IV}) ∩ cos > 0 ({I, IV}) = {IV}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koordinat titik dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koordinat titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola tanda di tiap sumbu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk sebarang dua fungsi yang bukan pasangan resiprokal, kombinasi tanda (+/−) keduanya secara unik menentukan satu kuadran tunggal (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koordinat titik bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koordinat titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Daftarkan dua kuadran yang memenuhi syarat tanda pertama. 2. Daftarkan dua kuadran syarat kedua. 3. Ambil irisan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pola tanda di tiap sumbu diambil kasus yang memuat memeriksa koordinat titik, lalu memeriksa koordinat titik dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koordinat titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koordinat titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bila tan θ < 0 (II atau IV) dan sec θ < 0 (II atau III), irisannya adalah kuadran II! Latihan: tentukan kuadran bila csc θ > 0 dan cot θ < 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pola tanda di tiap sumbu. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pasangan resiprokal (seperti sin dan csc) tidak cukup menentukan kuadran tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa koordinat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pola tanda di tiap sumbu dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian pola tanda di tiap sumbu. Pada akhir subbab, pembaca sanggup membedakan menaksir nilai eksak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pola tanda di tiap sumbu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam pola tanda di tiap sumbu</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir nilai eksak sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — menaksir nilai eksak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pola tanda di tiap sumbu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir nilai eksak diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir nilai eksak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir nilai eksak dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada menaksir nilai eksak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir nilai eksak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir nilai eksak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pola tanda di tiap sumbu. Ruang subbab sebelumnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa koordinat titik" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pola tanda di tiap sumbu untuk dipakai pada bab berikutnya, "Sudut istimewa di kuadran dua". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir nilai eksak sebagai bahan mentahnya.</p>
-
+  <p>Digunakan terus pada soal penentuan 6 fungsi di Bab 4E & 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir nilai eksak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pola tanda di tiap sumbu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menebak kuadran tanpa menuliskan kedua pasang kuadran terlebih dahulu.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengertian sudut acuan (reference angle) sebagai pembuka Bab 8–10</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan sudut lancip positif θ′ antara sisi akhir θ dan sumbu-x terdekat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan pengukuran sudut acuan selalu ke sumbu-x (bukan sumbu-y!).</p>
+  <h4>Poin bahasan</h4>
+  <p>I: θ; II: 180° − θ; III: θ − 180°; IV: 360° − θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut acuan θ′ ∈ (0°, 90°) selalu diukur dari sisi akhir menuju sumbu-x terdekat sehingga |f(θ)| = |f(θ′)| untuk keenam fungsi (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan kuadran sudut θ (reduksi dulu bila besar/negatif). 2. Hitung jarak sudut ke 180° atau 360° (sumbu-x!). 3. Gabungkan nilai eksak θ′ dengan tanda kuadran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sudut 150° berjarak 30° dari 180° (θ′ = 30°); sudut 240° berjarak 60° dari 180° (θ′ = 60°). Latihan: tentukan sudut acuan bagi 315° dan 210°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jangan mengukur ke 90° atau 270° (itu akan menukar fungsi ke ko-fungsi).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi mesin hitung utama bagi seluruh Bab 8, 9, dan 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur sudut acuan 150° terhadap sumbu-y (90°) sehingga memperoleh 60° (salah!).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Sudut istimewa di kuadran dua</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui 120 135 150; Contoh sinus 150 derajat; Memeriksa tanda kosinus; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut istimewa di kuadran dua sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan sudut acuan 180° − θ untuk menemukan nilai eksak enam fungsi pada 120° (2π/3), 135° (3π/4), 150° (5π/6), dan 180° (π).</p>
   <details>
-  <summary><h3>A. 120 135 150</h3></summary>
-
+  <summary><h3>A. Sudut 120° (2π/3) dengan sudut acuan 60°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan seluruh enam nilai eksak 120° dari pencerminan titik 60° terhadap sumbu-y.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan 120 135 150 secara tepat dalam rangkaian sudut istimewa di kuadran dua. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai 120 135 150 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan hanya sin dan csc yang bernilai positif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok 120 135 150 dalam sudut istimewa di kuadran dua</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>P(2π/3) = (−1/2, √3/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: 120 135 150 dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (120 135 150) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena 180° − 120° = 60° di kuadran II, absis berubah negatif dan ordinat tetap positif: cos 120° = −1/2, sin 120° = √3/2, tan 120° = −√3 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada 120 135 150 bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal 120 135 150 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tulis θ′ = 180° − 120° = 60°. 2. Ambil nilai kuadran I untuk 60°. 3. Beri tanda negatif pada cos, tan, sec, cot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran dua diambil kasus yang memuat 120 135 150, lalu 120 135 150 dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data 120 135 150 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga 120 135 150 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Cek: sin²120° + cos²120° = 3/4 + 1/4 = 1. Latihan: tuliskan nilai eksak sec 120°, csc 120°, dan cot 120°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran dua dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sinus 150 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang bukti segitiga sama sisi Bab 5C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, 120 135 150 meletakkan bekal bagi seluruh rangkaian sudut istimewa di kuadran dua. Ke depan, hasilnya diteruskan ke "Contoh sinus 150 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran dua dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan sudut acuan Bab 7E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada 120 135 150, kekeliruan khas pembaca adalah tertukar antara 120 135 150 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis cos 120° = +1/2 karena lupa tanda kuadran II.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sinus 150 derajat</h3></summary>
-
+  <summary><h3>B. Sudut 135° (3π/4) dengan sudut acuan 45°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 135° dari titik (−√2/2, √2/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus 150 derajat secara tepat dalam rangkaian sudut istimewa di kuadran dua. Pada akhir subbab, pembaca sanggup membedakan contoh sinus 150 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut istimewa di kuadran dua.</p>
-
+  <p>Memastikan tan 135° = cot 135° = −1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus 150 derajat dalam sudut istimewa di kuadran dua</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>P(3π/4) = (−√2/2, √2/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sinus 150 derajat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (contoh sinus 150 derajat) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sudut 135° = π − π/4 memiliki nilai mutlak sama dengan 45° dengan x negatif dan y positif (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sinus 150 derajat bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sinus 150 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tentukan θ′ = 45°. 2. Salin nilai 45°. 3. Pasang tanda negatif pada cos, sec, tan, cot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran dua diambil kasus yang memuat contoh sinus 150 derajat, lalu contoh sinus 150 derajat dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sinus 150 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sinus 150 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>sec 135° = −√2; csc 135° = +√2; tan 135° = −1. Latihan: hitung nilai eksak sin 135° + cos 135°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut istimewa di kuadran dua. Ruang subbab sebelumnya ("120 135 150") dan subbab berikutnya ("Memeriksa tanda kosinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: 0!</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "120 135 150" sebagai bekal masuk; tanpa bekal itu, contoh sinus 150 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda kosinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran dua dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Diterapkan pada garis miring bergradien −1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh sinus 150 derajat, kekeliruan khas pembaca adalah tertukar antara contoh sinus 150 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis tan 135° = +1.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda kosinus</h3></summary>
-
+  <summary><h3>C. Sudut 150° (5π/6) dengan sudut acuan 30°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 150° dari titik (−√3/2, 1/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda kosinus secara tepat dalam rangkaian sudut istimewa di kuadran dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanda kosinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyajikan bentuk rasional penyebut untuk tan dan sec.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda kosinus dalam sudut istimewa di kuadran dua</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>P(5π/6) = (−√3/2, 1/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda kosinus dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda kosinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut istimewa di kuadran dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sudut 150° = π − π/6 berada di kuadran II sehingga sin 150° = 1/2, cos 150° = −√3/2, dan tan 150° = −√3/3 (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda kosinus bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda kosinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan θ′ = 30°. 2. Ambil nilai 30°. 3. Beri tanda negatif sesuai kuadran II.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran dua diambil kasus yang memuat memeriksa tanda kosinus, lalu memeriksa tanda kosinus dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda kosinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda kosinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>tan 150° = −√3/3; cot 150° = −√3; csc 150° = 2; sec 150° = −2√3/3. Latihan: periksa kebenaran 1 + tan²150° = sec²150°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut istimewa di kuadran dua. Ruang subbab sebelumnya ("Contoh sinus 150 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pertahankan bentuk akar eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus 150 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kosinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran dua dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sudut istimewa di kuadran dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sudut istimewa di kuadran dua</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut istimewa di kuadran dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut istimewa di kuadran dua. Ruang subbab sebelumnya ("Memeriksa tanda kosinus") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda kosinus" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian sudut istimewa di kuadran dua. Pada akhir subbab, pembaca sanggup membedakan menaksir nilai eksak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut istimewa di kuadran dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam sudut istimewa di kuadran dua</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir nilai eksak dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — menaksir nilai eksak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut istimewa di kuadran dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir nilai eksak bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir nilai eksak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran dua diambil kasus yang memuat menaksir nilai eksak, lalu menaksir nilai eksak dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir nilai eksak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir nilai eksak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut istimewa di kuadran dua. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut istimewa di kuadran dua untuk dipakai pada bab berikutnya, "Sudut istimewa di kuadran tiga". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran dua dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup trio sudut istimewa kuadran II.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir nilai eksak, kekeliruan khas pembaca adalah tertukar antara menaksir nilai eksak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira sudut acuan 150° adalah 60° (menukar 30° dan 60°).</p>
   </details>
-
+  <details>
+  <summary><h3>D. Sudut batas 180° (π) pada sumbu-x negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan seluruh enam nilai pada titik (−1, 0).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menandai csc 180° dan cot 180° sebagai tak terdefinisi.</p>
+  <h4>Poin bahasan</h4>
+  <p>cos 180° = −1, sin 180° = 0, tan 180° = 0, sec 180° = −1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada sudut π (180°), ordinat y = 0 sehingga csc π dan cot π tidak terdefinisi sementara cos π = sec π = −1 (Abramson, 2015, Bab 7.4).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan koordinat (−1, 0). 2. Evaluasi x, y, y/x, 1/x, 1/y, x/y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>sec 180° + cos 180° = −1 + (−1) = −2. Latihan: hitung nilai eksak sin 150° − cos 180°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 1/2 − (−1) = 3/2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembatas antara kuadran II dan kuadran III.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis cos 180° = 0 karena tertukar dengan 90°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Identitas sudut pelurus (suplemen) di kuadran II</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum relasi sin(180° − α) = sin α, cos(180° − α) = −cos α, dan tan(180° − α) = −tan α.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung cepat ekspresi seperti sin 140° atau cos 165° relatif terhadap sudut lancip.</p>
+  <h4>Poin bahasan</h4>
+  <p>sin(π − α) = sin α; cos(π − α) = −cos α.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas sudut pelurus memetakan setiap sudut tumpul di kuadran II kembali ke sudut lancip di kuadran I (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan sudut tumpul sebagai 180° − α. 2. Terapkan identitas tanda kuadran II.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>cos 120° + cos 60° = −1/2 + 1/2 = 0; sin 135° = sin 45° = √2/2. Latihan: sederhanakan cos 150° + sin 120° − tan 135°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: −√3/2 + √3/2 − (−1) = 1.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan hukum sinus kasus ambigu di Buku 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis sin(180° − α) = −sin α.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Sudut istimewa di kuadran tiga</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui 210 225 240; Contoh tangen 225 derajat; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut istimewa di kuadran tiga sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan sudut acuan θ − 180° untuk menghitung nilai eksak enam fungsi pada 210° (7π/6), 225° (5π/4), 240° (4π/3), dan 270° (3π/2).</p>
   <details>
-  <summary><h3>A. 210 225 240</h3></summary>
-
+  <summary><h3>A. Sudut 210° (7π/6) dengan sudut acuan 30°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 210° dari titik (−√3/2, −1/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan 210 225 240 secara tepat dalam rangkaian sudut istimewa di kuadran tiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai 210 225 240 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan tan dan cot bernilai positif sementara empat lainnya negatif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok 210 225 240 dalam sudut istimewa di kuadran tiga</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>P(7π/6) = (−√3/2, −1/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti 210 225 240 sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (210 225 240) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran tiga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sudut 210° = π + π/6 berada di kuadran III di mana kedua koordinat negatif sehingga tan 210° = +√3/3 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur 210 225 240 diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi 210 225 240 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung θ′ = 210° − 180° = 30°. 2. Ambil nilai 30°. 3. Beri tanda negatif pada sin, cos, csc, sec.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus 210 225 240 dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada 210 225 240, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data 210 225 240 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang 210 225 240 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>tan 210° = (−1/2)/(−√3/2) = +√3/3; cot 210° = +√3. Latihan: tuliskan csc 210° dan sec 210°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran tiga dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tangen 225 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menunjukkan sifat tan(θ + 180°) = tan θ.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, 210 225 240 meletakkan bekal bagi seluruh rangkaian sudut istimewa di kuadran tiga. Ke depan, hasilnya diteruskan ke "Contoh tangen 225 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil 210 225 240 sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Bab 8 ke kuadran III.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada 210 225 240 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut istimewa di kuadran tiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menuliskan tan 210° = −√3/3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tangen 225 derajat</h3></summary>
-
+  <summary><h3>B. Sudut 225° (5π/4) dengan sudut acuan 45°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 225° dari titik (−√2/2, −√2/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tangen 225 derajat secara tepat dalam rangkaian sudut istimewa di kuadran tiga. Pada akhir subbab, pembaca sanggup membedakan contoh tangen 225 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut istimewa di kuadran tiga.</p>
-
+  <p>Memverifikasi tan 225° = cot 225° = +1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tangen 225 derajat dalam sudut istimewa di kuadran tiga</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>P(5π/4) = (−√2/2, −√2/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tangen 225 derajat sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — contoh tangen 225 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut istimewa di kuadran tiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut 225° = π + π/4 merupakan bayangan titik asal dari 45° dengan sin 225° = cos 225° = −√2/2 (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tangen 225 derajat diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tangen 225 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung θ′ = 225° − 180° = 45°. 2. Pasang tanda (−, −) untuk sin dan cos. 3. Pastikan tan = +1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tangen 225 derajat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada contoh tangen 225 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tangen 225 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tangen 225 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>sin 225° + cos 225° = −√2. Latihan: hitung nilai eksak sin 225° · cos 225° · tan 225°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran tiga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("210 225 240") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: (+1/2) · 1 = 1/2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "210 225 240" sebagai bekal masuk; tanpa bekal itu, contoh tangen 225 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tangen 225 derajat sebagai bahan mentahnya.</p>
-
+  <p>Kelipatan ganjil π/4 ketiga pada lingkaran satuan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh tangen 225 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut istimewa di kuadran tiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis sec 225° = +√2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>C. Sudut 240° (4π/3) dengan sudut acuan 60°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 240° dari titik (−1/2, −√3/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian sudut istimewa di kuadran tiga. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut istimewa di kuadran tiga.</p>
-
+  <p>Memeriksa rasio tan 240° = +√3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam sudut istimewa di kuadran tiga</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>P(4π/3) = (−1/2, −√3/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut istimewa di kuadran tiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sudut 240° = π + π/3 berada di kuadran III sehingga cos 240° = −1/2, sin 240° = −√3/2, dan tan 240° = √3 (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung θ′ = 240° − 180° = 60°. 2. Ambil nilai 60°. 3. Terapkan tanda kuadran III.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>sec 240° = −2; csc 240° = −2√3/3; cot 240° = +√3/3. Latihan: bandingkan nilai tan 240° dengan tan 60°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran tiga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tangen 225 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Melengkapi tiga sudut istimewa kuadran III.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tangen 225 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan latihan reduksi sudut Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung sudut acuan sebagai 270° − 240° = 30°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Sudut batas 270° (3π/2) pada sumbu-y negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan seluruh enam nilai pada titik (0, −1).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sudut istimewa di kuadran tiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menandai tan 270° dan sec 270° sebagai tak terdefinisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sudut istimewa di kuadran tiga</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>cos 270° = 0, sin 270° = −1, csc 270° = −1, cot 270° = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut istimewa di kuadran tiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada sudut 3π/2 (270°), absis x = 0 sehingga tan dan sec tidak terdefinisi sementara sin = csc = −1 (Abramson, 2015, Bab 7.4).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan titik (0, −1). 2. Cek fungsi dengan penyebut x = 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran tiga diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>sin 270° + cos 270° + cot 270° = −1 + 0 + 0 = −1. Latihan: hitung nilai eksak 2 csc 270° − 3 cos 180°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut istimewa di kuadran tiga. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Mencatat tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: −2 − (−3) = +1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran tiga dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pembatas antara kuadran III dan kuadran IV.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis sin 270° = +1 karena tertukar dengan 90°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda kuadran</h3></summary>
-
+  <summary><h3>E. Relasi simetri titik asal θ + 180°</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum identitas sin(180° + α) = −sin α, cos(180° + α) = −cos α, dan tan(180° + α) = +tan α.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda kuadran secara tepat dalam rangkaian sudut istimewa di kuadran tiga. Pada akhir subbab, pembaca sanggup membedakan mencatat tanda kuadran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut istimewa di kuadran tiga.</p>
-
+  <p>Melihat mengapa penambahan 180° selalu meniadakan tanda pada tangen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda kuadran dalam sudut istimewa di kuadran tiga</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>sin(π + α) = −sin α; cos(π + α) = −cos α; tan(π + α) = tan α.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat tanda kuadran, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (mencatat tanda kuadran) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran tiga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rotasi 180° membalik titik (x, y) menjadi (−x, −y) sehingga kedua tanda negatif pada y/x saling meniadakan (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat tanda kuadran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat tanda kuadran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis sudut kuadran III sebagai 180° + α. 2. Balik tanda sin dan cos. 3. Biarkan tanda tan tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut istimewa di kuadran tiga yang memuat mencatat tanda kuadran: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mencatat tanda kuadran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat tanda kuadran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat tanda kuadran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>tan(210°) = tan(30°) = √3/3; sin(210°) = −sin(30°) = −1/2. Latihan: sederhanakan sin 225° − sin 45° + tan 225°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut istimewa di kuadran tiga. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: −√2 + 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda kuadran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut istimewa di kuadran tiga untuk dipakai pada bab berikutnya, "Sudut istimewa di kuadran empat". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan sifat periodisitas π tangen (Buku 06).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis tan(π + α) = −tan α.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Sudut istimewa di kuadran empat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui 300 315 330; Contoh kosinus 330 derajat; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut istimewa di kuadran empat sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan sudut acuan 360° − θ (dan simetri sudut negatif −θ) pada 300° (5π/3), 315° (7π/4), 330° (11π/6), dan 360° (2π).</p>
   <details>
-  <summary><h3>A. 300 315 330</h3></summary>
-
+  <summary><h3>A. Sudut 300° (5π/3) dengan sudut acuan 60°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 300° dari titik (1/2, −√3/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan 300 315 330 secara tepat dalam rangkaian sudut istimewa di kuadran empat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil 300 315 330 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan hanya cos dan sec yang bernilai positif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok 300 315 330 dalam sudut istimewa di kuadran empat</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>P(5π/3) = (1/2, −√3/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah 300 315 330, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — 300 315 330 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut istimewa di kuadran empat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut 300° = 2π − π/3 koterminal dengan −60°, sehingga cos 300° = 1/2, sin 300° = −√3/2, dan tan 300° = −√3 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks 300 315 330.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada 300 315 330, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung θ′ = 360° − 300° = 60°. 2. Ambil nilai 60°. 3. Beri tanda negatif pada sin, csc, tan, cot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut istimewa di kuadran empat yang memuat 300 315 330: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada 300 315 330 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada 300 315 330 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada 300 315 330, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>sec 300° = +2; csc 300° = −2√3/3; cot 300° = −√3/3. Latihan: hitung nilai eksak cos 300° + cos 60°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran empat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kosinus 330 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: 1/2 + 1/2 = 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, 300 315 330 meletakkan bekal bagi seluruh rangkaian sudut istimewa di kuadran empat. Ke depan, hasilnya diteruskan ke "Contoh kosinus 330 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melanjutkan Bab 9 ke kuadran IV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada 300 315 330 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (vektor hasil kali titik: proyeksi dan sudut; usaha F titik d); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis sin 300° = +√3/2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kosinus 330 derajat</h3></summary>
-
+  <summary><h3>B. Sudut 315° (7π/4) dengan sudut acuan 45°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 315° dari titik (√2/2, −√2/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kosinus 330 derajat secara tepat dalam rangkaian sudut istimewa di kuadran empat. Pada akhir subbab, pembaca sanggup membedakan contoh kosinus 330 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut istimewa di kuadran empat.</p>
-
+  <p>Memverifikasi kesamaan dengan nilai −45°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kosinus 330 derajat dalam sudut istimewa di kuadran empat</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>P(7π/4) = (√2/2, −√2/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kosinus 330 derajat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (contoh kosinus 330 derajat) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran empat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sudut 315° = 2π − π/4 memiliki nilai sama persis dengan −45°: cos 315° = √2/2, sin 315° = −√2/2, tan 315° = −1 (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kosinus 330 derajat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kosinus 330 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan θ′ = 45° (atau −45°). 2. Pasang tanda (+, −).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran empat diambil kasus yang memuat contoh kosinus 330 derajat, lalu contoh kosinus 330 derajat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kosinus 330 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kosinus 330 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>sin 315° − cos 315° = −√2. Latihan: tuliskan keenam nilai eksak sudut 315°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut istimewa di kuadran empat. Ruang subbab sebelumnya ("300 315 330") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Melengkapi seluruh empat kelipatan ganjil π/4.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "300 315 330" sebagai bekal masuk; tanpa bekal itu, contoh kosinus 330 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran empat dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan pada arah vektor barat-laut/tenggara.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kosinus 330 derajat, kekeliruan khas pembaca adalah tertukar antara contoh kosinus 330 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis tan 315° = +1.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>C. Sudut 330° (11π/6) dengan sudut acuan 30°</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan keenam nilai eksak 330° dari titik (√3/2, −1/2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian sudut istimewa di kuadran empat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memverifikasi identitas sec²330° = 1 + tan²330°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam sudut istimewa di kuadran empat</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>P(11π/6) = (√3/2, −1/2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut istimewa di kuadran empat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sudut 330° = 2π − π/6 berada di kuadran IV dengan cos 330° = √3/2, sin 330° = −1/2, dan tan 330° = −√3/3 (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan θ′ = 30°. 2. Beri tanda negatif pada sin, csc, tan, cot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut istimewa di kuadran empat diambil kasus yang memuat memeriksa tanda, lalu memeriksa tanda dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>cek: 1 + (−√3/3)² = 1 + 1/3 = 4/3 = (2√3/3)² = sec²330°! Latihan: hitung nilai eksak 4 sin 330° + 2 sec 300°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran empat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kosinus 330 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: −2 + 4 = 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kosinus 330 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut istimewa di kuadran empat dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sudut istimewa di kuadran empat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sudut istimewa di kuadran empat</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut istimewa di kuadran empat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut istimewa di kuadran empat. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koordinat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa koordinat titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koordinat titik secara tepat dalam rangkaian sudut istimewa di kuadran empat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa koordinat titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa koordinat titik dalam sudut istimewa di kuadran empat</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koordinat titik sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa koordinat titik) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran empat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koordinat titik diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koordinat titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koordinat titik dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa koordinat titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koordinat titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koordinat titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut istimewa di kuadran empat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa koordinat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koordinat titik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian sudut istimewa di kuadran empat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir nilai eksak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam sudut istimewa di kuadran empat</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir nilai eksak, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (menaksir nilai eksak) diurai lebih dulu, sebab kekeliruan pada sudut istimewa di kuadran empat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir nilai eksak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir nilai eksak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut istimewa di kuadran empat yang memuat menaksir nilai eksak: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada menaksir nilai eksak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir nilai eksak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir nilai eksak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut istimewa di kuadran empat. Ruang subbab sebelumnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa koordinat titik" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut istimewa di kuadran empat untuk dipakai pada bab berikutnya, "Tabel nilai eksak". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup tiga sudut istimewa kuadran IV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir nilai eksak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah memilih penyebut rasionalisasi 1/√3.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Sudut penuh 360° (2π) kembali ke (1, 0)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kesamaan penuh keenam fungsi di 360° dengan 0°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menandai awal siklus pengulangan baru.</p>
+  <h4>Poin bahasan</h4>
+  <p>cos 360° = 1, sin 360° = 0, tan 360° = 0, sec 360° = 1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu putaran penuh 2π mengembalikan titik terminal tepat ke (1, 0) sehingga seluruh keenam fungsi kembali ke nilainya di 0° (Abramson, 2015, Bab 7.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Reduksi 360° → 0°. 2. Gunakan nilai batas Bab 5A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>cos 360° − sin 270° = 1 − (−1) = 2. Latihan: sebutkan semua sudut di [0°, 360°] tempat sec θ = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 0° dan 360°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup satu putaran penuh lingkaran satuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sec 360° = −1.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menghitung sudut istimewa negatif dan besar lewat koterminal</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan reduksi mod 360° dengan tabel kuadran I–IV.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi sudut seperti −120°, 480°, dan 13π/6 secara eksak.</p>
+  <h4>Poin bahasan</h4>
+  <p>cos(−120°) = cos 240° = −1/2; sin(13π/6) = sin(π/6) = 1/2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap sudut berbentuk k·30° atau k·45° (k ∈ Z) dapat dievaluasi eksak dalam dua langkah: reduksi koterminal, lalu sudut acuan (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Reduksi ke [0°, 360°). 2. Cocokkan dengan kuadran I–IV. 3. Ambil nilai eksaknya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>tan(−5π/4) = tan(3π/4) = −1; sin(765°) = sin(45°) = √2/2. Latihan: hitung nilai eksak cos(−7π/6) dan sec(−300°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: −√3/2 dan +2.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh Bab 8–10 dengan Buku 01 Bab 11–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut negatif hanya berada di kuadran IV.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel nilai eksak</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui kolom sudut; Kolom enam fungsi; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel nilai eksak sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Merangkum seluruh 17 sudut istimewa (0° hingga 360°) dalam matriks referensi rapi untuk keenam fungsi trigonometri.</p>
   <details>
-  <summary><h3>A. Kolom sudut</h3></summary>
-
+  <summary><h3>A. Tabel lengkap sin, cos, tan untuk 0°–360° (kuadran I–II)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun baris 0°, 30°, 45°, 60°, 90°, 120°, 135°, 150°, 180° lengkap dengan padanan radian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sudut secara tepat dalam rangkaian tabel nilai eksak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Melihat pola simetri naik 0 → 1 lalu turun 1 → 0 pada sinus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom sudut dalam tabel nilai eksak</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>9 baris pertama (0 hingga π).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom sudut sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (kolom sudut) diurai lebih dulu, sebab kekeliruan pada tabel nilai eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tabel standar 0°–180° memuat seluruh nilai eksak unik yang muncul dari kuadran I dan II (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Baca kolom derajat/radian. 2. Pastikan tanda cos dan tan negatif mulai 120°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom sudut dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada kolom sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Baris 150° (5π/6): sin = 1/2, cos = −√3/2, tan = −√3/3. Latihan: verifikasi baris 120° dan 60° memiliki sin sama dan cos berlawanan tanda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel nilai eksak. Ruang subbab berikutnya ("Kolom enam fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Semua angka dipertahankan dalam bentuk akar rasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom sudut meletakkan bekal bagi seluruh rangkaian tabel nilai eksak. Ke depan, hasilnya diteruskan ke "Kolom enam fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom sudut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom enam fungsi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom enam fungsi secara tepat dalam rangkaian tabel nilai eksak. Pada akhir subbab, pembaca sanggup membedakan kolom enam fungsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel nilai eksak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom enam fungsi dalam tabel nilai eksak</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom enam fungsi, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (kolom enam fungsi) diurai lebih dulu, sebab kekeliruan pada tabel nilai eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom enam fungsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom enam fungsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel nilai eksak yang memuat kolom enam fungsi: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada kolom enam fungsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom enam fungsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom enam fungsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel nilai eksak. Ruang subbab sebelumnya ("Kolom sudut") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sudut" sebagai bekal masuk; tanpa bekal itu, kolom enam fungsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel nilai eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel nilai eksak</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel nilai eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel nilai eksak diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel nilai eksak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom enam fungsi") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom enam fungsi" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel nilai eksak dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel nilai eksak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa ketelitian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel nilai eksak</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketelitian dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa ketelitian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel nilai eksak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketelitian bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketelitian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel nilai eksak diambil kasus yang memuat memeriksa ketelitian, lalu memeriksa ketelitian dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketelitian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketelitian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel nilai eksak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel nilai eksak dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian tabel nilai eksak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir nilai eksak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam tabel nilai eksak</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menaksir nilai eksak dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — menaksir nilai eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel nilai eksak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menaksir nilai eksak bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menaksir nilai eksak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel nilai eksak diambil kasus yang memuat menaksir nilai eksak, lalu menaksir nilai eksak dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menaksir nilai eksak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menaksir nilai eksak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel nilai eksak. Ruang subbab sebelumnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel nilai eksak untuk dipakai pada bab berikutnya, "Kesalahan umum nilai istimewa". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel nilai eksak dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi rujukan utama latihan Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menaksir nilai eksak, kekeliruan khas pembaca adalah tertukar antara menaksir nilai eksak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalin nilai cos 120° sebagai positif.</p>
   </details>
-
+  <details>
+  <summary><h3>B. Tabel lengkap sin, cos, tan untuk 210°–360° (kuadran III–IV)</h3></summary>
+  <p><strong>Catatan:</strong> Melengkapi setengah putaran bawah 210°, 225°, 240°, 270°, 300°, 315°, 330°, 360°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengamati nilai sin negatif di seluruh kuadran III–IV.</p>
+  <h4>Poin bahasan</h4>
+  <p>8 baris kedua (7π/6 hingga 2π).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel kuadran III–IV melengkapi satu siklus penuh lingkaran satuan dengan simetri tanda ASTC (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca baris sudut. 2. Cek tan positif di 210°–240° dan negatif di 300°–330°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Baris 300° (5π/3): sin = −√3/2, cos = 1/2, tan = −√3. Latihan: temukan dua sudut di [0°, 360°) yang sama-sama memiliki cos θ = −1/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 120° dan 240°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penting sebagai pengantar persamaan trigonometri dasar.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara 240° dan 300°.</p>
+  </details>
+  <details>
+  <summary><h3>C. Tabel lengkap csc, sec, cot untuk 0°–360°</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum ketiga fungsi resiprokal beserta seluruh titik tak terdefinisinya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan letak tak terdefinisi csc/cot (0°, 180°, 360°) vs sec/tan (90°, 270°).</p>
+  <h4>Poin bahasan</h4>
+  <p>Penanda '—' atau 'tak terdefinisi' tepat di sudut pembuat nol penyebut.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi resiprokal selalu berbagi nilai tanda dengan fungsi induknya dan memiliki nilai mutlak ≥ 1 untuk csc/sec (Abramson, 2015, Bab 7.4).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Balik pecahan eksak pada baris sin/cos/tan. 2. Tandai nol → tak terdefinisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada 225°: csc = −√2, sec = −√2, cot = 1. Latihan: cari semua sudut di [0°, 360°) di mana csc θ = −2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 210° dan 330°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi seluruh 6 fungsi pada satu lingkaran penuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis csc 0° = 0 alih-alih tak terdefinisi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menggunakan tabel secara terbalik (mencari sudut dari nilai)</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan semua sudut θ ∈ [0°, 360°) yang menghasilkan satu nilai eksak tertentu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyadari bahwa hampir semua nilai (kecuali ±1 dan 0) muncul tepat di DUA kuadran!</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh: sin θ = √2/2 ⇒ θ ∈ {45°, 135°}.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pencarian invers pada satu putaran penuh [0°, 360°) umumnya menghasilkan tepat dua sudut berbeda kecuali pada nilai ekstrem titik sumbu (Gelfand & Saul, 2001, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari sudut acuan dari nilai mutlak. 2. Pilih dua kuadran sesuai tanda. 3. Hitung kedua sudutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>cos θ = −√3/2 → θ′ = 30°, cos negatif di II & III → θ = 150° dan 210°! Latihan: cari semua θ ∈ [0°, 360°) bila tan θ = −√3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 120° dan 300°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan paling langsung menuju Buku 14 (persamaan trigonometri).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyebutkan satu jawaban (misal 45°) dan lupa kuadran pasangan (135°).</p>
+  </details>
+  <details>
+  <summary><h3>E. Membaca diagram lingkaran satuan utuh dalam satu pandangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan memetakan kelipatan π/6 dan π/4 secara melingkar dengan koordinat lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan kode warna/pola jari-jari 1/2, √2/2, √3/2 untuk cek mental.</p>
+  <h4>Poin bahasan</h4>
+  <p>30°/60° berpasangan (√3/2, 1/2); 45° selalu (√2/2, √2/2).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diagram lingkaran satuan 16-titik mengintegrasikan seluruh sudut derajat, radian, dan pasangan koordinat eksak dalam satu gambar referensi (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Plot empat titik sumbu. 2. Bagi tiap kuadran menjadi 30°–45°–60°. 3. Lengkapi tanda tiap kuadran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Koordinat terdekat dengan sumbu-x (30°, 150°, 210°, 330°) selalu punya |x| = √3/2 (lebih besar dari |y| = 1/2!). Latihan: sudut mana di kuadran III yang |y|-nya lebih besar dari |x|?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 240° (4π/3)!</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 sebagai peta visual Buku 03.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaruh nilai 1/2 pada absis titik 30° padahal absisnya jelas lebih dekat ke 1.</p>
+  </details>
+  <details>
+  <summary><h3>F. Membandingkan tabel eksak terhadap nilai desimal 4 angka</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan bentuk akar eksak dengan padanan desimalnya (0,5; 0,7071; 0,8660; 0,5774; 1,7321; 1,1547; 1,4142) untuk verifikasi cepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mempermudah pencocokan keluaran kalkulator dengan bentuk akar.</p>
+  <h4>Poin bahasan</h4>
+  <p>√2/2 ≈ 0,7071; √3/2 ≈ 0,8660; √3/3 ≈ 0,5774; 2√3/3 ≈ 1,1547.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengenali empat angka desimal utama memungkinkan pembaca menerjemahkan jawaban kalkulator kembali ke bentuk eksak yang mungkin (Abramson, 2015, Bab 7.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hafalkan 4 desimal untuk √2, √3, √2/2, √3/2. 2. Gunakan sebagai jembatan cek saat membaca kalkulator.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melihat angka −0,8660 di kalkulator langsung teridentifikasi sebagai −√3/2 (sudut 150° atau 210°!). Latihan: terjemahkan angka desimal 1,4142 dan −0,5774 kembali ke bentuk akar eksak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk verifikasi cepat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi matriks referensi Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan √3/2 menjadi 0,87 sehingga sulit membedakan dari sudut 61°.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum nilai istimewa</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui menukar sinus dan kosinus 30-60; Lupa tanda kuadran; Menulis akar tiga salah; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum nilai istimewa sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengumpulkan lima kesalahan paling sering terjadi saat menentukan tanda, sudut acuan, atau nilai tak terdefinisi di lingkaran satuan.</p>
   <details>
-  <summary><h3>A. Menukar sinus dan kosinus 30-60</h3></summary>
-
+  <summary><h3>A. Salah tanda di kuadran II, III, dan IV</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana satu tanda minus yang hilang merusak hasil akhir penjumlahan maupun komponen vektor.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar sinus dan kosinus 30-60 secara tepat dalam rangkaian kesalahan umum nilai istimewa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menukar sinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mewajibkan langkah 'tulis kuadran & tanda dulu' sebelum nilai angka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menukar sinus dalam kesalahan umum nilai istimewa</li>
-    <li>Pokok kosinus 30-60 pada subbab ini</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Cek: apakah kuadran sesuai ASTC?</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menukar sinus dan kosinus 30-60 sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — menukar sinus; kosinus 30-60 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum nilai istimewa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kesalahan tanda kuadran adalah kekeliruan paling sering saat memperluas sudut lancip ke [0°, 360°) (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menukar sinus dan kosinus 30-60 diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menukar sinus dan kosinus 30-60 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis kuadran di samping soal. 2. Tentukan tanda (+/−) dari ASTC. 3. Baru isi angka mutlak dari sudut acuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menukar sinus dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada menukar sinus dan kosinus 30-60, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menukar sinus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menukar sinus dan kosinus 30-60 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menulis sin 210° = +1/2 gagal memeriksa bahwa 210° di kuadran III (seharusnya −1/2!). Latihan: perbaiki tanda dalam 'cos 315° = −√2/2, tan 240° = −√3'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum nilai istimewa. Ruang subbab berikutnya ("Lupa tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada keenam fungsi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menukar sinus dan kosinus 30-60 meletakkan bekal bagi seluruh rangkaian kesalahan umum nilai istimewa. Ke depan, hasilnya diteruskan ke "Lupa tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menukar sinus dan kosinus 30-60 sebagai bahan mentahnya.</p>
-
+  <p>Mencegah kesalahan di seluruh latihan Bab 13–14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menukar sinus dan kosinus 30-60 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum nilai istimewa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung menyalin nilai kuadran I tanpa langkah tanda.</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa tanda kuadran</h3></summary>
-
+  <summary><h3>B. Mengukur sudut acuan terhadap sumbu-y (90° atau 270°)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa 210° memakai 210° − 180° = 30° dan BUKAN 270° − 210° = 60°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa tanda kuadran secara tepat dalam rangkaian kesalahan umum nilai istimewa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa tanda kuadran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan rumus sudut acuan hanya memakai 180° atau 360°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa tanda kuadran dalam kesalahan umum nilai istimewa</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sumbu-x: 180° − θ, θ − 180°, 360° − θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa tanda kuadran sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (lupa tanda kuadran) diurai lebih dulu, sebab kekeliruan pada kesalahan umum nilai istimewa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mengukur sudut terhadap sumbu-y menukar peran absis dan ordinat sehingga tidak memberi nilai fungsi yang sama (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa tanda kuadran diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa tanda kuadran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tandai sumbu-x (0°/180°/360°). 2. Ambil selisih positif terdekat ke sumbu-x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa tanda kuadran dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada lupa tanda kuadran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa tanda kuadran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa tanda kuadran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada 120°, jarak ke sumbu-x (180°) adalah 60° (benar: sin 120° = sin 60° = √3/2), bukan 30°! Latihan: cari sudut acuan benar bagi 300°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum nilai istimewa. Ruang subbab sebelumnya ("Menukar sinus dan kosinus 30-60") dan subbab berikutnya ("Menulis akar tiga salah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Catatan: sudut ke sumbu-y berguna hanya untuk ko-fungsi (Buku 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar sinus dan kosinus 30-60" sebagai bekal masuk; tanpa bekal itu, lupa tanda kuadran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menulis akar tiga salah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa tanda kuadran sebagai bahan mentahnya.</p>
-
+  <p>Menguatkan Bab 7E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada lupa tanda kuadran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum nilai istimewa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung sudut acuan 240° sebagai 30° dari 270°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menulis akar tiga salah</h3></summary>
-
+  <summary><h3>C. Tertukar antara nilai 0 dan tak terdefinisi di sudut sumbu</h3></summary>
+  <p><strong>Catatan:</strong> Memberi uji pecahan eksplisit y/x, 1/x, 1/y untuk setiap sudut kuadrantal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis akar tiga salah secara tepat dalam rangkaian kesalahan umum nilai istimewa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menulis akar tiga salah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengingat 0/1 = 0 tetapi 1/0 = tak terdefinisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menulis akar tiga salah dalam kesalahan umum nilai istimewa</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>0/(±1) = 0; (±1)/0 = tak terdefinisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menulis akar tiga salah dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (menulis akar tiga salah) diurai lebih dulu, sebab kekeliruan pada kesalahan umum nilai istimewa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap kebingungan antara nol dan tak terdefinisi langsung tuntas ketika pecahan koordinat ditulis lengkap (Abramson, 2015, Bab 7.4).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menulis akar tiga salah bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menulis akar tiga salah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tulis (x, y) sudut kuadrantal. 2. Substitusikan ke definisi pecahan. 3. Lihat letak angka 0 (pembilang atau penyebut).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum nilai istimewa diambil kasus yang memuat menulis akar tiga salah, lalu menulis akar tiga salah dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menulis akar tiga salah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menulis akar tiga salah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>cot 180° = x/y = −1/0 (tak terdefinisi), sedangkan tan 180° = y/x = 0/(−1) = 0! Latihan: tentukan nilai csc 270°, sec 270°, dan cot 270°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum nilai istimewa. Ruang subbab sebelumnya ("Lupa tanda kuadran") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak melibatkan konsep limit +∞/−∞.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa tanda kuadran" sebagai bekal masuk; tanpa bekal itu, menulis akar tiga salah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum nilai istimewa dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga ketepatan pada tabel Bab 11C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menulis akar tiga salah, kekeliruan khas pembaca adalah tertukar antara menulis akar tiga salah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap semua fungsi bernilai nol di tempat yang sama.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Menukar nilai sinus dan kosinus di 30° dan 60°</h3></summary>
+  <p><strong>Catatan:</strong> Memakai petunjuk visual 'titik 30° dekat sumbu-x → x besar (√3/2), y kecil (1/2)'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum nilai istimewa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan 1/2 = 0,5 terhadap √3/2 ≈ 0,866 secara visual.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum nilai istimewa</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>30°: (0,866; 0,5); 60°: (0,5; 0,866).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum nilai istimewa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Orientasi geometris lingkaran satuan langsung membedakan mana koordinat lebih panjang antara 30° dan 60° (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Bayangkan jam dinding: pukul 2 (30°) lebih mendatar daripada pukul 1 (60°). 2. Koordinat lebih panjang = √3/2, lebih pendek = 1/2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika cos 30° salah ditulis 1/2, gambar langsung membantah karena titik 30° jelas melewati x = 0,5! Latihan: pakai metode visual yang sama untuk menentukan koordinat 240°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum nilai istimewa. Ruang subbab sebelumnya ("Menulis akar tiga salah") dan subbab berikutnya ("Mencatat tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Alat cek cepat visual.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis akar tiga salah" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat Bab 5C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum nilai istimewa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghafal daftar tanpa membayangkan posisi titik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda kuadran</h3></summary>
-
+  <summary><h3>E. Salah menjumlahkan sudut untuk memperoleh nilai fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan lewat nilai eksak bahwa sin 120° ≠ 2 sin 60° dan cos 90° ≠ cos 30° + cos 60°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda kuadran secara tepat dalam rangkaian kesalahan umum nilai istimewa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat tanda kuadran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan uji angka cepat dengan nilai istimewa kuadran I.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda kuadran dalam kesalahan umum nilai istimewa</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>cos 90° = 0 ≠ √3/2 + 1/2 ≈ 1,366.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat tanda kuadran dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mencatat tanda kuadran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum nilai istimewa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Fungsi trigonometri tidak bersifat linear terhadap penjumlahan maupun perkalian skalar sudut (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat tanda kuadran bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat tanda kuadran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Jangan mendistribusikan 'sin' atau 'cos' ke dalam tanda kurung. 2. Hitung sudutnya dulu baru cari nilainya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum nilai istimewa diambil kasus yang memuat mencatat tanda kuadran, lalu mencatat tanda kuadran dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat tanda kuadran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat tanda kuadran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>cos(180° − 60°) = cos 120° = −1/2, jauh berbeda dari cos 180° − cos 60° = −1 − 1/2 = −3/2! Latihan: buktikan dengan angka bahwa tan 60° ≠ 2 tan 30°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum nilai istimewa. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus resmi penjumlahan sudut dipelajari di Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat tanda kuadran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum nilai istimewa untuk dipakai pada bab berikutnya, "Latihan nilai eksak". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum nilai istimewa dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup lima miskonsepsi utama sebelum latihan Bab 13–14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat tanda kuadran, kekeliruan khas pembaca adalah tertukar antara mencatat tanda kuadran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengeluarkan faktor 2 pada sin(2θ) atau memecah cos(A + B) menjadi cos A + cos B.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan nilai eksak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui soal kuadran satu; Soal kuadran lain; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan nilai eksak sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Paket latihan terpadu mengevaluasi nilai eksak keenam fungsi untuk sudut kuadran I–IV, sudut negatif, dan sudut besar dalam derajat maupun radian.</p>
   <details>
-  <summary><h3>A. Soal kuadran satu</h3></summary>
-
+  <summary><h3>A. Latihan evaluasi langsung derajat (0°–360°)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketepatan mengingat dan menggunakan sudut acuan di semua kuadran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kuadran satu secara tepat dalam rangkaian latihan nilai eksak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal kuadran satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung keenam fungsi tanpa kalkulator.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kuadran satu dalam latihan nilai eksak</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Campuran sudut 120°–330° dan batas sumbu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal kuadran satu dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — soal kuadran satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nilai eksak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Evaluasi langsung tanpa kalkulator menguatkan kelancaran penggunaan tabel Bab 11 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal kuadran satu bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal kuadran satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tentukan kuadran. 2. Tentukan tanda. 3. Ambil nilai sudut acuan. 4. Rasionalkan bila perlu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan nilai eksak diambil kasus yang memuat soal kuadran satu, lalu soal kuadran satu dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal kuadran satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal kuadran satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sec 210° = −2√3/3; cot 330° = −√3. Latihan: hitung nilai eksak sin 240°, cos 150°, tan 315°, csc 135°, sec 300°, dan cot 120°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan nilai eksak. Ruang subbab berikutnya ("Soal kuadran lain") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggunakan desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kuadran satu meletakkan bekal bagi seluruh rangkaian latihan nilai eksak. Ke depan, hasilnya diteruskan ke "Soal kuadran lain", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan nilai eksak dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan utama Bab 8–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal kuadran satu, kekeliruan khas pembaca adalah tertukar antara soal kuadran satu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melupakan rasionalisasi penyebut akar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal kuadran lain</h3></summary>
-
+  <summary><h3>B. Latihan evaluasi langsung radian (kelipatan π/6, π/4, π/3)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca mengenali kuadran langsung dari pecahan π tanpa mengubah ke derajat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kuadran lain secara tepat dalam rangkaian latihan nilai eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal kuadran lain tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memakai patokan π (kuadran II/III) dan 2π (kuadran IV).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kuadran lain dalam latihan nilai eksak</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>5π/6, 5π/4, 4π/3, 7π/4, 11π/6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal kuadran lain sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — soal kuadran lain — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nilai eksak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Mengenali langsung penyebut 6 (acuan 30°), 4 (acuan 45°), dan 3 (acuan 60°) mempercepat evaluasi radian eksak (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal kuadran lain diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal kuadran lain pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cek penyebut pecahan (6, 4, atau 3) untuk sudut acuan. 2. Bandingkan pembilang terhadap penyebut untuk kuadran. 3. Pasang tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal kuadran lain dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada soal kuadran lain, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal kuadran lain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal kuadran lain dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 5π/3 punya penyebut 3 (acuan 60°) dan 5/3 mendekati 2 (kuadran IV) → sin(5π/3) = −√3/2. Latihan: hitung cos(7π/6), tan(3π/4), sec(11π/6), dan csc(4π/3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan nilai eksak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal kuadran satu") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan pecahan sudah paling sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kuadran satu" sebagai bekal masuk; tanpa bekal itu, soal kuadran lain kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal kuadran lain sebagai bahan mentahnya.</p>
-
+  <p>Menghindari konversi berulang ke derajat pada Kalkulus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal kuadran lain rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan nilai eksak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membaca 7π/6 sebagai kuadran IV karena pembilangnya besar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan sudut negatif dan lebih dari satu putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan reduksi koterminal dengan evaluasi sudut istimewa eksak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan nilai eksak. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan nilai eksak.</p>
-
+  <p>Mengerjakan sudut berbentuk −kπ/b maupun > 360°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan nilai eksak</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Reduksi mod 360° / 2π lebih dulu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan nilai eksak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap sudut istimewa negatif atau besar selalu kembali ke salah satu dari 16 posisi lingkaran satuan (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tambahkan/kurangkan kelipatan 360° atau 2π sampai berada di [0°, 360°). 2. Evaluasi nilai eksak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nilai eksak yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cos(−225°) = cos 135° = −√2/2; tan(19π/3) = tan(π/3) = √3. Latihan: hitung sin(−330°), cos(960°), tan(−5π/6), dan sec(17π/4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan nilai eksak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal kuadran lain") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhatikan khusus titik yang membuat tan/sec/csc/cot tak terdefinisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kuadran lain" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Integrasi penuh Buku 01 Bab 11–12 dengan Buku 03.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan modulo π alih-alih 2π untuk sinus dan kosinus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan menyederhanakan ekspresi gabungan nilai eksak</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung nilai aljabar ekspresi pecahan, akar, dan kuadrat campuran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan nilai eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mempraktikkan urutan operasi PEMDAS beserta nilai eksak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan nilai eksak</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Contoh: sin²(2π/3) + cos²(5π/4) − tan(7π/4).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan nilai eksak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Latihan ekspresi majemuk menguji konsistensi tanda sekaligus ketelitian aljabar pecahan (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ganti tiap suku dengan nilai eksak dalam kurung. 2. Kuadratkan sebelum menjumlah/mengurang. 3. Sederhanakan hasil akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nilai eksak yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: (√3/2)² + (−√2/2)² − (−1) = 3/4 + 1/2 + 1 = 9/4. Latihan: hitung cos(120°)·sin(210°) + tan(315°)·cot(135°).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan nilai eksak. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: (−1/2)(−1/2) + (−1)(−1) = 1/4 + 1 = 5/4.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koordinat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan latihan pembuktian identitas di Buku 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa tanda negatif hilang saat dikuadratkan: menulis (−√2/2)² = −1/2.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa koordinat titik</h3></summary>
-
+  <summary><h3>E. Latihan mencari seluruh sudut θ ∈ [0°, 360°) dari nilai eksak</h3></summary>
+  <p><strong>Catatan:</strong> Membalik evaluasi untuk menemukan dua (atau satu) solusi sudut pada satu putaran penuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koordinat titik secara tepat dalam rangkaian latihan nilai eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa koordinat titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menuliskan solusi dalam derajat maupun radian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa koordinat titik dalam latihan nilai eksak</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>sin θ = −√3/2 ⇒ {240°, 300°} = {4π/3, 5π/3}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koordinat titik dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koordinat titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan nilai eksak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menemukan kedua kuadran yang memenuhi tanda memantapkan pemahaman simetri lingkaran satuan (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koordinat titik bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koordinat titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tentukan sudut acuan dari |nilai|. 2. Pilih kuadran sesuai tanda. 3. Daftarkan seluruh sudut pada [0°, 360°).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan nilai eksak diambil kasus yang memuat memeriksa koordinat titik, lalu memeriksa koordinat titik dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koordinat titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koordinat titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sec θ = −2 ⇒ cos θ = −1/2 → θ ∈ {120°, 240°}. Latihan: tentukan semua θ ∈ [0, 2π) untuk cos θ = √2/2, tan θ = −1, dan csc θ = √2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan nilai eksak. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan memasukkan 2π jika interval setengah terbuka [0, 2π).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa koordinat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan nilai eksak dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian latihan nilai eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menaksir nilai eksak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam latihan nilai eksak</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir nilai eksak, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (menaksir nilai eksak) diurai lebih dulu, sebab kekeliruan pada latihan nilai eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir nilai eksak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir nilai eksak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nilai eksak yang memuat menaksir nilai eksak: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada menaksir nilai eksak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir nilai eksak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir nilai eksak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan nilai eksak. Ruang subbab sebelumnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa koordinat titik" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan nilai eksak untuk dipakai pada bab berikutnya, "Latihan tanda fungsi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Peralihan alami menuju Buku 14 (persamaan trigonometri).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir nilai eksak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perbandingan demi-sami-desa pada segitiga siku-siku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melewatkan jawaban kedua di kuadran pasangan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan tanda fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui soal tanda sinus; Soal tanda tangen; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan tanda fungsi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Paket latihan menentukan tanda positif/negatif, mengunci kuadran dari dua syarat, serta mencari keenam nilai dari satu rasio dan satu informasi tanda.</p>
   <details>
-  <summary><h3>A. Soal tanda sinus</h3></summary>
-
+  <summary><h3>A. Latihan menentukan tanda keenam fungsi dari besar sudut</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis tanda (+, −, atau tak terdefinisi) untuk sudut sembarang non-istimewa seperti 112°, 255°, 340°, dan 4 rad.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tanda sinus secara tepat dalam rangkaian latihan tanda fungsi. Pada akhir subbab, pembaca sanggup membedakan soal tanda sinus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan tanda fungsi.</p>
-
+  <p>Menggunakan ASTC tanpa memerlukan nilai angka kalkulator.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tanda sinus dalam latihan tanda fungsi</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Contoh: 255° di kuadran III ⇒ tan/cot (+), lainnya (−).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tanda sinus dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal tanda sinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan tanda fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penentuan tanda tanpa nilai numerik melatih pemetaan cepat kuadran pada derajat maupun radian desimal (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tanda sinus bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tanda sinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Identifikasi kuadran sudut. 2. Terapkan ASTC. 3. Tandai tak terdefinisi bila jatuh tepat di sumbu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan tanda fungsi diambil kasus yang memuat soal tanda sinus, lalu soal tanda sinus dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tanda sinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tanda sinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sudut 4 rad (≈ 229,2°) ada di kuadran III sehingga sin 4 < 0, cos 4 < 0, tan 4 > 0. Latihan: tentukan tanda sin, cos, tan, csc, sec, cot untuk 198°, −40°, dan 2,5 rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan tanda fungsi. Ruang subbab berikutnya ("Soal tanda tangen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan patokan 1 rad ≈ 57,3° (Buku 01 Bab 14D).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tanda sinus meletakkan bekal bagi seluruh rangkaian latihan tanda fungsi. Ke depan, hasilnya diteruskan ke "Soal tanda tangen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan tanda fungsi dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal tanda sinus, kekeliruan khas pembaca adalah tertukar antara soal tanda sinus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap sudut 2,5 rad ada di kuadran I.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal tanda tangen</h3></summary>
-
+  <summary><h3>B. Latihan menentukan kuadran dari dua pertidaksamaan tanda</h3></summary>
+  <p><strong>Catatan:</strong> Mengiris dua syarat tanda untuk mengunci tepat satu kuadran I–IV.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tanda tangen secara tepat dalam rangkaian latihan tanda fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tanda tangen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menangani seluruh kombinasi pasangan sin, cos, tan, csc, sec, cot.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tanda tangen dalam latihan tanda fungsi</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Contoh: sin θ < 0 dan tan θ > 0 ⇒ kuadran III.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tanda tangen sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (soal tanda tangen) diurai lebih dulu, sebab kekeliruan pada latihan tanda fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Analisis irisan kuadran melatih penalaran logika tanda secara ketat (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tanda tangen diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal tanda tangen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis kuadran syarat pertama. 2. Tulis kuadran syarat kedua. 3. Ambil irisan tunggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tanda tangen dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada soal tanda tangen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tanda tangen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tanda tangen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sec θ > 0 ({I, IV}) dan cot θ < 0 ({II, IV}) → kuadran IV! Latihan: tentukan kuadran untuk (a) cos θ < 0 & csc θ > 0; (b) sin θ < 0 & sec θ < 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan tanda fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tanda sinus") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila kedua syarat bertentangan (misal sin > 0 & csc < 0), tulis tidak mungkin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tanda sinus" sebagai bekal masuk; tanpa bekal itu, soal tanda tangen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tanda tangen sebagai bahan mentahnya.</p>
-
+  <p>Langkah wajib sebelum Bab 14C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal tanda tangen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan tanda fungsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengganti syarat resiprokal ke fungsi utamanya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan mencari lima nilai lain dari satu rasio dan satu tanda</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan identifikasi kuadran dengan segitiga acuan Pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan tanda fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghasilkan pecahan eksak dengan tanda presisi di setiap fungsi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan tanda fungsi</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Diberikan sin θ = −5/13, cos θ < 0 ⇒ kuadran III.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan tanda fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prosedur dua tahap (tanda dari kuadran + besar dari segitiga bantu) bebas dari kesalahan tanda akar kuadrat (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kunci kuadran. 2. Gambar segitiga bantu memakai nilai mutlak. 3. Hitung sisi ketiga dengan Pythagoras. 4. Pasang tanda sesuai kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan tanda fungsi diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cos θ = 3/5 dan sin θ < 0 → kuadran IV → sin = −4/5, tan = −4/3, csc = −5/4, sec = 5/3, cot = −3/4. Latihan: cari kelima fungsi lain bila tan θ = −15/8 dan sin θ > 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan tanda fungsi. Ruang subbab sebelumnya ("Soal tanda tangen") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Semua pecahan harus disederhanakan dan dirasionalkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tanda tangen" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan tanda fungsi dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan tanda fungsi. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan tanda fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan tanda fungsi</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan tanda fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan tanda fungsi diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan tanda fungsi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan tanda fungsi dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi terpadu Bab 4E dan Buku 02 Bab 8C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengambil tanda minus masuk ke dalam panjang sisi segitiga bantu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menaksir nilai eksak</h3></summary>
-
+  <summary><h3>D. Latihan menentukan tanda hasil kali dan hasil bagi fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menilai tanda ekspresi seperti (sin 130° · cos 290°) / tan 215° tanpa kalkulator.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian latihan tanda fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menaksir nilai eksak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung paritas jumlah tanda negatif dalam perkalian/pembagian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam latihan tanda fungsi</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>(+)·(+) / (+) = (+); (−)·(+) / (−) = (+).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir nilai eksak sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — menaksir nilai eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan tanda fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda hasil kali atau bagi ditentukan murni oleh banyaknya faktor bernilai negatif (genap → positif, ganjil → negatif) (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir nilai eksak diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir nilai eksak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tentukan tanda masing-masing faktor. 2. Hitung banyaknya faktor negatif. 3. Simpulkan tanda akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir nilai eksak dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada menaksir nilai eksak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir nilai eksak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir nilai eksak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada (sin 130° · cos 290°) / tan 215°: sin 130° (+), cos 290° (+), tan 215° (+) → hasilnya (+)! Latihan: tentukan tanda dari (sin 200° · sec 110°) / (tan 300° · csc 160°).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan tanda fungsi. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: (−)(−) / (−)(+) = (+)/(−) = (−).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan tanda fungsi untuk dipakai pada bab berikutnya, "Soal cerita komponen gaya". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir nilai eksak sebagai bahan mentahnya.</p>
-
+  <p>Melatih kecepatan analisis tanda.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir nilai eksak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan tanda fungsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyimpulkan tanpa memeriksa kuadran masing-masing sudut.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Latihan mengidentifikasi sudut yang membuat pernyataan benar/salah</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kebenaran kalimat logika seperti 'jika cos θ < 0, maka tan θ < 0'.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyediakan satu contoh penyangkal kuadran untuk pernyataan salah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Saksi gagal: θ = 225° (cos < 0 tetapi tan = +1 > 0!).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menyangkal klaim tanda membutuhkan tepat satu kuadran yang memenuhi hipotesis dan melanggar kesimpulan (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji kedua kuadran yang memenuhi hipotesis. 2. Periksa apakah kesimpulan berlaku di keduanya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pernyataan 'jika sin θ > 0 dan cos θ < 0, maka sec θ < 0' benar (hanya kuadran II, tempat sec negatif!). Latihan: uji benar/salah 'jika tan θ > 0, maka sin θ > 0'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: salah (kuadran III: tan > 0 tetapi sin < 0!).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup latihan tanda sebelum masuk aplikasi gaya Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek kuadran I dan II.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita komponen gaya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui membaca besar gaya; Memakai sudut istimewa; Menghitung komponen; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita komponen gaya sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan koordinat lingkaran satuan (cos θ, sin θ) pada penguraian gaya F menjadi komponen mendatar F_x dan tegak F_y.</p>
   <details>
-  <summary><h3>A. Membaca besar gaya</h3></summary>
-
+  <summary><h3>A. Mengurai gaya F bersudut θ menjadi (F_x, F_y)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan penskalaan lingkaran satuan berjari-jari F untuk memperoleh F_x = F cos θ dan F_y = F sin θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca besar gaya secara tepat dalam rangkaian soal cerita komponen gaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca besar gaya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan tanda komponen gaya langsung dari kuadran sudut θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca besar gaya dalam soal cerita komponen gaya</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>F_x = F cos θ; F_y = F sin θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca besar gaya, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — membaca besar gaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita komponen gaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sebuah vektor gaya sebesar F yang membentuk sudut posisi baku θ terhadap sumbu-x positif memiliki komponen Kartesius (F cos θ, F sin θ) (Abramson, 2015, Bab 10.8).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca besar gaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca besar gaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tentukan besar gaya F dan sudut θ dari sumbu-x positif. 2. Kalikan F dengan cos θ untuk F_x dan sin θ untuk F_y.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita komponen gaya yang memuat membaca besar gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada membaca besar gaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca besar gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca besar gaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Gaya 80 N pada sudut 120° memiliki F_x = 80(−1/2) = −40 N (ke kiri) dan F_y = 80(√3/2) = 40√3 ≈ 69,28 N (ke atas). Latihan: uraikan gaya 100 N pada sudut 210°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita komponen gaya. Ruang subbab berikutnya ("Memakai sudut istimewa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan satuan Newton (N) secara konsisten.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca besar gaya meletakkan bekal bagi seluruh rangkaian soal cerita komponen gaya. Ke depan, hasilnya diteruskan ke "Memakai sudut istimewa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memakai sudut istimewa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai sudut istimewa secara tepat dalam rangkaian soal cerita komponen gaya. Pada akhir subbab, pembaca sanggup membedakan memakai sudut istimewa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita komponen gaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai sudut istimewa dalam soal cerita komponen gaya</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai sudut istimewa sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memakai sudut istimewa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita komponen gaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai sudut istimewa diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memakai sudut istimewa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai sudut istimewa dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memakai sudut istimewa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai sudut istimewa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai sudut istimewa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita komponen gaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca besar gaya") dan subbab berikutnya ("Menghitung komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca besar gaya" sebagai bekal masuk; tanpa bekal itu, memakai sudut istimewa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai sudut istimewa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung komponen secara tepat dalam rangkaian soal cerita komponen gaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung komponen dalam soal cerita komponen gaya</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung komponen dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (menghitung komponen) diurai lebih dulu, sebab kekeliruan pada soal cerita komponen gaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung komponen bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita komponen gaya diambil kasus yang memuat menghitung komponen, lalu menghitung komponen dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita komponen gaya. Ruang subbab sebelumnya ("Memakai sudut istimewa") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai sudut istimewa" sebagai bekal masuk; tanpa bekal itu, menghitung komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita komponen gaya dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi langsung definisi Bab 3A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung komponen, kekeliruan khas pembaca adalah tertukar antara menghitung komponen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar F sin θ dan F cos θ atau menghilangkan tanda negatif F_x.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Gaya tarik di kuadran I (menarik kotak di lantai datar)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung komponen gaya tarik mendatar yang menggerakkan benda dan komponen vertikal yang meringankan gaya normal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita komponen gaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memakai sudut istimewa 30°, 45°, dan 60°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita komponen gaya</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>F_tarik = F cos θ; F_angkat = F sin θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita komponen gaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menarik benda pada sudut θ di atas lantai membagi gaya menjadi gaya dorong horizontal F cos θ dan gaya angkat vertikal F sin θ (Stewart dkk., 2016, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung F_x untuk tarikan maju. 2. Hitung F_y untuk pengurangan beban normal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Koper ditarik gaya 60 N membentuk sudut 30°: F_x = 30√3 ≈ 51,96 N dan F_y = 30 N. Latihan: bila sudut dinaikkan ke 60°, bagaimana perbandingan F_x dan F_y?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita komponen gaya. Ruang subbab sebelumnya ("Menghitung komponen") dan subbab berikutnya ("Mencatat tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas koefisien gesek lantai secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung komponen" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menunjukkan makna fisik nyata nilai sin dan cos.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita komponen gaya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira sudut tarik lebih besar memperbesar gaya gerak horizontal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda kuadran</h3></summary>
-
+  <summary><h3>C. Menghitung resultan dua gaya berbeda arah</h3></summary>
+  <p><strong>Catatan:</strong> Menjumlahkan dua gaya F₁ dan F₂ secara komponen-demi-komponen lalu mencari besar serta arah akhirnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda kuadran secara tepat dalam rangkaian soal cerita komponen gaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanda kuadran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan R_x = F₁_x + F₂_x, R_y = F₁_y + F₂_y, dan R = √(R_x² + R_y²).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda kuadran dalam soal cerita komponen gaya</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>R = √(R_x² + R_y²); θ_R = arah kuadran dari (R_x, R_y).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat tanda kuadran, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mencatat tanda kuadran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita komponen gaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penjumlahan vektor gaya secara analitik dilakukan dengan menjumlahkan komponen mendatar dan vertikal masing-masing secara terpisah (Abramson, 2015, Bab 10.8).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat tanda kuadran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat tanda kuadran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Urai tiap gaya menjadi (F_x, F_y). 2. Jumlahkan komponen x dan y. 3. Hitung besar R dengan Pythagoras dan cek kuadran arah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita komponen gaya yang memuat mencatat tanda kuadran: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mencatat tanda kuadran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat tanda kuadran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat tanda kuadran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Gaya 40 N di 0° dan 40 N di 120° menghasilkan R_x = 40 − 20 = 20 N, R_y = 0 + 20√3 ≈ 34,64 N → R = √(400 + 1.200) = 40 N di sudut 60°! Latihan: hitung resultan gaya 50 N di 30° dan 50 N di 150°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita komponen gaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: R_x = 0, R_y = 50 N (murni ke atas, sudut 90°!).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat tanda kuadran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita komponen gaya untuk dipakai pada bab berikutnya, "Menaksir nilai antara dua sudut istimewa". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Persiapan langsung untuk studi kasus tiga gaya Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan besar gaya langsung (40 + 40 = 80 N) tanpa memperhatikan arah.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Gaya tarik di kuadran II dan III (mendorong atau menahan beban)</h3></summary>
+  <p><strong>Catatan:</strong> Menafsirkan komponen F_x negatif (arah kiri) dan F_y negatif (arah bawah) dalam konteks fisik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan sudut baku dari sudut lancip terhadap sumbu-x negatif.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kuadran II: kiri-atas; Kuadran III: kiri-bawah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arah positif/negatif komponen gaya sepenuhnya mencerminkan tanda absis dan ordinat kuadran lingkaran satuan (Gelfand & Saul, 2001, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi arah soal ke sudut baku θ ∈ [0°, 360°). 2. Hitung F cos θ dan F sin θ. 3. Tafsirkan tanda − sebagai arah kiri atau bawah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gaya 120 N pada 225° memiliki F_x = −60√2 N (kiri) dan F_y = −60√2 N (bawah). Latihan: tentukan sudut baku bagi gaya yang mengarah ke kanan-bawah membentuk 30° di bawah sumbu-x positif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: 330° (atau −30°).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghilangkan rasa takut terhadap komponen vektor bertanda negatif.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan besar komponen adalah negatif saat ditanya magnitudo.</p>
+  </details>
+  <details>
+  <summary><h3>E. Gaya pengimbang (ekuilibrian) untuk keseimbangan statis</h3></summary>
+  <p><strong>Catatan:</strong> Mencari satu gaya ketiga E agar jumlah total gaya menjadi nol (R = 0).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan E_x = −R_x dan E_y = −R_y.</p>
+  <h4>Poin bahasan</h4>
+  <p>E = −R (besar sama, arah berlawanan 180°).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem gaya berada dalam keseimbangan translasi statis tepat bila resultan seluruh komponen mendatar dan vertikal sama dengan nol (Stewart dkk., 2016, Bab 9.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung resultan sementara (R_x, R_y). 2. Balik kedua tandanya untuk memperoleh (E_x, E_y). 3. Tentukan besar |E| dan arah sudutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika dua gaya menghasilkan resultan 50 N pada sudut 60°, gaya penyeimbangnya adalah 50 N pada sudut 60° + 180° = 240°! Latihan: cari gaya penyeimbang untuk dua gaya 30 N di 0° dan 40 N di 90°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: besar 50 N, sudut ≈ 233,13°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar langsung studi kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan gaya pengimbang di sudut 180° − θ alih-alih 180° + θ.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir nilai antara dua sudut istimewa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui contoh sudut 50 derajat; Memeriksa letak di antara 45 dan 60; Menyimpulkan selang nilai; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir nilai antara dua sudut istimewa sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengembangkan intuisi numerik untuk menaksir nilai sin, cos, dan tan sudut non-istimewa (misal 20°, 50°, 100°) dengan mengapit di antara sudut istimewa terdekat.</p>
   <details>
-  <summary><h3>A. Contoh sudut 50 derajat</h3></summary>
-
+  <summary><h3>A. Mengapit sudut di antara dua nilai istimewa berdekatan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan batas bawah dan batas atas eksak memakai sifat monoton sinus dan kosinus di tiap kuadran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 50 derajat secara tepat dalam rangkaian menaksir nilai antara dua sudut istimewa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sudut 50 derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengurutkan nilai tanpa kalkulator dengan cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 50 derajat dalam menaksir nilai antara dua sudut istimewa</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Karena 40° berada di antara 30° dan 45°, nilai sin 40° berada di antara 0,5 dan 0,7071.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sudut 50 derajat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — contoh sudut 50 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai antara dua sudut istimewa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena sinus naik ketat di kuadran I dan IV serta turun ketat di kuadran II dan III, setiap sudut non-istimewa dapat diapit ketat oleh dua sudut istimewa tetangga (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sudut 50 derajat bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sudut 50 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Temukan dua sudut istimewa pengapit θ₁ dan θ₂. 2. Cek apakah fungsi naik atau turun di kuadran itu. 3. Tuliskan ketaksamaan nilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai antara dua sudut istimewa diambil kasus yang memuat contoh sudut 50 derajat, lalu contoh sudut 50 derajat dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sudut 50 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sudut 50 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk sin 100°: 90° &lt; 100° &lt; 120° (sinus turun di kuadran II) → √3/2 (≈ 0,866) &lt; sin 100° &lt; 1! Latihan: apit nilai cos 140° di antara dua nilai istimewa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai antara dua sudut istimewa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa letak di antara 45 dan 60") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: −√3/2 &lt; cos 140° &lt; −√2/2.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh sudut 50 derajat meletakkan bekal bagi seluruh rangkaian menaksir nilai antara dua sudut istimewa. Ke depan, hasilnya diteruskan ke "Memeriksa letak di antara 45 dan 60", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir nilai antara dua sudut istimewa dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alat uji kewajaran penting saat menggunakan kalkulator.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh sudut 50 derajat, kekeliruan khas pembaca adalah tertukar antara contoh sudut 50 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membalik arah ketaksamaan kosinus di kuadran I.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa letak di antara 45 dan 60</h3></summary>
-
+  <summary><h3>B. Interpolasi linear cepat di antara sudut istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir nilai tengah antara 30° dan 45° atau antara 45° dan 60° memakai proporsi jarak sudut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa letak di antara 45 dan 60 secara tepat dalam rangkaian menaksir nilai antara dua sudut istimewa. Pada akhir subbab, pembaca sanggup membedakan memeriksa letak di antara 45 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai antara dua sudut istimewa.</p>
-
+  <p>Membandingkan taksiran linear dengan nilai kalkulator sebenarnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa letak di antara 45 dalam menaksir nilai antara dua sudut istimewa</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>y ≈ y₁ + (y₂ − y₁) · (θ − θ₁) / (θ₂ − θ₁).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa letak di antara 45 dan 60 sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa letak di antara 45 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai antara dua sudut istimewa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Di daerah jauh dari nilai ekstrem (±1), interpolasi linear di antara sudut istimewa berselisih 15° memberi akurasi sekitar 0,01–0,02 (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa letak di antara 45 dan 60 diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa letak di antara 45 dan 60 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ambil titik apit (θ₁, y₁) dan (θ₂, y₂). 2. Hitung pecahan posisi t = (θ − θ₁)/(θ₂ − θ₁). 3. Hitung y₁ + t(y₂ − y₁).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa letak di antara 45 dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa letak di antara 45 dan 60, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa letak di antara 45 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa letak di antara 45 dan 60 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Taksir sin 40° di antara 30° (0,5) dan 45° (0,7071): t = 10/15 = 2/3 → 0,5 + (2/3)(0,2071) ≈ 0,638 (eksak: 0,6428!). Latihan: taksir cos 50° di antara 45° dan 60°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai antara dua sudut istimewa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sudut 50 derajat") dan subbab berikutnya ("Menyimpulkan selang nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Taksiran tidak menggantikan nilai presisi untuk perhitungan teknik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 50 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa letak di antara 45 dan 60 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan selang nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa letak di antara 45 dan 60 sebagai bahan mentahnya.</p>
-
+  <p>Menunjukkan sifat kelengkungan halus kurva sinus dan kosinus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa letak di antara 45 dan 60 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir nilai antara dua sudut istimewa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira titik tengah nilai selalu lebih akurat di dekat 90°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan selang nilai</h3></summary>
-
+  <summary><h3>C. Membandingkan perubahan laju dekat 0° vs dekat 90°</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati mengapa sinus berubah cepat dekat 0° (0 ke 0,5 dalam 30°!) tetapi melambat drastis dekat 90° (0,866 ke 1 dalam 30°!).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan selang nilai secara tepat dalam rangkaian menaksir nilai antara dua sudut istimewa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan selang nilai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan geometri titik lingkaran satuan dengan kelajuan perubahan koordinat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan selang nilai dalam menaksir nilai antara dua sudut istimewa</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Δsin(0°→30°) = 0,500; Δsin(30°→60°) = 0,366; Δsin(60°→90°) = 0,134.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan selang nilai, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — menyimpulkan selang nilai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai antara dua sudut istimewa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kenaikan nilai sinus per selang 30° semakin mengecil saat mendekati 90° karena garis singgung lingkaran menjadi makin mendatar di puncak (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan selang nilai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan selang nilai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung selisih nilai di tiga interval 30°. 2. Amati perubahan makin kecil (sinus) atau makin besar (kosinus).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai antara dua sudut istimewa yang memuat menyimpulkan selang nilai: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada menyimpulkan selang nilai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan selang nilai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan selang nilai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Karena laju melambat, sin 75° (≈ 0,966) jauh lebih dekat ke 1 (selisih 0,034) daripada ke √3/2 (selisih 0,100), bukan di tengah-tengah! Latihan: hitung selisih nilai cosinus untuk tiap interval 30° di kuadran I.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai antara dua sudut istimewa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa letak di antara 45 dan 60") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyiapkan intuisi visual kurva melengkung di Buku 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa letak di antara 45 dan 60" sebagai bekal masuk; tanpa bekal itu, menyimpulkan selang nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir nilai antara dua sudut istimewa. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai antara dua sudut istimewa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menaksir nilai antara dua sudut istimewa</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai antara dua sudut istimewa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai antara dua sudut istimewa diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai antara dua sudut istimewa. Ruang subbab sebelumnya ("Menyimpulkan selang nilai") dan subbab berikutnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan selang nilai" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koordinat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir nilai antara dua sudut istimewa dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencegah kesalahan menaksir sin 75° = 0,933 (rata-rata biasa).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira sin 15° tepat sama dengan setengah sin 30° (= 0,25, salah! Nilai eksaknya ≈ 0,2588).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa koordinat titik</h3></summary>
-
+  <summary><h3>D. Menaksir tangen di antara sudut istimewa (hati-hati dekat 90°!)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa tangen naik perlahan di 0°–45° namun meledak tajam di 60°–90°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koordinat titik secara tepat dalam rangkaian menaksir nilai antara dua sudut istimewa. Pada akhir subbab, pembaca sanggup membedakan memeriksa koordinat titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai antara dua sudut istimewa.</p>
-
+  <p>Membandingkan Δtan(0°→30°), Δtan(30°→60°), dan Δtan(60°→75°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa koordinat titik dalam menaksir nilai antara dua sudut istimewa</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>tan 45° = 1; tan 60° = 1,732; tan 75° = 3,732.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa koordinat titik, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa koordinat titik) diurai lebih dulu, sebab kekeliruan pada menaksir nilai antara dua sudut istimewa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mendekati asimptot vertikal 90° (dan 270°), interpolasi linear pada tangen menghasilkan galat besar karena laju pertumbuhannya tak terbatas (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa koordinat titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa koordinat titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Apit sudut non-istimewa. 2. Gunakan interpolasi hanya untuk sudut jauh dari 90° dan 270°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai antara dua sudut istimewa yang memuat memeriksa koordinat titik: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa koordinat titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa koordinat titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa koordinat titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Rata-rata tan 60° (1,732) dan tan 80° (5,671) adalah 3,70, padahal tan 70° sebenarnya hanya 2,747! Latihan: mengapa taksiran linear tan θ akurat dekat 0° tetapi buruk dekat 80°?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai antara dua sudut istimewa. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Persiapan memahami asimptot grafik tangen di Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa koordinat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Menaksir nilai eksak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian menaksir nilai antara dua sudut istimewa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menaksir nilai eksak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam menaksir nilai antara dua sudut istimewa</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menaksir nilai eksak, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — menaksir nilai eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai antara dua sudut istimewa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menaksir nilai eksak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menaksir nilai eksak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai antara dua sudut istimewa yang memuat menaksir nilai eksak: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada menaksir nilai eksak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menaksir nilai eksak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menaksir nilai eksak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir nilai antara dua sudut istimewa. Ruang subbab sebelumnya ("Memeriksa koordinat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa koordinat titik" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir nilai antara dua sudut istimewa untuk dipakai pada bab berikutnya, "Nilai istimewa dan gambar teknik". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghindari salah pakai interpolasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menaksir nilai eksak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (vektor hasil kali titik: proyeksi dan sudut; usaha F titik d); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menaksir tan 85° memakai rata-rata tan 60° dan tan 90° (tidak mungkin karena tan 90° tak ada!).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Uji kewajaran hasil kalkulator memakai peta kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Membiasakan pembaca mengecek jawaban desimal kalkulator terhadap apitan sudut istimewa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mendeteksi segera salah tekan tombol atau mode RAD/DEG.</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh: cos 130° harus di antara −0,707 dan −0,5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta 16 nilai istimewa berfungsi sebagai jaring pengaman otomatis yang menangkap galat input kalkulator dalam hitungan detik (Abramson, 2015, Bab 7.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sebelum melihat kalkulator, tebak rentang dan tandanya. 2. Bandingkan output kalkulator dengan tebakan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika kalkulator menampilkan cos 130° = −0,367 (salah mode RAD!), apitan −0,707 &lt; cos 130° &lt; −0,5 langsung menangkap kesalahan tersebut (nilai benar DEG: −0,6428!). Latihan: cek kewajaran dua hasil 'sin 200° = −0,342' dan 'sin 200° = +0,873'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan perkiraan cepat 3 desimal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan penaksiran sebelum aplikasi teknik Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin hasil kalkulator tanpa memeriksa apakah tandanya masuk akal.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Nilai istimewa dan gambar teknik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui sudut pada gambar; Contoh sambungan 45 derajat; Memeriksa nilai eksak; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai istimewa dan gambar teknik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan nilai eksak 30°, 45°, dan 60° pada geometri proyeksi isometrik, sudut chamfer/bevel, dan penempatan lubang berpola simetris.</p>
   <details>
-  <summary><h3>A. Sudut pada gambar</h3></summary>
-
+  <summary><h3>A. Proyeksi isometrik 30° pada gambar teknik</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung panjang proyeksi mendatar dan vertikal rusuk sepanjang L yang digambar miring 30°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada gambar secara tepat dalam rangkaian nilai istimewa dan gambar teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut pada gambar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memakai rasio eksak √3/2 dan 1/2 untuk sketsa presisi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada gambar dalam nilai istimewa dan gambar teknik</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Δx = L cos 30° = (L√3)/2; Δy = L sin 30° = L/2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sudut pada gambar, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — sudut pada gambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai istimewa dan gambar teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada gambar isometrik standar, kedua sumbu mendatar ditarik membentuk sudut 30° terhadap garis dasar horizontal (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sudut pada gambar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sudut pada gambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tentukan panjang rusuk L. 2. Hitung offset mendatar = 0,866 L dan naik vertikal = 0,5 L.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai istimewa dan gambar teknik yang memuat sudut pada gambar: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada sudut pada gambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sudut pada gambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sudut pada gambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Rusuk balok sepanjang 100 mm di sumbu isometrik 30° digambar naik tepat 50 mm dan bergeser mendatar 50√3 ≈ 86,60 mm. Latihan: hitung koordinat titik ujung untuk rusuk 80 mm ke arah sudut 150°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai istimewa dan gambar teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sambungan 45 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas aturan pemendekan skala isometrik 0,816.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut pada gambar meletakkan bekal bagi seluruh rangkaian nilai istimewa dan gambar teknik. Ke depan, hasilnya diteruskan ke "Contoh sambungan 45 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi estetis dan teknis Bab 5 & 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sudut pada gambar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggambar rusuk isometrik di sudut 45° (itu proyeksi oblik/kavalier!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sambungan 45 derajat</h3></summary>
-
+  <summary><h3>B. Sudut potong miring (miter & chamfer 45°)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung panjang potongan miring dan tinggi sisa pada sudut bingkai 45°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sambungan 45 derajat secara tepat dalam rangkaian nilai istimewa dan gambar teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sambungan 45 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memanfaatkan rasio eksak √2/2 dan tan 45° = 1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sambungan 45 derajat dalam nilai istimewa dan gambar teknik</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>c = s √2; tinggi potongan = lebar potongan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sambungan 45 derajat, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — contoh sambungan 45 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai istimewa dan gambar teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sambungan sudut siku bingkai kayu atau pelat logam memakai potongan miring 45° sehingga sisi potongan membentuk diagonal persegi (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sambungan 45 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sambungan 45 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Ukur lebar bilah w. 2. Potongan miring sepanjang w√2 memotong sudut tepat 45°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai istimewa dan gambar teknik yang memuat contoh sambungan 45 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada contoh sambungan 45 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sambungan 45 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sambungan 45 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bilah rangka selebar 60 mm yang dipotong bevel 45° memiliki panjang sisi miring 60√2 ≈ 84,85 mm. Latihan: hitung koordinat ujung chamfer 10 mm yang memotong sudut di (100, 100).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai istimewa dan gambar teknik. Ruang subbab sebelumnya ("Sudut pada gambar") dan subbab berikutnya ("Memeriksa nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya geometri pemotongan bidang datar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada gambar" sebagai bekal masuk; tanpa bekal itu, contoh sambungan 45 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan rasio 45° dengan pekerjaan manufaktur.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sambungan 45 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira lebar pemotongan 45° berbeda antara sumbu-x dan sumbu-y.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa nilai eksak</h3></summary>
-
+  <summary><h3>C. Pola 6 lubang baut simetris (bolt circle 60°)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung koordinat Kartesius eksak (x, y) seluruh 6 lubang baut pada lingkaran berjari-jari R.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai eksak secara tepat dalam rangkaian nilai istimewa dan gambar teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai eksak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan sudut 0°, 60°, 120°, 180°, 240°, dan 300°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai eksak dalam nilai istimewa dan gambar teknik</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>(R cos θ_k, R sin θ_k) dengan θ_k = 60°·k.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa nilai eksak, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa nilai eksak) diurai lebih dulu, sebab kekeliruan pada nilai istimewa dan gambar teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mesin CNC membutuhkan koordinat Kartesius (x, y) eksak dari tiap lubang pola melingkar terhadap pusat piringan (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa nilai eksak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa nilai eksak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tentukan R dan sudut awal 0°. 2. Substitusi nilai eksak cos/sin untuk keenam sudut kelipatan 60°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai istimewa dan gambar teknik yang memuat memeriksa nilai eksak: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada memeriksa nilai eksak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa nilai eksak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa nilai eksak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada R = 100 mm: (100, 0), (50, 86,60), (−50, 86,60), (−100, 0), (−50, −86,60), (50, −86,60) mm! Latihan: tulis koordinat eksak untuk pola 4 lubang pada sudut 45°, 135°, 225°, dan 315°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai istimewa dan gambar teknik. Ruang subbab sebelumnya ("Contoh sambungan 45 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Melengkapi pembahasan pembagian sudut piringan mesin dari Buku 01 Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sambungan 45 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai eksak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Contoh konkret nilai lingkaran satuan di mesin CNC.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa nilai eksak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira lubang di 120° masih ber-absis +50 mm.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Ulir metrik 60° dan alur V simetris</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kedalaman alur V bersudut 60° dari lebar bukaan atasnya menggunakan tan 60° = √3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian nilai istimewa dan gambar teknik. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai istimewa dan gambar teknik.</p>
-
+  <p>Menggunakan simetri segitiga sama sisi terbelah dua (sudut separuh 30°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam nilai istimewa dan gambar teknik</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>h = (w/2) / tan 30° = (√3/2) w.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada nilai istimewa dan gambar teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Profil ulir metrik ISO menggunakan sudut puncak 60°, sehingga kedalaman segitiga idealnya tepat (√3/2) kali jarak puncak (pitch) (Stewart dkk., 2016, Bab 5.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Bagi dua lebar bukaan atas (pitch/2). 2. Gunakan cot 30° = √3 untuk memperoleh tinggi segitiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai istimewa dan gambar teknik yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk pitch w = 2 mm, tinggi segitiga ideal ulir 60° adalah h = √3 ≈ 1,732 mm. Latihan: hitung kedalaman ideal alur V bersudut 90° (separuh 45°) berlebar atas 12 mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai istimewa dan gambar teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa nilai eksak") dan subbab berikutnya ("Menaksir nilai eksak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemotongan puncak ulir (crest truncation).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nilai eksak" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menaksir nilai eksak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi praktis nilai tangen 30° dan 60°.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai tan 60° pada lebar penuh w tanpa membaginya dua.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menaksir nilai eksak</h3></summary>
-
+  <summary><h3>E. Menentukan arah rotasi pada koordinat 2D robotik dasar</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan rumus posisi lengan robot sepanjang L pada sudut θ di keempat kuadran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menaksir nilai eksak secara tepat dalam rangkaian nilai istimewa dan gambar teknik. Pada akhir subbab, pembaca sanggup membedakan menaksir nilai eksak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai istimewa dan gambar teknik.</p>
-
+  <p>Menghitung posisi ujung lengan (end-effector) di bidang kerja.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menaksir nilai eksak dalam nilai istimewa dan gambar teknik</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>x = L cos θ; y = L sin θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menaksir nilai eksak sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — menaksir nilai eksak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai istimewa dan gambar teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Model kinematika maju satu-sendi memetakan sudut motor θ langsung ke posisi koordinat (L cos θ, L sin θ) pada lingkaran berjari-jari L (Abramson, 2015, Bab 7.3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menaksir nilai eksak diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menaksir nilai eksak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ukur panjang lengan L. 2. Masukkan sudut posisi baku θ. 3. Dapatkan koordinat target (x, y).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menaksir nilai eksak dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada menaksir nilai eksak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menaksir nilai eksak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menaksir nilai eksak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Lengan sepanjang 50 cm yang berputar ke sudut 135° menempatkan ujungnya di (−35,36; +35,36) cm. Latihan: hitung posisi ujung lengan bila berputar lagi 90° berlawanan arah jarum jam menjadi 225°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai istimewa dan gambar teknik. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya satu derajat kebebasan (1-DOF).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menaksir nilai eksak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai istimewa dan gambar teknik untuk dipakai pada bab berikutnya, "Kajian kasus vektor gaya pada tiga arah". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menaksir nilai eksak sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan studi kasus vektor tiga arah pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menaksir nilai eksak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai istimewa dan gambar teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa memperbarui tanda minus koordinat x saat lengan melewati sumbu-y.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus vektor gaya pada tiga arah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Lingkaran Satuan dan Nilai Sudut Istimewa" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui membaca tiga gaya; Memakai nilai istimewa; Menghitung resultan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus vektor gaya pada tiga arah sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Studi kasus penutup Buku 03: menganalisis kesetimbangan serta resultan sistem tiga gaya pada sudut istimewa (0°/30°, 120°/150°, 240°/270°) secara eksak tanpa kalkulator.</p>
   <details>
-  <summary><h3>A. Membaca tiga gaya</h3></summary>
-
+  <summary><h3>A. Sistem simetris tiga gaya sama besar (0°, 120°, 240°)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara analitik eksak bahwa tiga gaya F yang terpisah 120° selalu menghasilkan resultan tepat nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tiga gaya secara tepat dalam rangkaian kajian kasus vektor gaya pada tiga arah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca tiga gaya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjumlahkan nilai eksak cos dan sin di 0°, 120°, dan 240°.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca tiga gaya dalam kajian kasus vektor gaya pada tiga arah</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>R_x = F(1 − 1/2 − 1/2) = 0; R_y = F(0 + √3/2 − √3/2) = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca tiga gaya, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — membaca tiga gaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus vektor gaya pada tiga arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tiga vektor gaya sama besar pada sudut 0°, 120°, dan 240° tepat berada dalam keseimbangan statis karena jumlah koordinat ketiga titik simetris lingkaran satuan adalah (0, 0) (Abramson, 2015, Bab 10.8).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca tiga gaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca tiga gaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tulis koordinat lingkaran satuan di 0°, 120°, dan 240°. 2. Jumlahkan ketiga absis dan ketiga ordinat. 3. Kalikan F.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus vektor gaya pada tiga arah yang memuat membaca tiga gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada membaca tiga gaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca tiga gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca tiga gaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk F = 100 N: R_x = 100 − 50 − 50 = 0 N; R_y = 0 + 50√3 − 50√3 = 0 N! Latihan: periksa apakah sistem berputar +30° (30°, 150°, 270°) juga tetap seimbang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus vektor gaya pada tiga arah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memakai nilai istimewa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: ya, R_x = 0 dan R_y = 0!</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca tiga gaya meletakkan bekal bagi seluruh rangkaian kajian kasus vektor gaya pada tiga arah. Ke depan, hasilnya diteruskan ke "Memakai nilai istimewa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memakai nilai istimewa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai nilai istimewa secara tepat dalam rangkaian kajian kasus vektor gaya pada tiga arah. Pada akhir subbab, pembaca sanggup membedakan memakai nilai istimewa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus vektor gaya pada tiga arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai nilai istimewa dalam kajian kasus vektor gaya pada tiga arah</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai nilai istimewa dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memakai nilai istimewa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus vektor gaya pada tiga arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai nilai istimewa bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai nilai istimewa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus vektor gaya pada tiga arah diambil kasus yang memuat memakai nilai istimewa, lalu memakai nilai istimewa dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai nilai istimewa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai nilai istimewa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus vektor gaya pada tiga arah. Ruang subbab sebelumnya ("Membaca tiga gaya") dan subbab berikutnya ("Menghitung resultan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tiga gaya" sebagai bekal masuk; tanpa bekal itu, memakai nilai istimewa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung resultan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus vektor gaya pada tiga arah dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung resultan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung resultan secara tepat dalam rangkaian kajian kasus vektor gaya pada tiga arah. Pada akhir subbab, pembaca sanggup membedakan menghitung resultan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus vektor gaya pada tiga arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung resultan dalam kajian kasus vektor gaya pada tiga arah</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung resultan sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — menghitung resultan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus vektor gaya pada tiga arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung resultan diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung resultan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung resultan dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada menghitung resultan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung resultan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung resultan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus vektor gaya pada tiga arah. Ruang subbab sebelumnya ("Memakai nilai istimewa") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai nilai istimewa" sebagai bekal masuk; tanpa bekal itu, menghitung resultan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung resultan sebagai bahan mentahnya.</p>
-
+  <p>Penerapan paling elegan dari Bab 8–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung resultan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus vektor gaya pada tiga arah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira resultan tiga gaya 100 N tidak mungkin sama dengan nol.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>B. Sistem asimetris tiga gaya berbeda besar (30°, 150°, 270°)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung resultan eksak ketika tiga gaya berbeda magnitudo bekerja pada satu titik tambat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus vektor gaya pada tiga arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memisahkan penjumlahan komponen rasional dan komponen akar √3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus vektor gaya pada tiga arah</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>F₁=100 N @ 30°, F₂=60 N @ 150°, F₃=80 N @ 270°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus vektor gaya pada tiga arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mempertahankan bentuk eksak √3 selama penjumlahan komponen meminimalkan galat pembulatan sebelum menghitung magnitudo akhir (Stewart dkk., 2016, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Susun tabel kolom (F, θ, cos θ, sin θ, F_x, F_y). 2. Jumlahkan F_x dan F_y secara eksak. 3. Hitung magnitudo R = √(R_x² + R_y²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus vektor gaya pada tiga arah diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>R_x = 50√3 − 30√3 + 0 = 20√3 ≈ 34,64 N; R_y = 50 + 30 − 80 = 0 N! Jadi resultannya tepat 20√3 N mengarah murni ke kanan (0°)! Latihan: hitung resultan bila F₃ diubah menjadi 100 N di 270°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus vektor gaya pada tiga arah. Ruang subbab sebelumnya ("Menghitung resultan") dan subbab berikutnya ("Mencatat tanda kuadran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: R_x = 20√3 N, R_y = −20 N → R = 40 N pada sudut 330°!</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung resultan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda kuadran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus vektor gaya pada tiga arah dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memadukan seluruh keterampilan nilai eksak Bab 5–11 dan gaya Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan √3 menjadi 1,7 terlalu dini sehingga R_y tidak tepat nol.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda kuadran</h3></summary>
-
+  <summary><h3>C. Menentukan gaya ketiga agar sistem seimbang (ekuilibrian)</h3></summary>
+  <p><strong>Catatan:</strong> Diberikan dua gaya pada sudut istimewa, hitung besar dan sudut baku gaya ketiga untuk keseimbangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda kuadran secara tepat dalam rangkaian kajian kasus vektor gaya pada tiga arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat tanda kuadran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membalik tanda (R_x, R_y) lalu mengenali rasio istimewa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda kuadran dalam kajian kasus vektor gaya pada tiga arah</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>E_x = −(F₁_x + F₂_x); E_y = −(F₁_y + F₂_y).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat tanda kuadran, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat tanda kuadran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus vektor gaya pada tiga arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengenalan rasio eksak (1/2, √3/2) atau (√2/2, √2/2) pada hasil (E_x, E_y) memungkinkan penentuan sudut gaya penyeimbang tanpa kalkulator (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat tanda kuadran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat tanda kuadran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung jumlah komponen dua gaya awal. 2. Balik kedua tandanya untuk E. 3. Tentukan besar |E| dan normalisasi ke lingkaran satuan untuk menemukan sudutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus vektor gaya pada tiga arah yang memuat mencatat tanda kuadran: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat tanda kuadran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat tanda kuadran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat tanda kuadran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika F₁ = 40√3 N @ 0° dan F₂ = 40 N @ 90°, maka E = (−40√3, −40) N → |E| = √(4.800 + 1.600) = 80 N; titik satuannya (−√3/2, −1/2) → tepat sudut 210°! Latihan: cari gaya penyeimbang bila F₁ = 50 N @ 135° dan F₂ = 50 N @ 225°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus vektor gaya pada tiga arah. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jawab latihan: E = 50√2 N @ 0°!</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat tanda kuadran kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Dasar Sudut dan Nilai Trigonometri. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengubah pencarian sudut balik menjadi latihan terbalik Bab 11D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa tanda kedua komponen sehingga memilih sudut 30° alih-alih 210°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Evaluasi sensitivitas bila satu gaya bergeser ±15°</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati dampak pergeseran sudut terhadap komponen gaya memakai apitan Bab 16.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan komponen sebelum dan sesudah pergeseran sudut.</p>
+  <h4>Poin bahasan</h4>
+  <p>ΔF_x = F(cos θ₂ − cos θ₁); ΔF_y = F(sin θ₂ − sin θ₁).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada struktur penggantung tiga kabel, pergeseran sudut tambat sebesar 15° menggeser beban vertikal dan horizontal secara tak linear (Abramson, 2015, Bab 10.8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung komponen awal di 120°. 2. Hitung komponen baru di 135° (naik 15°). 3. Bandingkan selisih ΔF_x dan ΔF_y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada F = 100 N yang bergeser dari 120° ke 135°: F_x berubah dari −50 N ke −70,71 N (turun 20,71 N), dan F_y turun dari 86,60 N ke 70,71 N (turun 15,89 N). Latihan: bandingkan dampak jika sudut justru turun dari 120° ke 90°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: F_x naik menjadi 0 N, F_y naik maksimal ke 100 N.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 16 (laju perubahan sudut) dengan keselamatan struktur sederhana.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pergeseran 15° selalu mengubah F_x dan F_y dengan jumlah yang sama.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rangkuman penutasan dan transisi menuju Buku 04–05</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 03 dengan verifikasi kesiapan menuju sifat fungsi periodik, paritas, serta grafik sinus dan kosinus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merekap penguasaan lingkaran satuan, enam fungsi eksak, ASTC, dan komponen vektor.</p>
+  <h4>Poin bahasan</h4>
+  <p>4 pilar: P(cos θ, sin θ); 16 titik istimewa; ASTC; sudut acuan sumbu-x.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguasaan penuh Buku 03 memungkinkan pembaca langsung menggambar grafik gelombang trigonometri di Buku 05 tanpa menghafal tabel secara mekanis (Abramson, 2015; Gelfand & Saul, 2001; Stewart dkk., 2016).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Isi ulang tabel 0°–360° untuk sin, cos, tan tanpa catatan. 2. Kerjakan ulang satu soal penentuan kuadran dan satu soal tiga vektor gaya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tantangan penutup: tanpa kalkulator, hitung nilai eksak cos 60° + cos 120° + cos 240° + cos 300° (hasilnya 1/2 − 1/2 − 1/2 + 1/2 = 0). Latihan: hitung nilai eksak jumlah serupa untuk keempat nilai sinus sudut tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas akhir Buku 03; grafik gelombang dan sifat periodik dilanjutkan pada Buku 05–07.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian rumpun 01. Dasar Sudut dan Nilai Trigonometri (Buku 01–03).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melanjutkan ke grafik Buku 05 tanpa menguasai tanda kuadran I–IV.</p>
+  </details>
+  <details>
+  <summary><h3>F. Daftar periksa penguasaan 16 titik lingkaran satuan</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan rubrik penilaian mandiri terukur atas kecepatan dan akurasi nilai eksak enam fungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan seluruh sudut 0°–360° dikuasai dalam derajat maupun radian.</p>
+  <h4>Poin bahasan</h4>
+  <p>Target akurasi: 100% tanda kuadran, 100% sudut sumbu tak terdefinisi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penilaian mandiri mencakup tiga ranah: pemetaan derajat↔radian, koordinat eksak, dan pengenalan dua kuadran invers (Stewart dkk., 2016, Bab 5.2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih 5 sudut acak dari 0°–360°. 2. Tulis radian, sudut acuan, kuadran, dan keenam nilai eksaknya dalam waktu di bawah 3 menit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh target 5 sudut acak: {120°, 225°, 270°, 330°, −45°}. Latihan: lakukan uji waktu mandiri dan catat fungsi mana yang paling sering keliru (biasanya sec/csc/tan 30° vs 60°!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus untuk sudut istimewa Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup resmi rumpun 01 Buku 01–03.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji terbalik dari nilai ke dua kuadran sudut.</p>
+  </details>
 </details>
