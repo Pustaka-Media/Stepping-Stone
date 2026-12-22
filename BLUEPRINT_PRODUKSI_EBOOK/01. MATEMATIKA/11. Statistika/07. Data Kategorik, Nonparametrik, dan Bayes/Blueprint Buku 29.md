@@ -13,7 +13,7 @@
   <h4>Definisi &amp; notasi</h4><p>Y in {0, 1}; p(x) = P(Y = 1 | X = x); Var(Y | X = x) = p(x)(1 - p(x)); beta_0, beta_1 parameter model.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tetapkan kode 1 untuk kejadian target dan 0 untuk bukan target; (2) periksa variansi p(1-p) yang berubah terhadap x; (3) uji apakah garis lurus melampaui [0, 1].</p>
   <h4>Contoh &amp; latihan</h4><p>Pada model linier p(x) = 0,10 + 0,25x untuk x = 0 sampai 4 jam belajar, prediksi di x = 4 adalah 1,10 (mustahil sebagai peluang). Latihan: Hitung x maksimum agar prediksi linier tetap di bawah 1,00. Kunci: x = 3,6 jam.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas respon biner; respon multinomial (&gt;2 kategori) dan data ordinal berada di luar cakupan bab ini.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas respon biner; respon multinomial ( lebih dari 2 kategori) dan data ordinal berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: konsep peubah acak Bernoulli (Probabilitas) dan regresi linier sederhana (rumpun 05). Menjadi dasar Bab 2 (odds dan logit).</p>
   <h4>Kesalahan umum</h4><p>Memakai garis regresi kuadrat terkecil biasa tanpa membatasi rentang prediksi peluang pada [0, 1].</p>
   </details>
@@ -37,7 +37,7 @@
   <h4>Tujuan</h4><p>Mendeteksi prediksi di luar [0, 1] dan heteroskedastisitas pada model probabilitas linier.</p>
   <h4>Poin bahasan</h4><p>Kriteria kewajaran: batas 0 ≤ p_hat(x) ≤ 1, perubahan variansi di sekitar p = 0,5 (maksimum 0,25) vs p = 0,05 (0,0475), serta sisaan biner yang hanya bernilai 1-p atau -p (Agresti, 2018, Ch. 3.2).</p>
   <h4>Definisi &amp; notasi</h4><p>e_i = y_i - p_hat(x_i) sisaan mentah; max Var(Y|x) = 0,25 saat p = 0,5.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung p_hat(x_min) dan p_hat(x_max); bila salah satu &lt; 0 atau &gt; 1, tandai model linier tidak layak dan alihkan ke transformasi logit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung p_hat(x_min) dan p_hat(x_max); bila salah satu kurang dari 0 atau lebih dari 1, tandai model linier tidak layak dan alihkan ke transformasi logit.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada p = 0,50, variansi = 0,2500; pada p = 0,90, variansi = 0,0900 (turun 64%). Latihan: Hitung rasio variansi pada p = 0,80 dibanding p = 0,20. Kunci: sama-sama 0,1600 (rasio 1,00).</p>
   <h4>Batas Cakupan</h4><p>Uji formal kebaikan suai Deviance dan Hosmer-Lemeshow belum dibahas di sini (dirujuk ke Bab 7).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan data Subbab 1B dan mengantar kebutuhan skala logit di Bab 2.</p>
@@ -61,10 +61,10 @@
   <p><strong>Catatan:</strong> Melatih perumusan notasi model peluang biner dari deskripsi masalah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun definisi respon Y, prediktor X, dan bentuk fungsi p(X) secara tertulis.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi kejadian sukses (Y=1), pemilihan satuan prediktor, penentuan arah hipotesis beta_1 (&gt; 0 atau &lt; 0), serta penulisan E[Y|X] = p(X) (Agresti, 2018, Ch. 3.2).</p>
+  <h4>Poin bahasan</h4><p>Identifikasi kejadian sukses (Y=1), pemilihan satuan prediktor, penentuan arah hipotesis beta_1 ( lebih dari 0 atau kurang dari 0), serta penulisan E[Y|X] = p(X) (Agresti, 2018, Ch. 3.2).</p>
   <h4>Definisi &amp; notasi</h4><p>p(X) = P(Y = 1 | X); X matriks prediktor; arah efek tanda(beta_1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis: (1) definisi Y; (2) definisi dan satuan X; (3) dugaan tanda beta_1; (4) alasan perlunya link nonlinier.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus keterlambatan kirim (Y=1 bila terlambat &gt; 2 jam) terhadap jarak tempuh x (km): diduga beta_1 &gt; 0 karena jarak jauh menaikkan risiko terlambat. Latihan: Tentukan tanda beta_1 jika x adalah jumlah kurir cadangan. Kunci: beta_1 &lt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus keterlambatan kirim (Y=1 bila terlambat lebih dari 2 jam) terhadap jarak tempuh x (km): diduga beta_1 lebih dari 0 karena jarak jauh menaikkan risiko terlambat. Latihan: Tentukan tanda beta_1 jika x adalah jumlah kurir cadangan. Kunci: beta_1 kurang dari 0.</p>
   <h4>Batas Cakupan</h4><p>Belum melakukan pendugaan numerik parameter beta_0 dan beta_1 (dibahas di Bab 4).</p>
   <h4>Keterkaitan</h4><p>Menguatkan Subbab 1A-1D dan menjadi latihan prasyarat Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menukar kode Y=0 dan Y=1 di tengah analisis sehingga tanda koefisien terbalik saat ditafsirkan.</p>
@@ -76,8 +76,8 @@
   <h4>Tujuan</h4><p>Mengevaluasi kecukupan variasi Y dan kemungkinan pemisahan sempurna pada data biner.</p>
   <h4>Poin bahasan</h4><p>Pemeriksaan proporsi kelas minoritas, deteksi data konstan (semua 0 atau semua 1), serta konsep aturan praktis Events Per Variable (EPV ≥ 10) (Agresti, 2013, Ch. 6.5).</p>
   <h4>Definisi &amp; notasi</h4><p>EPV = min(n_1, n_0) / k, dengan k jumlah prediktor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung min(n_1, n_0); bagi dengan k; jika EPV &lt; 10, beri peringatan risiko taksiran tak stabil atau pemisahan kuasi-sempurna.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sampel n = 120 dengan n_1 = 24 gagal mesin dan k = 2 prediktor memberi EPV = 24/2 = 12 (≥ 10, layak). Latihan: Hitung EPV jika prediktor ditambah menjadi 4. Kunci: EPV = 6 (&lt; 10, rawan overfitting).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung min(n_1, n_0); bagi dengan k; jika EPV kurang dari 10, beri peringatan risiko taksiran tak stabil atau pemisahan kuasi-sempurna.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sampel n = 120 dengan n_1 = 24 gagal mesin dan k = 2 prediktor memberi EPV = 24/2 = 12 (≥ 10, layak). Latihan: Hitung EPV jika prediktor ditambah menjadi 4. Kunci: EPV = 6 ( kurang dari 10, rawan overfitting).</p>
   <h4>Batas Cakupan</h4><p>Teknik penalti Firth untuk pemisahan sempurna hanya disinggung sebagai rujukan lanjutan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 1 dan menjadi gerbang pemeriksaan sebelum masuk ke Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan terlalu banyak prediktor pada sampel dengan kejadian langka sehingga model mengalami pemisahan sempurna.</p>
@@ -130,8 +130,8 @@
   <p><strong>Catatan:</strong> Merangkum makna tanda dan besaran logit terhadap posisi peluang relatif terhadap 0,5.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan logit negatif, nol, dan positif dalam konteks risiko kejadian.</p>
-  <h4>Poin bahasan</h4><p>Tanda logit: logit &lt; 0 berarti p &lt; 0,5 (kejadian kurang mungkin); logit = 0 berarti p = 0,5 (peluang seimbang); logit &gt; 0 berarti p &gt; 0,5 (Agresti, 2018, Ch. 3.2).</p>
-  <h4>Definisi &amp; notasi</h4><p>z = logit(p); z &gt; 0 ⇔ odds &gt; 1 ⇔ p &gt; 0,5.</p>
+  <h4>Poin bahasan</h4><p>Tanda logit: logit kurang dari 0 berarti p kurang dari 0,5 (kejadian kurang mungkin); logit = 0 berarti p = 0,5 (peluang seimbang); logit lebih dari 0 berarti p lebih dari 0,5 (Agresti, 2018, Ch. 3.2).</p>
+  <h4>Definisi &amp; notasi</h4><p>z = logit(p); z lebih dari 0 ⇔ odds lebih dari 1 ⇔ p lebih dari 0,5.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ubah z ke odds = e^z dan p = e^z/(1+e^z) sebelum menyampaikan ringkasan non-teknis kepada pembaca awam.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika logit risiko gagal = -1,60, maka odds = e^{-1,60} = 0,2019 dan p = 0,1680 (16,8%). Latihan: Tafsirkan logit = +0,40. Kunci: odds = 1,4918; p = 0,5987 (59,9%, lebih mungkin terjadi).</p>
   <h4>Batas Cakupan</h4><p>Tafsiran kausal prediktor tidak disimpulkan dari satu nilai logit tunggal.</p>
@@ -143,10 +143,10 @@
   <p><strong>Catatan:</strong> Memvalidasi hasil konversi peluang-odds-logit menggunakan cek balik invers.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melakukan verifikasi dua arah antara p, odds, dan z dengan toleransi galat pembulatan.</p>
-  <h4>Poin bahasan</h4><p>Uji konsistensi: p → z → p_cek harus memenuhi |p - p_cek| &lt; 0,001; uji proporsi nol/satu dengan koreksi Haldane (+0,5) bila diperlukan (Agresti, 2013, Ch. 2.2).</p>
+  <h4>Poin bahasan</h4><p>Uji konsistensi: p → z → p_cek harus memenuhi |p - p_cek| kurang dari 0,001; uji proporsi nol/satu dengan koreksi Haldane (+0,5) bila diperlukan (Agresti, 2013, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>p_cek = 1/(1 + e^{-z}); toleransi |p - p_cek| ≤ 0,001.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan nilai z hasil pembulatan 4 desimal, hitung balik p_cek, dan bandingkan terhadap p awal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Awal p = 0,40 → z = -0,4055; cek balik p_cek = 1/(1 + e^{0,4055}) = 0,4000 (selisih &lt; 0,0001). Latihan: Lakukan cek balik untuk odds = 2,50. Kunci: p = 0,7143; z = 0,9163; p_cek = 0,7143.</p>
+  <h4>Contoh &amp; latihan</h4><p>Awal p = 0,40 → z = -0,4055; cek balik p_cek = 1/(1 + e^{0,4055}) = 0,4000 (selisih kurang dari 0,0001). Latihan: Lakukan cek balik untuk odds = 2,50. Kunci: p = 0,7143; z = 0,9163; p_cek = 0,7143.</p>
   <h4>Batas Cakupan</h4><p>Hanya memvalidasi konversi aljabar, bukan validitas data lapangan.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 2 dan memastikan ketepatan hitung sebelum masuk Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan nilai odds negatif atau mengabaikan pembulatan berantai yang membuat cek balik meleset.</p>
@@ -186,7 +186,7 @@
   <p><strong>Catatan:</strong> Menganalisis pengaruh tanda dan besar koefisien beta_1 terhadap kecuraman kurva.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dampak perubahan beta_0 (geser horizontal) dan beta_1 (kecuraman dan arah) pada kurva S.</p>
-  <h4>Poin bahasan</h4><p>Jika beta_1 &gt; 0 kurva naik, beta_1 &lt; 0 kurva turun, beta_1 = 0 kurva mendatar pada p konstan; perubahan beta_0 menggeser posisi x_0 = -beta_0/beta_1 (Agresti, 2013, Ch. 5.1).</p>
+  <h4>Poin bahasan</h4><p>Jika beta_1 lebih dari 0 kurva naik, beta_1 kurang dari 0 kurva turun, beta_1 = 0 kurva mendatar pada p konstan; perubahan beta_0 menggeser posisi x_0 = -beta_0/beta_1 (Agresti, 2013, Ch. 5.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Asimtot bawah: y = 0; asimtot atas: y = 1; laju maksimum: |beta_1|/4.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan dua model dengan beta_1 berbeda pada x_0 yang sama untuk mengamati ketajaman transisi peluang.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika beta_1 naik dari 0,8 menjadi 1,6 (pada x_0 = 2,5), kemiringan di titik tengah berlipat dua dari 0,20 menjadi 0,40 per jam. Latihan: Jika beta_0 berubah dari -2,0 ke -3,2 (beta_1 = 0,8), di mana x_0 baru? Kunci: x_0 = 4,0 jam.</p>
@@ -245,7 +245,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan log-likelihood beberapa kandidat parameter pada dataset kelulusan n = 80 siswa dan pembacaan tabel keluaran statistik standar (Agresti, 2013, Ch. 4.4 & 5.2).</p>
   <h4>Definisi &amp; notasi</h4><p>beta_hat_0, beta_hat_1 taksiran MLE; SE galat baku; l_max nilai log-likelihood maksimum.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai l(beta) antar kandidat; pilih pasangan dengan l paling besar (paling dekat ke nol dari sisi negatif).</p>
-  <h4>Contoh &amp; latihan</h4><p>Misal kandidat A memberi l = -48,52 dan kandidat B memberi l = -53,10; karena -48,52 &gt; -53,10, kandidat A lebih cocok. Latihan: Mengapa l(beta) selalu ≤ 0 untuk data biner? Kunci: karena 0 &lt; p_i &lt; 1 sehingga ln(p_i) &lt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misal kandidat A memberi l = -48,52 dan kandidat B memberi l = -53,10; karena -48,52 lebih dari -53,10, kandidat A lebih cocok. Latihan: Mengapa l(beta) selalu ≤ 0 untuk data biner? Kunci: karena 0 kurang dari p_i kurang dari 1 sehingga ln(p_i) kurang dari 0.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan iteratif numerik dilakukan perangkat lunak; buku hanya melatih evaluasi dan pembacaan.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Subbab 4A dan menyiapkan contoh perhitungan Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Memilih model dengan nilai log-likelihood paling kecil (paling negatif) karena mengira harus diminimalkan.</p>
@@ -255,8 +255,8 @@
   <p><strong>Catatan:</strong> Memverifikasi konvergensi, tanda koefisien, dan kewajaran galat baku hasil MLE.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi tanda kegagalan konvergensi atau taksiran meledak dari tabel keluaran.</p>
-  <h4>Poin bahasan</h4><p>Pemeriksaan jumlah iterasi (&lt; 20 biasanya wajar), tanda SE yang tidak membengkak ekstrem (SE &gt; 10 menandakan quasi-separation), dan kesesuaian arah beta_hat dengan tabel proporsi deskriptif (Agresti, 2013, Ch. 6.5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio |beta_hat| / SE; indikator masalah: SE &gt;&gt; |beta_hat| dengan |beta_hat| &gt; 10.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan jumlah iterasi ( kurang dari 20 biasanya wajar), tanda SE yang tidak membengkak ekstrem (SE lebih dari 10 menandakan quasi-separation), dan kesesuaian arah beta_hat dengan tabel proporsi deskriptif (Agresti, 2013, Ch. 6.5).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio |beta_hat| / SE; indikator masalah: SE lebih dari lebih dari |beta_hat| dengan |beta_hat| lebih dari 10.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek secara berurutan: (1) status konvergen; (2) besaran SE; (3) arah tanda dibanding proporsi sampel.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika keluaran menunjukkan beta_hat_1 = 18,4 dengan SE = 2400, ini ciri pemisahan sempurna akibat salah satu sel bernilai nol. Latihan: Jika beta_hat_1 = 0,80 dan SE = 0,25, apakah wajar? Kunci: ya, stabil dan terdefinisi baik.</p>
   <h4>Batas Cakupan</h4><p>Metode perbaikan seperti regresi logistik penalti Firth berada di luar cakupan buku ini.</p>
@@ -274,7 +274,7 @@
   <h4>Contoh &amp; latihan</h4><p>Jika n dilipatempatkan dari 100 ke 400 dengan komposisi sama, SE menyusut sekitar faktor 1/sqrt(4) = 0,50 (setengahnya). Latihan: Jika SE awal 0,40 pada n = 100, taksir SE pada n = 400. Kunci: sekitar 0,20.</p>
   <h4>Batas Cakupan</h4><p>Teorema pembuktian asimtotik penuh tidak dibuktikan; hanya digunakan sebagai landasan inferensi.</p>
   <h4>Keterkaitan</h4><p>Menutup teori pendugaan Bab 4 dan mendasari uji Wald Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap taksiran MLE tetap tak bias persis pada sampel sangat kecil (n &lt; 20).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap taksiran MLE tetap tak bias persis pada sampel sangat kecil (n kurang dari 20).</p>
   </details>
   <details>
   <summary><h3>E. Latihan menyusun model peluang</h3></summary>
@@ -315,7 +315,7 @@
   <h4>Definisi &amp; notasi</h4><p>OR = e^{beta_1}; perubahan persen odds = (OR - 1) * 100%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambil eksponensial dari beta_1; untuk selang kepercayaan 95%: exp(beta_hat_1 +- 1,96 * SE).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika beta_hat_1 = 0,80 dan SE = 0,25: OR = e^{0,80} = 2,2255 (odds naik 122,6% per jam). SK 95% beta_1: [0,31; 1,29] → SK 95% OR: [1,3634; 3,6328]. Latihan: Hitung OR untuk kenaikan 2 jam belajar. Kunci: e^{1,60} = 4,9530.</p>
-  <h4>Batas Cakupan</h4><p>OR bukan risiko relatif (RR); keduanya hanya hampir sama bila kejadian tergolong langka (p &lt; 0,10).</p>
+  <h4>Batas Cakupan</h4><p>OR bukan risiko relatif (RR); keduanya hanya hampir sama bila kejadian tergolong langka (p kurang dari 0,10).</p>
   <h4>Keterkaitan</h4><p>Prasyarat: taksiran beta_1 di Bab 4. Digunakan intensif pada Bab 14 dan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan (1,96 * SE) langsung ke OR alih-alih menghitung SK di skala beta lalu dieksponensialkan.</p>
   </details>
@@ -337,9 +337,9 @@
   <p><strong>Catatan:</strong> Menganalisis tiga posisi nilai OR terhadap nilai netral 1,00.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengklasifikasikan efek positif, netral, dan protektif dari nilai OR serta SK 95%.</p>
-  <h4>Poin bahasan</h4><p>OR &gt; 1 (beta_1 &gt; 0, menaikkan odds), OR = 1 (beta_1 = 0, tidak ada asosiasi), 0 &lt; OR &lt; 1 (beta_1 &lt; 0, menurunkan odds); evaluasi apakah SK 95% memuat angka 1 (Agresti, 2013, Ch. 5.1 & 5.2).</p>
+  <h4>Poin bahasan</h4><p>OR lebih dari 1 (beta_1 lebih dari 0, menaikkan odds), OR = 1 (beta_1 = 0, tidak ada asosiasi), 0 kurang dari OR kurang dari 1 (beta_1 kurang dari 0, menurunkan odds); evaluasi apakah SK 95% memuat angka 1 (Agresti, 2013, Ch. 5.1 & 5.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Nilai nol asosiasi: beta_1 = 0 ⇔ OR = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan batas bawah dan batas atas SK 95% OR terhadap 1,00: bila seluruhnya &gt; 1 atau &lt; 1, efek bermakna pada taraf 5%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan batas bawah dan batas atas SK 95% OR terhadap 1,00: bila seluruhnya lebih dari 1 atau kurang dari 1, efek bermakna pada taraf 5%.</p>
   <h4>Contoh &amp; latihan</h4><p>SK 95% OR = [0,82; 1,45] memuat nilai 1 sehingga belum cukup bukti menolak H_0: beta_1 = 0. Latihan: Bagaimana dengan SK 95% OR = [0,35; 0,88]? Kunci: seluruhnya di bawah 1, efek penurunan odds bermakna pada taraf 5%.</p>
   <h4>Batas Cakupan</h4><p>Asimetri rentang OR (0,5 berlawanan besar dengan 2,0, bukan 1,5) harus selalu diperhatikan.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan alami menuju uji signifikansi Wald pada Bab 6.</p>
@@ -350,7 +350,7 @@
   <p><strong>Catatan:</strong> Menjelaskan kapan OR dapat mendekati rasio risiko (RR) dan kapan tidak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan OR terhadap RR pada kejadian langka vs kejadian sering.</p>
-  <h4>Poin bahasan</h4><p>Hubungan OR = RR * (1 - p_0)/(1 - p_1); bila p_0 dan p_1 kecil (&lt; 10%), OR ≈ RR; bila p umum (misal 40% vs 60%), OR membesar jauh melampaui RR (Agresti, 2013, Ch. 2.2).</p>
+  <h4>Poin bahasan</h4><p>Hubungan OR = RR * (1 - p_0)/(1 - p_1); bila p_0 dan p_1 kecil ( kurang dari 10%), OR ≈ RR; bila p umum (misal 40% vs 60%), OR membesar jauh melampaui RR (Agresti, 2013, Ch. 2.2).</p>
   <h4>Definisi &amp; notasi</h4><p>RR = p_1 / p_0; OR = [p_1/(1-p_1)] / [p_0/(1-p_0)].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung kedua besaran OR dan RR jika nilai peluang dasar p_0 diketahui, agar pembaca tidak salah persepsi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika p_0 = 0,40 dan p_1 = 0,60, maka RR = 0,60/0,40 = 1,50, tetapi OR = 1,50/0,6667 = 2,25 (jauh lebih besar dari RR). Latihan: Hitung OR dan RR untuk p_0 = 0,04 dan p_1 = 0,08. Kunci: RR = 2,00; OR = 2,087 (hampir sama).</p>
@@ -381,9 +381,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan statistik uji Wald z dan W = z^2 beserta sebaran asimtotiknya.</p>
   <h4>Poin bahasan</h4><p>H_0: beta_j = 0 vs H_1: beta_j != 0; z = beta_hat_j / SE(beta_hat_j) ~ N(0,1); W = z^2 ~ chi^2_1 (Agresti, 2013, Ch. 5.2).</p>
-  <h4>Definisi &amp; notasi</h4><p>z = beta_hat_j / SE(beta_hat_j); W = z^2; kritis alpha = 0,05: |z| &gt; 1,96 atau W &gt; 3,841.</p>
+  <h4>Definisi &amp; notasi</h4><p>z = beta_hat_j / SE(beta_hat_j); W = z^2; kritis alpha = 0,05: |z| lebih dari 1,96 atau W lebih dari 3,841.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi taksiran koefisien dengan galat bakunya, kuadratkan bila memakai chi^2_1, lalu bandingkan dengan nilai kritis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada beta_hat_1 = 0,80 dan SE = 0,25: z = 3,20, W = 10,24 (&gt; 3,841), p-value ≈ 0,0014 sehingga H_0 ditolak pada taraf 5%. Latihan: Hitung z dan W jika beta_hat_1 = 0,40 dan SE = 0,25. Kunci: z = 1,60; W = 2,56 (gagal tolak H_0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada beta_hat_1 = 0,80 dan SE = 0,25: z = 3,20, W = 10,24 ( lebih dari 3,841), p-value ≈ 0,0014 sehingga H_0 ditolak pada taraf 5%. Latihan: Hitung z dan W jika beta_hat_1 = 0,40 dan SE = 0,25. Kunci: z = 1,60; W = 2,56 (gagal tolak H_0).</p>
   <h4>Batas Cakupan</h4><p>Uji simultan banyak koefisien sekaligus dengan matriks kovarians penuh tidak diuraikan mendalam.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: sifat normal asimtotik Bab 4D. Berkaitan dengan LRT Deviance di Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan nilai kritis sebaran t dengan derajat bebas kecil tanpa menyadari standar Wald memakai N(0,1).</p>
@@ -396,7 +396,7 @@
   <h4>Poin bahasan</h4><p>Perhitungan lengkap z, W, keputusan pada alpha = 0,05 dan alpha = 0,01, serta kesesuaiannya dengan selang kepercayaan 95% OR (Agresti, 2013, Ch. 5.2).</p>
   <h4>Definisi &amp; notasi</h4><p>p-value dua sisi = 2 * P(Z ≥ |z|).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis H_0 dan H_1, hitung z, cari peluang ekor dua sisi, lalu nyatakan keputusan dalam bahasa konteks.</p>
-  <h4>Contoh &amp; latihan</h4><p>Model gagal mesin: beta_V = 0,90, SE = 0,38 → z = 0,90/0,38 = 2,368, W = 5,61, p-value ≈ 0,018 (&lt; 0,05, tolak H_0). Latihan: Apakah beta_V bermakna pada alpha = 0,01? Kunci: tidak (p = 0,018 &gt; 0,01).</p>
+  <h4>Contoh &amp; latihan</h4><p>Model gagal mesin: beta_V = 0,90, SE = 0,38 → z = 0,90/0,38 = 2,368, W = 5,61, p-value ≈ 0,018 ( kurang dari 0,05, tolak H_0). Latihan: Apakah beta_V bermakna pada alpha = 0,01? Kunci: tidak (p = 0,018 lebih dari 0,01).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup koreksi perbandingan ganda (Bonferroni/FDR) bila menguji banyak prediktor.</p>
   <h4>Keterkaitan</h4><p>Menerapkan rumus Subbab 6A dan memvalidasi SK 95% dari Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menghitung p-value satu sisi padahal hipotesis ditulis dua sisi (beta_1 != 0).</p>
@@ -408,7 +408,7 @@
   <h4>Tujuan</h4><p>Menjelaskan kapan uji Wald dapat gagal dan mengapa LRT lebih diandalkan.</p>
   <h4>Poin bahasan</h4><p>Efek Hauck-Donner: saat |beta_hat| membesar ekstrem akibat pemisahan, SE membesar lebih cepat sehingga nilai z malah turun mendekati 0 (Agresti, 2013, Ch. 5.2).</p>
   <h4>Definisi &amp; notasi</h4><p>LRT G = -2 * [l(model tanpa beta_j) - l(model lengkap)] ~ chi^2_1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika |beta_hat| &gt; 5 atau SE membengkak tak wajar, jangan percaya p-value Wald; lakukan uji LRT.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika |beta_hat| lebih dari 5 atau SE membengkak tak wajar, jangan percaya p-value Wald; lakukan uji LRT.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika satu model memberi z Wald = 0,02 tetapi selisih log-likelihood menghasilkan G = 14,80 (p = 0,0001), patuhi hasil LRT. Latihan: Mengapa G = 41,58 jauh lebih kuat daripada uji Wald tunggal? Kunci: LRT menilai seluruh permukaan likelihood, bukan kelengkungan lokal saja.</p>
   <h4>Batas Cakupan</h4><p>Uji skor Rao hanya disebut sebagai alternatif ketiga selain Wald dan LRT.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pengecekan SE Bab 4C dengan penilaian kelayakan Deviance Bab 7.</p>
@@ -419,13 +419,13 @@
   <p><strong>Catatan:</strong> Membedakan signifikansi statistik dari signifikansi praktis pada regresi logistik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun simpulan koefisien yang menggabungkan nilai p, OR, dan ukuran sampel.</p>
-  <h4>Poin bahasan</h4><p>Sampel besar dapat membuat OR = 1,03 memiliki p &lt; 0,01 meski efek praktis sangat kecil; sebaliknya sampel kecil dapat membuat OR = 2,50 tak bermakna (Agresti, 2013, Ch. 5.2).</p>
+  <h4>Poin bahasan</h4><p>Sampel besar dapat membuat OR = 1,03 memiliki p kurang dari 0,01 meski efek praktis sangat kecil; sebaliknya sampel kecil dapat membuat OR = 2,50 tak bermakna (Agresti, 2013, Ch. 5.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Ukuran efek utama: OR beserta SK 95%; bukti statistik: z, W, p-value.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu laporkan pasangan OR + SK 95% + p-value secara berdampingan dalam simpulan.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan n = 50.000, beta_1 = 0,02 (OR = 1,02) bisa memberi p = 0,002, namun efek praktis hampir nol. Latihan: Mana yang lebih informatif dilaporkan: 'p = 0,002' atau 'OR = 1,02 (SK 95%: 1,01-1,03), p = 0,002'? Kunci: yang kedua.</p>
   <h4>Batas Cakupan</h4><p>Tidak menetapkan ambang efek praktis universal karena bergantung pada domain riset.</p>
   <h4>Keterkaitan</h4><p>Menutup alur inferensi Bab 6 dan mengantar evaluasi model menyeluruh di Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan p &lt; 0,05 dengan bukti bahwa prediktor pasti penting secara praktis.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan p kurang dari 0,05 dengan bukti bahwa prediktor pasti penting secara praktis.</p>
   </details>
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
@@ -438,7 +438,7 @@
   <h4>Contoh &amp; latihan</h4><p>Baris tabel: Jam belajar | 0,800 | 0,250 | 3,20 | 0,0014 | 2,23 | [1,36; 3,63]. Latihan: Verifikasi apakah OR cocok dengan e^{0,800}. Kunci: e^{0,800} = 2,2255 ≈ 2,23 (cocok).</p>
   <h4>Batas Cakupan</h4><p>Format catatan khusus untuk model Poisson dan log-linear dijelaskan di Bab 9 dan Bab 10.</p>
   <h4>Keterkaitan</h4><p>Dipakai langsung sebagai templat pengisian Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Menulis nilai p = 0,000 tanpa menyatakan batas p &lt; 0,001.</p>
+  <h4>Kesalahan umum</h4><p>Menulis nilai p = 0,000 tanpa menyatakan batas p kurang dari 0,001.</p>
   </details>
 </details>
 <details>
@@ -465,7 +465,7 @@
   <h4>Poin bahasan</h4><p>Studi perbandingan Model 1 (suhu saja) vs Model 2 (suhu + getaran) pada kasus kegagalan mesin, termasuk interpretasi selisih Delta AIC (Agresti, 2013, Ch. 6.1–6.3).</p>
   <h4>Definisi &amp; notasi</h4><p>Delta AIC = AIC_i - AIC_min; Delta G = D_1 - D_2 ~ chi^2_{Delta p}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji apakah penambahan variabel menurunkan Deviance minimal sebesar kritis chi^2 dan menurunkan AIC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Model 1 (p=2): l = -51,40, AIC = 106,80. Model 2 (p=3): l = -48,52, AIC = 103,04. Selisih Delta G = 2*(51,40 - 48,52) = 5,76 (&gt; 3,841, bermakna) dan Delta AIC = -3,76 (membaik). Latihan: Jika Model 3 (p=4) memberi l = -48,10, apakah layak dipilih? Kunci: Delta G = 0,84 (&lt; 3,841), AIC = 104,20 (lebih buruk, jangan dipilih).</p>
+  <h4>Contoh &amp; latihan</h4><p>Model 1 (p=2): l = -51,40, AIC = 106,80. Model 2 (p=3): l = -48,52, AIC = 103,04. Selisih Delta G = 2*(51,40 - 48,52) = 5,76 ( lebih dari 3,841, bermakna) dan Delta AIC = -3,76 (membaik). Latihan: Jika Model 3 (p=4) memberi l = -48,10, apakah layak dipilih? Kunci: Delta G = 0,84 ( kurang dari 3,841), AIC = 104,20 (lebih buruk, jangan dipilih).</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan validasi silang k-fold secara komputasional (ranah Ilmu Komputer).</p>
   <h4>Keterkaitan</h4><p>Menerapkan rumus Subbab 7A dan menyiapkan analisis kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Memilih model paling rumit semata-mata karena memiliki log-likelihood sedikit lebih tinggi.</p>
@@ -481,7 +481,7 @@
   <h4>Contoh &amp; latihan</h4><p>Pada salah satu desil berisi n_g = 20 dengan E_g = 10,0 dan O_g = 16, kontribusi ke H-L adalah (16-10)^2 / (10*0,5) = 7,20 (cukup besar). Latihan: Hitung kontribusi jika O_g = 11. Kunci: 1^2 / 5 = 0,20 (cocok baik).</p>
   <h4>Batas Cakupan</h4><p>Sensitivitas uji Hosmer-Lemeshow terhadap jumlah kelompok membuatnya diposisikan sebagai uji diagnostik pelengkap.</p>
   <h4>Keterkaitan</h4><p>Memperluas cek global Subbab 7A-7B ke level pengamatan.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap p-value H-L &gt; 0,05 sebagai bukti mutlak bahwa model sudah sempurna dan bebas error.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap p-value H-L lebih dari 0,05 sebagai bukti mutlak bahwa model sudah sempurna dan bebas error.</p>
   </details>
   <details>
   <summary><h3>D. Menyimpulkan kelayakan</h3></summary>
@@ -491,7 +491,7 @@
   <h4>Poin bahasan</h4><p>Integrasi tiga pilar: signifikansi global G, perbandingan informasi AIC, serta akurasi klasifikasi / ketiadaan lack of fit lokal (Agresti, 2013, Ch. 6.3).</p>
   <h4>Definisi &amp; notasi</h4><p>Sensitivitas = TP/(TP+FN); Spesifisitas = TN/(TN+FP).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika G bermakna, AIC terendah, dan sisaan stabil tanpa pencilan ekstrem, nyatakan model layak untuk tahap prediksi Bab 8.</p>
-  <h4>Contoh &amp; latihan</h4><p>Model dengan G = 41,58 (p &lt; 0,001), R^2_MF = 0,30, Sensitivitas = 78%, Spesifisitas = 82% dinilai baik. Latihan: Mengapa model dengan akurasi 95% pada data kejadian 5% bisa menipu? Kunci: tebakan selalu 0 sudah memberi akurasi 95% tetapi sensitivitas 0%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model dengan G = 41,58 (p kurang dari 0,001), R^2_MF = 0,30, Sensitivitas = 78%, Spesifisitas = 82% dinilai baik. Latihan: Mengapa model dengan akurasi 95% pada data kejadian 5% bisa menipu? Kunci: tebakan selalu 0 sudah memberi akurasi 95% tetapi sensitivitas 0%.</p>
   <h4>Batas Cakupan</h4><p>Kurva presisi-recall untuk kelas sangat timpang hanya dirujuk sebagai lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menutup evaluasi Bab 7 dan menjadi dasar ambang klasifikasi Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan akurasi total semata untuk menilai model pada data biner yang sangat tidak seimbang.</p>
@@ -504,7 +504,7 @@
   <h4>Poin bahasan</h4><p>Latihan evaluasi berurutan mulai dari model null, model satu prediktor, hingga model dua prediktor (Agresti, 2013, Ch. 6.1–6.3).</p>
   <h4>Definisi &amp; notasi</h4><p>R^2_MF = 1 - (l_M/l_0); G_12 = 2(l_2 - l_1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan model yang menampilkan kolom p, l, Deviance, G vs null, AIC, dan R^2_MF.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberi l_0 = -100,0; l_1 = -75,0 (p=2); l_2 = -73,5 (p=3). R^2_MF model 1 = 0,250, AIC_1 = 154,0; AIC_2 = 153,0 (Delta G = 3,0 &lt; 3,841). Latihan: Model mana yang lebih hemat menurut LRT alpha = 5%? Kunci: Model 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi l_0 = -100,0; l_1 = -75,0 (p=2); l_2 = -73,5 (p=3). R^2_MF model 1 = 0,250, AIC_1 = 154,0; AIC_2 = 153,0 (Delta G = 3,0 kurang dari 3,841). Latihan: Model mana yang lebih hemat menurut LRT alpha = 5%? Kunci: Model 1.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas BIC atau regularisasi Lasso/Ridge (topik lanjutan).</p>
   <h4>Keterkaitan</h4><p>Menyatukan latihan Bab 4 dan metrik Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Melupakan faktor pengali 2 pada rumus G = 2(l_2 - l_1) dan AIC = 2p - 2l.</p>
@@ -515,7 +515,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan tidak ada kesalahan tanda pada Deviance dan kesesuaian jumlah parameter p.</p>
   <h4>Poin bahasan</h4><p>Uji sanity check: D_M ≤ D_0 harus selalu berlaku pada model bersarang; 0 ≤ R^2_MF ≤ 1; nilai p mencakup intersep (Agresti, 2013, Ch. 6.1–6.3).</p>
-  <h4>Definisi &amp; notasi</h4><p>0 ≤ R^2_MF &lt; 1; D_0 - D_M ≥ 0 untuk model bersarang.</p>
+  <h4>Definisi &amp; notasi</h4><p>0 ≤ R^2_MF kurang dari 1; D_0 - D_M ≥ 0 untuk model bersarang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa ulang apakah p mencakup beta_0 dan pastikan selisih G tidak pernah bernilai negatif.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika model bersarang lebih kompleks melaporkan D_M = 102,4 sementara model lebih sederhana D_0 = 98,0, pasti terjadi salah hitung atau beda dataset. Latihan: Berapa nilai p untuk model logit dengan 3 prediktor + intersep? Kunci: p = 4.</p>
   <h4>Batas Cakupan</h4><p>Hanya mengecek konsistensi numerik metrik internal.</p>
@@ -550,14 +550,14 @@
   <h4>Contoh &amp; latihan</h4><p>Jika eta* = -0,60 dan SE_eta* = 0,30, SK 95% logit = [-1,188; -0,012], sehingga SK 95% peluang = [0,2336; 0,4970]. Latihan: Mengapa SK 95% peluang tidak simetris di sekitar p_hat* = 0,3543? Kunci: karena fungsi expit bersifat nonlinier.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas prediksi untuk data klaster atau model efek acak.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Subbab 8A dan menjaga disiplin Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan margin +-1,96 SE langsung pada peluang sehingga batas bawah menjadi negatif atau atas &gt; 1.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan margin +-1,96 SE langsung pada peluang sehingga batas bawah menjadi negatif atau atas lebih dari 1.</p>
   </details>
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Menerjemahkan ramalan peluang menjadi rekomendasi kategori risiko operasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun keputusan operasional dari pasangan ramalan p_hat*, SK 95%, dan ambang c.</p>
-  <h4>Poin bahasan</h4><p>Pembagian pita risiko (misal rendah &lt; 0,10, sedang 0,10-0,25, tinggi &gt; 0,25) dan konsekuensi salah positif (FP) vs salah negatif (FN) (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 5).</p>
+  <h4>Poin bahasan</h4><p>Pembagian pita risiko (misal rendah kurang dari 0,10, sedang 0,10-0,25, tinggi lebih dari 0,25) dan konsekuensi salah positif (FP) vs salah negatif (FN) (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 5).</p>
   <h4>Definisi &amp; notasi</h4><p>FP: ramal 1 aktual 0; FN: ramal 0 aktual 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan ambang c lebih rendah bila biaya FN jauh lebih besar daripada biaya FP (misal kerusakan mesin fatal).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika mesin memiliki p_hat* = 0,168 (SK 95%: 0,09-0,29) dan ambang inspeksi ditetapkan c = 0,15, maka mesin wajib dijadwalkan pemeriksaan preventif. Latihan: Apa keputusan bila c dinaikkan ke 0,30? Kunci: belum diinspeksi, tetapi tetap dipantau karena batas atas SK mendekati 0,30.</p>
@@ -583,10 +583,10 @@
   <p><strong>Catatan:</strong> Mengecek konsistensi urutan prediksi monoton terhadap perubahan prediktor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi tidak ada anomali tanda atau salah ketik koefisien saat memprediksi.</p>
-  <h4>Poin bahasan</h4><p>Uji monotonisitas: bila beta_T &gt; 0 dan suhu naik dari 20 ke 40, p_hat* harus naik; uji koefisien V=1 vs V=0 harus menghasilkan rasio odds tetap e^{0,90} = 2,46 (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 5).</p>
+  <h4>Poin bahasan</h4><p>Uji monotonisitas: bila beta_T lebih dari 0 dan suhu naik dari 20 ke 40, p_hat* harus naik; uji koefisien V=1 vs V=0 harus menghasilkan rasio odds tetap e^{0,90} = 2,46 (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 5).</p>
   <h4>Definisi &amp; notasi</h4><p>odds(T=20, V=1) / odds(T=20, V=0) = e^{beta_V}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih dua profil yang berbeda tepat 1 prediktor; cek rasio odds prediksinya sama dengan exp(beta_j).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T=20: odds(V=1) = 0,2019; odds(V=0) = 0,0821; rasio = 2,4596 = e^{0,90} (tepat). Latihan: Cek ulang apakah odds(T=40, V=1) &gt; odds(T=20, V=1). Kunci: 0,5488 &gt; 0,2019 (ya, konsisten).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T=20: odds(V=1) = 0,2019; odds(V=0) = 0,0821; rasio = 2,4596 = e^{0,90} (tepat). Latihan: Cek ulang apakah odds(T=40, V=1) lebih dari odds(T=20, V=1). Kunci: 0,5488 lebih dari 0,2019 (ya, konsisten).</p>
   <h4>Batas Cakupan</h4><p>Hanya mengecek kebenaran hitungan rumus prediksi.</p>
   <h4>Keterkaitan</h4><p>Menutup bagian inti regresi logistik (Bab 1-8) sebelum beralih ke data cacah Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Salah memasukkan satuan (misal memasukkan suhu absolut 80 C padahal model mendefinisikan T = suhu - 60).</p>
@@ -613,10 +613,10 @@
   <p><strong>Catatan:</strong> Memeriksa asumsi equidispersion (Var(Y|X) = E[Y|X]) pada regresi Poisson.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi overdispersi menggunakan rasio Pearson chi-kuadrat terhadap derajat bebas.</p>
-  <h4>Poin bahasan</h4><p>Indeks dispersi phi_hat = chi^2_P / df; bila phi_hat ≈ 1 asumsi terpenuhi, bila phi_hat &gt; 1,5 indikasi overdispersi yang mengecilkan SE secara semu (Agresti, 2013, Ch. 4.7).</p>
+  <h4>Poin bahasan</h4><p>Indeks dispersi phi_hat = chi^2_P / df; bila phi_hat ≈ 1 asumsi terpenuhi, bila phi_hat lebih dari 1,5 indikasi overdispersi yang mengecilkan SE secara semu (Agresti, 2013, Ch. 4.7).</p>
   <h4>Definisi &amp; notasi</h4><p>phi_hat = X^2_Pearson / (n - p); X^2 = sum (y_i - mu_hat_i)^2 / mu_hat_i.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung Deviance atau Pearson X^2 dibagi df = n - p; bila &gt; 1,5 sarankan quasi-Poisson atau Binomial Negatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada n = 102 hari (p = 2, df = 100), diperoleh Pearson X^2 = 185,0 sehingga phi_hat = 1,85 (&gt; 1,5, overdispersi jelas). Latihan: Berapa faktor koreksi pengali SE quasi-Poisson? Kunci: sqrt(1,85) = 1,36.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung Deviance atau Pearson X^2 dibagi df = n - p; bila lebih dari 1,5 sarankan quasi-Poisson atau Binomial Negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 102 hari (p = 2, df = 100), diperoleh Pearson X^2 = 185,0 sehingga phi_hat = 1,85 ( lebih dari 1,5, overdispersi jelas). Latihan: Berapa faktor koreksi pengali SE quasi-Poisson? Kunci: sqrt(1,85) = 1,36.</p>
   <h4>Batas Cakupan</h4><p>Model regresi Binomial Negatif penuh hanya disebutkan sebagai alternatif utama saat overdispersi.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Subbab 9A dan sejajar dengan cek kelayakan Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan overdispersi sehingga p-value terlihat terlalu kecil (salah positif tinggi).</p>
@@ -629,7 +629,7 @@
   <h4>Poin bahasan</h4><p>Konversi beta_hat +- 1,96 SE ke skala IRR, pengecekan nilai netral IRR = 1, serta penggunaan offset waktu t (Agresti, 2013, Ch. 4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>IRR = e^{beta_1}; netral: IRR = 1; laju per t unit: mu/t.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan satuan waktu atau area eksposur selalu disebut saat menyimpulkan rata-rata cacah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan beta_s = 0,40 dan SE = 0,15: SK 95% beta = [0,106; 0,694] → SK 95% IRR = [1,112; 2,002] (bermakna &gt; 1). Latihan: Jika ada shift sore dengan beta = 0,10 dan SE = 0,16, apakah bermakna? Kunci: tidak, SK 95% IRR memuat 1,00.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan beta_s = 0,40 dan SE = 0,15: SK 95% beta = [0,106; 0,694] → SK 95% IRR = [1,112; 2,002] (bermakna lebih dari 1). Latihan: Jika ada shift sore dengan beta = 0,10 dan SE = 0,16, apakah bermakna? Kunci: tidak, SK 95% IRR memuat 1,00.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengklaim hubungan kausal tanpa rancangan penelitian terkontrol.</p>
   <h4>Keterkaitan</h4><p>Mengikuti pola tafsiran Bab 5 dan menyiapkan Bab 10 (log-linear).</p>
   <h4>Kesalahan umum</h4><p>Membandingkan jumlah cacah mentah dua mesin yang memiliki jam operasi berbeda tanpa offset ln(jam).</p>
@@ -685,7 +685,7 @@
   <h4>Poin bahasan</h4><p>Statistik G^2 = 2 sum O_{ij} ln(O_{ij} / E_{ij}) ~ chi^2_{df}, dengan df = jumlah sel - jumlah parameter bebas (Agresti, 2013, Ch. 10.2).</p>
   <h4>Definisi &amp; notasi</h4><p>G^2 = 2 sum_{i,j} n_{ij} ln(n_{ij} / mu_hat_{ij}).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung E_{ij} di bawah model kebebasan, lalu jumlahkan 2 O ln(O/E) dan bandingkan terhadap kritis chi^2_1 = 3,841.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tabel (20, 30; 40, 10) dengan E = (30, 20; 30, 20): G^2 = 2*[20 ln(20/30) + 30 ln(30/20) + 40 ln(40/30) + 10 ln(10/20)] = 17,26 (&gt; 3,841, model kebebasan ditolak). Latihan: Berapa nilai G^2 untuk model jenuh? Kunci: tepat 0,00 (df = 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tabel (20, 30; 40, 10) dengan E = (30, 20; 30, 20): G^2 = 2*[20 ln(20/30) + 30 ln(30/20) + 40 ln(40/30) + 10 ln(10/20)] = 17,26 ( lebih dari 3,841, model kebebasan ditolak). Latihan: Berapa nilai G^2 untuk model jenuh? Kunci: tepat 0,00 (df = 0).</p>
   <h4>Batas Cakupan</h4><p>Koreksi sel nol dengan penambahan 0,5 hanya disinggung untuk tujuan diagnostik.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan metrik Deviance Bab 7 ke data tabel kontingensi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap model dengan G^2 = 0 (model jenuh) selalu merupakan model terbaik meski tanpa derajat bebas.</p>
@@ -708,13 +708,13 @@
   <p><strong>Catatan:</strong> Menyajikan perbandingan model log-linear bersarang dalam satu tabel ringkas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendokumentasikan notasi model, G^2, df, p-value, dan AIC secara konsisten.</p>
-  <h4>Poin bahasan</h4><p>Kolom standar: Model (Generator) | G^2 | df | p-value | AIC; penandaan model paling parsimoni yang cocok (p &gt; 0,05) (Agresti, 2013, Ch. 9.1).</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria kecocokan model log-linear: G^2 kecil (p &gt; 0,05) terhadap model jenuh.</p>
+  <h4>Poin bahasan</h4><p>Kolom standar: Model (Generator) | G^2 | df | p-value | AIC; penandaan model paling parsimoni yang cocok (p lebih dari 0,05) (Agresti, 2013, Ch. 9.1).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria kecocokan model log-linear: G^2 kecil (p lebih dari 0,05) terhadap model jenuh.</p>
   <h4>Rumus &amp; prosedur</h4><p>Berbeda dari uji Wald, pada model log-linear kita mencari model sesederhana mungkin yang tidak ditolak terhadap model jenuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tabel: (X, Y) | G^2 = 17,26 | df = 1 | p &lt; 0,001 | Ditolak; (XY) | G^2 = 0,00 | df = 0 | - | Jenuh. Latihan: Mengapa G^2 kecil justru diinginkan di uji kecocokan? Kunci: menandakan frekuensi prediksi dekat dengan frekuensi teramati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel: (X, Y) | G^2 = 17,26 | df = 1 | p kurang dari 0,001 | Ditolak; (XY) | G^2 = 0,00 | df = 0 | - | Jenuh. Latihan: Mengapa G^2 kecil justru diinginkan di uji kecocokan? Kunci: menandakan frekuensi prediksi dekat dengan frekuensi teramati.</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk tabel frekuensi silang berukuran kecil hingga menengah.</p>
   <h4>Keterkaitan</h4><p>Sejajar dengan penyusunan tabel kelayakan Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Terbalik menafsirkan p &lt; 0,05 pada uji kecocokan sebagai tanda model sudah cocok.</p>
+  <h4>Kesalahan umum</h4><p>Terbalik menafsirkan p kurang dari 0,05 pada uji kecocokan sebagai tanda model sudah cocok.</p>
   </details>
   <details>
   <summary><h3>E. Latihan menyusun model peluang</h3></summary>
@@ -733,11 +733,11 @@
   <summary><h3>F. Memeriksa kelayakan</h3></summary>
   <p><strong>Catatan:</strong> Memeriksa syarat frekuensi harapan minimum untuk keabsahan pendekatan chi-kuadrat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi sel berfrekuensi kecil (E &lt; 5) yang melemahkan aproksimasi G^2.</p>
-  <h4>Poin bahasan</h4><p>Aturan praktis: tidak boleh ada sel harapan bernilai 0 dan maksimal 20% sel memiliki E_{ij} &lt; 5 (Agresti, 2013, Ch. 3.5).</p>
+  <h4>Tujuan</h4><p>Mengidentifikasi sel berfrekuensi kecil (E kurang dari 5) yang melemahkan aproksimasi G^2.</p>
+  <h4>Poin bahasan</h4><p>Aturan praktis: tidak boleh ada sel harapan bernilai 0 dan maksimal 20% sel memiliki E_{ij} kurang dari 5 (Agresti, 2013, Ch. 3.5).</p>
   <h4>Definisi &amp; notasi</h4><p>E_{ij} = (n_{i.} * n_{.j}) / n.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung seluruh nilai E_{ij} sebelum membaca p-value G^2 atau Pearson X^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada tabel 2x2 (1, 9; 5, 15) n=30, E_{11} = (10*6)/30 = 2,0 (&lt; 5, sudah 25% dari 4 sel). Latihan: Uji apa yang lebih tepat dipakai? Kunci: uji eksak Fisher.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tabel 2x2 (1, 9; 5, 15) n=30, E_{11} = (10*6)/30 = 2,0 ( kurang dari 5, sudah 25% dari 4 sel). Latihan: Uji apa yang lebih tepat dipakai? Kunci: uji eksak Fisher.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan uji eksak Fisher mendalam berada di Buku 28.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 10 menuju sintesis GLM di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan p-value G^2 asimtotik pada tabel yang sangat jarang (banyak sel 0 atau 1).</p>
@@ -805,7 +805,7 @@
   <h4>Tujuan</h4><p>Memilih ulang keluarga GLM jika ditemukan ketidakcocokan domain atau dispersi ekstrem.</p>
   <h4>Poin bahasan</h4><p>Cek domain Y (kontinu R, {0,1}, cacah N_0), cek dispersi phi_hat, dan cek linieritas pada skala eta (Agresti, 2013, Ch. 4.1).</p>
   <h4>Definisi &amp; notasi</h4><p>Normal: Y in R; Binomial: Y in {0,1}; Poisson: Y in {0,1,2,...}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cocokkan dukungan nilai data teramati terhadap keluarga yang dipilih; jika Y cacah namun phi_hat &gt; 2, ganti ke quasi-Poisson/NB.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan dukungan nilai data teramati terhadap keluarga yang dipilih; jika Y cacah namun phi_hat lebih dari 2, ganti ke quasi-Poisson/NB.</p>
   <h4>Contoh &amp; latihan</h4><p>Data lama tunggu positif miring kanan (1,2; 3,8; 25,4 jam) tidak cocok dengan Binomial maupun Poisson; lebih tepat transformasi log-Normal atau Gamma GLM. Latihan: Apa keluarga tepat untuk jumlah klik iklan per 1.000 tayangan? Kunci: Poisson + Log dengan offset ln(tayangan/1000).</p>
   <h4>Batas Cakupan</h4><p>Penjelasan mendalam tentang Gamma GLM diserahkan ke literatur lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11 dan menyiapkan checklist kesalahan Bab 12.</p>
@@ -833,10 +833,10 @@
   <p><strong>Catatan:</strong> Menjelaskan dampak multikolinearitas antar prediktor terhadap SE dan kestabilan tanda koefisien.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi kolinearitas dengan Variance Inflation Factor (VIF) dan matriks korelasi.</p>
-  <h4>Poin bahasan</h4><p>Dua prediktor berkorelasi tinggi (misal |r| &gt; 0,85) membuat SE membengkak, uji Wald gagal tolak H_0 meski LRT signifikan, dan tanda koefisien bisa berbalik (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 4–5).</p>
-  <h4>Definisi &amp; notasi</h4><p>VIF_j = 1 / (1 - R^2_j); batas peringatan VIF &gt; 5 (kritis &gt; 10).</p>
+  <h4>Poin bahasan</h4><p>Dua prediktor berkorelasi tinggi (misal |r| lebih dari 0,85) membuat SE membengkak, uji Wald gagal tolak H_0 meski LRT signifikan, dan tanda koefisien bisa berbalik (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 4–5).</p>
+  <h4>Definisi &amp; notasi</h4><p>VIF_j = 1 / (1 - R^2_j); batas peringatan VIF lebih dari 5 (kritis lebih dari 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung korelasi berpasangan dan VIF; hapus atau gabungkan salah satu prediktor yang redundan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika jam belajar dan jumlah soal latihan berkorelasi r = 0,92, maka R^2 ≈ 0,846 sehingga VIF ≈ 6,5 (&gt; 5). Latihan: Jika r = 0,95, taksir VIF. Kunci: 1/(1 - 0,9025) ≈ 10,26 (kritis).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika jam belajar dan jumlah soal latihan berkorelasi r = 0,92, maka R^2 ≈ 0,846 sehingga VIF ≈ 6,5 ( lebih dari 5). Latihan: Jika r = 0,95, taksir VIF. Kunci: 1/(1 - 0,9025) ≈ 10,26 (kritis).</p>
   <h4>Batas Cakupan</h4><p>Metode ridge/regularisasi L2 hanya disinggung sebagai jalan keluar lanjutan.</p>
   <h4>Keterkaitan</h4><p>Berkaitan dengan pemeriksaan SE Bab 4C dan pemilihan model Bab 7B.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan dua variabel ukuran yang sama (misal suhu dalam C dan suhu dalam F) ke satu model.</p>
@@ -860,7 +860,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan tindakan korektif konkret pada analisis logistik bermasalah.</p>
   <h4>Poin bahasan</h4><p>Daftar koreksi: (1) laporkan OR + SK 95% + contoh peluang; (2) cek VIF dan sederhanakan prediktor; (3) ganti R^2 dengan G, AIC, dan AUC; (4) gunakan LRT saat efek Hauck-Donner muncul (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 4–5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Checklist: EPV ≥ 10, VIF &lt; 5, LRT vs Wald, G & AIC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Checklist: EPV ≥ 10, VIF kurang dari 5, LRT vs Wald, G & AIC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Audit kembali model bermasalah memakai keempat langkah koreksi secara berurutan, lalu catat perubahannya.</p>
   <h4>Contoh &amp; latihan</h4><p>Model awal dengan 5 prediktor (EPV = 4, VIF = 12) disederhanakan menjadi 2 prediktor utama (EPV = 10, VIF = 1,4), membuat SE turun drastis dan AIC membaik. Latihan: Sebutkan koreksi cepat jika p_0 = 0,40 dan penulis menulis OR = 2,25 sebagai RR. Kunci: hitung dan laporkan RR = 1,50 atau koreksi kalimat menjadi odds.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur rekonstruksi data mentah di lapangan.</p>
@@ -928,7 +928,7 @@
   <p><strong>Catatan:</strong> Membedah langkah penyelesaian dan sumber selisih pembulatan pada Subbab A-C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendiagnosis kesalahan aljabar atau pembulatan saat menyelesaikan soal logit.</p>
-  <h4>Poin bahasan</h4><p>Audit langkah demi langkah: verifikasi tanda negatif pada logit saat p &lt; 0,5, pemeriksaan cek silang OR dari tabel silang 2x2 (Agresti, 2018, Ch. 2.3 & 3.2).</p>
+  <h4>Poin bahasan</h4><p>Audit langkah demi langkah: verifikasi tanda negatif pada logit saat p kurang dari 0,5, pemeriksaan cek silang OR dari tabel silang 2x2 (Agresti, 2018, Ch. 2.3 & 3.2).</p>
   <h4>Definisi &amp; notasi</h4><p>delta_galat = |hasil_hitung - cek_balik| ≤ 0,001.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis semua langkah antara dengan 4 desimal dan bulatkan hanya pada jawaban akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Subbab C, pembulatan logit(0,80) menjadi 1,40 menggeser x* dari 4,23 ke 4,25 jam (selisih kecil namun penting pada presisi ketat). Latihan: Cek ulang p(x* = 4,2329) pada model. Kunci: expit(-2,0 + 0,8*4,2329) = 0,8000.</p>
@@ -953,9 +953,9 @@
   <summary><h3>F. Memeriksa kelayakan</h3></summary>
   <p><strong>Catatan:</strong> Memvalidasi semua jawaban Bab 13 dengan cek silang domain dan invers.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan tidak ada peluang &lt; 0 atau &gt; 1 serta tanda konsisten dengan narasi.</p>
-  <h4>Poin bahasan</h4><p>Verifikasi: setiap odds &gt; 0, setiap p in (0, 1), cek balik expit(eta*) = p* (Agresti, 2018, Ch. 2.3 & 3.2).</p>
-  <h4>Definisi &amp; notasi</h4><p>0 &lt; expit(eta) &lt; 1; odds &gt; 0.</p>
+  <h4>Tujuan</h4><p>Memastikan tidak ada peluang kurang dari 0 atau lebih dari 1 serta tanda konsisten dengan narasi.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi: setiap odds lebih dari 0, setiap p in (0, 1), cek balik expit(eta*) = p* (Agresti, 2018, Ch. 2.3 & 3.2).</p>
+  <h4>Definisi &amp; notasi</h4><p>0 kurang dari expit(eta) kurang dari 1; odds lebih dari 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan uji balik tiga langkah pada jawaban akhir setiap soal.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari Subbab E, cek x=1: -1,8310 + 0,7324 = -1,0986 → expit = 0,2500 (cocok). Latihan: Cek apakah p(x=4) = 0,7500. Kunci: -1,8310 + 2,9296 = +1,0986 → expit = 0,7500 (cocok).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada validasi aritmetika latihan.</p>
@@ -1000,7 +1000,7 @@
   <h4>Poin bahasan</h4><p>Identifikasi salah tafsir umum pada laporan nyata, pemeriksaan SK 95% terhadap angka 1,00, dan koreksi bahasa (Agresti, 2018, Ch. 4.1).</p>
   <h4>Definisi &amp; notasi</h4><p>RR = p_1/p_0; OR = [p_1/(1-p_1)] / [p_0/(1-p_0)].</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa nilai p_0 dasar; bila tinggi, hitung ulang RR untuk menilai apakah narasi membesar-besarkan risiko.</p>
-  <h4>Contoh &amp; latihan</h4><p>Laporan menyebut 'OR = 3,00 berarti peluang 3 kali lipat' saat p_0 = 0,50. Kenyataannya p_1 = 0,75 sehingga RR = 1,50 (hanya 1,5 kali lipat). Latihan: Kapan klaim tersebut hampir benar? Kunci: saat kejadian langka (p_0 &lt; 0,10).</p>
+  <h4>Contoh &amp; latihan</h4><p>Laporan menyebut 'OR = 3,00 berarti peluang 3 kali lipat' saat p_0 = 0,50. Kenyataannya p_1 = 0,75 sehingga RR = 1,50 (hanya 1,5 kali lipat). Latihan: Kapan klaim tersebut hampir benar? Kunci: saat kejadian langka (p_0 kurang dari 0,10).</p>
   <h4>Batas Cakupan</h4><p>Hanya mengevaluasi narasi dua kelompok tanpa kovariat.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 5D dan Bab 12A.</p>
   <h4>Kesalahan umum</h4><p>Menilai kalimat berdasarkan angka OR saja tanpa memeriksa peluang dasar p_0.</p>
@@ -1056,7 +1056,7 @@
   <h4>Poin bahasan</h4><p>Keluaran model: beta_hat_0 = -2,00 (SE = 0,62), beta_hat_1 = 0,80 (SE = 0,25), l_null = -77,69, l_model = -62,15 (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 1–2).</p>
   <h4>Definisi &amp; notasi</h4><p>G = 2*(l_model - l_null); z = beta_hat_1 / SE.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung z, W, G, AIC, dan R^2_MF dari angka keluaran model.</p>
-  <h4>Contoh &amp; latihan</h4><p>z = 0,80/0,25 = 3,20 (p = 0,0014); G = 2*(77,69 - 62,15) = 31,08 (p &lt; 0,001); R^2_MF = 1 - 62,15/77,69 = 0,2000; AIC = 4 + 124,30 = 128,30. Latihan: Apakah jam belajar bermakna pada taraf 1%? Kunci: ya (p = 0,0014 &lt; 0,01).</p>
+  <h4>Contoh &amp; latihan</h4><p>z = 0,80/0,25 = 3,20 (p = 0,0014); G = 2*(77,69 - 62,15) = 31,08 (p kurang dari 0,001); R^2_MF = 1 - 62,15/77,69 = 0,2000; AIC = 4 + 124,30 = 128,30. Latihan: Apakah jam belajar bermakna pada taraf 1%? Kunci: ya (p = 0,0014 kurang dari 0,01).</p>
   <h4>Batas Cakupan</h4><p>Model tunggal tanpa variabel kontrol absensi.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4, Bab 6, dan Bab 7 sekaligus.</p>
   <h4>Kesalahan umum</h4><p>Melupakan intersep saat menghitung jumlah parameter p pada AIC = 2p - 2l.</p>
@@ -1121,14 +1121,14 @@
   <summary><h3>B. Memeriksa kewajaran</h3></summary>
   <p><strong>Catatan:</strong> Mengecek konsistensi urutan RD, RR, dan OR pada setiap pasangan profil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan sifat matematis OR ≥ RR ≥ 1 bila p_1 &gt; p_0.</p>
-  <h4>Poin bahasan</h4><p>Aturan kewajaran: ketika p_1 &gt; p_0, maka RD &gt; 0, RR &gt; 1, dan OR &gt; RR selalu berlaku (Agresti, 2013, Ch. 2.2 & 5.1).</p>
-  <h4>Definisi &amp; notasi</h4><p>p_1 &gt; p_0 =&gt; OR &gt; RR &gt; 1.</p>
+  <h4>Tujuan</h4><p>Memastikan sifat matematis OR ≥ RR ≥ 1 bila p_1 lebih dari p_0.</p>
+  <h4>Poin bahasan</h4><p>Aturan kewajaran: ketika p_1 lebih dari p_0, maka RD lebih dari 0, RR lebih dari 1, dan OR lebih dari RR selalu berlaku (Agresti, 2013, Ch. 2.2 & 5.1).</p>
+  <h4>Definisi &amp; notasi</h4><p>p_1 lebih dari p_0 = lebih dari OR lebih dari RR lebih dari 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan ketiga angka secara berurutan untuk mendeteksi salah ketik aritmetika.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada Subbab A: RD = +0,278 &gt; 0, RR = 4,67 &gt; 1, OR = 6,68 &gt; 4,67 (semua konsisten). Latihan: Jika seseorang melaporkan p_0 = 0,20, p_1 = 0,40, RR = 2,00, OR = 1,80, di mana salahnya? Kunci: OR seharusnya 2,67 (&gt; RR = 2,00).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Subbab A: RD = +0,278 lebih dari 0, RR = 4,67 lebih dari 1, OR = 6,68 lebih dari 4,67 (semua konsisten). Latihan: Jika seseorang melaporkan p_0 = 0,20, p_1 = 0,40, RR = 2,00, OR = 1,80, di mana salahnya? Kunci: OR seharusnya 2,67 ( lebih dari RR = 2,00).</p>
   <h4>Batas Cakupan</h4><p>Uji konsistensi aljabar internal.</p>
   <h4>Keterkaitan</h4><p>Mendukung kualitas angka Subbab 16A.</p>
-  <h4>Kesalahan umum</h4><p>Menukar posisi p_0 dan p_1 saat membagi sehingga RR &lt; 1 padahal RD &gt; 0.</p>
+  <h4>Kesalahan umum</h4><p>Menukar posisi p_0 dan p_1 saat membagi sehingga RR kurang dari 1 padahal RD lebih dari 0.</p>
   </details>
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
@@ -1207,7 +1207,7 @@
   <h4>Poin bahasan</h4><p>Keseragaman desimal: beta dan SE (3 desimal), z (2 desimal), p-value (3-4 desimal), OR dan SK 95% (2-3 desimal) (Agresti, 2018, Ch. 4.4–4.5).</p>
   <h4>Definisi &amp; notasi</h4><p>OR = exp(beta); SK = [exp(beta - 1,96 SE), exp(beta + 1,96 SE)].</p>
   <h4>Rumus &amp; prosedur</h4><p>Sertakan catatan kaki tabel yang menyebut ukuran sampel n, jumlah kejadian n_1, Deviance, dan AIC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catatan kaki wajib: 'n = 150 (n_1 = 28 gagal), D_M = 112,4, G = 24,6 (p &lt; 0,001), AIC = 118,4, R^2_MF = 0,18.' Latihan: Sebutkan 1 informasi yang perlu ditambahkan bila memakai Poisson. Kunci: nilai indeks dispersi phi_hat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan kaki wajib: 'n = 150 (n_1 = 28 gagal), D_M = 112,4, G = 24,6 (p kurang dari 0,001), AIC = 118,4, R^2_MF = 0,18.' Latihan: Sebutkan 1 informasi yang perlu ditambahkan bila memakai Poisson. Kunci: nilai indeks dispersi phi_hat.</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci tata letak visual CSS/LaTeX.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan Bab 6E dan Bab 7A ke satu tampilan.</p>
   <h4>Kesalahan umum</h4><p>Mencampur presisi desimal acak (misal 0,8 di baris satu dan 0,05214 di baris dua).</p>
@@ -1230,10 +1230,10 @@
   <p><strong>Catatan:</strong> Melakukan audit aritmetika baris demi baris terhadap tabel Subbab 17C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi kesalahan salin antar kolom pada tabel koefisien.</p>
-  <h4>Poin bahasan</h4><p>Cek silang: z == beta/SE, OR == exp(beta), SK_bawah &lt; OR &lt; SK_atas, dan p &lt; 0,05 ⇔ |z| &gt; 1,96 ⇔ SK tidak memuat 1,00 (Agresti, 2018, Ch. 4.4–4.5).</p>
+  <h4>Poin bahasan</h4><p>Cek silang: z == beta/SE, OR == exp(beta), SK_bawah kurang dari OR kurang dari SK_atas, dan p kurang dari 0,05 ⇔ |z| lebih dari 1,96 ⇔ SK tidak memuat 1,00 (Agresti, 2018, Ch. 4.4–4.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Konsistensi 4 arah: z, p-value, SK 95% beta, dan SK 95% OR.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambil kalkulator/skrip dan verifikasi setiap baris sebelum naskah dicetak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cek baris V: 0,900/0,380 = 2,368 ≈ 2,37; p = 0,0179 &lt; 0,05; SK OR = [1,168; 5,180] tidak memuat 1,00 (4 arah cocok). Latihan: Jika suatu baris punya p = 0,08 namun SK 95% OR = [1,05; 2,10], apa artinya? Kunci: pasti ada salah hitung atau salah salin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek baris V: 0,900/0,380 = 2,368 ≈ 2,37; p = 0,0179 kurang dari 0,05; SK OR = [1,168; 5,180] tidak memuat 1,00 (4 arah cocok). Latihan: Jika suatu baris punya p = 0,08 namun SK 95% OR = [1,05; 2,10], apa artinya? Kunci: pasti ada salah hitung atau salah salin.</p>
   <h4>Batas Cakupan</h4><p>Cek internal tabel tanpa melihat data mentah.</p>
   <h4>Keterkaitan</h4><p>Melindungi kualitas pelaporan Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyalin tabel dari keluaran perangkat lunak berbeda sehingga nilai p dan SK tidak sinkron.</p>
@@ -1273,7 +1273,7 @@
   <p><strong>Catatan:</strong> Menjalankan evaluasi statistik lengkap terhadap model dua prediktor kegagalan mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa signifikansi global, uji Wald tiap variabel, VIF, dan kelayakan Deviance.</p>
-  <h4>Poin bahasan</h4><p>Integrasi metrik: G = 24,6 (df=2, p &lt; 0,001), AIC = 118,4, R^2_MF = 0,18, VIF(T,V) = 1,15, serta uji Wald Bab 17C (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 5–6).</p>
+  <h4>Poin bahasan</h4><p>Integrasi metrik: G = 24,6 (df=2, p kurang dari 0,001), AIC = 118,4, R^2_MF = 0,18, VIF(T,V) = 1,15, serta uji Wald Bab 17C (Hosmer, Lemeshow, & Sturdivant, 2013, Ch. 5–6).</p>
   <h4>Definisi &amp; notasi</h4><p>logit(p) = -3,500 + 0,050 T + 0,900 V.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan audit berurutan: (1) uji global G; (2) VIF; (3) Wald tiap prediktor; (4) cek sisaan ekstrem.</p>
   <h4>Contoh &amp; latihan</h4><p>Kedua prediktor bermakna pada alpha = 5% (p_T = 0,0055; p_V = 0,0179) dengan kolinearitas sangat rendah (VIF = 1,15). Latihan: Jika model tanpa V memberi AIC = 122,1, berapa Delta AIC setelah menambah V? Kunci: 118,4 - 122,1 = -3,7 (membaik jelas).</p>
