@@ -6,479 +6,9 @@
 
 <h2>Sumber Rujukan Primer</h2>
 <ul>
-  <li><</li>
-  <li>u</li>
-  <li>l</li>
-  <li>></li>
-  <li>
-</li>
-  <li><</li>
-  <li>l</li>
-  <li>i</li>
-  <li>></li>
-  <li>P</li>
-  <li>a</li>
-  <li>h</li>
-  <li>l</li>
-  <li>,</li>
-  <li> </li>
-  <li>G</li>
-  <li>.</li>
-  <li>,</li>
-  <li> </li>
-  <li>B</li>
-  <li>e</li>
-  <li>i</li>
-  <li>t</li>
-  <li>z</li>
-  <li>,</li>
-  <li> </li>
-  <li>W</li>
-  <li>.</li>
-  <li>,</li>
-  <li> </li>
-  <li>F</li>
-  <li>e</li>
-  <li>l</li>
-  <li>d</li>
-  <li>h</li>
-  <li>u</li>
-  <li>s</li>
-  <li>e</li>
-  <li>n</li>
-  <li>,</li>
-  <li> </li>
-  <li>J</li>
-  <li>.</li>
-  <li>,</li>
-  <li> </li>
-  <li>&</li>
-  <li>a</li>
-  <li>m</li>
-  <li>p</li>
-  <li>;</li>
-  <li> </li>
-  <li>G</li>
-  <li>r</li>
-  <li>o</li>
-  <li>t</li>
-  <li>e</li>
-  <li>,</li>
-  <li> </li>
-  <li>K</li>
-  <li>.</li>
-  <li>-</li>
-  <li>H</li>
-  <li>.</li>
-  <li> </li>
-  <li>(</li>
-  <li>2</li>
-  <li>0</li>
-  <li>0</li>
-  <li>7</li>
-  <li>)</li>
-  <li>.</li>
-  <li> </li>
-  <li><</li>
-  <li>e</li>
-  <li>m</li>
-  <li>></li>
-  <li>E</li>
-  <li>n</li>
-  <li>g</li>
-  <li>i</li>
-  <li>n</li>
-  <li>e</li>
-  <li>e</li>
-  <li>r</li>
-  <li>i</li>
-  <li>n</li>
-  <li>g</li>
-  <li> </li>
-  <li>D</li>
-  <li>e</li>
-  <li>s</li>
-  <li>i</li>
-  <li>g</li>
-  <li>n</li>
-  <li>:</li>
-  <li> </li>
-  <li>A</li>
-  <li> </li>
-  <li>S</li>
-  <li>y</li>
-  <li>s</li>
-  <li>t</li>
-  <li>e</li>
-  <li>m</li>
-  <li>a</li>
-  <li>t</li>
-  <li>i</li>
-  <li>c</li>
-  <li> </li>
-  <li>A</li>
-  <li>p</li>
-  <li>p</li>
-  <li>r</li>
-  <li>o</li>
-  <li>a</li>
-  <li>c</li>
-  <li>h</li>
-  <li><</li>
-  <li>/</li>
-  <li>e</li>
-  <li>m</li>
-  <li>></li>
-  <li> </li>
-  <li>(</li>
-  <li>3</li>
-  <li>r</li>
-  <li>d</li>
-  <li> </li>
-  <li>e</li>
-  <li>d</li>
-  <li>.</li>
-  <li>)</li>
-  <li>.</li>
-  <li> </li>
-  <li>S</li>
-  <li>p</li>
-  <li>r</li>
-  <li>i</li>
-  <li>n</li>
-  <li>g</li>
-  <li>e</li>
-  <li>r</li>
-  <li>.</li>
-  <li> </li>
-  <li>I</li>
-  <li>S</li>
-  <li>B</li>
-  <li>N</li>
-  <li> </li>
-  <li>9</li>
-  <li>7</li>
-  <li>8</li>
-  <li>-</li>
-  <li>1</li>
-  <li>-</li>
-  <li>8</li>
-  <li>4</li>
-  <li>6</li>
-  <li>2</li>
-  <li>8</li>
-  <li>-</li>
-  <li>3</li>
-  <li>1</li>
-  <li>8</li>
-  <li>-</li>
-  <li>5</li>
-  <li>.</li>
-  <li><</li>
-  <li>/</li>
-  <li>l</li>
-  <li>i</li>
-  <li>></li>
-  <li>
-</li>
-  <li><</li>
-  <li>l</li>
-  <li>i</li>
-  <li>></li>
-  <li>U</li>
-  <li>l</li>
-  <li>r</li>
-  <li>i</li>
-  <li>c</li>
-  <li>h</li>
-  <li>,</li>
-  <li> </li>
-  <li>K</li>
-  <li>.</li>
-  <li> </li>
-  <li>T</li>
-  <li>.</li>
-  <li>,</li>
-  <li> </li>
-  <li>E</li>
-  <li>p</li>
-  <li>p</li>
-  <li>i</li>
-  <li>n</li>
-  <li>g</li>
-  <li>e</li>
-  <li>r</li>
-  <li>,</li>
-  <li> </li>
-  <li>S</li>
-  <li>.</li>
-  <li> </li>
-  <li>D</li>
-  <li>.</li>
-  <li>,</li>
-  <li> </li>
-  <li>&</li>
-  <li>a</li>
-  <li>m</li>
-  <li>p</li>
-  <li>;</li>
-  <li> </li>
-  <li>Y</li>
-  <li>a</li>
-  <li>n</li>
-  <li>g</li>
-  <li>,</li>
-  <li> </li>
-  <li>M</li>
-  <li>.</li>
-  <li> </li>
-  <li>C</li>
-  <li>.</li>
-  <li> </li>
-  <li>(</li>
-  <li>2</li>
-  <li>0</li>
-  <li>2</li>
-  <li>0</li>
-  <li>)</li>
-  <li>.</li>
-  <li> </li>
-  <li><</li>
-  <li>e</li>
-  <li>m</li>
-  <li>></li>
-  <li>P</li>
-  <li>r</li>
-  <li>o</li>
-  <li>d</li>
-  <li>u</li>
-  <li>c</li>
-  <li>t</li>
-  <li> </li>
-  <li>D</li>
-  <li>e</li>
-  <li>s</li>
-  <li>i</li>
-  <li>g</li>
-  <li>n</li>
-  <li> </li>
-  <li>a</li>
-  <li>n</li>
-  <li>d</li>
-  <li> </li>
-  <li>D</li>
-  <li>e</li>
-  <li>v</li>
-  <li>e</li>
-  <li>l</li>
-  <li>o</li>
-  <li>p</li>
-  <li>m</li>
-  <li>e</li>
-  <li>n</li>
-  <li>t</li>
-  <li><</li>
-  <li>/</li>
-  <li>e</li>
-  <li>m</li>
-  <li>></li>
-  <li> </li>
-  <li>(</li>
-  <li>7</li>
-  <li>t</li>
-  <li>h</li>
-  <li> </li>
-  <li>e</li>
-  <li>d</li>
-  <li>.</li>
-  <li>)</li>
-  <li>.</li>
-  <li> </li>
-  <li>M</li>
-  <li>c</li>
-  <li>G</li>
-  <li>r</li>
-  <li>a</li>
-  <li>w</li>
-  <li>-</li>
-  <li>H</li>
-  <li>i</li>
-  <li>l</li>
-  <li>l</li>
-  <li> </li>
-  <li>E</li>
-  <li>d</li>
-  <li>u</li>
-  <li>c</li>
-  <li>a</li>
-  <li>t</li>
-  <li>i</li>
-  <li>o</li>
-  <li>n</li>
-  <li>.</li>
-  <li> </li>
-  <li>I</li>
-  <li>S</li>
-  <li>B</li>
-  <li>N</li>
-  <li> </li>
-  <li>9</li>
-  <li>7</li>
-  <li>8</li>
-  <li>-</li>
-  <li>1</li>
-  <li>-</li>
-  <li>2</li>
-  <li>6</li>
-  <li>0</li>
-  <li>-</li>
-  <li>0</li>
-  <li>4</li>
-  <li>3</li>
-  <li>6</li>
-  <li>5</li>
-  <li>-</li>
-  <li>5</li>
-  <li>.</li>
-  <li><</li>
-  <li>/</li>
-  <li>l</li>
-  <li>i</li>
-  <li>></li>
-  <li>
-</li>
-  <li><</li>
-  <li>l</li>
-  <li>i</li>
-  <li>></li>
-  <li>U</li>
-  <li>l</li>
-  <li>l</li>
-  <li>m</li>
-  <li>a</li>
-  <li>n</li>
-  <li>,</li>
-  <li> </li>
-  <li>D</li>
-  <li>.</li>
-  <li> </li>
-  <li>G</li>
-  <li>.</li>
-  <li> </li>
-  <li>(</li>
-  <li>2</li>
-  <li>0</li>
-  <li>1</li>
-  <li>8</li>
-  <li>)</li>
-  <li>.</li>
-  <li> </li>
-  <li><</li>
-  <li>e</li>
-  <li>m</li>
-  <li>></li>
-  <li>T</li>
-  <li>h</li>
-  <li>e</li>
-  <li> </li>
-  <li>M</li>
-  <li>e</li>
-  <li>c</li>
-  <li>h</li>
-  <li>a</li>
-  <li>n</li>
-  <li>i</li>
-  <li>c</li>
-  <li>a</li>
-  <li>l</li>
-  <li> </li>
-  <li>D</li>
-  <li>e</li>
-  <li>s</li>
-  <li>i</li>
-  <li>g</li>
-  <li>n</li>
-  <li> </li>
-  <li>P</li>
-  <li>r</li>
-  <li>o</li>
-  <li>c</li>
-  <li>e</li>
-  <li>s</li>
-  <li>s</li>
-  <li><</li>
-  <li>/</li>
-  <li>e</li>
-  <li>m</li>
-  <li>></li>
-  <li> </li>
-  <li>(</li>
-  <li>6</li>
-  <li>t</li>
-  <li>h</li>
-  <li> </li>
-  <li>e</li>
-  <li>d</li>
-  <li>.</li>
-  <li>)</li>
-  <li>.</li>
-  <li> </li>
-  <li>D</li>
-  <li>a</li>
-  <li>v</li>
-  <li>i</li>
-  <li>d</li>
-  <li> </li>
-  <li>G</li>
-  <li>.</li>
-  <li> </li>
-  <li>U</li>
-  <li>l</li>
-  <li>l</li>
-  <li>m</li>
-  <li>a</li>
-  <li>n</li>
-  <li> </li>
-  <li>L</li>
-  <li>L</li>
-  <li>C</li>
-  <li>.</li>
-  <li> </li>
-  <li>I</li>
-  <li>S</li>
-  <li>B</li>
-  <li>N</li>
-  <li> </li>
-  <li>9</li>
-  <li>7</li>
-  <li>8</li>
-  <li>-</li>
-  <li>0</li>
-  <li>-</li>
-  <li>9</li>
-  <li>9</li>
-  <li>9</li>
-  <li>3</li>
-  <li>5</li>
-  <li>7</li>
-  <li>8</li>
-  <li>-</li>
-  <li>0</li>
-  <li>-</li>
-  <li>4</li>
-  <li>.</li>
-  <li><</li>
-  <li>/</li>
-  <li>l</li>
-  <li>i</li>
-  <li>></li>
-  <li>
-</li>
-  <li><</li>
-  <li>/</li>
-  <li>u</li>
-  <li>l</li>
-  <li>></li>
+  <li>Pahl, G., Beitz, W., Feldhusen, J., &amp; Grote, K.-H. (2007). <em>Engineering Design: A Systematic Approach</em> (3rd ed.). Springer. ISBN 978-1-84628-318-5.</li>
+  <li>Ulrich, K. T., Eppinger, S. D., &amp; Yang, M. C. (2020). <em>Product Design and Development</em> (7th ed.). McGraw-Hill Education. ISBN 978-1-260-04365-5.</li>
+  <li>Ullman, D. G. (2018). <em>The Mechanical Design Process</em> (6th ed.). David G. Ullman LLC. ISBN 978-0-9993578-0-4.</li>
 </ul>
 
 <details>
@@ -1000,7 +530,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Nilai alternatif dihitung dengan Vᵢ = Σ(wⱼ × xᵢⱼ). Prosedur: pisahkan persyaratan wajib dari kriteria preferensi, tentukan kriteria dan bobot, nilai alternatif menggunakan bukti, hitung Vᵢ, uji perubahan bobot yang wajar, lalu catat keputusan dan risiko tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua alternatif proses memiliki bobot biaya 0,40, mutu 0,35, dan kecepatan pasokan 0,25. Nilai alternatif A adalah 4, 5, 3; alternatif B adalah 5, 3, 4. Perhitungan A: 0,40 × 4 + 0,35 × 5 + 0,25 × 3 = 1,60 + 1,75 + 0,75 = 4,10. Perhitungan B: 0,40 × 5 + 0,35 × 3 + 0,25 × 4 = 2,00 + 1,05 + 1,00 = 4,05. A unggul 0,05 pada skala tertimbang, tetapi tim tetap perlu memeriksa apakah perbedaan kecil itu stabil terhadap perubahan bobot. Latihan: Gunakan bobot biaya 0,50, mutu 0,30, dan pasokan 0,20; nilai C adalah 3, 5, 4 dan D adalah 5, 4, 2; hitung nilai tertimbang dan tentukan alternatif dengan nilai lebih tinggi.</p>
+  <p>Contoh: konflik antara tim desain (menginginkan dinding aluminium 4,0 mm bermassa 2,4 kg) dan tim biaya (menginginkan dinding 2,5 mm bermassa 1,5 kg seharga Rp150.000 dibanding Rp240.000) diselesaikan melalui analisis trade-off dua variabel terhadap uji defleksi. Pengukuran menunjukkan tebal 3,0 mm menghasilkan massa 1,8 kg (hemat 0,6 kg dari desain awal), biaya Rp180.000 (hemat Rp60.000 per unit), dan defleksi 0,42 mm di bawah batas izin 0,50 mm. Latihan: hitung persentase penghematan massa dan biaya tahunan untuk produksi 2.000 unit bila tebal dinding diturunkan dari 5,0 mm (Rp300.000) menjadi 3,5 mm (Rp210.000) sambil tetap memenuhi batas defleksi.</p>
   <h4>Batas Cakupan</h4>
   <p>Contoh memakai skala penilaian ilustratif dan tidak menggantikan pengujian, analisis keselamatan, atau pemenuhan regulasi. Metode pengumpulan Voice of Customer mendalam dan House of Quality berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4>
@@ -1068,7 +598,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung S_j = Σ(w_i × x_ij), dengan Σw_i = 1,00. Prosedur: definisikan kriteria dan skala; tetapkan bobot; beri skor berdasarkan bukti; kalikan bobot dengan skor; jumlahkan; lalu uji perubahan skor atau bobot untuk melihat kestabilan peringkat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bobot kesesuaian strategis 0,40, manfaat pengguna 0,35, dan kemudahan teknis 0,25; jumlah bobot = 1,00. Peluang A mendapat skor 4, 5, 3, sehingga S_A = (0,40 × 4) + (0,35 × 5) + (0,25 × 3) = 1,60 + 1,75 + 0,75 = 4,10. Peluang B mendapat skor 5, 3, 4, sehingga S_B = 2,00 + 1,05 + 1,00 = 4,05; A unggul 0,05 poin, tetapi selisih kecil perlu diuji sensitivitasnya. Latihan: gunakan bobot 0,50 untuk manfaat, 0,30 untuk kemampuan teknis, dan 0,20 untuk biaya; hitung skor peluang dengan nilai berturut-turut 4, 3, 5.</p>
+  <p>Contoh: tiga kandidat peluang produk dinilai pada kriteria potensi pasar (bobot 0,45), kesiapan teknologi (bobot 0,35), dan kesesuaian lini manufaktur (bobot 0,20). Peluang 1 memperoleh skor (5, 3, 4) sehingga nilai total 0,45×5 + 0,35×3 + 0,20×4 = 2,25 + 1,05 + 0,80 = 4,10. Peluang 2 memperoleh skor (4, 5, 3) dengan total 0,45×4 + 0,35×5 + 0,20×3 = 1,80 + 1,75 + 0,60 = 4,15. Peluang 3 memperoleh skor (3, 4, 5) dengan total 0,45×3 + 0,35×4 + 0,20×5 = 1,35 + 1,40 + 1,00 = 3,75. Peluang 2 menempati peringkat pertama. Latihan: hitung ulang peringkat ketiga peluang bila bobot potensi pasar naik menjadi 0,55, kesiapan teknologi 0,30, dan kesesuaian lini 0,15.</p>
   <h4>Batas Cakupan</h4>
   <p>Matriks ini merupakan alat penyaringan awal dan tidak menghasilkan kepastian tentang keberhasilan produk. Penilaian biaya, risiko, atau manfaat yang memerlukan data terperinci harus diperbarui pada tahap perencanaan dan pengembangan berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -1294,7 +824,7 @@
   <h4>Keterkaitan</h4>
   <p>Persyaratan teknis diturunkan dari tuntutan dan keinginan yang telah diklasifikasikan pada subbab A. Besaran teknis ini perlu dibaca bersama faktor ergonomi, keselamatan, biaya, standar, dan regulasi pada subbab C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan hitung yang sering terjadi ialah menggunakan putaran per menit langsung sebagai rad/s dalam P = τω. Konversikan putaran dengan ω = 2πωn/60, yakni ω = 2πn/60, dan periksa konsistensi satuan sebelum menghitung.</p>
+  <p>Kesalahan hitung yang sering terjadi ialah menggunakan putaran per menit langsung sebagai rad/s dalam P = τω. Konversikan putaran dengan ω = 2πn/60, dan periksa konsistensi satuan sebelum menghitung.</p>
   </details>
   <details>
   <summary><h3>C. Persyaratan non-teknis: ergonomi, keselamatan, biaya, standar, dan regulasi</h3></summary>
@@ -1415,9 +945,9 @@
   <h4>Poin bahasan</h4>
   <p>Untuk setiap antarmuka sistem, catat jenis aliran, arah, besaran, satuan, dan kondisi operasinya; energi dapat berupa listrik atau mekanis, material dapat berupa cairan atau benda, dan sinyal dapat berupa perintah atau umpan balik. Jangan mencampur aliran pembawa daya dengan sinyal kendali, meskipun keduanya dapat melintasi kabel yang sama. Gunakan neraca sebagai pemeriksaan awal, dengan mencatat bahwa penyimpanan energi atau material dapat membuat masukan dan keluaran sesaat berbeda. Pencatatan fungsi beserta aliran yang melewati batasnya mendukung pembentukan struktur fungsi yang konsisten (Pahl dkk., 2007).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>EMS adalah singkatan energi, material, dan sinyal yang dipertukarkan antara sistem, subfungsi, dan lingkungan. Energi dinyatakan sesuai bentuknya, misalnya daya listrik dalam W; material dinyatakan dalam kg, kg/s, atau m³/s; sinyal dinyatakan melalui jenis, rentang, dan satuan pengukuran yang relevan. Untuk keadaan tunak tanpa penyimpanan, Pmasuk = Pkeluar + Pugi, dengan semua suku berdimensi W; tanda δ dapat digunakan untuk menyatakan perubahan kecil besaran.</p>
+  <p>EMS adalah singkatan energi, material, dan sinyal yang dipertukarkan antara sistem, subfungsi, dan lingkungan. Energi dinyatakan sesuai bentuknya, misalnya daya listrik dalam W; material dinyatakan dalam kg, kg/s, atau m³/s; sinyal dinyatakan melalui jenis, rentang, dan satuan pengukuran yang relevan. Untuk keadaan tunak tanpa penyimpanan, Pmasuk = Pkeluar + Prugi, dengan semua suku berdimensi W; tanda δ dapat digunakan untuk menyatakan perubahan kecil besaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) tetapkan batas sistem; (2) daftar setiap masukan dan keluaran; (3) kelompokkan masing-masing sebagai energi, material, atau sinyal; (4) tulis arah, nilai, satuan, dan kondisi; (5) periksa neraca yang berlaku. Untuk aliran listrik DC, P = VI; untuk neraca energi sederhana, Pmasuk = Pkeluar + Pugi. Jangan menjumlahkan besaran yang berbeda jenis atau satuan.</p>
+  <p>Prosedur: (1) tetapkan batas sistem; (2) daftar setiap masukan dan keluaran; (3) kelompokkan masing-masing sebagai energi, material, atau sinyal; (4) tulis arah, nilai, satuan, dan kondisi; (5) periksa neraca yang berlaku. Untuk aliran listrik DC, P = VI; untuk neraca energi sederhana, Pmasuk = Pkeluar + Prugi. Jangan menjumlahkan besaran yang berbeda jenis atau satuan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Catu 24 V memasok arus 2,0 A ke konverter dengan efisiensi 80%. Daya masuk Pmasuk = 24 × 2,0 = 48 W; daya berguna Pkeluar = 0,80 × 48 = 38,4 W; rugi daya = 48 − 38,4 = 9,6 W. Pada diagram, 24 V dan 2,0 A dicatat sebagai masukan energi listrik, sedangkan sinyal kendali dicatat terpisah. Latihan: Catu 12 V memasok arus 3,0 A ke perangkat berefisiensi 75%; hitung daya masuk, daya berguna, dan rugi daya dalam W.</p>
   <h4>Batas Cakupan</h4>
@@ -1618,7 +1148,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) ubah setiap tuntutan wajib menjadi variabel ukur dan ambang lulus; (2) hitung respons fisik berdasarkan geometri dan beban; (3) hitung n = σizin/σkerja; (4) tetapkan go bila semua gᵢ = 1 dan n memenuhi ambang, selain itu no-go atau perlu revisi; (5) catat bukti, asumsi, dan ketidakpastian. Untuk penampang tarik sederhana, σkerja = F/A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batang konsep menerima F = 120 N pada luas A = 20 mm². Tegangan kerja σ = 120/20 = 6 MPa. Jika tegangan izin bahan 15 MPa, faktor keamanan n = 15/6 = 2,5. Dengan syarat minimum n = 2,0 dan kapasitas wajib 120 N, konsep lulus pemeriksaan mekanis awal. Latihan: sebuah braket menerima 180 N pada luas efektif 30 mm²; tegangan izin 12 MPa dan syarat minimum n = 2,0. Hitung tegangan kerja, faktor keamanan, dan keputusan go/no-go.</p>
+  <p>Contoh: penyaringan go/no-go untuk rangka pengangkat portabel menetapkan tuntutan wajib massa total tidak melebihi 18,0 kg dan lebar melewati pintu maksimal 750 mm. Konsep A (massa 16,4 kg, lebar 700 mm) lulus kedua syarat wajib. Konsep B (massa 19,2 kg, lebar 720 mm) gugur karena melampaui batas massa 1,2 kg. Konsep C (massa 15,8 kg, lebar 790 mm) gugur karena melampaui batas lebar pintu 40 mm. Latihan: saring tiga konsep troli lab dengan syarat wajib kapasitas beban minimal 120 kg dan jari-jari putar maksimal 600 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemeriksaan ini merupakan penyaringan awal, bukan validasi rinci melalui simulasi, pengujian, atau sertifikasi. Asumsi beban, bahan, dan kondisi batas harus dicatat; analisis lanjutan diserahkan ke perancangan embodiment dan detail.</p>
   <h4>Keterkaitan</h4>
@@ -1660,7 +1190,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) definisikan kriteria dan skala penilaian; (2) isi separuh matriks, lalu lengkapi nilai resiprokal; (3) hitung gᵢ = (∏ⱼaᵢⱼ)^(1/m); (4) normalisasi wᵢ = gᵢ/Σᵣgᵣ; (5) periksa apakah urutan bobot masuk akal dan lakukan diskusi ulang bila penilaian saling bertentangan. Pembulatan dilakukan setelah bobot tak dibulatkan digunakan dalam perhitungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk biaya, massa, dan daya tahan, matriksnya berisi baris biaya (1; 2; 1/3), baris massa (1/2; 1; 1/5), dan baris daya tahan (3; 5; 1). Rerata geometrik masing-masing kira-kira 0,874; 0,464; dan 2,466? Koreksi hitung: untuk baris massa, hasil kali 0,5 × 1 × 0,2 = 0,1 sehingga akar pangkat tiga = 0,464; untuk daya tahan, hasil kali 3 × 5 × 1 = 15 sehingga akar pangkat tiga = 2,466; untuk biaya, hasil kali 1 × 2 × 1/3 = 0,667 sehingga akar pangkat tiga = 0,874. Jumlahnya 3,804, sehingga bobot biaya 0,230, massa 0,122, dan daya tahan 0,648. Latihan: gunakan tiga kriteria dengan rerata geometrik 1,200; 0,600; dan 1,500; hitung bobot ternormalisasi hingga tiga angka desimal.</p>
+  <p>Contoh: perbandingan berpasangan tiga kriteria (biaya, massa, daya tahan) menghasilkan rerata geometrik sebagai berikut: biaya = (1 × 2 × 1/3)^(1/3) ≈ 0,874; massa = (0,5 × 1 × 0,2)^(1/3) ≈ 0,464; dan daya tahan = (3 × 5 × 1)^(1/3) ≈ 2,466. Jumlah rerata geometrik adalah 0,874 + 0,464 + 2,466 = 3,804. Bobot ternormalisasi diperoleh menjadi biaya 0,874 ÷ 3,804 ≈ 0,230 (23,0%), massa 0,464 ÷ 3,804 ≈ 0,122 (12,2%), dan daya tahan 2,466 ÷ 3,804 ≈ 0,648 (64,8%), dengan total 1,000. Latihan: hitung bobot ternormalisasi bila matriks berpasangan dua kriteria memberi rasio kecepatan terhadap kebisingan sebesar 3 dan kebisingan terhadap kecepatan 1/3.</p>
   <h4>Batas Cakupan</h4>
   <p>Bobot mencerminkan penilaian tim dan bukan konstanta alamiah; hasilnya bergantung pada pemilihan kriteria, skala, dan peserta. Analisis sensitivitas terhadap perubahan bobot dibahas pada subbab E.</p>
   <h4>Keterkaitan</h4>
@@ -1922,7 +1452,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk batang berpenampang seragam, σ = F ÷ A dan n = σᵧ ÷ σ. Prosedur: identifikasi bahaya dan beban, pilih metode pengendalian langsung, tambahkan pelindung bila risiko tersisa, tetapkan peringatan yang sesuai, lalu hitung σ dan n untuk pemeriksaan awal. Nilai n yang diperlukan harus ditentukan berdasarkan standar, jenis beban, material, dan konsekuensi kegagalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Batang dengan luas penampang 100 mm² menerima gaya tarik 1.200 N. Tegangan nominalnya σ = 1.200 ÷ 100 = 12 MPa. Jika kekuatan luluh material adalah 240 MPa, faktor keamanan nominal n = 240 ÷ 12 = 20. Nilai tersebut hanya berlaku pada asumsi beban aksial statis dan penampang seragam; sambungan, takik, kelelahan, serta ketidakpastian belum dihitung. Latihan: Batang berluas 80 mm² menerima gaya 1.600 N dan memiliki kekuatan luluh 200 MPa; hitung tegangan nominal dan faktor keamanan.</p>
+  <p>Contoh: sebuah mesin pemotong memiliki waktu henti total t = 0,25 s sejak tirai cahaya terputus. Menggunakan kecepatan uluran tangan standar v = 1,6 m/s (1.600 mm/s), jarak aman minimum pelindung adalah S_min = v × t + C = 1.600 × 0,25 + 100 = 500 mm (dengan kelonggaran penetrasi C = 100 mm). Desain awal menempatkan pelindung pada jarak 420 mm sehingga harus dimundurkan minimal 80 mm agar aman. Latihan: hitung jarak aman minimum bila waktu henti rem dipercepat menjadi 0,18 s dengan C = 100 mm.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan batang ini merupakan pemeriksaan statis awal dan tidak menggantikan analisis kelelahan, benturan, kestabilan, atau pengujian standar keselamatan. Penetapan tingkat risiko formal dan kepatuhan regulasi memerlukan data penggunaan serta standar yang berlaku.</p>
   <h4>Keterkaitan</h4>
@@ -1943,7 +1473,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk susunan linier, panjang total awal Lₜ = ΣLᵢ + Σcⱼ, dengan Lᵢ panjang komponen dan cⱼ celah antarkomponen, semuanya dalam mm. Untuk batang jalur beban, σ = F ÷ A. Prosedur: tetapkan batas ruang, buat zona fungsi, tempatkan dan orientasikan komponen, tentukan celah servis serta perakitan, telusuri jalur beban ke penopang, lalu periksa dimensi dan tegangan nominal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiga komponen disusun linier dengan panjang 80 mm, 60 mm, dan 40 mm serta dua celah masing-masing 5 mm. Panjang total adalah Lₜ = 80 + 60 + 40 + 5 + 5 = 190 mm. Batang penopang berpenampang 50 mm² menerima gaya 500 N, sehingga tegangan nominalnya σ = 500 ÷ 50 = 10 MPa. Perhitungan belum mencakup tegangan pada sambungan atau kelonggaran manufaktur. Latihan: Empat komponen memiliki panjang 45 mm, 55 mm, 70 mm, dan 30 mm dengan tiga celah 4 mm; hitung panjang total tata letaknya.</p>
+  <p>Contoh: meja kerja kantilever sepanjang L = 1,2 m menahan beban titik F = 500 N di ujung bebas. Dari kesetimbangan gaya vertikal dan momen terhadap tumpuan A, diperoleh gaya reaksi R_A = 500 N ke atas dan momen jepit M_A = F × L = 500 × 1,2 = 600 N·m. Penambahan kaki penopang di ujung mengubah beban menjadi simetris dengan dua reaksi tumpuan masing-masing 250 N sehingga momen lentur puncak turun menjadi 150 N·m. Latihan: hitung reaksi tumpuan dan momen maksimum balok bertumpu sederhana sepanjang 2,0 m dengan beban titik 800 N di tengah bentang.</p>
   <h4>Batas Cakupan</h4>
   <p>Model linier dan tegangan nominal mengabaikan bentuk tiga dimensi, konsentrasi tegangan, getaran, toleransi produksi, dan deformasi. Penetapan dimensi final, toleransi, serta verifikasi komponen struktural diserahkan ke perancangan detail.</p>
   <h4>Keterkaitan</h4>
