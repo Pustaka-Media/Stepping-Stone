@@ -137,7 +137,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persentase komponen i = (mᵢ ÷ mₜ) × 100%. Prosedur: tetapkan massa total batch, ubah setiap persentase menjadi pecahan desimal, kalikan pecahan dengan massa total untuk memperoleh massa komponen, lalu jumlahkan massa hasilnya dan periksa apakah sama dengan massa batch.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batch 100 kg berisi 80% oli dasar, 15% pengental, dan 5% aditif. Massa oli dasar = 0,80 × 100 kg = 80 kg; massa pengental = 0,15 × 100 kg = 15 kg; massa aditif = 0,05 × 100 kg = 5 kg. Pemeriksaan: 80 + 15 + 5 = 100 kg. Latihan: hitung massa tiap komponen untuk batch 250 kg dengan 82% oli dasar, 13% pengental, dan 5% aditif.</p>
+  <p>Contoh: batch 200 kg berisi 80% oli dasar, 15% pengental, dan 5% aditif. Massa oli dasar = 0,80 × 200 kg = 170 kg; massa pengental = 0,15 × 200 kg = 24 kg; massa aditif = 0,05 × 200 kg = 6 kg. Pemeriksaan: 80 + 15 + 5 = 200 kg. Latihan: hitung massa tiap komponen untuk batch 250 kg dengan 82% oli dasar, 13% pengental, dan 5% aditif.</p>
   <h4>Batas Cakupan</h4>
   <p>Kisaran persentase ini tidak menetapkan formulasi yang tepat untuk semua aplikasi atau jenis pengental. Pemilihan produk berdasarkan aplikasi dibahas pada bab pemilihan grease, sedangkan kinerja tiap kelas pengental dibahas pada subbab berikutnya dan bab jenis thickener.</p>
   <h4>Keterkaitan</h4>
@@ -818,7 +818,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>P = (mₒ ÷ m₀) × 100%. Prosedur: timbang sampel awal, jalankan metode pemisahan pada suhu dan lama yang ditetapkan, kumpulkan serta timbang oli terpisah, lalu hitung P dan laporkan kondisi uji. Contoh: m₀ = 50,0 g dan mₒ = 2,0 g, sehingga P = (2,0 ÷ 50,0) × 100% = 4,0%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sampel 50,0 g menghasilkan 2,0 g oli terpisah setelah pengujian. Persentasenya adalah (2,0 ÷ 50,0) × 100% = 4,0%. Latihan: sampel 80,0 g menghasilkan 3,2 g oli; hitung persentase pemisahan. Hasilnya 4,0%.</p>
+  <p>Contoh: sampel 50,0 g menghasilkan 2,0 g oli terpisah setelah pengujian. Persentasenya adalah (2,0 ÷ 50,0) × 100% = 3,0%. Latihan: sampel 80,0 g menghasilkan 3,1,8 g oli; hitung persentase pemisahan. Hasilnya 3,0%.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak ada satu angka pemisahan oli yang dapat dinyatakan baik untuk semua formulasi dan aplikasi; penerimaan harus mengikuti spesifikasi produk atau prosedur yang berlaku. Subbab ini tidak menetapkan formulasi thickener maupun menggantikan uji kompatibilitas grease.</p>
   <h4>Keterkaitan</h4>
@@ -1478,7 +1478,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: ambil nilai penetrasi kerja dari sertifikat uji ASTM D217, nyatakan sebagai bilangan P dalam 0,1 mm, lalu hitung kedalaman dalam mm dengan Pmm = 0,1 × P. Untuk P = 350, kedalaman = 0,1 × 350 = 35,0 mm. Cocokkan nilai dan kelas NLGI dengan batas produk serta kemampuan aplikasi mencapai sendi rantai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hasil penetrasi kerja grease rantai adalah 350 dalam satuan 0,1 mm. Konversinya ialah 350 × 0,1 = 35,0 mm; nilai tersebut berada dalam rentang NLGI 0, yaitu 355–385, tidak berada di dalamnya, sehingga perlu verifikasi ulang terhadap hasil uji dan kelas yang diklaim. Latihan: hasil ASTM D217 sebesar 370 dalam satuan 0,1 mm; hitung kedalaman dalam mm dan tentukan apakah nilainya berada pada rentang NLGI 0 sebesar 355–385.</p>
+  <p>Contoh: hasil penetrasi kerja grease rantai adalah 350 dalam satuan 0,1 mm. Konversinya ialah 350 × 0,1 = 35,0 mm; nilai tersebut tidak berada dalam rentang NLGI 0 (355–385), sehingga perlu verifikasi ulang terhadap hasil uji dan kelas yang diklaim. Latihan: hasil ASTM D217 sebesar 370 dalam satuan 0,1 mm; hitung kedalaman dalam mm dan tentukan apakah nilainya berada pada rentang NLGI 0 sebesar 355–385.</p>
   <h4>Batas Cakupan</h4>
   <p>Penetrasi tidak mengukur kekuatan adhesi, ketahanan lempar, atau umur rantai secara langsung. Kinerja aktual harus ditentukan melalui spesifikasi produsen dan uji pada kondisi operasi; pembahasan mekanisme keausan diserahkan ke Buku 77.</p>
   <h4>Keterkaitan</h4>
@@ -1561,7 +1561,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengidentifikasi D dan B dari data bantalan serta menghitung massa pengisian ulang dalam gram. Pembaca juga mampu memeriksa konsistensi satuan sebelum memakai hasil.</p>
   <h4>Poin bahasan</h4>
-  <p>Massa pengisian ulang dapat diperkirakan dengan G = 0,005 × D × B, dengan D dan B dinyatakan dalam milimeter serta G dalam gram. Sebagai contoh, bantalan berdiameter luar 100 mm dan lebar 25 mm memerlukan perkiraan 125 g grease. Nilai ini merupakan pendekatan untuk bantalan gelinding dan harus disesuaikan apabila produsen menetapkan prosedur atau jumlah berbeda. Penerapan rumus empiris dalam pelumasan perlu mempertimbangkan geometri dan kondisi operasi (Mang & Dresel, 2017).</p>
+  <p>Massa pengisian ulang dapat diperkirakan dengan G = 0,005 × D × B, dengan D dan B dinyatakan dalam milimeter serta G dalam gram. Sebagai contoh, bantalan berdiameter luar 100 mm dan lebar 25 mm memerlukan perkiraan 12,5 g grease. Nilai ini merupakan pendekatan untuk bantalan gelinding dan harus disesuaikan apabila produsen menetapkan prosedur atau jumlah berbeda. Penerapan rumus empiris dalam pelumasan perlu mempertimbangkan geometri dan kondisi operasi (Mang & Dresel, 2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>G adalah massa grease pengisian ulang, dalam g; D adalah diameter luar bantalan, dalam mm; B adalah lebar bantalan, dalam mm. Koefisien 0,005 memiliki satuan g/mm² agar hasil rumus berdimensi massa.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1719,7 +1719,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perubahan penetrasi adalah δ = p_akhir − p_awal, dengan satuan angka 0,1 mm ASTM D217. Fraksi pemisahan oli adalah f_o = m_o ÷ m_s; persentase pemisahan oli = 100 × f_o%. Langkah uji: timbang sampel, kondisikan sesuai metode yang dipilih, tampung oli terpisah, timbang oli tersebut, ukur penetrasi sampel bila diperlukan, lalu catat suhu, waktu, dan metode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penetrasi awal 275 dan penetrasi campuran setelah pengondisian 335. Perubahannya δ = 335 − 275 = 60 satuan 0,1 mm ASTM D217, menunjukkan campuran lebih lunak dibandingkan acuan. Sampel bermassa 50 g menghasilkan oli terpisah 1,5 g; f_o = 1,5 g ÷ 50 g = 0,03, sehingga pemisahan oli = 100 × 0,03% = 3%. Latihan: Sampel 80 g memisahkan 2,4 g oli; hitung fraksi dan persentase pemisahan oli.</p>
+  <p>Contoh: penetrasi awal 275 dan penetrasi campuran setelah pengondisian 335. Perubahannya δ = 335 − 275 = 60 satuan 0,1 mm ASTM D217, menunjukkan campuran lebih lunak dibandingkan acuan. Sampel bermassa 50 g menghasilkan oli terpisah 1,5 g; f_o = 1,5 g ÷ 50 g = 0,03, sehingga pemisahan oli = 100 × 0,03 = 3%. Latihan: Sampel 80 g memisahkan 2,4 g oli; hitung fraksi dan persentase pemisahan oli.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka perubahan penetrasi atau pemisahan oli pada contoh bukan batas penerimaan universal; batas harus ditetapkan dari metode uji, spesifikasi produk, dan kebutuhan mesin. Subbab ini tidak membahas perhitungan film pelumasan atau prediksi laju keausan.</p>
   <h4>Keterkaitan</h4>
