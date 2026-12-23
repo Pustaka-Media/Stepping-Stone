@@ -18,15 +18,15 @@
 
   <details>
   <summary><h3>A. Tegangan Geser dan Viskositas Dinamik Fluida Newtonian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Tegangan Geser dan Viskositas Dinamik Fluida Newtonian — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Tegangan Geser dan Viskositas Dinamik Fluida Newtonian dalam kerangka tahanan alir fluida, konversi satuan SI–CGS–SUS, dan koreksi tekanan, merujuk Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Tegangan Geser dan Viskositas Dinamik Fluida Newtonian serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Tegangan Geser dan Viskositas Dinamik Fluida Newtonian serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Tegangan Geser dan Viskositas Dinamik Fluida Newtonian serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: τ tegangan geser (Pa); η viskositas dinamik (Pa·s; 1 mPa·s = 1 cP); du/dy laju geser (s⁻¹); ρ densitas (kg/m³); ν viskositas kinematik (mm²/s) (Stachowiak &amp; Batchelor (2014), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menuliskan 46 cSt seolah-olah bernilai 46 cP tanpa mengalikan faktor densitas 0,87.</li>
+    <li>Kaitan konseptual Tegangan Geser dan Viskositas Dinamik Fluida Newtonian terhadap tahanan alir fluida, konversi satuan SI–CGS–SUS, dan koreksi tekanan.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>τ tegangan geser (Pa); η viskositas dinamik (Pa·s; 1 mPa·s = 1 cP); du/dy laju geser (s⁻¹); ρ densitas (kg/m³); ν viskositas kinematik (mm²/s) (Stachowiak &amp; Batchelor (2014), Bab 2).</p>
@@ -45,15 +45,15 @@
   </details>
   <details>
   <summary><h3>B. Viskositas Kinematik dan Rasio Densitas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Viskositas Kinematik dan Rasio Densitas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Viskositas Kinematik dan Rasio Densitas dalam kerangka tahanan alir fluida, konversi satuan SI–CGS–SUS, dan koreksi tekanan, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Viskositas Kinematik dan Rasio Densitas serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Viskositas Kinematik dan Rasio Densitas serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Viskositas Kinematik dan Rasio Densitas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν viskositas kinematik (mm²/s = cSt); η viskositas dinamik (Pa·s); ρ densitas fluida (kg/m³) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Membandingkan viskositas kinematik dua oli tanpa memeriksa perbedaan densitasnya.</li>
+    <li>Peran Viskositas Kinematik dan Rasio Densitas dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν viskositas kinematik (mm²/s = cSt); η viskositas dinamik (Pa·s); ρ densitas fluida (kg/m³) (Bhushan (2013), Bab 2).</p>
@@ -72,15 +72,15 @@
   </details>
   <details>
   <summary><h3>C. Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104 — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104 dalam kerangka tahanan alir fluida, konversi satuan SI–CGS–SUS, dan koreksi tekanan, merujuk ASTM D445 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104 serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104 serta memeriksa kewajaran angkanya menurut ASTM D445 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104 serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: C konstanta kalibrasi tabung kapiler (mm²/s²); t waktu alir meniskus (s); ν viskositas kinematik (mm²/s) (ASTM D445 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengabaikan gelembung udara atau kontaminasi air saat pembacaan meniskus.</li>
+    <li>Karakteristik pembeda Pengukuran Kapiler Terkalibrasi ASTM D445 dan ISO 3104 dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D445 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>C konstanta kalibrasi tabung kapiler (mm²/s²); t waktu alir meniskus (s); ν viskositas kinematik (mm²/s) (ASTM D445 (2024)).</p>
@@ -99,21 +99,21 @@
   </details>
   <details>
   <summary><h3>D. Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS) dalam kerangka tahanan alir fluida, konversi satuan SI–CGS–SUS, dan koreksi tekanan, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS) serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: SUS Saybolt Universal Seconds (s); cSt centiStokes (mm²/s); cP centiPoise (mPa·s); ρ densitas relatif (g/cm³) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyamakan nilai numerik cSt langsung dengan SUS atau mengabaikan suhu acuan 100 °F pada SUS.</li>
+    <li>Analisis praktis Konversi Satuan SI, CGS, dan Saybolt Universal Seconds (SUS) ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SUS Saybolt Universal Seconds (s); cSt centiStokes (mm²/s); cP centiPoise (mPa·s); ρ densitas relatif (g/cm³) (Hutchings &amp; Shipway (2017), Bab 4).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
-    <li>Kesetaraan langsung: 1 mm²/s = 1 cSt dan 1 mPa·s = 1 cP.</li><li>Pendekatan konversi SUS ke cSt (40 °C, ν &gt; 70 mm²/s): cSt ≈ 0,216 × SUS.</li><li>Konversi cSt ke cP selalu memerlukan ρ dalam g/cm³: cP = cSt × ρ.</li>
+    <li>Kesetaraan langsung: 1 mm²/s = 1 cSt dan 1 mPa·s = 1 cP.</li><li>Pendekatan konversi cepat SUS ke cSt pada kisaran ~40 °C (100–104 °F, ν &gt; 70 mm²/s): cSt ≈ 0,216 × SUS (bukan kesetaraan eksak 40 °C = 100 °F).</li><li>Konversi cSt ke cP selalu memerlukan ρ dalam g/cm³: cP = cSt × ρ.</li>
   </ol>
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh:</strong> Katalog lama mencantumkan oli roda gigi 463 SUS pada 40 °C: perkiraan ν ≈ 0,216 × 463 ≈ 100,0 mm²/s (ISO VG 100). Dengan ρ = 0,890 g/cm³, η ≈ 89,0 cP. <strong>Latihan:</strong> Konversikan angka katalog 150 SUS pada 40 °C menjadi cSt perkiraan (rujuk tabel eksak ASTM D2161).</p>
@@ -126,15 +126,15 @@
   </details>
   <details>
   <summary><h3>E. Efek Tekanan Tinggi pada Viskositas (Persamaan Barus)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Efek Tekanan Tinggi pada Viskositas (Persamaan Barus) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Efek Tekanan Tinggi pada Viskositas (Persamaan Barus) dalam kerangka tahanan alir fluida, konversi satuan SI–CGS–SUS, dan koreksi tekanan, merujuk Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Efek Tekanan Tinggi pada Viskositas (Persamaan Barus) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Efek Tekanan Tinggi pada Viskositas (Persamaan Barus) serta memeriksa kewajaran angkanya menurut Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Efek Tekanan Tinggi pada Viskositas (Persamaan Barus) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: η₀ viskositas atmosfer (Pa·s); α koefisien tekanan-viskositas (Pa⁻¹); p tekanan kontak (Pa) (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memasukkan tekanan dalam bar atau MPa sementara α tetap dalam Pa⁻¹ sehingga eksponen meleset 10⁶ kali.</li>
+    <li>Tinjauan menyeluruh Efek Tekanan Tinggi pada Viskositas (Persamaan Barus) sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>η₀ viskositas atmosfer (Pa·s); α koefisien tekanan-viskositas (Pa⁻¹); p tekanan kontak (Pa) (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4).</p>
@@ -159,15 +159,15 @@
 
   <details>
   <summary><h3>A. Penurunan Eksponensial Viskositas Saat Suhu Naik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Penurunan Eksponensial Viskositas Saat Suhu Naik — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Penurunan Eksponensial Viskositas Saat Suhu Naik dalam kerangka sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341, merujuk Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Penurunan Eksponensial Viskositas Saat Suhu Naik serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Penurunan Eksponensial Viskositas Saat Suhu Naik serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Penurunan Eksponensial Viskositas Saat Suhu Naik serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν₄₀ viskositas 40 °C (mm²/s); ν₁₀₀ viskositas 100 °C (mm²/s); R rasio penurunan (tak berdimensi) (Stachowiak &amp; Batchelor (2014), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap viskositas turun secara garis lurus (linear) terhadap kenaikan suhu.</li>
+    <li>Kaitan konseptual Penurunan Eksponensial Viskositas Saat Suhu Naik terhadap sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν₄₀ viskositas 40 °C (mm²/s); ν₁₀₀ viskositas 100 °C (mm²/s); R rasio penurunan (tak berdimensi) (Stachowiak &amp; Batchelor (2014), Bab 2).</p>
@@ -186,15 +186,15 @@
   </details>
   <details>
   <summary><h3>B. Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100) dalam kerangka sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341, merujuk ASTM D2270 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100) serta memeriksa kewajaran angkanya menurut ASTM D2270 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: U viskositas oli uji 40 °C (mm²/s); L dan H referensi 40 °C (mm²/s); VI Indeks Viskositas (ASTM D2270 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai rumus (L−U)/(L−H) untuk oli sintetik yang memiliki U lebih kecil dari H.</li>
+    <li>Peran Perhitungan Indeks Viskositas ASTM D2270 (VI ≤ 100) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D2270 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>U viskositas oli uji 40 °C (mm²/s); L dan H referensi 40 °C (mm²/s); VI Indeks Viskositas (ASTM D2270 (2024)).</p>
@@ -213,15 +213,15 @@
   </details>
   <details>
   <summary><h3>C. Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja dalam kerangka sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: N parameter eksponen ASTM D2270; H, U viskositas 40 °C (mm²/s); ν₁₀₀ viskositas 100 °C (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menilai semua oli VI 150+ setara tanpa mengecek apakah berasal dari sintetik murni atau polimer ber-SSI tinggi.</li>
+    <li>Karakteristik pembeda Oli VI Tinggi (&gt;100) dan Evaluasi Rentang Suhu Kerja dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>N parameter eksponen ASTM D2270; H, U viskositas 40 °C (mm²/s); ν₁₀₀ viskositas 100 °C (Bhushan (2013), Bab 2).</p>
@@ -240,15 +240,15 @@
   </details>
   <details>
   <summary><h3>D. Persamaan Walther (ASTM D341) untuk Interpolasi Suhu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Persamaan Walther (ASTM D341) untuk Interpolasi Suhu — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Persamaan Walther (ASTM D341) untuk Interpolasi Suhu dalam kerangka sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341, merujuk ASTM D341 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Persamaan Walther (ASTM D341) untuk Interpolasi Suhu serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Persamaan Walther (ASTM D341) untuk Interpolasi Suhu serta memeriksa kewajaran angkanya menurut ASTM D341 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Persamaan Walther (ASTM D341) untuk Interpolasi Suhu serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν viskositas kinematik (mm²/s); T temperatur absolut (K = °C + 273,15); A dan B konstanta fluida (ASTM D341 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memasukkan suhu dalam °C bukan Kelvin ke log₁₀(T) sehingga hasil melenceng drastis.</li>
+    <li>Analisis praktis Persamaan Walther (ASTM D341) untuk Interpolasi Suhu ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan ASTM D341 (2024) ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν viskositas kinematik (mm²/s); T temperatur absolut (K = °C + 273,15); A dan B konstanta fluida (ASTM D341 (2024)).</p>
@@ -267,15 +267,15 @@
   </details>
   <details>
   <summary><h3>E. Dampak Penurunan VI terhadap Bilangan Hersey</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Dampak Penurunan VI terhadap Bilangan Hersey — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Dampak Penurunan VI terhadap Bilangan Hersey dalam kerangka sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Dampak Penurunan VI terhadap Bilangan Hersey serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Dampak Penurunan VI terhadap Bilangan Hersey serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Dampak Penurunan VI terhadap Bilangan Hersey serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: H bilangan Hersey; η viskositas dinamik (Pa·s); N putaran (rps); p tekanan rata-rata bantalan (Pa) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyimpulkan kegagalan bantalan semata akibat beban mekanis tanpa mengecek tren suhu tangki.</li>
+    <li>Tinjauan menyeluruh Dampak Penurunan VI terhadap Bilangan Hersey sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>H bilangan Hersey; η viskositas dinamik (Pa·s); N putaran (rps); p tekanan rata-rata bantalan (Pa) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -294,15 +294,15 @@
   </details>
   <details>
   <summary><h3>F. Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab F: Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus dalam kerangka sensitivitas viskositas terhadap temperatur kerja dan pemodelan ASTM D341, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: VI Indeks Viskositas (ASTM D2270); AW anti-aus; HL/HM/HV kode hidrolik DIN 51524 (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengasumsikan angka VI lebih besar otomatis menjamin usia pakai lebih panjang dan keausan lebih rendah.</li>
+    <li>Klarifikasi kesalahan tafsir paling sering dijumpai pada Miskonsepsi VI Tinggi sebagai Jaminan Anti-Aus.</li>
+    <li>Kriteria verifikasi objektif berbasis dokumen teknis Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>VI Indeks Viskositas (ASTM D2270); AW anti-aus; HL/HM/HV kode hidrolik DIN 51524 (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -327,15 +327,15 @@
 
   <details>
   <summary><h3>A. Titik Nyala (Flash Point) Metode Cleveland Open Cup</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Titik Nyala (Flash Point) Metode Cleveland Open Cup — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Titik Nyala (Flash Point) Metode Cleveland Open Cup dalam kerangka keselamatan termal, alir dingin, dan sifat massa pelumas cair, merujuk ASTM D92 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Titik Nyala (Flash Point) Metode Cleveland Open Cup serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Titik Nyala (Flash Point) Metode Cleveland Open Cup serta memeriksa kewajaran angkanya menurut ASTM D92 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Titik Nyala (Flash Point) Metode Cleveland Open Cup serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_flash titik nyala (°C); T_operasi_maks suhu titik panas maksimum (°C); ΔT_aman margin termal (°C) (ASTM D92 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menjadikan titik nyala sebagai suhu kerja kontinu maksimum yang boleh dicapai minyak.</li>
+    <li>Kaitan konseptual Titik Nyala (Flash Point) Metode Cleveland Open Cup terhadap keselamatan termal, alir dingin, dan sifat massa pelumas cair.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut ASTM D92 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_flash titik nyala (°C); T_operasi_maks suhu titik panas maksimum (°C); ΔT_aman margin termal (°C) (ASTM D92 (2024)).</p>
@@ -354,15 +354,15 @@
   </details>
   <details>
   <summary><h3>B. Titik Bakar (Fire Point) dan Risiko Volatilitas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Titik Bakar (Fire Point) dan Risiko Volatilitas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Titik Bakar (Fire Point) dan Risiko Volatilitas dalam kerangka keselamatan termal, alir dingin, dan sifat massa pelumas cair, merujuk Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Titik Bakar (Fire Point) dan Risiko Volatilitas serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Titik Bakar (Fire Point) dan Risiko Volatilitas serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Titik Bakar (Fire Point) dan Risiko Volatilitas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_fire titik bakar (°C); T_flash titik nyala (°C); ΔT_fb rentang transisi penguapan-nyala (°C) (Stachowiak &amp; Batchelor (2014), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyamakan flash point dengan fire point pada laporan keselamatan kerja.</li>
+    <li>Peran Titik Bakar (Fire Point) dan Risiko Volatilitas dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_fire titik bakar (°C); T_flash titik nyala (°C); ΔT_fb rentang transisi penguapan-nyala (°C) (Stachowiak &amp; Batchelor (2014), Bab 2).</p>
@@ -381,15 +381,15 @@
   </details>
   <details>
   <summary><h3>C. Titik Tuang (Pour Point) dan Margin Alir Dingin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Titik Tuang (Pour Point) dan Margin Alir Dingin — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Titik Tuang (Pour Point) dan Margin Alir Dingin dalam kerangka keselamatan termal, alir dingin, dan sifat massa pelumas cair, merujuk ASTM D97 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Titik Tuang (Pour Point) dan Margin Alir Dingin serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Titik Tuang (Pour Point) dan Margin Alir Dingin serta memeriksa kewajaran angkanya menurut ASTM D97 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Titik Tuang (Pour Point) dan Margin Alir Dingin serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_pour titik tuang (°C); T_start_min suhu lingkungan minimum aman untuk pemompaan awal (°C) (ASTM D97 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengoperasikan pompa tepat di angka pour point dengan anggapan oli masih mengalir encer.</li>
+    <li>Karakteristik pembeda Titik Tuang (Pour Point) dan Margin Alir Dingin dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D97 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_pour titik tuang (°C); T_start_min suhu lingkungan minimum aman untuk pemompaan awal (°C) (ASTM D97 (2024)).</p>
@@ -408,15 +408,15 @@
   </details>
   <details>
   <summary><h3>D. Densitas, Specific Gravity, dan Koreksi Suhu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Densitas, Specific Gravity, dan Koreksi Suhu — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Densitas, Specific Gravity, dan Koreksi Suhu dalam kerangka keselamatan termal, alir dingin, dan sifat massa pelumas cair, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Densitas, Specific Gravity, dan Koreksi Suhu serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Densitas, Specific Gravity, dan Koreksi Suhu serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Densitas, Specific Gravity, dan Koreksi Suhu serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ρ₁₅ densitas 15 °C (kg/m³); β koefisien ekspansi volume (~0,0007 °C⁻¹); T suhu (°C) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai densitas 15 °C untuk menghitung gaya geser atau berat volume oli pada 80 °C.</li>
+    <li>Analisis praktis Densitas, Specific Gravity, dan Koreksi Suhu ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Bhushan (2013), Bab 2 ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ρ₁₅ densitas 15 °C (kg/m³); β koefisien ekspansi volume (~0,0007 °C⁻¹); T suhu (°C) (Bhushan (2013), Bab 2).</p>
@@ -435,15 +435,15 @@
   </details>
   <details>
   <summary><h3>E. Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut dalam kerangka keselamatan termal, alir dingin, dan sifat massa pelumas cair, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_flash_baru titik nyala minyak baru (°C); T_flash_uji hasil uji sampel (°C); ΔT_drop penurunan (°C) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengabaikan uji titik nyala saat bau bahan bakar atau uap menyengat sudah terdeteksi.</li>
+    <li>Tinjauan menyeluruh Sensitivitas Titik Nyala terhadap Kontaminan Cair Terlarut sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_flash_baru titik nyala minyak baru (°C); T_flash_uji hasil uji sampel (°C); ΔT_drop penurunan (°C) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -468,15 +468,15 @@
 
   <details>
   <summary><h3>A. Bilangan Asam Total (TAN) menurut ASTM D664</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Bilangan Asam Total (TAN) menurut ASTM D664 — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Bilangan Asam Total (TAN) menurut ASTM D664 dalam kerangka titrasi keasaman/basa awal serta perlindungan logam non-besi, merujuk ASTM D664 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Bilangan Asam Total (TAN) menurut ASTM D664 serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Bilangan Asam Total (TAN) menurut ASTM D664 serta memeriksa kewajaran angkanya menurut ASTM D664 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Bilangan Asam Total (TAN) menurut ASTM D664 serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: V volume titran (mL); B volume blanko (mL); N normalitas KOH (mol/L); m massa sampel (g) (ASTM D664 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira oli hidrolik baru bertitik TAN 0,5 mg KOH/g sudah teroksidasi rusak.</li>
+    <li>Kaitan konseptual Bilangan Asam Total (TAN) menurut ASTM D664 terhadap titrasi keasaman/basa awal serta perlindungan logam non-besi.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut ASTM D664 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>V volume titran (mL); B volume blanko (mL); N normalitas KOH (mol/L); m massa sampel (g) (ASTM D664 (2024)).</p>
@@ -495,15 +495,15 @@
   </details>
   <details>
   <summary><h3>B. Bilangan Basa Total (TBN) menurut ASTM D2896</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Bilangan Basa Total (TBN) menurut ASTM D2896 — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Bilangan Basa Total (TBN) menurut ASTM D2896 dalam kerangka titrasi keasaman/basa awal serta perlindungan logam non-besi, merujuk ASTM D2896 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Bilangan Basa Total (TBN) menurut ASTM D2896 serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Bilangan Basa Total (TBN) menurut ASTM D2896 serta memeriksa kewajaran angkanya menurut ASTM D2896 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Bilangan Basa Total (TBN) menurut ASTM D2896 serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: TBN_baru bilangan basa awal (mg KOH/g); TBN_ukur terukur (mg KOH/g); %Sisa_TBN (%) (ASTM D2896 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Membandingkan angka uji TBN ASTM D2896 langsung dengan D4739 tanpa koreksi offset.</li>
+    <li>Peran Bilangan Basa Total (TBN) menurut ASTM D2896 dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D2896 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>TBN_baru bilangan basa awal (mg KOH/g); TBN_ukur terukur (mg KOH/g); %Sisa_TBN (%) (ASTM D2896 (2024)).</p>
@@ -522,15 +522,15 @@
   </details>
   <details>
   <summary><h3>C. Perhitungan Laju Deplesi TBN dan Kenaikan TAN</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Perhitungan Laju Deplesi TBN dan Kenaikan TAN — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perhitungan Laju Deplesi TBN dan Kenaikan TAN dalam kerangka titrasi keasaman/basa awal serta perlindungan logam non-besi, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Perhitungan Laju Deplesi TBN dan Kenaikan TAN serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Perhitungan Laju Deplesi TBN dan Kenaikan TAN serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Perhitungan Laju Deplesi TBN dan Kenaikan TAN serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: r_TAN laju kenaikan (mg KOH/g per jam); Δt selang jam kerja (jam); TAN_batas ambang evaluasi (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menetapkan angka batas penolakan seragam tanpa melihat nilai baseline awal merek tersebut.</li>
+    <li>Karakteristik pembeda Perhitungan Laju Deplesi TBN dan Kenaikan TAN dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>r_TAN laju kenaikan (mg KOH/g per jam); Δt selang jam kerja (jam); TAN_batas ambang evaluasi (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -549,15 +549,15 @@
   </details>
   <details>
   <summary><h3>D. Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru dalam kerangka titrasi keasaman/basa awal serta perlindungan logam non-besi, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ΔTAN kenaikan keasaman bersih (mg KOH/g); TAN_baseline nilai batch oli baru (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menolak pengiriman oli baru ber-ZDDP karena salah membandingkannya dengan ambang oli turbin.</li>
+    <li>Analisis praktis Pengaruh Aditif Awal terhadap Nilai TAN Oli Baru ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ΔTAN kenaikan keasaman bersih (mg KOH/g); TAN_baseline nilai batch oli baru (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -576,15 +576,15 @@
   </details>
   <details>
   <summary><h3>E. Risiko Korosi Logam Non-Besi oleh Asam Organik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Risiko Korosi Logam Non-Besi oleh Asam Organik — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Risiko Korosi Logam Non-Besi oleh Asam Organik dalam kerangka titrasi keasaman/basa awal serta perlindungan logam non-besi, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Risiko Korosi Logam Non-Besi oleh Asam Organik serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Risiko Korosi Logam Non-Besi oleh Asam Organik serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Risiko Korosi Logam Non-Besi oleh Asam Organik serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ΔTAN kenaikan asam di atas baseline (mg KOH/g); T_kerja suhu operasi fluida (°C) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menilai korosi internal hanya muncul pada besi (karat merah) dan mengabaikan pelarutan kuningan.</li>
+    <li>Tinjauan menyeluruh Risiko Korosi Logam Non-Besi oleh Asam Organik sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ΔTAN kenaikan asam di atas baseline (mg KOH/g); T_kerja suhu operasi fluida (°C) (Bhushan (2013), Bab 2).</p>
@@ -609,15 +609,15 @@
 
   <details>
   <summary><h3>A. Klasifikasi Base Oil API Group I, II, dan III</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Klasifikasi Base Oil API Group I, II, dan III — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Klasifikasi Base Oil API Group I, II, dan III dalam kerangka struktur kimia base oil API Group I–V, seal elastomer, dan TCO, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Klasifikasi Base Oil API Group I, II, dan III dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Klasifikasi Base Oil API Group I, II, dan III dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Klasifikasi Base Oil API Group I, II, dan III serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Saturates fraksi hidrokarbon jenuh (%); Sulfur kadar belerang (%); VI Indeks Viskositas (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap seluruh oli berlabel 'mineral' memiliki ketahanan oksidasi yang sama.</li>
+    <li>Kaitan konseptual Klasifikasi Base Oil API Group I, II, dan III terhadap struktur kimia base oil API Group I–V, seal elastomer, dan TCO.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Saturates fraksi hidrokarbon jenuh (%); Sulfur kadar belerang (%); VI Indeks Viskositas (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -636,15 +636,15 @@
   </details>
   <details>
   <summary><h3>B. Minyak Sintetik PAO (API Group IV)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Minyak Sintetik PAO (API Group IV) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Minyak Sintetik PAO (API Group IV) dalam kerangka struktur kimia base oil API Group I–V, seal elastomer, dan TCO, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Minyak Sintetik PAO (API Group IV) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Minyak Sintetik PAO (API Group IV) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Minyak Sintetik PAO (API Group IV) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: PAO polyalphaolefin (Group IV); T_pour titik tuang (°C); VI Indeks Viskositas alami (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Membeli PAO murni tanpa mempertimbangkan potensi penyusutan seal elastomer lama.</li>
+    <li>Peran Minyak Sintetik PAO (API Group IV) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>PAO polyalphaolefin (Group IV); T_pour titik tuang (°C); VI Indeks Viskositas alami (Bhushan (2013), Bab 2).</p>
@@ -663,15 +663,15 @@
   </details>
   <details>
   <summary><h3>C. Polaritas dan Higroskopisitas Ester serta PAG (Group V)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Polaritas dan Higroskopisitas Ester serta PAG (Group V) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Polaritas dan Higroskopisitas Ester serta PAG (Group V) dalam kerangka struktur kimia base oil API Group I–V, seal elastomer, dan TCO, merujuk Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Polaritas dan Higroskopisitas Ester serta PAG (Group V) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Polaritas dan Higroskopisitas Ester serta PAG (Group V) dalam praktik pelumasan sesuai Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Polaritas dan Higroskopisitas Ester serta PAG (Group V) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Group V base oil di luar Group I–IV; ester sintetik; PAG polyalkylene glycol (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyamakan perilaku air pada minyak PAG dengan minyak mineral hidrofobik.</li>
+    <li>Karakteristik pembeda Polaritas dan Higroskopisitas Ester serta PAG (Group V) dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Group V base oil di luar Group I–IV; ester sintetik; PAG polyalkylene glycol (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4).</p>
@@ -690,15 +690,15 @@
   </details>
   <details>
   <summary><h3>D. Kompatibilitas Base Oil terhadap Seal dan Cat Tangki</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Kompatibilitas Base Oil terhadap Seal dan Cat Tangki — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kompatibilitas Base Oil terhadap Seal dan Cat Tangki dalam kerangka struktur kimia base oil API Group I–V, seal elastomer, dan TCO, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Kompatibilitas Base Oil terhadap Seal dan Cat Tangki dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kompatibilitas Base Oil terhadap Seal dan Cat Tangki dalam praktik pelumasan sesuai Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kompatibilitas Base Oil terhadap Seal dan Cat Tangki serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: NBR Acrylonitrile-Butadiene Rubber; FKM Fluoroelastomer; ΔV perubahan volume seal (%) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengganti base oil ke sintetik penuh tanpa meninjau spesifikasi material O-ring dan cat tangki.</li>
+    <li>Analisis praktis Kompatibilitas Base Oil terhadap Seal dan Cat Tangki ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>NBR Acrylonitrile-Butadiene Rubber; FKM Fluoroelastomer; ΔV perubahan volume seal (%) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -717,15 +717,15 @@
   </details>
   <details>
   <summary><h3>E. Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik dalam kerangka struktur kimia base oil API Group I–V, seal elastomer, dan TCO, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: V_tangki volume (L); P_liter harga per liter (Rp/L); f_ganti frekuensi ganti/tahun (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menolak oli sintetik hanya karena harga beli per liternya lebih dari dua kali lipat mineral.</li>
+    <li>Tinjauan menyeluruh Perhitungan Biaya Siklus Hidup (TCO) Mineral vs Sintetik sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>V_tangki volume (L); P_liter harga per liter (Rp/L); f_ganti frekuensi ganti/tahun (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -750,15 +750,15 @@
 
   <details>
   <summary><h3>A. Mekanisme Tribofilm Anti-Aus (AW) ZDDP</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Mekanisme Tribofilm Anti-Aus (AW) ZDDP — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mekanisme Tribofilm Anti-Aus (AW) ZDDP dalam kerangka pembentukan tribofilm permukaan AW/EP dan konsumsi aditif, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Mekanisme Tribofilm Anti-Aus (AW) ZDDP serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Mekanisme Tribofilm Anti-Aus (AW) ZDDP serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Mekanisme Tribofilm Anti-Aus (AW) ZDDP serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ZDDP Zinc Dialkyldithiophosphate; ppm bagian per juta berat (1% = 10.000 ppm) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira oli berlabel anti-aus otomatis mampu menahan beban kejut tinggi kelas EP.</li>
+    <li>Kaitan konseptual Mekanisme Tribofilm Anti-Aus (AW) ZDDP terhadap pembentukan tribofilm permukaan AW/EP dan konsumsi aditif.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ZDDP Zinc Dialkyldithiophosphate; ppm bagian per juta berat (1% = 10.000 ppm) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -777,15 +777,15 @@
   </details>
   <details>
   <summary><h3>B. Keterbatasan ZDDP pada Logam Kuning dan Emisi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Keterbatasan ZDDP pada Logam Kuning dan Emisi — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Keterbatasan ZDDP pada Logam Kuning dan Emisi dalam kerangka pembentukan tribofilm permukaan AW/EP dan konsumsi aditif, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Keterbatasan ZDDP pada Logam Kuning dan Emisi dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Keterbatasan ZDDP pada Logam Kuning dan Emisi dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Keterbatasan ZDDP pada Logam Kuning dan Emisi serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Ashless bebas seng; T_kritis suhu aktivasi korosi kuningan (°C) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai oli hidrolik ber-seng tinggi pada pompa berspesifikasi khusus bebas seng.</li>
+    <li>Peran Keterbatasan ZDDP pada Logam Kuning dan Emisi dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ashless bebas seng; T_kritis suhu aktivasi korosi kuningan (°C) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -804,15 +804,15 @@
   </details>
   <details>
   <summary><h3>C. Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor dalam kerangka pembentukan tribofilm permukaan AW/EP dan konsumsi aditif, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: EP Extreme Pressure; FeS besi sulfida; FLS Failure Load Stage uji FZG (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menuangkan oli EP ke sistem yang hanya memerlukan AW sehingga mempercepat korosi logam lunak.</li>
+    <li>Karakteristik pembeda Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>EP Extreme Pressure; FeS besi sulfida; FLS Failure Load Stage uji FZG (Bhushan (2013), Bab 2).</p>
@@ -831,15 +831,15 @@
   </details>
   <details>
   <summary><h3>D. Risiko EP Aktif pada Roda Gigi Cacing Perunggu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Risiko EP Aktif pada Roda Gigi Cacing Perunggu — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Risiko EP Aktif pada Roda Gigi Cacing Perunggu dalam kerangka pembentukan tribofilm permukaan AW/EP dan konsumsi aditif, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Risiko EP Aktif pada Roda Gigi Cacing Perunggu dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Risiko EP Aktif pada Roda Gigi Cacing Perunggu dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Risiko EP Aktif pada Roda Gigi Cacing Perunggu serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: GL-4 / GL-5 tingkat EP API; ASTM D130 skala korosi tembaga (1a paling bersih) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap oli GL-5 selalu lebih bagus untuk semua transmisi termasuk gigi perunggu.</li>
+    <li>Analisis praktis Risiko EP Aktif pada Roda Gigi Cacing Perunggu ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>GL-4 / GL-5 tingkat EP API; ASTM D130 skala korosi tembaga (1a paling bersih) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -858,15 +858,15 @@
   </details>
   <details>
   <summary><h3>E. Deplesi Aditif Permukaan Selama Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Deplesi Aditif Permukaan Selama Operasi — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Deplesi Aditif Permukaan Selama Operasi dalam kerangka pembentukan tribofilm permukaan AW/EP dan konsumsi aditif, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Deplesi Aditif Permukaan Selama Operasi serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Deplesi Aditif Permukaan Selama Operasi serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Deplesi Aditif Permukaan Selama Operasi serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: C_awal konsentrasi awal aditif (ppm); C_sisa konsentrasi terukur (ppm) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengandalkan top-up kecil untuk berharap keseimbangan aditif oli tua pulih seperti baru.</li>
+    <li>Tinjauan menyeluruh Deplesi Aditif Permukaan Selama Operasi sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>C_awal konsentrasi awal aditif (ppm); C_sisa konsentrasi terukur (ppm) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -891,15 +891,15 @@
 
   <details>
   <summary><h3>A. Deterjen Organologam dan Kontribusi TBN</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Deterjen Organologam dan Kontribusi TBN — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Deterjen Organologam dan Kontribusi TBN dalam kerangka pengendalian jelaga, deposit, karat, dan umur oksidasi Arrhenius, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Deterjen Organologam dan Kontribusi TBN dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Deterjen Organologam dan Kontribusi TBN dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Deterjen Organologam dan Kontribusi TBN serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Ca/Mg unsur deterjen (ppm); Sulfated Ash abu sulfat (% berat) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menilai oli dengan kadar abu sulfat tinggi selalu aman bagi seluruh jenis mesin diesel modern.</li>
+    <li>Kaitan konseptual Deterjen Organologam dan Kontribusi TBN terhadap pengendalian jelaga, deposit, karat, dan umur oksidasi Arrhenius.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ca/Mg unsur deterjen (ppm); Sulfated Ash abu sulfat (% berat) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -918,15 +918,15 @@
   </details>
   <details>
   <summary><h3>B. Dispersan Tanpa Abu (Ashless Dispersant)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Dispersan Tanpa Abu (Ashless Dispersant) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Dispersan Tanpa Abu (Ashless Dispersant) dalam kerangka pengendalian jelaga, deposit, karat, dan umur oksidasi Arrhenius, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Dispersan Tanpa Abu (Ashless Dispersant) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Dispersan Tanpa Abu (Ashless Dispersant) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Dispersan Tanpa Abu (Ashless Dispersant) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Soot jelaga (% berat); dispersan bebas abu (suksinimida) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyimpulkan oli mesin yang cepat menghitam otomatis berarti kualitas olinya buruk.</li>
+    <li>Peran Dispersan Tanpa Abu (Ashless Dispersant) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Soot jelaga (% berat); dispersan bebas abu (suksinimida) (Bhushan (2013), Bab 2).</p>
@@ -945,15 +945,15 @@
   </details>
   <details>
   <summary><h3>C. Antioksidan dan Kinetika Arrhenius Umur Minyak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Antioksidan dan Kinetika Arrhenius Umur Minyak — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Antioksidan dan Kinetika Arrhenius Umur Minyak dalam kerangka pengendalian jelaga, deposit, karat, dan umur oksidasi Arrhenius, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Antioksidan dan Kinetika Arrhenius Umur Minyak serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Antioksidan dan Kinetika Arrhenius Umur Minyak serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Antioksidan dan Kinetika Arrhenius Umur Minyak serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: L₁ umur oksidasi awal (jam); T₁, T₂ suhu operasi kontinu (°C) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai jadwal ganti oli kalender statis saat suhu operasi tangki naik permanen 15 °C.</li>
+    <li>Karakteristik pembeda Antioksidan dan Kinetika Arrhenius Umur Minyak dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>L₁ umur oksidasi awal (jam); T₁, T₂ suhu operasi kontinu (°C) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -972,15 +972,15 @@
   </details>
   <details>
   <summary><h3>D. Inhibitor Korosi dan Pencegahan Karat (Rust)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Inhibitor Korosi dan Pencegahan Karat (Rust) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Inhibitor Korosi dan Pencegahan Karat (Rust) dalam kerangka pengendalian jelaga, deposit, karat, dan umur oksidasi Arrhenius, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Inhibitor Korosi dan Pencegahan Karat (Rust) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Inhibitor Korosi dan Pencegahan Karat (Rust) dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Inhibitor Korosi dan Pencegahan Karat (Rust) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Rust karat oksida besi; Corrosion korosi logam non-besi; ASTM D665 (lulus/gagal) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira oli hidrolik tanpa rust inhibitor aman dibiarkan lembap di gudang terbuka.</li>
+    <li>Analisis praktis Inhibitor Korosi dan Pencegahan Karat (Rust) ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Rust karat oksida besi; Corrosion korosi logam non-besi; ASTM D665 (lulus/gagal) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -999,15 +999,15 @@
   </details>
   <details>
   <summary><h3>E. Keseimbangan Paket Aditif dan Risiko Aditif Tambahan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Keseimbangan Paket Aditif dan Risiko Aditif Tambahan — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Keseimbangan Paket Aditif dan Risiko Aditif Tambahan dalam kerangka pengendalian jelaga, deposit, karat, dan umur oksidasi Arrhenius, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Keseimbangan Paket Aditif dan Risiko Aditif Tambahan dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Keseimbangan Paket Aditif dan Risiko Aditif Tambahan dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Keseimbangan Paket Aditif dan Risiko Aditif Tambahan serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Total treat rate persentase berat paket aditif (% berat) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menuang aditif botol tambahan dengan anggapan 'semakin banyak semakin baik'.</li>
+    <li>Tinjauan menyeluruh Keseimbangan Paket Aditif dan Risiko Aditif Tambahan sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Total treat rate persentase berat paket aditif (% berat) (Bhushan (2013), Bab 2).</p>
@@ -1032,15 +1032,15 @@
 
   <details>
   <summary><h3>A. Mekanisme Polimer Penambah Indeks Viskositas (VII)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Mekanisme Polimer Penambah Indeks Viskositas (VII) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mekanisme Polimer Penambah Indeks Viskositas (VII) dalam kerangka polimer pengubah reologi, geser mekanis, dan kendali aerasi/busa, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Mekanisme Polimer Penambah Indeks Viskositas (VII) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Mekanisme Polimer Penambah Indeks Viskositas (VII) dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Mekanisme Polimer Penambah Indeks Viskositas (VII) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: VII Viscosity Index Improver; OCP Olefin Copolymer; PMA Polymethacrylate (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira oli multigrade 10W-40 bertambah kental saat dipanaskan dari 40 °C ke 100 °C.</li>
+    <li>Kaitan konseptual Mekanisme Polimer Penambah Indeks Viskositas (VII) terhadap polimer pengubah reologi, geser mekanis, dan kendali aerasi/busa.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>VII Viscosity Index Improver; OCP Olefin Copolymer; PMA Polymethacrylate (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1059,15 +1059,15 @@
   </details>
   <details>
   <summary><h3>B. Kehilangan Viskositas Sementara vs Permanen (Shear Loss)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Kehilangan Viskositas Sementara vs Permanen (Shear Loss) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kehilangan Viskositas Sementara vs Permanen (Shear Loss) dalam kerangka polimer pengubah reologi, geser mekanis, dan kendali aerasi/busa, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Kehilangan Viskositas Sementara vs Permanen (Shear Loss) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Kehilangan Viskositas Sementara vs Permanen (Shear Loss) serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kehilangan Viskositas Sementara vs Permanen (Shear Loss) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: PSL Permanent Shear Loss (%); SSI Shear Stability Index; ν_awal, ν_uji (mm²/s) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Langsung menuduh kebocoran bahan bakar setiap kali viskositas oli multigrade turun 10–15%.</li>
+    <li>Peran Kehilangan Viskositas Sementara vs Permanen (Shear Loss) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>PSL Permanent Shear Loss (%); SSI Shear Stability Index; ν_awal, ν_uji (mm²/s) (Bhushan (2013), Bab 2).</p>
@@ -1086,15 +1086,15 @@
   </details>
   <details>
   <summary><h3>C. Busa Permukaan vs Udara Terperangkap (Entrained Air)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Busa Permukaan vs Udara Terperangkap (Entrained Air) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Busa Permukaan vs Udara Terperangkap (Entrained Air) dalam kerangka polimer pengubah reologi, geser mekanis, dan kendali aerasi/busa, merujuk Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Busa Permukaan vs Udara Terperangkap (Entrained Air) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Busa Permukaan vs Udara Terperangkap (Entrained Air) dalam praktik pelumasan sesuai Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Busa Permukaan vs Udara Terperangkap (Entrained Air) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Entrained air gelembung udara halus (% volume); bulk modulus kekakuan tekan (GPa) (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap tangki tanpa busa permukaan pasti bebas masalah udara terperangkap.</li>
+    <li>Karakteristik pembeda Busa Permukaan vs Udara Terperangkap (Entrained Air) dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Entrained air gelembung udara halus (% volume); bulk modulus kekakuan tekan (GPa) (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4).</p>
@@ -1113,15 +1113,15 @@
   </details>
   <details>
   <summary><h3>D. Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS dalam kerangka polimer pengubah reologi, geser mekanis, dan kendali aerasi/busa, merujuk ASTM D892 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS dalam praktik pelumasan sesuai ASTM D892 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Tendency volume busa awal (mL); Stability sisa setelah 10 menit (mL); PDMS (ppm) (ASTM D892 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menuang anti-foam silikon ekstra ke tangki karena justru memperlambat pelepasan udara.</li>
+    <li>Analisis praktis Uji Busa ASTM D892 dan Dosis Anti-Foam PDMS ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan ASTM D892 (2024) ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tendency volume busa awal (mL); Stability sisa setelah 10 menit (mL); PDMS (ppm) (ASTM D892 (2024)).</p>
@@ -1140,15 +1140,15 @@
   </details>
   <details>
   <summary><h3>E. Depresan Titik Tuang (PPD) pada Minyak Mineral</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Depresan Titik Tuang (PPD) pada Minyak Mineral — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Depresan Titik Tuang (PPD) pada Minyak Mineral dalam kerangka polimer pengubah reologi, geser mekanis, dan kendali aerasi/busa, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Depresan Titik Tuang (PPD) pada Minyak Mineral serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Depresan Titik Tuang (PPD) pada Minyak Mineral serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Depresan Titik Tuang (PPD) pada Minyak Mineral serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: PPD Pour Point Depressant; T_pour_dasar dan T_pour_aditif (°C) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap minyak ber-PPD mempunyai kestabilan oksidasi sebaik oli sintetik PAO.</li>
+    <li>Tinjauan menyeluruh Depresan Titik Tuang (PPD) pada Minyak Mineral sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>PPD Pour Point Depressant; T_pour_dasar dan T_pour_aditif (°C) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1173,15 +1173,15 @@
 
   <details>
   <summary><h3>A. Struktur 20 Kelas ISO 3448 dan Toleransi ±10%</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Struktur 20 Kelas ISO 3448 dan Toleransi ±10% — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Struktur 20 Kelas ISO 3448 dan Toleransi ±10% dalam kerangka skema pengkelasan viskositas industri ISO 3448 dan kode DIN, merujuk ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Struktur 20 Kelas ISO 3448 dan Toleransi ±10% serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Struktur 20 Kelas ISO 3448 dan Toleransi ±10% serta memeriksa kewajaran angkanya menurut ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Struktur 20 Kelas ISO 3448 dan Toleransi ±10% serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: VG nominal titik tengah (mm²/s pada 40 °C); VG_min, VG_maks batas toleransi (ISO 3448 (1992))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menolak oli baru ISO VG 68 terbaca 62,5 mm²/s padahal masih berada di dalam rentang resmi.</li>
+    <li>Kaitan konseptual Struktur 20 Kelas ISO 3448 dan Toleransi ±10% terhadap skema pengkelasan viskositas industri ISO 3448 dan kode DIN.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut ISO 3448 (1992).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>VG nominal titik tengah (mm²/s pada 40 °C); VG_min, VG_maks batas toleransi (ISO 3448 (1992)).</p>
@@ -1200,15 +1200,15 @@
   </details>
   <details>
   <summary><h3>B. Alasan Penetapan Suhu Acuan 40 °C pada Industri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Alasan Penetapan Suhu Acuan 40 °C pada Industri — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Alasan Penetapan Suhu Acuan 40 °C pada Industri dalam kerangka skema pengkelasan viskositas industri ISO 3448 dan kode DIN, merujuk Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Alasan Penetapan Suhu Acuan 40 °C pada Industri dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Alasan Penetapan Suhu Acuan 40 °C pada Industri dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Alasan Penetapan Suhu Acuan 40 °C pada Industri serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_acuan suhu klasifikasi (40 °C); T_operasi suhu kerja aktual (°C) (Stachowiak &amp; Batchelor (2014), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memilih kelas ISO VG berdasarkan suhu ruang simpan, bukan suhu kerja bantalan.</li>
+    <li>Peran Alasan Penetapan Suhu Acuan 40 °C pada Industri dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_acuan suhu klasifikasi (40 °C); T_operasi suhu kerja aktual (°C) (Stachowiak &amp; Batchelor (2014), Bab 2).</p>
@@ -1227,15 +1227,15 @@
   </details>
   <details>
   <summary><h3>C. Padanan Praktis ISO VG terhadap AGMA Lama</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Padanan Praktis ISO VG terhadap AGMA Lama — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Padanan Praktis ISO VG terhadap AGMA Lama dalam kerangka skema pengkelasan viskositas industri ISO 3448 dan kode DIN, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Padanan Praktis ISO VG terhadap AGMA Lama serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Padanan Praktis ISO VG terhadap AGMA Lama serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Padanan Praktis ISO VG terhadap AGMA Lama serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: AGMA American Gear Manufacturers Association; EP tekanan ekstrem (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira angka AGMA 5 setara dengan oli mesin SAE 5W.</li>
+    <li>Karakteristik pembeda Padanan Praktis ISO VG terhadap AGMA Lama dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>AGMA American Gear Manufacturers Association; EP tekanan ekstrem (Bhushan (2013), Bab 2).</p>
@@ -1254,15 +1254,15 @@
   </details>
   <details>
   <summary><h3>D. Arti Kode Tambahan DIN (HL, HM, HV, CLP)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Arti Kode Tambahan DIN (HL, HM, HV, CLP) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Arti Kode Tambahan DIN (HL, HM, HV, CLP) dalam kerangka skema pengkelasan viskositas industri ISO 3448 dan kode DIN, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Arti Kode Tambahan DIN (HL, HM, HV, CLP) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Arti Kode Tambahan DIN (HL, HM, HV, CLP) dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Arti Kode Tambahan DIN (HL, HM, HV, CLP) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: DIN 51524 (HL/HM/HV/HVLP); DIN 51517 Bagian 3 (CLP) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Saling menukar oli hidrolik HL dan CLP hanya karena sama-sama berangka VG 68.</li>
+    <li>Analisis praktis Arti Kode Tambahan DIN (HL, HM, HV, CLP) ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>DIN 51524 (HL/HM/HV/HVLP); DIN 51517 Bagian 3 (CLP) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1281,15 +1281,15 @@
   </details>
   <details>
   <summary><h3>E. Deviasi Viskositas terhadap Toleransi ISO VG</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Deviasi Viskositas terhadap Toleransi ISO VG — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Deviasi Viskositas terhadap Toleransi ISO VG dalam kerangka skema pengkelasan viskositas industri ISO 3448 dan kode DIN, merujuk ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Deviasi Viskositas terhadap Toleransi ISO VG serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Deviasi Viskositas terhadap Toleransi ISO VG serta memeriksa kewajaran angkanya menurut ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Deviasi Viskositas terhadap Toleransi ISO VG serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: %Δν penyimpangan persentase dari titik tengah VG; ν_ukur hasil uji (mm²/s) (ISO 3448 (1992))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengabaikan penurunan 19% karena mengira 'masih sekitar VG 40-an'.</li>
+    <li>Tinjauan menyeluruh Deviasi Viskositas terhadap Toleransi ISO VG sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai ISO 3448 (1992).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>%Δν penyimpangan persentase dari titik tengah VG; ν_ukur hasil uji (mm²/s) (ISO 3448 (1992)).</p>
@@ -1314,15 +1314,15 @@
 
   <details>
   <summary><h3>A. Kode Musim Dingin ('W') pada SAE J300</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Kode Musim Dingin ('W') pada SAE J300 — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kode Musim Dingin ('W') pada SAE J300 dalam kerangka kode kekentalan otomotif SAE J300/J306 dan kategori mutu API, merujuk SAE J300 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Kode Musim Dingin ('W') pada SAE J300 dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kode Musim Dingin ('W') pada SAE J300 dalam praktik pelumasan sesuai SAE J300 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kode Musim Dingin ('W') pada SAE J300 serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: W Winter (musim dingin); CCS Cold Cranking Simulator; MRV Mini-Rotary Viscometer (SAE J300 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyebut huruf 'W' sebagai singkatan dari Weight (bobot) bukan Winter.</li>
+    <li>Kaitan konseptual Kode Musim Dingin ('W') pada SAE J300 terhadap kode kekentalan otomotif SAE J300/J306 dan kategori mutu API.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut SAE J300 (2024).</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>W Winter (musim dingin); CCS Cold Cranking Simulator; MRV Mini-Rotary Viscometer (SAE J300 (2024)).</p>
@@ -1341,15 +1341,15 @@
   </details>
   <details>
   <summary><h3>B. Kekentalan Panas 100 °C dan Parameter HTHS</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Kekentalan Panas 100 °C dan Parameter HTHS — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kekentalan Panas 100 °C dan Parameter HTHS dalam kerangka kode kekentalan otomotif SAE J300/J306 dan kategori mutu API, merujuk SAE J300 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Kekentalan Panas 100 °C dan Parameter HTHS serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Kekentalan Panas 100 °C dan Parameter HTHS serta memeriksa kewajaran angkanya menurut SAE J300 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kekentalan Panas 100 °C dan Parameter HTHS serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν₁₀₀ viskositas 100 °C (mm²/s); HTHS viskositas dinamik geser tinggi 150 °C (mPa·s) (SAE J300 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memilih oli lebih encer semata demi klaim irit BBM tanpa mengecek batas HTHS.</li>
+    <li>Peran Kekentalan Panas 100 °C dan Parameter HTHS dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan SAE J300 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν₁₀₀ viskositas 100 °C (mm²/s); HTHS viskositas dinamik geser tinggi 150 °C (mPa·s) (SAE J300 (2024)).</p>
@@ -1368,15 +1368,15 @@
   </details>
   <details>
   <summary><h3>C. Skema Kinerja API S (Bensin) dan API C (Diesel)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Skema Kinerja API S (Bensin) dan API C (Diesel) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Skema Kinerja API S (Bensin) dan API C (Diesel) dalam kerangka kode kekentalan otomotif SAE J300/J306 dan kategori mutu API, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Skema Kinerja API S (Bensin) dan API C (Diesel) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Skema Kinerja API S (Bensin) dan API C (Diesel) dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Skema Kinerja API S (Bensin) dan API C (Diesel) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: API American Petroleum Institute; SP kategori bensin mutakhir; CK-4 diesel berat (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menuangkan oli khusus bensin API SP ke mesin diesel berat yang menuntut CK-4.</li>
+    <li>Karakteristik pembeda Skema Kinerja API S (Bensin) dan API C (Diesel) dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>API American Petroleum Institute; SP kategori bensin mutakhir; CK-4 diesel berat (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1395,15 +1395,15 @@
   </details>
   <details>
   <summary><h3>D. Membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi) dalam kerangka kode kekentalan otomotif SAE J300/J306 dan kategori mutu API, merujuk SAE J306 (2019).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca terampil membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi) secara tepat dan terukur merujuk SAE J306 (2019).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: SAE J300 oli mesin; SAE J306 oli transmisi/gardan otomotif (SAE J306 (2019))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyamakan angka viskositas J300 dan J306 pada satu tabel grafik linear.</li>
+    <li>Analisis praktis Membedakan Skala SAE J300 (Mesin) dan SAE J306 (Gigi) ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan SAE J306 (2019) ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SAE J300 oli mesin; SAE J306 oli transmisi/gardan otomotif (SAE J306 (2019)).</p>
@@ -1422,15 +1422,15 @@
   </details>
   <details>
   <summary><h3>E. Oli Multigrade vs Monograde pada Iklim Tropis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Oli Multigrade vs Monograde pada Iklim Tropis — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Oli Multigrade vs Monograde pada Iklim Tropis dalam kerangka kode kekentalan otomotif SAE J300/J306 dan kategori mutu API, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Oli Multigrade vs Monograde pada Iklim Tropis dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Oli Multigrade vs Monograde pada Iklim Tropis dalam praktik pelumasan sesuai Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Oli Multigrade vs Monograde pada Iklim Tropis serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Multigrade memenuhi dua kelas (W dan 100 °C); Monograde satu kelas tunggal (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap iklim tropis tidak membutuhkan multigrade karena tidak pernah bersalju.</li>
+    <li>Tinjauan menyeluruh Oli Multigrade vs Monograde pada Iklim Tropis sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Multigrade memenuhi dua kelas (W dan 100 °C); Monograde satu kelas tunggal (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1449,15 +1449,15 @@
   </details>
   <details>
   <summary><h3>F. Mengoreksi Miskonsepsi Kode Kemasan Multigrade</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab F: Mengoreksi Miskonsepsi Kode Kemasan Multigrade — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mengoreksi Miskonsepsi Kode Kemasan Multigrade dalam kerangka kode kekentalan otomotif SAE J300/J306 dan kategori mutu API, merujuk SAE J300 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Mengoreksi Miskonsepsi Kode Kemasan Multigrade serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca terampil mengoreksi Miskonsepsi Kode Kemasan Multigrade secara tepat dan terukur merujuk SAE J300 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Mengoreksi Miskonsepsi Kode Kemasan Multigrade serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν₂₅ viskositas suhu ruang (~25 °C); ν₁₀₀ viskositas panas (100 °C) (SAE J300 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menafsirkan 10W-40 sebagai dua fluida terpisah yang berganti fase saat panas.</li>
+    <li>Klarifikasi kesalahan tafsir paling sering dijumpai pada Mengoreksi Miskonsepsi Kode Kemasan Multigrade.</li>
+    <li>Kriteria verifikasi objektif berbasis dokumen teknis SAE J300 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν₂₅ viskositas suhu ruang (~25 °C); ν₁₀₀ viskositas panas (100 °C) (SAE J300 (2024)).</p>
@@ -1482,15 +1482,15 @@
 
   <details>
   <summary><h3>A. Ketidakcocokan Pencampuran PAG dengan Mineral/PAO</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Ketidakcocokan Pencampuran PAG dengan Mineral/PAO — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Ketidakcocokan Pencampuran PAG dengan Mineral/PAO dalam kerangka risiko reaksi ketidakcocokan pelumas dan prosedur flushing sistem, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Ketidakcocokan Pencampuran PAG dengan Mineral/PAO dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Ketidakcocokan Pencampuran PAG dengan Mineral/PAO dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Ketidakcocokan Pencampuran PAG dengan Mineral/PAO serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: PAG Polyalkylene Glycol (polar/Group V); Mineral/PAO (non-polar/Group I–IV) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mencampur oli berbeda keluarga hanya karena sama-sama berlabel ISO VG 220.</li>
+    <li>Kaitan konseptual Ketidakcocokan Pencampuran PAG dengan Mineral/PAO terhadap risiko reaksi ketidakcocokan pelumas dan prosedur flushing sistem.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>PAG Polyalkylene Glycol (polar/Group V); Mineral/PAO (non-polar/Group I–IV) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1509,15 +1509,15 @@
   </details>
   <details>
   <summary><h3>B. Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless) dalam kerangka risiko reaksi ketidakcocokan pelumas dan prosedur flushing sistem, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless) dalam praktik pelumasan sesuai Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Filterabilitas kecepatan lolos filter halus; presipitasi endapan padat (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap semua oli hidrolik ISO VG 46 HM pasti aman dicampur antar-merek.</li>
+    <li>Peran Konflik Aditif Seng (ZDDP) vs Bebas Seng (Ashless) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Filterabilitas kecepatan lolos filter halus; presipitasi endapan padat (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1536,15 +1536,15 @@
   </details>
   <details>
   <summary><h3>C. Pendekatan Taksiran Viskositas Campuran Kompatibel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Pendekatan Taksiran Viskositas Campuran Kompatibel — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pendekatan Taksiran Viskositas Campuran Kompatibel dalam kerangka risiko reaksi ketidakcocokan pelumas dan prosedur flushing sistem, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pendekatan Taksiran Viskositas Campuran Kompatibel serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pendekatan Taksiran Viskositas Campuran Kompatibel serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pendekatan Taksiran Viskositas Campuran Kompatibel serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: νₘ viskositas campuran (mm²/s); w₁, w₂ fraksi; ν₁, ν₂ viskositas komponen (mm²/s) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Merata-ratakan dua viskositas secara aritmetika biasa: (32 + 68)/2 = 50 mm²/s.</li>
+    <li>Karakteristik pembeda Pendekatan Taksiran Viskositas Campuran Kompatibel dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>νₘ viskositas campuran (mm²/s); w₁, w₂ fraksi; ν₁, ν₂ viskositas komponen (mm²/s) (Bhushan (2013), Bab 2).</p>
@@ -1563,15 +1563,15 @@
   </details>
   <details>
   <summary><h3>D. Pengenceran Paket Aditif akibat Top-Up Salah Tipe</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Pengenceran Paket Aditif akibat Top-Up Salah Tipe — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengenceran Paket Aditif akibat Top-Up Salah Tipe dalam kerangka risiko reaksi ketidakcocokan pelumas dan prosedur flushing sistem, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pengenceran Paket Aditif akibat Top-Up Salah Tipe serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pengenceran Paket Aditif akibat Top-Up Salah Tipe serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pengenceran Paket Aditif akibat Top-Up Salah Tipe serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: C_awal konsentrasi awal; V_awal volume semula (L); V_tambah volume non-EP (L) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap top-up kecil dengan 'oli apa saja yang bersih' tidak berdampak pada perlindungan gigi.</li>
+    <li>Analisis praktis Pengenceran Paket Aditif akibat Top-Up Salah Tipe ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>C_awal konsentrasi awal; V_awal volume semula (L); V_tambah volume non-EP (L) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1590,15 +1590,15 @@
   </details>
   <details>
   <summary><h3>E. Prosedur Flushing Aman Saat Pergantian Jenis Pelumas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Prosedur Flushing Aman Saat Pergantian Jenis Pelumas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Prosedur Flushing Aman Saat Pergantian Jenis Pelumas dalam kerangka risiko reaksi ketidakcocokan pelumas dan prosedur flushing sistem, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Prosedur Flushing Aman Saat Pergantian Jenis Pelumas serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Prosedur Flushing Aman Saat Pergantian Jenis Pelumas serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Prosedur Flushing Aman Saat Pergantian Jenis Pelumas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Flush ratio persentase sisa fluida lama di dalam sistem (target ≤2–5%) (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Membuka baut drain lalu langsung mengisi oli berbeda tipe tanpa mengganti filter.</li>
+    <li>Tinjauan menyeluruh Prosedur Flushing Aman Saat Pergantian Jenis Pelumas sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Flush ratio persentase sisa fluida lama di dalam sistem (target ≤2–5%) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1623,15 +1623,15 @@
 
   <details>
   <summary><h3>A. Pembuatan Sampel Baseline Minyak Baru</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Pembuatan Sampel Baseline Minyak Baru — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pembuatan Sampel Baseline Minyak Baru dalam kerangka pencatatan data acuan minyak baru sebelum pemantauan Buku 78, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Pembuatan Sampel Baseline Minyak Baru dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pembuatan Sampel Baseline Minyak Baru dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pembuatan Sampel Baseline Minyak Baru serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Baseline profil kimia dan fisik terukur dari batch minyak baru (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai angka brosur lama sebagai pembanding tanpa mencatat variasi batch aktual.</li>
+    <li>Kaitan konseptual Pembuatan Sampel Baseline Minyak Baru terhadap pencatatan data acuan minyak baru sebelum pemantauan Buku 78.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Baseline profil kimia dan fisik terukur dari batch minyak baru (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1650,15 +1650,15 @@
   </details>
   <details>
   <summary><h3>B. Pencatatan Ambang Pergeseran Viskositas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Pencatatan Ambang Pergeseran Viskositas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pencatatan Ambang Pergeseran Viskositas dalam kerangka pencatatan data acuan minyak baru sebelum pemantauan Buku 78, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pencatatan Ambang Pergeseran Viskositas serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pencatatan Ambang Pergeseran Viskositas serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pencatatan Ambang Pergeseran Viskositas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν_baseline viskositas awal batch (mm²/s); pita ±10% peringatan; ±20% kritis (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menunggu hasil viskositas keluar kelas SAE/ISO sebelum menaikkan status waspada.</li>
+    <li>Peran Pencatatan Ambang Pergeseran Viskositas dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν_baseline viskositas awal batch (mm²/s); pita ±10% peringatan; ±20% kritis (Bhushan (2013), Bab 2).</p>
@@ -1677,15 +1677,15 @@
   </details>
   <details>
   <summary><h3>C. Baseline TAN/TBN sebagai Titik Awal Umur Kimia</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Baseline TAN/TBN sebagai Titik Awal Umur Kimia — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Baseline TAN/TBN sebagai Titik Awal Umur Kimia dalam kerangka pencatatan data acuan minyak baru sebelum pemantauan Buku 78, merujuk ASTM D664 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Baseline TAN/TBN sebagai Titik Awal Umur Kimia serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Baseline TAN/TBN sebagai Titik Awal Umur Kimia serta memeriksa kewajaran angkanya menurut ASTM D664 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Baseline TAN/TBN sebagai Titik Awal Umur Kimia serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: TAN₀ bilangan asam baru; TBN₀ bilangan basa baru (mg KOH/g) (ASTM D664 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengganti merek oli tanpa memperbarui angka TAN₀ pada catatan pemantauan.</li>
+    <li>Karakteristik pembeda Baseline TAN/TBN sebagai Titik Awal Umur Kimia dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D664 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>TAN₀ bilangan asam baru; TBN₀ bilangan basa baru (mg KOH/g) (ASTM D664 (2024)).</p>
@@ -1704,15 +1704,15 @@
   </details>
   <details>
   <summary><h3>D. Memisahkan Unsur Aditif dari Logam Aus Mesin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Memisahkan Unsur Aditif dari Logam Aus Mesin — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Memisahkan Unsur Aditif dari Logam Aus Mesin dalam kerangka pencatatan data acuan minyak baru sebelum pemantauan Buku 78, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Memisahkan Unsur Aditif dari Logam Aus Mesin dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca terampil memisahkan Unsur Aditif dari Logam Aus Mesin secara tepat dan terukur merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Memisahkan Unsur Aditif dari Logam Aus Mesin serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ppm miligram unsur per kilogram minyak; profil aditif vs logam aus (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyangka silikon kecil (10 ppm anti-foam) sebagai tanda masuknya pasir debu.</li>
+    <li>Analisis praktis Memisahkan Unsur Aditif dari Logam Aus Mesin ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ppm miligram unsur per kilogram minyak; profil aditif vs logam aus (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1731,15 +1731,15 @@
   </details>
   <details>
   <summary><h3>E. Batas Peran Buku 74 dan Transisi ke Buku 78</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Batas Peran Buku 74 dan Transisi ke Buku 78 — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Batas Peran Buku 74 dan Transisi ke Buku 78 dalam kerangka pencatatan data acuan minyak baru sebelum pemantauan Buku 78, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Batas Peran Buku 74 dan Transisi ke Buku 78 dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Batas Peran Buku 74 dan Transisi ke Buku 78 dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Batas Peran Buku 74 dan Transisi ke Buku 78 serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: TDS Technical Data Sheet; batas cakupan Buku 74 (baru) vs Buku 78 (bekas) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengharapkan analisis minyak baru saja cukup untuk mendeteksi keausan bantalan.</li>
+    <li>Tinjauan menyeluruh Batas Peran Buku 74 dan Transisi ke Buku 78 sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>TDS Technical Data Sheet; batas cakupan Buku 74 (baru) vs Buku 78 (bekas) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1764,15 +1764,15 @@
 
   <details>
   <summary><h3>A. Profil Merek A: Mineral HM Konvensional</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Profil Merek A: Mineral HM Konvensional — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Profil Merek A: Mineral HM Konvensional dalam kerangka perbandingan objektif tiga profil datasheet ISO VG 46 generik, merujuk ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Profil Merek A: Mineral HM Konvensional serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Profil Merek A: Mineral HM Konvensional serta memeriksa kewajaran angkanya menurut ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Profil Merek A: Mineral HM Konvensional serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: HM hidrolik anti-aus mineral; seluruh data ilustratif generik (ISO 3448 (1992))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memilih Merek A untuk sistem luar ruang −15 °C hanya karena harganya paling murah.</li>
+    <li>Kaitan konseptual Profil Merek A: Mineral HM Konvensional terhadap perbandingan objektif tiga profil datasheet ISO VG 46 generik.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut ISO 3448 (1992).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>HM hidrolik anti-aus mineral; seluruh data ilustratif generik (ISO 3448 (1992)).</p>
@@ -1791,15 +1791,15 @@
   </details>
   <details>
   <summary><h3>B. Profil Merek B: Mineral VI Tinggi (HVLP)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Profil Merek B: Mineral VI Tinggi (HVLP) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Profil Merek B: Mineral VI Tinggi (HVLP) dalam kerangka perbandingan objektif tiga profil datasheet ISO VG 46 generik, merujuk ASTM D2270 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Profil Merek B: Mineral VI Tinggi (HVLP) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Profil Merek B: Mineral VI Tinggi (HVLP) serta memeriksa kewajaran angkanya menurut ASTM D2270 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Profil Merek B: Mineral VI Tinggi (HVLP) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: HVLP hidrolik anti-aus ber-VI tinggi; SSI Shear Stability Index (ASTM D2270 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Melupakan pengecekan kestabilan geser polimer ketika memilih oli HVLP untuk pompa tekanan tinggi.</li>
+    <li>Peran Profil Merek B: Mineral VI Tinggi (HVLP) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D2270 (2024).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>HVLP hidrolik anti-aus ber-VI tinggi; SSI Shear Stability Index (ASTM D2270 (2024)).</p>
@@ -1818,15 +1818,15 @@
   </details>
   <details>
   <summary><h3>C. Profil Merek C: Sintetik PAO/Ester Ashless</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Profil Merek C: Sintetik PAO/Ester Ashless — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Profil Merek C: Sintetik PAO/Ester Ashless dalam kerangka perbandingan objektif tiga profil datasheet ISO VG 46 generik, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Profil Merek C: Sintetik PAO/Ester Ashless serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Profil Merek C: Sintetik PAO/Ester Ashless serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Profil Merek C: Sintetik PAO/Ester Ashless serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Ashless bebas seng; PAO/Ester base oil Group IV/V (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengabaikan uji kompatibilitas elastomer seal saat beralih ke campuran PAO/ester.</li>
+    <li>Karakteristik pembeda Profil Merek C: Sintetik PAO/Ester Ashless dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ashless bebas seng; PAO/Ester base oil Group IV/V (Bhushan (2013), Bab 2).</p>
@@ -1845,15 +1845,15 @@
   </details>
   <details>
   <summary><h3>D. Matriks Skor Objektif Perbandingan Tiga Merek</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Matriks Skor Objektif Perbandingan Tiga Merek — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Matriks Skor Objektif Perbandingan Tiga Merek dalam kerangka perbandingan objektif tiga profil datasheet ISO VG 46 generik, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Matriks Skor Objektif Perbandingan Tiga Merek serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Matriks Skor Objektif Perbandingan Tiga Merek serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Matriks Skor Objektif Perbandingan Tiga Merek serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: S_total skor keputusan tertimbang (skala 1,0–5,0) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menentukan pemenang hanya dari satu angka (VI tertinggi atau harga termurah).</li>
+    <li>Analisis praktis Matriks Skor Objektif Perbandingan Tiga Merek ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>S_total skor keputusan tertimbang (skala 1,0–5,0) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1872,15 +1872,15 @@
   </details>
   <details>
   <summary><h3>E. Mengidentifikasi Parameter Hilang pada Brosur Ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Mengidentifikasi Parameter Hilang pada Brosur Ringkas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mengidentifikasi Parameter Hilang pada Brosur Ringkas dalam kerangka perbandingan objektif tiga profil datasheet ISO VG 46 generik, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Mengidentifikasi Parameter Hilang pada Brosur Ringkas serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca terampil mengidentifikasi Parameter Hilang pada Brosur Ringkas secara tepat dan terukur merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Mengidentifikasi Parameter Hilang pada Brosur Ringkas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: TDS Technical Data Sheet; %Lengkap persentase kelengkapan parameter (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyetujui penggantian pelumas utama hanya berbekal poster iklan 4 angka.</li>
+    <li>Tinjauan menyeluruh Mengidentifikasi Parameter Hilang pada Brosur Ringkas sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>TDS Technical Data Sheet; %Lengkap persentase kelengkapan parameter (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1905,15 +1905,15 @@
 
   <details>
   <summary><h3>A. Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi dalam kerangka penentuan kelas viskositas dari suhu kontak dan kecepatan bantalan, merujuk Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca terampil menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi secara tepat dan terukur merujuk Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ν₁ viskositas minimum (mm²/s); ν_kerja viskositas aktual di suhu operasi; κ rasio viskositas (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai nilai ν₄₀ langsung untuk menghitung κ padahal bantalan bekerja pada 70 °C.</li>
+    <li>Kaitan konseptual Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi terhadap penentuan kelas viskositas dari suhu kontak dan kecepatan bantalan.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Hamrock, Schmid, &amp; Jacobson (2004), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ν₁ viskositas minimum (mm²/s); ν_kerja viskositas aktual di suhu operasi; κ rasio viskositas (Hamrock, Schmid, &amp; Jacobson (2004), Bab 4).</p>
@@ -1932,15 +1932,15 @@
   </details>
   <details>
   <summary><h3>B. Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C dalam kerangka penentuan kelas viskositas dari suhu kontak dan kecepatan bantalan, merujuk Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_kerja suhu kontak/bantalan (°C); ν₇₀ viskositas pada 70 °C (mm²/s) (Stachowiak &amp; Batchelor (2014), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memilih kelas pas di garis batas κ = 1,0 tanpa menyisakan ruang untuk lonjakan suhu 5–10 °C.</li>
+    <li>Peran Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG 40 °C dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_kerja suhu kontak/bantalan (°C); ν₇₀ viskositas pada 70 °C (mm²/s) (Stachowiak &amp; Batchelor (2014), Bab 2).</p>
@@ -1959,15 +1959,15 @@
   </details>
   <details>
   <summary><h3>C. Putaran Tinggi dan Risiko Panas Geser (Viscous Heating)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Putaran Tinggi dan Risiko Panas Geser (Viscous Heating) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Putaran Tinggi dan Risiko Panas Geser (Viscous Heating) dalam kerangka penentuan kelas viskositas dari suhu kontak dan kecepatan bantalan, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Putaran Tinggi dan Risiko Panas Geser (Viscous Heating) serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Putaran Tinggi dan Risiko Panas Geser (Viscous Heating) serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Putaran Tinggi dan Risiko Panas Geser (Viscous Heating) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: dn faktor kecepatan (mm·rpm); dₘ diameter rata-rata (mm); n putaran (rpm) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap 'lebih kental selalu lebih aman' pada poros berkecepatan sangat tinggi.</li>
+    <li>Karakteristik pembeda Putaran Tinggi dan Risiko Panas Geser (Viscous Heating) dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>dn faktor kecepatan (mm·rpm); dₘ diameter rata-rata (mm); n putaran (rpm) (Bhushan (2013), Bab 2).</p>
@@ -1986,15 +1986,15 @@
   </details>
   <details>
   <summary><h3>D. Pengecekan Batas Start Dingin Setelah Kelas Terpilih</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Pengecekan Batas Start Dingin Setelah Kelas Terpilih — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengecekan Batas Start Dingin Setelah Kelas Terpilih dalam kerangka penentuan kelas viskositas dari suhu kontak dan kecepatan bantalan, merujuk ASTM D97 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Pengecekan Batas Start Dingin Setelah Kelas Terpilih dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pengecekan Batas Start Dingin Setelah Kelas Terpilih dalam praktik pelumasan sesuai ASTM D97 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pengecekan Batas Start Dingin Setelah Kelas Terpilih serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_start suhu awal start (°C); ν_start viskositas start dingin (mm²/s) (ASTM D97 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Hanya mengecek kecukupan film panas dan melupakan alir saat mesin pertama kali dinyalakan.</li>
+    <li>Analisis praktis Pengecekan Batas Start Dingin Setelah Kelas Terpilih ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan ASTM D97 (2024) ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_start suhu awal start (°C); ν_start viskositas start dingin (mm²/s) (ASTM D97 (2024)).</p>
@@ -2013,15 +2013,15 @@
   </details>
   <details>
   <summary><h3>E. Lembar Keputusan Lima Langkah Pemilihan Awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Lembar Keputusan Lima Langkah Pemilihan Awal — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Lembar Keputusan Lima Langkah Pemilihan Awal dalam kerangka penentuan kelas viskositas dari suhu kontak dan kecepatan bantalan, merujuk ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Lembar Keputusan Lima Langkah Pemilihan Awal serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Lembar Keputusan Lima Langkah Pemilihan Awal serta memeriksa kewajaran angkanya menurut ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Lembar Keputusan Lima Langkah Pemilihan Awal serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: SOP 5 langkah pemilihan kelas viskositas industri (ISO 3448 (1992))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Melompati pengecekan paket aditif (HM vs CLP vs R&amp;O) setelah angka VG ketemu.</li>
+    <li>Tinjauan menyeluruh Lembar Keputusan Lima Langkah Pemilihan Awal sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai ISO 3448 (1992).</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SOP 5 langkah pemilihan kelas viskositas industri (ISO 3448 (1992)).</p>
@@ -2046,15 +2046,15 @@
 
   <details>
   <summary><h3>A. Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi dalam kerangka kebersihan drum baru, tata letak simpan, dan pencegahan air/debu, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ISO 4406 kode kebersihan tiga angka (partikel &gt;4, &gt;6, &gt;14 μm per mL) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menuang oli langsung dari drum terbuka memakai ember kotor ke tangki presisi.</li>
+    <li>Kaitan konseptual Kebersihan Minyak Baru dari Pabrik dan Pra-Filtrasi terhadap kebersihan drum baru, tata letak simpan, dan pencegahan air/debu.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ISO 4406 kode kebersihan tiga angka (partikel &gt;4, &gt;6, &gt;14 μm per mL) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2073,15 +2073,15 @@
   </details>
   <details>
   <summary><h3>B. Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9) dalam kerangka kebersihan drum baru, tata letak simpan, dan pencegahan air/debu, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9) dalam praktik pelumasan sesuai Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Bung lubang drum 200 L; breathing effect isapan udara saat suhu turun (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyimpan drum baru di posisi vertikal terbuka di halaman tanpa pelindung hujan.</li>
+    <li>Peran Posisi Simpan Drum Horizontal (Jam 3 dan Jam 9) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bung lubang drum 200 L; breathing effect isapan udara saat suhu turun (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2100,15 +2100,15 @@
   </details>
   <details>
   <summary><h3>C. Pemisahan Alat Transfer dan Pelabelan Warna</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Pemisahan Alat Transfer dan Pelabelan Warna — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pemisahan Alat Transfer dan Pelabelan Warna dalam kerangka kebersihan drum baru, tata letak simpan, dan pencegahan air/debu, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pemisahan Alat Transfer dan Pelabelan Warna serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pemisahan Alat Transfer dan Pelabelan Warna serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pemisahan Alat Transfer dan Pelabelan Warna serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Dedicated equipment alat transfer khusus satu jenis fluida (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Memakai satu corong dan pompa manual bersama untuk seluruh drum oli di bengkel.</li>
+    <li>Karakteristik pembeda Pemisahan Alat Transfer dan Pelabelan Warna dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dedicated equipment alat transfer khusus satu jenis fluida (Bhushan (2013), Bab 2).</p>
@@ -2127,15 +2127,15 @@
   </details>
   <details>
   <summary><h3>D. Pengendalian Kelembapan dengan Desiccant Breather</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Pengendalian Kelembapan dengan Desiccant Breather — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengendalian Kelembapan dengan Desiccant Breather dalam kerangka kebersihan drum baru, tata letak simpan, dan pencegahan air/debu, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Pengendalian Kelembapan dengan Desiccant Breather dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pengendalian Kelembapan dengan Desiccant Breather dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pengendalian Kelembapan dengan Desiccant Breather serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: RH kelembapan relatif udara (%); silica gel media penyerap uap air (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Membiarkan lubang napas tangki hanya tertutup kain lap atau saringan kawat kasar.</li>
+    <li>Analisis praktis Pengendalian Kelembapan dengan Desiccant Breather ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>RH kelembapan relatif udara (%); silica gel media penyerap uap air (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2154,15 +2154,15 @@
   </details>
   <details>
   <summary><h3>E. Inspeksi Visual Cepat Penerimaan Drum Minyak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Inspeksi Visual Cepat Penerimaan Drum Minyak — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Inspeksi Visual Cepat Penerimaan Drum Minyak dalam kerangka kebersihan drum baru, tata letak simpan, dan pencegahan air/debu, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Inspeksi Visual Cepat Penerimaan Drum Minyak dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Inspeksi Visual Cepat Penerimaan Drum Minyak dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Inspeksi Visual Cepat Penerimaan Drum Minyak serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Inspeksi visual kejernihan (clear &amp; bright) dan pemeriksaan segel pabrikan (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Langsung menuang oli dari drum bersegel rusak tanpa memeriksa kejernihan visual.</li>
+    <li>Tinjauan menyeluruh Inspeksi Visual Cepat Penerimaan Drum Minyak sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Inspeksi visual kejernihan (clear &amp; bright) dan pemeriksaan segel pabrikan (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2187,15 +2187,15 @@
 
   <details>
   <summary><h3>A. Keluarga Minyak Hidrolik (HL, HM, HVLP)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Keluarga Minyak Hidrolik (HL, HM, HVLP) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Keluarga Minyak Hidrolik (HL, HM, HVLP) dalam kerangka karakteristik paket aditif keluarga hidrolik, roda gigi, dan turbin, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Keluarga Minyak Hidrolik (HL, HM, HVLP) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Keluarga Minyak Hidrolik (HL, HM, HVLP) dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Keluarga Minyak Hidrolik (HL, HM, HVLP) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: HL/HM/HVLP kode kinerja DIN 51524 (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengisi reservoir hidrolik darurat memakai oli mesin 15W-40 tanpa persetujuan OEM.</li>
+    <li>Kaitan konseptual Keluarga Minyak Hidrolik (HL, HM, HVLP) terhadap karakteristik paket aditif keluarga hidrolik, roda gigi, dan turbin.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>HL/HM/HVLP kode kinerja DIN 51524 (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2214,15 +2214,15 @@
   </details>
   <details>
   <summary><h3>B. Keluarga Minyak Roda Gigi Industri (CLP/EP)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Keluarga Minyak Roda Gigi Industri (CLP/EP) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Keluarga Minyak Roda Gigi Industri (CLP/EP) dalam kerangka karakteristik paket aditif keluarga hidrolik, roda gigi, dan turbin, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Keluarga Minyak Roda Gigi Industri (CLP/EP) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Keluarga Minyak Roda Gigi Industri (CLP/EP) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Keluarga Minyak Roda Gigi Industri (CLP/EP) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: CLP kode minyak roda gigi DIN 51517-3; ISO VG 150–460 (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menggunakan oli hidrolik VG 46 untuk mengisi gearbox karena dianggap sama-sama 'oli industri'.</li>
+    <li>Peran Keluarga Minyak Roda Gigi Industri (CLP/EP) dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>CLP kode minyak roda gigi DIN 51517-3; ISO VG 150–460 (Bhushan (2013), Bab 2).</p>
@@ -2241,15 +2241,15 @@
   </details>
   <details>
   <summary><h3>C. Keluarga Minyak Turbin dan Sirkulasi (R&amp;O)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Keluarga Minyak Turbin dan Sirkulasi (R&amp;O) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Keluarga Minyak Turbin dan Sirkulasi (R&amp;O) dalam kerangka karakteristik paket aditif keluarga hidrolik, roda gigi, dan turbin, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Keluarga Minyak Turbin dan Sirkulasi (R&amp;O) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Keluarga Minyak Turbin dan Sirkulasi (R&amp;O) dalam praktik pelumasan sesuai Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Keluarga Minyak Turbin dan Sirkulasi (R&amp;O) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: R&amp;O Rust and Oxidation inhibited; demulsibilitas pemisahan air (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap oli turbin 'kurang bagus' karena tidak mencantumkan aditif EP atau ZDDP.</li>
+    <li>Karakteristik pembeda Keluarga Minyak Turbin dan Sirkulasi (R&amp;O) dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>R&amp;O Rust and Oxidation inhibited; demulsibilitas pemisahan air (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2268,15 +2268,15 @@
   </details>
   <details>
   <summary><h3>D. Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal'</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal' — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal' dalam kerangka karakteristik paket aditif keluarga hidrolik, roda gigi, dan turbin, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal' dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal' dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal' serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Trade-off optimasi saling meniadakan antar-sifat paket aditif (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Percaya iklan satu drum tunggal optimal untuk turbin, gearbox, dan mesin diesel.</li>
+    <li>Analisis praktis Trade-Off Kimia: Mengapa Tidak Ada 'Minyak Universal' ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Trade-off optimasi saling meniadakan antar-sifat paket aditif (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2295,15 +2295,15 @@
   </details>
   <details>
   <summary><h3>E. Verifikasi Cepat Kesesuaian Keluarga di Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Verifikasi Cepat Kesesuaian Keluarga di Lapangan — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Verifikasi Cepat Kesesuaian Keluarga di Lapangan dalam kerangka karakteristik paket aditif keluarga hidrolik, roda gigi, dan turbin, merujuk ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Verifikasi Cepat Kesesuaian Keluarga di Lapangan dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Verifikasi Cepat Kesesuaian Keluarga di Lapangan dalam praktik pelumasan sesuai ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Verifikasi Cepat Kesesuaian Keluarga di Lapangan serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Checklist 3 titik sebelum pengisian pelumas ke mesin (ISO 3448 (1992))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Hanya membaca warna cairan atau bau minyak untuk menebak keluarga aplikasinya.</li>
+    <li>Tinjauan menyeluruh Verifikasi Cepat Kesesuaian Keluarga di Lapangan sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai ISO 3448 (1992).</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Checklist 3 titik sebelum pengisian pelumas ke mesin (ISO 3448 (1992)).</p>
@@ -2328,15 +2328,15 @@
 
   <details>
   <summary><h3>A. Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata dalam kerangka kesenjangan kondisi laboratorium terhadap realitas panas dan debu, merujuk Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_tangki suhu curah reservoir (°C); T_hotspot suhu film lokal tertinggi (°C) (Stachowiak &amp; Batchelor (2014), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap suhu layar panel tangki sama dengan suhu tertinggi yang dialami minyak.</li>
+    <li>Kaitan konseptual Kesenjangan Suhu Uji Lab vs Titik Panas (Hotspot) Nyata terhadap kesenjangan kondisi laboratorium terhadap realitas panas dan debu.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_tangki suhu curah reservoir (°C); T_hotspot suhu film lokal tertinggi (°C) (Stachowiak &amp; Batchelor (2014), Bab 2).</p>
@@ -2355,15 +2355,15 @@
   </details>
   <details>
   <summary><h3>B. Efek Debu Silika dan Partikel Abrasif Eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Efek Debu Silika dan Partikel Abrasif Eksternal — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Efek Debu Silika dan Partikel Abrasif Eksternal dalam kerangka kesenjangan kondisi laboratorium terhadap realitas panas dan debu, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Efek Debu Silika dan Partikel Abrasif Eksternal dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Efek Debu Silika dan Partikel Abrasif Eksternal dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Efek Debu Silika dan Partikel Abrasif Eksternal serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: HV kekerasan Vickers; abrasi tiga benda (three-body abrasive wear) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menaikkan harga merek oli saat keausan abrasif sebenarnya dipicu filter udara rusak.</li>
+    <li>Peran Efek Debu Silika dan Partikel Abrasif Eksternal dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>HV kekerasan Vickers; abrasi tiga benda (three-body abrasive wear) (Bhushan (2013), Bab 2).</p>
@@ -2382,15 +2382,15 @@
   </details>
   <details>
   <summary><h3>C. Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak dalam kerangka kesenjangan kondisi laboratorium terhadap realitas panas dan debu, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Duty cycle proporsi waktu start-stop dan beban kejut (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menyalin interval ganti oli mesin stasioner halus ke alat berat beban kejut tinggi.</li>
+    <li>Karakteristik pembeda Siklus Start-Stop dan Beban Kejut di Luar Kondisi Tunak dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Duty cycle proporsi waktu start-stop dan beban kejut (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2409,15 +2409,15 @@
   </details>
   <details>
   <summary><h3>D. Pembentukan Varnish dan Lumpur pada Sistem Presisi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Pembentukan Varnish dan Lumpur pada Sistem Presisi — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pembentukan Varnish dan Lumpur pada Sistem Presisi dalam kerangka kesenjangan kondisi laboratorium terhadap realitas panas dan debu, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Pembentukan Varnish dan Lumpur pada Sistem Presisi dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pembentukan Varnish dan Lumpur pada Sistem Presisi dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pembentukan Varnish dan Lumpur pada Sistem Presisi serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Varnish endapan polar tipis tak larut; spool katup presisi (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menolak dugaan varnish semata karena hasil viskositas 40 °C masih normal.</li>
+    <li>Analisis praktis Pembentukan Varnish dan Lumpur pada Sistem Presisi ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Varnish endapan polar tipis tak larut; spool katup presisi (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2436,15 +2436,15 @@
   </details>
   <details>
   <summary><h3>E. Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji dalam kerangka kesenjangan kondisi laboratorium terhadap realitas panas dan debu, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Klaim kuantitatif terukur vs klaim kualitatif pemasaran (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menerima janji 'interval ganti 2× lebih lama' tanpa syarat data uji beban setara.</li>
+    <li>Tinjauan menyeluruh Audit Kritis Klaim Pemasaran Brosur terhadap Metode Uji sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Klaim kuantitatif terukur vs klaim kualitatif pemasaran (Bhushan (2013), Bab 2).</p>
@@ -2469,15 +2469,15 @@
 
   <details>
   <summary><h3>A. Risiko Oksidasi dan Deposit Karbon Kompresor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Risiko Oksidasi dan Deposit Karbon Kompresor — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Risiko Oksidasi dan Deposit Karbon Kompresor dalam kerangka oksidasi bertekanan, pemisahan kondensat, dan pelepasan udara kompresor, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Risiko Oksidasi dan Deposit Karbon Kompresor serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Risiko Oksidasi dan Deposit Karbon Kompresor serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Risiko Oksidasi dan Deposit Karbon Kompresor serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: T_buang suhu udara keluar (°C); T_flash titik nyala (°C) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengabaikan kenaikan suhu buang kompresor bertahap sebagai petunjuk kerak karbon.</li>
+    <li>Kaitan konseptual Risiko Oksidasi dan Deposit Karbon Kompresor terhadap oksidasi bertekanan, pemisahan kondensat, dan pelepasan udara kompresor.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_buang suhu udara keluar (°C); T_flash titik nyala (°C) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2496,15 +2496,15 @@
   </details>
   <details>
   <summary><h3>B. Kondensasi Air dan Pentingnya Demulsibilitas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Kondensasi Air dan Pentingnya Demulsibilitas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kondensasi Air dan Pentingnya Demulsibilitas dalam kerangka oksidasi bertekanan, pemisahan kondensat, dan pelepasan udara kompresor, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Kondensasi Air dan Pentingnya Demulsibilitas dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kondensasi Air dan Pentingnya Demulsibilitas dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kondensasi Air dan Pentingnya Demulsibilitas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Demulsibilitas kemampuan pemisahan air; kondensat air hasil pendinginan (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira oli kompresor menguapkan seluruh air kondensat sendiri saat dingin.</li>
+    <li>Peran Kondensasi Air dan Pentingnya Demulsibilitas dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Demulsibilitas kemampuan pemisahan air; kondensat air hasil pendinginan (Bhushan (2013), Bab 2).</p>
@@ -2523,15 +2523,15 @@
   </details>
   <details>
   <summary><h3>C. Pelepasan Udara (Air Release) menurut ASTM D3427</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Pelepasan Udara (Air Release) menurut ASTM D3427 — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pelepasan Udara (Air Release) menurut ASTM D3427 dalam kerangka oksidasi bertekanan, pemisahan kondensat, dan pelepasan udara kompresor, merujuk ASTM D3427 (2024).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Pelepasan Udara (Air Release) menurut ASTM D3427 dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pelepasan Udara (Air Release) menurut ASTM D3427 dalam praktik pelumasan sesuai ASTM D3427 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pelepasan Udara (Air Release) menurut ASTM D3427 serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Air release time (menit) pada ASTM D3427; target densitas 99,8% dari d₀ (ASTM D3427 (2024))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Merujuk uji busa ASTM D892 untuk menilai kecepatan pelepasan gelembung udara halus.</li>
+    <li>Karakteristik pembeda Pelepasan Udara (Air Release) menurut ASTM D3427 dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D3427 (2024).</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Air release time (menit) pada ASTM D3427; target densitas 99,8% dari d₀ (ASTM D3427 (2024)).</p>
@@ -2550,15 +2550,15 @@
   </details>
   <details>
   <summary><h3>D. Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor dalam kerangka oksidasi bertekanan, pemisahan kondensat, dan pelepasan udara kompresor, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Interval ganti (jam); TCO per 8.000 jam operasi pabrik 24 jam (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Beralih ke diester di kompresor tua tanpa mengecek risiko melarutkan kerak menyumbat filter.</li>
+    <li>Analisis praktis Pilihan Mineral vs Sintetik (PAO/Diester) Kompresor ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Interval ganti (jam); TCO per 8.000 jam operasi pabrik 24 jam (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2577,15 +2577,15 @@
   </details>
   <details>
   <summary><h3>E. Indikator Fisik Penurunan Awal Oli Kompresor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Indikator Fisik Penurunan Awal Oli Kompresor — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Indikator Fisik Penurunan Awal Oli Kompresor dalam kerangka oksidasi bertekanan, pemisahan kondensat, dan pelepasan udara kompresor, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Indikator Fisik Penurunan Awal Oli Kompresor serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Indikator Fisik Penurunan Awal Oli Kompresor serta memeriksa kewajaran angkanya menurut Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Indikator Fisik Penurunan Awal Oli Kompresor serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Sight glass kaca intip level; ΔT_buang selisih suhu operasi terhadap baseline (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menunggu elemen oil separator tersumbat total sebelum memeriksa kondisi fisik oli.</li>
+    <li>Tinjauan menyeluruh Indikator Fisik Penurunan Awal Oli Kompresor sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sight glass kaca intip level; ΔT_buang selisih suhu operasi terhadap baseline (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2610,15 +2610,15 @@
 
   <details>
   <summary><h3>A. Perbedaan 'Meets/Suitable For' vs 'Approved By OEM'</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Perbedaan 'Meets/Suitable For' vs 'Approved By OEM' — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perbedaan 'Meets/Suitable For' vs 'Approved By OEM' dalam kerangka pembacaan kode klaim OEM, standar wilayah, dan lisensi resmi API, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Perbedaan 'Meets/Suitable For' vs 'Approved By OEM' dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Perbedaan 'Meets/Suitable For' vs 'Approved By OEM' dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Perbedaan 'Meets/Suitable For' vs 'Approved By OEM' serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: OEM Approval persetujuan tertulis hasil pengujian pabrikan mesin (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menganggap kata 'Recommended for' setara kekuatannya dengan 'Officially Approved'.</li>
+    <li>Kaitan konseptual Perbedaan 'Meets/Suitable For' vs 'Approved By OEM' terhadap pembacaan kode klaim OEM, standar wilayah, dan lisensi resmi API.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>OEM Approval persetujuan tertulis hasil pengujian pabrikan mesin (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2637,15 +2637,15 @@
   </details>
   <details>
   <summary><h3>B. Skema ACEA, JASO, dan DIN di Samping API</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Skema ACEA, JASO, dan DIN di Samping API — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Skema ACEA, JASO, dan DIN di Samping API dalam kerangka pembacaan kode klaim OEM, standar wilayah, dan lisensi resmi API, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Skema ACEA, JASO, dan DIN di Samping API dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Skema ACEA, JASO, dan DIN di Samping API dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Skema ACEA, JASO, dan DIN di Samping API serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: ACEA, JASO, DIN standar asosiasi wilayah pelengkap API (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira kode API SP otomatis menjamin kesesuaian pada seluruh motor dan mobil Eropa.</li>
+    <li>Peran Skema ACEA, JASO, dan DIN di Samping API dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ACEA, JASO, DIN standar asosiasi wilayah pelengkap API (Bhushan (2013), Bab 2).</p>
@@ -2664,15 +2664,15 @@
   </details>
   <details>
   <summary><h3>C. Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS dalam kerangka pembacaan kode klaim OEM, standar wilayah, dan lisensi resmi API, merujuk API 1509 (2026).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS dalam praktik pelumasan sesuai API 1509 (2026).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: API 1509 standar lisensi API; EOLCS direktori resmi pemegang lisensi (API 1509 (2026))..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Percaya bulat-bulat pada logo 'API Donut' cetak tanpa mengecek direktori resmi API 1509.</li>
+    <li>Karakteristik pembeda Verifikasi Nomor Lisensi Resmi API 1509 / EOLCS dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai API 1509 (2026).</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>API 1509 standar lisensi API; EOLCS direktori resmi pemegang lisensi (API 1509 (2026)).</p>
@@ -2691,15 +2691,15 @@
   </details>
   <details>
   <summary><h3>D. Kompatibilitas Mundur (Backward Compatibility)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Kompatibilitas Mundur (Backward Compatibility) — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kompatibilitas Mundur (Backward Compatibility) dalam kerangka pembacaan kode klaim OEM, standar wilayah, dan lisensi resmi API, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Kompatibilitas Mundur (Backward Compatibility) dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kompatibilitas Mundur (Backward Compatibility) dalam praktik pelumasan sesuai Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Kompatibilitas Mundur (Backward Compatibility) serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Backward compatibility kemampuan kategori baru menggantikan kategori lama (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengasumsikan seluruh mesin tua pasti lebih awet ketika diisi oli standar paling baru.</li>
+    <li>Analisis praktis Kompatibilitas Mundur (Backward Compatibility) ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Backward compatibility kemampuan kategori baru menggantikan kategori lama (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2718,15 +2718,15 @@
   </details>
   <details>
   <summary><h3>E. Daftar Periksa Label Kemasan Empat Titik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Daftar Periksa Label Kemasan Empat Titik — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Daftar Periksa Label Kemasan Empat Titik dalam kerangka pembacaan kode klaim OEM, standar wilayah, dan lisensi resmi API, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Daftar Periksa Label Kemasan Empat Titik dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Daftar Periksa Label Kemasan Empat Titik dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Daftar Periksa Label Kemasan Empat Titik serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Cek 4 titik label kemasan (skor 4/4 wajib sebelum menuang) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Langsung memotong segel drum baru tanpa mencocokkan label dengan perintah kerja.</li>
+    <li>Tinjauan menyeluruh Daftar Periksa Label Kemasan Empat Titik sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Cek 4 titik label kemasan (skor 4/4 wajib sebelum menuang) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2751,15 +2751,15 @@
 
   <details>
   <summary><h3>A. Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab A: Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil dalam kerangka akumulasi biodiesel FAME, umur simpan lot, dan rotasi gudang FIFO, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: FAME Fatty Acid Methyl Ester (biodiesel); T_didih titik didih (°C) (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengira biodiesel dalam oli akan menguap hilang begitu mesin dipanaskan 15 menit.</li>
+    <li>Kaitan konseptual Sifat Fisik Titik Didih Biodiesel (FAME) vs Solar Fosil terhadap akumulasi biodiesel FAME, umur simpan lot, dan rotasi gudang FIFO.</li>
+    <li>Parameter operasional utama yang diverifikasi di lembar data atau pengamatan teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>FAME Fatty Acid Methyl Ester (biodiesel); T_didih titik didih (°C) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2778,15 +2778,15 @@
   </details>
   <details>
   <summary><h3>B. Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab B: Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur dalam kerangka akumulasi biodiesel FAME, umur simpan lot, dan rotasi gudang FIFO, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Tahap pengenceran (ν turun) vs tahap oksidasi/polimerisasi (ν naik, lumpur) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengabaikan evaluasi ulang interval ganti saat armada beralih dari solar murni ke B30/B35.</li>
+    <li>Peran Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur dalam menjaga kestabilan kinerja minyak pelumas sepanjang siklus kerja.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tahap pengenceran (ν turun) vs tahap oksidasi/polimerisasi (ν naik, lumpur) (Bhushan (2013), Bab 2).</p>
@@ -2805,15 +2805,15 @@
   </details>
   <details>
   <summary><h3>C. Umur Simpan (Shelf Life) Minyak Pelumas Tersegel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab C: Umur Simpan (Shelf Life) Minyak Pelumas Tersegel — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Umur Simpan (Shelf Life) Minyak Pelumas Tersegel dalam kerangka akumulasi biodiesel FAME, umur simpan lot, dan rotasi gudang FIFO, merujuk Hutchings &amp; Shipway (2017), Bab 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu menguraikan konsep Umur Simpan (Shelf Life) Minyak Pelumas Tersegel serta memverifikasi nilai atau perhitungannya berdasarkan referensi bab ini.</p>
+  <p>Pembaca mampu menerapkan parameter Umur Simpan (Shelf Life) Minyak Pelumas Tersegel serta memeriksa kewajaran angkanya menurut Hutchings &amp; Shipway (2017), Bab 4.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Umur Simpan (Shelf Life) Minyak Pelumas Tersegel serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Shelf life masa simpan tersegel (tahun); kode tanggal produksi lot (Hutchings &amp; Shipway (2017), Bab 4)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menghitung umur simpan sejak tanggal tiba lokal, bukan sejak tanggal produksi pabrik.</li>
+    <li>Karakteristik pembeda Umur Simpan (Shelf Life) Minyak Pelumas Tersegel dibandingkan metode atau opsi pelumas alternatif.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
+    <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Shelf life masa simpan tersegel (tahun); kode tanggal produksi lot (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2832,15 +2832,15 @@
   </details>
   <details>
   <summary><h3>D. Penerapan Sistem FIFO dan Rotasi Stok Gudang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab D: Penerapan Sistem FIFO dan Rotasi Stok Gudang — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Penerapan Sistem FIFO dan Rotasi Stok Gudang dalam kerangka akumulasi biodiesel FAME, umur simpan lot, dan rotasi gudang FIFO, merujuk Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Penerapan Sistem FIFO dan Rotasi Stok Gudang dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Penerapan Sistem FIFO dan Rotasi Stok Gudang dalam praktik pelumasan sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Penerapan Sistem FIFO dan Rotasi Stok Gudang serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: FIFO First-In, First-Out; manajemen rotasi lot pelumas (Stachowiak &amp; Batchelor (2014), Bab 3)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Menumpuk pengiriman baru di depan drum lama (LIFO) sehingga stok lama terbuang.</li>
+    <li>Analisis praktis Penerapan Sistem FIFO dan Rotasi Stok Gudang ketika membaca datasheet teknis maupun kondisi sistem nyata.</li>
+    <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>FIFO First-In, First-Out; manajemen rotasi lot pelumas (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2859,15 +2859,15 @@
   </details>
   <details>
   <summary><h3>E. Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus teknis subbab E: Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas — bertumpu pada parameter dan batasan dari referensi bab ini.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas dalam kerangka akumulasi biodiesel FAME, umur simpan lot, dan rotasi gudang FIFO, merujuk Bhushan (2013), Bab 2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mampu membedakan kriteria teknis pada Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas dan menerapkannya sesuai acuan referensi bab ini.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang lingkup bahasan Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas serta kaitannya dengan keandalan pelumas cair.</li>
-    <li>Besaran, istilah, atau kode acuan inti: Peta seri: Buku 73 (Stribeck) → 74 (Minyak) → 75 (Gemuk) → 76 (EHD) → 78 (Uji Bekas) → 81 (Diagnosis) (Bhushan (2013), Bab 2)..</li>
-    <li>Batasan aplikasi lapangan dan cara menghindari kekeliruan: Mengulang materi hidrodinamik penuh atau diagnosis minyak bekas tanpa berpindah ke buku rujukannya.</li>
+    <li>Tinjauan menyeluruh Penutup Terpadu: Menuju Gemuk, Film EHD, dan Uji Bekas sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi bukti teknis sesuai Bhushan (2013), Bab 2.</li>
+    <li>Penerapan pengambilan keputusan di bengkel agar sesuai spesifikasi peralatan dan mencegah salah aplikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Peta seri: Buku 73 (Stribeck) → 74 (Minyak) → 75 (Gemuk) → 76 (EHD) → 78 (Uji Bekas) → 81 (Diagnosis) (Bhushan (2013), Bab 2).</p>
@@ -2889,19 +2889,19 @@
 <h2>Daftar Pustaka</h2>
 <ul>
   <li>API 1509 (2026). <em>Engine Oil Licensing and Certification System (EOLCS)</em> (24th ed., Juli 2026; diamendemen September 2026). American Petroleum Institute. <a href="https://www.api.org/products-and-services/engine-oil/documents/api-1509-documents">API 1509 Documents</a>.</li>
-  <li>ASTM D92 (2024). <em>Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester</em>. ASTM International. <a href="https://www.scilab.co.il/methods/astm-d92/">SciLab ASTM D92</a>.</li>
-  <li>ASTM D97 (2024). <em>Standard Test Method for Pour Point of Petroleum Products</em>. ASTM International. <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
-  <li>ASTM D341 (2024). <em>Standard Practice for Viscosity-Temperature Equations and Charts for Liquid Petroleum or Hydrocarbon Products</em>. ASTM International. <a href="https://sensemore.io/tools/viscosity-temperature-calculator/">Sensemore ASTM D341</a>.</li>
-  <li>ASTM D445 (2024). <em>Standard Test Method for Kinematic Viscosity of Transparent and Opaque Liquids</em>. ASTM International. <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
-  <li>ASTM D664 (2024). <em>Standard Test Method for Acid Number of Petroleum Products by Potentiometric Titration</em>. ASTM International. <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
-  <li>ASTM D892 (2024). <em>Standard Test Method for Foaming Characteristics of Lubricating Oils</em>. ASTM International. <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
-  <li>ASTM D2270 (2024). <em>Standard Practice for Calculating Viscosity Index from Kinematic Viscosity at 40 °C and 100 °C</em>. ASTM International. <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
-  <li>ASTM D2896 (2024). <em>Standard Test Method for Base Number of Petroleum Products by Potentiometric Perchloric Acid Titration</em>. ASTM International. <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
-  <li>ASTM D3427 (2024). <em>Standard Test Method for Air Release Properties of Petroleum Oils</em>. ASTM International. <a href="https://spllabs.com/fuels-lubricants-tests/astm-d3427-air-release-properties/">SPL Labs ASTM D3427</a>.</li>
+  <li>ASTM D92. <em>Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester</em>. ASTM International.</li>
+  <li>ASTM D97. <em>Standard Test Method for Pour Point of Petroleum Products</em>. ASTM International.</li>
+  <li>ASTM D341. <em>Standard Practice for Viscosity-Temperature Equations and Charts for Liquid Petroleum or Hydrocarbon Products</em>. ASTM International.</li>
+  <li>ASTM D445. <em>Standard Test Method for Kinematic Viscosity of Transparent and Opaque Liquids (and Calculation of Dynamic Viscosity)</em>. ASTM International.</li>
+  <li>ASTM D664. <em>Standard Test Method for Acid Number of Petroleum Products by Potentiometric Titration</em>. ASTM International.</li>
+  <li>ASTM D892. <em>Standard Test Method for Foaming Characteristics of Lubricating Oils</em>. ASTM International.</li>
+  <li>ASTM D2270. <em>Standard Practice for Calculating Viscosity Index from Kinematic Viscosity at 40 °C and 100 °C</em>. ASTM International.</li>
+  <li>ASTM D2896. <em>Standard Test Method for Base Number of Petroleum Products by Potentiometric Perchloric Acid Titration</em>. ASTM International.</li>
+  <li>ASTM D3427. <em>Standard Test Method for Air Release Properties of Petroleum Oils</em>. ASTM International.</li>
   <li>Bhushan, B. (2013). <em>Introduction to Tribology</em> (2nd ed.). John Wiley &amp; Sons. ISBN 978-1-119-94453-9.</li>
   <li>Hamrock, B. J., Schmid, S. R., &amp; Jacobson, B. O. (2004). <em>Fundamentals of Fluid Film Lubrication</em> (2nd ed.). CRC Press. ISBN 978-0-8247-5371-9.</li>
   <li>Hutchings, I., &amp; Shipway, P. (2017). <em>Tribology: Friction and Wear of Engineering Materials</em> (2nd ed.). Butterworth-Heinemann. ISBN 978-0-08-100910-9.</li>
-  <li>ISO 3448 (1992). <em>Industrial liquid lubricants — ISO viscosity classification</em>. ISO. <a href="https://standards.iteh.ai/catalog/standards/iso/e9caa03f-3efe-43a4-9428-9cde3a6f0722/iso-3448-1992">iTeh Standards ISO 3448:1992</a>.</li>
+  <li>ISO 3448 (1992). <em>Industrial liquid lubricants — ISO viscosity classification</em>. International Organization for Standardization. <a href="https://standards.iteh.ai/catalog/standards/iso/e9caa03f-3efe-43a4-9428-9cde3a6f0722/iso-3448-1992">iTeh Standards ISO 3448:1992</a>.</li>
   <li>SAE J300 (2024). <em>Engine Oil Viscosity Classification</em> (J300_202405, diterbitkan 8 Mei 2024). SAE International. <a href="https://www.sae.org/standards/j300_202405-engine-oil-viscosity-classification">SAE International J300_202405</a>.</li>
   <li>SAE J306 (2019). <em>Automotive Gear Lubricant Viscosity Classification</em> (J306_201902). SAE International. <a href="https://www.sae.org/standards/j306_201902-automotive-gear-lubricant-viscosity-classification">SAE International J306_201902</a>.</li>
   <li>Stachowiak, G. W., &amp; Batchelor, A. W. (2014). <em>Engineering Tribology</em> (4th ed.). Elsevier / Butterworth-Heinemann. ISBN 978-0-12-397047-3.</li>
