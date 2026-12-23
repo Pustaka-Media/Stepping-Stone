@@ -17,8 +17,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Spektrum antarmuka lokal meliputi tombol fisik, lampu indikator, selektor, stacklight, dan HMI mini</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Inventarisasi seluruh perintah operator harian di mesin</li>
+    <li>Tetapkan fungsi keselamatan/darurat ke perangkat keras fisik (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>HMI mesin (5–10 inci), pushbutton mekanis, pilot lamp, dan selector switch.</p>
@@ -42,8 +42,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbandingan rentang kendali (span of control), kedalaman histori, dan frekuensi interaksi</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Fokuskan HMI mesin pada kontrol langsung, setup lokal, dan pemulihan gangguan cepat</li>
+    <li>Serahkan laporan produksi lintas-shift ke MES/SCADA (Buku 21 & 55) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Span of control (1 mesin vs seluruh pabrik), layar Level 1–4, dan siklus pandang.</p>
@@ -67,8 +67,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kepatuhan prinsip dasar antarmuka perangkat listrik mesin sesuai IEC 60204-1:2016</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Evaluasi bahaya sentuh listrik dan salah pencet pada panel</li>
+    <li>Pastikan tindakan operator selalu menghasilkan respons mesin yang dapat diprediksi (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tujuan keselamatan, keandalan respons kontrol, dan kemudahan servis.</p>
@@ -92,8 +92,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aturan warna, huruf, simbol, dan navigasi yang seragam di seluruh halaman HMI</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tentukan latar netral abu-abu redup agar alarm berwarna langsung menonjol</li>
+    <li>Kunci jenis huruf sans-serif dan ukuran minimum tiap level teks (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>HMI Philosophy, Style Guide, dan pustaka objek (faceplate) standar.</p>
@@ -117,8 +117,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Desain berpusat pada tugas nyata operator (task-centered design)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Wawancarai operator dan amati siklus kerja satu shift</li>
+    <li>Hitung informasi wajib pada setiap fase operasi (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Skenario operasi: startup, steady-state, changeover, troubleshooting, shutdown.</p>
@@ -142,8 +142,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kesepahaman terminologi antara insinyur kontrol, mekanik, dan operator lantai produksi</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Cantumkan istilah baku di lembar awal manual operasi mesin</li>
+    <li>Beri definisi singkat satu kalimat untuk setiap label layar (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Faceplate, alarm banner, acknowledge (ACK), shelving, dan stacklight.</p>
@@ -173,8 +173,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Makna fungsional warna hijau, putih, merah, hitam, kuning, dan biru</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Cocokkan fungsi kontrol dengan IEC 60204-1:2016 Klausul</li>
+    <li>1 Tabel (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hijau/putih (Start/ON), hitam/abu/putih (Stop/OFF normal), merah di atas kuning (khusus E-stop), biru (Reset/Wajib).</p>
@@ -198,8 +198,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Konvensi warna merah (bahaya/stop), kuning (peringatan), hijau (siap/jalan), biru (instruksi), putih (daya)</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pilih tegangan kerja standar panel (umumnya 24 VDC)</li>
+    <li>Sediakan tombol uji lampu (lamp test) untuk memastikan tidak ada LED mati (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kontak lampu uji (lamp test), laju kedip alarm, dan sudut pandang LED.</p>
@@ -223,8 +223,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan sakelar terkunci kunci (key selector) untuk mode terbatas</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tetapkan posisi tengah (0) sebagai Netral/Off bila memakai sakelar 3 posisi</li>
+    <li>Gunakan sakelar berkunci untuk mode pemeliharaan atau bypass sensor (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Posisi 2-arah/3-arah, maintained vs spring-return, dan key-operated switch.</p>
@@ -248,8 +248,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemisahan zona darurat, zona operasi rutin, dan zona penyetelan</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Kelompokkan tombol sejenis (mis. Start/Stop satu motor) secara berdekatan</li>
+    <li>Beri jarak lega dan pelindung tepi di sekitar tombol berisiko tinggi (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pitch tombol (≥40–50 mm untuk bersarung tangan), bezel pelindung, dan orientasi baca.</p>
@@ -273,8 +273,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Indeks proteksi permukaan panel (IP65) dan kejelasan ukiran teks</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Gunakan pelat label terukir/bersekrup alih-alih stiker kertas biasa</li>
+    <li>Pastikan gasket pintu panel memenuhi rating debu/air lingkungan kerja (minimal IP54/IP65) (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Label grafoply/lamicoid, kelas proteksi IP65, dan kontras teks.</p>
@@ -304,8 +304,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemetaan status mesin secara cepat tanpa harus mendekati layar HMI</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Letakkan Merah di tingkat paling atas (bahaya/stop darurat/fault)</li>
+    <li>Letakkan Kuning di tengah (peringatan/tunggu bahan) (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tower light 3–5 tingkat, lampu LED melingkar 360°, dan visibilitas jarak jauh.</p>
@@ -329,8 +329,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembedaan kondisi belum diakui (berkedip) dan sudah diakui/stabil (menyala terus)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pakai nyala stabil hijau untuk operasi normal</li>
+    <li>Pakai kedip sedang kuning untuk peringatan pra-alarm (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Steady ON, slow flash (1 Hz), fast flash (2–4 Hz).</p>
@@ -354,8 +354,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keseimbangan antara daya tembus suara di ruang bising dan pencegahan kelelahan pendengaran</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Ukur tingkat kebisingan latar area mesin (mis. 78 dB(A))</li>
+    <li>Atur nada alarm sekitar +10 hingga +15 dB(A) di atas latar (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tingkat tekanan suara dB(A) pada 1 m, tombol silence/mute audio.</p>
@@ -379,8 +379,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemeriksaan garis pandang 360° dari koridor operator dan meja pengawas</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Berdiri di jalur lintasan utama operator sekitar mesin</li>
+    <li>Pastikan stacklight tidak tertutup pipa, rak, atau kerangka konveyor (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tinggi pasang H (~2,0–2,5 m dari lantai), sudut bebas pandang, dan getaran tiang.</p>
@@ -404,8 +404,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Konsistensi respon lintas mesin agar operator tidak perlu menghafal aturan berbeda</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Definisikan tepat 5–6 status utama mesin</li>
+    <li>Petakan tiap status ke warna lampu, pola kedip, dan status buzzer (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks status (Normal, Standby, Warning, Fault, E-stop).</p>
@@ -435,8 +435,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggabungan Level 1 (Ikhtisar) dan Level 2 (Unit) agar navigasi tidak terlalu dalam</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Buat 1 layar Beranda (Overview) yang memuat status keseluruhan dan angka kunci</li>
+    <li>Sediakan tab langsung ke halaman Kontrol, Alarm, Resep, dan Diagnostik I/O (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Level 1 Ikhtisar, Level 2 Kontrol Sub-unit, Level 3 Faceplate/Setup, Level 4 Diagnostik.</p>
@@ -460,8 +460,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembagian layar menjadi 3 zona: atas (status/alarm), tengah (konten), bawah (menu)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Kunci header atas untuk menampilkan nama mesin, mode (Auto/Manual), jam, dan banner alarm terbaru</li>
+    <li>Sisakan area tengah luas untuk grafik dan kontrol utama (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Header bar (~12% tinggi), work area (~76%), navigation bar (~12%).</p>
@@ -485,8 +485,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jarak aman (dead zone) antar tombol dan konfirmasi untuk perintah destruktif</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Konversi ukuran fisik ke piksel memakai rumus px = mm × PPI / 25,</li>
+    <li>Pada layar 7 inci 800×480 px (133 PPI), lebar 12–15 mm setara 62–78 px (atau 80–100 px pada 1024×600 px) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ukuran target sentuh minimum (≥12–15 mm fisik), padding ≥4 mm, dan dialog konfirmasi.</p>
@@ -510,8 +510,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penampilan konsisten status, mode (Auto/Man), setpoint, nilai aktual (PV), dan interlock</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Buat 1 templat faceplate baku per jenis perangkat (motor, heater, katup)</li>
+    <li>Saat ikon disentuh di layar, buka pop-up di sisi yang tidak menutupi indikator utama (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>PV (Process Value), SP (Setpoint), MV/Output, dan indikator interlock.</p>
@@ -535,8 +535,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perlindungan parameter kritis dari perubahan tidak sengaja saat produksi berlangsung</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Izinkan Operator hanya melihat status, mengganti resep disetujui, dan ACK alarm</li>
+    <li>Kunci kalibrasi sensor serta PID tuning untuk level Teknisi/Admin (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Level akses RBAC dasar (Operator, Maintenance, Admin) dan auto-logout.</p>
@@ -566,8 +566,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Alasan mengapa tampilan 3D berkilau dan pipa hijau terang menurunkan kecepatan deteksi masalah</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Gunakan latar abu-abu muda/sedang dengan saturasi rendah</li>
+    <li>Gambar kondisi normal dengan warna netral (putih/abu tua) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Latar netral (abu-abu), garis proses gelap, dan warna sorot alarm (merah/kuning).</p>
@@ -591,8 +591,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemilihan huruf sans-serif tegas dengan angka rata lebar (tabular numerals)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Ukur jarak pandang tipikal operator ke layar HMI</li>
+    <li>Tetapkan ukuran teks angka utama jauh lebih besar dari label bantu (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tinggi karakter minimum (≈ 1/200 jarak baca), sans-serif, dan satuan jelas.</p>
@@ -616,8 +616,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kemudahan mengenali posisi nilai aktual terhadap batas alarm tinggi dan rendah</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tampilkan nilai aktual bersama penanda setpoint (segitiga)</li>
+    <li>Gambar pita batas aman normal sehingga operator tak perlu menghafal angka (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Moving analog indicator, rentang normal (pita biru/abu), dan penanda Hi/Lo.</p>
@@ -641,8 +641,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengaturan kecerahan (cd/m²), sudut kemiringan layar, dan lapisan anti-glare</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Periksa arah lampu langit-langit atau jendela terhadap permukaan layar</li>
+    <li>Miringkan panel atau pasang anti-glare film bila tampak pantulan tajam (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Luminans layar (nits), lapisan matte anti-glare, dan tudung pelindung cahaya.</p>
@@ -666,8 +666,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Menggabungkan perbedaan warna dengan bentuk ikon, posisi, dan teks eksplisit</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Bedakan prioritas alarm tidak hanya lewat warna, tetapi juga bentuk (segitiga merah kritis, persegi kuning sedang)</li>
+    <li>Tambahkan teks singkat seperti 'HI', 'LO', 'TRIP' (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Double coding (warna + bentuk + teks), simbol segitiga/persegi/lingkaran.</p>
@@ -697,8 +697,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Zona pandang nyaman di bawah garis mata agar leher tidak cepat lelah</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tempatkan layar utama sedikit di bawah garis mata rata-rata operator berdiri</li>
+    <li>Letakkan tombol sering ditekan di kisaran tinggi siku hingga dada (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tinggi layar (~1,3–1,6 m), tinggi tombol (~0,9–1,3 m), sudut pandang −15°.</p>
@@ -722,8 +722,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penempatan panel di area pandang langsung terhadap titik kerja mesin</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pastikan operator dapat melihat area kerja mesin sambil menekan tombol kontrol</li>
+    <li>Sisakan ruang bebas di depan panel agar pintu kabinet tidak menabrak mesin lain (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Garis pandang ke titik bahaya, radius ayun pintu panel, dan jarak jangkau lengan.</p>
@@ -747,8 +747,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengaturan kepadatan visual supaya fokus tetap terjaga di kondisi tertekan</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Kelompokkan data per subsistem fisik (mis. Pengumpan, Pemanas, Pemotong)</li>
+    <li>Sisakan ruang kosong antar kelompok sebagai pemisah alami (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Chunking informasi, kepadatan layar (≤5–7 kelompok data), dan whitespace.</p>
@@ -772,8 +772,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga tingkat kesadaran situasional: persepsi, pemahaman, dan proyeksi masa depan</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tampilkan tren 15–30 menit terakhir di samping angka tekanan/suhu penting</li>
+    <li>Beri indikator arah laju perubahan (↑ atau ↓) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tren singkat (sparkline), panah arah laju (naik/turun), dan estimasi waktu penuh.</p>
@@ -797,8 +797,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keselarasan antara tata letak fisik mesin (kiri-ke-kanan) dengan posisi di layar</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Susun gambar alur proses di layar searah dengan aliran bahan fisik mesin</li>
+    <li>Tampilkan perubahan warna/animasi singkat saat perintah diterima PLC (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Umpan balik seketika (<200 ms), pemetaan spasial kiri-ke-kanan, dan undo/cancel.</p>
@@ -828,8 +828,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kriteria ISA-18.2: jika tidak ada respon operator yang diharapkan, jangan jadikan alarm</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tinjau setiap pesan mesin: tanyakan 'Apa yang harus dilakukan operator?'</li>
+    <li>Bila tidak ada aksi nyata, pindahkan pesan ke Event Log atau status biasa (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Alarm (butuh aksi + ada konsekuensi), peringatan/advisory, dan event log.</p>
@@ -853,8 +853,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Distribusi sehat agar mayoritas alarm tidak semuanya dicap Kritis</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Evaluasi konsekuensi (keselamatan, produk cacat, kerusakan mesin) dan waktu respons</li>
+    <li>Batasi alarm prioritas tertinggi hanya untuk kondisi bahaya segera (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Critical/High/Medium/Low, matriks konsekuensi × waktu tersedia.</p>
@@ -878,8 +878,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyetelan selisih mati (hysteresis) dan jeda tunda sebelum alarm muncul</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Jika nilai sensor berfluktuasi di sekitar batas, tambahkan deadband (mis. 2–5%)</li>
+    <li>Tambahkan on-delay (mis. 1–3 detik) untuk gangguan transien singkat yang wajar (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Deadband (hysteresis), on-delay timer t_d, dan chattering alarm.</p>
@@ -903,8 +903,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengganti kode angka kriptik dengan kalimat ringkas berbahasa Indonesia jelas</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Sebutkan nama bagian mesin yang dikenali operator secara fisik</li>
+    <li>Jelaskan kondisi abnormalnya secara spesifik (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Struktur teks: [Kode] [Unit/Tag] – [Kondisi] – [Aksi operator].</p>
@@ -928,8 +928,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan log alarm sederhana untuk mengidentifikasi 5 alarm paling sering muncul (bad actors)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Hitung jumlah alarm yang terjadi selama satu shift normal</li>
+    <li>Urutkan 5 alarm paling sering muncul (bad actors) (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bad actor alarms, laju alarm per 10 menit, dan kondisi flood.</p>
@@ -959,8 +959,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penampilan 1–2 alarm paling kritis atau terbaru beserta hitungan total aktif</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Sisakan baris atas tetap untuk banner alarm di semua halaman</li>
+    <li>Urutkan tampilan berdasarkan prioritas tertinggi lalu waktu terbaru (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Alarm banner, badge jumlah aktif, dan tombol pintas menuju daftar alarm.</p>
@@ -984,8 +984,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kejelasan kapan gangguan sudah ditangani secara fisik dibanding hanya ditekan tombol ACK</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tampilkan alarm baru belum diakui dengan berkedip dan suara</li>
+    <li>Setelah ACK ditekan, hentikan kedip dan suara namun tetap tampilkan di daftar selama masih aktif (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Active Unack (berkedip), Active Ack (stabil), Returned/Cleared (normal).</p>
@@ -1009,8 +1009,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pencatatan timestamp kemunculan, waktu ACK, dan waktu pulih untuk analisis shift</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Sediakan tab 'Aktif' untuk fokus penanganan saat ini</li>
+    <li>Sediakan tab 'Histori' (mis. 500– (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Active alarm list, alarm history buffer, dan timestamp hh:mm:ss.</p>
@@ -1034,8 +1034,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Supresi otomatis berbasis mode operasi agar panel tidak ramai saat startup</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tandai alarm proses yang hanya bermakna saat mesin berjalan Auto</li>
+    <li>Nonaktifkan alarm tersebut otomatis ketika mode berubah ke Stop/Cleaning (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Alarm suppression by state (Stop/Idle/Setup) dan shelving sementara berbatas waktu.</p>
@@ -1059,8 +1059,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memangkas waktu downtime dengan menyajikan 3 langkah pemeriksaan aman tepat di depan operator</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pilih 10 alarm paling sering terjadi di mesin</li>
+    <li>Tulis maksimal 3–4 langkah pemeriksaan fisik singkat (termasuk peringatan keamanan) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Help pop-up, ceklist pemeriksaan 3 langkah, dan kode komponen.</p>
@@ -1090,8 +1090,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Warna jamur merah, latar kuning, penguncian mekanis, dan reset manual terpisah</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pasang tombol E-stop jamur merah berlatar kuning di titik operasi utama</li>
+    <li>Gunakan kontak NC yang membuka paksa langsung ke sirkuit keselamatan (bukan lewat HMI) (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>E-stop latching, latar kuning, direct opening action (NC), dan Stop Category 0/1.</p>
@@ -1115,8 +1115,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Posisi lepas (stop), posisi tengah (izin jalan), dan posisi tekan penuh akibat panik (stop)</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Terapkan enabling switch khusus ketika pintu pengaman dibuka dalam mode Setup/Teach</li>
+    <li>Izinkan gerak hanya saat ditekan stabil di posisi tengah (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>3-position enabling device (Off–On–Off) dan mode gerak lambat (low speed).</p>
@@ -1140,8 +1140,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Syarat penekanan serentak kedua tombol (window ≤0,5 s) dan pencegahan pengikatan satu tombol</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tempatkan dua tombol berjarak sehingga mustahil ditekan satu tangan atau siku</li>
+    <li>Wajibkan kedua tombol ditekan hampir serentak (umumnya selisih ≤0,5 s) (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Synchronism window (≤0,5 detik), pelindung antar tombol, dan pelepasan ulang.</p>
@@ -1165,8 +1165,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Interlock agar mode berbeda tidak pernah aktif bersamaan</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pastikan hanya satu mode yang sah aktif dalam satu waktu</li>
+    <li>Batasi akses mode Setup/Maintenance memakai kunci fisik atau otorisasi ketat (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Key selector switch, safe limited speed, dan perpindahan mode non-start.</p>
@@ -1190,8 +1190,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengurangan godaan bypass sensor karena operator langsung tahu titik penyebab interlock</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Buat 1 halaman 'Status Keselamatan' yang mencantumkan seluruh pintu, E-stop, dan tirai cahaya</li>
+    <li>Sorot jelas komponen mana yang terbuka/terhalang (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Interlock summary screen, status pintu/tirai cahaya, dan reset syarat aman.</p>
@@ -1221,8 +1221,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemisahan blok memori baca-saja (status/PV), baca-tulis (SP/resep), dan alarm</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Kelompokkan seluruh tag HMI ke dalam satu struktur memori terdedikasi di PLC</li>
+    <li>Pisahkan tag perintah dari tag status balik (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Konvensi nama tag [Unit]_[Sinyal]_[Tipe], alamat register, dan satuan.</p>
@@ -1246,8 +1246,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Membedakan tag cepat (100–250 ms) dari angka lambat (1–2 s) agar CPU tidak jenuh</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Atur laju cepat (100–250 ms) hanya untuk tombol sesaat dan status motor utama</li>
+    <li>Atur suhu, penghitung shift, dan diagnostik di laju 500– (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Polling interval, update on change, dan beban komunikasi.</p>
@@ -1271,8 +1271,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pencegahan layar membeku menampilkan angka palsu seolah mesin masih aman berjalan</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Sediakan satu bit detak (heartbeat) yang di-toggle periodik antara PLC dan HMI</li>
+    <li>Bila detak beku >2 detik, tampilkan spanduk 'KOMUNIKASI TERPUTUS' (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Heartbeat bit, communication timeout, dan tanda kualitas data (#### / stale).</p>
@@ -1296,8 +1296,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembatasan input numerik (min/max clamp) langsung di antarmuka maupun di PLC</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Terapkan batas nilai minimum dan maksimum pada kolom input numerik HMI</li>
+    <li>Duplikasi pemeriksaan batas tersebut di dalam logika PLC sebagai pengaman akhir (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Range validation, confirmation read-back, dan satuan konsisten.</p>
@@ -1321,8 +1321,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Isolasi jaringan dan penyerahan desain SCADA/OEE ke Buku 21 dan Buku 55</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tentukan paket data minimum untuk sistem atas (Running/Idle/Fault, jumlah produk, kode alarm)</li>
+    <li>Ekspos dalam mode baca-saja dari PLC/gateway agar tidak mengganggu kontrol lokal (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tag ringkasan (status, count, alarm aktif), read-only export.</p>
@@ -1352,8 +1352,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kombinasi ikon universal dengan teks singkat untuk perintah utama</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Gunakan simbol sederhana bersudut tegas yang umum dikenal di industri</li>
+    <li>Hindari metafora abstrak yang hanya dipahami pembuat layar (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ikon Start, Stop, Pause, Reset, Warning (segitiga), dan Lamp Test.</p>
@@ -1377,8 +1377,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Konsistensi istilah dan penghindaran singkatan membingungkan</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Gunakan 1–3 kata kerja aktif untuk tombol perintah</li>
+    <li>Hindari singkatan internal tak baku (mis. 'RST_P_1') (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pola kata kerja: 'Mulai Siklus', 'Hentikan', 'Reset Alarm', 'Muat Resep'.</p>
@@ -1402,8 +1402,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengelolaan tabel string terpisah agar penerjemahan tidak merusak tata letak tombol</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Simpan seluruh teks layar dalam satu tabel teks terindeks</li>
+    <li>Sediakan ruang lebar tombol minimal 30% lebih longgar untuk bahasa yang kata-katanya lebih panjang (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Text table, margin panjang kata (+30%), dan tombol ganti bahasa cepat.</p>
@@ -1427,8 +1427,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kejelasan apakah teks pada tombol menunjukkan 'status saat ini' atau 'aksi jika ditekan'</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Hindari satu tombol berubah teks antara 'Hidup' dan 'Mati' tanpa indikator terpisah</li>
+    <li>Gunakan dua tombol jelas ('NYALAKAN' dan 'MATIKAN') untuk aksi penting (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dual-state button, label perintah eksplisit, dan indikator lampu terpisah.</p>
@@ -1452,8 +1452,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Checklist digital ringan bagi operator di akhir shift</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Identifikasi 3–5 tugas perawatan operator (bersih sensor, cek tekanan, isi pelumas)</li>
+    <li>Sertakan skema sederhana lokasi titik tersebut di halaman Bantuan HMI (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Halaman bantuan visual, foto resolusi ringan, dan checklist harian.</p>
@@ -1483,8 +1483,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus pada variabel yang benar-benar bisa dikendalikan atau ditindaklanjuti operator</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pilih maksimal 5 indikator utama untuk Beranda</li>
+    <li>Pastikan tiap angka langsung relevan dengan tindakan operator (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan aktual vs target, jumlah hasil baik, sisa waktu batch, status suhu.</p>
@@ -1508,8 +1508,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penempatan garis target/batas agar penyimpangan langsung terlihat secara visual</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pilih maksimal 1–2 variabel analog paling kritis (mis. suhu, tekanan, torsi)</li>
+    <li>Gambar garis target horizontal tipis sebagai acuan (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sparkline, jendela waktu 30 menit, garis SP dan garis batas alarm.</p>
@@ -1533,8 +1533,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan progress bar sederhana untuk memotivasi kestabilan ritme kerja</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Hitung target proporsional terhadap waktu berjalan shift</li>
+    <li>Tampilkan progress bar hasil aktual dan angka produk ditolak (reject) secara terpisah (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Target count, actual count, scrap count, dan progress bar.</p>
@@ -1558,8 +1558,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Membantu operator dan mekanik langsung menemukan hambatan berulang</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Catat waktu mulai dan selesai setiap mesin berhenti tidak terencana</li>
+    <li>Minta operator memilih alasan singkat (1 sentuhan tombol kategori) bila berhenti >2 menit (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Durasi stop terakhir, alasan henti, dan hitungan kejadian/shift.</p>
@@ -1583,8 +1583,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Menghindari penulisan memori flash berlebihan pada layar panel lokal</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Simpan data tren cepat di RAM atau buffer terbatas agar tidak merusak flash HMI</li>
+    <li>Batasi ekspor permanen harian ke sistem historian atau server MES (Buku 55) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Buffer FIFO lokal, siklus simpan, dan ekspor data ke MES/historian.</p>
@@ -1614,8 +1614,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tinjauan cepat sketsa layar bersama 2–3 operator berpengalaman</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Buat sketsa layar Beranda, Kontrol, Alarm, dan Resep</li>
+    <li>Minta operator menunjuk di mana mereka akan mencari informasi dan tombol untuk 5 skenario (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Wireframe, skenario tugas uji, dan daftar koreksi sebelum pengkodean.</p>
@@ -1639,8 +1639,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Uji skenario realistis: henti darurat, baca alarm, ubah resep, dan temukan sensor fault</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tulis 5–8 tugas nyata dari operasi harian hingga pemulihan alarm</li>
+    <li>Amati operator menyelesaikan tugas tanpa bantuan pemrogram (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Waktu penyelesaian tugas (detik), jumlah sentuhan, dan tingkat keberhasilan.</p>
@@ -1664,8 +1664,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengujian memakai perlengkapan pelindung diri (APD) yang wajib dipakai operator</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Minta operator menekan seluruh tombol fisik dan sentuh sambil memakai sarung tangan kerja</li>
+    <li>Periksa silau layar dari beberapa sudut berdiri saat seluruh lampu ruangan menyala (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sarung tangan kerja, pantulan lampu ruangan, dan uji dengar buzzer.</p>
@@ -1689,8 +1689,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Checklist objektif agar tidak ada halaman yang tertinggal memakai gaya lama</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Periksa setiap halaman menggunakan daftar periksa warna ISA-101 dan warna tombol IEC 60204-</li>
+    <li>Pastikan seluruh angka memiliki satuan SI dan batas input (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Audit konsistensi: warna, font, ukuran tombol, satuan, dan status alarm.</p>
@@ -1714,8 +1714,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Menangkap alarm palsu (bad actors) dan saran perbaikan teks dari pemakaian rutin</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tarik data 5 alarm paling sering muncul setelah 30 hari produksi</li>
+    <li>Kumpulkan catatan keluhan ringan dari operator tiap shift (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tinjauan 30 hari, log alarm aktif, dan revisi minor terkendali.</p>
@@ -1745,8 +1745,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kontrol versi agar penggantian unit layar rusak berlangsung cepat</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Simpan salinan file sumber yang dapat disunting (bukan hanya file terkompilasi) di repositori terpusat</li>
+    <li>Catat nomor seri, alamat IP/Node-ID, dan versi firmware layar (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>File proyek sumber, backup runtime, versi firmware, dan daftar tag.</p>
@@ -1770,8 +1770,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Panduan visual step-by-step yang langsung bisa dibaca saat operator baru bertugas</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Ringkas prosedur operasi dasar ke dalam 1 lembar bergambar</li>
+    <li>Cantumkan arti warna stacklight dan cara reset alarm aman (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>One-Point Lesson (OPL), tangkapan layar utama, dan langkah pemulihan.</p>
@@ -1795,8 +1795,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pencegahan goresan, buram akibat pelarut kimia, serta kebocoran debu/uap</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Bersihkan layar memakai kain lembut lembap dan sabun netral ringan</li>
+    <li>Hindari pelarut keras (aseton/thinner) atau semprotan air bertekanan langsung ke bezel (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kain mikrofiber, pembersih netral non-aseton, dan inspeksi seal bezel.</p>
@@ -1820,8 +1820,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Cek polaritas kabel, respons seluruh tombol, alarm, dan integritas E-stop</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Matikan daya dan terapkan prosedur keselamatan sebelum membuka pintu panel</li>
+    <li>Ganti komponen rusak sesuai spesifikasi tegangan dan rating IP sama (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Isolasi daya LOTO, uji kontinuitas tombol fisik, dan verifikasi alarm.</p>
@@ -1845,8 +1845,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Ketertelusuran penuh antara gambar elektrik, program PLC, proyek HMI, dan manual</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Verifikasi ketersediaan file backup HMI terbaru di server pabrik</li>
+    <li>Pastikan daftar komponen penting (tombol, LED, relay, layar) tercantum sebagai spare part (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dossier serah terima, tanda tangan operasi/teknik, dan daftar spare part.</p>
@@ -1876,8 +1876,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pengguna (operator berdiri bersarung tangan, kebisingan 76 dB(A), cahaya terang)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Catat seluruh input/output interaksi manusia (tombol, lampu, layar, buzzer)</li>
+    <li>Tetapkan kondisi lingkungan (debu tepung ringan, kelembapan sedang, pencahayaan atas) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Panel IP65, layar 7 inci anti-glare, 3 zona pemanas, 1 servo tarik, 1 konveyor.</p>
@@ -1901,8 +1901,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemisahan zona layar (atas), zona operasi harian (tengah), dan zona darurat (tepi kanan)</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tempatkan layar 7 inci di ketinggian ~1,40 m dengan sudut nyaman</li>
+    <li>Letakkan Start (hijau berbibir), Stop normal (hitam), Reset (biru), dan Key Selector (Auto/Man) serta E-stop (jamur merah berlatar kuning terpisah) pada baris rapi di bawah layar (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tinggi layar 1,40 m, tombol 1,10 m, stacklight 2,20 m (merah/kuning/hijau + buzzer).</p>
@@ -1926,8 +1926,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Halaman Beranda, Kontrol Manual, Resep, Alarm (Aktif/Histori), dan Diagnostik I/O</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tampilkan alur mesin kiri-ke-kanan pada Beranda (Infeed → Seal → Cutter → Outfeed)</li>
+    <li>Sertakan indikator analog bergerak untuk suhu 3 zona pemanas dan angka laju/hasil/reject (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Header status/alarm (12%), area proses (76%), bilah menu bawah 5 tombol lebar (12%).</p>
@@ -1951,8 +1951,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Contoh nyata: E-stop, pintu terbuka, pemanas tinggi/rendah, film putus, tekanan udara, motor overload</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Klasifikasikan tiap alarm (Kritis/Tinggi/Sedang/Rendah)</li>
+    <li>Tetapkan deadband dan on-delay agar bebas chattering (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tag alarm, prioritas, setpoint, deadband, delay (s), teks aksi operator.</p>
@@ -1976,8 +1976,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Evaluasi akhir 5 skenario operator dan penyerahan tag status/produksi/energi ke Buku 55</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Jalankan 5 skenario uji (Start, Stop, Fault Suhu, Ganti Resep, Reset E-stop) dengan operator menggunakan sarung tangan</li>
+    <li>Pastikan seluruh koreksi minor telah masuk ke arsip proyek HMI (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Uji skenario 5 tugas, checklist FAT panel, dan tautan ke Buku 55.</p>
@@ -2007,8 +2007,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Indikator hidup/mati disertai label fungsi mekanis dan nomor terminal kabel</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Kelompokkan tag sesuai slot modul fisik di dalam kabinet</li>
+    <li>Tampilkan nomor terminal (mis. X (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Status DI/DO, nilai analog mentah & skala teknik, serta alamat terminal.</p>
@@ -2032,8 +2032,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Indikator hijau (OK), kuning (Warning), merah (Offline/Bus-Off) untuk tiap perangkat</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Baca bit status NMT/Heartbeat dan TEC/REC dari PLC (hasil integrasi Buku 53)</li>
+    <li>Gambar kotak simpul sederhana berlabel nama unit (Servo 1, Pemanas 2, Gateway LIN) (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Node-ID status, error counter ringkas, dan waktu hilang kontak.</p>
@@ -2057,8 +2057,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Daftar langkah berurutan disertai syarat transisi aktif berikutnya</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pecah siklus utama menjadi 6–10 langkah bernomor jelas</li>
+    <li>Sorot langkah yang sedang aktif (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Step number, deskripsi aksi, dan syarat transisi tunggu (waiting condition).</p>
@@ -2082,8 +2082,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penampilan sisa jam menuju pelumasan atau penggantian pisau tanpa membuat alarm keras</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Catat jam operasi motor atau jumlah potongan pisau</li>
+    <li>Tampilkan peringatan informasi (biru/kuning lembut) ketika sisa waktu mendekati 50 jam (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Hour meter, cycle counter, interval servis, dan tombol konfirmasi reset PM.</p>
@@ -2107,8 +2107,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mempercepat dukungan teknis jarak jauh ketika pengguna melapor masalah</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Buat halaman Info sederhana berisi versi perangkat lunak dan nomor seri mesin</li>
+    <li>Cantumkan ID kontak dukungan teknis internal pabrik atau pembuat mesin (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Versi program PLC, versi proyek HMI, nomor seri mesin, dan tanggal komisioning.</p>
@@ -2138,8 +2138,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan pola bunyi terputus-putus (pulsa) yang tidak memicu kepanikan berlebih</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Gunakan pola nada lambat untuk peringatan bahan habis</li>
+    <li>Gunakan pola nada cepat dan tegas untuk bahaya/fault mesin (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi nada (500–2.500 Hz), duty cycle pulsa, dan level dB(A).</p>
@@ -2163,8 +2163,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan suara terarah lembut dipadukan dengan lampu kedip tinggi</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Padukan selalu setiap bunyi peringatan dengan lampu stacklight berkedip</li>
+    <li>Atur kekuatan suara cukup untuk radius tanggung jawab operator mesin tersebut (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Korelasi audio-visual, peredaman kebisingan latar, dan identifikasi sumber.</p>
@@ -2188,8 +2188,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penambahan bunyi klik lembut (beep) pada layar sentuh agar yakin input diterima</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Gunakan tombol mekanis berpegas tegas untuk kontrol sering dan tanpa melihat (blind operation)</li>
+    <li>Tambahkan umpan balik perubahan warna instan + bunyi bip singkat pada layar sentuh (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Actuation force tombol, travel distance, dan bunyi klik layar opsional.</p>
@@ -2213,8 +2213,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengaktifan ulang suara otomatis bila muncul alarm kritis baru</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pisahkan fungsi Silence Audio dari fungsi ACK/Reset Alarm</li>
+    <li>Pastikan munculnya alarm baru berprioritas lebih tinggi otomatis membunyikan kembali buzzer (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Re-trigger audio on new alarm, status lamp persistence.</p>
@@ -2238,8 +2238,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyesuaian kecil frekuensi dan durasi nada berdasarkan kondisi pantulan suara ruang</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-18.2-2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Ukur kebisingan latar saat seluruh mesin tetangga menyala penuh</li>
+    <li>Uji bunyi buzzer dari posisi terjauh area kerja operator (ANSI/ISA-18.2-2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Uji lapangan, level dB(A) latar, dan catatan kenyamanan operator.</p>
@@ -2269,8 +2269,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penguncian pintu kabinet, penonaktifan port tak terpakai, dan kebijakan USB resmi</li>
-    <li>Langkah penerapan praktis mengacu IEC 60204-1:2016</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Nonaktifkan atau kunci fisik port USB depan bila tidak diperlukan operator harian</li>
+    <li>Jangan izinkan pengisian daya ponsel operator dari port USB HMI (IEC 60204-1:2016)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kunci kabinet, USB port lockout, VLAN mesin terisolasi, dan audit log login.</p>
@@ -2294,8 +2294,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemeriksaan silang tombol fisik, tata letak layar, palet warna, dan rasionalisasi alarm</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Cek warna tombol, E-stop, dan IP panel sesuai IEC 60204-1:</li>
+    <li>Cek palet warna, hierarki layar, dan tipografi sesuai ANSI/ISA- (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks kepatuhan ringkas (Standar → Persyaratan → Bukti Verifikasi).</p>
@@ -2319,8 +2319,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tanda-tanda perlu migrasi ke integrasi MES/SCADA (multi-mesin, OEE, energi terpusat)</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Cek apakah manajer membutuhkan data gabungan lintas-lini dalam satu layar</li>
+    <li>Cek apakah perhitungan OEE otomatis dan konsumsi energi per unit mulai diperlukan (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Indikator batas: >1 mesin, histori >1 minggu, laporan shift otomatis.</p>
@@ -2344,8 +2344,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Anti-pola: layar penuh warna mencolok, alarm tanpa aksi, navigasi dalam, tanpa status interlock, tanpa backup</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Tinjau ulang desain terhadap 5 anti-pola utama sebelum rilis akhir</li>
+    <li>Ganti setiap anti-pola dengan praktik teruji yang dibahas di bab-bab sebelumnya (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Lima anti-pola desain HMI dan koreksi praktisnya.</p>
@@ -2369,8 +2369,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyerahan paket tag bersih (status, produksi, reject, downtime, alarm) menuju Buku 55</li>
-    <li>Langkah penerapan praktis mengacu ANSI/ISA-101.01-2015</li>
-    <li>Pengawasan mutu lapangan serta langkah verifikasi cepat sebelum serah terima</li>
+    <li>Pastikan seluruh panel fisik, stacklight, layar HMI, dan alarm telah lulus uji FAT</li>
+    <li>Pastikan daftar tag ringkasan (status mesin, jumlah baik/cacat, kode alarm) terdokumentasi rapi (ANSI/ISA-101.01-2015)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Paket data siap MES, OEE dasar, dan monitoring energi (Buku 55).</p>
@@ -2389,7 +2389,7 @@
 
 <h2>Daftar Pustaka Utama</h2>
 <ul>
-  <li>International Society of Automation (ISA). (2016). <em>ANSI/ISA-18.2-2016 — Management of Alarm Systems for the Process Industries</em>. ISA. <a href="https://processcontrolguide.com/isa-18-2-alarm-management/">https://processcontrolguide.com/isa-18-2-alarm-management/</a></li>
-  <li>International Society of Automation (ISA). (2015). <em>ANSI/ISA-101.01-2015 — Human Machine Interfaces for Process Automation Systems</em>. ISA. <a href="https://www.techincresearch.com/post/isa-101-hmi-design-explained">https://www.techincresearch.com/post/isa-101-hmi-design-explained</a></li>
-  <li>IEC. (2016). <em>IEC 60204-1:2016 — Safety of machinery: Electrical equipment of machines — Part 1: General requirements</em> (serta AMD1:2021). International Electrotechnical Commission. <a href="https://www.idec.com/en-eu/solutions/safety/law/iso-iec/iec60204">https://www.idec.com/en-eu/solutions/safety/law/iso-iec/iec60204</a></li>
+  <li>International Society of Automation (ISA). (2016). <em>ANSI/ISA-18.2-2016 — Management of Alarm Systems for the Process Industries</em>. ISA. <a href="https://www.isa.org/standards-and-publications/isa-standards/isa-standards-committees/isa18">https://www.isa.org/standards-and-publications/isa-standards/isa-standards-committees/isa18</a></li>
+  <li>International Society of Automation (ISA). (2015). <em>ANSI/ISA-101.01-2015 — Human Machine Interfaces for Process Automation Systems</em>. ISA. <a href="https://www.isa.org/standards-and-publications/isa-standards/isa-standards-committees/isa101">https://www.isa.org/standards-and-publications/isa-standards/isa-standards-committees/isa101</a></li>
+  <li>IEC. (2016). <em>IEC 60204-1:2016 — Safety of machinery: Electrical equipment of machines — Part 1: General requirements</em> (serta AMD1:2021). International Electrotechnical Commission. <a href="https://cdn.standards.iteh.ai/samples/103808/4a7e421d8a614886a504a6e95bf138fb/IEC-60204-1-2016-AMD1-2021.pdf">https://cdn.standards.iteh.ai/samples/103808/4a7e421d8a614886a504a6e95bf138fb/IEC-60204-1-2016-AMD1-2021.pdf</a></li>
 </ul>
