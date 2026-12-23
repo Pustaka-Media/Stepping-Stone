@@ -157,10 +157,10 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Melatih penentuan zona abrasi berat dari perbandingan kekerasan partikel terhadap tiga jenis permukaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih penentuan zona abrasi berat dari perbandingan kekerasan partikel terhadap tiga jenis permukaan.</p>
-  <h4>Poin bahasan</h4><p>Pasir kuarsa (900 HV) melawan baja lunak (200 HV), baja sedang (450 HV), dan baja karburasi (800 HV).</p>
+  <h4>Poin bahasan</h4><p>Kerak oksida besi (600 HV) melawan kuningan (130 HV), baja tahan karat austenitik (220 HV), dan baja perkakas D2 (750 HV).</p>
   <h4>Definisi &amp; notasi</h4><p>Ambang praktis H_a/H_m di atas 1,2 memisahkan zona pengikisan cepat dari zona tahan abrasi (Bhushan, 2013, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung H_a/H_m untuk tiap pasangan lalu tandai status &#x27;Kikis Berat&#x27; bila lebih dari 1,2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Baja lunak: 900/200 = 4,50 (berat); baja sedang: 900/450 = 2,00 (berat); baja karburasi: 900/800 = 1,125 (rendah/aman!). Latihan: Hitung rasio H_a/H_m bila partikel kaca (550 HV) masuk ke bushing perunggu (120 HV).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kuningan: 600/130 = 4,62 (berat); SS 304: 600/220 = 2,73 (berat); baja perkakas D2: 600/750 = 0,80 (rendah/aman!). Latihan: Hitung rasio H_a/H_m bila partikel kaca (550 HV) masuk ke bushing perunggu (120 HV).</p>
   <h4>Batas Cakupan</h4><p>Perbandingan kekerasan awal tanpa model patah getas.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 2.C dengan tiga angka konkret.</p>
   <h4>Kesalahan umum</h4><p>Menganggap menaikkan kekerasan baja dari 200 ke 450 HV sudah aman melawan pasir kuarsa.</p>
@@ -204,7 +204,7 @@
   <h4>Poin bahasan</h4><p>Micropitting (tampilan buram abu-abu) vs Macropitting (lubang kawah jelas 0,5–2 mm).</p>
   <h4>Definisi &amp; notasi</h4><p>Pitting merupakan kegagalan lelah permukaan klasik pada kontak menggelinding-luncur di mana tekanan kontak melampaui batas ketahanan lelah permukaan atau pelumas terlalu tipis (Hutchings dan Shipway, 2017, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa garis pitch roda gigi: lubang kecil di awal siklus menandakan pemakaian berat atau viskositas oli kurang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bantalan rol berbeban dinamis C/P = 5 memiliki umur lelah L10 sekitar 125 juta putaran (dengan pangkat rol 10/3 ≈ 213 juta putaran); begitu retak pitting pertama muncul, getaran dan suara langsung melonjak! Latihan: Mengapa menaikkan viskositas oli sedikit sering menekan munculnya micropitting?</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada rasio beban dinamis C/P = 5, bantalan bola (p = 3) memiliki umur lelah L10 = 5³ = 125 juta putaran, sedangkan bantalan rol (p = 10/3) mencapai 5^(10/3) ≈ 214 juta putaran; begitu retak pitting pertama muncul, getaran dan suara langsung melonjak! Latihan: Mengapa menaikkan viskositas oli sedikit sering menekan munculnya micropitting?</p>
   <h4>Batas Cakupan</h4><p>Diagnosis permukaan; hitungan umur bantalan L10 ada di Elemen Mesin.</p>
   <h4>Keterkaitan</h4><p>Menjadi contoh batas Archard Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pitting gigi sebagai akibat karat air tanpa memeriksa tekanan kontak.</p>
@@ -440,7 +440,7 @@
   <h4>Poin bahasan</h4><p>Cek N → m → Pa → m³ → ubah ke mm³ (× 10⁹).</p>
   <h4>Definisi &amp; notasi</h4><p>Membiasakan konversi 1 m³ = 10⁹ mm³ dan 1 GPa = 10⁹ Pa saling menghilangkan angka sembilan nol secara rapi sehingga salah ketik mudah tertangkap (Hutchings dan Shipway, 2017, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis W (N), L (m), H (GPa) → langsung peroleh V dalam mm³ = (K·W·L) / H_GPa!</p>
-  <h4>Contoh &amp; latihan</h4><p>Rumus praktis cepat: karena 10⁹/10⁹ saling menghapus, K = 10⁻⁴, W = 100 N, L = 1.000 m, H = 2 GPa langsung memberi V = 10/2 = 5 mm³! Latihan: Verifikasi V untuk K = 2×10⁻⁶, W = 500 N, L = 4.000 m, H = 1 GPa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rumus praktis cepat: karena 10⁹/10⁹ saling menghapus, K = 3×10⁻⁵, W = 200 N, L = 5.000 m, H = 1,5 GPa langsung memberi V = (3×10⁻⁵ × 200 × 5.000)/1,5 = 20 mm³! Latihan: Verifikasi V untuk K = 2×10⁻⁶, W = 500 N, L = 4.000 m, H = 1 GPa.</p>
   <h4>Batas Cakupan</h4><p>Trik penyederhanaan satuan SI yang sangat berguna.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan perbandingan laju aus spesifik Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Salah mengira 1 m³ = 10⁶ mm³ sehingga hasil mm³ meleset 1.000 kali lebih kecil.</p>
@@ -997,7 +997,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Substitusi K, W, L, dan H ke dalam rumus V = K·W·L/H.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Substitusi K, W, L, dan H ke dalam rumus V = K·W·L/H.</p>
-  <h4>Poin bahasan</h4><p>V = (5×10⁻⁶ × 1.200 × 542.867) / 10⁹.</p>
+  <h4>Poin bahasan</h4><p>V(m³) = (5×10⁻⁶ × 1.200 × 542.867) / 10⁹ = 3,257×10⁻⁶ m³ = 3.257 mm³ (atau pakai H = 1,0 GPa langsung dalam mm³).</p>
   <h4>Definisi &amp; notasi</h4><p>Menggunakan penyederhanaan praktis V(mm³) = K·W·L/H(GPa) mempercepat perhitungan sekaligus meminimalkan kesalahan pangkat nol (Stachowiak dan Batchelor, 2014, Bab 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung pembilang K×W×L terlebih dahulu, lalu bagi dengan H dalam GPa untuk langsung memperoleh mm³.</p>
   <h4>Contoh &amp; latihan</h4><p>Pembilang: 5×10⁻⁶ × 1.200 × 542.867 = 3.257,2 → dibagi H = 1,0 GPa menghasilkan V = 3.257 mm³ (≈ 3,26 cm³)! Periksa kewajaran: dengan K = 5×10⁻⁶ (pelumasan kurang baik/batas), volume aus memang cukup besar. Latihan: Hitung V bila pelumasan diperbaiki hingga K turun menjadi 5×10⁻⁷.</p>
