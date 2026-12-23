@@ -4,7 +4,7 @@
 
 <p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal | <strong>Rumpun:</strong> Tribologi dan Pelumasan | <strong>Buku:</strong> 81</p>
 
-<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas diagnosis lapangan masalah pelumasan (panas berlebih, foaming, kontaminasi air dan partikulat ISO 4406, salah pilih pelumas, serta pola kerusakan fisik), studi kasus praktis pada bantalan gelinding, kotak roda gigi, rantai, poros, dan bantalan luncur, pemilihan pelumas nyata (base oil, viskositas ISO 3448, aditif, dan kompatibilitas), penentuan interval ganti oli, penyusunan catatan pemeliharaan pelumasan (lubrication chart), penanganan darurat, adaptasi lingkungan ekstrem, serta audit sederhana. Metode uji laboratorium dan interpretasi tren berada di Buku 78. Buku ini secara tegas <strong>tidak</strong> membahas manajemen pemeliharaan aset lengkap (Manajemen Perawatan dan RCM), predictive maintenance sebagai program organisasi (Perawatan Prediktif dan Condition Monitoring), dan tidak membahas perancangan sistem pelumasan sentral.</p>
+<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas diagnosis lapangan masalah pelumasan (panas berlebih, foaming, kontaminasi air dan partikulat ISO 4406, salah pilih pelumas, serta pola kerusakan fisik), studi kasus praktis pada bantalan gelinding, kotak roda gigi, rantai, poros, dan bantalan luncur, pemilihan pelumas nyata (base oil, viskositas ISO 3448, aditif, dan kompatibilitas), penentuan interval ganti oli, penyusunan catatan pemeliharaan pelumasan (lubrication chart), penanganan darurat, adaptasi lingkungan ekstrem, serta audit sederhana. Metode uji laboratorium dan interpretasi tren berada di Buku 78, sedangkan pengujian standar ASTM (pin-on-disk, four-ball, Timken, D130, D892) dibahas di Buku 80. Buku ini secara tegas <strong>tidak</strong> membahas manajemen pemeliharaan aset lengkap (Manajemen Perawatan dan RCM), predictive maintenance sebagai program organisasi (Perawatan Prediktif dan Condition Monitoring), dan tidak membahas perancangan sistem pelumasan sentral.</p>
 
 <p><strong>Daftar Rujukan Utama:</strong></p>
 <ul>
@@ -74,7 +74,7 @@
   <p><strong>Catatan:</strong> Memberikan navigasi 18 bab diagnosis lapangan dan pemilihan pelumas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan alur dari diagnosis masalah (panas, busa, kontaminasi), studi kasus komponen, hingga chart pelumasan.</p>
-  <h4>Poin bahasan</h4><p>Empat blok: gejala & diagnosis (Bab 1-5), studi kasus komponen (Bab 6-10), pemilihan pelumas & interval ganti (Bab 11-14), soal, lubrication chart & studi kasus terpadu (Bab 15-18).</p>
+  <h4>Poin bahasan</h4><p>Lima blok: gejala &amp; diagnosis (Bab 1-5), studi kasus komponen (Bab 6-8), pemilihan pelumas, interval &amp; lubrication chart (Bab 9-10), katalog kesalahan &amp; bank soal (Bab 11-13), serta troubleshooting, darurat, lingkungan ekstrem, audit &amp; studi kasus terpadu (Bab 14-18).</p>
   <h4>Definisi &amp; notasi</h4><p>Fokus utama: tindakan praktis di lapangan berbasis prinsip tribologi dan standar ISO 4406 serta ISO 3448.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pahami gejala panas, busa, dan kontaminasi. Langkah 2: pelajari karakteristik bantalan, gigi, rantai, dan poros. Langkah 3: susun jadwal dan pemilihan pelumas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: saat gearbox panas dan berbusa, alur buku memandu pemeriksaan level, viskositas, lalu kebocoran udara isap. Latihan: sebutkan batas cakupan yang bukan milik Buku 81 (kunci: metode uji lab tren di Buku 78, RCM/PdM organisasi, dan desain pelumasan sentral).</p>
@@ -372,7 +372,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: foto komponen rusak sebelum dibersihkan. Langkah 2: cocokkan pola dengan keempat mekanisme. Langkah 3: tetapkan koreksi sebelum pemasangan unit baru.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: menyimpan foto kerusakan dalam log pemeliharaan mencegah masalah yang sama terulang di tahun berikutnya. Latihan: mengapa komponen rusak jangan dicuci dulu sebelum difoto (kunci: warna oli, serpihan, dan jejak karat memberi petunjuk akar masalah).</p>
   <h4>Batas Cakupan</h4><p>Penutup bagian diagnosis Bab 1-5.</p>
-  <h4>Keterkaitan</h4><p>Transisi ke studi kasus komponen Bab 6-9. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 11-14.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke studi kasus komponen Bab 6-8. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 11-14.</p>
   <h4>Kesalahan umum</h4><p>Mencuci bersih komponen rusak sebelum difoto sehingga bukti awal akar masalah hilang.</p>
   </details>
 </details>
@@ -1116,7 +1116,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: petakan titik pelumasan yang berisiko menetes ke jalur makanan. Langkah 2: wajibkan sertifikasi H1 dan pisahkan grease gun khusus H1. Langkah 3: catat dalam audit keamanan pangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: memakai grease gun berwarna putih khusus H1 mencegah tercampurnya gemuk industri biasa ke mesin pengemas makanan. Latihan: mengapa grease gun food-grade tidak boleh dipakai bergantian dengan gemuk standar (kunci: menghindari kontaminasi silang pelumas non-H1).</p>
   <h4>Batas Cakupan</h4><p>Pengantar praktis standar food-grade.</p>
-  <h4>Keterkaitan</h4><p>Aplikasi industri makanan dan minuman. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-4 & 7-8.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi industri makanan dan minuman. Sumber: Stachowiak & Batchelor (2013), Engineering Tribology, ed. ke-4, Bab 2-4 & 7-8; NSF H1 (Nonfood Compounds Registration Guidelines).</p>
   <h4>Kesalahan umum</h4><p>Memakai pelumas H2 pada rantai terbuka tepat di atas ban berjalan bahan pangan.</p>
   </details>
   <details>
