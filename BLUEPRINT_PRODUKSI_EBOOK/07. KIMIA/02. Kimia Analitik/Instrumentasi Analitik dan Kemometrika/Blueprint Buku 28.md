@@ -352,7 +352,7 @@
 <h4>Definisi &amp; notasi</h4><p>Galat kasar: penyimpangan akibat kesalahan operasional nyata (tumpahan, salah injeksi) yang wajib diinvestigasi sebelum dihapus.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jangan menghapus pencilan hanya karena menaikkan $s$. Cek catatan instrumen, kromatogram, dan log suhu terlebih dahulu. Bila terdapat drift linier, gunakan koreksi drift atau sertakan dalam presisi jangka panjang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Dari 6 injeksi standar (100,1; 100,3; 99,8; 100,0; 100,2; 84,5), nilai 84,5 hanya boleh dibuang bila terkonfirmasi adanya gelembung udara pada vial. Latihan: Gambarkan dampak drift +0,5%/jam pada 10 pembacaan berurutan.</p>
-<h4>Batas Cakupan</h4><p>Pengujian outlier parametrik umum tidak dibahas mendalam di sini. Sumber: JCGM 100:2008; Miller & Miller, 2018 (merujuk konteks statistik analitik).</p>
+<h4>Batas Cakupan</h4><p>Pengujian outlier parametrik umum tidak dibahas mendalam di sini. Sumber: JCGM 100:2008; Eurachem/CITAC QUAM, 2012.</p>
 <h4>Keterkaitan</h4><p>Berhubungan dengan jaminan mutu data harian sebelum masuk ke bagan kendali Bab 10.</p>
 <h4>Kesalahan umum</h4><p>Menghapus titik data secara statistik semata untuk memperkecil angka ketidakpastian laporan.</p>
 </details>
@@ -514,8 +514,7 @@
 <h4>Definisi &amp; notasi</h4><p>$\nu_{\text{eff}} = \frac{u_c^4(y)}{\sum_{i=1}^N \frac{u_i^4(y)}{\nu_i}}$ dengan $u_i(y) = |c_i| u(x_i)$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung pembilang $u_c^4$ dan jumlahkan suku $u_i^4/\nu_i$ (suku dengan $\nu_i = \infty$ bernilai 0). Bulatkan ke bawah $\nu_{\text{eff}}$ ke bilangan bulat lalu cari $t_{0{,}95;\nu_{\text{eff}}}$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: $u_1 = 3{,}0$ ($\nu_1 = 4$) dan $u_2 = 4{,}0$ ($\nu_2 = \infty$). $u_c = 5{,}0$, $u_c^4 = 625$. $\nu_{\text{eff}} = 625 / (81/4) = 30{,}9 \approx 30$, sehingga $t_{0{,}95;30} = 2{,}04$ (bukan 2,78!). Latihan: Ulangi jika $u_1 = 4{,}0$ dan $u_2 = 3{,}0$.</p>
-<h4>Batas Cakupan</h4><p>Hanya diperlukan jika satu komponen ber-$
-u$ kecil mendominasi anggaran. Sumber: JCGM 100:2008.</p>
+<h4>Batas Cakupan</h4><p>Hanya diperlukan jika satu komponen berderajat kebebasan ($\nu$) kecil mendominasi anggaran. Sumber: JCGM 100:2008.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan Bab 4.D (t-Student) dengan pelaporan resmi Bab 8.C.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan $\nu = n - 1$ dari eksperimen terkecil saja sehingga $k$ menjadi terlalu besar secara berlebihan.</p>
 </details>
@@ -580,7 +579,7 @@ u$ kecil mendominasi anggaran. Sumber: JCGM 100:2008.</p>
 <h4>Poin bahasan</h4><p>Penetapan PDF tiap masukan $X_i$; pembangkitan $M$ sampel acak (umumnya $10^5$–$10^6$ iterasi); evaluasi $y_r = f(x_{1,r}, \dots, x_{N,r})$; ekstraksi rata-rata, $u(y)$, dan interval cakupan 95%.</p>
 <h4>Definisi &amp; notasi</h4><p>Interval cakupan 95% simetris: kuantil ke-2,5% dan ke-97,5% dari distribusi hasil simulasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Lakukan simulasi di Python/R atau add-in spreadsheet. Bila $M = 10^5$, rata-rata hasil simulasi memberi taksiran $y$, simpangan bakunya memberi $u(y)$, dan kuantil memberi rentang 95% tanpa perlu $k$ atau $\nu_{\text{eff}}$.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: $C = m / V$ dengan $m \sim \mathcal{N}(100{,}0; 0{,}2)$ dan $V \sim \text{Uniform}(99{,}9; 100{,}1)$ menghasilkan histogram keluaran agak datar di puncak dengan $u(y) = 2{,}08$ mg/L (sesuai GUM). Latihan: Sebutkan 3 keuntungan Monte Carlo dibanding metode turunan parsial.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: $C = 1000 \cdot m / V$ dengan $m \sim \mathcal{N}(100{,}0; 0{,}05)$ mg dan $V \sim \text{Uniform}(99{,}5; 100{,}5)$ mL menghasilkan $C = 1000$ mg/L dengan histogram keluaran agak datar di puncak dan $u(y) = 2{,}93$ mg/L (sesuai GUM: $u_r = \sqrt{0{,}05^2 + (0{,}5/\sqrt{3})^2} = 0{,}293\%$). Latihan: Sebutkan 3 keuntungan Monte Carlo dibanding metode turunan parsial.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pembangkitan bilangan acak kriptografis atau teori konvergensi mendalam. Sumber: JCGM 101:2008.</p>
 <h4>Keterkaitan</h4><p>Pelengkap metode Kragten pada Bab 7.C.</p>
 <h4>Kesalahan umum</h4><p>Menjalankan terlalu sedikit iterasi (mis. $M = 200$) lalu melaporkan interval 95% yang tidak stabil.</p>
@@ -1132,7 +1131,7 @@ u$ kecil mendominasi anggaran. Sumber: JCGM 100:2008.</p>
 <h4>Poin bahasan</h4><p>RSS varians relatif, penentuan komponen terbesar, ekspansi $k = 2$, dan pembulatan dua angka penting.</p>
 <h4>Definisi &amp; notasi</h4><p>$u_r(c) = \sqrt{0{,}0257^2 + 0{,}0289^2 + 0{,}0019^2 + 0{,}150^2} = \sqrt{0{,}0240} = 0{,}155\%$.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kalikan $u_r(c)$ dengan $c = 0{,}1021$ mol/L untuk mendapat $u_c = 0{,}000158$ mol/L. Kalikan $k = 2$: $U = 0{,}000316$ mol/L → dibulatkan $0{,}00032$ mol/L.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Persentase kontribusi varians buret adalah $(0{,}150/0{,}155)^2 = 93{,}8\%$! Pelaporan akhir: **$0{,}1021 \pm 0{,}0003$ mol/L** ($k = 2$, ~95%). Latihan: Sarankan 2 langkah praktis paling efektif untuk menekan $U$ titrasi ini.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Persentase kontribusi varians buret adalah $(0{,}150/0{,}155)^2 = 93{,}8\%$! Pelaporan akhir (2 angka penting pada $U$): **$0{,}10210 \pm 0{,}00032$ mol/L** ($k = 2$, ~95%). Latihan: Sarankan 2 langkah praktis paling efektif untuk menekan $U$ titrasi ini.</p>
 <h4>Batas Cakupan</h4><p>Validasi penuh titrasi potensiometrik berada di luar cakupan. Sumber: Eurachem/CITAC QUAM, 2012.</p>
 <h4>Keterkaitan</h4><p>Menunjukkan kekuatan analisis Pareto (Bab 7.E) untuk optimasi laboratorium.</p>
 <h4>Kesalahan umum</h4><p>Menghabiskan waktu memperbaiki akurasi neraca padahal 93,8% varians berasal dari buret.</p>
