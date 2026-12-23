@@ -743,7 +743,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tentukan titik-titik patahan $x=j/(2\cdot 4^m)$; 2) Catat tanda kemiringan tiap suku pada selang $[x, x+1/(2\cdot 4^m)]$; 3) Jumlahkan tanda tersebut untuk mendapatkan gradien $W_m$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada selang $(0,1/8)$, semua tiga suku pertama ($k=0,1,2$) naik sehingga gradien $W_2$ bernilai $+3$; pada $(1/8,1/4)$, gradien $W_2$ adalah $1-1+1=+1$; latihan: hitung gradien $W_3$ pada $(3/32, 4/32)$.</p>
+  <p>Contoh: pada selang $(0,1/32)$, semua tiga suku pertama ($k=0,1,2$) naik sehingga gradien $W_2$ bernilai $+3$; pada $(1/32,2/32)$, gradien $W_2$ adalah $1+1-1=+1$; latihan: hitung gradien $W_3$ pada $(3/128, 4/128)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memanfaatkan fungsi $W_m$ sebagai alat intuitif sebelum bukti analitis di Bab 7.</p>
   <h4>Keterkaitan</h4>
@@ -1141,7 +1141,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bagi $[0,1]^2$ menjadi 4 kuadran; 2) Terapkan refleksi-diagonal $w_0(x,y)=(y/2,x/2)$ di kiri-bawah; 3) Terapkan translasi $w_1(x,y)=(x/2,(y+1)/2)$ dan $w_2(x,y)=((x+1)/2,(y+1)/2)$; 4) Terapkan $w_3(x,y)=((2-y)/2,(1-x)/2)$ di kanan-bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $H_1$, pusat kuadran dihubungkan $(1/4,1/4)\to(1/4,3/4)\to(3/4,3/4)\to(3/4,1/4)$; latihan: verifikasi titik keluar $w_0(1,1)$ bertemu titik masuk $w_1(0,0)$.</p>
+  <p>Contoh: pada $H_1$, pusat kuadran dihubungkan $(1/4,1/4)\to(1/4,3/4)\to(3/4,3/4)\to(3/4,1/4)$; latihan: verifikasi titik keluar $w_0(1,0)$ bertemu titik masuk $w_1(0,0)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas implementasi algoritma pengurutan basis data spasial (R-tree/index Hilbert) secara rinci.</p>
   <h4>Keterkaitan</h4>
@@ -1207,7 +1207,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tunjukkan $g:C\to[0,1]^2$ kontinu dan surjektif; 2) Pada setiap selang terhapus $(a_j,b_j)$ di $[0,1]\setminus C$, definisikan $f$ secara linier menghubungkan $g(a_j)$ ke $g(b_j)$; 3) Verifikasi kekontinuan $f$ di titik ujung $C$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada celah tengah $(1/3,2/3)$, $g(1/3)=(0,1)$ dan $g(2/3)=(1,0)$ sehingga $f$ meluncur lurus melintasi diagonal utama persegi; latihan: hitung $f(1/9)$ dan $f(2/9)$.</p>
+  <p>Contoh: pada celah tengah $(1/3,2/3)$, $g(1/3)=(1/2,1)$ dan $g(2/3)=(1/2,0)$ sehingga $f$ meluncur lurus vertikal membelah tengah persegi; latihan: hitung $f(1/9)$ dan $f(2/9)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Kurva Lebesgue tidak mengawetkan ukuran dan memiliki segmen garis lurus di bagian celah Cantor.</p>
   <h4>Keterkaitan</h4>
