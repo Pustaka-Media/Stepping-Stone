@@ -522,13 +522,13 @@
   <p><strong>Catatan:</strong> Subbab ini menguraikan sumber konflik sasaran antarbagian dan cara menyelesaikannya dengan ukuran kinerja, bukti, serta evaluasi konsekuensi. Fokusnya adalah keputusan yang transparan tanpa mengabaikan batas teknis dan mutu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun perbandingan alternatif berdasarkan kriteria lintas fungsi dan bobot yang jelas. Pembaca mampu menghitung nilai tertimbang serta memeriksa konsistensi aritmetika sebelum mengajukan keputusan.</p>
+  <p>Pembaca mampu memetakan konflik sasaran antarfungsi dan menyelesaikannya melalui analisis trade-off dua variabel (massa dan biaya) berbasis batas teknis defleksi yang terukur.</p>
   <h4>Poin bahasan</h4>
   <p>Konflik dapat timbul ketika pemasaran mengutamakan fitur dan waktu peluncuran, manufaktur menekankan kemudahan proses, kualitas menuntut kendali risiko, dan rantai pasok mempertimbangkan ketersediaan bahan. Tim sebaiknya merumuskan kriteria yang disepakati, mengumpulkan data dengan satuan dan sumber yang jelas, serta membandingkan alternatif sebelum menetapkan keputusan. Pembobotan membantu memperlihatkan kompromi, sedangkan batas keselamatan, regulasi, dan persyaratan wajib harus dipenuhi terlebih dahulu (Ulrich dkk., 2020).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konflik sasaran adalah keadaan ketika pencapaian satu ukuran kinerja berpotensi menurunkan ukuran lain. Dalam penilaian alternatif, wⱼ adalah bobot kriteria ke-j, xᵢⱼ adalah nilai alternatif ke-i pada skala 1 sampai 5, dan Vᵢ adalah nilai tertimbang alternatif; bobot merupakan bilangan tanpa satuan dan jumlahnya 1.</p>
+  <p>t = tebal dinding (mm); m = massa komponen (kg); B = biaya produksi per unit (Rp); δ = defleksi aktual akibat beban desain (mm); δ_izin = batas defleksi maksimum yang diperbolehkan (mm); Δm = selisih massa terhadap desain awal (kg); ΔB = selisih biaya terhadap desain awal (Rp).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nilai alternatif dihitung dengan Vᵢ = Σ(wⱼ × xᵢⱼ). Prosedur: pisahkan persyaratan wajib dari kriteria preferensi, tentukan kriteria dan bobot, nilai alternatif menggunakan bukti, hitung Vᵢ, uji perubahan bobot yang wajar, lalu catat keputusan dan risiko tersisa.</p>
+  <p>Langkah 1: Kumpulkan alternatif parameter desain beserta massa mᵢ, biaya Bᵢ, dan hasil uji/hitung defleksi δᵢ. Langkah 2: Saring hanya alternatif yang memenuhi syarat batas δᵢ ≤ δ_izin. Langkah 3: Hitung penghematan massa Δm = m_awal − mᵢ dan penghematan biaya ΔB = B_awal − Bᵢ (persentase = Δ ÷ nilai_awal × 100%) untuk menentukan titik kompromi terbaik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: konflik antara tim desain (menginginkan dinding aluminium 4,0 mm bermassa 2,4 kg) dan tim biaya (menginginkan dinding 2,5 mm bermassa 1,5 kg seharga Rp150.000 dibanding Rp240.000) diselesaikan melalui analisis trade-off dua variabel terhadap uji defleksi. Pengukuran menunjukkan tebal 3,0 mm menghasilkan massa 1,8 kg (hemat 0,6 kg dari desain awal), biaya Rp180.000 (hemat Rp60.000 per unit), dan defleksi 0,42 mm di bawah batas izin 0,50 mm. Latihan: hitung persentase penghematan massa dan biaya tahunan untuk produksi 2.000 unit bila tebal dinding diturunkan dari 5,0 mm (Rp300.000) menjadi 3,5 mm (Rp210.000) sambil tetap memenuhi batas defleksi.</p>
   <h4>Batas Cakupan</h4>
@@ -536,7 +536,7 @@
   <h4>Keterkaitan</h4>
   <p>Penyelesaian konflik memanfaatkan catatan keputusan dan pembagian wewenang yang dibahas pada Subbab C. Keputusan lintas fungsi yang cepat dan berbasis bukti mendukung rekayasa serempak pada Subbab E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menganggap selisih skor kecil sebagai bukti pasti bahwa satu alternatif lebih baik. Hindari dengan menguji sensitivitas bobot, menilai mutu data, dan memastikan persyaratan wajib dipenuhi oleh setiap alternatif.</p>
+  <p>Memilih alternatif paling murah atau paling ringan tanpa memverifikasi bahwa defleksi aktual δᵢ masih berada di bawah δ_izin.</p>
   </details>
   <details>
   <summary><h3>E. Rekayasa serempak (concurrent engineering) untuk memendekkan waktu luncur</h3></summary>
@@ -1140,13 +1140,13 @@
   <p><strong>Catatan:</strong> Subbab ini menetapkan gerbang awal untuk menolak konsep yang melanggar tuntutan wajib atau tidak layak secara fisik. Pemeriksaan menggunakan bukti terukur, asumsi desain yang dinyatakan, serta batas penerimaan yang diturunkan dari PDS.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menyusun daftar go/no-go yang dapat diuji dan menghitung pemeriksaan kelayakan dasar. Pembaca dapat membedakan kegagalan terhadap syarat wajib dari kelemahan relatif yang masih dapat dibandingkan.</p>
+  <p>Pembaca mampu menyaring konsep awal secara tegas menggunakan gerbang go/no-go terhadap tuntutan wajib (demands) batas massa dan dimensi geometris.</p>
   <h4>Poin bahasan</h4>
   <p>Tuntutan wajib harus dinyatakan sebagai kondisi lulus atau gagal yang terukur, misalnya kapasitas beban minimum 120 N atau massa maksimum 2,0 kg. Kelayakan fisik diperiksa melalui model sederhana yang sesuai, seperti keseimbangan gaya, tegangan, ruang pemasangan, sumber daya, dan batas proses manufaktur. Konsep yang gagal pada syarat keselamatan atau regulasi tidak boleh dipulihkan hanya karena memperoleh skor tinggi pada kriteria lain. Pemeriksaan awal ini melengkapi evaluasi sistematis dalam proses perancangan (Pahl dkk., 2007).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tuntutan wajib adalah kondisi biner yang harus dipenuhi konsep; gᵢ bernilai 1 jika syarat ke-i lulus dan 0 jika gagal. Tegangan normal σ = F/A, dengan F dalam N, luas penampang A dalam mm², dan σ dalam MPa karena 1 N/mm² = 1 MPa. Faktor keamanan n = σizin/σkerja, tak berdimensi; konsep lulus bila seluruh batas PDS dan faktor keamanan minimum yang ditetapkan terpenuhi.</p>
+  <p>m = massa total konsep (kg); m_maks = batas atas massa yang diizinkan (kg); L_lebar = lebar maksimum produk termasuk bagian menonjol (mm); L_pintu = lebar bersih bukaan pintu standar (mm); Δm = selisih lebih massa = m − m_maks (kg); ΔL = selisih lebih lebar = L_lebar − L_pintu (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) ubah setiap tuntutan wajib menjadi variabel ukur dan ambang lulus; (2) hitung respons fisik berdasarkan geometri dan beban; (3) hitung n = σizin/σkerja; (4) tetapkan go bila semua gᵢ = 1 dan n memenuhi ambang, selain itu no-go atau perlu revisi; (5) catat bukti, asumsi, dan ketidakpastian. Untuk penampang tarik sederhana, σkerja = F/A.</p>
+  <p>Langkah 1: Daftar seluruh tuntutan wajib kuantitatif dari PDS (misalnya m ≤ m_maks dan L_lebar ≤ L_pintu). Langkah 2: Uji setiap konsep satu per satu; status GO diberikan hanya bila seluruh tuntutan wajib terpenuhi. Langkah 3: Jika ada satu saja tuntutan wajib terlampaui (Δm lebih dari 0 atau ΔL lebih dari 0), beri status NO-GO dan catat besar pelanggarannya untuk arsip.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: penyaringan go/no-go untuk rangka pengangkat portabel menetapkan tuntutan wajib massa total tidak melebihi 18,0 kg dan lebar melewati pintu maksimal 750 mm. Konsep A (massa 16,4 kg, lebar 700 mm) lulus kedua syarat wajib. Konsep B (massa 19,2 kg, lebar 720 mm) gugur karena melampaui batas massa 1,2 kg. Konsep C (massa 15,8 kg, lebar 790 mm) gugur karena melampaui batas lebar pintu 40 mm. Latihan: saring tiga konsep troli lab dengan syarat wajib kapasitas beban minimal 120 kg dan jari-jari putar maksimal 600 mm.</p>
   <h4>Batas Cakupan</h4>
@@ -1154,7 +1154,7 @@
   <h4>Keterkaitan</h4>
   <p>Prasyaratnya ialah konsep alternatif dan tuntutan wajib yang telah diturunkan dari kebutuhan serta PDS. Konsep yang lolos diteruskan ke matriks Pugh pada subbab B, sedangkan konsep yang gagal dikembalikan untuk revisi atau dihentikan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai tegangan izin sebagai tegangan kerja atau mengabaikan satuan luas, sehingga faktor keamanan menjadi keliru. Hindari kesalahan dengan menuliskan F, A, satuan, dan urutan pembagian sebelum menetapkan keputusan.</p>
+  <p>Menggabungkan kriteria tuntutan wajib (go/no-go) ke dalam skor berbobot sehingga konsep yang melanggar batas fisik masih bisa lolos karena murah.</p>
   </details>
   <details>
   <summary><h3>B. Matriks penyaringan konsep Pugh (concept screening matrix) dengan datum</h3></summary>
@@ -1444,13 +1444,13 @@
   <p><strong>Catatan:</strong> Subbab ini menguraikan keselamatan melalui pengendalian bahaya pada sumbernya, perlindungan tidak langsung, dan peringatan. Urutan tindakan diprioritaskan agar peringatan tidak menjadi satu-satunya pengendalian risiko.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan pengendalian keselamatan langsung, tidak langsung, dan peringatan untuk suatu bahaya. Pembaca mampu menghitung tegangan nominal dan faktor keamanan sederhana pada elemen yang menerima beban.</p>
+  <p>Pembaca mampu membedakan penerapan keselamatan langsung, tidak langsung, dan peringatan serta menghitung jarak aman minimum pelindung berbasis waktu henti mesin.</p>
   <h4>Poin bahasan</h4>
   <p>Utamakan keselamatan langsung dengan menghilangkan bahaya atau mengurangi energi berbahaya melalui rancangan, misalnya membatasi gaya atau menutup bagian bergerak. Jika bahaya masih ada, gunakan perlindungan tidak langsung seperti pelindung fisik atau interlok; tambahkan peringatan yang mudah terlihat sebagai pelengkap, bukan pengganti perlindungan. Untuk penilaian awal elemen, hitung tegangan nominal dan bandingkan dengan kekuatan material yang sesuai, sambil mengakui bahwa konsentrasi tegangan dan beban dinamis memerlukan analisis lanjutan. Prinsip keselamatan dan evaluasi sistematis risiko perlu diterapkan sejak perancangan wujud (Pahl dkk., 2007; Ullman, 2018).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tegangan normal nominal σ adalah gaya aksial F dibagi luas penampang A, dengan σ dalam MPa, F dalam N, dan A dalam mm²; 1 MPa = 1 N/mm². Faktor keamanan n adalah rasio kekuatan luluh material σᵧ terhadap tegangan kerja σ, keduanya dalam MPa.</p>
+  <p>S_min = jarak aman minimum antara sensor/pelindung dan zona bahaya (mm); v = kecepatan uluran tangan pendekatan (mm/s, misalnya 1.600 mm/s); t = waktu henti total sistem pengaman dan rem (s); C = kelonggaran penetrasi tambahan berdasarkan resolusi sensor (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk batang berpenampang seragam, σ = F ÷ A dan n = σᵧ ÷ σ. Prosedur: identifikasi bahaya dan beban, pilih metode pengendalian langsung, tambahkan pelindung bila risiko tersisa, tetapkan peringatan yang sesuai, lalu hitung σ dan n untuk pemeriksaan awal. Nilai n yang diperlukan harus ditentukan berdasarkan standar, jenis beban, material, dan konsekuensi kegagalan.</p>
+  <p>Rumus jarak aman minimum: S_min = v × t + C. Langkah 1: Konversi kecepatan pendekatan ke mm/s dan ukur waktu henti total t = t_sensor + t_kontrol + t_rem. Langkah 2: Tambahkan faktor penetrasi C sesuai spesifikasi tirai cahaya. Langkah 3: Bandingkan jarak pasang aktual S_aktual terhadap S_min; jika S_aktual kurang dari S_min, tambahkan selisih S_min − S_aktual.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: sebuah mesin pemotong memiliki waktu henti total t = 0,25 s sejak tirai cahaya terputus. Menggunakan kecepatan uluran tangan standar v = 1,6 m/s (1.600 mm/s), jarak aman minimum pelindung adalah S_min = v × t + C = 1.600 × 0,25 + 100 = 500 mm (dengan kelonggaran penetrasi C = 100 mm). Desain awal menempatkan pelindung pada jarak 420 mm sehingga harus dimundurkan minimal 80 mm agar aman. Latihan: hitung jarak aman minimum bila waktu henti rem dipercepat menjadi 0,18 s dengan C = 100 mm.</p>
   <h4>Batas Cakupan</h4>
@@ -1458,20 +1458,20 @@
   <h4>Keterkaitan</h4>
   <p>Prasyaratnya adalah fungsi, material kandidat, dan beban yang diperkirakan dari konsep serta tata letak. Hasil pemeriksaan keselamatan membatasi orientasi dan jalur beban pada Subbab E, lalu diteruskan ke perancangan detail untuk verifikasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menyatakan produk aman hanya karena faktor keamanan nominal tinggi, padahal titik sambungan atau bagian bergerak masih berbahaya. Periksa bahaya pada seluruh sistem dan jangan menjadikan peringatan sebagai pengganti penghilangan bahaya atau pelindung.</p>
+  <p>Menempatkan pelindung cahaya berdasarkan ruang sisa rangka tanpa menghitung waktu henti rem aktual dan faktor penetrasi C.</p>
   </details>
   <details>
   <summary><h3>E. Penetapan pembagian ruang, orientasi komponen, dan jalur beban utama</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membahas penempatan komponen dalam ruang, orientasi yang mendukung fungsi dan perakitan, serta jalur perpindahan beban menuju penopang. Tata letak dinilai terhadap ruang kerja, akses, kekuatan, dan antarmuka.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan koordinat dan orientasi awal komponen dalam batas ruang yang ditetapkan. Pembaca mampu menghitung tegangan tarik nominal serta memeriksa kecocokan dimensi sederhana untuk tata letak awal.</p>
+  <p>Pembaca mampu memetakan pembagian ruang, jalur beban utama, reaksi tumpuan, dan momen lentur puncak pada struktur kantilever maupun bertumpu sederhana.</p>
   <h4>Poin bahasan</h4>
   <p>Bagi ruang produk menjadi zona fungsi, seperti zona masukan, pemrosesan, keluaran, dan pemeliharaan, lalu tempatkan komponen berdasarkan aliran fungsi serta akses. Orientasi perlu mendukung pemasangan, pengoperasian, pembuangan panas, dan inspeksi, tanpa mengganggu pelindung atau jalur servis. Jalur beban utama harus ditelusuri dari titik kerja menuju penopang agar sambungan dan elemen struktural yang menerima gaya dapat dikenali. Pemeriksaan geometri dan beban pada tahap ini menjadi dasar penyempurnaan wujud dan perancangan detail (Pahl dkk., 2007; Ulrich dkk., 2020).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian ruang adalah alokasi zona tiga dimensi bagi komponen, gerak, sambungan, dan akses. Koordinat x, y, z dinyatakan dalam mm; gaya F dalam N; luas penampang A dalam mm²; dan tegangan tarik nominal σ dalam MPa.</p>
+  <p>F = beban titik vertikal (N); L = panjang bentang atau lengan momen (m); R_A, R_B = gaya reaksi tumpuan vertikal (N); M_A = momen jepit pada tumpuan (N·m); M_maks = momen lentur puncak pada bentang (N·m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk susunan linier, panjang total awal Lₜ = ΣLᵢ + Σcⱼ, dengan Lᵢ panjang komponen dan cⱼ celah antarkomponen, semuanya dalam mm. Untuk batang jalur beban, σ = F ÷ A. Prosedur: tetapkan batas ruang, buat zona fungsi, tempatkan dan orientasikan komponen, tentukan celah servis serta perakitan, telusuri jalur beban ke penopang, lalu periksa dimensi dan tegangan nominal.</p>
+  <p>Kesetimbangan statis: ΣF_y = 0 dan ΣM = 0. Untuk kantilever berbeban ujung: R_A = F dan M_A = F × L. Untuk balok bertumpu sederhana sepanjang L dengan beban titik F di tengah bentang: R_A = R_B = F ÷ 2 dan M_maks = (F × L) ÷ 4.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: meja kerja kantilever sepanjang L = 1,2 m menahan beban titik F = 500 N di ujung bebas. Dari kesetimbangan gaya vertikal dan momen terhadap tumpuan A, diperoleh gaya reaksi R_A = 500 N ke atas dan momen jepit M_A = F × L = 500 × 1,2 = 600 N·m. Penambahan kaki penopang di ujung mengubah beban menjadi simetris dengan dua reaksi tumpuan masing-masing 250 N sehingga momen lentur puncak turun menjadi 150 N·m. Latihan: hitung reaksi tumpuan dan momen maksimum balok bertumpu sederhana sepanjang 2,0 m dengan beban titik 800 N di tengah bentang.</p>
   <h4>Batas Cakupan</h4>
@@ -1479,7 +1479,7 @@
   <h4>Keterkaitan</h4>
   <p>Prasyaratnya adalah tata letak awal, fungsi komponen, batas ruang, dan perkiraan beban. Hasilnya menutup prinsip dasar perancangan wujud dan menjadi masukan bagi perancangan detail serta evaluasi siklus hidup produk pada bagian berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menelusuri beban hanya pada komponen utama dan mengabaikan sambungan atau penopang yang meneruskan gaya. Periksa jalur beban secara berurutan dari titik kerja hingga struktur penyangga, kemudian verifikasi setiap antarmuka.</p>
+  <p>Menempatkan beban besar pada ujung kantilever tanpa meninjau besarnya momen jepit M_A = F × L atau tanpa mempertimbangkan kaki penopang tambahan.</p>
   </details>
 </details>
 
