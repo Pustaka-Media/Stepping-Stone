@@ -13,9 +13,10 @@
   <li><strong>[S3]</strong> Uicker, J. J., Jr., Pennock, G. R., &amp; Shigley, J. E. <em>Theory of Machines and Mechanisms</em> (5th ed.). Oxford University Press. (ISBN 978-0-19-026448-2).</li>
   <li><strong>[S4]</strong> Rattan, S. S. <em>Theory of Machines</em> (3rd ed., 2008). Tata McGraw-Hill. (Efek kopel giroskopik pada pesawat, kapal, mobil, dan sepeda motor).</li>
   <li><strong>[S5]</strong> Goldstein, H., Poole, C. P., &amp; Safko, J. L. <em>Classical Mechanics</em> (3rd ed., 2002). Addison-Wesley. (ISBN 978-0-201-65702-9; sudut Euler, heavy symmetrical top, nutasi).</li>
-  <li><strong>[S6]</strong> Greenwood, D. T. <em>Principles of Dynamics</em> (Prentice-Hall, 1987/1988) &amp; <em>Classical Dynamics</em> (Dover Publications, 1997; ISBN 978-0-486-69690-4).</li>
+  <li><strong>[S6]</strong> Greenwood, D. T. <em>Principles of Dynamics</em> (2nd ed., 1988). Prentice-Hall. (Bab 7–8: kinematika dan dinamika benda tegar, persamaan Euler, dan gerak giroskop).</li>
   <li><strong>[S7]</strong> Genta, G. <em>Dynamics of Rotating Systems</em> (2005/2007). Springer Science &amp; Business Media. (ISBN 978-0-387-20936-4 / 978-0-387-28687-7; efek giroskopik rotor dan diagram Campbell).</li>
-  <li><strong>[S8]</strong> Butikov, E. I. (2006). Precession and nutation of a gyroscope. <em>European Journal of Physics</em>. (Presesi terinduksi torsi, nutasi bebas torsi, dan redaman menuju presesi pseudo-reguler).</li>
+  <li><strong>[S8]</strong> Butikov, E. I. (2006). Precession and nutation of a gyroscope. <em>European Journal of Physics</em>, 27, 1071–1081. (Presesi terinduksi torsi, nutasi bebas torsi, dan redaman menuju presesi pseudo-reguler).</li>
+  <li><strong>[S9]</strong> Greenwood, D. T. <em>Classical Dynamics</em> (1997). Dover Publications. (ISBN 978-0-486-69690-4; analisis analitik gerak simetris bebas torsi dan sudut Euler).</li>
 </ul>
 
 <details>
@@ -29,7 +30,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengidentifikasi empat komponen inti giroskop gimbal dan menuliskan pasangan kinematis di antara masing-masing tautan.</p>
   <h4>Poin bahasan</h4>
-  <p>Struktur fisik rotor simetris aksial berinersia besar, poros penyangga dengan bantalan presisi, gimbal dalam (inner gimbal), gimbal luar (outer gimbal), dan rangka dasar (base frame) dengan tiga sumbu yang saling tegak lurus di satu titik pusat massa. Rujukan inti: [S1], [S3].</p>
+  <p>Struktur fisik rotor simetris aksial berinersia besar, poros penyangga dengan bantalan presisi, gimbal dalam (inner gimbal), gimbal luar (outer gimbal), dan rangka dasar (base frame) dengan tiga sumbu yang saling tegak lurus di satu titik pusat massa. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 1–3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rangka kaku 0 (dasar), gimbal luar 1, gimbal dalam 2, rotor 3; derajat kebebasan mekanisme ruang dihitung dengan kriteria mobilitas Kutzbach-Grübler $M = 6(n-1) - 5j_1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -45,13 +46,13 @@
   </details>
 
   <details>
-  <summary><h3>B. Tiga Sumbu Ortagonal: Sumbu Spin, Presesi, dan Momen</h3></summary>
+  <summary><h3>B. Tiga Sumbu Ortogonal: Sumbu Spin, Presesi, dan Momen</h3></summary>
   <p><strong>Catatan:</strong> Membedakan ketiga sumbu utama dalam analisis giroskopika standar teknik mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca dapat menetapkan triad kanan $(\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3)$ untuk sumbu spin, presesi, dan sumbu aplikasi kopel pada setiap konfigurasi mesin.</p>
   <h4>Poin bahasan</h4>
-  <p>Aturan tangan kanan untuk menentukan arah vektor kecepatan sudut spin $\boldsymbol{\omega}_s$, sumbu presesi $\boldsymbol{\Omega}_p$, dan sumbu torsi luar $\mathbf{M}$ pada bidang yang saling tegak lurus. Rujukan inti: [S1], [S3].</p>
+  <p>Aturan tangan kanan untuk menentukan arah vektor kecepatan sudut spin $\boldsymbol{\omega}_s$, sumbu presesi $\boldsymbol{\Omega}_p$, dan sumbu torsi luar $\mathbf{M}$ pada bidang yang saling tegak lurus. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 1–3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Vektor kecepatan sudut rotor $\boldsymbol{\omega}_s$ (rad/s), kecepatan sudut presesi $\boldsymbol{\Omega}_p$ (rad/s), torsi eksternal $\mathbf{M}$ ($\text{N}\cdot\text{m}$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -71,9 +72,9 @@
   <p><strong>Catatan:</strong> Menghitung parameter inersia utama yang menentukan kekuatan efek giroskopik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung momen inersia polar $I_s$ dan transversal $I_t$ untuk cakram pejal, silinder berongga, dan roda gila berpeling.</p>
+  <p>Pembaca mampu menghitung momen inersia polar $I_s$ dan transversal $I_t$ untuk cakram pejal, silinder berongga, dan roda gila berpelek.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan distribusi massa terhadap sumbu putar ($I_s = I_{zz}$) dan terhadap sumbu diameter ($I_t = I_{xx} = I_{yy}$); teorema sumbu sejajar Steiner untuk rotor yang ditopang kantilever pada jarak $\ell$. Rujukan inti: [S1], [S3].</p>
+  <p>Perbedaan distribusi massa terhadap sumbu putar ($I_s = I_{zz}$) dan terhadap sumbu diameter ($I_t = I_{xx} = I_{yy}$); teorema sumbu sejajar Steiner untuk rotor yang ditopang kantilever pada jarak $\ell$. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 1–3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Massa rotor $m$ (kg), jari-jari luar $R$ (m), jari-jari dalam $r$ (m), tebal aksial $h$ (m), jarak pusat massa ke tumpuan $\ell$ (m).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -95,13 +96,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menilai kelayakan asumsi kaku, simetri aksial, dan kesetimbangan statis-dinamis pada soal rekayasa nyata.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengabaian lenturan poros, gesekan kering di bantalan gimbal, massa gimbal dibandingkan massa rotor, serta kondisi penyetimbangan dinamis rotor agar pusat massa tepat di sumbu putar. Rujukan inti: [S1], [S3].</p>
+  <p>Pengabaian lenturan poros, gesekan kering di bantalan gimbal, massa gimbal dibandingkan massa rotor, serta kondisi penyetimbangan dinamis rotor agar pusat massa tepat di sumbu putar. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 1–3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio kekakuan poros, torsi gesek bantalan $M_f$ ($\text{N}\cdot\text{m}$), rasio massa gimbal terhadap rotor $m_g/m_r$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Model bebas gesekan memadai bila $M_f \ll |I_s \omega_s \Omega_p|$ dan deformasi sudut poros $\Delta\theta \ll \theta_{\text{presesi}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Giroskop meja belajar memiliki $I_s = 2,0\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, $\omega_s = 300\,\text{rad/s}$, dan $\Omega_p = 1,2\,\text{rad/s}$. Evaluasi apakah torsi gesek bantalan $M_f = 0,05\,\text{N}\cdot\text{m}$ boleh diabaikan.</p>
+  <p>Giroskop meja belajar memiliki $I_s = 2,0\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, $\omega_s = 300\,\text{rad/s}$, dan $\Omega_p = 1,2\,\text{rad/s}$. Evaluasi apakah torsi gesek bantalan $M_f = 0,05\,\text{N}\cdot\text{m}$ boleh diabaikan dengan ambang kriteria $M_f / M_g \lt  5\%$. → hasil: $M_g = 2,0\times 10^{-3} \cdot 300 \cdot 1,2 = 0,72\,\text{N}\cdot\text{m}$, sehingga $M_f / M_g = 0,05/0,72 \approx 6,9\% \ge 5\%$ (gesekan tidak boleh diabaikan).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas model elastisitas rotor lentur secara mendalam; batas tersebut diringkas pada Bab 18.</p>
   <h4>Keterkaitan</h4>
@@ -117,13 +118,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan aplikasi giroskop bebas (free gyro), giroskop laju (rate gyro), dan giroskop kendali momen (CMG).</p>
   <h4>Poin bahasan</h4>
-  <p>Karakteristik gerak tiga sumbu pada giroskop dua gimbal, keterbatasan pegas torsi pada rate gyro satu gimbal, dan mekanisme penguncian sumbu pada meja uji. Rujukan inti: [S1], [S3].</p>
+  <p>Karakteristik gerak tiga sumbu pada giroskop dua gimbal, keterbatasan pegas torsi pada rate gyro satu gimbal, dan mekanisme penguncian sumbu pada meja uji. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 1–3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Giroskop bebas (2 gimbal, 3 DOF rotasi), giroskop laju satu gimbal dengan kekakuan pegas torsi $k_t$ ($\text{N}\cdot\text{m/rad}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada rate gyro pegas linier di kesetimbangan tunak berlaku $k_t \theta = I_s \omega_s \Omega_{\text{input}} \implies \theta = \frac{I_s \omega_s}{k_t}\Omega_{\text{input}}$.</p>
+  <p>Klasifikasi mobilitas rotasi: giroskop bebas memiliki $3$ DOF rotasi (dua gimbal); giroskop laju satu gimbal memiliki $1$ DOF rotasi keluaran tertahan pegas (sudut kecil $\cos\theta \approx 1$; bentuk eksak dan sizing dibahas di Bab 9.C).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rancang konstanta pegas $k_t$ untuk rate gyro berspin $I_s \omega_s = 0,15\,\text{N}\cdot\text{m}\cdot\text{s}$ agar laju belok $\Omega_{\text{input}} = 0,5\,\text{rad/s}$ menghasilkan defleksi sudut $\theta = 5^\circ$.</p>
+  <p>Bandingkan jumlah derajat kebebasan (DOF) rotasi dari (a) giroskop bebas dua gimbal ($M=3$), (b) rate gyro satu gimbal ($M=2$ termasuk spin, $1$ sumbu ukur), dan (c) rotor tanpa gimbal pada bantalan tetap ($M=1$ hanya spin). Soal desain konstanta pegas $k_t$ dikerjakan di Bab 9.C.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas mekanika pengantar rate gyro satu gimbal; tidak masuk ke sistem kontrol elektronik tertutup atau navigasi inersia penuh.</p>
   <h4>Keterkaitan</h4>
@@ -139,7 +140,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengonversi satuan teknik praktis (rpm, kgf·m, derajat/s) ke SI secara bebas galat sebelum substitusi rumus.</p>
   <h4>Poin bahasan</h4>
-  <p>Konversi kecepatan putar $N$ (rpm) ke $\omega = \frac{2\pi N}{60}$ (rad/s), dimensi momentum sudut $[L] = \text{kg}\cdot\text{m}^2/\text{s} = \text{N}\cdot\text{m}\cdot\text{s}$, dan konsistensi dimensi kopel giroskopik $[M] = \text{N}\cdot\text{m}$. Rujukan inti: [S1], [S3].</p>
+  <p>Konversi kecepatan putar $N$ (rpm) ke $\omega = \frac{2\pi N}{60}$ (rad/s), dimensi momentum sudut $[L] = \text{kg}\cdot\text{m}^2/\text{s} = \text{N}\cdot\text{m}\cdot\text{s}$, dan konsistensi dimensi kopel giroskopik $[M] = \text{N}\cdot\text{m}$. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 1–3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Putaran $N$ (rpm), kecepatan sudut $\omega$ (rad/s), momen inersia $I$ ($\text{kg}\cdot\text{m}^2$), kopel $M$ ($\text{N}\cdot\text{m}$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -167,7 +168,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menuliskan vektor momentum sudut $\mathbf{H}_O$ untuk sistem partikel dan benda tegar simetris aksial.</p>
   <h4>Poin bahasan</h4>
-  <p>Penjumlahan kontribusi $\mathbf{r}_i \times m_i \mathbf{v}_i$ menjadi $\mathbf{H}_O = [\mathbf{I}_O]\boldsymbol{\omega}$, hubungan momentum sudut spin dengan simetri rotor, dan arti geometris garis kerja vektor $\mathbf{H}$. Rujukan inti: [S1], [S2], [S6].</p>
+  <p>Penjumlahan kontribusi $\mathbf{r}_i \times m_i \mathbf{v}_i$ menjadi $\mathbf{H}_O = [\mathbf{I}_O]\boldsymbol{\omega}$, hubungan momentum sudut spin dengan simetri rotor, dan arti geometris garis kerja vektor $\mathbf{H}$. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.1–18.3), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Posisi relatif $\mathbf{r}$ (m), kecepatan $\mathbf{v}$ (m/s), tensor inersia $[\mathbf{I}_O]$ ($\text{kg}\cdot\text{m}^2$), momentum sudut $\mathbf{H}_O$ ($\text{N}\cdot\text{m}\cdot\text{s}$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -189,7 +190,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi rasio $|\mathbf{H}_p| / |\mathbf{H}_s|$ untuk membenarkan aproksimasi giroskop cepat.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan $\mathbf{H}_s = I_s \boldsymbol{\omega}_s$ dengan $\mathbf{H}_p = I_t \boldsymbol{\Omega}_p$; syarat giroskop cepat $\omega_s \gg \Omega_p$ yang menghasilkan vektor $\mathbf{H} \approx \mathbf{H}_s$. Rujukan inti: [S1], [S2], [S6].</p>
+  <p>Perbandingan $\mathbf{H}_s = I_s \boldsymbol{\omega}_s$ dengan $\mathbf{H}_p = I_t \boldsymbol{\Omega}_p$; syarat giroskop cepat $\omega_s \gg \Omega_p$ yang menghasilkan vektor $\mathbf{H} \approx \mathbf{H}_s$. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.1–18.3), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio laju spin-presesi $\lambda = \omega_s / \Omega_p$, rasio inersia $\kappa = I_t / I_s$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -211,7 +212,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan operator turunan waktu relatif untuk menurunkan $\mathbf{M}_O = (\dot{\mathbf{H}}_O)_{\text{rel}} + \boldsymbol{\Omega} \times \mathbf{H}_O$.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan turunan vektor dalam kerangka inersial $(XYZ)$ dan kerangka berputar $(xyz)$ yang menempel pada gimbal; interpretasi fisis suku $\boldsymbol{\Omega} \times \mathbf{H}$ sebagai perubahan arah vektor momentum sudut. Rujukan inti: [S1], [S2], [S6].</p>
+  <p>Perbedaan turunan vektor dalam kerangka inersial $(XYZ)$ dan kerangka berputar $(xyz)$ yang menempel pada gimbal; interpretasi fisis suku $\boldsymbol{\Omega} \times \mathbf{H}$ sebagai perubahan arah vektor momentum sudut. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.1–18.3), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan sudut kerangka acuan gimbal $\boldsymbol{\Omega}$ (rad/s), turunan relatif $(\dot{\mathbf{H}})_{\text{rel}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -233,7 +234,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan fenomena presesi secara kualitatif dengan diagram vektor $\Delta\mathbf{H} = \mathbf{M}\,\Delta t$ sejajar dengan $\mathbf{a}_n = \mathbf{v}\times\boldsymbol{\Omega}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Kesejajaran antara gerak melingkar partikel ($\mathbf{F} = \boldsymbol{\Omega}\times m\mathbf{v}$) dan gerak presesi giroskop ($\mathbf{M} = \boldsymbol{\Omega}\times \mathbf{H}$), termasuk diagram selisih vektor $\mathbf{H}(t+\Delta t) - \mathbf{H}(t)$. Rujukan inti: [S1], [S2], [S6].</p>
+  <p>Kesejajaran antara gerak melingkar partikel ($\mathbf{F} = \boldsymbol{\Omega}\times m\mathbf{v}$) dan gerak presesi giroskop ($\mathbf{M} = \boldsymbol{\Omega}\times \mathbf{H}$), termasuk diagram selisih vektor $\mathbf{H}(t+\Delta t) - \mathbf{H}(t)$. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.1–18.3), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih momentum sudut $\Delta\mathbf{H}$, selang waktu kecil $\Delta t$, vektor momen impuls $\mathbf{M}\,\Delta t$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -255,7 +256,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan $\mathbf{H}_O = \text{konstan}$ untuk memprediksi orientasi poros giroskop bebas dalam ruang.</p>
   <h4>Poin bahasan</h4>
-  <p>Sifat kekakuan ruang (rigidity in space) ketika $\sum \mathbf{M}_O = \mathbf{0}$, demonstrasi dua gimbal ideal yang mengisolasi rotor dari gerak rangka dasar, serta implikasi apabila ada torsi gangguan kecil. Rujukan inti: [S1], [S2], [S6].</p>
+  <p>Sifat kekakuan ruang (rigidity in space) ketika $\sum \mathbf{M}_O = \mathbf{0}$, demonstrasi dua gimbal ideal yang mengisolasi rotor dari gerak rangka dasar, serta implikasi apabila ada torsi gangguan kecil. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.1–18.3), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Laju perubahan momentum sudut total $\dot{\mathbf{H}}_O = \mathbf{0}$, simpangan hanyut (drift rate) $\dot{\psi}_d$ akibat torsi residual.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -283,7 +284,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung salah satu dari empat variabel ($M, I_s, \omega_s, \Omega_p$) pada presesi tunak horizontal.</p>
   <h4>Poin bahasan</h4>
-  <p>Penurunan $M = I_s \omega_s \Omega_p$ dari teorema transportasi, analisis ketergantungan terbalik $\Omega_p \propto 1/\omega_s$ (makin cepat rotor berputar, makin lambat presesinya). Rujukan inti: [S1], [S2], [S5].</p>
+  <p>Penurunan $M = I_s \omega_s \Omega_p$ dari teorema transportasi, analisis ketergantungan terbalik $\Omega_p \propto 1/\omega_s$ (makin cepat rotor berputar, makin lambat presesinya). Rujukan inti: [S1] (Sec. 7/11, hlm. 558–560), [S2] (Sec. 18.3B), [S5] (Bab 5).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Torsi eksternal $M$ ($\text{N}\cdot\text{m}$), inersia spin $I_s$, spin $\omega_s$, presesi $\Omega_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -305,7 +306,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun komponen momen berat dan vektor kecepatan sudut total pada sudut nutasi konstan $\theta \neq 90^\circ$.</p>
   <h4>Poin bahasan</h4>
-  <p>Uraian kecepatan sudut presesi $\boldsymbol{\Omega}_p$ terhadap sumbu spin dan sumbu transversal, kesetimbangan momen gravitasi $M = mg\ell\sin\theta$, serta syarat munculnya faktor $\cos\theta$. Rujukan inti: [S1], [S2], [S5].</p>
+  <p>Uraian kecepatan sudut presesi $\boldsymbol{\Omega}_p$ terhadap sumbu spin dan sumbu transversal, kesetimbangan momen gravitasi $M = mg\ell\sin\theta$, serta syarat munculnya faktor $\cos\theta$. Rujukan inti: [S1] (Sec. 7/11, hlm. 558–560), [S2] (Sec. 18.3B), [S5] (Bab 5).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut kemiringan sumbu spin terhadap vertikal $\theta$ (rad atau derajat), lengan gravitasi $\ell$ (m), laju spin relatif $\dot{\phi}$ (rad/s).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -327,7 +328,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memprediksi arah belok sumbu rotor (kiri/kanan atau naik/turun) dengan metode dua vektor dan metode 'menuju torsi'.</p>
   <h4>Poin bahasan</h4>
-  <p>Aturan 'ujung vektor $\mathbf{H}$ mengejar ujung vektor momen $\mathbf{M}$', tabel empat kombinasi arah putar spin terhadap posisi pusat massa di depan atau belakang pivot. Rujukan inti: [S1], [S2], [S5].</p>
+  <p>Aturan 'ujung vektor $\mathbf{H}$ mengejar ujung vektor momen $\mathbf{M}$', tabel empat kombinasi arah putar spin terhadap posisi pusat massa di depan atau belakang pivot. Rujukan inti: [S1] (Sec. 7/11, hlm. 558–560), [S2] (Sec. 18.3B), [S5] (Bab 5).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tanda vektor $\mathbf{H}$ dan $\mathbf{M}$ terhadap sistem sumbu global $(X, Y, Z)$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -349,11 +350,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung dua nilai $\Omega_p$ (lambat dan cepat) serta mengidentifikasi nilai ambang spin minimum $\omega_{s,\min}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Persamaan kuadrat $I_t\cos\theta\,\Omega_p^2 - I_s\omega_s\,\Omega_p + mg\ell = 0$, makna fisis diskriminan non-negatif untuk kestabilan presesi tunak, dan pendekatan ekspansi binomial untuk akar lambat. Rujukan inti: [S1], [S2], [S5].</p>
+  <p>Persamaan kuadrat $I_t\cos\theta\,\Omega_p^2 - I_s\omega_s\,\Omega_p + mg\ell = 0$, makna fisis diskriminan non-negatif untuk kestabilan presesi tunak, dan pendekatan ekspansi binomial untuk akar lambat. Rujukan inti: [S1] (Sec. 7/11, hlm. 558–560), [S2] (Sec. 18.3B), [S5] (Bab 5).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Diskriminan $\Delta = (I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta$, laju presesi lambat $\Omega_{p1}$ dan cepat $\Omega_{p2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$; syarat nyata: $\omega_s \ge \frac{2}{I_s}\sqrt{I_t mg\\ell \cos\theta}$.</p>
+  <p>$\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$; syarat nyata: $\omega_s \ge \frac{2}{I_s}\sqrt{I_t mg\ell \cos\theta}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Gasing simetris dengan $I_s = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $I_t = 3\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,2\,\text{kg}$, $\ell=0,04\,\text{m}$, $\theta=30^\circ$, $\omega_s=200\,\text{rad/s}$. Hitung $\Omega_{p1}$ dan $\Omega_{p2}$, lalu bandingkan $\Omega_{p1}$ dengan rumus aproksimasi $mg\ell/(I_s\omega_s)$.</p>
   <h4>Batas Cakupan</h4>
@@ -371,7 +372,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memprediksi apakah poros giroskop akan naik atau turun saat presesi dipercepat atau diperlambat oleh gesekan.</p>
   <h4>Poin bahasan</h4>
-  <p>Prinsip 'melawan percepatan' (hurry the precession, it rises): mempercepat presesi menambah komponen torsi vertikal ke atas; gesekan pada engsel vertikal memperlambat presesi sehingga poros perlahan turun. Rujukan inti: [S1], [S2], [S5].</p>
+  <p>Prinsip 'melawan percepatan' (hurry the precession, it rises): mempercepat presesi menambah komponen torsi vertikal ke atas; gesekan pada engsel vertikal memperlambat presesi sehingga poros perlahan turun. Rujukan inti: [S1] (Sec. 7/11, hlm. 558–560), [S2] (Sec. 18.3B), [S5] (Bab 5).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Torsi gangguan vertikal $M_z$, perubahan energi potensial gravitasi $mg\ell\Delta(\cos\theta)$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -399,7 +400,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan urutan energi potensial gravitasi menjadi energi kinetik presesi dan spin saat giroskop dilepas tanpa kecepatan awal presesi.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada $t=0$ kecepatan presesi $\dot{\psi}=0$, sehingga gravitasi tidak langsung diimbangi kopel giroskopik; poros jatuh turun, momentum sudut presesi terbentuk, dan kopel giroskopik kemudian menarik poros naik kembali. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Pada $t=0$ kecepatan presesi $\dot{\psi}=0$, sehingga gravitasi tidak langsung diimbangi kopel giroskopik; poros jatuh turun, momentum sudut presesi terbentuk, dan kopel giroskopik kemudian menarik poros naik kembali. Rujukan inti: [S5] (Bab 5, heavy symmetrical top), [S6] (Bab 8), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut awal $\theta_0$, sudut jatuh maksimum $\theta_{\max}$, energi mekanik total $E = T + V$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -421,7 +422,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung frekuensi sudut nutasi $\omega_n$ dan periode getarannya untuk rotor simetris cepat.</p>
   <h4>Poin bahasan</h4>
-  <p>Linearisasi persamaan Euler di sekitar presesi tunak; perbandingan skala frekuensi $\omega_n \gg \Omega_p$ yang menjelaskan mengapa nutasi sering tampak sebagai getaran halus (shivering) berfrekuensi tinggi. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Linearisasi persamaan Euler di sekitar presesi tunak; perbandingan skala frekuensi $\omega_n \gg \Omega_p$ yang menjelaskan mengapa nutasi sering tampak sebagai getaran halus (shivering) berfrekuensi tinggi. Rujukan inti: [S5] (Bab 5, heavy symmetrical top), [S6] (Bab 8), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi sudut nutasi $\omega_n$ (rad/s), periode nutasi $T_n = 2\pi/\omega_n$ (s), rasio $\omega_n / \Omega_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -443,7 +444,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengklasifikasikan lintasan ujung poros sebagai kurva kuspa (cusps), simpul (loops), atau gelombang sinus (sinusoid).</p>
   <h4>Poin bahasan</h4>
-  <p>Pengaruh kecepatan presesi awal $\dot{\psi}_0$ terhadap tanda $\dot{\psi}$ pada puncak lintasan: $\dot{\psi}_0 = 0$ menghasilkan kuspa lancip, $\dot{\psi}_0 \lt  0$ (didorong melawan arah alami) menghasilkan simpul, dan $\dot{\psi}_0 \gt  0$ menghasilkan gelombang halus. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Pengaruh kecepatan presesi awal $\dot{\psi}_0$ terhadap tanda $\dot{\psi}$ pada puncak lintasan: $\dot{\psi}_0 = 0$ menghasilkan kuspa lancip, $\dot{\psi}_0 \lt  0$ (didorong melawan arah alami) menghasilkan simpul, dan $\dot{\psi}_0 \gt  0$ menghasilkan gelombang halus. Rujukan inti: [S5] (Bab 5, heavy symmetrical top), [S6] (Bab 8), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan sudut awal presesi $\dot{\psi}_0$, momentum sudut kanonik sumbu vertikal $p_\psi = I_t\dot{\psi}\sin^2\theta + I_s\omega_s\cos\theta$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -465,11 +466,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengestimasi besar amplitudo penurunan sudut $\Delta\theta$ serta waktu peluruhan getaran akibat gesekan.</p>
   <h4>Poin bahasan</h4>
-  <p>Hubungan amplitudo maksimum nutasi dengan kuadrat kebalikan spin ($\Delta\theta \propto 1/\omega_s^2$), peran gesekan bantalan gimbal dalam menyerap energi osilasi $\dot{\theta}$ sehingga gerak berubah menjadi pseudo-regular precession. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Hubungan amplitudo maksimum nutasi dengan kuadrat kebalikan spin ($\Delta\theta \propto 1/\omega_s^2$), peran gesekan bantalan gimbal dalam menyerap energi osilasi $\dot{\theta}$ sehingga gerak berubah menjadi pseudo-regular precession. Rujukan inti: [S5] (Bab 5, heavy symmetrical top), [S6] (Bab 8), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Amplitudo sudut $\Delta\theta$ (rad), konstanta peluruhan redaman $\zeta$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pelepasan dari diam pada $\theta_0 = 90^\\circ$: $\Delta\theta \approx \frac{2 I_t mg\ell}{(I_s\omega_s)^2}$.</p>
+  <p>Untuk pelepasan dari diam pada $\theta_0 = 90^\circ$: $\Delta\theta \approx \frac{2 I_t mg\ell}{(I_s\omega_s)^2}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung $\Delta\theta$ (dalam derajat) jika rotor bermassa $1\,\text{kg}$, $\ell = 0,08\,\text{m}$, $I_s = 3\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, $I_t = 2\times 10^{-3}\,\text{kg}\cdot\text{m}^2$ dilepas dari diam pada $\omega_s = 100\,\text{rad/s}$ lalu ulangi pada $\omega_s = 400\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
@@ -487,7 +488,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan nutasi giroskop kaku akibat torsi gravitasi, presesi bebas benda simetris (Bab 16), dan getaran lentur poros.</p>
   <h4>Poin bahasan</h4>
-  <p>Tabel pembeda sumber gaya pemulih (kopel giroskopik vs kekakuan lentur poros $EI$), ketergantungan frekuensi terhadap putaran spin, serta dampaknya pada umur bantalan. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Tabel pembeda sumber gaya pemulih (kopel giroskopik vs kekakuan lentur poros $EI$), ketergantungan frekuensi terhadap putaran spin, serta dampaknya pada umur bantalan. Rujukan inti: [S5] (Bab 5, heavy symmetrical top), [S6] (Bab 8), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi nutasi $\omega_n$, frekuensi pribadi lentur poros $\omega_{cr}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -515,11 +516,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menggambar diagram benda bebas (FBD) terpisah untuk rotor dan rangka bantalan dengan arah kopel yang saling berlawanan sesuai hukum III Newton.</p>
   <h4>Poin bahasan</h4>
-  <p>Kopel aktif $\mathbf{M}_a = \boldsymbol{\Omega}_p \times \mathbf{H}_s$ yang diberikan bantalan ke poros, dan kopel reaktif $\mathbf{M}_r = -\mathbf{M}_a$ yang dirasakan oleh struktur dudukan, sasis, atau lambung kendaraan. Rujukan inti: [S1], [S4], [S6].</p>
+  <p>Kopel aktif $\mathbf{M}_a = \boldsymbol{\Omega}_p \times \mathbf{H}_s$ yang diberikan bantalan ke poros, dan kopel reaktif $\mathbf{M}_r = -\mathbf{M}_a$ yang dirasakan oleh struktur dudukan, sasis, atau lambung kendaraan. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kopel aktif $\mathbf{M}_a$ ($\text{N}\cdot\text{m}$), kopel reaktif $\mathbf{M}_r = -\mathbf{M}_a$ ($\text{N}\cdot\text{m}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\mathbf{M}_a = \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\\omega}_s), \qquad \mathbf{M}_r = -\boldsymbol{\Omega}_p \times (I_s \boldsymbol{\\omega}_s)$.</p>
+  <p>$\mathbf{M}_a = \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s), \qquad \mathbf{M}_r = -\boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s)$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Poros motor listrik berputar $1800\,\text{rpm}$ pada meja putar yang dipaksa berbelok $0,4\,\text{rad/s}$ dengan $I_s = 0,6\,\text{kg}\cdot\text{m}^2$. Gambarkan arah $\mathbf{M}_a$ pada poros dan $\mathbf{M}_r$ pada baut dudukan motor.</p>
   <h4>Batas Cakupan</h4>
@@ -537,7 +538,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung tambahan gaya radial $F_g = M_g / L$ dan menjumlahkannya secara vektor dengan beban statis berat rotor.</p>
   <h4>Poin bahasan</h4>
-  <p>Pasangan gaya kopel pada bantalan A dan B terpisah jarak bentang $L$, distribusi momen lentur tambahan di sepanjang poros, dan perbedaan beban antara bantalan sisi luar dan dalam. Rujukan inti: [S1], [S4], [S6].</p>
+  <p>Pasangan gaya kopel pada bantalan A dan B terpisah jarak bentang $L$, distribusi momen lentur tambahan di sepanjang poros, dan perbedaan beban antara bantalan sisi luar dan dalam. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jarak antar-bantalan $L$ (m), gaya giroskopik bantalan $F_g$ (N), beban berat rotor $W = mg$ (N).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -559,7 +560,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan urutan tiga langkah: (1) tetapkan $\mathbf{H}_s$, (2) tentukan $\boldsymbol{\Omega}_p$, (3) hitung $\mathbf{M}_r = -\boldsymbol{\Omega}_p \times \mathbf{H}_s$.</p>
   <h4>Poin bahasan</h4>
-  <p>Daftar periksa konsistensi sistem koordinat lokal bodi, pemilihan arah pandang pengamat (dari belakang/depan/atas), dan verifikasi ortogonalitas hasil perkalian silang. Rujukan inti: [S1], [S4], [S6].</p>
+  <p>Daftar periksa konsistensi sistem koordinat lokal bodi, pemilihan arah pandang pengamat (dari belakang/depan/atas), dan verifikasi ortogonalitas hasil perkalian silang. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks determinan perkalian silang $3\times 3$ pada basis $(\mathbf{i}, \mathbf{j}, \mathbf{k})$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -581,11 +582,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan kontribusi suku giroskopik $\boldsymbol{\Omega}_p \times \mathbf{H}_s$ dari suku inersia percepatan sudut presesi $I_t \dot{\boldsymbol{\Omega}}_p$.</p>
   <h4>Poin bahasan</h4>
-  <p>Persamaan Euler penuh pada kerangka sumbu utama untuk gerak presesi dengan percepatan sudut $\dot{\Omega}_p \neq 0$; kapan suku $I_t\dot{\Omega}_p$ mulai sebanding dengan $I_s\omega_s\Omega_p$. Rujukan inti: [S1], [S4], [S6].</p>
+  <p>Persamaan Euler penuh pada kerangka sumbu utama untuk gerak presesi dengan percepatan sudut $\dot{\Omega}_p \neq 0$; kapan suku $I_t\dot{\Omega}_p$ mulai sebanding dengan $I_s\omega_s\Omega_p$. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Percepatan sudut presesi $\dot{\Omega}_p$ ($\text{rad/s}^2$), inersia transversal $I_t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\mathbf{M}_a = I_t \dot{\boldsymbol{\Omega}}_p + \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\\omega}_s)$ (bila $\dot{\\omega}_s = 0$).</p>
+  <p>$\mathbf{M}_a = I_t \dot{\boldsymbol{\Omega}}_p + \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s)$ (bila $\dot{\omega}_s = 0$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung kedua komponen momen pada gergaji potong berputar ($I_s=0,02\,\text{kg}\cdot\text{m}^2$, $I_t=0,01\,\text{kg}\cdot\text{m}^2$, $\omega_s=300\,\text{rad/s}$) ketika diayunkan cepat dengan $\Omega_p=3\,\text{rad/s}$ dan $\dot{\Omega}_p=15\,\text{rad/s}^2$.</p>
   <h4>Batas Cakupan</h4>
@@ -603,11 +604,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan secara vektor bahwa $\mathbf{M}_a \cdot \boldsymbol{\Omega}_p = 0$ dan $\mathbf{M}_a \cdot \boldsymbol{\omega}_s = 0$ dalam presesi tunak.</p>
   <h4>Poin bahasan</h4>
-  <p>Sifat gaya giroskopik sebagai gaya tanpa kerja (gyroscopic workless force), pengecualian ketika terjadi gesekan bantalan akibat peningkatan gaya normal $F_g$, serta implikasinya pada efisiensi transmisi. Rujukan inti: [S1], [S4], [S6].</p>
+  <p>Sifat gaya giroskopik sebagai gaya tanpa kerja (gyroscopic workless force), pengecualian ketika terjadi gesekan bantalan akibat peningkatan gaya normal $F_g$, serta implikasinya pada efisiensi transmisi. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Daya mekanis $P = \mathbf{M} \cdot \boldsymbol{\Omega}$ (W), torsi rugi gesek bantalan tambahan $\Delta M_f = \mu F_g r_b$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$P_{\text{giro}} = (\boldsymbol{\Omega}_p \times \mathbf{H}_s) \cdot \boldsymbol{\\Omega}_p = 0$; namun daya gesek bantalan naik sebesar $\Delta P_f = \mu F_g r_b \omega_s$.</p>
+  <p>$P_{\text{giro}} = (\boldsymbol{\Omega}_p \times \mathbf{H}_s) \cdot \boldsymbol{\Omega}_p = 0$; namun daya gesek bantalan naik sebesar $\Delta P_f = \mu F_g r_b \omega_s$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah rotor berpresesi menghasilkan gaya reaksi tambahan $F_g = 300\,\text{N}$ pada bantalan berjari-jari $r_b = 0,025\,\text{m}$ dengan koefisien gesek $\mu = 0,002$ dan $\omega_s = 400\,\text{rad/s}$. Hitung rugi daya panas tambahan akibat gesekan tersebut.</p>
   <h4>Batas Cakupan</h4>
@@ -625,7 +626,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengidentifikasi penampang kritis poros dan baut pengikat dudukan saat rotor mengalami manuver belok bolak-balik.</p>
   <h4>Poin bahasan</h4>
-  <p>Tegangan lentur bolak-balik $\sigma_b = M_g c / I_{\text{penampang}}$ pada poros berputar yang memikul kopel tetap, serta kebutuhan faktor keamanan saat kendaraan melewati lintasan bergelombang. Rujukan inti: [S1], [S4], [S6].</p>
+  <p>Tegangan lentur bolak-balik $\sigma_b = M_g c / I_{\text{penampang}}$ pada poros berputar yang memikul kopel tetap, serta kebutuhan faktor keamanan saat kendaraan melewati lintasan bergelombang. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Modulus penampang poros $S = \pi d^3 / 32$ ($\text{m}^3$), tegangan lentur $\sigma_b$ (MPa).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -653,7 +654,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung gabungan kopel giroskopik roda dan mesin pada mobil yang berbelok dengan kecepatan $v$ di tikungan berjari-jari $R$.</p>
   <h4>Poin bahasan</h4>
-  <p>Kontribusi empat roda yang berputar dengan $\omega_w = v/r_w$ dan rotor mesin berkecepatan $\omega_e = G \omega_w$ (tergantung rasio gigi $G$ dan orientasi mesin memanjang atau melintang). Rujukan inti: [S4], [S1].</p>
+  <p>Kontribusi empat roda yang berputar dengan $\omega_w = v/r_w$ dan rotor mesin berkecepatan $\omega_e = G \omega_w$ (tergantung rasio gigi $G$ dan orientasi mesin memanjang atau melintang). Rujukan inti: [S4] (Bab 14, stability of vehicles), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan kendaraan $v$ (m/s), jari-jari tikungan $R$ (m), laju yaw $\Omega_p = v/R$, lebar jejak roda $b$ (m), jarak sumbu roda $L$ (m).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -675,7 +676,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan apakah hidung mobil sedikit terangkat atau menunduk saat menikung ke kiri/kanan pada mesin longitudinal.</p>
   <h4>Poin bahasan</h4>
-  <p>Mesin longitudinal (sumbu poros engkol sejajar panjang mobil) menghasilkan kopel pitching saat belok; mesin transversal (sumbu sejajar as roda) menghasilkan kopel rolling yang menambah atau mengurangi gejala limbung. Rujukan inti: [S4], [S1].</p>
+  <p>Mesin longitudinal (sumbu poros engkol sejajar panjang mobil) menghasilkan kopel pitching saat belok; mesin transversal (sumbu sejajar as roda) menghasilkan kopel rolling yang menambah atau mengurangi gejala limbung. Rujukan inti: [S4] (Bab 14, stability of vehicles), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio transmisi $G$, momen inersia ekivalen mesin-roda gila $I_e$, arah putar searah atau berlawanan roda.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -697,7 +698,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menyusun persamaan kesetimbangan momen guling (roll) sepeda motor yang menggabungkan gravitasi, sentrifugal, dan giroskopik roda.</p>
   <h4>Poin bahasan</h4>
-  <p>Jumlah kontribusi dua roda dan rotor mesin melintang terhadap momen guling total; bagaimana efek giroskopik menambah sudut miring $\theta$ yang diperlukan dibandingkan model partikel sederhana $\tan\theta = v^2/(Rg)$. Rujukan inti: [S4], [S1].</p>
+  <p>Jumlah kontribusi dua roda dan rotor mesin melintang terhadap momen guling total; bagaimana efek giroskopik menambah sudut miring $\theta$ yang diperlukan dibandingkan model partikel sederhana $\tan\theta = v^2/(Rg)$. Rujukan inti: [S4] (Bab 14, stability of vehicles), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tinggi pusat massa $h$ (m), jari-jari roda $r_w$ (m), sudut miring terhadap vertikal $\theta$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -719,7 +720,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menguraikan peran ganda gaya sentrifugal kontak ban dan kopel giroskopik roda depan selama inisiasi belokan cepat.</p>
   <h4>Poin bahasan</h4>
-  <p>Saat pengendara mendorong stang kiri (memutar garpu sedikit ke kanan), muncul dua efek: jejak ban depan berpindah ke kanan sehingga gravitasi menarik motor rebah ke kiri, dan kopel presesi giroskopik roda depan memperkuat torsi rebah ke kiri. Rujukan inti: [S4], [S1].</p>
+  <p>Saat pengendara mendorong stang kiri (memutar garpu sedikit ke kanan), muncul dua efek: jejak ban depan berpindah ke kanan sehingga gravitasi menarik motor rebah ke kiri, dan kopel presesi giroskopik roda depan memperkuat torsi rebah ke kiri. Rujukan inti: [S4] (Bab 14, stability of vehicles), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Laju putar stang $\Omega_{\text{steer}}$ (rad/s), inersia roda depan $I_{wf}$, torsi rebah giroskopik $M_{\text{roll}} = I_{wf}\omega_w \Omega_{\text{steer}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -741,7 +742,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membuat kurva sensitivitas perbandingan $M_g$ terhadap momen sentrifugal $M_c$ sepanjang rentang kecepatan $5$ hingga $40\,\text{m/s}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Analisis penskalaan bahwa baik $M_g$ maupun $M_c$ sebanding dengan $v^2/R$, namun kontribusi $M_g$ relatif tetap terhadap $M_c$ kecuali berubah karena rasio gigi mesin $G$ yang besar pada gigi rendah. Rujukan inti: [S4], [S1].</p>
+  <p>Analisis penskalaan bahwa baik $M_g$ maupun $M_c$ sebanding dengan $v^2/R$, namun kontribusi $M_g$ relatif tetap terhadap $M_c$ kecuali berubah karena rasio gigi mesin $G$ yang besar pada gigi rendah. Rujukan inti: [S4] (Bab 14, stability of vehicles), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio $\eta = \frac{M_{g,\text{mesin}}}{M_c} = \frac{G I_e}{m r_w h}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -769,11 +770,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memetakan sumbu spin rotor turbin (sejajar sumbu longitudinal haluan-buritan) terhadap ketiga gerak rotasi kapal.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi haluan (bow), buritan (stern), sisi kanan (starboard), dan sisi kiri (port); mengapa gerak rolling sejajar sumbu spin tidak menghasilkan kopel giroskopik sama sekali. Rujukan inti: [S4], [S1].</p>
+  <p>Definisi haluan (bow), buritan (stern), sisi kanan (starboard), dan sisi kiri (port); mengapa gerak rolling sejajar sumbu spin tidak menghasilkan kopel giroskopik sama sekali. Rujukan inti: [S4] (Bab 14, naval ships), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Vektor spin $\boldsymbol{\omega}_s$ sepanjang sumbu haluan-buritan, laju steering $\Omega_{\text{steer}}$, laju pitching $\Omega_{\text{pitch}}$, laju rolling $\Omega_{\text{roll}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\boldsymbol{\Omega}_{\text{roll}} \parallel \boldsymbol{\\omega}_s \implies \boldsymbol{\Omega}_{\text{roll}} \times \mathbf{H}_s = \mathbf{0}$.</p>
+  <p>$\boldsymbol{\Omega}_{\text{roll}} \parallel \boldsymbol{\omega}_s \implies \boldsymbol{\Omega}_{\text{roll}} \times \mathbf{H}_s = \mathbf{0}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa kapal dengan poros turbin memanjang tidak mengalami kopel giroskopik murni saat hanya oleng ke kiri-kanan, tetapi langsung mengalaminya saat haluan naik-turun atau berbelok.</p>
   <h4>Batas Cakupan</h4>
@@ -791,7 +792,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah kopel reaktif pitching saat kapal berbelok ke kanan (starboard) atau kiri (port).</p>
   <h4>Poin bahasan</h4>
-  <p>Kaidah tangan kanan dengan pengamat berdiri di belakang buritan (stern); konvensi putar turbin searah jarum jam saat dilihat dari buritan menyebabkan belok kanan mendorong haluan turun atau naik sesuai tanda $\mathbf{M}_r$. Rujukan inti: [S4], [S1].</p>
+  <p>Kaidah tangan kanan dengan pengamat berdiri di belakang buritan (stern); konvensi putar turbin searah jarum jam saat dilihat dari buritan menyebabkan belok kanan mendorong haluan turun atau naik sesuai tanda $\mathbf{M}_r$. Rujukan inti: [S4] (Bab 14, naval ships), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Arah pandang dari buritan: searah jarum jam ($\boldsymbol{\omega}_s$ ke depan/haluan), belok ke kiri ($\boldsymbol{\Omega}_p$ ke atas).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -813,7 +814,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung kecepatan sudut pitching maksimum $\Omega_{p,\max} = \phi_0 \omega_{\text{gel}}$ dan percepatan sudut maksimum untuk gelombang sinusoidal.</p>
   <h4>Poin bahasan</h4>
-  <p>Model gerak pitching harmonik sederhana $\theta(t) = \phi_0 \sin(\omega_{\text{gel}} t)$ di mana $\omega_{\text{gel}} = 2\pi/T$; kapan haluan terdorong membelok ke kiri atau kanan saat naik/turun. Rujukan inti: [S4], [S1].</p>
+  <p>Model gerak pitching harmonik sederhana $\theta(t) = \phi_0 \sin(\omega_{\text{gel}} t)$ di mana $\omega_{\text{gel}} = 2\pi/T$; kapan haluan terdorong membelok ke kiri atau kanan saat naik/turun. Rujukan inti: [S4] (Bab 14, naval ships), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Amplitudo sudut pitching $\phi_0$ (rad), periode pitching $T$ (s), frekuensi sudut gelombang $\omega_{\text{gel}} = 2\pi/T$ (rad/s).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -835,7 +836,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membandingkan kopel giroskopik turbin uap horizontal dengan generator atau pompa poros vertikal di lambung kapal.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada rotor poros vertikal, gerak steering sejajar sumbu spin ($\mathbf{M}_r = \mathbf{0}$), tetapi justru rolling dan pitching keduanya membangkitkan kopel giroskopik besar. Rujukan inti: [S4], [S1].</p>
+  <p>Pada rotor poros vertikal, gerak steering sejajar sumbu spin ($\mathbf{M}_r = \mathbf{0}$), tetapi justru rolling dan pitching keduanya membangkitkan kopel giroskopik besar. Rujukan inti: [S4] (Bab 14, naval ships), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut antara sumbu spin dan sumbu gerak kapal.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -857,7 +858,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membaca tabel arah kopel untuk kedua arah putar turbin dan memahami mengapa kopel ini terutama kritis bagi bantalan, bukan stabilitas penuh kapal.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan skala $M_g$ (puluhan $\text{kN}\cdot\text{m}$) terhadap momen pemulih hidrostatis kapal besar (puluhan $\text{MN}\cdot\text{m}$), serta alasan pembatasan ruang lingkup buku. Rujukan inti: [S4], [S1].</p>
+  <p>Perbandingan skala $M_g$ (puluhan $\text{kN}\cdot\text{m}$) terhadap momen pemulih hidrostatis kapal besar (puluhan $\text{MN}\cdot\text{m}$), serta alasan pembatasan ruang lingkup buku. Rujukan inti: [S4] (Bab 14, naval ships), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio $M_g / M_{\text{hidrostatis}}$ sebagai indikator tingkat pengaruh terhadap sudut sikap kapal.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -885,7 +886,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah kopel pitching akibat belok kanan atau kiri pada pesawat berbaling-baling tunggal.</p>
   <h4>Poin bahasan</h4>
-  <p>Konvensi pandang dari belakang (tail) ke depan: baling-baling searah jarum jam memicu kecenderungan hidung naik atau menukik tergantung arah yaw; kompensasi oleh pilot melalui elevator. Rujukan inti: [S4], [S1].</p>
+  <p>Konvensi pandang dari belakang (tail) ke depan: baling-baling searah jarum jam memicu kecenderungan hidung naik atau menukik tergantung arah yaw; kompensasi oleh pilot melalui elevator. Rujukan inti: [S4] (Bab 14, aeroplanes), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Inersia baling-baling plus poros engkol $I_s$, kecepatan sudut rotor $\omega_s$, laju belok yaw $\Omega_p = v/R$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -907,7 +908,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membandingkan momentum sudut rotor turbin jet terhadap baling-baling pesawat piston.</p>
   <h4>Poin bahasan</h4>
-  <p>Kecepatan putar turbin jet mencapai $10.000\text{–}30.000\,\text{rpm}$ sehingga walau $I_s$ lebih kecil daripada baling-baling kayu/logam besar, produk $I_s \omega_s$ tetap sangat besar selama manuver tempur atau pendaratan lintas angin. Rujukan inti: [S4], [S1].</p>
+  <p>Kecepatan putar turbin jet mencapai $10.000\text{–}30.000\,\text{rpm}$ sehingga walau $I_s$ lebih kecil daripada baling-baling kayu/logam besar, produk $I_s \omega_s$ tetap sangat besar selama manuver tempur atau pendaratan lintas angin. Rujukan inti: [S4] (Bab 14, aeroplanes), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Momentum sudut spool bertekanan tinggi dan rendah: $H_{\text{total}} = I_{LP}\omega_{LP} + I_{HP}\omega_{HP}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -929,7 +930,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung sisa kopel giroskopik pada konfigurasi rotor ganda berputar berlawanan arah.</p>
   <h4>Poin bahasan</h4>
-  <p>Prinsip pembatalan $\mathbf{H}_{\text{net}} = \mathbf{H}_1 + \mathbf{H}_2 \approx \mathbf{0}$ pada pesawat bermesin ganda counter-rotating atau spool mesin jet counter-rotating. Rujukan inti: [S4], [S1].</p>
+  <p>Prinsip pembatalan $\mathbf{H}_{\text{net}} = \mathbf{H}_1 + \mathbf{H}_2 \approx \mathbf{0}$ pada pesawat bermesin ganda counter-rotating atau spool mesin jet counter-rotating. Rujukan inti: [S4] (Bab 14, aeroplanes), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Inersia $I_1, I_2$ dan arah tanda kecepatan sudut $\omega_1 \gt  0, \omega_2 \lt  0$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -951,7 +952,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung perubahan gaya pada dudukan mesin depan dan belakang ketika pesawat melakukan pull-up atau push-over.</p>
   <h4>Poin bahasan</h4>
-  <p>Penerapan persamaan $F_g = M_g / L$ untuk beban horizontal samping (yawing couple) pada pylon mesin saat pesawat mengubah sudut angguk (pitch). Rujukan inti: [S4], [S1].</p>
+  <p>Penerapan persamaan $F_g = M_g / L$ untuk beban horizontal samping (yawing couple) pada pylon mesin saat pesawat mengubah sudut angguk (pitch). Rujukan inti: [S4] (Bab 14, aeroplanes), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jarak dudukan pylon $L$ (m), gaya samping $F_g$ (N).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -973,13 +974,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan perbedaan mendasar rotor turbin kaku dengan rotor utama helikopter yang berengsel ayun (flapping hinge).</p>
   <h4>Poin bahasan</h4>
-  <p>Rotor helikopter berputar lambat namun berdiameter besar dan tidak kaku sempurna; pergeseran fasa $90^\circ$ pada input cyclic pitch akibat perilaku presesi giroskopik. Rujukan inti: [S4], [S1].</p>
+  <p>Rotor helikopter berputar lambat namun berdiameter besar dan tidak kaku sempurna; pergeseran fasa $90^\circ$ pada input cyclic pitch akibat perilaku presesi giroskopik. Rujukan inti: [S4] (Bab 14, aeroplanes), [S1] (Sec. 7/11).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut fasa presesi $\approx 90^\circ$ (atau sedikit kurang akibat engsel offset).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Input torsi aerodinamis di sudut azimuth $\psi$ menghasilkan defleksi puncak bilah di sekitar $\psi + 90^\\circ$.</p>
+  <p>Input torsi aerodinamis di sudut azimuth $\psi$ menghasilkan defleksi puncak bilah di sekitar $\psi + 90^\circ$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika rotor utama helikopter berputar berlawanan arah jarum jam dilihat dari atas, tentukan di posisi mana (depan/belakang/kiri/kanan) gaya angkat ekstra harus diberikan agar hidung helikopter menunduk ke depan.</p>
+  <p>Bandingkan kekakuan poros rotor turbin jet dengan engsel flapping pada rotor utama helikopter secara kualitatif (1 kalimat tiap aspek); pemetaan posisi azimuth $\psi$ dan diagram fasa $90^\circ$ dibahas tuntas di Bab 13.B.</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas konseptual sebagai jembatan menuju studi penutup Bab 13; analisis blade-element momentum tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1001,7 +1002,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan susunan gimbal vertikal-horizontal pada indikator arah serta sebab terjadinya hanyut arah (drift).</p>
   <h4>Poin bahasan</h4>
-  <p>Orientasi rotor pada poros horizontal, gimbal dalam dapat berputar pada sumbu horizontal pitch, gimbal luar vertikal menjadi poros pembacaan heading $0^\circ\text{–}360^\circ$. Rujukan inti: [S1], [S6].</p>
+  <p>Orientasi rotor pada poros horizontal, gimbal dalam dapat berputar pada sumbu horizontal pitch, gimbal luar vertikal menjadi poros pembacaan heading $0^\circ\text{–}360^\circ$. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8, aplikasi instrumen).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Laju hanyut semu akibat rotasi Bumi $\Omega_{\text{bumi}} \approx 15,04^\circ/\text{jam}$ dan garis lintang geografis $\lambda$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1023,7 +1024,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membedakan orientasi poros spin indikator sikap (vertikal) dengan indikator arah (horizontal).</p>
   <h4>Poin bahasan</h4>
-  <p>Rotor berputar pada sumbu vertikal di dalam gimbal bersumbu pitch dan roll; kartu indikator terhubung ke gimbal luar sehingga pesawat berputar mengelilingi rotor yang tetap tegak. Rujukan inti: [S1], [S6].</p>
+  <p>Rotor berputar pada sumbu vertikal di dalam gimbal bersumbu pitch dan roll; kartu indikator terhubung ke gimbal luar sehingga pesawat berputar mengelilingi rotor yang tetap tegak. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8, aplikasi instrumen).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut pitch $\theta$ dan sudut roll $\phi$ terhadap bidang horizon lokal.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1045,7 +1046,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menurunkan hubungan sudut miring jarum indikator terhadap laju yaw pesawat $\Omega_{\text{input}}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Giroskop laju berporos satu gimbal dibatasi pegas torsi dan peredam fluida; saat pesawat berbelok, kopel giroskopik memutar gimbal melawan pegas sampai terjadi kesetimbangan statis. Rujukan inti: [S1], [S6].</p>
+  <p>Giroskop laju berporos satu gimbal dibatasi pegas torsi dan peredam fluida; saat pesawat berbelok, kopel giroskopik memutar gimbal melawan pegas sampai terjadi kesetimbangan statis. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8, aplikasi instrumen).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kekakuan pegas torsi $k_t$ ($\text{N}\cdot\text{m/rad}$), laju belok standar instrumen ($3^\circ/\text{s}$), defleksi $\beta$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1067,7 +1068,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung kontribusi hanyut akibat pergeseran kecil titik pusat massa rotor $\Delta\ell$.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengaruh ketidakseimbangan statis sebesar $\Delta\ell$ yang menghasilkan torsi gravitasi $M_g = mg\Delta\ell$ dan memicu presesi hanyut tak diinginkan; gesekan bantalan gimbal; dan perubahan suhu. Rujukan inti: [S1], [S6].</p>
+  <p>Pengaruh ketidakseimbangan statis sebesar $\Delta\ell$ yang menghasilkan torsi gravitasi $M_g = mg\Delta\ell$ dan memicu presesi hanyut tak diinginkan; gesekan bantalan gimbal; dan perubahan suhu. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8, aplikasi instrumen).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Eksentrisitas massa $\Delta\ell$ (m), massa rotor $m$ (kg), laju hanyut $\Omega_d$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1089,11 +1090,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membandingkan karakteristik umum giroskop mekanis pengantar dengan teknologi optik/MEMS sebagai konteks batas cakupan.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan ukuran, keausan bantalan mekanis, konsumsi daya, ketahanan kejut, dan alasan perlunya integrasi dengan GPS/kompas pada sistem modern tanpa masuk ke fisika interferometri Sagnac. Rujukan inti: [S1], [S6].</p>
+  <p>Perbandingan ukuran, keausan bantalan mekanis, konsumsi daya, ketahanan kejut, dan alasan perlunya integrasi dengan GPS/kompas pada sistem modern tanpa masuk ke fisika interferometri Sagnac. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8, aplikasi instrumen).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rentang akurasi hanyut tipikal (kualitatif), keandalan mekanis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip batas cakupan: buku ini hanya memodelkan $\mathbf{H}_s = I_s \boldsymbol{\\omega}_s$ mekanis kaku; giroskop laser/serat optik dan MEMS adalah kandidat buku terpisah.</p>
+  <p>Prinsip batas cakupan: buku ini hanya memodelkan $\mathbf{H}_s = I_s \boldsymbol{\omega}_s$ mekanis kaku; giroskop laser/serat optik dan MEMS adalah kandidat buku terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun tabel perbandingan singkat tiga kelebihan dan tiga keterbatasan giroskop rotor mekanis dibanding sensor elektronik padat untuk aplikasi kendaraan otonom kecil.</p>
   <h4>Batas Cakupan</h4>
@@ -1117,7 +1118,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung besar dan arah gaya resultan total pada bantalan depan dan belakang rotor horizontal yang berpresesi.</p>
   <h4>Poin bahasan</h4>
-  <p>Superposisi vektor gaya berat $W/2$ (vertikal ke bawah) dengan gaya giroskopik $F_g = M_g/L$ (arah tergantung bidang presesi: bisa vertikal menambah/mengurangi berat atau horizontal samping). Rujukan inti: [S1], [S3], [S4].</p>
+  <p>Superposisi vektor gaya berat $W/2$ (vertikal ke bawah) dengan gaya giroskopik $F_g = M_g/L$ (arah tergantung bidang presesi: bisa vertikal menambah/mengurangi berat atau horizontal samping). Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 10–11), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Bentang bantalan $L$ (m), berat rotor $W$ (N), gaya giroskopik $F_g = I_s\omega_s\Omega_p/L$ (N), gaya resultan $R_A, R_B$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1139,7 +1140,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memisahkan beban aksial (thrust) dari beban radial tambahan akibat kopel giroskopik pada poros vertikal.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada poros vertikal, berat rotor $W$ dipikul bantalan aksial (thrust bearing), sedangkan presesi pitching/rolling menciptakan kopel radial murni $\pm F_g$ yang membebani bantalan panduan atas dan bawah. Rujukan inti: [S1], [S3], [S4].</p>
+  <p>Pada poros vertikal, berat rotor $W$ dipikul bantalan aksial (thrust bearing), sedangkan presesi pitching/rolling menciptakan kopel radial murni $\pm F_g$ yang membebani bantalan panduan atas dan bawah. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 10–11), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Beban aksial $F_a = W$, beban radial $F_r = M_g/L$, beban dinamis ekivalen $P = X F_r + Y F_a$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1161,7 +1162,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung gaya reaksi saat rotor dipasang di luar kedua bantalan (overhung/cantilever) dibandingkan di tengah bentang.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengurangan bentang $L$ menaikkan $F_g = M_g/L$ secara hiperbolik; pada rotor kantilever berjarak $a$ dari bantalan terdekat, beban statis $W(a+L)/L$ bertemu langsung dengan kopel giroskopik. Rujukan inti: [S1], [S3], [S4].</p>
+  <p>Pengurangan bentang $L$ menaikkan $F_g = M_g/L$ secara hiperbolik; pada rotor kantilever berjarak $a$ dari bantalan terdekat, beban statis $W(a+L)/L$ bertemu langsung dengan kopel giroskopik. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 10–11), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Panjang overhang $a$ (m), jarak antar-bantalan $L$ (m).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1183,7 +1184,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung faktor penurunan umur bantalan bila beban dinamis ekivalen naik akibat manuver presesi.</p>
   <h4>Poin bahasan</h4>
-  <p>Karena umur lelah bantalan bola berbanding terbalik dengan pangkat tiga beban ($L_{10} \propto P^{-3}$), kenaikan beban $25\%$ akibat kopel giroskopik dapat memangkas umur bantalan hampir separuhnya. Rujukan inti: [S1], [S3], [S4].</p>
+  <p>Karena umur lelah bantalan bola berbanding terbalik dengan pangkat tiga beban ($L_{10} \propto P^{-3}$), kenaikan beban $25\%$ akibat kopel giroskopik dapat memangkas umur bantalan hampir separuhnya. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 10–11), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitas beban dinamis dasar $C$ (N), beban ekivalen $P$ (N), eksponen $p=3$ (bola) atau $p=10/3$ (rol).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1205,7 +1206,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih jenis bantalan yang tepat saat poros memikul kombinasi gaya aksial dan kopel momen giroskopik.</p>
   <h4>Poin bahasan</h4>
-  <p>Batasan kemampuan sudut salah-sejajar (misalignment) pada bantalan bola alur dalam vs bantalan rol bulat; penggunaan konfigurasi back-to-back (DB) pada kontak sudut untuk memperbesar jarak efektif pusat beban. Rujukan inti: [S1], [S3], [S4].</p>
+  <p>Batasan kemampuan sudut salah-sejajar (misalignment) pada bantalan bola alur dalam vs bantalan rol bulat; penggunaan konfigurasi back-to-back (DB) pada kontak sudut untuk memperbesar jarak efektif pusat beban. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 10–11), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jarak efektif pusat tekanan bantalan $L_{\text{eff}}$, toleransi salah-sejajar sudut $\alpha_{\max}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1227,11 +1228,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun lembar hitung ringkas beban bantalan dan gaya tarik baut dudukan untuk satu kasus mesin berpresesi.</p>
   <h4>Poin bahasan</h4>
-  <p>Perhitungan kopel $M_g$, reaksi bantalan $R_A, R_B$, momen guling pada pelat dasar, serta estimasi gaya tarik baut jangkar terluar dengan faktor keamanan desain. Rujukan inti: [S1], [S3], [S4].</p>
+  <p>Perhitungan kopel $M_g$, reaksi bantalan $R_A, R_B$, momen guling pada pelat dasar, serta estimasi gaya tarik baut jangkar terluar dengan faktor keamanan desain. Rujukan inti: [S1] (Sec. 7/11), [S3] (Bab 10–11), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Faktor keamanan $n_s$, jarak antar-baut $d_{\text{baut}}$ (m), jumlah baut sisi tarik $n_t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$F_{\text{baut}} = \frac{n_s M_g}{n_t \, d_{\\text{baut}}}$.</p>
+  <p>$F_{\text{baut}} = \frac{n_s M_g}{n_t \, d_{\text{baut}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun perhitungan lengkap gaya baut jangkar untuk dudukan turbin portabel dengan $M_g = 600\,\text{N}\cdot\text{m}$, $d_{\text{baut}} = 0,40\,\text{m}$, $n_t = 2$, dan $n_s = 2,0$.</p>
   <h4>Batas Cakupan</h4>
@@ -1255,11 +1256,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menunjukkan secara vektor bahwa translasi linear menjaga orientasi vektor $\mathbf{H}_s$ tetap sejajar sehingga $\dot{\mathbf{H}}_G = \mathbf{0}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Analisis gerak translasi lurus berkecepatan konstan maupun dipercepat pada roda gila seimbang; gaya inersia $m\mathbf{a}_G$ memang muncul, tetapi tidak ada kopel giroskopik $\boldsymbol{\Omega}_p \times \mathbf{H}_s$. Rujukan inti: [S1], [S2].</p>
+  <p>Analisis gerak translasi lurus berkecepatan konstan maupun dipercepat pada roda gila seimbang; gaya inersia $m\mathbf{a}_G$ memang muncul, tetapi tidak ada kopel giroskopik $\boldsymbol{\Omega}_p \times \mathbf{H}_s$. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan sudut presesi $\boldsymbol{\Omega}_p = \mathbf{0}$, percepatan linear $\mathbf{a}_G \neq \mathbf{0}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\boldsymbol{\\Omega}_p = \mathbf{0} \implies \mathbf{M}_g = \mathbf{0} \times \mathbf{H}_s = \mathbf{0}$ (hanya muncul gaya reaksi linear $F = ma_G$).</p>
+  <p>$\boldsymbol{\Omega}_p = \mathbf{0} \implies \mathbf{M}_g = \mathbf{0} \times \mathbf{H}_s = \mathbf{0}$ (hanya muncul gaya reaksi linear $F = ma_G$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah motor listrik berputar $3600\,\text{rpm}$ diangkat lurus ke atas oleh lift yang dipercepat $2\,\text{m/s}^2$. Tentukan besar gaya vertikal tambahan dan besar kopel giroskopik pada baut dudukannya.</p>
   <h4>Batas Cakupan</h4>
@@ -1277,7 +1278,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan secara perkalian silang bahwa perubahan kecepatan sudut sejajar sumbu putar hanya menghasilkan torsi percepatan sudut aksial $I_s\dot{\omega}_s$.</p>
   <h4>Poin bahasan</h4>
-  <p>Perkalian silang dua vektor kolinear bernilai nol; contoh pada kapal berporos longitudinal saat rolling dan bor tangan saat diputar searah sumbu mata bor. Rujukan inti: [S1], [S2].</p>
+  <p>Perkalian silang dua vektor kolinear bernilai nol; contoh pada kapal berporos longitudinal saat rolling dan bor tangan saat diputar searah sumbu mata bor. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut antara $\boldsymbol{\Omega}_p$ dan $\boldsymbol{\omega}_s$ bernilai $\gamma = 0^\circ$ atau $180^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1299,7 +1300,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan tegangan puntir poros akibat percepatan sudut spin dari tegangan lentur akibat kopel giroskopik.</p>
   <h4>Poin bahasan</h4>
-  <p>Saat rotor dihidupkan atau direm pada bantalan diam di tanah, sumbu putar tidak berubah arah; hanya besar $|\mathbf{H}_s|$ yang berubah sehingga timbul torsi aksial $\mathbf{M} = I_s \dot{\omega}_s \mathbf{e}_s$. Rujukan inti: [S1], [S2].</p>
+  <p>Saat rotor dihidupkan atau direm pada bantalan diam di tanah, sumbu putar tidak berubah arah; hanya besar $|\mathbf{H}_s|$ yang berubah sehingga timbul torsi aksial $\mathbf{M} = I_s \dot{\omega}_s \mathbf{e}_s$. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Percepatan sudut spin $\alpha_s = \dot{\omega}_s$ ($\text{rad/s}^2$), torsi aksial $T = I_s \alpha_s$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1321,7 +1322,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memverifikasi tiga syarat mutlak: (1) $I_s \gt  0$ dan $\omega_s \neq 0$, (2) $\Omega_p \neq 0$, dan (3) $\sin\gamma \neq 0$.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan checklist tiga syarat pada enam skenario industri (gerinda tangan, blender di atas meja diam, roda kereta lurus, kipas angin berosilasi, rotor helikopter, turbin kapal saat pitching). Rujukan inti: [S1], [S2].</p>
+  <p>Penggunaan checklist tiga syarat pada enam skenario industri (gerinda tangan, blender di atas meja diam, roda kereta lurus, kipas angin berosilasi, rotor helikopter, turbin kapal saat pitching). Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Indeks syarat giroskopik $G = I_s \omega_s \Omega_p \sin\gamma$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1343,7 +1344,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan tanda fisik dan frekuensi gaya ketidakseimbangan rotor dari momen giroskopik.</p>
   <h4>Poin bahasan</h4>
-  <p>Ketidakseimbangan massa menghasilkan gaya radial berputar dengan frekuensi $\omega_s$ yang selalu ada meski dudukan diam; kopel giroskopik muncul hanya saat sumbu spin berubah arah dan frekuensinya mengikuti laju presesi $\Omega_p$. Rujukan inti: [S1], [S2].</p>
+  <p>Ketidakseimbangan massa menghasilkan gaya radial berputar dengan frekuensi $\omega_s$ yang selalu ada meski dudukan diam; kopel giroskopik muncul hanya saat sumbu spin berubah arah dan frekuensinya mengikuti laju presesi $\Omega_p$. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Eksentrisitas massa $e$ (m), gaya sentrifugal tak-seimbang $F_u = m e \omega_s^2$ (N).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1371,7 +1372,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan bagaimana defleksi sudut $\theta_x, \theta_y$ cakram rotor memicu kopel giroskopik yang mengubah kekakuan efektif sistem.</p>
   <h4>Poin bahasan</h4>
-  <p>Saat poros melentur ketika berputar (whirling), bidang cakram tidak lagi sejajar sumbu awal; kemiringan sudut tersebut berputar sehingga membangkitkan kopel giroskopik sebanding dengan $-I_s \omega_s \dot{\theta}$. Rujukan inti: [S7], [S6].</p>
+  <p>Saat poros melentur ketika berputar (whirling), bidang cakram tidak lagi sejajar sumbu awal; kemiringan sudut tersebut berputar sehingga membangkitkan kopel giroskopik sebanding dengan $-I_s \omega_s \dot{\theta}$. Rujukan inti: [S7] (Bab 3–4, diagram Campbell), [S9] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut kemiringan cakram $\theta_x, \theta_y$ (rad), kekakuan lentur poros $k_{\theta}$ ($\text{N}\cdot\text{m/rad}$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1393,7 +1394,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membaca kurva frekuensi pribadi terhadap kecepatan putar (diagram Campbell) dan membedakan efek kaku (stiffening) pada forward whirl.</p>
   <h4>Poin bahasan</h4>
-  <p>Saat whirl searah putaran spin (forward whirl), kopel giroskopik bertindak seperti pegas tambahan yang menaikkan frekuensi pribadi; saat berlawanan arah (backward whirl), kopel giroskopik melunakkan sistem dan menurunkan frekuensi pribadi. Rujukan inti: [S7], [S6].</p>
+  <p>Saat whirl searah putaran spin (forward whirl), kopel giroskopik bertindak seperti pegas tambahan yang menaikkan frekuensi pribadi; saat berlawanan arah (backward whirl), kopel giroskopik melunakkan sistem dan menurunkan frekuensi pribadi. Rujukan inti: [S7] (Bab 3–4, diagram Campbell), [S9] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan putar $\omega_s$, frekuensi pribadi whirl $\omega_w$, rasio $I_s/I_t$ (positif terbesar pada cakram tipis).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1415,7 +1416,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membandingkan efek giroskopik antara rotor cakram tipis (kipas/roda gila) dan rotor silinder panjang (poros turbin).</p>
   <h4>Poin bahasan</h4>
-  <p>Pada cakram tipis $I_s / I_t \approx 2$ sehingga pemisahan forward-backward sangat lebar; pada silinder panjang ($h \gg R$) rasio $I_s / I_t \ll 1$ sehingga efek giroskopik lemah. Rujukan inti: [S7], [S6].</p>
+  <p>Pada cakram tipis $I_s / I_t \approx 2$ sehingga pemisahan forward-backward sangat lebar; pada silinder panjang ($h \gg R$) rasio $I_s / I_t \ll 1$ sehingga efek giroskopik lemah. Rujukan inti: [S7] (Bab 3–4, diagram Campbell), [S9] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio aspek panjang-terhadap-diameter rotor $h/D$, rasio inersia $I_s / I_t$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1437,7 +1438,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan sifat miring-simetris matriks $[\mathbf{G}]^T = -[\mathbf{G}]$ dari sifat simetris positif matriks redaman $[\mathbf{C}]$.</p>
   <h4>Poin bahasan</h4>
-  <p>Suku $[\mathbf{G}]\dot{\mathbf{q}}$ proporsional dengan kecepatan namun daya totalnya $\dot{\mathbf{q}}^T [\mathbf{G}] \dot{\mathbf{q}} = 0$, berbeda dari redaman viskos yang selalu mendisipasi energi mekanis menjadi panas. Rujukan inti: [S7], [S6].</p>
+  <p>Suku $[\mathbf{G}]\dot{\mathbf{q}}$ proporsional dengan kecepatan namun daya totalnya $\dot{\mathbf{q}}^T [\mathbf{G}] \dot{\mathbf{q}} = 0$, berbeda dari redaman viskos yang selalu mendisipasi energi mekanis menjadi panas. Rujukan inti: [S7] (Bab 3–4, diagram Campbell), [S9] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks massa $[\mathbf{M}]$, matriks giroskopik $[\mathbf{G}]$, matriks redaman $[\mathbf{C}]$, matriks kekakuan $[\mathbf{K}]$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1459,7 +1460,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca memahami topik rotordynamics mana yang harus dilanjutkan pada buku khusus getaran rotor.</p>
   <h4>Poin bahasan</h4>
-  <p>Ringkasan batas bahasan: tidak menurunkan model Jeffcott fleksibel lengkap, ketidakstabilan oil-whirl bantalan luncur, maupun respon tak-linier rotor retak. Rujukan inti: [S7], [S6].</p>
+  <p>Ringkasan batas bahasan: tidak menurunkan model Jeffcott fleksibel lengkap, ketidakstabilan oil-whirl bantalan luncur, maupun respon tak-linier rotor retak. Rujukan inti: [S7] (Bab 3–4, diagram Campbell), [S9] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Standar referensi industri terkait rotor: ISO 21940-11 (penyeimbangan rotor kaku) dan literatur Genta (2005/2007).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1487,7 +1488,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung laju presesi roda sepeda yang digantung pada satu ujung porosnya dan memprediksi arah putarnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Momen gravitasi terhadap titik gantung tali $M = mg\ell$, aproksimasi distribusi massa di pelek dan ban luar ($I_s \approx m_{\text{pelek}} R^2$), serta pengamatan jatuhnya sedikit sudut saat dilepas (nutasi). Rujukan inti: [S1], [S4], [S8].</p>
+  <p>Momen gravitasi terhadap titik gantung tali $M = mg\ell$, aproksimasi distribusi massa di pelek dan ban luar ($I_s \approx m_{\text{pelek}} R^2$), serta pengamatan jatuhnya sedikit sudut saat dilepas (nutasi). Rujukan inti: [S1] (Sec. 7/11), [S4] (Bab 14), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Massa roda $m$ (kg), jarak tali ke pusat massa $\ell$ (m), jari-jari luar $R$ (m).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1509,11 +1510,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan pergeseran sudut fasa $90^\circ$ antara torsi aerodinamis dan puncak ayunan bilah rotor.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan rotor tanpa engsel (hingeless/teetering) dengan rotor berengsel flapping; penjelasan singkat bagaimana swashplate menerapkan pitch maksimum di sisi samping untuk membuat helikopter menunduk ke depan. Rujukan inti: [S1], [S4], [S8].</p>
+  <p>Perbandingan rotor tanpa engsel (hingeless/teetering) dengan rotor berengsel flapping; penjelasan singkat bagaimana swashplate menerapkan pitch maksimum di sisi samping untuk membuat helikopter menunduk ke depan. Rujukan inti: [S1] (Sec. 7/11), [S4] (Bab 14), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut azimuth bilah $\psi$, sudut fasa input-respons $\approx 90^\circ$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk rotor berlawanan arah jarum jam (dilihat dari atas): torsi pitching ke depan memerlukan gaya angkat lebih besar di posisi kanan ($\psi = 90^\\circ$).</p>
+  <p>Untuk rotor berlawanan arah jarum jam (dilihat dari atas): torsi pitching ke depan memerlukan gaya angkat lebih besar di posisi kanan ($\psi = 90^\circ$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buat diagram lingkaran tampak atas rotor helikopter dan tandai posisi pitch maksimum, kecepatan flapping puncak, dan defleksi bidang ujung bilah tertinggi.</p>
   <h4>Batas Cakupan</h4>
@@ -1531,7 +1532,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun protokol praktikum yang mengukur $M$, $\omega_s$, dan $\Omega_p$ dengan tachometer dan stopwatch/encoder.</p>
   <h4>Poin bahasan</h4>
-  <p>Tahapan penyeimbangan beban lawan (counterweight), variasi massa beban uji $m_b$ di lengan $\ell_b$, pencatatan kecepatan spin awal dan akhir untuk memperhitungkan peluruhan gesekan. Rujukan inti: [S1], [S4], [S8].</p>
+  <p>Tahapan penyeimbangan beban lawan (counterweight), variasi massa beban uji $m_b$ di lengan $\ell_b$, pencatatan kecepatan spin awal dan akhir untuk memperhitungkan peluruhan gesekan. Rujukan inti: [S1] (Sec. 7/11), [S4] (Bab 14), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Massa beban uji $m_b$ (kg), lengan torsi $\ell_b$ (m), rata-rata kecepatan spin $\bar{\omega}_s = (\omega_1 + \omega_2)/2$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1553,7 +1554,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung persen galat relatif dan memetakan kontribusi ketidakpastian dari pembacaan $\omega_s$, $T_p$, dan massa gimbal.</p>
   <h4>Poin bahasan</h4>
-  <p>Propagasi ralat linier untuk $I_s = M / (\omega_s \Omega_p)$, pengaruh inersia gimbal dalam yang ikut berputar saat presesi, serta torsi gesek engsel vertikal yang menahan laju presesi. Rujukan inti: [S1], [S4], [S8].</p>
+  <p>Propagasi ralat linier untuk $I_s = M / (\omega_s \Omega_p)$, pengaruh inersia gimbal dalam yang ikut berputar saat presesi, serta torsi gesek engsel vertikal yang menahan laju presesi. Rujukan inti: [S1] (Sec. 7/11), [S4] (Bab 14), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Galat relatif $\delta I_s / I_s$, ketidakpastian alat ukur $\Delta m_b, \Delta \omega_s, \Delta T_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1575,7 +1576,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan orde besar momentum sudut $H_s$, torsi, dan laju presesi ketiga sistem dalam satu tabel.</p>
   <h4>Poin bahasan</h4>
-  <p>Rentang nilai $H_s$ dari roda sepeda ($\sim 1\text{–}10\,\text{N}\cdot\text{m}\cdot\text{s}$), giroskop meja ($\sim 0,1\text{–}2$), hingga rotor helikopter ($\sim 10^4\text{–}10^5$). Rujukan inti: [S1], [S4], [S8].</p>
+  <p>Rentang nilai $H_s$ dari roda sepeda ($\sim 1\text{–}10\,\text{N}\cdot\text{m}\cdot\text{s}$), giroskop meja ($\sim 0,1\text{–}2$), hingga rotor helikopter ($\sim 10^4\text{–}10^5$). Rujukan inti: [S1] (Sec. 7/11), [S4] (Bab 14), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio skala $\Omega_p / \omega_s$ untuk tiap sistem.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1597,7 +1598,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menetapkan batas kecepatan putar aman, penyeimbangan dasar, dan pelindung tepi untuk rotor peraga.</p>
   <h4>Poin bahasan</h4>
-  <p>Keamanan energi kinetik rotasi $T = \frac{1}{2}I_s\omega_s^2$, bahaya tepi tajam/jeruji terbuka, pengencangan mur poros berulir berlawanan arah putar agar tidak terlepas. Rujukan inti: [S1], [S4], [S8].</p>
+  <p>Keamanan energi kinetik rotasi $T = \frac{1}{2}I_s\omega_s^2$, bahaya tepi tajam/jeruji terbuka, pengencangan mur poros berulir berlawanan arah putar agar tidak terlepas. Rujukan inti: [S1] (Sec. 7/11), [S4] (Bab 14), [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Energi kinetik rotasi $T$ (J), kecepatan tangensial tepi $v_t = \omega_s R$ (m/s).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1625,7 +1626,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menyelesaikan lima variasi soal hitungan langsung $\Omega_p = M / (I_s\omega_s)$ dengan galat kurang dari $1\%$.</p>
   <h4>Poin bahasan</h4>
-  <p>Soal-soal variasi satuan input (rpm, kgf·m, mm, gram) dengan target keluaran rad/s, derajat/s, dan rpm presesi. Rujukan inti: [S1], [S2], [S4].</p>
+  <p>Soal-soal variasi satuan input (rpm, kgf·m, mm, gram) dengan target keluaran rad/s, derajat/s, dan rpm presesi. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3B), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Parameter input $m, R, k, N_{\text{rpm}}, \ell$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1647,7 +1648,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menentukan ukuran rotor ($I_s$ atau jari-jari $R$) agar laju presesi tidak melampaui batas tertentu.</p>
   <h4>Poin bahasan</h4>
-  <p>Soal desain terbalik: diberikan torsi maksimum $M$ dan batas laju presesi $\Omega_{p,\max}$, tentukan $I_s$ atau $N_{\text{rpm}}$ minimum yang diperlukan. Rujukan inti: [S1], [S2], [S4].</p>
+  <p>Soal desain terbalik: diberikan torsi maksimum $M$ dan batas laju presesi $\Omega_{p,\max}$, tentukan $I_s$ atau $N_{\text{rpm}}$ minimum yang diperlukan. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3B), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas desain $\Omega_{p,\max}$, diameter maksimum $D_{\max}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1669,11 +1670,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung kedua akar presesi lambat dan cepat serta menguji batas $\omega_{s,\min}$.</p>
   <h4>Poin bahasan</h4>
-  <p>Langkah numerik menyelesaikan persamaan kuadrat $a\Omega_p^2 + b\Omega_p + c = 0$, membandingkan akar lambat dengan rumus aproksimasi, dan menghitung selisih persentase keduanya. Rujukan inti: [S1], [S2], [S4].</p>
+  <p>Langkah numerik menyelesaikan persamaan kuadrat $a\Omega_p^2 + b\Omega_p + c = 0$, membandingkan akar lambat dengan rumus aproksimasi, dan menghitung selisih persentase keduanya. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3B), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Koefisien $a = I_t\cos\theta$, $b = -I_s\omega_s$, $c = mg\ell$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$.</p>
+  <p>Berlaku untuk $0^\circ \lt \theta \lt 90^\circ$ ($\cos\theta \gt 0$): $\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $I_s = 6\times 10^{-4}$, $I_t = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,3\,\text{kg}$, $\ell=0,05\,\text{m}$, dan $\theta=45^\circ$, hitung $\omega_{s,\min}$ dan cari kedua akar ketika $\omega_s = 2\omega_{s,\min}$.</p>
   <h4>Batas Cakupan</h4>
@@ -1691,7 +1692,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menyelesaikan tiga soal beruntun (sepeda motor, kapal pitching, pesawat yawing) lengkap dengan arah kopel reaksi.</p>
   <h4>Poin bahasan</h4>
-  <p>Integrasi perhitungan magnitudo dan penentuan arah (haluan naik/turun, beban ban luar/dalam) dalam satu sesi uji mandiri. Rujukan inti: [S1], [S2], [S4].</p>
+  <p>Integrasi perhitungan magnitudo dan penentuan arah (haluan naik/turun, beban ban luar/dalam) dalam satu sesi uji mandiri. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3B), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tanda vektor pada masing-masing kerangka kendaraan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1713,7 +1714,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memakai tiga uji cepat: dimensi satuan, kasus batas ($\omega_s \to \infty \implies \Omega_p \to 0$), dan batas energi/gaya.</p>
   <h4>Poin bahasan</h4>
-  <p>Metode pembulatan ilmiah untuk estimasi mental sebelum menekan kalkulator serta pemeriksaan tanda vektor dengan aturan tangan kanan ganda. Rujukan inti: [S1], [S2], [S4].</p>
+  <p>Metode pembulatan ilmiah untuk estimasi mental sebelum menekan kalkulator serta pemeriksaan tanda vektor dengan aturan tangan kanan ganda. Rujukan inti: [S1] (Sec. 7/11), [S2] (Sec. 18.3B), [S4] (Bab 14).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Toleransi pembulatan estimasi mental ($\pm 15\%$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1741,7 +1742,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan dengan sketsa tiga cincin gimbal mengapa memutar gimbal luar dan gimbal dalam menghasilkan putaran sumbu yang sama saat sudut pitch mencapai $90^\circ$.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada urutan rotasi yaw–pitch–roll ($Z\text{-}Y\text{-}X$), ketika sudut pitch $\theta = \pm 90^\circ$, sumbu gimbal yaw luar menjadi sejajar dengan sumbu spin/roll dalam sehingga gerak rotasi kehilangan satu sumbu independen. Rujukan inti: [S5], [S6].</p>
+  <p>Pada urutan rotasi yaw–pitch–roll ($Z\text{-}Y\text{-}X$), ketika sudut pitch $\theta = \pm 90^\circ$, sumbu gimbal yaw luar menjadi sejajar dengan sumbu spin/roll dalam sehingga gerak rotasi kehilangan satu sumbu independen. Rujukan inti: [S5] (Bab 4–5, sudut Euler), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut Euler $(\psi, \theta, \phi)$, singularitas pada $\theta = \pm \pi/2$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1763,7 +1764,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menurunkan matriks Jacobian hubungan $(\dot{\psi}, \dot{\theta}, \dot{\phi})$ dengan kecepatan sudut bodi $(\omega_x, \omega_y, \omega_z)$ dan mencari determinannya.</p>
   <h4>Poin bahasan</h4>
-  <p>Penurunan hubungan $\boldsymbol{\omega} = \mathbf{J}(\theta)[\dot{\psi}, \dot{\theta}, \dot{\phi}]^T$, determinan $\det(\mathbf{J}) = \cos\theta$, dan ledakan kecepatan $\dot{\psi} \propto 1/\cos\theta$ saat $\theta \to 90^\circ$. Rujukan inti: [S5], [S6].</p>
+  <p>Penurunan hubungan $\boldsymbol{\omega} = \mathbf{J}(\theta)[\dot{\psi}, \dot{\theta}, \dot{\phi}]^T$, determinan $\det(\mathbf{J}) = \cos\theta$, dan ledakan kecepatan $\dot{\psi} \propto 1/\cos\theta$ saat $\theta \to 90^\circ$. Rujukan inti: [S5] (Bab 4–5, sudut Euler), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Determinan Jacobian $\det(\mathbf{J}) = \cos\theta$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1785,11 +1786,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa cakrawala buatan dan indikator arah mengalami lonjakan bacaan hebat saat sudut menanjak mendekati vertikal.</p>
   <h4>Poin bahasan</h4>
-  <p>Karena gimbal luar dipaksa berputar sangat cepat ($\dot{\psi} \to \infty$) namun terbatasi torsi motor atau inersia cincin, torsi reaksi besar memicu presesi keras yang mengacaukan orientasi rotor (tumbling). Rujukan inti: [S5], [S6].</p>
+  <p>Karena gimbal luar dipaksa berputar sangat cepat ($\dot{\psi} \to \infty$) namun terbatasi torsi motor atau inersia cincin, torsi reaksi besar memicu presesi keras yang mengacaukan orientasi rotor (tumbling). Rujukan inti: [S5] (Bab 4–5, sudut Euler), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas sudut operasi instrumen klasik (biasanya $\pm 85^\circ$ pada pitch).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika torsi inersia gimbal $I_g \\ddot{\\psi} \gt  M_{\\text{izin}}$, orientasi rotor melenceng secara mendadak.</p>
+  <p>Jika torsi inersia gimbal $I_g \ddot{\psi} \gt  M_{\text{izin}}$, orientasi rotor melenceng secara mendadak.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jelaskan mengapa pesawat aerobatik memasang sakelar pengunci (caging mechanism) pada giroskop mekanis sebelum melakukan manuver looping vertikal.</p>
   <h4>Batas Cakupan</h4>
@@ -1807,7 +1808,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan kelebihan penambahan satu cincin gimbal redundant melawan penggantian sudut Euler oleh quaternion dalam pemodelan komputer.</p>
   <h4>Poin bahasan</h4>
-  <p>Gimbal keempat menjaga $\theta_{\text{inner}} \approx 0^\circ$ dengan motor servo luar; quaternion satuan $q = (q_0, q_1, q_2, q_3)$ menghindari pembagian $\cos\theta$ sama sekali dalam perangkat lunak. Rujukan inti: [S5], [S6].</p>
+  <p>Gimbal keempat menjaga $\theta_{\text{inner}} \approx 0^\circ$ dengan motor servo luar; quaternion satuan $q = (q_0, q_1, q_2, q_3)$ menghindari pembagian $\cos\theta$ sama sekali dalam perangkat lunak. Rujukan inti: [S5] (Bab 4–5, sudut Euler), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Norma quaternion $|q| = \sqrt{q_0^2+q_1^2+q_2^2+q_3^2} = 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1829,11 +1830,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi dudukan kamera 3-sumbu (gimbal kamera) dan meja uji giroskop terhadap sudut mati operasinya.</p>
   <h4>Poin bahasan</h4>
-  <p>Analisis rentang gerak aman (operating envelope) untuk kamera stabilizer drone, antena parabola kapal, dan dudukan giroskop laboratorium. Rujukan inti: [S5], [S6].</p>
+  <p>Analisis rentang gerak aman (operating envelope) untuk kamera stabilizer drone, antena parabola kapal, dan dudukan giroskop laboratorium. Rujukan inti: [S5] (Bab 4–5, sudut Euler), [S6] (Bab 7).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Margin keamanan sudut terhadap titik singular $\Delta\theta_{\text{margin}} = |90^\circ - \theta_{\max}|$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan rancangan praktis: batasi sudut pitch operasional minimal $10^\\circ\\text{–}15^\\circ$ dari titik singular.</p>
+  <p>Aturan rancangan praktis: batasi sudut pitch operasional minimal $10^\circ\text{–}15^\circ$ dari titik singular.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Suatu dudukan antena kapal 2-sumbu (azimuth-elevation) melacak satelit tepat di atas kepala (elevasi $90^\circ$). Jelaskan mengapa motor azimuth kewalahan ketika kapal bergeser sedikit melintasi zenit.</p>
   <h4>Batas Cakupan</h4>
@@ -1857,7 +1858,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membuktikan bahwa kecepatan sudut aksial $\omega_3$ bernilai konstan dan vektor $\boldsymbol{\omega}$ berputar mengitari sumbu simetri.</p>
   <h4>Poin bahasan</h4>
-  <p>Penerapan persamaan Euler pada sumbu utama $(1,2,3)$ dengan $I_1 = I_2 = I_t$ dan $I_3 = I_s$; karena $M_3=0$, $\dot{\omega}_3 = 0$, sementara $\omega_1, \omega_2$ berosilasi sinusoidal. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Penerapan persamaan Euler pada sumbu utama $(1,2,3)$ dengan $I_1 = I_2 = I_t$ dan $I_3 = I_s$; karena $M_3=0$, $\dot{\omega}_3 = 0$, sementara $\omega_1, \omega_2$ berosilasi sinusoidal. Rujukan inti: [S5] (Bab 5, torque-free motion), [S9], [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan sudut bodi $(\omega_1, \omega_2, \omega_3)$, frekuensi presesi bodi $\Omega_b$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1879,11 +1880,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan arah presesi relatif dari tanda rasio $(I_s - I_t)/I_t$.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada benda pipih ($I_s \gt  I_t$), presesi bodi bersifat retrograde (berlawanan arah spin dalam bodi) namun presesi ruang lebih cepat dari spin; pada benda lonjong ($I_s \lt  I_t$), presesi bodi searah spin. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Pada benda pipih ($I_s \gt  I_t$), presesi bodi bersifat retrograde (berlawanan arah spin dalam bodi) namun presesi ruang lebih cepat dari spin; pada benda lonjong ($I_s \lt  I_t$), presesi bodi searah spin. Rujukan inti: [S5] (Bab 5, torque-free motion), [S9], [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio bentuk $r = I_s / I_t$; oblate ($r \gt  1$), prolate ($r \lt  1$), bola ($r = 1$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\frac{d\mathbf{H}}{dt} = \mathbf{0} \implies$ laju presesi inersial $\dot{\psi} = \frac{H_O}{I_t} = \frac{I_s \omega_3}{I_t \cos\theta}$.</p>
+  <p>$\frac{d\mathbf{H}}{dt} = \mathbf{0} \implies$ laju presesi inersial $\dot{\psi} = \frac{H_O}{I_t} = \frac{I_s \omega_3}{I_t \cos\theta}$ (berlaku untuk $\theta \neq 90^\circ$, yakni $\cos\theta \neq 0$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan sifat goyang sebuah piringan frisbee ($I_s/I_t \approx 1,9$) dengan bola rugby ($I_s/I_t \approx 0,4$) jika keduanya berputar dengan $\omega_3$ yang sama.</p>
   <h4>Batas Cakupan</h4>
@@ -1901,7 +1902,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menjelaskan posisi garis kontak sesaat ($\boldsymbol{\omega}$) di antara kerucut ruang yang diam dan kerucut bodi yang bergulir.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada benda pipih ($I_s \gt  I_t$), kerucut bodi berjari-jari lebih besar dan bergulir di luar kerucut ruang; pada benda lonjong ($I_s \lt  I_t$), kerucut bodi bergulir di dalam atau mengelilingi kerucut ruang sesuai sudut $\theta$ dan $\beta$. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Pada benda pipih ($I_s \gt  I_t$), kerucut bodi berjari-jari lebih besar dan bergulir di luar kerucut ruang; pada benda lonjong ($I_s \lt  I_t$), kerucut bodi bergulir di dalam atau mengelilingi kerucut ruang sesuai sudut $\theta$ dan $\beta$. Rujukan inti: [S5] (Bab 5, torque-free motion), [S9], [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut setengah kerucut bodi $\beta$ (antara $\mathbf{e}_3$ dan $\boldsymbol{\omega}$), sudut setengah kerucut ruang $\gamma$ (antara $\mathbf{H}$ dan $\boldsymbol{\omega}$), sudut $\theta$ (antara $\mathbf{H}$ dan $\mathbf{e}_3$).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1923,7 +1924,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyatakan syarat energi minimum $T = H^2 / (2 I)$ untuk sumbu putar stabil jangka panjang.</p>
   <h4>Poin bahasan</h4>
-  <p>Di antara ketiga sumbu utama, sumbu dengan $I_{\max}$ memiliki energi kinetik paling kecil untuk momentum sudut $H$ yang tetap; oleh karena itu satelit lonjong yang mengalami redaman internal dapat berubah menjadi tumbling ujung-ke-ujung. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Di antara ketiga sumbu utama, sumbu dengan $I_{\max}$ memiliki energi kinetik paling kecil untuk momentum sudut $H$ yang tetap; oleh karena itu satelit lonjong yang mengalami redaman internal dapat berubah menjadi tumbling ujung-ke-ujung. Rujukan inti: [S5] (Bab 5, torque-free motion), [S9], [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Energi kinetik rotasi $T = \frac{1}{2}\left(\frac{H_1^2}{I_1} + \frac{H_2^2}{I_2} + \frac{H_3^2}{I_3}\right)$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1945,7 +1946,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat membandingkan periode presesi bebas teoritis Bumi kaku (~305 hari) dengan periode aktual (~433 hari).</p>
   <h4>Poin bahasan</h4>
-  <p>Dengan rasio kepipihan Bumi $(I_s-I_t)/I_t \approx 1/305$, rumus $\Omega_b$ memberi periode goyang 305 hari; elastisitas mantel dan samudra memperpanjangnya menjadi Chandler wobble ~433 hari. Rujukan inti: [S5], [S6], [S8].</p>
+  <p>Dengan rasio kepipihan Bumi $(I_s-I_t)/I_t \approx 1/305$, rumus $\Omega_b$ memberi periode goyang 305 hari; elastisitas mantel dan samudra memperpanjangnya menjadi Chandler wobble ~433 hari. Rujukan inti: [S5] (Bab 5, torque-free motion), [S9], [S8].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio kepipihan inersia $(I_s - I_t)/I_t$, periode Euler $T_E = 2\pi/\Omega_b$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1973,7 +1974,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menulis persamaan gerak linierisasi satu sumbu benda tegak dengan tambahan kopel giroskopik CMG.</p>
   <h4>Poin bahasan</h4>
-  <p>Model pendulum terbalik bermassa $m$ pada ketinggian $h$: gravitasi menarik jatuh dengan torsi $+mgh\theta$, sedangkan aktuator gimbal memutar rotor berkecepatan tinggi dengan laju $\dot{\alpha}$ untuk memunculkan kopel penyeimbang $-H_s \dot{\alpha}$. Rujukan inti: [S1], [S6].</p>
+  <p>Model pendulum terbalik bermassa $m$ pada ketinggian $h$: gravitasi menarik jatuh dengan torsi $+mgh\theta$, sedangkan aktuator gimbal memutar rotor berkecepatan tinggi dengan laju $\dot{\alpha}$ untuk memunculkan kopel penyeimbang $-H_s \dot{\alpha}$. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut miring bodi $\theta$ (rad), sudut gimbal $\alpha$ (rad), momentum sudut roda gila $H_s = I_s \omega_s$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1995,11 +1996,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan mekanisme penguatan torsi (torque amplification) pada CMG dibanding torsi percepatan sudut pada reaction wheel.</p>
   <h4>Poin bahasan</h4>
-  <p>Reaction wheel menghasilkan torsi $T = I_s \dot{\omega}_s$ dengan memakan daya motor spin; CMG memanfaatkan $H_s$ yang sudah besar dan hanya menggerakkan gimbal kecil sehingga mampu menghasilkan torsi jauh lebih besar per watt daya. Rujukan inti: [S1], [S6].</p>
+  <p>Reaction wheel menghasilkan torsi $T = I_s \dot{\omega}_s$ dengan memakan daya motor spin; CMG memanfaatkan $H_s$ yang sudah besar dan hanya menggerakkan gimbal kecil sehingga mampu menghasilkan torsi jauh lebih besar per watt daya. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Torsi reaction wheel $T_{rw} = I_s\dot{\omega}_s$, torsi CMG $T_{cmg} = I_s\omega_s\dot{\alpha}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio penguatan torsi: $\frac{T_{cmg}}{T_{rw}} = \frac{\omega_s \dot{\alpha}}{\dot{\\omega}_s}$.</p>
+  <p>Rasio penguatan torsi: $\frac{T_{cmg}}{T_{rw}} = \frac{\omega_s \dot{\alpha}}{\dot{\omega}_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan torsi yang dihasilkan rotor $I_s = 0,05\,\text{kg}\cdot\text{m}^2$ apabila (a) dipercepat $\dot{\omega}_s = 20\,\text{rad/s}^2$ (reaction wheel) vs (b) berputar $3000\,\text{rpm}$ dan gimbal diputar $\dot{\alpha} = 1,5\,\text{rad/s}$ (CMG).</p>
   <h4>Batas Cakupan</h4>
@@ -2017,11 +2018,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menunjukkan bagaimana dua rotor identik yang digerakkan berlawanan sudut ($+\alpha, -\alpha$) menghasilkan kopel guling murni tanpa torsi yaw parasit.</p>
   <h4>Poin bahasan</h4>
-  <p>Satu CMG tunggal membangkitkan komponen samping $\sin\alpha$ yang mengganggu arah belok; memasangkan dua CMG identik saling meniadakan komponen yang tidak diinginkan dan menjumlahkan komponen penstabil. Rujukan inti: [S1], [S6].</p>
+  <p>Satu CMG tunggal membangkitkan komponen samping $\sin\alpha$ yang mengganggu arah belok; memasangkan dua CMG identik saling meniadakan komponen yang tidak diinginkan dan menjumlahkan komponen penstabil. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut gimbal simetris $\pm\alpha$, torsi bersih $T_{\text{roll}} = 2 H_s \dot{\alpha}\cos\alpha$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$T_{\text{roll}} = 2 H_s \dot{\\alpha}\cos\alpha, \qquad T_{\text{yaw}} = H_s\dot{\\alpha}\sin\alpha - H_s\dot{\\alpha}\sin\alpha = 0$.</p>
+  <p>$T_{\text{roll}} = 2 H_s \dot{\alpha}\cos\alpha, \qquad T_{\text{yaw}} = H_s\dot{\alpha}\sin\alpha - H_s\dot{\alpha}\sin\alpha = 0$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung torsi guling maksimum dan rentang sudut $\alpha$ efektif untuk pasangan CMG ganda ($H_s = 8\,\text{N}\cdot\text{m}\cdot\text{s}$ tiap unit, $\dot{\alpha}=2\,\text{rad/s}$) bila efisiensi torsi minimal harus $70\%$.</p>
   <h4>Batas Cakupan</h4>
@@ -2039,7 +2040,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menghitung waktu saturasi ketika gimbal mencapai sudut $\pm 90^\circ$ akibat beban gangguan konstan.</p>
   <h4>Poin bahasan</h4>
-  <p>Ketika beban luar $M_{\text{dist}}$ konstan terus bekerja, gimbal wajib berputar hingga $\alpha \to 90^\circ$ di mana $\cos\alpha \to 0$ dan kemampuan torsi penstabil lenyap seketika. Rujukan inti: [S1], [S6].</p>
+  <p>Ketika beban luar $M_{\text{dist}}$ konstan terus bekerja, gimbal wajib berputar hingga $\alpha \to 90^\circ$ di mana $\cos\alpha \to 0$ dan kemampuan torsi penstabil lenyap seketika. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitas impuls sudut $H_{\text{cap}} = H_s \sin\alpha_{\max}$, waktu saturasi $t_{\text{sat}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2061,7 +2062,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menilai kelebihan dan keterbatasan biaya/bobot sistem CMG untuk transportasi pribadi.</p>
   <h4>Poin bahasan</h4>
-  <p>Tinjauan ringkas prototipe sepeda motor swa-imbang dan monorail giroskopik historis (Brennan); alasan bobot tambahan rotor dan kebutuhan energi putar membatasi adopsi massal. Rujukan inti: [S1], [S6].</p>
+  <p>Tinjauan ringkas prototipe sepeda motor swa-imbang dan monorail giroskopik historis (Brennan); alasan bobot tambahan rotor dan kebutuhan energi putar membatasi adopsi massal. Rujukan inti: [S1] (Sec. 7/11), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio massa rotor terhadap massa total kendaraan $m_r / m_{\text{total}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2089,7 +2090,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan momen giroskopik pada roda kemudi saat dibelokkan dari roda gila vertikal pada kapal yang mengangguk dan oleng.</p>
   <h4>Poin bahasan</h4>
-  <p>Roda kemudi berputar sangat lambat sehingga $I_s\omega_s$ umumnya kecil; sebaliknya, roda gila penyimpan energi (flywheel energy storage) berporos vertikal pada bus/kapal memiliki $H_s$ raksasa dan peka terhadap pitching serta rolling. Rujukan inti: [S7], [S5], [S6].</p>
+  <p>Roda kemudi berputar sangat lambat sehingga $I_s\omega_s$ umumnya kecil; sebaliknya, roda gila penyimpan energi (flywheel energy storage) berporos vertikal pada bus/kapal memiliki $H_s$ raksasa dan peka terhadap pitching serta rolling. Rujukan inti: [S7] (Bab 1–5, rotor kaku/lentur), [S5] (Bab 5), [S9].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Momentum sudut $H_s$, laju sudut jalan bergelombang atau ombak $\Omega_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2111,7 +2112,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat mengevaluasi apakah asumsi poros kaku masih layak digunakan sebelum mempercayai rumus $M_g = I_s\omega_s\Omega_p$.</p>
   <h4>Poin bahasan</h4>
-  <p>Kriteria kekakuan poros: bila $\omega_s \lt  0,7\,\omega_{cr,1}$, deformasi elastis poros dapat diabaikan; bila $\omega_s \ge 0,7\,\omega_{cr,1}$, kelenturan poros dan kopling massa-bantalan mulai mendominasi. Rujukan inti: [S7], [S5], [S6].</p>
+  <p>Kriteria kekakuan poros: bila $\omega_s \lt  0,7\,\omega_{cr,1}$, deformasi elastis poros dapat diabaikan; bila $\omega_s \ge 0,7\,\omega_{cr,1}$, kelenturan poros dan kopling massa-bantalan mulai mendominasi. Rujukan inti: [S7] (Bab 1–5, rotor kaku/lentur), [S5] (Bab 5), [S9].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kecepatan kritis lentur pertama $\omega_{cr,1}$ (rad/s), rasio kecepatan $r = \omega_s / \omega_{cr,1}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2133,7 +2134,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali dua efek baru pada rotor lentur: perubahan nilai efektif $I_s$ akibat peregangan sentrifugal dan kopling tekuk cakram (umbrella/nodal modes).</p>
   <h4>Poin bahasan</h4>
-  <p>Pada rotor sangat cepat, tegangan sentrifugal meregangkan jari-jari cakram dan bilah tipis dapat mengalami getaran gelombang berjalan (traveling waves) yang memodifikasi momen giroskopik lokal. Rujukan inti: [S7], [S5], [S6].</p>
+  <p>Pada rotor sangat cepat, tegangan sentrifugal meregangkan jari-jari cakram dan bilah tipis dapat mengalami getaran gelombang berjalan (traveling waves) yang memodifikasi momen giroskopik lokal. Rujukan inti: [S7] (Bab 1–5, rotor kaku/lentur), [S5] (Bab 5), [S9].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Perubahan regangan radial $\Delta R / R$, frekuensi eksitasi nodal diameter.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2155,7 +2156,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan trade-off antara dudukan sangat kaku (gaya kejut besar) dan dudukan ber-bantalan karet/elastis (simpangan sudut besar).</p>
   <h4>Poin bahasan</h4>
-  <p>Jika tumpuan diberi fleksibilitas terkendali, laju perubahan arah poros sesaat diredam sehingga beban puncak bantalan turun, tetapi kelonggaran celah ujung bilah (tip clearance) wajib dijaga. Rujukan inti: [S7], [S5], [S6].</p>
+  <p>Jika tumpuan diberi fleksibilitas terkendali, laju perubahan arah poros sesaat diredam sehingga beban puncak bantalan turun, tetapi kelonggaran celah ujung bilah (tip clearance) wajib dijaga. Rujukan inti: [S7] (Bab 1–5, rotor kaku/lentur), [S5] (Bab 5), [S9].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kekakuan tumpuan $k_{\text{mount}}$, batas celah ujung bilah $\delta_{\text{tip}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2177,7 +2178,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat memetakan topik mana yang berlanjut ke dinamika rotor, kendali navigasi inersia, atau mekanika analitik lanjutan.</p>
   <h4>Poin bahasan</h4>
-  <p>Rekomendasi jalur bacaan terverifikasi: (1) Genta untuk <em>rotordynamics</em> dan elemen hingga poros; (2) Goldstein/Greenwood untuk mekanika Lagrange-Hamilton dan Euler lanjut; (3) buku khusus navigasi inersia/MEMS dan teknik perkapalan di luar buku ini. Rujukan inti: [S7], [S5], [S6].</p>
+  <p>Rekomendasi jalur bacaan terverifikasi: (1) Genta untuk <em>rotordynamics</em> dan elemen hingga poros; (2) Goldstein/Greenwood untuk mekanika Lagrange-Hamilton dan Euler lanjut; (3) buku khusus navigasi inersia/MEMS dan teknik perkapalan di luar buku ini. Rujukan inti: [S7] (Bab 1–5, rotor kaku/lentur), [S5] (Bab 5), [S9].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Peta cabang kompetensi lanjutan berbasis tiga rumpun: Rotordynamics, Mekanika Analitik, dan Sistem Navigasi/Kontrol.</p>
   <h4>Rumus &amp; prosedur</h4>
