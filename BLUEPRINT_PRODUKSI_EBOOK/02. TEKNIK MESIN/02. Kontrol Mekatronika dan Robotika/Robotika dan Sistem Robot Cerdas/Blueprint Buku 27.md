@@ -577,7 +577,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Representasi sumbu-sudut ($\hat{\mathbf{k}}, \theta$) bersifat intuitif dan menjadi asal-usul geometris pembentukan quaternion satuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan vektor sumbu $\hat{\mathbf{k}}$ selalu berpanjang 1 ($||\hat{\mathbf{k}}||=1$) sebelum memasukkan ke rumus Rodrigues.</p>
+  <p>Pastikan vektor sumbu $\hat{\mathbf{k}}$ selalu berpanjang 1 ($||\hat{\mathbf{k}}||=1$), lalu gunakan rumus Rodrigues: $R(\hat{\mathbf{k}}, \theta) = I + \sin\theta\,[\hat{\mathbf{k}}]_\times + (1 - \cos\theta)\,[\hat{\mathbf{k}}]_\times^2$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: rotasi $90^\circ$ mengelilingi $\hat{\mathbf{k}} = [0, 0, 1]^T$ menghasilkan matriks $R_z(90^\circ)$. Latihan: berapa sudut putar pada matriks rotasi identitas? Jawaban: $\theta = 0^\circ$.</p>
   <h4>Batas Cakupan</h4>
@@ -690,7 +690,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Quaternion menyimpan hanya 4 angka (hemat memori), namun sering diubah kembali ke matriks 3x3 untuk perkalian berantai DH.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek hasil konversi dengan memverifikasi $R^T R = I$ dan $\det(R) = +1$.</p>
+  <p>Gunakan elemen matriks $R(q)$ dengan diagonal $[1-2(y^2+z^2),\; 1-2(x^2+z^2),\; 1-2(x^2+y^2)]$ serta luar diagonal $r_{12}=2(xy-wz)$, $r_{13}=2(xz+wy)$, $r_{21}=2(xy+wz)$, $r_{23}=2(yz-wx)$, $r_{31}=2(xz-wy)$, $r_{32}=2(yz+wx)$, lalu verifikasi $R^T R = I$ dan $\det(R) = +1$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: memasukkan $q = [0,7071, 0, 0, 0,7071]$ menghasilkan $r_{11} = 1 - 2(0,5) = 0$, $r_{12} = -2(0,5) = -1$, $r_{21} = 2(0,5) = 1$, $r_{22} = 0$, persis matriks $R_z(90^\circ)$. Latihan: apa hasil konversi $q = [1, 0, 0, 0]$? Jawaban: matriks identitas $I_{3\times 3}$.</p>
   <h4>Batas Cakupan</h4>
@@ -717,7 +717,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>SLERP menginterpolasi sepanjang busur lingkaran besar pada bola satuan 4D sehingga perubahan orientasi terasa halus dan seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa $q_1 \cdot q_2$: bila negatif, ganti $q_2 \leftarrow -q_2$ sebelum melakukan interpolasi.</p>
+  <p>Periksa $q_1 \cdot q_2$: bila negatif, ganti $q_2 \leftarrow -q_2$ agar mengambil busur terpendek; lalu hitung $\text{SLERP}(q_1, q_2; t) = \frac{\sin((1-t)\Omega)}{\sin\Omega}q_1 + \frac{\sin(t\Omega)}{\sin\Omega}q_2$ dengan $\cos\Omega = q_1 \cdot q_2$ ($0 \le t \le 1$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: berpindah dari sudut $+170^\circ$ ke $-170^\circ$ lewat SLERP hanya menempuh busur $20^\circ$, bukan berputar $340^\circ$ memutar balik. Latihan: mengapa interpolasi linier Euler kurang baik untuk gerak robot? Jawaban: kecepatan sudut tidak seragam dan rawan melintasi gimbal lock.</p>
   <h4>Batas Cakupan</h4>
@@ -943,7 +943,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dua parameter link konstan ($a_i$ dan $\alpha_i$) mendefinisikan geometri fisik kaku sebuah tautan hanya dari jarak dan sudut di antara dua sumbu sendinya (Craig, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tinjau tiga kasus geometri sumbu: (1) berpotongan ($a=0$), (2) sejajar ($lpha=0$, $a=$ jarak antar sumbu), (3) bersilangan/skew (common normal unik).</p>
+  <p>Tinjau tiga kasus geometri sumbu: (1) berpotongan ($a=0$), (2) sejajar ($\alpha=0$, $a=$ jarak antar sumbu), (3) bersilangan/skew (common normal unik).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada lengan planar 2R, kedua sumbu Z sejajar keluar kertas sehingga $\alpha_i = 0^\circ$ dan $a_i = L_i$. Latihan: berapa nilai panjang link $a_i$ bila dua sumbu sendi saling berpotongan di satu titik? Jawaban: $a_i = 0$.</p>
   <h4>Batas Cakupan</h4>
@@ -1083,7 +1083,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan perkalian tetap pada Standard DH selalu menaruh parameter sumbu Z ($\theta_i, d_i$) di sebelah kiri dan parameter sumbu X ($a_i, \alpha_i$) di sebelah kanan (Siciliano et al., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan singkatan $c\theta = \cos\theta$, $s\theta = \sin\theta$, $c\alpha = \cos\alpha$, $s\alpha = \sin\alpha$ agar penulisan matriks panjang lebih rapi dan minim salah salin.</p>
+  <p>Gunakan singkatan $c\theta = \cos\theta$, $s\theta = \sin\theta$, $c\alpha = \cos\alpha$, $s\alpha = \sin\alpha$. Matriks Standard DH 4x4 lengkapnya: baris 1 $[c\theta,\; -s\theta c\alpha,\; s\theta s\alpha,\; a c\theta]$; baris 2 $[s\theta,\; c\theta c\alpha,\; -c\theta s\alpha,\; a s\theta]$; baris 3 $[0,\; s\alpha,\; c\alpha,\; d]$; baris 4 $[0,\; 0,\; 0,\; 1]$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: untuk sendi dengan $\alpha=0^\circ$ dan $d=0$, matriks menyederhana menjadi $c\theta, -s\theta, 0, a c\theta$ pada baris 1 dan $s\theta, c\theta, 0, a s\theta$ pada baris 2. Latihan: apa nilai kolom translasi untuk $\theta=0^\circ, d=0,5, a=0,3, \alpha=0^\circ$? Jawaban: $[0,3, 0, 0,5]^T$.</p>
   <h4>Batas Cakupan</h4>
@@ -1355,7 +1355,7 @@
   <p>Menurunkan FK tiga sendi utama pembentuk posisi pergelangan pada manipulator 6R.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>J1 berputar vertikal ($lpha_1 = 90^\circ$)</li>
+    <li>J1 berputar vertikal ($\alpha_1 = 90^\circ$)</li>
     <li>J2 dan J3 sejajar horizontal ($a_2 = L_2, a_3 = L_3, \alpha_2 = \alpha_3 = 0^\circ$)</li>
     <li>Koordinat radial $r = L_2 c_2 + L_3 c_{23}$</li>
     <li>Posisi akhir: $x = r c_1, y = r s_1, z = d_1 + L_2 s_2 + L_3 s_{23}$</li>
@@ -1382,7 +1382,7 @@
   <p>Memodelkan lengan 3R dengan sumbu ke-4 menjaga flange tetap menghadap lurus ke bawah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penambahan sendi 4 ($	heta_4$) yang terkoordinasi: $\theta_2 + \theta_3 + \theta_4 = -90^\circ$</li>
+    <li>Penambahan sendi 4 ($\theta_4$) yang terkoordinasi: $\theta_2 + \theta_3 + \theta_4 = -90^\circ$</li>
     <li>Keuntungan perhitungan orientasi sederhana</li>
     <li>Offset vertikal flange menuju gripper</li>
     <li>Cek konsistensi matriks rotasi akhir</li>
@@ -1392,7 +1392,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusikan $\theta_4 = -90^\circ - \theta_2 - \theta_3$ ke hasil FK 4 DOF dan verifikasi kolom ketiga matriks $R$ selalu $[0, 0, -1]^T$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika $\theta_2=30^\circ$ dan $\theta_3=10^\circ$, maka agar tetap lurus ke bawah $\theta_4 = -130^\circ$ (atau $-40^\circ$ tergantung definisi nol). Latihan: berapa elemen $r_{33}$ jika sumbu Z tool sejajar namun berlawanan arah sumbu Z base? Jawaban: $-1$.</p>
+  <p>Contoh: jika $\theta_2=30^\circ$ dan $\theta_3=10^\circ$, maka agar tetap lurus ke bawah $\theta_4 = -130^\circ$ (memakai konvensi tunggal $\theta_2 + \theta_3 + \theta_4 = -90^\circ$). Latihan: berapa elemen $r_{33}$ jika sumbu Z tool sejajar namun berlawanan arah sumbu Z base? Jawaban: $-1$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain mekanis batang paralel penyeimbang.</p>
   <h4>Keterkaitan</h4>
@@ -1419,7 +1419,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai apakah tugas ujung bersifat simetris sumbu (seperti bor atau nozzle lem) karena simetri sumbu tidak membutuhkan rotasi ke-6.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lengan 5 DOF sanggup mengebor atau menaruh lem lurus dari berbagai sudut miring bidang lengan, namun sulit mengelas celah menyamping di sudut sempit. Latihan: mengapa lengan 5 DOF sudah cukup untuk ujung obor simetris putar? Jawaban: karena rotasi terhadap sumbu simetri alat sendiri tidak mengubah hasil proses.</p>
+  <p>Contoh: lengan 5 DOF dengan $L_2=0,25$ m, $L_3=0,20$ m, dan panjang *tool* $d_5=0,10$ m pada pose lurus horizontal ($\theta_1=0^\circ, \theta_2=0^\circ, \theta_3=0^\circ, \theta_4=0^\circ$) menempatkan ujung TCP pada jangkauan radial $x = 0,25 + 0,20 + 0,10 = 0,55$ m; konfigurasi ini memadai untuk mengebor atau menaruh lem lurus, namun sulit mengelas celah menyamping di sudut sempit. Latihan: mengapa lengan 5 DOF sudah cukup untuk ujung obor simetris putar? Jawaban: karena rotasi terhadap sumbu simetri alat sendiri tidak mengubah hasil proses.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas robot 6 DOF (Bab 11).</p>
   <h4>Keterkaitan</h4>
@@ -1586,7 +1586,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan kalkulasi blok: cari dulu posisi di bidang X-Z saat $\theta_1=0$, putar $90^\circ$ ke sumbu Y, lalu tambahkan offset $d_6$ sepanjang arah akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saat J1 = $90^\circ$ dan lengan bawah lurus horizontal sepanjang Y sejauh $0,5+0,6=1,1$ m pada tinggi $0,4$ m, memutar wrist J5 $90^\circ$ mengarahkan flange ke sumbu Z sehingga pergeseran $d_6=0,1$ m jatuh pada tinggi Z. Latihan: sebutkan syarat agar titik TCP tetap bisa dihitung dari flange. Jawaban: kalikan ${}^0_6 T$ dengan ${}^6_{\text{TCP}} T$.</p>
+  <p>Contoh: saat J1 = $90^\circ$ dan lengan bawah lurus horizontal sepanjang Y sejauh $0,5+0,6=1,1$ m pada tinggi $0,4$ m, memutar wrist J5 $90^\circ$ mengarahkan $\hat{\mathbf{z}}_6$ ke $+Z$ sehingga pergeseran $d_6=0,1$ m menaikkan tinggi menjadi $z = 0,4 + 0,1 = 0,5$ m dengan koordinat akhir TCP $[0,\; 1,1,\; 0,5]^T$ m (pada konvensi tanda yang mengarah ke $-Z$, tingginya menjadi $0,3$ m). Latihan: sebutkan syarat agar titik TCP tetap bisa dihitung dari flange. Jawaban: kalikan ${}^0_6 T$ dengan ${}^6_{\text{TCP}} T$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kinematika invers.</p>
   <h4>Keterkaitan</h4>
@@ -2093,7 +2093,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan diferensiasi parsial terhadap $\theta_1$ dan $\theta_2$ pada rumus FK planar 2R untuk mengamati arah sensitivitas ujung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lengan 2R dengan $L_1=0,5, L_2=0,5$ m saat lurus ($	heta_1=	heta_2=0$), perubahan kecil $\Delta \theta_1 = 0,01$ rad menggeser ujung ke arah Y sebesar $1,0 \times 0,01 = 0,01$ m (10 mm), namun hampir 0 mm di arah X. Latihan: ke arah mana lengan lurus penuh tidak dapat bergerak secara instan? Jawaban: arah radial memanjang sepanjang sumbu lengan (sumbu X).</p>
+  <p>Contoh: pada lengan 2R dengan $L_1=0,5, L_2=0,5$ m saat lurus ($\theta_1=\theta_2=0$), perubahan kecil $\Delta \theta_1 = 0,01$ rad menggeser ujung ke arah Y sebesar $1,0 \times 0,01 = 0,01$ m (10 mm), namun hampir 0 mm di arah X. Latihan: ke arah mana lengan lurus penuh tidak dapat bergerak secara instan? Jawaban: arah radial memanjang sepanjang sumbu lengan (sumbu X).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas invers Jacobian maupun analisis gaya statis penuh.</p>
   <h4>Keterkaitan</h4>
@@ -2170,7 +2170,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dimensi: $d_1=0,35$ m, $a_1=0,30$ m, $a_2=0,25$ m, $d_4=0,08$ m, gripper $0,07$ m</li>
-    <li>Tabel DH 4 baris Standard DH ($lpha_2 = 180^\circ$)</li>
+    <li>Tabel DH 4 baris Standard DH ($\alpha_2 = 180^\circ$)</li>
     <li>Uji pose $\mathbf{q} = [30^\circ, 60^\circ, 0,10\text{ m}, 0^\circ]$</li>
     <li>Verifikasi posisi X, Y, Z dan orientasi</li>
   </ul>
@@ -2346,7 +2346,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung terlebih dahulu posisi benda di dunia ${}^W\mathbf{p} = {}^W_C T\, {}^C\mathbf{p}$, lalu terapkan invers ${}^B_W T$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika kamera di $[2,0, 1,5, 1,0]^T$ (mengahadap bawah dengan $R_x(180^\circ)$) melihat benda di $[0,1, 0,2, 1,0]^T$ lokal kamera, maka di dunia benda berada di $[2,1, 1,3, 0]^T$ m. Latihan: matriks mana yang diinverskan untuk mengubah koordinat dunia ke base robot? Jawaban: ${}^W_B T$ menjadi $({}^W_B T)^{-1}$.</p>
+  <p>Contoh: jika kamera di $[2,0, 1,5, 1,0]^T$ (menghadap bawah dengan $R_x(180^\circ)$) melihat benda di $[0,1, 0,2, 1,0]^T$ lokal kamera, maka di dunia benda berada di $[2,1, 1,3, 0]^T$ m. Latihan: matriks mana yang diinverskan untuk mengubah koordinat dunia ke base robot? Jawaban: ${}^W_B T$ menjadi $({}^W_B T)^{-1}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalibrasi intrinsik lensa kamera.</p>
   <h4>Keterkaitan</h4>
@@ -2363,8 +2363,8 @@
   <p>Melatih alur penuh konversi antar-ketiga representasi orientasi utama tanpa galat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Input: yaw $\alpha = 90^\circ$, pitch $\beta = 0^\circ$, roll $\gamma = 0^\circ$</li>
-    <li>Bentuk matriks $R = R_z(90^\circ)$</li>
+    <li>Input: yaw $\alpha = 60^\circ$, pitch $\beta = 0^\circ$, roll $\gamma = 0^\circ$</li>
+    <li>Bentuk matriks $R = R_z(60^\circ)$</li>
     <li>Ubah ke quaternion satuan `[w, x, y, z]`</li>
     <li>Uji kembali norma = 1 dan konversi balik ke Euler</li>
   </ul>
@@ -2373,7 +2373,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $R$, cek $\det(R)=+1$, hitung quaternion, dan periksa $w^2+x^2+y^2+z^2 = 1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $(\alpha=90^\circ, \beta=0^\circ, \gamma=0^\circ)$ -> $R_z(90^\circ)$ -> $q = [\cos 45^\circ, 0, 0, \sin 45^\circ] \approx [0,7071, 0, 0, 0,7071]$. Latihan: cek norma kuadrat $0,7071^2 + 0 + 0 + 0,7071^2$. Jawaban: $\approx 1,0$.</p>
+  <p>Contoh: $(\alpha=60^\circ, \beta=0^\circ, \gamma=0^\circ)$ -> $R_z(60^\circ)$ -> $q = [\cos 30^\circ, 0, 0, \sin 30^\circ] \approx [0,8660, 0, 0, 0,5000]$. Latihan: cek norma kuadrat $0,8660^2 + 0 + 0 + 0,5000^2$. Jawaban: $\approx 1,0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas singularitas saat pitch $90^\circ$ di sini (sudah di Bab 4.C).</p>
   <h4>Keterkaitan</h4>
