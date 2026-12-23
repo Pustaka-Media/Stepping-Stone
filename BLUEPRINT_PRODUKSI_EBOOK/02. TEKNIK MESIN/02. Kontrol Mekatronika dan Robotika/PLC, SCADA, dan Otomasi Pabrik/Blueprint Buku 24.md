@@ -7,7 +7,7 @@
 <h2>Daftar Pustaka Utama</h2>
 <ul>
 <li>ISO/IEC 20922:2016. <em>Information technology — Message Queuing Telemetry Transport (MQTT) v3.1.1</em>. Geneva: ISO/IEC.</li>
-<li>IEC 62541-14:2026. <em>OPC unified architecture — Part 14: PubSub</em>. Geneva: IEC.</li>
+<li>IEC 62541-14:2020. <em>OPC unified architecture — Part 14: PubSub</em>. Geneva: IEC.</li>
 <li>ANSI/ISA-95.00.01-2018. <em>Enterprise-Control System Integration — Part 1: Models and Terminology</em>. Research Triangle Park: ISA.</li>
 <li>Boyes, H., Hallaq, B., Cunningham, J., &amp; Watson, T. (2018). The industrial internet of things (IIoT): An analysis framework. <em>Computers in Industry</em>, 101, 1–12.</li>
 <li>Hankel, M., &amp; Rexroth, B. (2015). <em>The Reference Architectural Model Industrie 4.0 (RAMI 4.0)</em>. Frankfurt: ZVEI.</li>
@@ -15,6 +15,9 @@
 <li>Kritzinger, W., Karner, M., Traar, G., Henjes, J., &amp; Sihn, W. (2018). Digital Twin in manufacturing: A categorical literature review and classification. <em>IFAC-PapersOnLine</em>, 51(11), 1016–1022.</li>
 <li>Shi, W., Cao, J., Zhang, Q., Li, Y., &amp; Xu, L. (2016). Edge computing: Vision and challenges. <em>IEEE Internet of Things Journal</em>, 3(5), 637–646.</li>
 <li>Wollschlaeger, M., Sauter, T., &amp; Jasperneite, J. (2017). The future of industrial communication: Automation networks in the era of the Internet of Things and Industry 4.0. <em>IEEE Industrial Electronics Magazine</em>, 11(1), 17–27.</li>
+<li>ISO 20816-1:2016. <em>Mechanical vibration — Measurement and evaluation of machine vibration — Part 1: General guidelines</em>. Geneva: ISO.</li>
+<li>ISO/IEC 25012:2008. <em>Software engineering — Software product Quality Requirements and Evaluation (SQuaRE) — Data quality model</em>. Geneva: ISO/IEC.</li>
+<li>IEC 62443-1-1:2009. <em>Industrial communication networks — Network and system security — Part 1-1: Terminology, concepts and models</em>. Geneva: IEC.</li>
 </ul>
 
 <h2>Daftar Bab Buku 24</h2>
@@ -138,7 +141,7 @@
   <h4>Tujuan</h4><p>Memperkirakan kebutuhan kuota jaringan serta kapasitas penyimpanan berdasarkan jumlah tag dan frekuensi kirim.</p>
   <h4>Poin bahasan</h4><p>Sebelum menyewa layanan cloud atau jaringan seluler, hitung estimasi byte per pesan dikalikan jumlah perangkat dan frekuensi pengiriman. Perhitungan sederhana ini mencegah kejutan tagihan data bulanan.</p>
   <h4>Definisi &amp; notasi</h4><p>Total volume data harian V_hari = N_pesan · Ukuran_payload · (86.400 / T_kirim) dalam satuan byte (Boyes et al., 2018).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1 MB = 1.048.576 byte; 1 GB ≈ 1.000 MB untuk estimasi perencanaan jaringan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1 MB = 1.000.000 byte; 1 GB = 1.000 MB (basis desimal SI untuk jaringan/telekomunikasi).</p>
   <h4>Contoh &amp; latihan</h4><p>50 mesin yang masing-masing mengirim payload JSON 250 byte tiap 5 detik menghasilkan 50 x 250 x 17.280 = 216 MB/hari atau sekitar 6,5 GB/bulan (belum termasuk header TCP/IP). Latihan: hitung volume data bulanan bila interval kirim diubah ke 30 detik.</p>
   <h4>Batas Cakupan</h4><p>Estimasi perencanaan kapasitas dasar.</p>
   <h4>Keterkaitan</h4><p>Menjadi pertimbangan pemilihan MQTT vs JSON terkompresi di Bab 5.</p>
@@ -264,7 +267,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih jaminan pengiriman pesan yang tepat antara kecepatan jaringan dan kepastian tidak ada pesan hilang.</p>
   <h4>Poin bahasan</h4><p>MQTT menyediakan tiga tingkat Quality of Service (QoS). QoS 0 (at most once) tercepat tanpa jaminan ulang, QoS 1 (at least once) menjamin pesan sampai walau mungkin ganda, dan QoS 2 (exactly once) menjamin sampai tepat satu kali dengan beban latensi tertinggi.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO/IEC 20922:2016 mendefinisikan mekanisme jabat tangan paket PUBACK (QoS 1) dan empat langkah PUBREC/PUBREL/PUBCOMP (QoS 2; Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO/IEC 20922:2016 mendefinisikan mekanisme jabat tangan paket PUBACK (QoS 1) dan empat langkah PUBREC/PUBREL/PUBCOMP (QoS 2) (ISO/IEC 20922, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilihan praktis: telemetri cepat tak kritis = QoS 0; alarm/hitungan produk = QoS 1; transaksi kontrol/ERP = QoS 2.</p>
   <h4>Contoh &amp; latihan</h4><p>Pesan temperatur yang terlewat 1 kali pada pengiriman tiap 2 detik cukup memakai QoS 0, sedangkan pesan &#x27;Order Produksi Selesai&#x27; wajib minimal QoS 1 dengan ID unik. Latihan: mengapa QoS 1 dapat menyebabkan pesan terhitung ganda pada aplikasi penerima?</p>
   <h4>Batas Cakupan</h4><p>Pemilihan QoS tingkat perancangan sistem.</p>
@@ -321,7 +324,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan filter langganan broker untuk mengumpulkan kelompok data secara fleksibel.</p>
   <h4>Poin bahasan</h4><p>Tanda tambah (+) menggantikan tepat satu tingkat hierarki topik, sedangkan tanda pagar (#) menangkap seluruh tingkat di bawahnya dan hanya boleh berada di posisi paling akhir. Penggunaan tepat menyederhanakan langganan aplikasi SCADA dan analitik.</p>
-  <h4>Definisi &amp; notasi</h4><p>ISO/IEC 20922:2016 menetapkan aturan ketat sintaksis wildcard pada pesan SUBSCRIBE, bukan PUBLISH (Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO/IEC 20922:2016 menetapkan aturan ketat sintaksis wildcard pada pesan SUBSCRIBE, bukan PUBLISH (ISO/IEC 20922, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p><code>a/+/c</code> cocok dengan <code>a/b/c</code> tetapi tidak dengan <code>a/b/x/c</code>; <code>a/#</code> cocok dengan seluruh anak cabang <code>a</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Aplikasi OEE berlangganan <code>pabrik/lini01/+/output_pcs</code> untuk menerima hitungan produksi semua stasiun di Lini 01 tanpa perlu mendaftar ulang saat stasiun baru ditambahkan. Latihan: apakah topik <code>#/suhu</code> valid menurut spesifikasi MQTT?</p>
   <h4>Batas Cakupan</h4><p>Sintaksis penyaringan langganan standar.</p>
@@ -378,7 +381,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan OPC UA yang bebas ketergantungan Windows dan mudah melewati firewall secara aman.</p>
   <h4>Poin bahasan</h4><p>OPC Classic era lama bergantung pada teknologi Microsoft DCOM yang sulit dikonfigurasi di jaringan modern dan rentan celah keamanan. OPC UA (IEC 62541) bersifat lintas platform (Windows, Linux, embedded PLC) dan memakai satu port TCP terenkripsi.</p>
-  <h4>Definisi &amp; notasi</h4><p>IEC 62541 menstandarkan komunikasi pabrik yang aman, mandiri platform, dan berbasis model informasi objek (IEC 62541-14:2026; Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>IEC 62541 menstandarkan komunikasi pabrik yang aman, mandiri platform, dan berbasis model informasi objek (IEC 62541-14:2020; Boyes et al., 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Port default standar OPC UA TCP: 4840 (dapat dikonfigurasi).</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah PLC Linux modern dapat langsung bertindak sebagai OPC UA Server tanpa PC perantara Windows dan dibaca langsung oleh sistem MES di server cloud privat. Latihan: sebutkan dua masalah utama OPC Classic berbasis DCOM.</p>
   <h4>Batas Cakupan</h4><p>Konsep arsitektur tingkat sistem; konfigurasi sertifikat detail di luar cakupan.</p>
@@ -399,12 +402,12 @@
   <h4>Kesalahan umum</h4><p>Menamai node OPC UA dengan angka register mentah seperti <code>Reg_40012</code> sehingga manfaat semantiknya hilang.</p>
   </details>
   <details>
-  <summary><h3>C. Model Client–Server vs OPC UA PubSub (IEC 62541-14:2026)</h3></summary>
+  <summary><h3>C. Model Client–Server vs OPC UA PubSub (IEC 62541-14:2020)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan komunikasi satu-ke-satu Client–Server dengan pola siaran satu-ke-banyak PubSub di atas MQTT atau UDP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan komunikasi satu-ke-satu Client–Server dengan pola siaran satu-ke-banyak PubSub di atas MQTT atau UDP.</p>
-  <h4>Poin bahasan</h4><p>OPC UA tradisional memakai pola Client–Server untuk permintaan langsung dan metode kontrol. Tambahan standar IEC 62541-14:2026 menghadirkan model PubSub sehingga informasi berstruktur OPC UA dapat dikirim ke banyak penerima via broker MQTT atau UDP multicast.</p>
-  <h4>Definisi &amp; notasi</h4><p>EN IEC 62541-14:2026 memadukan kekuatan model informasi OPC UA dengan skalabilitas publish-subscribe (IEC 62541-14:2026; Boyes et al., 2018).</p>
+  <h4>Poin bahasan</h4><p>OPC UA tradisional memakai pola Client–Server untuk permintaan langsung dan metode kontrol. Tambahan standar IEC 62541-14:2020 menghadirkan model PubSub sehingga informasi berstruktur OPC UA dapat dikirim ke banyak penerima via broker MQTT atau UDP multicast.</p>
+  <h4>Definisi &amp; notasi</h4><p>EN IEC 62541-14:2020 memadukan kekuatan model informasi OPC UA dengan skalabilitas publish-subscribe (IEC 62541-14:2020; Boyes et al., 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Client–Server: baca/tulis/metode langsung. PubSub: siaran data efisien ke banyak pelanggan atau cloud.</p>
   <h4>Contoh &amp; latihan</h4><p>Pengontrol mesin memakai OPC UA Client–Server untuk menerima resep produk dari MES, sekaligus menyiarkan metrik status lewat OPC UA PubSub ke broker MQTT analitik. Latihan: sebutkan mengapa UDP multicast PubSub cocok untuk sinkronisasi cepat di dalam LAN pabrik.</p>
   <h4>Batas Cakupan</h4><p>Pemahaman konsep dua model komunikasi OPC UA.</p>
@@ -798,7 +801,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metrik fisik utama yang paling cepat mengungkap gejala keausan mekanis dan listrik.</p>
   <h4>Poin bahasan</h4><p>Pemantauan kondisi (condition monitoring) memanfaatkan tren parameter seperti arus motor (Ampere), temperatur bantalan (C), getaran efektif (mm/s RMS), dan tekanan fluida (bar) guna menangkap perubahan jauh sebelum kerusakan mendadak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar getaran ISO 20816 memberikan batas ambang keparahan getaran mesin berputar industri berdasarkan daya dan fondasinya (Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar getaran ISO 20816 memberikan batas ambang keparahan getaran mesin berputar industri berdasarkan daya dan fondasinya (ISO 20816-1:2016; Boyes et al., 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Trio sensor paling bernilai tinggi: Suhu, Getaran RMS, dan Arus Motor.</p>
   <h4>Contoh &amp; latihan</h4><p>Nilai getaran kipas yang biasanya stabil 1,8 mm/s RMS mulai merangkak naik ke 4,5 mm/s selama tiga minggu, memberi waktu tim perawatan mengganti bantalan saat libur akhir pekan. Latihan: sebutkan satu keunggulan memantau arus motor dibanding hanya menunggu pemutus beban trip.</p>
   <h4>Batas Cakupan</h4><p>Pemantauan kondisi tingkat data operasional; algoritma ML prediktif mendalam milik Bidang 08 Ilmu Komputer.</p>
@@ -938,7 +941,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kelengkapan, akurasi, konsistensi, ketepatan waktu, validitas, dan keunikan aliran data pabrik.</p>
   <h4>Poin bahasan</h4><p>Model analitik secanggih apa pun akan gagal bila menerima data sampah (garbage in, garbage out). Sensor putus yang mengirim angka <code>-999</code> atau lonjakan nilai mustahil wajib ditandai dan dibersihkan di lapisan ingesti.</p>
-  <h4>Definisi &amp; notasi</h4><p>Standar kualitas data (seperti kerangka ISO/IEC 25012) menjaga integritas keputusan otomatis berbasis data (Wollschlaeger et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar kualitas data (seperti kerangka ISO/IEC 25012) menjaga integritas keputusan otomatis berbasis data (ISO/IEC 25012, 2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Validasi dasar di edge: periksa batas fisik (misal suhu 0–300 C), nilai null, dan duplikat timestamp.</p>
   <h4>Contoh &amp; latihan</h4><p>Penggantian satu sensor RTD putus sempat mengirim nilai 999 C ke sistem; aturan filter batas fisik otomatis menandainya <code>quality: bad</code> sehingga grafik rata-rata harian tidak melonjak palsu. Latihan: sebutkan dua gejala data tidak lengkap akibat gangguan jaringan.</p>
   <h4>Batas Cakupan</h4><p>Persiapan infrastruktur data; perancangan algoritma ML dan statistik dalam milik Bidang 08 Ilmu Komputer.</p>
@@ -1008,7 +1011,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menumpuk beberapa lapisan pengaman agar kegagalan satu kontrol tidak langsung membuka akses penuh ke mesin.</p>
   <h4>Poin bahasan</h4><p>Keamanan siber pabrik tidak cukup mengandalkan satu firewall di gerbang internet. Terapkan lapisan berurutan: keamanan fisik panel, segmentasi VLAN/DMZ, autentikasi perangkat, enkripsi kanal, pembaruan firmware, dan pemantauan trafik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Seri standar IEC 62443 memberikan kerangka kerja keamanan siber khusus sistem otomasi dan kontrol industri (IACS; Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Seri standar IEC 62443 memberikan kerangka kerja keamanan siber khusus sistem otomasi dan kontrol industri (IACS) (IEC 62443-1-1:2009; Boyes et al., 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>6 lapis: Fisik → Jaringan (VLAN/DMZ) → Host/Edge → Protokol (TLS) → Aplikasi (RBAC) → Pemantauan/Backup.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengunci pintu panel PLC sekaligus mematikan port USB tak terpakai mencegah penyebaran malware lewat flash disk teknisi kontraktor. Latihan: sebutkan satu alasan mengapa antivirus kantor biasa tidak selalu bisa dipasang langsung di PLC.</p>
   <h4>Batas Cakupan</h4><p>Prinsip keamanan tingkat arsitektur; detail TLS dan OTA klien MQTT dibahas di Buku 67.</p>
@@ -1283,7 +1286,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan aspek teknis, keamanan, dan kesiapan operator tuntas sebelum sistem dinyatakan beroperasi resmi.</p>
   <h4>Poin bahasan</h4><p>Sebelum masuk operasional penuh, verifikasi akurasi angka sensor vs HMI (di atas 99%), status backup otomatis, aktivasi enkripsi &amp; ACL, serta pelatihan singkat operator setiap shift.</p>
-  <h4>Definisi &amp; notasi</h4><p>Go-live yang disiplin memastikan kepercayaan pengguna terhadap akurasi dashboard tetap tinggi sejak hari pertama (Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Go-live yang disiplin memastikan kepercayaan pengguna terhadap akurasi dashboard tetap tinggi sejak hari pertama (ANSI/ISA-95, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek final: 1. Akurasi data; 2. Store-and-forward teruji; 3. ACL/TLS aktif; 4. SOP troubleshooting cetak tersedia; 5. Tim terlatih.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika pada hari pertama angka dashboard meleset 20% akibat salah faktor skala, operator akan kehilangan kepercayaan dan kembali ke catatan kertas. Latihan: sebutkan satu uji penting yang membuktikan fitur store-and-forward bekerja benar sebelum go-live.</p>
   <h4>Batas Cakupan</h4><p>Penutup proses pelaksanaan proyek.</p>
@@ -1397,7 +1400,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal sekilas perkembangan jaringan deterministik generasi baru untuk pabrik fleksibel.</p>
   <h4>Poin bahasan</h4><p>TSN memperluas standar Ethernet biasa agar mampu membawa trafik kontrol waktu-nyata milidetik berdampingan dengan data IIoT dalam satu kabel. Jaringan 5G privat pabrik menawarkan latensi rendah dan mobilitas penuh bagi robot AGV/AMR.</p>
-  <h4>Definisi &amp; notasi</h4><p>Konvergensi TSN dan OPC UA PubSub menjanjikan komunikasi lintas vendor yang seragam dari sensor hingga cloud (IEC 62541-14:2026; Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konvergensi TSN dan OPC UA PubSub menjanjikan komunikasi lintas vendor yang seragam dari sensor hingga cloud (IEC 62541-14:2020; Boyes et al., 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Arah masa depan: 1 kabel fisik terkonvergensi (TSN) + nirkabel deterministik (5G privat) untuk aset bergerak.</p>
   <h4>Contoh &amp; latihan</h4><p>Pabrik otomotif modern mulai menguji sel perakitan modular tanpa kabel tarik panjang dengan mengandalkan 5G privat bagi robot bergerak dan sensor kualitas. Latihan: sebutkan satu alasan jaringan Wi-Fi biasa sulit menggantikan 5G privat untuk kendaraan AGV.</p>
   <h4>Batas Cakupan</h4><p>Wawasan singkat arah perkembangan industri; desain RF 5G tidak dibahas.</p>
@@ -1423,7 +1426,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan pembaca tahu di mana mendalami topik terkait seperti OEE mesin, pemrograman PLC, dan klien MQTT/TLS.</p>
   <h4>Poin bahasan</h4><p>Seri ini dirancang modular: pemrograman logika PLC ada di buku rumpun PLC sebelumnya; penerapan OEE di sisi mesin ada di Buku 55; implementasi kode klien MQTT, TLS, dan OTA berada di Buku 67; serta robotika dimulai pada Buku 25.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pemetaan lintas buku memudahkan penyusunan jalur belajar rekayasa otomasi pabrik yang utuh tanpa pengulangan materi (Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemetaan lintas buku memudahkan penyusunan jalur belajar rekayasa otomasi pabrik yang utuh tanpa pengulangan materi (ANSI/ISA-95, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Navigasi: Buku 24 (Arsitektur IIoT) → Buku 55 (OEE Mesin) | Buku 67 (Implementasi MQTT/TLS/OTA) | Buku 25 (Robotika).</p>
   <h4>Contoh &amp; latihan</h4><p>Insinyur yang telah menuntaskan arsitektur pabrik di Buku 24 dapat langsung melangkah ke Buku 55 untuk menajamkan metrik efisiensi di lini mesin. Latihan: tentukan buku rujukan selanjutnya yang paling sesuai dengan proyek Anda saat ini.</p>
   <h4>Batas Cakupan</h4><p>Panduan navigasi seri.</p>
@@ -1436,7 +1439,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan latihan akhir menggambar rancangan konektivitas satu lini pabrik dari lantai hingga ERP.</p>
   <h4>Poin bahasan</h4><p>Kompetensi buku ini terukur saat pembaca mampu memetakan 3 mesin berbeda, memilih protokol lokal/cloud yang tepat, menyusun pohon topik ISA-95, menggambar rute VLAN/DMZ, menetapkan retensi TSDB, dan merumuskan pilot 90 hari beserta target ROI.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sintesis rancangan menyeluruh melatih keseimbangan antara kecanggihan teknis, keamanan siber, dan kelayakan biaya bisnis (Boyes et al., 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sintesis rancangan menyeluruh melatih keseimbangan antara kecanggihan teknis, keamanan siber, dan kelayakan biaya bisnis (Kagermann et al., 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tugas akhir: rancang 1 halaman arsitektur lini produksi lengkap (sensor → gateway → protokol → DMZ → TSDB → MES/ERP).</p>
   <h4>Contoh &amp; latihan</h4><p>Menyajikan rancangan satu halaman tersebut di hadapan manajer pabrik dan tim IT membantu memperoleh kesepakatan cepat sebelum membeli perangkat pilot. Latihan: susun daftar 5 tag paling kritis beserta satuan dan deadband untuk satu mesin di fasilitas Anda.</p>
   <h4>Batas Cakupan</h4><p>Penutup evaluasi mandiri Buku 24.</p>
