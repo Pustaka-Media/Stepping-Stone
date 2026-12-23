@@ -16,7 +16,7 @@
 </ul>
 <h2>Daftar Bab Buku 26</h2>
 <ol>
-<li>Bab 1: Ruang Lingkup Kemometrika dan Struktur Matriks Data Kimia</li><li>Bab 2: Prapemrosesan Data Kolom: Mean-Centering, Autoscaling, dan Normalisasi</li><li>Bab 3: Prapemrosesan Spektroskopi: Penghalusan Savitzky–Golay dan Turunan</li><li>Bab 4: Koreksi Hamburan Spektra: SNV, Detrending, dan MSC</li><li>Bab 5: Dasar Aljabar Linier, Dekomposisi Nilai Singular (SVD), dan Nilai Eigen</li><li>Bab 6: Analisis Komponen Utama (PCA): Skor, Loading, dan Varians Terjelaskan</li><li>Bab 7: Algoritma NIPALS, Penentuan Jumlah Komponen Utama, dan Scree Plot</li><li>Bab 8: Interpretasi Biplot, Pengenalan Pola, dan Diagnosis Pencilan PCA (Hotelling T² & Q)</li><li>Bab 9: Analisis Gerombol Hierarkis (HCA) dan Ukuran Jarak Multivariat</li><li>Bab 10: K-Means Clustering, Penentuan Jumlah Gerombol, dan Indeks Silhouette</li><li>Bab 11: Regresi Multivariat Klasik (MLR, CLS, ILS) dan Bahaya Multikolinieritas</li><li>Bab 12: Principal Component Regression (PCR): Pemodelan dan Keterbatasannya</li><li>Bab 13: Partial Least Squares (PLS1 dan PLS2): Konsep Variabel Laten dan VIP</li><li>Bab 14: Validasi Silang, Pencegahan Overfitting, dan Metrik RMSECV/RMSEP</li><li>Bab 15: Evaluasi Pencilan Model PLS, Domain Keberlakuan, dan Rasio RPD</li><li>Bab 16: Seleksi Panjang Gelombang dan Variabel (VIP, Regression Vector, iPLS)</li><li>Bab 17: Klasifikasi Terawasi: LDA, SIMCA, dan PLS-DA</li><li>Bab 18: Aplikasi Autentikasi Pangan, Minyak, dan Uji Halal Berbasis FTIR–Kemometrika</li><li>Bab 19: Aplikasi NIR, Raman, dan Pengendalian Proses Industri (PAT)</li><li>Bab 20: Kalibrasi Multivariat sesuai ASTM E1655 dan Siklus Hidup ICH Q14</li><li>Bab 21: Alur Kerja Terpadu, Dokumentasi Model, dan Pemeliharaan Jangka Panjang</li>
+<li>Bab 1: Ruang Lingkup Kemometrika dan Struktur Matriks Data Kimia</li><li>Bab 2: Prapemrosesan Data Kolom: Mean-Centering, Autoscaling, dan Normalisasi</li><li>Bab 3: Prapemrosesan Spektroskopi: Penghalusan Savitzky–Golay dan Turunan</li><li>Bab 4: Koreksi Hamburan Spektra: SNV, Detrending, dan MSC</li><li>Bab 5: Dasar Aljabar Linier, Dekomposisi Nilai Singular (SVD), dan Nilai Eigen</li><li>Bab 6: Analisis Komponen Utama (PCA): Skor, Loading, dan Varians Terjelaskan</li><li>Bab 7: Algoritma NIPALS, Penentuan Jumlah Komponen Utama, dan Scree Plot</li><li>Bab 8: Interpretasi Biplot, Pengenalan Pola, dan Diagnosis Pencilan PCA (Hotelling T² & Q)</li><li>Bab 9: Analisis Gerombol Hierarkis (HCA) dan Ukuran Jarak Multivariat</li><li>Bab 10: K-Means Clustering, Penentuan Jumlah Gerombol, dan Indeks Silhouette</li><li>Bab 11: Regresi Multivariat Klasik (MLR, CLS, ILS) dan Bahaya Multikolinieritas</li><li>Bab 12: Principal Component Regression (PCR): Pemodelan dan Keterbatasannya</li><li>Bab 13: Partial Least Squares (PLS1 dan PLS2): Konsep Variabel Laten dan Bobot Terkoreksi</li><li>Bab 14: Validasi Silang, Pencegahan Overfitting, dan Metrik RMSECV/RMSEP</li><li>Bab 15: Evaluasi Pencilan Model PLS, Domain Keberlakuan, dan Rasio RPD</li><li>Bab 16: Seleksi Panjang Gelombang dan Variabel (VIP, Regression Vector, iPLS)</li><li>Bab 17: Klasifikasi Terawasi: LDA, SIMCA, dan PLS-DA</li><li>Bab 18: Aplikasi Autentikasi Pangan, Minyak, dan Uji Halal Berbasis FTIR–Kemometrika</li><li>Bab 19: Aplikasi NIR, Raman, dan Pengendalian Proses Industri (PAT)</li><li>Bab 20: Kalibrasi Multivariat sesuai ASTM E1655 dan Siklus Hidup ICH Q14</li><li>Bab 21: Alur Kerja Terpadu, Dokumentasi Model, dan Pemeliharaan Jangka Panjang</li>
 </ol>
 <details>
 <summary><h2>Bab 1: Ruang Lingkup Kemometrika dan Struktur Matriks Data Kimia</h2></summary>
@@ -811,7 +811,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 13: Partial Least Squares (PLS1 dan PLS2): Konsep Variabel Laten dan VIP</h2></summary>
+<summary><h2>Bab 13: Partial Least Squares (PLS1 dan PLS2): Konsep Variabel Laten dan Bobot Terkoreksi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan inti algoritma <em>Partial Least Squares Regression</em> (PLSR) menurut Wold dkk. (2001) dan Geladi &amp; Kowalski (1986), baik untuk satu target (PLS1) maupun banyak target sekaligus (PLS2).</p>
 <details>
 <summary><h3>A. Filosofi PLS: memaksimalkan kovarians antara X dan Y</h3></summary>
@@ -862,16 +862,16 @@
 <h4>Kesalahan umum</h4><p>Lupa memeriksa keselarasan linear <em>t</em> vs <em>u</em> dan mengira semua galat selalu berasal dari spektra <strong>X</strong>.</p>
 </details>
 <details>
-<summary><h3>E. Skor Variable Importance in Projection (VIP) untuk interpretasi variabel</h3></summary>
+<summary><h3>E. Matriks bobot terkoreksi W* dan diagnostik skor X vs Y (t–u)</h3></summary>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menghitung dan menafsirkan nilai <em>VIP</em> guna menentukan variabel kimia/bilangan gelombang paling berpengaruh dalam model PLS.</p>
-<h4>Poin bahasan</h4><p>Rumus <em>VIP<sub>j</sub></em> = √[<em>p</em> · Σ<sub><em>a</em>=1</sub><sup><em>A</em></sup> (<em>SSY<sub>a</sub></em> · (<em>w<sub>ja</sub></em>/||<strong>w</strong><sub><em>a</em></sub>||)<sup>2</sup>) / Σ<sub><em>a</em>=1</sub><sup><em>A</em></sup> <em>SSY<sub>a</sub></em>]; sifat rerata kuadrat <em>VIP</em> tepat sama dengan 1.</p>
-<h4>Definisi &amp; notasi</h4><p>Aturan praktis Wold dkk. (2001): variabel dengan <em>VIP</em> &gt; 1,0 dinilai penting; 0,8–1,0 cukup berpengaruh; &lt; 0,8 umumnya kurang penting.</p>
-<h4>Rumus &amp; prosedur</h4><p>Gunakan plot garis <em>VIP</em> terhadap bilangan gelombang untuk menghubungkan model statistik kembali ke mekanisme ikatan kimia.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada autentikasi minyak ikan tuna terhadap minyak babi memakai FTIR-ATR, skor <em>VIP</em> tertinggi (&gt; 1,5) muncul di wilayah gugus ester C=O (1745 cm<sup>−1</sup>) dan sidik jari triasilgliserol (1160–1095 cm<sup>−1</sup>), menegaskan daerah inilah yang paling membedakan komposisi asam lemak. Latihan: sebutkan sifat matematis rerata nilai <em>VIP</em><sup>2</sup> untuk seluruh <em>p</em> variabel.</p>
-<h4>Batas Cakupan</h4><p>Merujuk Wold dkk. (2001). Sumber: Wold dkk., 2001.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar seleksi variabel pada Bab 16.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan ambang <em>VIP</em> &gt; 1,0 secara kaku untuk membuang pita yang masih membantu koreksi garis dasar atau interferensi.</p>
+<h4>Tujuan</h4><p>Menghubungkan ruang variabel laten PLS kembali ke ruang spektrum asli melalui bobot terkoreksi <strong>W*</strong> serta memeriksa kualitas relasi dalam (<em>inner relation</em>) lewat plot skor <em>t</em> terhadap <em>u</em>.</p>
+<h4>Poin bahasan</h4><p>Mengapa bobot mentah <strong>W</strong> untuk komponen ke-2 dan seterusnya bergantung pada matriks hasil deflasi, definisi bobot terkoreksi <strong>W*</strong>, serta interpretasi kelinieran/kelengkungan plot <em>t</em><sub><em>a</em></sub> vs <em>u</em><sub><em>a</em></sub>.</p>
+<h4>Definisi &amp; notasi</h4><p><strong>W*</strong> = <strong>W</strong>(<strong>P</strong><sup>T</sup><strong>W</strong>)<sup>−1</sup> memetakan matriks data asli terpusat <strong>X</strong> langsung ke matriks skor: <strong>T</strong> = <strong>X</strong><strong>W*</strong>; relasi dalam menyatakan <strong>u</strong><sub><em>a</em></sub> = <em>b<sub>a</sub></em><strong>t</strong><sub><em>a</em></sub> + <strong>h</strong><sub><em>a</em></sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan plot <em>t</em><sub>1</sub> vs <em>u</em><sub>1</sub> untuk mengecek apakah hubungan antara spektrum dan respon bersifat linier (titik mengitari garis diagonal), melengkung (indikasi non-linieritas), atau memuat kelompok terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada kalibrasi PLS kadar gula dalam sari buah (<em>A</em> = 3 LV), plot <em>t</em><sub>1</sub> vs <em>u</em><sub>1</sub> membentuk pita lurus rapat (<em>r</em> = 0,97), menandakan model linier sangat tepat pada LV pertama. Namun plot <em>t</em><sub>2</sub> vs <em>u</em><sub>2</sub> menunjukkan bentuk parabola landai yang mengisyaratkan interaksi konsentrasi tinggi—berguna untuk mengevaluasi kebutuhan transformasi atau batas rentang. Latihan: jelaskan keunggulan praktis <strong>W*</strong> dibanding <strong>W</strong> ketika membaca koefisien pada komponen kedua.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada struktur laten dan diagnostik <em>inner relation</em>; pemeringkatan variabel berbasis skor VIP dibahas khusus di Bab 16.A. Sumber: Wold dkk., 2001.</p>
+<h4>Keterkaitan</h4><p>Melengkapi algoritma NIPALS PLS (Bab 13.C–D) dan menjadi dasar interpretasi vektor regresi di Bab 16.B.</p>
+<h4>Kesalahan umum</h4><p>Menafsirkan bobot mentah <strong>W</strong> pada LV ke-2 atau ke-3 seolah bekerja langsung pada spektrum asli yang belum dideflasi.</p>
 </details>
 <details>
 <summary><h3>F. Perbedaan metrik R²X, R²Y, dan Q² pada model PLS</h3></summary>
@@ -964,7 +964,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hotelling's <em>T</em><sup>2</sup><sub><em>i</em></sub> = Σ<sub><em>a</em>=1</sub><sup><em>A</em></sup> (<em>t<sub>ia</sub></em><sup>2</sup> / <em>s<sub>t,a</sub></em><sup>2</sup>); batas kritis dari distribusi <em>F</em>: <em>T</em><sup>2</sup><sub>kritis</sub> = [<em>A</em>(<em>n</em> − 1)(<em>n</em> + 1) / (<em>n</em>(<em>n</em> − <em>A</em>))] <em>F</em><sub>α; <em>A</em>, <em>n</em>−<em>A</em></sub>.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: model PLS dengan <em>n</em> = 60 sampel kalibrasi dan <em>A</em> = 4 LV memiliki batas leverage peringatan <em>h</em>* = 3(4 + 1)/60 = 15/60 = 0,25. Jika satu sampel memiliki <em>h<sub>i</sub></em> = 0,38, sampel itu berada di luar domain skor normal dan wajib diperiksa apakah merupakan sampel konsentrasi ekstrem sah atau kesalahan preparasi. Latihan: hitung <em>h</em>* untuk <em>n</em> = 90 dan <em>A</em> = 5.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada diagnostik ruang skor PLS; dasar matriks aljabar linier merujuk prasyarat. Sumber: ASTM E1655-17.</p>
-<h4>Keterkaitan</h4><p>Menerapkan konsep leverage Bab 7 ke ruang variabel laten terawasi.</p>
+<h4>Keterkaitan</h4><p>Menerapkan konsep jarak skor Hotelling's T² dari Bab 8 (khususnya Bab 8.B) ke ruang variabel laten terawasi.</p>
 <h4>Kesalahan umum</h4><p>Langsung menghapus sampel ber-leverage tinggi tanpa memeriksa apakah nilai <em>y</em>-nya justru penting memperluas rentang kalibrasi.</p>
 </details>
 <details>
@@ -1159,7 +1159,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gunakan resolusi tetap (mis. 4 cm<sup>−1</sup>), jumlah pindaian memadai (mis. 32 scan), suhu ruang terkendali, dan ukur minimal triplo independen per botol sampel.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: protokol pengujian minyak ikan tuna dan lemak babi memakai ATR-ZnSe/berlian pada 4000–650 cm<sup>−1</sup> (resolusi 4 cm<sup>−1</sup>, 32 scan). Latar belakang udara diambil ulang setiap 5 pengukuran guna mencegah pergeseran puncak CO<sub>2</sub> dan uap air. Jika residu minyak sebelumnya tertinggal, muncul puncak ester palsu di 1745 cm<sup>−1</sup> pada spektrum kosong. Latihan: sebutkan pelarut pembersih yang aman dan cepat menguap untuk kristal ATR.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada protokol akuisisi kemometrika pangan, bukan rekayasa optik spektrometer. Sumber: Irnawati dkk., 2023.</p>
-<h4>Keterkaitan</h4><p>Menghasilkan matriks <strong>X</strong> bersih yang siap dipraproses sesuai Bab 4–5.</p>
+<h4>Keterkaitan</h4><p>Menghasilkan matriks <strong>X</strong> bersih yang siap dipraproses sesuai Bab 2–4.</p>
 <h4>Kesalahan umum</h4><p>Melakukan replikasi semu dengan memindai sampel yang sama di posisi yang sama tanpa membersihkan dan meneteskan ulang minyak.</p>
 </details>
 <details>
@@ -1171,7 +1171,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Lakukan eksplorasi PCA hanya pada set kalibrasi; amati apakah campuran biner (mis. 5%, 10%, 25%, 50% pemalsu) membentuk lintasan kontinu dari gugus murni menuju pemalsu murni.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pada analisis pencampuran minyak ikan tuna dengan lemak babi/minyak sawit, spektrum daerah sidik jari menghasilkan PC1 = 68% dan PC2 = 21% (total 89% varians). Titik campuran berderet teratur dari klaster minyak tuna murni di kuadran kiri menuju klaster lemak babi di kuadran kanan. Latihan: apa makna jika dua titik minyak murni dari merek berbeda justru terpisah paling jauh di PC1?</p>
 <h4>Batas Cakupan</h4><p>Menekankan PCA sebagai alat eksplorasi awal, bukan bukti final kepastian hukum. Sumber: Irnawati dkk., 2023.</p>
-<h4>Keterkaitan</h4><p>Penerapan langsung Bab 8 dan Bab 9 pada masalah keamanan pangan.</p>
+<h4>Keterkaitan</h4><p>Penerapan langsung Bab 6 dan Bab 8 pada masalah keamanan pangan.</p>
 <h4>Kesalahan umum</h4><p>Menjalankan PCA lalu langsung menyatakan akurasi klasifikasi 100% tanpa model validasi terawasi.</p>
 </details>
 <details>
@@ -1195,7 +1195,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Validasi menggunakan sampel campuran independen yang dibuat dari lot minyak berbeda (bukan sekadar memisahkan replikasi dari botol campuran yang sama).</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: deret campuran minyak ikan tuna–minyak babi 0% hingga 100% b/b (25 komposisi kalibrasi + 15 komposisi validasi eksternal) dimodelkan dengan PLS1 pada daerah sidik jari turunan pertama. Bila diperoleh <em>R</em><sup>2</sup><sub>cal</sub> = 0,995, <em>RMSEC</em> = 1,8%, dan <em>RMSEP</em> = 2,4%, galat kuantifikasi berada pada kisaran ±2,4% b/b—cukup untuk skrining pemalsuan ekonomi. Latihan: evaluasi apakah model ini layak mendeteksi cemaran 0,5% b/b.</p>
 <h4>Batas Cakupan</h4><p>Rentang deteksi FTIR–PLS dibatasi oleh rasio sinyal terhadap derau (lazimnya ≥ 1–5% b/b). Sumber: Irnawati dkk., 2023.</p>
-<h4>Keterkaitan</h4><p>Aplikasi langsung algoritma PLS1 Bab 12 dan validasi Bab 14.</p>
+<h4>Keterkaitan</h4><p>Aplikasi langsung algoritma PLS1 Bab 13 dan validasi Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Membagi spektrum duplikat dari botol campuran yang sama ke set latih dan set uji sehingga <em>RMSEP</em> tampak palsu sangat kecil.</p>
 </details>
 <details>
@@ -1221,10 +1221,10 @@
 <h4>Tujuan</h4><p>Memahami kekuatan dan tantangan spektroskopi NIR (pita overtone/kombinasi lebar) yang mewajibkan kalibrasi kemometrika PLS.</p>
 <h4>Poin bahasan</h4><p>Mengapa spektrum NIR tak dapat dibaca dengan kurva kalibrasi satu panjang gelombang (tumpang tindih pita O–H, N–H, C–H), kebutuhan prapemrosesan SNV/MSC untuk padatan granular.</p>
 <h4>Definisi &amp; notasi</h4><p>Pita NIR didominasi getaran <em>overtone</em> dan kombinasi ikatan ringan (X–H) di rentang 12.500–4.000 cm<sup>−1</sup> (800–2500 nm).</p>
-<h4>Rumus &amp; prosedur</h4><p>Gabungkan SNV atau MSC (Bab 4) dengan turunan pertama/kedua Savitzky–Golay (Bab 5) sebelum pemodelan PLS agar variasi ukuran partikel bubuk/biji tidak menutupi variasi kimia.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gabungkan SNV atau MSC (Bab 4) dengan turunan pertama/kedua Savitzky–Golay (Bab 3) sebelum pemodelan PLS agar variasi ukuran partikel bubuk/biji tidak menutupi variasi kimia.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: lini penerimaan tepung di pabrik roti mengganti uji Kjeldahl (2–3 jam) dengan sensor NIR–PLS online (waktu baca &lt; 10 detik) untuk protein dan kadar air. Dengan <em>RMSEP</em> protein 0,25% dan kadar air 0,20%, penyesuaian pencampuran air dapat dilakukan seketika sebelum masuk adonan. Latihan: mengapa sampel biji utuh memberi <em>RMSEP</em> lebih besar daripada sampel yang sudah digiling halus?</p>
 <h4>Batas Cakupan</h4><p>Menjelaskan prinsip aplikasi industri NIR; rekayasa mekanik probe aliran tidak dirinci. Sumber: Rinnan dkk., 2009.</p>
-<h4>Keterkaitan</h4><p>Menerapkan seluruh rangkaian prapemrosesan Bab 4–5 secara terpadu.</p>
+<h4>Keterkaitan</h4><p>Menerapkan seluruh rangkaian prapemrosesan Bab 2–4 secara terpadu.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan spektrum NIR reflektansi bubuk mentah tanpa koreksi hamburan cahaya (SNV/MSC).</p>
 </details>
 <details>
@@ -1233,10 +1233,10 @@
 <h4>Tujuan</h4><p>Memanfaatkan keunggulan Raman (pita tajam, toleransi tinggi terhadap air) dengan penanganan fluoresensi untuk memantau sintesis dan formulasi.</p>
 <h4>Poin bahasan</h4><p>Perbandingan praktis Raman vs NIR (pengaruh air, ketajaman pita, latar fluoresensi), penerapan ALS/koreksi garis dasar sebelum PLS.</p>
 <h4>Definisi &amp; notasi</h4><p>Raman mengukur pergeseran frekuensi cahaya terhambur inelastis (<em>Raman shift</em>, cm<sup>−1</sup>) yang sensitif terhadap tulang punggung molekul (C=C, C=O, cincin aromatik).</p>
-<h4>Rumus &amp; prosedur</h4><p>Lakukan koreksi garis dasar fluoresensi (mis. polinomial/ALS, Bab 5) dan normalisasi terhadap pita internal (mis. pita pelarut konstan) sebelum memasukkan spektrum ke model PLS pemantau konversi reaksi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan koreksi garis dasar fluoresensi (mis. polinomial/ALS, Bab 3.D) dan normalisasi terhadap pita internal (mis. pita pelarut konstan) sebelum memasukkan spektrum ke model PLS pemantau konversi reaksi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pemantauan reaksi esterifikasi dalam reaktor berair sulit dilakukan dengan NIR/IR karena serapan O–H air sangat kuat. Probe Raman imersi memantau penurunan puncak reaktan (1640 cm<sup>−1</sup>) dan kenaikan puncak ester (1735 cm<sup>−1</sup>) setiap 30 detik. Model PLS menghentikan pemanasan otomatis saat konversi mencapai 98,5% (±0,6%). Latihan: sebutkan penyebab utama lonjakan garis dasar miring pada spektrum Raman sampel biologis.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada pengolahan sinyal kemometrika Raman, bukan keselamatan laser fisik. Sumber: Brereton, 2003.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan teknik penghapusan garis dasar Bab 5 dengan pemantauan proses dinamis.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teknik penghapusan garis dasar Bab 3.D dengan pemantauan proses dinamis.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan gangguan fluoresensi dan gelembung gas yang masuk ke depan probe saat reaksi sedang diaduk kencang.</p>
 </details>
 <details>
@@ -1248,7 +1248,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Jika bagan <em>T</em><sup>2</sup> atau <em>Q</em> melewati batas 99%, jalankan <em>contribution plot</em> untuk mengidentifikasi sensor/panjang gelombang mana yang paling menyumbang penyimpangan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik farmasi memantau 24 parameter proses granulasi sekaligus. Satu variabel suhu tampak masih dalam batas spesifikasi individual (42 °C), tetapi karena kecepatan impeller turun bersamaan, titik operasi keluar dari elips korelasi normal dan langsung memicu lonjakan <em>Q</em> = 3,2× batas kritis 15 menit sebelum granul gagal uji kekompakan. Latihan: bedakan tindakan operator saat hanya <em>T</em><sup>2</sup> naik vs saat <em>Q</em> melonjak tinggi.</p>
 <h4>Batas Cakupan</h4><p>Pengantar MSPC berbasis PCA; sistem kontrol umpan balik otomatis penuh (MPC) berada di luar cakupan buku. Sumber: Brereton, 2003.</p>
-<h4>Keterkaitan</h4><p>Pemanfaatan operasional diagnostik Bab 7 dan Bab 15.</p>
+<h4>Keterkaitan</h4><p>Pemanfaatan operasional diagnostik Bab 8 dan Bab 15.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan data periode <em>startup</em> atau periode rusak untuk melatih model NOC.</p>
 </details>
 <details>
@@ -1257,7 +1257,7 @@
 <h4>Tujuan</h4><p>Memindahkan model PLS yang sudah matang dari instrumen primer ke instrumen sekunder tanpa harus mengukur ulang ratusan sampel referensi mahal.</p>
 <h4>Poin bahasan</h4><p>Penyebab kegagalan transfer langsung (pergeseran panjang gelombang, perbedaan resolusi/lebar celah, sensitivitas detektor), konsep <em>Direct Standardization</em> (DS) dan <em>Piecewise Direct Standardization</em> (PDS).</p>
 <h4>Definisi &amp; notasi</h4><p>PDS memetakan spektrum instrumen sekunder <strong>X</strong><sub>sec</sub> pada jendela lokal selebar <em>w</em> di sekitar titik <em>j</em> menuju spektrum instrumen primer <strong>X</strong><sub>prim</sub> memakai himpunan kecil sampel transfer (10–25 sampel).</p>
-<h4>Rumus &amp; prosedur</h4><p>Pilih sampel transfer memakai algoritma Kennard–Stone (Bab 14.A), ukur pada kedua alat, hitung matriks transformasi <strong>F</strong>, lalu verifikasi <em>RMSEP</em> dan bias pascatransfer.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih sampel transfer memakai algoritma Kennard–Stone (Bab 1.E), ukur pada kedua alat, hitung matriks transformasi <strong>F</strong>, lalu verifikasi <em>RMSEP</em> dan bias pascatransfer.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: model NIR pabrik utama gagal dipakai langsung di lini kedua karena pergeseran sumbu panjang gelombang +1,8 nm sehingga <em>RMSEP</em> melonjak dari 0,30% menjadi 1,45% dengan bias +1,20%. Setelah menerapkan PDS menggunakan 15 sampel transfer terpilih Kennard–Stone, <em>RMSEP</em> turun kembali menjadi 0,34% tanpa bias signifikan. Latihan: mengapa algoritma PDS umumnya lebih tahan banting dibanding DS penuh?</p>
 <h4>Batas Cakupan</h4><p>Konsep inti transfer kalibrasi sesuai industri spektroskopi; detail komputasi varian non-linier lanjut disingkat. Sumber: ASTM E1655-17.</p>
 <h4>Keterkaitan</h4><p>Menghemat biaya pemeliharaan model jangka panjang lintas pabrik (Bab 21).</p>
@@ -1301,7 +1301,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Susun strategi kontrol prosedur analitik (<em>Analytical Control Strategy</em>/ACS) yang memuat batas <em>T</em><sup>2</sup>, <em>Q</em>-residual, dan syarat <em>suitability</em> sistem spektrometer sebelum pengujian sampel rutin.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: ATP kadar bahan aktif tablet menetapkan 'metode harus mengukur 80%–120% klaim label dengan bias ≤ 1,5% dan presisi antara ≤ 2,0%'. Jika model NIR–PLS validasi menghasilkan bias −0,4% dan <em>SEP</em> = 1,1% (<em>RMSEP</em> = 1,17%), maka ATP terpenuhi tanpa bergantung pada satu merek instrumen saja. Latihan: tuliskan satu contoh kalimat ATP untuk uji kadar air kapsul.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada keterkaitan ICH Q14 dengan model multivariat; aspek hukum registrasi obat per negara berada di luar ruang lingkup buku. Sumber: ICH Q14, 2023.</p>
-<h4>Keterkaitan</h4><p>Memberi kerangka kerja menyeluruh dari perancangan (Bab 3) sampai pemeliharaan (Bab 21).</p>
+<h4>Keterkaitan</h4><p>Memberi kerangka kerja menyeluruh dari perancangan set data (Bab 1) sampai pemeliharaan (Bab 21).</p>
 <h4>Kesalahan umum</h4><p>Membangun model dulu secara coba-coba tanpa menetapkan target akurasi/toleransi yang dibutuhkan pengguna akhir.</p>
 </details>
 <details>
