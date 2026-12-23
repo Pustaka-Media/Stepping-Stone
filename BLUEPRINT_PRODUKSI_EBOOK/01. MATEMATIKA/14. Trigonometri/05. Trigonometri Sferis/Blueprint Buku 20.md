@@ -1732,7 +1732,7 @@
   <p>Gunakan sifat refleksi terhadap bidang pusat lingkaran besar dari puncak ke titik tengah alas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil segitiga sama kaki sferis dengan kaki b = c = 70° dan alas a = 50°. Garis tinggi h dari puncak A membagi alas menjadi dua bagian sama besar a/2 = 25°, menghasilkan dua segitiga siku-siku identik dengan hipotenusa 70° dan alas 25° (dengan cos h = cos 70°/cos 25° ≈ 0,37739 ⇒ h ≈ 67,83°). Latihan: Untuk segitiga sama kaki b = c = 60° dan alas a = 40°, tentukan panjang alas masing-masing segitiga siku-siku hasil pembelahan.</p>
+  <p>Ambil segitiga sama kaki sferis dengan kaki b = c = 70° dan alas a = 50°. Garis tinggi h dari puncak A membagi alas menjadi dua bagian sama besar a/2 = 25°, menghasilkan dua segitiga siku-siku identik dengan hipotenusa 70° dan alas 25° (dengan cos h = cos 70°/cos 25° ≈ 0,37738 ⇒ h ≈ 67,83°). Latihan: Untuk segitiga sama kaki b = c = 60° dan alas a = 40°, tentukan panjang alas masing-masing segitiga siku-siku hasil pembelahan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11B (Segitiga sama kaki sferis dan simetri garis bagi): teori segitiga sferis/kutub di Bab 11; aturan Napier di Buku 21.</p>
@@ -1931,7 +1931,7 @@
   <p>Gunakan koreksi Legendre bila sisi segitiga &lt; 200 km di Bumi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila segitiga geodesi memiliki sudut A = 60°00'03'', B = 60°00'03'', C = 60°00'03'', maka E = 9'' sehingga sudut datar ekuivalennya adalah masing-masing 60°00'00''. Latihan: Suatu segitiga geodesi memiliki sudut sferis A = 60°00'03", B = 60°00'03", C = 60°00'03"; hitung sudut datar Legendre padanannya.</p>
+  <p>Bila segitiga geodesi memiliki sudut A = 60°00'03'', B = 60°00'03'', C = 60°00'03'', maka E = 9'' sehingga sudut datar ekuivalennya adalah masing-masing 60°00'00''. Latihan: Suatu segitiga geodesi memiliki sudut sferis A = 59°59'54", B = 60°00'06", C = 60°00'12" (E = 12"); hitung sudut datar Legendre padanannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 12C (Teorema Legendre (pratinjau koreksi kelengkungan)): teori segitiga sferis/kutub di Bab 12; aturan Napier di Buku 21.</p>
@@ -2400,7 +2400,7 @@
   <p>Normalisasi hasil kali silang (B − A) × (C − A) untuk memperoleh sumbu pusat lingkaran luar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), pusat lingkaran luar adalah (1/√3, 1/√3, 1/√3) sehingga cos R_s = 1/√3 dan R_s ≈ 54,74° (perhatikan r + R_s = 90°!). Latihan: Verifikasi cos R_s = 1/√3 (R_s ≈ 54,74°) untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1).</p>
+  <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), pusat lingkaran luar adalah (1/√3, 1/√3, 1/√3) sehingga cos R_s = 1/√3 dan R_s ≈ 54,74° (perhatikan r + R_s = 90°!). Latihan: Tentukan pusat lingkaran luar O_c dan jari-jari sudut R_s untuk segitiga sferis dengan titik sudut A(1,0,0), B(0,1,0), dan C(0,0,−1) pada bola satuan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15B (Lingkaran luar (circumcircle) dan jari-jari sudut R_s): pendalaman dan sintesis Buku 20; aplikasi navigasi/astronomi di Buku 23–24.</p>
@@ -2464,7 +2464,7 @@
   <p>Gunakan konstruksi garis bagi sudut luar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada segitiga sama sisi bersisi a = 60° dengan sudut A = 70,53° (semi-perimeter s = 90°), segitiga kolunar memiliki sudut suplemen π − A = 109,47° dan semi-perimeter s_1 = π − (s − a) = 150°. Jari-jari lingkaran singgung luar r_a memenuhi tan r_a = sin s · tan(A/2) = sin 90° · tan 35,264° = 0,70711 ⇒ r_a ≈ 35,26° (sebagai pembanding, jari-jari lingkaran dalam adalah tan r = sin(s − a) tan(A/2) = 0,35355 ⇒ r ≈ 19,47°). Latihan: Hitung jari-jari lingkaran singgung luar r_a untuk segitiga sama sisi bersisi a = 60° (s = 90°, A = 70,53°).</p>
+  <p>Pada segitiga sama sisi bersisi a = 60° dengan sudut A = 70,53° (semi-perimeter s = 90°), segitiga kolunar memiliki sudut suplemen π − A = 109,47° dan semi-perimeter s_1 = π − (s − a) = 150°. Jari-jari lingkaran singgung luar r_a memenuhi tan r_a = sin s · tan(A/2) = sin 90° · tan 35,264° = 0,70711 ⇒ r_a ≈ 35,26° (sebagai pembanding, jari-jari lingkaran dalam adalah tan r = sin(s − a) tan(A/2) = 0,35355 ⇒ r ≈ 19,47°). Latihan: Hitung jari-jari lingkaran singgung luar r_a untuk segitiga sferis tri-kuadranal (a = b = c = 90°, s = 135°, A = 90°) menggunakan rumus tan r_a = sin s · tan(A/2).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 15D (Titik tinggi dan lingkaran singgung luar (pratinjau)): pendalaman dan sintesis Buku 20; aplikasi navigasi/astronomi di Buku 23–24.</p>
@@ -2631,7 +2631,7 @@
   <p>Bandingkan rute Jakarta–London atau Tokyo–Seattle di kedua peta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil dua titik di lintang φ = 60°U dengan beda bujur Δλ = 120° pada bola Bumi R = 6.371 km. Loksodrom (lintang tetap) menempuh jarak R cos 60° × (2π/3) ≈ 6.671 km. Sementara itu, jarak lingkaran besar memenuhi cos d = sin² 60° + cos² 60° cos 120° = 0,75 − 0,125 = 0,625 ⇒ d ≈ 0,8957 rad ≈ 5.706 km (lebih hemat 965 km atau 14,5%). Latihan: Untuk dua titik di lintang φ = 45°U dengan Δλ = 90°, bandingkan jarak loksodrom terhadap jarak lingkaran besar pada bola satuan.</p>
+  <p>Ambil dua titik di lintang φ = 60°U dengan beda bujur Δλ = 120° pada bola Bumi R = 6.371 km. Loksodrom (lintang tetap) menempuh jarak R cos 60° × (2π/3) ≈ 6.672 km. Sementara itu, jarak lingkaran besar memenuhi cos d = sin² 60° + cos² 60° cos 120° = 0,75 − 0,125 = 0,625 ⇒ d ≈ 0,8957 rad ≈ 5.706 km (lebih hemat 966 km atau 14,5%). Latihan: Untuk dua titik di lintang φ = 45°U dengan Δλ = 90°, bandingkan jarak loksodrom terhadap jarak lingkaran besar pada bola satuan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 16D (Kurva rhumb line (loksodrom) vs lingkaran besar): pendalaman dan sintesis Buku 20; aplikasi navigasi/astronomi di Buku 23–24.</p>
