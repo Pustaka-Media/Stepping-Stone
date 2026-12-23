@@ -1562,7 +1562,7 @@
   <p>Dari △ABD (tinggi h dari B ke sisi b): tan x = tan c cos A dan sin h = sin c sin A; lalu y = |x − b|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari △ACD (kaki y dan p): cos b = cos p cos y dan tan C = tan p / sin y.</p>
+  <p>Dari △CBD (kaki y dan h): cos a = cos h cos y dan tan C = tan h / sin y.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan kasus SAS dengan b = 50°, c = 65°, dan A = 40°. Tarik garis tinggi h dari B ke sisi b sehingga membagi b menjadi x dan y. Dari tan x = tan c cos A = tan 65° cos 40° ≈ 2,14451 × 0,76604 ≈ 1,64278 ⇒ x ≈ 58,67°; maka y = |x − b| = 8,67°. Dari sin h = sin 65° sin 40° ≈ 0,58256 ⇒ h ≈ 35,63°, sehingga cos a = cos h cos y ≈ 0,81278 × 0,98857 ≈ 0,80349 ⇒ a ≈ 36,54°. Latihan: Untuk b = 55°, c = 65°, A = 45°, hitung tinggi h = arcsin(sin 65° sin 45°) dan segmen x = arctan(tan 65° cos 45°).</p>
@@ -1700,7 +1700,7 @@
   <p>Gunakan trigonometri siku-siku datar pada △OQB, △OPQ, dan △OPB.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada bola satuan: OQ = cos a, QP = cos a sin b, QB = sin a, OP = cos a cos b = cos c!. Latihan: Jika panjang jari-jari OA = 1 dan sudut pusat b = 45°, tentukan panjang proyeksi OB = cos b dan PB = sin b pada konstruksi R³.</p>
+  <p>Pada bola satuan: OQ = cos a, QP = cos a sin b, QB = sin a, OP = cos a cos b = cos c!. Latihan: Jika panjang jari-jari bola satuan OB = 1 dan sudut pusat a = 45°, tentukan panjang proyeksi OQ = cos a dan tinggi QB = sin a pada △OQB dalam konstruksi R³.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Lingkup 11A (Konstruksi segitiga siku-siku ruang (O–P–Q–R)): segitiga siku-siku/kuadranal Bab 11; oblik umum di Buku 22.</p>
