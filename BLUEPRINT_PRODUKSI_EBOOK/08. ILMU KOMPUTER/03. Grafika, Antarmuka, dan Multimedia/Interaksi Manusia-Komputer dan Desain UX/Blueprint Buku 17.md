@@ -8,6 +8,7 @@
 
 <p><strong>Daftar Pustaka dan Sumber Kunci:</strong></p>
 <ul>
+<li>Frost, B. (2016). <em>Atomic Design</em>. Brad Frost Web. ISBN 978-0-9982966-0-9. Tersedia di https://bradfrost.com/blog/post/atomic-web-design/</li>
 <li>Fitts, P. M. (1954). The information capacity of the human motor system in controlling the amplitude of movement. <em>Journal of Experimental Psychology</em>, 47(6), 381-391.</li>
 <li>Hick, W. E. (1952). On the rate of gain of information. <em>Quarterly Journal of Experimental Psychology</em>, 4(1), 11-26.</li>
 <li>Hyman, R. (1953). Stimulus information as a determinant of reaction time. <em>Journal of Experimental Psychology</em>, 45(3), 188-196.</li>
@@ -81,7 +82,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Simpan informasi rujukan penting tetap terlihat di layar saat pengguna mengisi formulir terkait. 2. Batasi pesan instruksi menjadi satu kalimat tindakan inti. 3. Gunakan pengenalan opsi melalui daftar pilih ketimbang memaksa hafalan kode. 4. Hindari pop-up yang memotong alur di tengah proses transaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menampilkan ringkasan nomor pesanan tepat di layar konfirmasi mencegah pengguna harus menghafal atau berpindah tab. Latihan: periksa satu formulir panjang dan tandai informasi apa yang memaksa pengguna mengingat dari halaman sebelumnya.</p>
+  <p>Saat seseorang membaca berita lalu terganggu oleh pesan masuk singkat, mereka sering lupa kalimat terakhir yang baru dibaca karena batas perhatian jangka pendek. Latihan: catat dua gangguan visual yang paling sering memutus konsentrasi Anda saat bekerja di layar.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagnosis gangguan perhatian klinis (dibahas di Bidang 12 PSIKOLOGI).</p>
   <h4>Keterkaitan</h4>
@@ -1012,7 +1013,7 @@
   <p>Menampilkan layar kosong tanpa tanda apa pun hingga seluruh data selesai diunduh dari peladen.</p>
   </details>
   <details>
-  <summary><h3>F. Esthetic-Usability Effect dan Batas Kemilau Visual</h3></summary>
+  <summary><h3>F. Aesthetic-Usability Effect dan Batas Kemilau Visual</h3></summary>
   <p><strong>Catatan:</strong> Menyadari bahwa tampilan rapi meningkatkan toleransi awal pengguna terhadap kekurangan kecil, namun tidak dapat menyelamatkan alur yang benar-benar rusak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1164,7 +1165,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas mekanisme moderasi spam backend atau sistem reputasi terdistribusi.</p>
   <h4>Keterkaitan</h4>
-  <p>Bekerja selaras dengan framing kepercayaan pada Bab 7 (Sauro dan Lewis, 2016).</p>
+  <p>Bekerja selaras dengan framing kepercayaan pada Bab 7 (Norman, 2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyembunyikan ulasan negatif atau menampilkan notifikasi pembelian palsu yang merusak kredibilitas jangka panjang.</p>
   </details>
@@ -1667,7 +1668,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas implementasi protokol service worker atau antrean basis data lokal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan batas persepsi waktu Bab 9 dengan kepercayaan transaksi Bab 11 (Sauro dan Lewis, 2016).</p>
+  <p>Menghubungkan batas persepsi waktu Bab 9 dengan kepercayaan transaksi Bab 11 (Norman, 2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menampilkan layar gagal umum pada transaksi pembayaran sehingga pengguna menekan Bayar ulang dua kali dan terpotong ganda.</p>
   </details>
@@ -1714,7 +1715,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regulasi pidana atau gugatan hukum perlindungan konsumen.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan pagar pengaman etis dari Bab 3, Bab 7, Bab 11, dan Bab 12 (W3C, 2023).</p>
+  <p>Menyatukan pagar pengaman etis dari Bab 3, Bab 7, Bab 11, dan Bab 12 (Norman, 2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Membenarkan pola manipulatif dengan alasan kompetitor lain juga melakukannya atau metrik klik jangka pendek naik.</p>
   </details>
@@ -1798,7 +1799,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan tinjauan kepatuhan hukum resmi perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi standar pelengkap evaluasi pada Bab 17 (W3C, 2023).</p>
+  <p>Menjadi standar pelengkap evaluasi pada Bab 17 (Norman, 2013).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan audit etika hanya setelah muncul gelombang keluhan publik di media sosial.</p>
   </details>
