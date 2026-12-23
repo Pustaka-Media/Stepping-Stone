@@ -2,4686 +2,3043 @@
 
 <h2>Daftar Bab Buku 20</h2>
 
-<p><strong>Batas Cakupan:</strong> lingkaran besar, jarak sferis (definisi serta rumus dasar), segitiga sferis beserta kutub serta luas lebih; hukum dan penyelesaian segitiga sferis menjadi milik Buku 21-22, penerapan jarak serta jalur lingkaran besar untuk pelayaran menjadi milik Buku 23, dan geometri euklides tetap menjadi milik cabang Geometri.</p>
+<p><strong>Batas Cakupan:</strong> lingkaran besar, lingkaran kecil, jarak sferis (definisi serta rumus dasar sudut pusat), sudut sferis, lune, segitiga sferis beserta segitiga kutub, pertidaksamaan sisi dan sudut, serta lebihan sferis dan Teorema Girard; hukum Napier menjadi milik Buku 21, hukum sinus/kosinus dan penyelesaian segitiga oblik menjadi milik Buku 22, penerapan jarak serta jalur pelayaran (haversine) menjadi milik Buku 23, koordinat langit menjadi milik Buku 24, dan geometri Euclidean tetap menjadi milik cabang Geometri.</p>
+
+<p><strong>Daftar Pustaka Terverifikasi:</strong> (1) Van Brummelen, G. (2013). Heavenly Mathematics: The Forgotten Art of Spherical Trigonometry. Princeton University Press. ISBN 978-0-691-14892-2. (2) Todhunter, I. (2025 [asli 1886]). Spherical Trigonometry: For the Use of Colleges and Schools. Macmillan (cetak ulang BoD 2025, ISBN 978-3-386-79111-3). (3) Green, R. M. (1985). Spherical Astronomy. Cambridge University Press. ISBN 978-0-521-31779-5. (4) Smart, W. M. &amp; Green, R. M. (1977). Textbook on Spherical Astronomy (ed. ke-6). Cambridge University Press. ISBN 978-0-521-29180-4.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan geometri bola</h2></summary>
+<summary><h2>Bab 1: Bola di R³ dan Persamaan Permukaan Sferis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui bidang lengkung dan garis lurus; Contoh bola dunia; Memeriksa lingkaran besar; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan geometri bola sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meletakkan fondasi geometris bola berpusat di titik asal dan jari-jari R sebagai panggung seluruh trigonometri sferis.</p>
 
   <details>
-  <summary><h3>A. Bidang lengkung dan garis lurus</h3></summary>
+  <summary><h3>A. Definisi bola S²(R) dan bola satuan S²</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenalkan himpunan titik berjarak konstan R dari pusat O di R³ serta skala bola satuan R = 1.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bidang lengkung dan garis lurus secara tepat dalam rangkaian gagasan geometri bola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bidang lengkung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan definisi bola s²(r) dan bola satuan s² menggunakan data S²(R) = {(x, y, z) ∈ R³ : x² + y² + z² = R²}.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bidang lengkung dalam gagasan geometri bola</li>
-    <li>Pokok garis lurus pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Mengenalkan himpunan titik berjarak konstan R dari pusat O di R³ serta skala bola satuan R = 1; Inti teknis A1: Panjang busur di S²(R) adalah R kali sudut pusat dalam radian; Verifikasi numerik: Pada bola satuan R = 1, titik (3/5, 4/5, 0) berada di permukaan karena (3/5)² + (4/5).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bidang lengkung dan garis lurus sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (bidang lengkung; garis lurus) diurai lebih dulu, sebab kekeliruan pada gagasan geometri bola umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>S²(R) = {(x, y, z) ∈ R³ : x² + y² + z² = R²}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bidang lengkung dan garis lurus diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bidang lengkung dan garis lurus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Panjang busur di S²(R) adalah R kali sudut pusat dalam radian; untuk bola satuan, panjang busur sama dengan sudut pusat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bidang lengkung dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada bidang lengkung dan garis lurus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bidang lengkung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bidang lengkung dan garis lurus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada bola satuan R = 1, titik (3/5, 4/5, 0) berada di permukaan karena (3/5)² + (4/5)² = 1; pada bola berjari-jari R = 6.371 km, jari-jari diskalakan 6.371.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan geometri bola dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh bola dunia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada bola di R³ dan koordinat; belum masuk ke jarak atau hukum segitiga. Khusus 1A (Definisi bola S²(R) dan bola satuan S²): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bidang lengkung dan garis lurus meletakkan bekal bagi seluruh rangkaian gagasan geometri bola. Ke depan, hasilnya diteruskan ke "Contoh bola dunia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bidang lengkung dan garis lurus sebagai bahan mentahnya.</p>
+  <p>Titik tolak seluruh alur Geometri Sferis dan Segitiga Sferis, menuju Subbab 1B (Penampang bidang dengan bola: lingkaran sebagai irisan) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bidang lengkung dan garis lurus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan geometri bola. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai definisi bola s²(r) dan bola satuan s² di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh bola dunia</h3></summary>
+  <summary><h3>B. Penampang bidang dengan bola: lingkaran sebagai irisan</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap irisan bidang datar yang memotong bola dengan jarak d dari pusat (0 ≤ d &lt; R) berupa lingkaran berjari-jari r = √(R² − d²).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bola dunia secara tepat dalam rangkaian gagasan geometri bola. Pada akhir subbab, pembaca sanggup membedakan contoh bola dunia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan geometri bola.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung penampang bidang dengan bola: lingkaran sebagai irisan menggunakan data Jika bidang P berjarak d dari O (d &lt; R), jari-jari lingkaran irisan ad.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bola dunia dalam gagasan geometri bola</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Membuktikan bahwa setiap irisan bidang datar yang memotong bola dengan jarak d dari pusat (0 ≤ d &lt; R) berupa lingkaran berjari-jari r = √(R² − d²); Inti teknis B1: Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²); Verifikasi numerik: Bidang z = 3 memotong bola x² + y² + z² = 25 (R = 5) dengan d = 3, menghasilkan lingk.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh bola dunia dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — contoh bola dunia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan geometri bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika bidang P berjarak d dari O (d &lt; R), jari-jari lingkaran irisan adalah r = √(R² − d²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh bola dunia bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh bola dunia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung d = |ax_0 + by_0 + cz_0 + D| / √(a² + b² + c²); jika d &lt; R hitung r = √(R² − d²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan geometri bola diambil kasus yang memuat contoh bola dunia, lalu contoh bola dunia dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh bola dunia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh bola dunia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bidang z = 3 memotong bola x² + y² + z² = 25 (R = 5) dengan d = 3, menghasilkan lingkaran berjari-jari r = √(25 − 9) = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan geometri bola. Ruang subbab sebelumnya ("Bidang lengkung dan garis lurus") dan subbab berikutnya ("Memeriksa lingkaran besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada bola di R³ dan koordinat; belum masuk ke jarak atau hukum segitiga. Khusus 1B (Penampang bidang dengan bola): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bidang lengkung dan garis lurus" sebagai bekal masuk; tanpa bekal itu, contoh bola dunia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa lingkaran besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan geometri bola dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa lingkaran besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa lingkaran besar secara tepat dalam rangkaian gagasan geometri bola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa lingkaran besar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa lingkaran besar dalam gagasan geometri bola</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa lingkaran besar dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — memeriksa lingkaran besar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan geometri bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa lingkaran besar bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa lingkaran besar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan geometri bola diambil kasus yang memuat memeriksa lingkaran besar, lalu memeriksa lingkaran besar dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa lingkaran besar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa lingkaran besar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan geometri bola. Ruang subbab sebelumnya ("Contoh bola dunia") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bola dunia" sebagai bekal masuk; tanpa bekal itu, memeriksa lingkaran besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan geometri bola dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 1A (Definisi bola S²(R) dan bola satuan S²) serta menopang 1C (Koordinat sferis dan titik pada permukaan bola) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa lingkaran besar, kekeliruan khas pembaca adalah tertukar antara memeriksa lingkaran besar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh penampang bidang dengan bola tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Koordinat sferis dan titik pada permukaan bola</h3></summary>
 
+  <p><strong>Catatan:</strong> Menuliskan konversi posisi titik di bola memakai lintang φ (atau kolatitude θ) dan bujur λ.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan geometri bola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan koordinat sferis dan titik pada permukaan bola menggunakan data x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan geometri bola</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menuliskan konversi posisi titik di bola memakai lintang φ (atau kolatitude θ) dan bujur λ; Inti teknis C1: Gunakan tanda positif untuk lintang utara dan bujur timur; Verifikasi numerik: Titik di khatulistiwa (φ = 0°, λ = 90°T) memiliki koordinat (0, R, 0); kutub utara (φ.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan geometri bola umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ dengan −π/2 ≤ φ ≤ π/2 dan −π &lt; λ ≤ π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan tanda positif untuk lintang utara dan bujur timur; verifikasi x² + y² + z² = R².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan geometri bola yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Titik di khatulistiwa (φ = 0°, λ = 90°T) memiliki koordinat (0, R, 0); kutub utara (φ = 90°U) memiliki koordinat (0, 0, R).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan geometri bola. Ruang subbab sebelumnya ("Memeriksa lingkaran besar") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada bola di R³ dan koordinat; belum masuk ke jarak atau hukum segitiga. Khusus 1C (Koordinat sferis dan titik pada permukaan bola): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa lingkaran besar" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 1B (Penampang bidang dengan bola: lingkaran sebagai irisan) serta menopang 1D (Titik antipodal dan diameter bola) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan koordinat sferis dan titik pada permukaan bola, atau mengabaikan syarat x = R cos φ cos λ, y = R cos φ sin λ, z = R s.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
+  <summary><h3>D. Titik antipodal dan diameter bola</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendefinisikan pasangan titik antipodal P dan −P yang dihubungkan oleh ruas garis melalui pusat O.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian gagasan geometri bola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggambar segitiga sferis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi titik antipodal dan diameter bola menggunakan data Jika P = (x, y, z) ∈ S²(R), titik antipodalnya adalah P' = −P = (−x, −.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam gagasan geometri bola</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Mendefinisikan pasangan titik antipodal P dan −P yang dihubungkan oleh ruas garis melalui pusat O; Inti teknis D1: Ubah lintang φ menjadi −φ dan geser bujur λ sebesar 180° (mod 360°); Verifikasi numerik: Antipodal dari (30°U, 60°T) adalah (30°S, 120°B).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggambar segitiga sferis sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — menggambar segitiga sferis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan geometri bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika P = (x, y, z) ∈ S²(R), titik antipodalnya adalah P' = −P = (−x, −y, −z) ∈ S²(R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggambar segitiga sferis diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggambar segitiga sferis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ubah lintang φ menjadi −φ dan geser bujur λ sebesar 180° (mod 360°).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggambar segitiga sferis dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada menggambar segitiga sferis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggambar segitiga sferis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggambar segitiga sferis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Antipodal dari (30°U, 60°T) adalah (30°S, 120°B).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan geometri bola. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada bola di R³ dan koordinat; belum masuk ke jarak atau hukum segitiga. Khusus 1D (Titik antipodal dan diameter bola): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggambar segitiga sferis sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 1C (Koordinat sferis dan titik pada permukaan bola) serta menopang 1E (Perbedaan geometri sferis dari geometri bidang Euclidean) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggambar segitiga sferis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan geometri bola. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Ubah lintang φ menjadi −φ dan geser bujur λ sebesa'.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
+  <summary><h3>E. Perbedaan geometri sferis dari geometri bidang Euclidean</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengontraskan sifat dasar: tidak ada garis sejajar di bola, jumlah sudut segitiga &gt; 180°, dan semua garis kembali ke titik asal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian gagasan geometri bola. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan geometri bola.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan perbedaan geometri sferis dari geometri bidang euclidean menggunakan data Pada bola, peran 'garis lurus' dimainkan oleh lingkaran besar sehingga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam gagasan geometri bola</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Mengontraskan sifat dasar: tidak ada garis sejajar di bola, jumlah sudut segitiga &gt; 180°, dan semua garis kembali ke titik asal; Inti teknis E1: Bandingkan postulat kelima Euclid (sejajar tunggal) dengan fakta dua lingkaran besar selalu berpotongan; Verifikasi numerik: Khatulistiwa dan meridian 0° berpotongan tegak lurus di (0°, 0°) sekaligus di titik a.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisi busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan geometri bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada bola, peran 'garis lurus' dimainkan oleh lingkaran besar sehingga setiap dua garis pasti berpotongan di dua titik antipodal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi busur diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan postulat kelima Euclid (sejajar tunggal) dengan fakta dua lingkaran besar selalu berpotongan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi busur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa sisi busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Khatulistiwa dan meridian 0° berpotongan tegak lurus di (0°, 0°) sekaligus di titik antipodalnya (0°, 180°).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan geometri bola. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada bola di R³ dan koordinat; belum masuk ke jarak atau hukum segitiga. Khusus 1E (Perbedaan geometri sferis dari geometri bidang Euclidean): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan geometri bola untuk dipakai pada bab berikutnya, "Lingkaran besar dan lingkaran kecil". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi busur sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 1 setelah 1D dan menjembatani Bab 2 (Lingkaran Besar dan Lingkaran Kecil) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada perbedaan geometri sferis dari geometri bidang euclidean seperti yang terlihat dalam contoh Khatulistiwa dan meridian 0° berpotongan tega.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Lingkaran besar dan lingkaran kecil</h2></summary>
+<summary><h2>Bab 2: Lingkaran Besar dan Lingkaran Kecil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui bidang pemotong melalui pusat; Contoh khatulistiwa; Memeriksa jari-jari; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lingkaran besar dan lingkaran kecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan lingkaran besar (geodesik bola) dari lingkaran kecil serta mengkaji kutub masing-masing lingkaran.</p>
 
   <details>
-  <summary><h3>A. Bidang pemotong melalui pusat</h3></summary>
+  <summary><h3>A. Definisi lingkaran besar (great circle) dan bidang pusat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan lingkaran besar sebagai irisan bola dengan bidang yang tepat melalui pusat O (d = 0, r = R).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bidang pemotong melalui pusat secara tepat dalam rangkaian lingkaran besar dan lingkaran kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bidang pemotong melalui pusat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung definisi lingkaran besar (great circle) dan bidang pusat menggunakan data Lingkaran besar memiliki pusat O dan jari-jari maksimum R.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bidang pemotong melalui pusat dalam lingkaran besar dan lingkaran kecil</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menetapkan lingkaran besar sebagai irisan bola dengan bidang yang tepat melalui pusat O (d = 0, r = R); Inti teknis A2: Periksa apakah persamaan bidang penampang memiliki konstanta D = 0 (melewati O); Verifikasi numerik: Bidang x + y − z = 0 memotong S²(R) pada lingkaran besar; bidang z = R/2 membentuk li.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bidang pemotong melalui pusat sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — bidang pemotong melalui pusat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran besar dan lingkaran kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lingkaran besar memiliki pusat O dan jari-jari maksimum R; kelilingnya tepat 2πR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bidang pemotong melalui pusat diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bidang pemotong melalui pusat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa apakah persamaan bidang penampang memiliki konstanta D = 0 (melewati O).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bidang pemotong melalui pusat dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada bidang pemotong melalui pusat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bidang pemotong melalui pusat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bidang pemotong melalui pusat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bidang x + y − z = 0 memotong S²(R) pada lingkaran besar; bidang z = R/2 membentuk lingkaran kecil berjari-jari (√3/2)R.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran besar dan lingkaran kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh khatulistiwa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyeksi peta Mercator atau navigasi pelayaran (Buku 23). Khusus 2A (Definisi lingkaran besar (great circle) dan bidang pusat): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bidang pemotong melalui pusat meletakkan bekal bagi seluruh rangkaian lingkaran besar dan lingkaran kecil. Ke depan, hasilnya diteruskan ke "Contoh khatulistiwa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bidang pemotong melalui pusat sebagai bahan mentahnya.</p>
+  <p>Menindaklanjuti Bab 1 (Bola di R³ dan Persamaan Permukaan Sferis) dan menyiapkan Subbab 2B (Lingkaran kecil (small circle) dan jari-jari paralel lintang) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bidang pemotong melalui pusat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lingkaran besar dan lingkaran kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Periksa apakah persamaan bidang penampang memiliki'.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh khatulistiwa</h3></summary>
+  <summary><h3>B. Lingkaran kecil (small circle) dan jari-jari paralel lintang</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung jari-jari dan keliling lingkaran kecil pada lintang φ tetap: r(φ) = R cos φ.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh khatulistiwa secara tepat dalam rangkaian lingkaran besar dan lingkaran kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh khatulistiwa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan lingkaran kecil (small circle) dan jari-jari paralel lintang menggunakan data r(φ) = R cos φ.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh khatulistiwa dalam lingkaran besar dan lingkaran kecil</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menghitung jari-jari dan keliling lingkaran kecil pada lintang φ tetap: r(φ) = R cos φ; Inti teknis B2: Substitusikan besar lintang φ ke cos φ untuk memperoleh jari-jari penampang; Verifikasi numerik: Pada lintang φ = 60°U, cos 60° = 1/2 sehingga keliling lingkaran kecil paralel hanya .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh khatulistiwa sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — contoh khatulistiwa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran besar dan lingkaran kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>r(φ) = R cos φ; keliling paralel lintang = 2πR cos φ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh khatulistiwa diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh khatulistiwa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Substitusikan besar lintang φ ke cos φ untuk memperoleh jari-jari penampang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh khatulistiwa dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada contoh khatulistiwa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh khatulistiwa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh khatulistiwa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada lintang φ = 60°U, cos 60° = 1/2 sehingga keliling lingkaran kecil paralel hanya separuh keliling khatulistiwa (πR).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran besar dan lingkaran kecil. Ruang subbab sebelumnya ("Bidang pemotong melalui pusat") dan subbab berikutnya ("Memeriksa jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyeksi peta Mercator atau navigasi pelayaran (Buku 23). Khusus 2B (Lingkaran kecil (small circle) dan jari-jari paralel lintang): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bidang pemotong melalui pusat" sebagai bekal masuk; tanpa bekal itu, contoh khatulistiwa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh khatulistiwa sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 2A (Definisi lingkaran besar (great circle) dan bidang pusat) serta menopang 2C (Ketunggalan lingkaran besar melalui dua titik tak antipodal) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh khatulistiwa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lingkaran besar dan lingkaran kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan kasus batas pada lingkaran kecil (small circle) dan jari-jari paralel lintang seperti yang terlihat dalam contoh Pada lintang φ = 60°U, cos 60° = 1/2 sehingga.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa jari-jari</h3></summary>
+  <summary><h3>C. Ketunggalan lingkaran besar melalui dua titik tak antipodal</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa dua titik P, Q yang tidak antipodal menentukan tepat satu lingkaran besar melalui bidang OPQ.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jari-jari secara tepat dalam rangkaian lingkaran besar dan lingkaran kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jari-jari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi ketunggalan lingkaran besar melalui dua titik tak antipodal menggunakan data Dua vektor OP dan OQ bebas linear ⇔ P ≠ ±Q.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jari-jari dalam lingkaran besar dan lingkaran kecil</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membuktikan bahwa dua titik P, Q yang tidak antipodal menentukan tepat satu lingkaran besar melalui bidang OPQ; Inti teknis C2: Hitung n = OP × OQ; Verifikasi numerik: Untuk P = (1, 0, 0) dan Q = (0, 1, 0), n = (0, 0, 1) sehingga bidangnya adalah z = 0 .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jari-jari dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — memeriksa jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran besar dan lingkaran kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua vektor OP dan OQ bebas linear ⇔ P ≠ ±Q; normal bidang adalah n = OP × OQ ≠ 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jari-jari bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jari-jari dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung n = OP × OQ; persamaan bidang lingkaran besar adalah n · r = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lingkaran besar dan lingkaran kecil diambil kasus yang memuat memeriksa jari-jari, lalu memeriksa jari-jari dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jari-jari dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jari-jari harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk P = (1, 0, 0) dan Q = (0, 1, 0), n = (0, 0, 1) sehingga bidangnya adalah z = 0 (khatulistiwa). Jika P = (0, 0, 1) dan Q = (0, 0, −1), ada tak hingga lingkaran besar (semua meridian).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lingkaran besar dan lingkaran kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh khatulistiwa") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyeksi peta Mercator atau navigasi pelayaran (Buku 23). Khusus 2C (Ketunggalan lingkaran besar melalui dua titik tak antipodal): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh khatulistiwa" sebagai bekal masuk; tanpa bekal itu, memeriksa jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan lingkaran besar dan lingkaran kecil dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 2B (Lingkaran kecil (small circle) dan jari-jari paralel lintang) serta menopang 2D (Perpotongan dua lingkaran besar di dua titik antipodal) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jari-jari, kekeliruan khas pembaca adalah tertukar antara memeriksa jari-jari dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai ketunggalan lingkaran besar melalui dua titik tak antipodal di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>D. Perpotongan dua lingkaran besar di dua titik antipodal</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa dua lingkaran besar berbeda selalu berpotongan tepat di dua titik yang saling antipodal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian lingkaran besar dan lingkaran kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan perpotongan dua lingkaran besar di dua titik antipodal menggunakan data Irisan dua bidang berbeda melalui O adalah satu garis lurus melalui O,.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam lingkaran besar dan lingkaran kecil</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membuktikan bahwa dua lingkaran besar berbeda selalu berpotongan tepat di dua titik yang saling antipodal; Inti teknis D2: Ambil hasil kali silang normal n_1 × n_2 untuk menemukan arah garis potong, lalu normalisasikan ke panjang R; Verifikasi numerik: Lingkaran besar x = 0 dan y = 0 berpotongan di garis sumbu-z, yakni kutub utara (0, 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lingkaran besar dan lingkaran kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Irisan dua bidang berbeda melalui O adalah satu garis lurus melalui O, yang memotong S²(R) di {P, −P}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ambil hasil kali silang normal n_1 × n_2 untuk menemukan arah garis potong, lalu normalisasikan ke panjang R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran besar dan lingkaran kecil yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lingkaran besar x = 0 dan y = 0 berpotongan di garis sumbu-z, yakni kutub utara (0, 0, R) dan kutub selatan (0, 0, −R).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran besar dan lingkaran kecil. Ruang subbab sebelumnya ("Memeriksa jari-jari") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyeksi peta Mercator atau navigasi pelayaran (Buku 23). Khusus 2D (Perpotongan dua lingkaran besar di dua titik antipodal): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jari-jari" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 2C (Ketunggalan lingkaran besar melalui dua titik tak antipodal) serta menopang 2E (Kutub (poles) dari suatu lingkaran besar dan lingkaran kecil) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh perpotongan dua lingkaran besar di dua titik antipodal tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisi busur</h3></summary>
+  <summary><h3>E. Kutub (poles) dari suatu lingkaran besar dan lingkaran kecil</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendefinisikan sepasang kutub suatu lingkaran sebagai dua titik antipodal pada sumbu tegak lurus bidang lingkaran tersebut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian lingkaran besar dan lingkaran kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup merumuskan serta menguji kutub (poles) dari suatu lingkaran besar dan lingkaran kecil menggunakan data Setiap titik pada lingkaran besar berjarak tepat 90° (πR/2) dari kedua.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam lingkaran besar dan lingkaran kecil</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Mendefinisikan sepasang kutub suatu lingkaran sebagai dua titik antipodal pada sumbu tegak lurus bidang lingkaran tersebut; Inti teknis E2: Normalisasikan vektor normal bidang ±n/||n|| untuk memperoleh kedua kutub di bola satuan; Verifikasi numerik: Kutub-kutub khatulistiwa adalah kutub utara (0, 0, 1) dan kutub selatan (0, 0, −1); j.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi busur, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lingkaran besar dan lingkaran kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap titik pada lingkaran besar berjarak tepat 90° (πR/2) dari kedua kutubnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Normalisasikan vektor normal bidang ±n/||n|| untuk memperoleh kedua kutub di bola satuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lingkaran besar dan lingkaran kecil yang memuat memeriksa sisi busur: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada memeriksa sisi busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kutub-kutub khatulistiwa adalah kutub utara (0, 0, 1) dan kutub selatan (0, 0, −1); jarak dari kutub utara ke tiap titik khatulistiwa tepat 90°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lingkaran besar dan lingkaran kecil. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proyeksi peta Mercator atau navigasi pelayaran (Buku 23). Khusus 2E (Kutub (poles) dari suatu lingkaran besar dan lingkaran kecil): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lingkaran besar dan lingkaran kecil untuk dipakai pada bab berikutnya, "Jarak busur". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 2 setelah 2D dan menjembatani Bab 3 (Jarak Sferis dan Busur Terpendek (Geodesik)) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisi busur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan kutub (poles) dari suatu lingkaran besar dan lingkaran kecil, atau mengabaikan syarat Setiap titik pada lingkaran besar berjarak te.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Jarak busur</h2></summary>
+<summary><h2>Bab 3: Jarak Sferis dan Busur Terpendek (Geodesik)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui panjang busur pada lingkaran besar; Contoh dua kota; Memeriksa sudut pusat; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak busur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan jarak sferis melalui sudut pusat antara dua vektor posisi serta membandingkannya dengan jarak tali busur Euclidean dan jarak sepanjang paralel.</p>
 
   <details>
-  <summary><h3>A. Panjang busur pada lingkaran besar</h3></summary>
+  <summary><h3>A. Definisi jarak sferis d_S(P, Q) lewat sudut pusat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan jarak sferis d_S(P, Q) = R · θ dengan cos θ = (P · Q) / R² dan 0 ≤ θ ≤ π.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang busur pada lingkaran besar secara tepat dalam rangkaian jarak busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil panjang busur pada lingkaran besar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan definisi jarak sferis d_s(p, q) lewat sudut pusat menggunakan data d_S(P, Q) = R arccos((P · Q) / R²).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panjang busur pada lingkaran besar dalam jarak busur</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Menetapkan jarak sferis d_S(P, Q) = R · θ dengan cos θ = (P · Q) / R² dan 0 ≤ θ ≤ π; Inti teknis A3: Hitung hasil kali titik P · Q, bagi dengan R², lalu terapkan arccos untuk sudut pusat θ dalam radian; Verifikasi numerik: Untuk P = (1, 0, 0) dan Q = (1/2, √3/2, 0) di bola satuan, P · Q = 1/2 ⇒ θ = π/3 (60°.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti panjang busur pada lingkaran besar sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — panjang busur pada lingkaran besar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak busur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>d_S(P, Q) = R arccos((P · Q) / R²); pada bola satuan d_S(P, Q) = θ ∈ [0, π].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur panjang busur pada lingkaran besar diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi panjang busur pada lingkaran besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung hasil kali titik P · Q, bagi dengan R², lalu terapkan arccos untuk sudut pusat θ dalam radian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus panjang busur pada lingkaran besar dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada panjang busur pada lingkaran besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data panjang busur pada lingkaran besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang panjang busur pada lingkaran besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk P = (1, 0, 0) dan Q = (1/2, √3/2, 0) di bola satuan, P · Q = 1/2 ⇒ θ = π/3 (60°), sehingga d_S = π/3 ≈ 1,0472.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jarak busur. Ruang subbab berikutnya ("Contoh dua kota") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan model bola sempurna berjari-jari R; koreksi ellipsoid WGS84 bukan fokus utama. Khusus 3A (Definisi jarak sferis d_S(P, Q) lewat sudut pusat): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panjang busur pada lingkaran besar meletakkan bekal bagi seluruh rangkaian jarak busur. Ke depan, hasilnya diteruskan ke "Contoh dua kota", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil panjang busur pada lingkaran besar sebagai bahan mentahnya.</p>
+  <p>Menindaklanjuti Bab 2 (Lingkaran Besar dan Lingkaran Kecil) dan menyiapkan Subbab 3B (Konversi satuan sudut pusat: radian, derajat, dan mil laut) (Smart &amp; Green, 1977).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada panjang busur pada lingkaran besar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jarak busur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh definisi jarak sferis d_s(p, q) lewat sudut pusat tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh dua kota</h3></summary>
+  <summary><h3>B. Konversi satuan sudut pusat: radian, derajat, dan mil laut</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan panjang busur 1' (satu menit busur) di lingkaran besar Bumi dengan definisi historis 1 mil laut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua kota secara tepat dalam rangkaian jarak busur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua kota tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi konversi satuan sudut pusat: radian, derajat, dan mil laut menggunakan data 1° = π/180 rad ≈ 0,017453 rad.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua kota dalam jarak busur</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menghubungkan panjang busur 1' (satu menit busur) di lingkaran besar Bumi dengan definisi historis 1 mil laut; Inti teknis B3: Kalikan sudut pusat dalam derajat dengan 60 untuk mil laut atau dengan (π/180)R untuk km; Verifikasi numerik: Dua titik di meridian sama dengan selisih lintang 10° terpisah sejauh 10 × 60 = 600 m.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua kota sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (contoh dua kota) diurai lebih dulu, sebab kekeliruan pada jarak busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>1° = π/180 rad ≈ 0,017453 rad; 1' pada Bumi ≈ 1 mil laut (1,852 km); 1° ≈ 60 mil laut ≈ 111,19 km (untuk R = 6.371 km).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua kota diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua kota pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan sudut pusat dalam derajat dengan 60 untuk mil laut atau dengan (π/180)R untuk km.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua kota dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada contoh dua kota, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua kota yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua kota dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua titik di meridian sama dengan selisih lintang 10° terpisah sejauh 10 × 60 = 600 mil laut ≈ 1.111,9 km.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini jarak busur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Panjang busur pada lingkaran besar") dan subbab berikutnya ("Memeriksa sudut pusat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan model bola sempurna berjari-jari R; koreksi ellipsoid WGS84 bukan fokus utama. Khusus 3B (Konversi satuan sudut pusat): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang busur pada lingkaran besar" sebagai bekal masuk; tanpa bekal itu, contoh dua kota kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sudut pusat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua kota sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 3A (Definisi jarak sferis d_S(P, Q) lewat sudut pusat) serta menopang 3C (Hubungan jarak sferis dengan panjang tali busur Euclidean) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua kota rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jarak busur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan konversi satuan sudut pusat, atau mengabaikan syarat 1° = π/180 rad ≈ 0,017453 rad.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa sudut pusat</h3></summary>
+  <summary><h3>C. Hubungan jarak sferis dengan panjang tali busur Euclidean</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan kaitan c = 2R sin(θ/2) antara panjang tali busur lurus menembus bola dan panjang busur sferis Rθ.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sudut pusat secara tepat dalam rangkaian jarak busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sudut pusat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan hubungan jarak sferis dengan panjang tali busur euclidean menggunakan data c = ||P − Q|| = 2R sin(θ/2).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sudut pusat dalam jarak busur</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menurunkan kaitan c = 2R sin(θ/2) antara panjang tali busur lurus menembus bola dan panjang busur sferis Rθ; Inti teknis C3: Ubah c menjadi θ = 2 arcsin(c / (2R)), lalu kalikan dengan R untuk memperoleh panjang busur; Verifikasi numerik: Pada bola satuan, dua titik berjarak tali busur c = √2 memenuhi sin(θ/2) = √2/2 ⇒ θ =.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sudut pusat dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa sudut pusat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jarak busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>c = ||P − Q|| = 2R sin(θ/2); selalu berlaku c ≤ Rθ dengan kesamaan hanya bila P = Q.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sudut pusat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sudut pusat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ubah c menjadi θ = 2 arcsin(c / (2R)), lalu kalikan dengan R untuk memperoleh panjang busur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jarak busur diambil kasus yang memuat memeriksa sudut pusat, lalu memeriksa sudut pusat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sudut pusat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sudut pusat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada bola satuan, dua titik berjarak tali busur c = √2 memenuhi sin(θ/2) = √2/2 ⇒ θ = π/2 (90°), sedangkan panjang busur π/2 ≈ 1,5708 &gt; 1,4142.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak busur. Ruang subbab sebelumnya ("Contoh dua kota") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan model bola sempurna berjari-jari R; koreksi ellipsoid WGS84 bukan fokus utama. Khusus 3C (Hubungan jarak sferis dengan panjang tali busur Euclidean): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua kota" sebagai bekal masuk; tanpa bekal itu, memeriksa sudut pusat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan jarak busur dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian jarak busur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam jarak busur</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada jarak busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jarak busur diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak busur. Ruang subbab sebelumnya ("Memeriksa sudut pusat") dan subbab berikutnya ("Mencatat besar sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sudut pusat" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan jarak busur dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 3B (Konversi satuan sudut pusat: radian, derajat, dan mil laut) serta menopang 3D (Perbandingan jarak lingkaran besar vs busur lingkaran kecil) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Ubah c menjadi θ = 2 arcsin(c / (2R)), lalu kalika'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat besar sudut</h3></summary>
+  <summary><h3>D. Perbandingan jarak lingkaran besar vs busur lingkaran kecil</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan secara numerik bahwa busur lingkaran besar selalu lebih pendek daripada busur lingkaran kecil penghubung dua titik yang sama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar sudut secara tepat dalam rangkaian jarak busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat besar sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup merumuskan serta menguji perbandingan jarak lingkaran besar vs busur lingkaran kecil menggunakan data Sepanjang paralel lintang φ, jarak antara Δλ adalah R cos φ · Δλ, seda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar sudut dalam jarak busur</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menunjukkan secara numerik bahwa busur lingkaran besar selalu lebih pendek daripada busur lingkaran kecil penghubung dua titik yang sama; Inti teknis D3: Hitung keduanya untuk (φ, Δλ) tertentu dan bandingkan selisihnya; Verifikasi numerik: Dua titik di lintang 60°U berjarak bujur 180°: sepanjang paralel jaraknya R(1/2)π = (.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat besar sudut sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat besar sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jarak busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sepanjang paralel lintang φ, jarak antara Δλ adalah R cos φ · Δλ, sedangkan jarak lingkaran besar memenuhi sin(θ/2) = cos φ sin(Δλ/2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat besar sudut diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat besar sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung keduanya untuk (φ, Δλ) tertentu dan bandingkan selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat besar sudut dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada mencatat besar sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat besar sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat besar sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua titik di lintang 60°U berjarak bujur 180°: sepanjang paralel jaraknya R(1/2)π = (π/2)R ≈ 1,5708R; lewat lingkaran besar (melintasi kutub utara!) sudut pusatnya 60° = π/3 ≈ 1,0472R — lebih hemat 33,3%!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak busur. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan model bola sempurna berjari-jari R; koreksi ellipsoid WGS84 bukan fokus utama. Khusus 3D (Perbandingan jarak lingkaran besar vs busur lingkaran kecil): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat besar sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jarak busur untuk dipakai pada bab berikutnya, "Satuan sudut busur". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat besar sudut sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 3C (Hubungan jarak sferis dengan panjang tali busur Euclidean) serta menopang 3E (Sifat ruang metrik dari jarak sferis (ketidaksamaan segitiga)) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada perbandingan jarak lingkaran besar vs busur lingkaran kecil seperti yang terlihat dalam contoh Dua titik di lintang 60°U berjarak bujur 180°.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sifat ruang metrik dari jarak sferis (ketidaksamaan segitiga)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi ketiga aksioma metrik bagi d_S(P, Q) pada S²(R) beserta kasus kesamaan ketika titik ketiga terletak pada busur terpendek.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menganalisis dan menerapkan sifat ruang metrik dari jarak sferis (ketidaksamaan segitiga) menggunakan data d_S(P, Q) ≥ 0, simetris, dan d_S(P, R) ≤ d_S(P, Q) + d_S(Q, R) (kelak .</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Memverifikasi ketiga aksioma metrik bagi d_S(P, Q) pada S²(R) beserta kasus kesamaan ketika titik ketiga terletak pada busur terpendek; Inti teknis E3: Periksa kasus kesamaan saat Q terletak di busur minor lingkaran besar PR; Verifikasi numerik: Untuk P = (0°, 0°), Q = (0°, 40°), R = (0°, 90°), berlaku d_S(P, R) = 90° = 40° + 50°.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>d_S(P, Q) ≥ 0, simetris, dan d_S(P, R) ≤ d_S(P, Q) + d_S(Q, R) (kelak menjadi ketidaksamaan sisi segitiga sferis).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa kasus kesamaan saat Q terletak di busur minor lingkaran besar PR.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk P = (0°, 0°), Q = (0°, 40°), R = (0°, 90°), berlaku d_S(P, R) = 90° = 40° + 50° = d_S(P, Q) + d_S(Q, R).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan model bola sempurna berjari-jari R; koreksi ellipsoid WGS84 bukan fokus utama. Khusus 3E (Sifat ruang metrik dari jarak sferis (ketidaksamaan segitiga)): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 setelah 3D dan menjembatani Bab 4 (Sudut Sferis dan Orientasi Bidang Singgung) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan validitas sebelum memakai sifat ruang metrik dari jarak sferis (ketidaksamaan segitiga) di luar domain Eulerian.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Satuan sudut busur</h2></summary>
+<summary><h2>Bab 4: Sudut Sferis dan Orientasi Bidang Singgung</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui derajat menit detik; Contoh satu derajat busur; Memeriksa konversi; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan satuan sudut busur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan sudut antara dua lingkaran besar melalui sudut antara garis singgung atau sudut dihedral antara bidang-bidang pusatnya.</p>
 
   <details>
-  <summary><h3>A. Derajat menit detik</h3></summary>
+  <summary><h3>A. Definisi sudut sferis antara dua busur lingkaran besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan bahwa sudut sferis di titik potong P adalah sudut antara vektor singgung t_1 dan t_2 di P yang terletak pada bidang singgung T_P S².</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan derajat menit detik secara tepat dalam rangkaian satuan sudut busur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai derajat menit detik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi definisi sudut sferis antara dua busur lingkaran besar menggunakan data cos α = (t_1 · t_2) / (||t_1|| ||t_2||) dengan 0 ≤ α ≤ π.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok derajat menit detik dalam satuan sudut busur</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menjelaskan bahwa sudut sferis di titik potong P adalah sudut antara vektor singgung t_1 dan t_2 di P yang terletak pada bidang singgung T_P S²; Inti teknis A4: Tentukan vektor singgung tiap busur di P (tegak lurus OP dan terletak di bidang lingkaran besar masing-masing); Verifikasi numerik: Meridian 0° dan meridian 90°T bertemu di kutub utara dengan vektor singgung (1, 0, 0).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: derajat menit detik dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — derajat menit detik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan sudut busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>cos α = (t_1 · t_2) / (||t_1|| ||t_2||) dengan 0 ≤ α ≤ π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada derajat menit detik bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal derajat menit detik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tentukan vektor singgung tiap busur di P (tegak lurus OP dan terletak di bidang lingkaran besar masing-masing).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan sudut busur diambil kasus yang memuat derajat menit detik, lalu derajat menit detik dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data derajat menit detik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga derajat menit detik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Meridian 0° dan meridian 90°T bertemu di kutub utara dengan vektor singgung (1, 0, 0) dan (0, 1, 0), sehingga sudut sferisnya tepat 90°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini satuan sudut busur dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh satu derajat busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengkaji sudut di permukaan bola, bukan sudut bidang datar dari Buku 01–04. Khusus 4A (Definisi sudut sferis antara dua busur lingkaran besar): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, derajat menit detik meletakkan bekal bagi seluruh rangkaian satuan sudut busur. Ke depan, hasilnya diteruskan ke "Contoh satu derajat busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan satuan sudut busur dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh satu derajat busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh satu derajat busur secara tepat dalam rangkaian satuan sudut busur. Pada akhir subbab, pembaca sanggup membedakan contoh satu derajat busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan sudut busur.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh satu derajat busur dalam satuan sudut busur</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh satu derajat busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh satu derajat busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan sudut busur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh satu derajat busur diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh satu derajat busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh satu derajat busur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada contoh satu derajat busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh satu derajat busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh satu derajat busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan sudut busur. Ruang subbab sebelumnya ("Derajat menit detik") dan subbab berikutnya ("Memeriksa konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Derajat menit detik" sebagai bekal masuk; tanpa bekal itu, contoh satu derajat busur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh satu derajat busur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa konversi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa konversi secara tepat dalam rangkaian satuan sudut busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa konversi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa konversi dalam satuan sudut busur</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa konversi, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa konversi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di satuan sudut busur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa konversi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa konversi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan sudut busur yang memuat memeriksa konversi: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa konversi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa konversi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa konversi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini satuan sudut busur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh satu derajat busur") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh satu derajat busur" sebagai bekal masuk; tanpa bekal itu, memeriksa konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menindaklanjuti Bab 3 (Jarak Sferis dan Busur Terpendek (Geodesik)) dan menyiapkan Subbab 4B (Kesetaraan sudut sferis dengan sudut dihedral dua bidang) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa konversi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menafsirkan kasus batas pada definisi sudut sferis antara dua busur lingkaran besar seperti yang terlihat dalam contoh Meridian 0° dan meridian 90°T bertemu di kutu.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>B. Kesetaraan sudut sferis dengan sudut dihedral dua bidang</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa sudut antara garis singgung di P persis sama dengan sudut antara bidang normal n_1 dan n_2 dari kedua lingkaran besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian satuan sudut busur. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam satuan sudut busur.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan kesetaraan sudut sferis dengan sudut dihedral dua bidang menggunakan data cos α = (n_1 · n_2) / (||n_1|| ||n_2||) untuk normal terarah yang kons.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam satuan sudut busur</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Membuktikan bahwa sudut antara garis singgung di P persis sama dengan sudut antara bidang normal n_1 dan n_2 dari kedua lingkaran besar; Inti teknis B4: Gunakan sifat OP ⊥ n_1, OP ⊥ n_2 dan t_i = n_i × OP untuk menyimpulkan sudut (t_1, t_2) = sudut (n_1, n_2); Verifikasi numerik: Untuk bidang y = 0 (n_1 = (0, 1, 0)) dan x = y (n_2 = (1, −1, 0)), cos α = −1/√2 atau.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan sudut busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>cos α = (n_1 · n_2) / (||n_1|| ||n_2||) untuk normal terarah yang konsisten.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan sifat OP ⊥ n_1, OP ⊥ n_2 dan t_i = n_i × OP untuk menyimpulkan sudut (t_1, t_2) = sudut (n_1, n_2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi satuan sudut busur diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk bidang y = 0 (n_1 = (0, 1, 0)) dan x = y (n_2 = (1, −1, 0)), cos α = −1/√2 atau 1/√2 sehingga sudut lancipnya tepat 45°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan sudut busur. Ruang subbab sebelumnya ("Memeriksa konversi") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengkaji sudut di permukaan bola, bukan sudut bidang datar dari Buku 01–04. Khusus 4B (Kesetaraan sudut sferis dengan sudut dihedral dua bidang): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa konversi" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan satuan sudut busur dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian satuan sudut busur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar segitiga sferis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam satuan sudut busur</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar segitiga sferis, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (menggambar segitiga sferis) diurai lebih dulu, sebab kekeliruan pada satuan sudut busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar segitiga sferis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar segitiga sferis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang satuan sudut busur yang memuat menggambar segitiga sferis: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada menggambar segitiga sferis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar segitiga sferis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar segitiga sferis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan sudut busur. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 4A (Definisi sudut sferis antara dua busur lingkaran besar) serta menopang 4C (Jarak kutub-ke-kutub sama dengan sudut sferis) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar segitiga sferis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai kesetaraan sudut sferis dengan sudut dihedral dua bidang di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
+  <summary><h3>C. Jarak kutub-ke-kutub sama dengan sudut sferis</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa jarak sferis antara dua kutub seorientasi dari dua lingkaran besar tepat sama dengan sudut potong di antara kedua lingkaran besar itu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian satuan sudut busur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisi busur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup merumuskan serta menguji jarak kutub-ke-kutub sama dengan sudut sferis menggunakan data d_S(K_1, K_2) = α pada bola satuan karena K_1 = n_1 dan K_2 = n_2.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam satuan sudut busur</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membuktikan bahwa jarak sferis antara dua kutub seorientasi dari dua lingkaran besar tepat sama dengan sudut potong di antara kedua lingkaran besar itu; Inti teknis C4: Hitung arccos(K_1 · K_2) untuk memperoleh sudut potong secara langsung; Verifikasi numerik: Ini adalah kunci geometris di balik konstruksi segitiga kutub (polar triangle) pada B.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi busur sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam satuan sudut busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>d_S(K_1, K_2) = α pada bola satuan karena K_1 = n_1 dan K_2 = n_2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi busur diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung arccos(K_1 · K_2) untuk memperoleh sudut potong secara langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi busur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa sisi busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ini adalah kunci geometris di balik konstruksi segitiga kutub (polar triangle) pada Bab 7.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam satuan sudut busur. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengkaji sudut di permukaan bola, bukan sudut bidang datar dari Buku 01–04. Khusus 4C (Jarak kutub-ke-kutub sama dengan sudut sferis): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal satuan sudut busur untuk dipakai pada bab berikutnya, "Unsur segitiga sferis". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi busur sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 4B (Kesetaraan sudut sferis dengan sudut dihedral dua bidang) serta menopang 4D (Sudut berpelurus dan simetri di titik antipodal) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh jarak kutub-ke-kutub sama dengan sudut sferis tanpa memeriksa orientasi atau skala R.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sudut berpelurus dan simetri di titik antipodal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa dua lingkaran besar yang berpotongan di P dan −P membentuk sudut yang persis sama di kedua titik antipodal tersebut.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menganalisis dan menerapkan sudut berpelurus dan simetri di titik antipodal menggunakan data Di titik potong P, terbentuk 4 sudut: α, π − α, α, π − α.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa dua lingkaran besar yang berpotongan di P dan −P membentuk sudut yang persis sama di kedua titik antipodal tersebut; Inti teknis D4: Verifikasi dengan membalik tanda vektor singgung di −P; Verifikasi numerik: Jika dua lingkaran besar berpotongan dengan sudut 35° di satu titik, sudut tumpul seb.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di titik potong P, terbentuk 4 sudut: α, π − α, α, π − α.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi dengan membalik tanda vektor singgung di −P.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika dua lingkaran besar berpotongan dengan sudut 35° di satu titik, sudut tumpul sebelahnya 145° dan di titik antipodal juga 35° dan 145°.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengkaji sudut di permukaan bola, bukan sudut bidang datar dari Buku 01–04. Khusus 4D (Sudut berpelurus dan simetri di titik antipodal): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 4C (Jarak kutub-ke-kutub sama dengan sudut sferis) serta menopang 4E (Busur tegak lurus dan sifat meridian terhadap khatulistiwa) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan sudut berpelurus dan simetri di titik antipodal, atau mengabaikan syarat Di titik potong P, terbentuk 4 sudut: α, π − .</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Busur tegak lurus dan sifat meridian terhadap khatulistiwa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa lingkaran besar melalui kutub suatu lingkaran besar C selalu memotong C secara tegak lurus (90°).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menurunkan dan menghitung busur tegak lurus dan sifat meridian terhadap khatulistiwa menggunakan data n_1 ⊥ K_2 dan K_2 = n_2 ⇒ n_1 · n_2 = 0 ⇒ α = 90°.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa lingkaran besar melalui kutub suatu lingkaran besar C selalu memotong C secara tegak lurus (90°); Inti teknis E4: Periksa apakah bidang lingkaran besar melalui sumbu kutub dari C; Verifikasi numerik: Semua garis bujur (meridian) memotong garis khatulistiwa pada sudut tepat 90°.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_1 ⊥ K_2 dan K_2 = n_2 ⇒ n_1 · n_2 = 0 ⇒ α = 90°.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah bidang lingkaran besar melalui sumbu kutub dari C.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Semua garis bujur (meridian) memotong garis khatulistiwa pada sudut tepat 90°.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengkaji sudut di permukaan bola, bukan sudut bidang datar dari Buku 01–04. Khusus 4E (Busur tegak lurus dan sifat meridian terhadap khatulistiwa): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 setelah 4D dan menjembatani Bab 5 (Bulan Sabit Sferis (Lune) dan Luasnya) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Periksa apakah bidang lingkaran besar melalui sumb'.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Unsur segitiga sferis</h2></summary>
+<summary><h2>Bab 5: Bulan Sabit Sferis (Lune) dan Luasnya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui tiga sisi busur dan tiga sudut; Contoh segitiga kutub utara; Memeriksa jumlah sudut; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan unsur segitiga sferis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas daerah sederhana di antara dua setengah lingkaran besar (lune) dan menurunkan rumus luasnya yang langsung menjadi tulang punggung Teorema Girard.</p>
 
   <details>
-  <summary><h3>A. Tiga sisi busur dan tiga sudut</h3></summary>
+  <summary><h3>A. Definisi lune (biangle) dan sudut bukaan A</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendefinisikan lune sebagai daerah pada permukaan bola yang dibatasi oleh dua setengah lingkaran besar yang bertemu di sepasang titik antipodal dengan sudut A ∈ (0, π).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga sisi busur dan tiga sudut secara tepat dalam rangkaian unsur segitiga sferis. Pada akhir subbab, pembaca sanggup membedakan tiga sisi busur dari tiga sudut dan memilih pendekatan yang tepat untuk masing-masing di dalam unsur segitiga sferis.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan definisi lune (biangle) dan sudut bukaan a menggunakan data Dua meridian dengan selisih bujur A membentuk satu lune bersudut A (da.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tiga sisi busur dalam unsur segitiga sferis</li>
-    <li>Pokok tiga sudut pada subbab ini</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Mendefinisikan lune sebagai daerah pada permukaan bola yang dibatasi oleh dua setengah lingkaran besar yang bertemu di sepasang titik antipodal dengan sudut A ∈ (0, π); Inti teknis A5: Perhatikan batas lune selalu berupa sepasang busur berukuran πR; Verifikasi numerik: Wilayah antara bujur 0° dan bujur 90°T (dari kutub utara ke kutub selatan) adalah lun.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tiga sisi busur dan tiga sudut sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — tiga sisi busur; tiga sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di unsur segitiga sferis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua meridian dengan selisih bujur A membentuk satu lune bersudut A (dalam radian).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tiga sisi busur dan tiga sudut diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tiga sisi busur dan tiga sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan batas lune selalu berupa sepasang busur berukuran πR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tiga sisi busur dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada tiga sisi busur dan tiga sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tiga sisi busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tiga sisi busur dan tiga sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Wilayah antara bujur 0° dan bujur 90°T (dari kutub utara ke kutub selatan) adalah lune bersudut A = π/2 (seperempat bola).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam unsur segitiga sferis. Ruang subbab berikutnya ("Contoh segitiga kutub utara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Luas dihitung dari sudut bukaan radian A; belum melibatkan luas segitiga tiga-sisi. Khusus 5A (Definisi lune (biangle) dan sudut bukaan A): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga sisi busur dan tiga sudut meletakkan bekal bagi seluruh rangkaian unsur segitiga sferis. Ke depan, hasilnya diteruskan ke "Contoh segitiga kutub utara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tiga sisi busur dan tiga sudut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh segitiga kutub utara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga kutub utara secara tepat dalam rangkaian unsur segitiga sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh segitiga kutub utara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga kutub utara dalam unsur segitiga sferis</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segitiga kutub utara, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (contoh segitiga kutub utara) diurai lebih dulu, sebab kekeliruan pada unsur segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segitiga kutub utara.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segitiga kutub utara, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang unsur segitiga sferis yang memuat contoh segitiga kutub utara: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada contoh segitiga kutub utara baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segitiga kutub utara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segitiga kutub utara, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini unsur segitiga sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Tiga sisi busur dan tiga sudut") dan subbab berikutnya ("Memeriksa jumlah sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga sisi busur dan tiga sudut" sebagai bekal masuk; tanpa bekal itu, contoh segitiga kutub utara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jumlah sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menindaklanjuti Bab 4 (Sudut Sferis dan Orientasi Bidang Singgung) dan menyiapkan Subbab 5B (Rumus luas lune: L(A) = 2R²A) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh segitiga kutub utara ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan definisi lune (biangle) dan sudut bukaan a, atau mengabaikan syarat Dua meridian dengan selisih bujur A membentuk.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa jumlah sudut</h3></summary>
+  <summary><h3>B. Rumus luas lune: L(A) = 2R²A</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan luas lune secara proporsional terhadap total luas bola 4πR²: L(A) / (4πR²) = A / (2π) ⇒ L(A) = 2R²A.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jumlah sudut secara tepat dalam rangkaian unsur segitiga sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jumlah sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup merumuskan serta menguji rumus luas lune: l(a) = 2r²a menggunakan data L(A) = 2R²A (dengan A dalam radian).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jumlah sudut dalam unsur segitiga sferis</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menurunkan luas lune secara proporsional terhadap total luas bola 4πR²: L(A) / (4πR²) = A / (2π) ⇒ L(A) = 2R²A; Inti teknis B5: Pastikan A diubah ke radian (A_rad = A_deg · π / 180) sebelum dikalikan 2R²; Verifikasi numerik: Untuk A = 60° = π/3 rad pada bola satuan, luas lune adalah 2(π/3) = 2π/3 ≈ 2,0944 (te.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jumlah sudut, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa jumlah sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur segitiga sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>L(A) = 2R²A (dengan A dalam radian); pada bola satuan L(A) = 2A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jumlah sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jumlah sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan A diubah ke radian (A_rad = A_deg · π / 180) sebelum dikalikan 2R².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang unsur segitiga sferis yang memuat memeriksa jumlah sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa jumlah sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jumlah sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jumlah sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk A = 60° = π/3 rad pada bola satuan, luas lune adalah 2(π/3) = 2π/3 ≈ 2,0944 (tepat 1/6 luas bola 4π).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam unsur segitiga sferis. Ruang subbab sebelumnya ("Contoh segitiga kutub utara") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Luas dihitung dari sudut bukaan radian A; belum melibatkan luas segitiga tiga-sisi. Khusus 5B (Rumus luas lune): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga kutub utara" sebagai bekal masuk; tanpa bekal itu, memeriksa jumlah sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 5A (Definisi lune (biangle) dan sudut bukaan A) serta menopang 5C (Pasangan lune antipodal yang saling menutupi) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jumlah sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Pastikan A diubah ke radian (A_rad = A_deg · π / 1'.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>C. Pasangan lune antipodal yang saling menutupi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa dua lingkaran besar penuh membagi seluruh bola menjadi 4 lune: dua bersudut A dan dua bersudut π − A.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian unsur segitiga sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan pasangan lune antipodal yang saling menutupi menggunakan data Jumlah luas keempat lune: 2(2R²A) + 2(2R²(π − A)) = 4πR².</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam unsur segitiga sferis</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menunjukkan bahwa dua lingkaran besar penuh membagi seluruh bola menjadi 4 lune: dua bersudut A dan dua bersudut π − A; Inti teknis C5: Gunakan simetri antipodal P ↦ −P untuk mencocokkan dua lune berseberangan; Verifikasi numerik: Bila dua lingkaran besar berpotongan 45° (π/4), terbentuk dua lune berluas πR²/2 dan .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur segitiga sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jumlah luas keempat lune: 2(2R²A) + 2(2R²(π − A)) = 4πR².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan simetri antipodal P ↦ −P untuk mencocokkan dua lune berseberangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang unsur segitiga sferis yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila dua lingkaran besar berpotongan 45° (π/4), terbentuk dua lune berluas πR²/2 dan dua lune berluas 3πR²/2; jumlahnya tepat 4πR².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini unsur segitiga sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jumlah sudut") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Luas dihitung dari sudut bukaan radian A; belum melibatkan luas segitiga tiga-sisi. Khusus 5C (Pasangan lune antipodal yang saling menutupi): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jumlah sudut" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 5B (Rumus luas lune: L(A) = 2R²A) serta menopang 5D (Kasus ekstrem lune: setengah bola (A = π)) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada pasangan lune antipodal yang saling menutupi seperti yang terlihat dalam contoh Bila dua lingkaran besar berpotongan 45° (π/4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisi busur</h3></summary>
+  <summary><h3>D. Kasus ekstrem lune: setengah bola (A = π)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menafsirkan batas A → 0 (luas → 0) dan A → π (belahan bola berluas 2πR²).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian unsur segitiga sferis. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam unsur segitiga sferis.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung kasus ekstrem lune: setengah bola (a = π) menggunakan data L(π) = 2R²π = 2πR² (tepat setengah luas bola).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam unsur segitiga sferis</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menafsirkan batas A → 0 (luas → 0) dan A → π (belahan bola berluas 2πR²); Inti teknis D5: Gunakan kasus ekstrem ini untuk menguji kewajaran rumus luas lune; Verifikasi numerik: Pada Bumi (R = 6.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi busur, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur segitiga sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>L(π) = 2R²π = 2πR² (tepat setengah luas bola).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan kasus ekstrem ini untuk menguji kewajaran rumus luas lune.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang unsur segitiga sferis yang memuat memeriksa sisi busur: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa sisi busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada Bumi (R = 6.371 km), satu zona waktu bujur 15° (π/12 rad) memiliki luas lune 2R²(π/12) = πR²/6 ≈ 2,125 × 10⁷ km².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam unsur segitiga sferis. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Luas dihitung dari sudut bukaan radian A; belum melibatkan luas segitiga tiga-sisi. Khusus 5D (Kasus ekstrem lune): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal unsur segitiga sferis untuk dipakai pada bab berikutnya, "Sifat sudut segitiga sferis". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 5C (Pasangan lune antipodal yang saling menutupi) serta menopang 5E (Latihan proporsi luas lune pada bola Bumi) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan validitas sebelum memakai kasus ekstrem lune di luar domain Eulerian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan proporsi luas lune pada bola Bumi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan rumus L(A) = 2R²A pada pembagian wilayah bujur geografis.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup membuktikan serta membedakan latihan proporsi luas lune pada bola bumi menggunakan data Selisih bujur Δλ dalam derajat memberi luas lune = (Δλ / 360°) · 4πR² .</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menerapkan rumus L(A) = 2R²A pada pembagian wilayah bujur geografis; Inti teknis E5: Substitusikan Δλ dan R = 6.371 km; Verifikasi numerik: Selisih bujur 30° di Bumi (antara kutub utara dan kutub selatan) mencakup tepat 1/12 .</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih bujur Δλ dalam derajat memberi luas lune = (Δλ / 360°) · 4πR² = (Δλ / 90°) πR².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan Δλ dan R = 6.371 km.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Selisih bujur 30° di Bumi (antara kutub utara dan kutub selatan) mencakup tepat 1/12 luas permukaan Bumi ≈ 4,25 × 10⁷ km².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Luas dihitung dari sudut bukaan radian A; belum melibatkan luas segitiga tiga-sisi. Khusus 5E (Latihan proporsi luas lune pada bola Bumi): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 setelah 5D dan menjembatani Bab 6 (Segitiga Sferis: Definisi, Syarat Sah, dan Antipodal) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh latihan proporsi luas lune pada bola bumi tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Sifat sudut segitiga sferis</h2></summary>
+<summary><h2>Bab 6: Segitiga Sferis: Definisi, Syarat Sah, dan Antipodal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui jumlah sudut lebih dari 180 derajat; Contoh segitiga besar; Memeriksa kelebihan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat sudut segitiga sferis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan segitiga sferis Eulerian (setiap sisi &lt; π, setiap sudut &lt; π) beserta pengenalannya terhadap segitiga pelengkap.</p>
 
   <details>
-  <summary><h3>A. Jumlah sudut lebih dari 180 derajat</h3></summary>
+  <summary><h3>A. Definisi segitiga sferis ABC yang sah (Eulerian)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan segitiga sferis sebagai irisan 3 belahan bola tertutup yang dibatasi busur minor lingkaran besar penghubung 3 titik tak segaris-besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah sudut lebih dari 180 derajat secara tepat dalam rangkaian sifat sudut segitiga sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jumlah sudut lebih dari 180 derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup merumuskan serta menguji definisi segitiga sferis abc yang sah (eulerian) menggunakan data Sisi a = d_S(B, C), b = d_S(C, A), c = d_S(A, B) dengan 0 &lt; a, b, c &lt; .</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah sudut lebih dari 180 derajat dalam sifat sudut segitiga sferis</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menetapkan segitiga sferis sebagai irisan 3 belahan bola tertutup yang dibatasi busur minor lingkaran besar penghubung 3 titik tak segaris-besar; Inti teknis A6: Pastikan ketiga titik tidak berada pada satu lingkaran besar yang sama dan tidak ada pasangan antipodal; Verifikasi numerik: Segitiga tri-kuadranal: A(1, 0, 0), B(0, 1, 0), C(0, 0, 1) memiliki sisi a = b = c = .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jumlah sudut lebih dari 180 derajat dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — jumlah sudut lebih dari 180 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sifat sudut segitiga sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sisi a = d_S(B, C), b = d_S(C, A), c = d_S(A, B) dengan 0 &lt; a, b, c &lt; π dan 0 &lt; A, B, C &lt; π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jumlah sudut lebih dari 180 derajat bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jumlah sudut lebih dari 180 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan ketiga titik tidak berada pada satu lingkaran besar yang sama dan tidak ada pasangan antipodal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat sudut segitiga sferis diambil kasus yang memuat jumlah sudut lebih dari 180 derajat, lalu jumlah sudut lebih dari 180 derajat dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jumlah sudut lebih dari 180 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jumlah sudut lebih dari 180 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Segitiga tri-kuadranal: A(1, 0, 0), B(0, 1, 0), C(0, 0, 1) memiliki sisi a = b = c = 90° dan sudut A = B = C = 90°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat sudut segitiga sferis. Ruang subbab berikutnya ("Contoh segitiga besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada segitiga Eulerian (setiap sisi dan sudut lebih kecil dari π). Khusus 6A (Definisi segitiga sferis ABC yang sah (Eulerian)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah sudut lebih dari 180 derajat meletakkan bekal bagi seluruh rangkaian sifat sudut segitiga sferis. Ke depan, hasilnya diteruskan ke "Contoh segitiga besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sifat sudut segitiga sferis dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti Bab 5 (Bulan Sabit Sferis (Lune) dan Luasnya) dan menyiapkan Subbab 6B (Konvensi penamaan sisi berhadapan dengan sudut) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada jumlah sudut lebih dari 180 derajat, kekeliruan khas pembaca adalah tertukar antara jumlah sudut lebih dari 180 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai definisi segitiga sferis abc yang sah (eulerian) di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh segitiga besar</h3></summary>
+  <summary><h3>B. Konvensi penamaan sisi berhadapan dengan sudut</h3></summary>
 
+  <p><strong>Catatan:</strong> Membakukan notasi huruf besar A, B, C untuk sudut (dan verteks) serta huruf kecil a, b, c untuk panjang sudut pusat sisi di hadapannya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga besar secara tepat dalam rangkaian sifat sudut segitiga sferis. Pada akhir subbab, pembaca sanggup membedakan contoh segitiga besar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat sudut segitiga sferis.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan konvensi penamaan sisi berhadapan dengan sudut menggunakan data Sisi a berhadapan dengan sudut A.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga besar dalam sifat sudut segitiga sferis</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Membakukan notasi huruf besar A, B, C untuk sudut (dan verteks) serta huruf kecil a, b, c untuk panjang sudut pusat sisi di hadapannya; Inti teknis B6: Selalu nyatakan satuan sisi (derajat/radian) secara eksplisit pada bola satuan; Verifikasi numerik: Jika A di khatulistiwa 0°, B di khatulistiwa 60°T, dan C di kutub utara, maka c = 60°.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segitiga besar, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (contoh segitiga besar) diurai lebih dulu, sebab kekeliruan pada sifat sudut segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sisi a berhadapan dengan sudut A; sisi b dengan B; sisi c dengan C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segitiga besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segitiga besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu nyatakan satuan sisi (derajat/radian) secara eksplisit pada bola satuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat sudut segitiga sferis yang memuat contoh segitiga besar: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada contoh segitiga besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segitiga besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segitiga besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika A di khatulistiwa 0°, B di khatulistiwa 60°T, dan C di kutub utara, maka c = 60°, a = 90°, b = 90°, sudut C = 60°, A = B = 90°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sifat sudut segitiga sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jumlah sudut lebih dari 180 derajat") dan subbab berikutnya ("Memeriksa kelebihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada segitiga Eulerian (setiap sisi dan sudut lebih kecil dari π). Khusus 6B (Konvensi penamaan sisi berhadapan dengan sudut): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah sudut lebih dari 180 derajat" sebagai bekal masuk; tanpa bekal itu, contoh segitiga besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelebihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 6A (Definisi segitiga sferis ABC yang sah (Eulerian)) serta menopang 6C (Tiga lingkaran besar membentuk 8 segitiga sferis) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh segitiga besar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh konvensi penamaan sisi berhadapan dengan sudut tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa kelebihan</h3></summary>
+  <summary><h3>C. Tiga lingkaran besar membentuk 8 segitiga sferis</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa perpotongan 3 lingkaran besar umum membagi seluruh permukaan bola menjadi tepat 8 segitiga yang berpasangan antipodal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelebihan secara tepat dalam rangkaian sifat sudut segitiga sferis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kelebihan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung tiga lingkaran besar membentuk 8 segitiga sferis menggunakan data Ke-8 segitiga terdiri atas 4 pasang segitiga kongruen antipodal (misal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelebihan dalam sifat sudut segitiga sferis</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menunjukkan bahwa perpotongan 3 lingkaran besar umum membagi seluruh permukaan bola menjadi tepat 8 segitiga yang berpasangan antipodal; Inti teknis C6: Bila satu segitiga memiliki sisi (a, b, c), tiga segitiga tetangganya memiliki sisi (a, π−b, π−c), (π−a, b, π−c), dan (π−a, π−b, c); Verifikasi numerik: Tiga bidang koordinat x = 0, y = 0, z = 0 membagi bola menjadi 8 oktan yang masing-ma.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kelebihan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa kelebihan) diurai lebih dulu, sebab kekeliruan pada sifat sudut segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ke-8 segitiga terdiri atas 4 pasang segitiga kongruen antipodal (misal ABC dan A'B'C').</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kelebihan bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kelebihan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bila satu segitiga memiliki sisi (a, b, c), tiga segitiga tetangganya memiliki sisi (a, π−b, π−c), (π−a, b, π−c), dan (π−a, π−b, c).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat sudut segitiga sferis diambil kasus yang memuat memeriksa kelebihan, lalu memeriksa kelebihan dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kelebihan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kelebihan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tiga bidang koordinat x = 0, y = 0, z = 0 membagi bola menjadi 8 oktan yang masing-masing adalah segitiga siku-siku tri-kuadranal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sifat sudut segitiga sferis. Ruang subbab sebelumnya ("Contoh segitiga besar") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada segitiga Eulerian (setiap sisi dan sudut lebih kecil dari π). Khusus 6C (Tiga lingkaran besar membentuk 8 segitiga sferis): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga besar" sebagai bekal masuk; tanpa bekal itu, memeriksa kelebihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sifat sudut segitiga sferis dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 6B (Konvensi penamaan sisi berhadapan dengan sudut) serta menopang 6D (Segitiga pelengkap (colunar triangle)) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan tiga lingkaran besar membentuk 8 segitiga sferis, atau mengabaikan syarat Ke-8 segitiga terdiri atas 4 pasang segitiga .</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>D. Segitiga pelengkap (colunar triangle)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendefinisikan segitiga yang terbentuk dari sisa sebuah lune di samping segitiga ABC, dengan sisi (a, π − b, π − c) dan sudut (A, π − B, π − C).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sifat sudut segitiga sferis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan segitiga pelengkap (colunar triangle) menggunakan data ABC ∪ A'BC membentuk lune bersudut A.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sifat sudut segitiga sferis</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Mendefinisikan segitiga yang terbentuk dari sisa sebuah lune di samping segitiga ABC, dengan sisi (a, π − b, π − c) dan sudut (A, π − B, π − C); Inti teknis D6: Ubah dua sisi dan dua sudut berdekatan ke suplemennya π − x; Verifikasi numerik: Jika ABC memiliki sisi (60°, 70°, 80°), segitiga kolunar terhadap A memiliki sisi (60.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada sifat sudut segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ABC ∪ A'BC membentuk lune bersudut A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ubah dua sisi dan dua sudut berdekatan ke suplemennya π − x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat sudut segitiga sferis diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika ABC memiliki sisi (60°, 70°, 80°), segitiga kolunar terhadap A memiliki sisi (60°, 110°, 100°).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat sudut segitiga sferis. Ruang subbab sebelumnya ("Memeriksa kelebihan") dan subbab berikutnya ("Mencatat besar sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada segitiga Eulerian (setiap sisi dan sudut lebih kecil dari π). Khusus 6D (Segitiga pelengkap (colunar triangle)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kelebihan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sifat sudut segitiga sferis dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 6C (Tiga lingkaran besar membentuk 8 segitiga sferis) serta menopang 6E (Segitiga sferis degenerat dan non-Eulerian (peringatan)) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Ubah dua sisi dan dua sudut berdekatan ke suplemen'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat besar sudut</h3></summary>
+  <summary><h3>E. Segitiga sferis degenerat dan non-Eulerian (peringatan)</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan segitiga Eulerian (sisi, sudut &lt; π) dari segitiga refleks yang jarang dipakai pada penyelesaian standar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar sudut secara tepat dalam rangkaian sifat sudut segitiga sferis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat besar sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi segitiga sferis degenerat dan non-eulerian (peringatan) menggunakan data Segitiga dengan satu sisi ≥ π atau satu titik di busur antara dua lain.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar sudut dalam sifat sudut segitiga sferis</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Membedakan segitiga Eulerian (sisi, sudut &lt; π) dari segitiga refleks yang jarang dipakai pada penyelesaian standar; Inti teknis E6: Jika ada sisi &gt; π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar; Verifikasi numerik: Tiga titik (0°, 0°), (0°, 90°), dan (0°, 180°) semuanya di khatulistiwa sehingga gaga.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat besar sudut dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (mencatat besar sudut) diurai lebih dulu, sebab kekeliruan pada sifat sudut segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Segitiga dengan satu sisi ≥ π atau satu titik di busur antara dua lainnya disebut non-Eulerian atau degenerat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat besar sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat besar sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika ada sisi &gt; π, gunakan busur minor 2π − s sebagai gantinya agar masuk konvensi standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat sudut segitiga sferis diambil kasus yang memuat mencatat besar sudut, lalu mencatat besar sudut dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat besar sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat besar sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tiga titik (0°, 0°), (0°, 90°), dan (0°, 180°) semuanya di khatulistiwa sehingga gagal membentuk segitiga sferis sejati.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sifat sudut segitiga sferis. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada segitiga Eulerian (setiap sisi dan sudut lebih kecil dari π). Khusus 6E (Segitiga sferis degenerat dan non-Eulerian (peringatan)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat besar sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sifat sudut segitiga sferis untuk dipakai pada bab berikutnya, "Segitiga kutub". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sifat sudut segitiga sferis dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 6 setelah 6D dan menjembatani Bab 7 (Segitiga Kutub (Polar Triangle) dan Dualitas) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada segitiga sferis degenerat dan non-eulerian (peringatan) seperti yang terlihat dalam contoh Tiga titik (0°, 0°), (0°, 90°), dan (0°, 180°.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Segitiga kutub</h2></summary>
+<summary><h2>Bab 7: Segitiga Kutub (Polar Triangle) dan Dualitas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui kutub dari sisi dan sudut; Contoh segitiga kecil; Memeriksa pasangan kutub; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan segitiga kutub sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengembangkan salah satu alat paling ajaib di trigonometri sferis: segitiga kutub A'B'C' yang menukar peran sisi dan sudut.</p>
 
   <details>
-  <summary><h3>A. Kutub dari sisi dan sudut</h3></summary>
+  <summary><h3>A. Konstruksi segitiga kutub A'B'C' dari ABC</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendefinisikan A' sebagai kutub lingkaran besar BC yang berada di belahan bola yang sama dengan A (dan serupa untuk B', C').</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kutub dari sisi dan sudut secara tepat dalam rangkaian segitiga kutub. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kutub dari sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan konstruksi segitiga kutub a'b'c' dari abc menggunakan data d_S(A, A') &lt; π/2, d_S(B, B') &lt; π/2, d_S(C, C') &lt; π/2.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kutub dari sisi dalam segitiga kutub</li>
-    <li>Pokok sudut pada subbab ini</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Mendefinisikan A' sebagai kutub lingkaran besar BC yang berada di belahan bola yang sama dengan A (dan serupa untuk B', C'); Inti teknis A7: Hitung A' = (B × C) / ||B × C|| dengan tanda dipilih sehingga A · A' &gt; 0; Verifikasi numerik: Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), segitiga kutubnya berimpit.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kutub dari sisi dan sudut, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (kutub dari sisi; sudut) diurai lebih dulu, sebab kekeliruan pada segitiga kutub umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>d_S(A, A') &lt; π/2, d_S(B, B') &lt; π/2, d_S(C, C') &lt; π/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kutub dari sisi dan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kutub dari sisi dan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung A' = (B × C) / ||B × C|| dengan tanda dipilih sehingga A · A' &gt; 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga kutub yang memuat kutub dari sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada kutub dari sisi dan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kutub dari sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kutub dari sisi dan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), segitiga kutubnya berimpit tepat dengan dirinya sendiri (swadual!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segitiga kutub. Ruang subbab berikutnya ("Contoh segitiga kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dualitas diturunkan khusus untuk segitiga kutub pada S². Khusus 7A (Konstruksi segitiga kutub A'B'C' dari ABC): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kutub dari sisi dan sudut meletakkan bekal bagi seluruh rangkaian segitiga kutub. Ke depan, hasilnya diteruskan ke "Contoh segitiga kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menindaklanjuti Bab 6 (Segitiga Sferis: Definisi, Syarat Sah, dan Antipodal) dan menyiapkan Subbab 7B (Teorema timbal-balik: polar dari polar adalah segitiga asal) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kutub dari sisi dan sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Hitung A' = (B × C) / ||B × C|| dengan tanda dipil'.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh segitiga kecil</h3></summary>
+  <summary><h3>B. Teorema timbal-balik: polar dari polar adalah segitiga asal</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika A'B'C' adalah segitiga kutub dari ABC, maka ABC adalah segitiga kutub dari A'B'C'.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga kecil secara tepat dalam rangkaian segitiga kutub. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh segitiga kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung teorema timbal-balik: polar dari polar adalah segitiga asal menggunakan data d_S(A, B') = π/2 dan d_S(A, C') = π/2 ⇒ A adalah kutub lingkaran besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga kecil dalam segitiga kutub</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membuktikan bahwa jika A'B'C' adalah segitiga kutub dari ABC, maka ABC adalah segitiga kutub dari A'B'C'; Inti teknis B7: Gunakan simetri sifat tegak lurus A · B' = 0 dan A · C' = 0; Verifikasi numerik: Teorema ini menjadi dasar langsung bahwa setiap identitas sisi-sudut memiliki identit.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segitiga kecil, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh segitiga kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga kutub. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>d_S(A, B') = π/2 dan d_S(A, C') = π/2 ⇒ A adalah kutub lingkaran besar B'C' di sisi A'.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segitiga kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segitiga kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan simetri sifat tegak lurus A · B' = 0 dan A · C' = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga kutub yang memuat contoh segitiga kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada contoh segitiga kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segitiga kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segitiga kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Teorema ini menjadi dasar langsung bahwa setiap identitas sisi-sudut memiliki identitas dualnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segitiga kutub. Ruang subbab sebelumnya ("Kutub dari sisi dan sudut") dan subbab berikutnya ("Memeriksa pasangan kutub") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dualitas diturunkan khusus untuk segitiga kutub pada S². Khusus 7B (Teorema timbal-balik): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kutub dari sisi dan sudut" sebagai bekal masuk; tanpa bekal itu, contoh segitiga kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan kutub", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa pasangan kutub</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan kutub secara tepat dalam rangkaian segitiga kutub. Pada akhir subbab, pembaca sanggup membedakan memeriksa pasangan kutub dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segitiga kutub.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa pasangan kutub dalam segitiga kutub</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pasangan kutub dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memeriksa pasangan kutub) diurai lebih dulu, sebab kekeliruan pada segitiga kutub umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pasangan kutub bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pasangan kutub dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi segitiga kutub diambil kasus yang memuat memeriksa pasangan kutub, lalu memeriksa pasangan kutub dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pasangan kutub dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pasangan kutub harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga kutub. Ruang subbab sebelumnya ("Contoh segitiga kecil") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan kutub kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan segitiga kutub dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian segitiga kutub. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam segitiga kutub</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga kutub. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga kutub yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga kutub. Ruang subbab sebelumnya ("Memeriksa pasangan kutub") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pasangan kutub" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian segitiga kutub. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggambar segitiga sferis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam segitiga kutub</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar segitiga sferis, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — menggambar segitiga sferis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga kutub. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar segitiga sferis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar segitiga sferis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga kutub yang memuat menggambar segitiga sferis: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada menggambar segitiga sferis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar segitiga sferis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar segitiga sferis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segitiga kutub. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 7A (Konstruksi segitiga kutub A'B'C' dari ABC) serta menopang 7C (Hubungan suplemen: a' = π − A dan A' = π − a) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar segitiga sferis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menafsirkan kasus batas pada teorema timbal-balik: polar dari polar adalah segitiga asal seperti yang terlihat dalam contoh Teorema ini menjadi dasar langsung bahwa seti.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
+  <summary><h3>C. Hubungan suplemen: a' = π − A dan A' = π − a</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan identitas fundamental yang menukar sisi dan sudut antara segitiga asal dan segitiga kutubnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian segitiga kutub. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segitiga kutub.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan hubungan suplemen: a' = π − a dan a' = π − a menggunakan data a' = π − A, b' = π − B, c' = π − C dan A' = π − a, B' = π − b, C' = π .</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam segitiga kutub</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Membuktikan identitas fundamental yang menukar sisi dan sudut antara segitiga asal dan segitiga kutubnya; Inti teknis C7: Untuk memperoleh identitas dual dari rumus trigonometri sferis apa pun, ganti tiap sudut dengan π − sisi dan tiap sisi dengan π − sudut; Verifikasi numerik: Jika segitiga ABC memiliki sudut A = 70°, B = 80°, C = 90°, maka sisi segitiga kutubn.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi busur, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga kutub. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>a' = π − A, b' = π − B, c' = π − C dan A' = π − a, B' = π − b, C' = π − c.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk memperoleh identitas dual dari rumus trigonometri sferis apa pun, ganti tiap sudut dengan π − sisi dan tiap sisi dengan π − sudut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga kutub yang memuat memeriksa sisi busur: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada memeriksa sisi busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika segitiga ABC memiliki sudut A = 70°, B = 80°, C = 90°, maka sisi segitiga kutubnya adalah a' = 110°, b' = 100°, c' = 90°! (Todhunter, 2025).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga kutub. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dualitas diturunkan khusus untuk segitiga kutub pada S². Khusus 7C (Hubungan suplemen): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal segitiga kutub untuk dipakai pada bab berikutnya, "Sisi dan sudut berhadapan". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 7B (Teorema timbal-balik: polar dari polar adalah segitiga asal) serta menopang 7D (Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan validitas sebelum memakai hubungan suplemen di luar domain Eulerian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan pertidaksamaan sisi 0 &lt; a' + b' + c' &lt; 2π pada segitiga kutub untuk membuktikan 180° &lt; A + B + C &lt; 540°.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub menggunakan data 0 &lt; (π − A) + (π − B) + (π − C) &lt; 2π ⇔ π &lt; A + B + C &lt; 3π.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menggunakan pertidaksamaan sisi 0 &lt; a' + b' + c' &lt; 2π pada segitiga kutub untuk membuktikan 180° &lt; A + B + C &lt; 540°; Inti teknis D7: Tambahkan ketiga persamaan a' = π − A lalu pindah ruas; Verifikasi numerik: Karena π &lt; A + B + C &lt; 3π, segitiga dengan jumlah sudut 270° (tri-kuadranal) atau bah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>0 &lt; (π − A) + (π − B) + (π − C) &lt; 2π ⇔ π &lt; A + B + C &lt; 3π.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tambahkan ketiga persamaan a' = π − A lalu pindah ruas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Karena π &lt; A + B + C &lt; 3π, segitiga dengan jumlah sudut 270° (tri-kuadranal) atau bahkan 400° sangat mungkin terjadi di permukaan bola!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dualitas diturunkan khusus untuk segitiga kutub pada S². Khusus 7D (Bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 7C (Hubungan suplemen: a' = π − A dan A' = π − a) serta menopang 7E (Contoh perhitungan lengkap segitiga kutub dari koordinat vektor) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh bukti batas jumlah sudut (180° hingga 540°) lewat segitiga kutub tanpa memeriksa orientasi atau skala R.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh perhitungan lengkap segitiga kutub dari koordinat vektor</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung segitiga kutub eksplisit dan memverifikasi rumus a' = π − A secara numerik.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan contoh perhitungan lengkap segitiga kutub dari koordinat vektor menggunakan data Gunakan hasil kali silang normalisasi untuk A', B', C', lalu hitung ja.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menghitung segitiga kutub eksplisit dan memverifikasi rumus a' = π − A secara numerik; Inti teknis E7: Cek apakah a' + A = 180° tepat sampai desimal keempat; Verifikasi numerik: Jika A(1,0,0), B(0,1,0), dan C(0, 1/√2, 1/√2) (b = 90°, c = 90°, a = 45°), maka A' = .</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gunakan hasil kali silang normalisasi untuk A', B', C', lalu hitung jarak sferis d_S(B', C').</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek apakah a' + A = 180° tepat sampai desimal keempat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika A(1,0,0), B(0,1,0), dan C(0, 1/√2, 1/√2) (b = 90°, c = 90°, a = 45°), maka A' = (1, 0, 0), B' = (0, 1/√2, −1/√2), C' = (0, 0, 1); terlihat a' = d_S(B', C') = 135° = 180° − 45° = 180° − A!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dualitas diturunkan khusus untuk segitiga kutub pada S². Khusus 7E (Contoh perhitungan lengkap segitiga kutub dari koordinat vektor): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 setelah 7D dan menjembatani Bab 8 (Pertidaksamaan Sisi dan Sudut Segitiga Sferis) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan contoh perhitungan lengkap segitiga kutub dari koordinat vektor, atau mengabaikan syarat Gunakan hasil kali silang normalisasi untuk A.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Sisi dan sudut berhadapan</h2></summary>
+<summary><h2>Bab 8: Pertidaksamaan Sisi dan Sudut Segitiga Sferis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui sisi besar berhadapan sudut besar; Contoh perbandingan; Memeriksa urutan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sisi dan sudut berhadapan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh syarat perlu agar tiga sisi (a, b, c) atau tiga sudut (A, B, C) benar-benar dapat membentuk segitiga sferis Eulerian.</p>
 
   <details>
-  <summary><h3>A. Sisi besar berhadapan sudut besar</h3></summary>
+  <summary><h3>A. Ketidaksamaan segitiga sferis: jumlah dua sisi dan selisih sisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan ketidaksamaan sisi langsung dari ketidaksamaan metrik jarak sferis (Bab 3E).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisi besar berhadapan sudut besar secara tepat dalam rangkaian sisi dan sudut berhadapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisi besar berhadapan sudut besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung ketidaksamaan segitiga sferis: jumlah dua sisi dan selisih sisi menggunakan data 0 &lt; a, b, c &lt; π (Todhunter, 2025).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sisi besar berhadapan sudut besar dalam sisi dan sudut berhadapan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menurunkan ketidaksamaan sisi langsung dari ketidaksamaan metrik jarak sferis (Bab 3E); Inti teknis A8: Uji ketiga pasang jumlah sisi harus lebih besar dari sisi ketiga; Verifikasi numerik: Sisi (40°, 50°, 100°) GAGAL membentuk segitiga sferis karena 40° + 50° = 90° &lt; 100°.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sisi besar berhadapan sudut besar dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (sisi besar berhadapan sudut besar) diurai lebih dulu, sebab kekeliruan pada sisi dan sudut berhadapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>0 &lt; a, b, c &lt; π; a + b &gt; c, b + c &gt; a, c + a &gt; b.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sisi besar berhadapan sudut besar bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sisi besar berhadapan sudut besar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji ketiga pasang jumlah sisi harus lebih besar dari sisi ketiga.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisi dan sudut berhadapan diambil kasus yang memuat sisi besar berhadapan sudut besar, lalu sisi besar berhadapan sudut besar dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sisi besar berhadapan sudut besar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sisi besar berhadapan sudut besar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sisi (40°, 50°, 100°) GAGAL membentuk segitiga sferis karena 40° + 50° = 90° &lt; 100°. Sisi (60°, 70°, 80°) LOLOS (Todhunter, 2025).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisi dan sudut berhadapan. Ruang subbab berikutnya ("Contoh perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya syarat perlu berbasis panjang sisi dan besar sudut, bukan algoritma konstruksi. Khusus 8A (Ketidaksamaan segitiga sferis): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sisi besar berhadapan sudut besar meletakkan bekal bagi seluruh rangkaian sisi dan sudut berhadapan. Ke depan, hasilnya diteruskan ke "Contoh perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sisi dan sudut berhadapan dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh perbandingan secara tepat dalam rangkaian sisi dan sudut berhadapan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh perbandingan dalam sisi dan sudut berhadapan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh perbandingan, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — contoh perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisi dan sudut berhadapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh perbandingan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh perbandingan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sisi dan sudut berhadapan yang memuat contoh perbandingan: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada contoh perbandingan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh perbandingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh perbandingan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisi dan sudut berhadapan. Ruang subbab sebelumnya ("Sisi besar berhadapan sudut besar") dan subbab berikutnya ("Memeriksa urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisi besar berhadapan sudut besar" sebagai bekal masuk; tanpa bekal itu, contoh perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa urutan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan secara tepat dalam rangkaian sisi dan sudut berhadapan. Pada akhir subbab, pembaca sanggup membedakan memeriksa urutan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sisi dan sudut berhadapan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan dalam sisi dan sudut berhadapan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisi dan sudut berhadapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisi dan sudut berhadapan diambil kasus yang memuat memeriksa urutan, lalu memeriksa urutan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisi dan sudut berhadapan. Ruang subbab sebelumnya ("Contoh perbandingan") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sisi dan sudut berhadapan dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sisi dan sudut berhadapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sisi dan sudut berhadapan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisi dan sudut berhadapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisi dan sudut berhadapan. Ruang subbab sebelumnya ("Memeriksa urutan") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa urutan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa sisi busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian sisi dan sudut berhadapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi busur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam sisi dan sudut berhadapan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi busur dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisi dan sudut berhadapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi busur bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisi dan sudut berhadapan diambil kasus yang memuat memeriksa sisi busur, lalu memeriksa sisi busur dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sisi dan sudut berhadapan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sisi dan sudut berhadapan untuk dipakai pada bab berikutnya, "Kesimetrian segitiga sferis". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sisi dan sudut berhadapan dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti Bab 7 (Segitiga Kutub (Polar Triangle) dan Dualitas) dan menyiapkan Subbab 8B (Batas keliling segitiga sferis (antara 0 dan 2π)) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisi busur, kekeliruan khas pembaca adalah tertukar antara memeriksa sisi busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh ketidaksamaan segitiga sferis tanpa memeriksa orientasi atau skala R.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas keliling segitiga sferis (antara 0 dan 2π)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa jumlah panjang ketiga sisi segitiga sferis selalu kurang dari satu lingkaran besar penuh (360°).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup membuktikan serta membedakan batas keliling segitiga sferis (antara 0 dan 2π) menggunakan data 0 &lt; a + b + c &lt; 2π (360°).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membuktikan bahwa jumlah panjang ketiga sisi segitiga sferis selalu kurang dari satu lingkaran besar penuh (360°); Inti teknis B8: Jumlahkan a + b + c; Verifikasi numerik: Tiga sisi (130°, 130°, 130°) memenuhi ketidaksamaan segitiga 130 + 130 &gt; 130, tetapi .</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>0 &lt; a + b + c &lt; 2π (360°).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan a + b + c; gunakan sifat perpanjangan dua sisi hingga bertemu di titik antipodal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tiga sisi (130°, 130°, 130°) memenuhi ketidaksamaan segitiga 130 + 130 &gt; 130, tetapi GAGAL karena kelilingnya 390° &gt; 360°! (Todhunter, 2025).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya syarat perlu berbasis panjang sisi dan besar sudut, bukan algoritma konstruksi. Khusus 8B (Batas keliling segitiga sferis (antara 0 dan 2π)): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 8A (Ketidaksamaan segitiga sferis: jumlah dua sisi dan selisih sisi) serta menopang 8C (Ketidaksamaan sudut hasil dualitas segitiga kutub) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan batas keliling segitiga sferis (antara 0 dan 2π), atau mengabaikan syarat 0 &lt; a + b + c &lt; 2π (360°)..</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ketidaksamaan sudut hasil dualitas segitiga kutub</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan ketidaksamaan sisi pada segitiga kutub untuk memperoleh syarat A + B − C &lt; π.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi ketidaksamaan sudut hasil dualitas segitiga kutub menggunakan data Untuk semua sudut: A + B + C &gt; π, A + B + C &lt; 3π, dan A + B &lt; π + C.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menerapkan ketidaksamaan sisi pada segitiga kutub untuk memperoleh syarat A + B − C &lt; π; Inti teknis C8: Substitusi a' = π − A ke a' + b' &gt; c' menghasilkan π − A + π − B &gt; π − C ⇔ A + B − C &lt; π; Verifikasi numerik: Sudut (170°, 170°, 10°) memenuhi 180° &lt; 350° &lt; 540°, tetapi GAGAL karena 170° + 170° .</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk semua sudut: A + B + C &gt; π, A + B + C &lt; 3π, dan A + B &lt; π + C.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusi a' = π − A ke a' + b' &gt; c' menghasilkan π − A + π − B &gt; π − C ⇔ A + B − C &lt; π.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sudut (170°, 170°, 10°) memenuhi 180° &lt; 350° &lt; 540°, tetapi GAGAL karena 170° + 170° − 10° = 330° &gt; 180°! (Todhunter, 2025).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya syarat perlu berbasis panjang sisi dan besar sudut, bukan algoritma konstruksi. Khusus 8C (Ketidaksamaan sudut hasil dualitas segitiga kutub): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 8B (Batas keliling segitiga sferis (antara 0 dan 2π)) serta menopang 8D (Hubungan urutan sisi dan sudut berhadapan) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Substitusi a' = π − A ke a' + b' &gt; c' menghasilkan'.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hubungan urutan sisi dan sudut berhadapan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa dalam segitiga sferis berlaku a &gt; b ⇔ A &gt; B dan a = b ⇔ A = B (segitiga sama kaki).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan hubungan urutan sisi dan sudut berhadapan menggunakan data a = b ⇔ A = B.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membuktikan bahwa dalam segitiga sferis berlaku a &gt; b ⇔ A &gt; B dan a = b ⇔ A = B (segitiga sama kaki); Inti teknis D8: Gunakan simetri lipat untuk sama kaki dan ketidaksamaan sisi untuk kasus tak sama; Verifikasi numerik: Jika suatu segitiga sferis memiliki dua sisi sama panjang 75° dan 75°, kedua sudut di.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>a = b ⇔ A = B; a &gt; b ⇔ A &gt; B.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan simetri lipat untuk sama kaki dan ketidaksamaan sisi untuk kasus tak sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika suatu segitiga sferis memiliki dua sisi sama panjang 75° dan 75°, kedua sudut di hadapannya pasti sama besar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya syarat perlu berbasis panjang sisi dan besar sudut, bukan algoritma konstruksi. Khusus 8D (Hubungan urutan sisi dan sudut berhadapan): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 8C (Ketidaksamaan sudut hasil dualitas segitiga kutub) serta menopang 8E (Daftar periksa validitas 3 sisi dan 3 sudut) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada hubungan urutan sisi dan sudut berhadapan seperti yang terlihat dalam contoh Jika suatu segitiga sferis memiliki dua sisi .</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa validitas 3 sisi dan 3 sudut</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun checklist cepat untuk menolak tripel sisi atau tripel sudut yang mustahil sebelum melakukan perhitungan panjang.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup merumuskan serta menguji daftar periksa validitas 3 sisi dan 3 sudut menggunakan data Cek (SSS): 0 &lt; s_i &lt; 180°, jumlah 2 &gt; ketiga, total &lt; 360°. Cek (AAA):.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menyusun checklist cepat untuk menolak tripel sisi atau tripel sudut yang mustahil sebelum melakukan perhitungan panjang; Inti teknis E8: Jalankan ketiga cek secara berurutan pada setiap soal baru; Verifikasi numerik: Tripel sudut (100°, 110°, 120°): total = 330° ∈ (180°, 540°), dan 110 + 120 − 100 = 1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cek (SSS): 0 &lt; s_i &lt; 180°, jumlah 2 &gt; ketiga, total &lt; 360°. Cek (AAA): 0 &lt; θ_i &lt; 180°, total ∈ (180°, 540°), θ_i + θ_j − θ_k &lt; 180°.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan ketiga cek secara berurutan pada setiap soal baru.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tripel sudut (100°, 110°, 120°): total = 330° ∈ (180°, 540°), dan 110 + 120 − 100 = 130° &lt; 180° ⇒ VALID!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya syarat perlu berbasis panjang sisi dan besar sudut, bukan algoritma konstruksi. Khusus 8E (Daftar periksa validitas 3 sisi dan 3 sudut): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 setelah 8D dan menjembatani Bab 9 (Lebihan Sferis (Spherical Excess) dan Teorema Girard) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan validitas sebelum memakai daftar periksa validitas 3 sisi dan 3 sudut di luar domain Eulerian.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Kesimetrian segitiga sferis</h2></summary>
+<summary><h2>Bab 9: Lebihan Sferis (Spherical Excess) dan Teorema Girard</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui segitiga sama kaki bola; Contoh dua sisi sama; Memeriksa sudut alas; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesimetrian segitiga sferis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membuktikan rumus klasik Girard untuk luas segitiga sferis: Luas = R²E, dengan E = A + B + C − π dalam radian.</p>
 
   <details>
-  <summary><h3>A. Segitiga sama kaki bola</h3></summary>
+  <summary><h3>A. Definisi lebihan sferis E = A + B + C − π</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendefinisikan spherical excess E sebagai kelebihan jumlah ketiga sudut segitiga sferis dari 180° (π radian).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segitiga sama kaki bola secara tepat dalam rangkaian kesimetrian segitiga sferis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai segitiga sama kaki bola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan definisi lebihan sferis e = a + b + c − π menggunakan data E = A + B + C − π (radian), atau E_deg = A + B + C − 180°.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok segitiga sama kaki bola dalam kesimetrian segitiga sferis</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Mendefinisikan spherical excess E sebagai kelebihan jumlah ketiga sudut segitiga sferis dari 180° (π radian); Inti teknis A9: Selalu konversikan E_deg ke radian dengan E = E_deg · (π / 180) sebelum menghitung luas; Verifikasi numerik: Untuk segitiga tri-kuadranal (90°, 90°, 90°), E = 270° − 180° = 90° = π/2 rad.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: segitiga sama kaki bola dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — segitiga sama kaki bola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesimetrian segitiga sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E = A + B + C − π (radian), atau E_deg = A + B + C − 180°; rentang 0 &lt; E &lt; 2π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada segitiga sama kaki bola bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal segitiga sama kaki bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu konversikan E_deg ke radian dengan E = E_deg · (π / 180) sebelum menghitung luas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesimetrian segitiga sferis diambil kasus yang memuat segitiga sama kaki bola, lalu segitiga sama kaki bola dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data segitiga sama kaki bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga segitiga sama kaki bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk segitiga tri-kuadranal (90°, 90°, 90°), E = 270° − 180° = 90° = π/2 rad.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesimetrian segitiga sferis. Ruang subbab berikutnya ("Contoh dua sisi sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus Girard berlaku pada permukaan bola; geometri hiperbolik berada di cabang Geometri. Khusus 9A (Definisi lebihan sferis E = A + B + C − π): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, segitiga sama kaki bola meletakkan bekal bagi seluruh rangkaian kesimetrian segitiga sferis. Ke depan, hasilnya diteruskan ke "Contoh dua sisi sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesimetrian segitiga sferis dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua sisi sama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua sisi sama secara tepat dalam rangkaian kesimetrian segitiga sferis. Pada akhir subbab, pembaca sanggup membedakan contoh dua sisi sama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesimetrian segitiga sferis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua sisi sama dalam kesimetrian segitiga sferis</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua sisi sama, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (contoh dua sisi sama) diurai lebih dulu, sebab kekeliruan pada kesimetrian segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua sisi sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua sisi sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesimetrian segitiga sferis yang memuat contoh dua sisi sama: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada contoh dua sisi sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua sisi sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua sisi sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesimetrian segitiga sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Segitiga sama kaki bola") dan subbab berikutnya ("Memeriksa sudut alas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Segitiga sama kaki bola" sebagai bekal masuk; tanpa bekal itu, contoh dua sisi sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sudut alas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa sudut alas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sudut alas secara tepat dalam rangkaian kesimetrian segitiga sferis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sudut alas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sudut alas dalam kesimetrian segitiga sferis</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sudut alas, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa sudut alas) diurai lebih dulu, sebab kekeliruan pada kesimetrian segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sudut alas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sudut alas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesimetrian segitiga sferis yang memuat memeriksa sudut alas: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa sudut alas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sudut alas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sudut alas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesimetrian segitiga sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua sisi sama") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua sisi sama" sebagai bekal masuk; tanpa bekal itu, memeriksa sudut alas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kesimetrian segitiga sferis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam kesimetrian segitiga sferis</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada kesimetrian segitiga sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesimetrian segitiga sferis. Ruang subbab sebelumnya ("Memeriksa sudut alas") dan subbab berikutnya ("Mencatat besar sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sudut alas" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
+  <p>Menindaklanjuti Bab 8 (Pertidaksamaan Sisi dan Sudut Segitiga Sferis) dan menyiapkan Subbab 9B (Bukti elegan Teorema Girard memakai enam lune) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesimetrian segitiga sferis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan kasus batas pada definisi lebihan sferis e = a + b + c − π seperti yang terlihat dalam contoh Untuk segitiga tri-kuadranal (90°, 90°, 90°),.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat besar sudut</h3></summary>
+  <summary><h3>B. Bukti elegan Teorema Girard memakai enam lune</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa jumlah luas enam lune bersudut A, B, C menutup seluruh bola sekali ditambah 4 kali luas segitiga ABC.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar sudut secara tepat dalam rangkaian kesimetrian segitiga sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat besar sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi bukti elegan teorema girard memakai enam lune menggunakan data 2(2R²A) + 2(2R²B) + 2(2R²C) = 4πR² + 4·Luas(ABC) ⇒ Luas(ABC) = R²(A + .</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar sudut dalam kesimetrian segitiga sferis</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Membuktikan bahwa jumlah luas enam lune bersudut A, B, C menutup seluruh bola sekali ditambah 4 kali luas segitiga ABC; Inti teknis B9: Gunakan pasangan segitiga antipodal A'B'C' agar ketiga pasang lune menutupi seluruh bola tanpa celah; Verifikasi numerik: Substitusi E = π/2 pada segitiga tri-kuadranal memberi Luas = R²(π/2) = πR²/2, tepat .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat besar sudut sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — mencatat besar sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesimetrian segitiga sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>2(2R²A) + 2(2R²B) + 2(2R²C) = 4πR² + 4·Luas(ABC) ⇒ Luas(ABC) = R²(A + B + C − π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat besar sudut diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat besar sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan pasangan segitiga antipodal A'B'C' agar ketiga pasang lune menutupi seluruh bola tanpa celah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat besar sudut dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada mencatat besar sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat besar sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat besar sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Substitusi E = π/2 pada segitiga tri-kuadranal memberi Luas = R²(π/2) = πR²/2, tepat 1/8 dari luas total bola 4πR²!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesimetrian segitiga sferis. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus Girard berlaku pada permukaan bola; geometri hiperbolik berada di cabang Geometri. Khusus 9B (Bukti elegan Teorema Girard memakai enam lune): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat besar sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesimetrian segitiga sferis untuk dipakai pada bab berikutnya, "Tabel unsur sferis". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat besar sudut sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 9A (Definisi lebihan sferis E = A + B + C − π) serta menopang 9C (Luas segitiga sferis pada bola Bumi (skala kecil vs besar)) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat besar sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesimetrian segitiga sferis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai bukti elegan teorema girard memakai enam lune di luar domain Eulerian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Luas segitiga sferis pada bola Bumi (skala kecil vs besar)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung luas segitiga geografis dan membandingkannya dengan rumus segitiga datar untuk melihat pengaruh kelengkungan Bumi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan luas segitiga sferis pada bola bumi (skala kecil vs besar) menggunakan data Luas = R²E dengan R = 6.371 km (R² ≈ 4,059 × 10⁷ km²).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menghitung luas segitiga geografis dan membandingkannya dengan rumus segitiga datar untuk melihat pengaruh kelengkungan Bumi; Inti teknis C9: Perhatikan bahwa 1 detik busur lebihan sferis (E = 1'') setara dengan luas sekitar 196,8 km² di Bumi!; Verifikasi numerik: Segitiga kecil dengan lebihan sudut hanya E = 1' = 1/60° ≈ 2,9089 × 10⁻⁴ rad sudah me.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas = R²E dengan R = 6.371 km (R² ≈ 4,059 × 10⁷ km²).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perhatikan bahwa 1 detik busur lebihan sferis (E = 1'') setara dengan luas sekitar 196,8 km² di Bumi!</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Segitiga kecil dengan lebihan sudut hanya E = 1' = 1/60° ≈ 2,9089 × 10⁻⁴ rad sudah memiliki luas ≈ 11.807 km².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rumus Girard berlaku pada permukaan bola; geometri hiperbolik berada di cabang Geometri. Khusus 9C (Luas segitiga sferis pada bola Bumi (skala kecil vs besar)): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 9B (Bukti elegan Teorema Girard memakai enam lune) serta menopang 9D (Menghitung batas lebihan sferis E dari 0 hingga 2π) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh luas segitiga sferis pada bola bumi (skala kecil vs besar) tanpa memeriksa orientasi atau skala R.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung batas lebihan sferis E dari 0 hingga 2π</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara visual bagaimana segitiga sangat kecil memberi E → 0 (mendekati datar) dan segitiga sangat besar mendekati belahan bola memberi E → 2π.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup merumuskan serta menguji menghitung batas lebihan sferis e dari 0 hingga 2π menggunakan data Batas bawah E → 0⁺ (geometri Euclidean lokal).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan secara visual bagaimana segitiga sangat kecil memberi E → 0 (mendekati datar) dan segitiga sangat besar mendekati belahan bola memberi E → 2π; Inti teknis D9: Bandingkan E dengan luas total bola 4πR²; Verifikasi numerik: Tidak ada segitiga sferis Eulerian yang memiliki luas melebihi setengah permukaan bol.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas bawah E → 0⁺ (geometri Euclidean lokal); batas atas E → 2π⁻ (luas → 2πR²).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan E dengan luas total bola 4πR².</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tidak ada segitiga sferis Eulerian yang memiliki luas melebihi setengah permukaan bola (2πR²).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rumus Girard berlaku pada permukaan bola; geometri hiperbolik berada di cabang Geometri. Khusus 9D (Menghitung batas lebihan sferis E dari 0 hingga 2π): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 9C (Luas segitiga sferis pada bola Bumi (skala kecil vs besar)) serta menopang 9E (Contoh perhitungan terpadu lebihan sferis dan luas) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan menghitung batas lebihan sferis e dari 0 hingga 2π, atau mengabaikan syarat Batas bawah E → 0⁺ (geometri Euclidean lokal).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh perhitungan terpadu lebihan sferis dan luas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengerjakan perhitungan luas segitiga sferis dengan sudut dalam derajat-menit-detik (DMS).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menganalisis dan menerapkan contoh perhitungan terpadu lebihan sferis dan luas menggunakan data Ubah DMS ke derajat desimal → hitung E_deg = A + B + C − 180° → konver.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengerjakan perhitungan luas segitiga sferis dengan sudut dalam derajat-menit-detik (DMS); Inti teknis E9: Jaga ketelitian minimal 6 angka penting saat E sangat kecil; Verifikasi numerik: Untuk A = 72°30', B = 64°15', C = 53°15': A + B + C = 190° ⇒ E = 10° = π/18 rad ≈ 0,1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ubah DMS ke derajat desimal → hitung E_deg = A + B + C − 180° → konversi ke radian → kalikan R².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jaga ketelitian minimal 6 angka penting saat E sangat kecil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk A = 72°30', B = 64°15', C = 53°15': A + B + C = 190° ⇒ E = 10° = π/18 rad ≈ 0,174533 rad. Pada bola R = 10 cm, luas = 100 × 0,174533 ≈ 17,45 cm².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rumus Girard berlaku pada permukaan bola; geometri hiperbolik berada di cabang Geometri. Khusus 9E (Contoh perhitungan terpadu lebihan sferis dan luas): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 setelah 9D dan menjembatani Bab 10 (Poligon Sferis dan Generalisasi Teorema Girard) (Smart &amp; Green, 1977).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Jaga ketelitian minimal 6 angka penting saat E san'.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel unsur sferis</h2></summary>
+<summary><h2>Bab 10: Poligon Sferis dan Generalisasi Teorema Girard</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui kolom sisi; Kolom sudut; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel unsur sferis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas Teorema Girard ke poligon sferis cembung dengan n sisi melalui triangulasi dari satu sudut.</p>
 
   <details>
-  <summary><h3>A. Kolom sisi</h3></summary>
+  <summary><h3>A. Pembagian poligon sferis n-sisi menjadi n − 2 segitiga</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa poligon sferis cembung n-sisi memiliki lebihan sudut E_n = ∑ θ_i − (n − 2)π.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sisi secara tepat dalam rangkaian tabel unsur sferis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi pembagian poligon sferis n-sisi menjadi n − 2 segitiga menggunakan data Luas(P_n) = R² (∑_{i=1}^{n} θ_i − (n − 2)π).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom sisi dalam tabel unsur sferis</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Membuktikan bahwa poligon sferis cembung n-sisi memiliki lebihan sudut E_n = ∑ θ_i − (n − 2)π; Inti teknis A10: Tarik n − 3 diagonal lingkaran besar dari satu titik sudut ke semua sudut tak bersebelahan; Verifikasi numerik: Sebuah segiempat sferis dengan keempat sudut 100° memiliki E_4 = 400° − 360° = 40° = .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom sisi, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — kolom sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel unsur sferis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Luas(P_n) = R² (∑_{i=1}^{n} θ_i − (n − 2)π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tarik n − 3 diagonal lingkaran besar dari satu titik sudut ke semua sudut tak bersebelahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel unsur sferis yang memuat kolom sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada kolom sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah segiempat sferis dengan keempat sudut 100° memiliki E_4 = 400° − 360° = 40° = 2π/9 rad ≈ 0,6981 rad, sehingga luasnya ≈ 0,6981 R².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel unsur sferis. Ruang subbab berikutnya ("Kolom sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya poligon sferis cembung; poligon cekung berpotongan diri berada di luar bahasan. Khusus 10A (Pembagian poligon sferis n-sisi menjadi n − 2 segitiga): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom sisi meletakkan bekal bagi seluruh rangkaian tabel unsur sferis. Ke depan, hasilnya diteruskan ke "Kolom sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sudut secara tepat dalam rangkaian tabel unsur sferis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom sudut dalam tabel unsur sferis</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom sudut sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — kolom sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel unsur sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom sudut dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada kolom sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel unsur sferis. Ruang subbab sebelumnya ("Kolom sisi") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sisi" sebagai bekal masuk; tanpa bekal itu, kolom sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom sudut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel unsur sferis. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel unsur sferis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel unsur sferis</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel unsur sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel unsur sferis yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel unsur sferis. Ruang subbab sebelumnya ("Kolom sudut") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sudut" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menindaklanjuti Bab 9 (Lebihan Sferis (Spherical Excess) dan Teorema Girard) dan menyiapkan Subbab 10B (Kasus khusus segiempat sferis dan bujur sangkar sferis) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pengisian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan pembagian poligon sferis n-sisi menjadi n − 2 segitiga, atau mengabaikan syarat Luas(P_n) = R² (∑_{i=1}^{n} θ_i − (n − 2)π)..</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
+  <summary><h3>B. Kasus khusus segiempat sferis dan bujur sangkar sferis</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa di permukaan bola tidak ada persegi panjang dengan keempat sudut 90°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel unsur sferis. Pada akhir subbab, pembaca sanggup membedakan memeriksa ketelitian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel unsur sferis.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan kasus khusus segiempat sferis dan bujur sangkar sferis menggunakan data Jika θ_1 = θ_2 = θ_3 = θ_4 = 90°, maka E_4 = 360° − 360° = 0 ⇒ luas = .</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel unsur sferis</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menunjukkan bahwa di permukaan bola tidak ada persegi panjang dengan keempat sudut 90°; Inti teknis B10: Perlihatkan bahwa sisi berhadapan dengan sudut 90° pada bujur sangkar sferis harus melengkung lebih pendek dari khatulistiwa; Verifikasi numerik: Suatu daerah lintang-bujur di antara 0°U dan 45°U memang membentuk sudut 90° di khatu.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketelitian dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa ketelitian) diurai lebih dulu, sebab kekeliruan pada tabel unsur sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika θ_1 = θ_2 = θ_3 = θ_4 = 90°, maka E_4 = 360° − 360° = 0 ⇒ luas = 0 (mustahil!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketelitian bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketelitian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Perlihatkan bahwa sisi berhadapan dengan sudut 90° pada bujur sangkar sferis harus melengkung lebih pendek dari khatulistiwa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel unsur sferis diambil kasus yang memuat memeriksa ketelitian, lalu memeriksa ketelitian dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketelitian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketelitian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Suatu daerah lintang-bujur di antara 0°U dan 45°U memang membentuk sudut 90° di khatulistiwa, tetapi sisi atasnya (45°U) adalah lingkaran kecil, bukan lingkaran besar!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel unsur sferis. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya poligon sferis cembung; poligon cekung berpotongan diri berada di luar bahasan. Khusus 10B (Kasus khusus segiempat sferis dan bujur sangkar sferis): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel unsur sferis dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 10A (Pembagian poligon sferis n-sisi menjadi n − 2 segitiga) serta menopang 10C (Hubungan poligon sferis dengan sudut luar) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa ketelitian, kekeliruan khas pembaca adalah tertukar antara memeriksa ketelitian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Perlihatkan bahwa sisi berhadapan dengan sudut 90°'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
+  <summary><h3>C. Hubungan poligon sferis dengan sudut luar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan rumus alternatif luas poligon memakai jumlah sudut luar β_i = π − θ_i: Luas = R²(2π − ∑ β_i).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian tabel unsur sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menggambar segitiga sferis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup merumuskan serta menguji hubungan poligon sferis dengan sudut luar menggunakan data ∑ θ_i − (n − 2)π = 2π − ∑ (π − θ_i) = 2π − ∑ β_i.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam tabel unsur sferis</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menurunkan rumus alternatif luas poligon memakai jumlah sudut luar β_i = π − θ_i: Luas = R²(2π − ∑ β_i); Inti teknis C10: Gunakan β_i = π − θ_i pada setiap verteks poligon cembung; Verifikasi numerik: Jika lima sudut luar sebuah segilima sferis semuanya 60° (π/3), maka ∑ β_i = 5π/3 dan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggambar segitiga sferis sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menggambar segitiga sferis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel unsur sferis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>∑ θ_i − (n − 2)π = 2π − ∑ (π − θ_i) = 2π − ∑ β_i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggambar segitiga sferis diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggambar segitiga sferis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan β_i = π − θ_i pada setiap verteks poligon cembung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggambar segitiga sferis dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada menggambar segitiga sferis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggambar segitiga sferis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggambar segitiga sferis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika lima sudut luar sebuah segilima sferis semuanya 60° (π/3), maka ∑ β_i = 5π/3 dan luas = R²(2π − 5π/3) = (π/3)R².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel unsur sferis. Ruang subbab sebelumnya ("Memeriksa ketelitian") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya poligon sferis cembung; poligon cekung berpotongan diri berada di luar bahasan. Khusus 10C (Hubungan poligon sferis dengan sudut luar): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggambar segitiga sferis sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 10B (Kasus khusus segiempat sferis dan bujur sangkar sferis) serta menopang 10D (Cacat sudut polihedra dan kaitan dengan bola) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggambar segitiga sferis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel unsur sferis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan kasus batas pada hubungan poligon sferis dengan sudut luar seperti yang terlihat dalam contoh Jika lima sudut luar sebuah segilima sferis s.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
+  <summary><h3>D. Cacat sudut polihedra dan kaitan dengan bola</h3></summary>
 
+  <p><strong>Catatan:</strong> Memproyeksikan polihedron konveks dari pusatnya ke bola satuan sehingga jumlah lebihan semua muka tepat sama dengan 4π.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian tabel unsur sferis. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel unsur sferis.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan cacat sudut polihedra dan kaitan dengan bola menggunakan data ∑_{muka} Luas(muka) = 4πR² ⇒ ∑ E_muka = 4π.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam tabel unsur sferis</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Memproyeksikan polihedron konveks dari pusatnya ke bola satuan sehingga jumlah lebihan semua muka tepat sama dengan 4π; Inti teknis D10: Cek pada kubus (6 persegi, tiap sudut 120°): tiap muka E = 4(120°) − 360° = 120° = 2π/3; Verifikasi numerik: Pada tetrahedron beraturan, tiap sudut segitiga sferisnya 120° ⇒ E = 180° = π; 4 × π .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi busur dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel unsur sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>∑_{muka} Luas(muka) = 4πR² ⇒ ∑ E_muka = 4π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi busur bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek pada kubus (6 persegi, tiap sudut 120°): tiap muka E = 4(120°) − 360° = 120° = 2π/3; 6 × 2π/3 = 4π!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel unsur sferis diambil kasus yang memuat memeriksa sisi busur, lalu memeriksa sisi busur dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada tetrahedron beraturan, tiap sudut segitiga sferisnya 120° ⇒ E = 180° = π; 4 × π = 4π!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel unsur sferis. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya poligon sferis cembung; poligon cekung berpotongan diri berada di luar bahasan. Khusus 10D (Cacat sudut polihedra dan kaitan dengan bola): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel unsur sferis untuk dipakai pada bab berikutnya, "Kesalahan umum geometri bola". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel unsur sferis dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 10C (Hubungan poligon sferis dengan sudut luar) serta menopang 10E (Latihan perhitungan luas poligon sferis) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisi busur, kekeliruan khas pembaca adalah tertukar antara memeriksa sisi busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai cacat sudut polihedra dan kaitan dengan bola di luar domain Eulerian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan perhitungan luas poligon sferis</h3></summary>
+
+  <p><strong>Catatan:</strong> Menerapkan rumus E_n pada segilima dan segienam sferis beraturan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menurunkan dan menghitung latihan perhitungan luas poligon sferis menggunakan data Untuk poligon beraturan n-sisi bersudut θ: Luas = R²(nθ − (n − 2)π).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menerapkan rumus E_n pada segilima dan segienam sferis beraturan; Inti teknis E10: Cek batas bawah θ &gt; (n − 2)π / n (sudut poligon Euclidean); Verifikasi numerik: Pada segilima sferis beraturan bersudut 112° (lebih dari 108°), E_5 = 560° − 540° = 2.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk poligon beraturan n-sisi bersudut θ: Luas = R²(nθ − (n − 2)π).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek batas bawah θ &gt; (n − 2)π / n (sudut poligon Euclidean).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada segilima sferis beraturan bersudut 112° (lebih dari 108°), E_5 = 560° − 540° = 20° = π/9 rad.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya poligon sferis cembung; poligon cekung berpotongan diri berada di luar bahasan. Khusus 10E (Latihan perhitungan luas poligon sferis): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 setelah 10D dan menjembatani Bab 11 (Segitiga Sferis di Berbagai Posisi Khusus) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh latihan perhitungan luas poligon sferis tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum geometri bola</h2></summary>
+<summary><h2>Bab 11: Segitiga Sferis di Berbagai Posisi Khusus</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui memakai rumus datar; Mengabaikan kelengkungan; Salah memilih lingkaran; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum geometri bola sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menelaah bentuk-bentuk segitiga istimewa: siku-siku, kuadranal, tri-kuadranal, dan sama sisi (sebelum masuk ke Aturan Napier di Buku 21).</p>
 
   <details>
-  <summary><h3>A. Memakai rumus datar</h3></summary>
+  <summary><h3>A. Segitiga sama sisi sferis (a = b = c)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan bahwa pada segitiga sama sisi sferis, A = B = C &gt; 60° dan sudut meningkat seiring panjang sisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai rumus datar secara tepat dalam rangkaian kesalahan umum geometri bola. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memakai rumus datar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan segitiga sama sisi sferis (a = b = c) menggunakan data a = b = c ⇒ A = B = C ∈ (π/3, π).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai rumus datar dalam kesalahan umum geometri bola</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menjelaskan bahwa pada segitiga sama sisi sferis, A = B = C &gt; 60° dan sudut meningkat seiring panjang sisi; Inti teknis A11: Untuk segitiga kecil, A ≈ 60° + a²/(4√3) dalam radian; Verifikasi numerik: Segitiga sama sisi bersisi 90° memiliki ketiga sudut tepat 90°; segitiga sama sisi be.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai rumus datar dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memakai rumus datar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum geometri bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>a = b = c ⇒ A = B = C ∈ (π/3, π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai rumus datar bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai rumus datar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk segitiga kecil, A ≈ 60° + a²/(4√3) dalam radian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum geometri bola diambil kasus yang memuat memakai rumus datar, lalu memakai rumus datar dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai rumus datar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai rumus datar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Segitiga sama sisi bersisi 90° memiliki ketiga sudut tepat 90°; segitiga sama sisi bersisi 120° memiliki ketiga sudut &gt; 90°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum geometri bola dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mengabaikan kelengkungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat khusus segitiga siku-siku disiapkan di sini; Aturan Napier penuh milik Buku 21. Khusus 11A (Segitiga sama sisi sferis (a = b = c)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai rumus datar meletakkan bekal bagi seluruh rangkaian kesalahan umum geometri bola. Ke depan, hasilnya diteruskan ke "Mengabaikan kelengkungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum geometri bola dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti Bab 10 (Poligon Sferis dan Generalisasi Teorema Girard) dan menyiapkan Subbab 11B (Segitiga sama kaki sferis dan simetri garis bagi) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai rumus datar, kekeliruan khas pembaca adalah tertukar antara memakai rumus datar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai segitiga sama sisi sferis (a = b = c) di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mengabaikan kelengkungan</h3></summary>
+  <summary><h3>B. Segitiga sama kaki sferis dan simetri garis bagi</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa garis tinggi, garis berat, dan garis bagi dari sudut puncak berimpit pada segitiga sama kaki sferis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan kelengkungan secara tepat dalam rangkaian kesalahan umum geometri bola. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengabaikan kelengkungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup merumuskan serta menguji segitiga sama kaki sferis dan simetri garis bagi menggunakan data b = c ⇒ B = C.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan kelengkungan dalam kesalahan umum geometri bola</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Membuktikan bahwa garis tinggi, garis berat, dan garis bagi dari sudut puncak berimpit pada segitiga sama kaki sferis; Inti teknis B11: Gunakan sifat refleksi terhadap bidang pusat lingkaran besar dari puncak ke titik tengah alas; Verifikasi numerik: Setiap segitiga sama kaki sferis dapat dipecah menjadi dua segitiga siku-siku identik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengabaikan kelengkungan, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — mengabaikan kelengkungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum geometri bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>b = c ⇒ B = C; garis berat dari A membagi segitiga menjadi dua segitiga siku-siku sferis kongruen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengabaikan kelengkungan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengabaikan kelengkungan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan sifat refleksi terhadap bidang pusat lingkaran besar dari puncak ke titik tengah alas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum geometri bola yang memuat mengabaikan kelengkungan: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada mengabaikan kelengkungan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengabaikan kelengkungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengabaikan kelengkungan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Setiap segitiga sama kaki sferis dapat dipecah menjadi dua segitiga siku-siku identik (siap untuk Buku 21!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum geometri bola. Ruang subbab sebelumnya ("Memakai rumus datar") dan subbab berikutnya ("Salah memilih lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat khusus segitiga siku-siku disiapkan di sini; Aturan Napier penuh milik Buku 21. Khusus 11B (Segitiga sama kaki sferis dan simetri garis bagi): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai rumus datar" sebagai bekal masuk; tanpa bekal itu, mengabaikan kelengkungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah memilih lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 11A (Segitiga sama sisi sferis (a = b = c)) serta menopang 11C (Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengabaikan kelengkungan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh segitiga sama kaki sferis dan simetri garis bagi tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah memilih lingkaran</h3></summary>
+  <summary><h3>C. Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan mengapa segitiga sferis boleh memiliki 1, 2, atau bahkan 3 sudut siku-siku sekaligus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memilih lingkaran secara tepat dalam rangkaian kesalahan umum geometri bola. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah memilih lingkaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°) menggunakan data 1 sudut 90° (normal).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memilih lingkaran dalam kesalahan umum geometri bola</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menjelaskan mengapa segitiga sferis boleh memiliki 1, 2, atau bahkan 3 sudut siku-siku sekaligus; Inti teknis C11: Pastikan 180° &lt; A + B + C &lt; 540° tetap terpenuhi pada ketiga jenis; Verifikasi numerik: Segitiga (khatulistiwa 0°, khatulistiwa 40°T, kutub utara) adalah birektangular: A = .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah memilih lingkaran, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — salah memilih lingkaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum geometri bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>1 sudut 90° (normal); 2 sudut 90° (birektangular, dua sisi 90°); 3 sudut 90° (trirektangular, semua sisi 90°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah memilih lingkaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah memilih lingkaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan 180° &lt; A + B + C &lt; 540° tetap terpenuhi pada ketiga jenis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum geometri bola yang memuat salah memilih lingkaran: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada salah memilih lingkaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah memilih lingkaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah memilih lingkaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Segitiga (khatulistiwa 0°, khatulistiwa 40°T, kutub utara) adalah birektangular: A = B = 90°, C = 40°, a = b = 90°, c = 40°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum geometri bola. Ruang subbab sebelumnya ("Mengabaikan kelengkungan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat khusus segitiga siku-siku disiapkan di sini; Aturan Napier penuh milik Buku 21. Khusus 11C (Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan kelengkungan" sebagai bekal masuk; tanpa bekal itu, salah memilih lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 11B (Segitiga sama kaki sferis dan simetri garis bagi) serta menopang 11D (Segitiga kuadranal (satu sisi tepat 90°)) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°), atau mengabaikan syarat 1 sudut 90° (normal).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Segitiga kuadranal (satu sisi tepat 90°)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenalkan segitiga yang salah satu sisinya berukuran 90° (π/2) dan kaitannya sebagai kutub dari segitiga siku-siku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum geometri bola. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum geometri bola.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung segitiga kuadranal (satu sisi tepat 90°) menggunakan data Segitiga ABC kuadranal (c = 90°) ⇔ segitiga kutub A'B'C' siku-siku (C'.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum geometri bola</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Mengenalkan segitiga yang salah satu sisinya berukuran 90° (π/2) dan kaitannya sebagai kutub dari segitiga siku-siku; Inti teknis D11: Gunakan hubungan suplemen Bab 7C; Verifikasi numerik: Setiap segitiga dengan satu titik di kutub utara dan dua titik lain di khatulistiwa b.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum geometri bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Segitiga ABC kuadranal (c = 90°) ⇔ segitiga kutub A'B'C' siku-siku (C' = 90°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan hubungan suplemen Bab 7C.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Setiap segitiga dengan satu titik di kutub utara dan dua titik lain di khatulistiwa bersifat birektangular sekaligus bi-kuadranal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum geometri bola. Ruang subbab sebelumnya ("Salah memilih lingkaran") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat khusus segitiga siku-siku disiapkan di sini; Aturan Napier penuh milik Buku 21. Khusus 11D (Segitiga kuadranal (satu sisi tepat 90°)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memilih lingkaran" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 11C (Segitiga siku-siku sferis (satu, dua, atau tiga sudut 90°)) serta menopang 11E (Ringkasan batas nilai sudut pada segitiga siku-siku) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Gunakan hubungan suplemen Bab 7C.'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisi busur</h3></summary>
+  <summary><h3>E. Ringkasan batas nilai sudut pada segitiga siku-siku</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan tabel kasus tanda sisi-sudut (lancip vs tumpul) pada segitiga dengan C = 90° sebagai jembatan ke Buku 21.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian kesalahan umum geometri bola. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan ringkasan batas nilai sudut pada segitiga siku-siku menggunakan data Pada segitiga siku-siku sferis, sisi a dan sudut di hadapannya A selal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam kesalahan umum geometri bola</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menyajikan tabel kasus tanda sisi-sudut (lancip vs tumpul) pada segitiga dengan C = 90° sebagai jembatan ke Buku 21; Inti teknis E11: Catat bahwa tidak ada kewajiban A + B = 90° di permukaan bola!; Verifikasi numerik: Pada segitiga tri-kuadranal, C = 90° tetapi A + B = 180° (bukan 90°!).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum geometri bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada segitiga siku-siku sferis, sisi a dan sudut di hadapannya A selalu berada pada kuadran yang sama (keduanya lancip, keduanya tumpul, atau keduanya 90°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi busur diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat bahwa tidak ada kewajiban A + B = 90° di permukaan bola!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi busur dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa sisi busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada segitiga tri-kuadranal, C = 90° tetapi A + B = 180° (bukan 90°!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum geometri bola. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat khusus segitiga siku-siku disiapkan di sini; Aturan Napier penuh milik Buku 21. Khusus 11E (Ringkasan batas nilai sudut pada segitiga siku-siku): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum geometri bola untuk dipakai pada bab berikutnya, "Latihan lingkaran besar". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi busur sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 11 setelah 11D dan menjembatani Bab 12 (Batas Geometris Datar (R → ∞) dan Aproksimasi Lokal) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada ringkasan batas nilai sudut pada segitiga siku-siku seperti yang terlihat dalam contoh Pada segitiga tri-kuadranal, C = 90° tetapi A.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan lingkaran besar</h2></summary>
+<summary><h2>Bab 12: Batas Geometris Datar (R → ∞) dan Aproksimasi Lokal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui soal jarak busur; Soal lingkaran kecil; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan lingkaran besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan bagaimana geometri sferis mereduksi secara mulus ke geometri bidang Euclidean ketika ukuran segitiga sangat kecil dibandingkan jari-jari R.</p>
 
   <details>
-  <summary><h3>A. Soal jarak busur</h3></summary>
+  <summary><h3>A. Skala sudut pusat a = s_a / R saat R → ∞</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengganti sisi sudut a, b, c dengan panjang fisik s_a/R, s_b/R, s_c/R dan mengamati perilakunya saat R membesar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal jarak busur secara tepat dalam rangkaian latihan lingkaran besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal jarak busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup merumuskan serta menguji skala sudut pusat a = s_a / r saat r → ∞ menggunakan data sin(s/R) ≈ s/R − s³/(6R³), cos(s/R) ≈ 1 − s²/(2R²).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal jarak busur dalam latihan lingkaran besar</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Mengganti sisi sudut a, b, c dengan panjang fisik s_a/R, s_b/R, s_c/R dan mengamati perilakunya saat R membesar; Inti teknis A12: Gunakan ekspansi deret Taylor orde 1 atau 2 untuk s/R ≪ 1; Verifikasi numerik: Untuk segitiga bersisi s = 10 km di Bumi (R = 6.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal jarak busur sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — soal jarak busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lingkaran besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>sin(s/R) ≈ s/R − s³/(6R³), cos(s/R) ≈ 1 − s²/(2R²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal jarak busur diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal jarak busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan ekspansi deret Taylor orde 1 atau 2 untuk s/R ≪ 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal jarak busur dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada soal jarak busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal jarak busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal jarak busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk segitiga bersisi s = 10 km di Bumi (R = 6.371 km), s/R ≈ 0,00157 rad sehingga sin(s/R) dan s/R cocok sampai 6 angka di belakang koma!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan lingkaran besar. Ruang subbab berikutnya ("Soal lingkaran kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan Taylor hanya valid saat panjang sisi fisik jauh lebih kecil dari R. Khusus 12A (Skala sudut pusat a = s_a / R saat R → ∞): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal jarak busur meletakkan bekal bagi seluruh rangkaian latihan lingkaran besar. Ke depan, hasilnya diteruskan ke "Soal lingkaran kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal jarak busur sebagai bahan mentahnya.</p>
+  <p>Menindaklanjuti Bab 11 (Segitiga Sferis di Berbagai Posisi Khusus) dan menyiapkan Subbab 12B (Konvergensi jumlah sudut ke 180° dan E → 0) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal jarak busur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan lingkaran besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Gunakan ekspansi deret Taylor orde 1 atau 2 untuk '.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal lingkaran kecil</h3></summary>
+  <summary><h3>B. Konvergensi jumlah sudut ke 180° dan E → 0</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa untuk segitiga kecil bersisi fisik tetap, lebihan sferis E = Luas / R² → 0 saat R → ∞.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lingkaran kecil secara tepat dalam rangkaian latihan lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal lingkaran kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan konvergensi jumlah sudut ke 180° dan e → 0 menggunakan data E = A + B + C − π ≈ (Luas_datar) / R².</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lingkaran kecil dalam latihan lingkaran besar</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menunjukkan bahwa untuk segitiga kecil bersisi fisik tetap, lebihan sferis E = Luas / R² → 0 saat R → ∞; Inti teknis B12: Bagi luas segitiga datar dengan R² untuk menaksir besar lebihan sudut; Verifikasi numerik: Segitiga sama sisi 1 km² di Bumi memiliki lebihan sudut E ≈ 1 / (6371)² ≈ 2,46 × 10⁻⁸.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal lingkaran kecil, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (soal lingkaran kecil) diurai lebih dulu, sebab kekeliruan pada latihan lingkaran besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E = A + B + C − π ≈ (Luas_datar) / R².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal lingkaran kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal lingkaran kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bagi luas segitiga datar dengan R² untuk menaksir besar lebihan sudut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan lingkaran besar yang memuat soal lingkaran kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada soal lingkaran kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal lingkaran kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal lingkaran kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Segitiga sama sisi 1 km² di Bumi memiliki lebihan sudut E ≈ 1 / (6371)² ≈ 2,46 × 10⁻⁸ rad ≈ 0,0051 detik busur — jauh di bawah batas alat ukur biasa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan lingkaran besar. Ruang subbab sebelumnya ("Soal jarak busur") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan Taylor hanya valid saat panjang sisi fisik jauh lebih kecil dari R. Khusus 12B (Konvergensi jumlah sudut ke 180° dan E → 0): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal jarak busur" sebagai bekal masuk; tanpa bekal itu, soal lingkaran kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 12A (Skala sudut pusat a = s_a / R saat R → ∞) serta menopang 12C (Teorema Legendre (pratinjau koreksi kelengkungan)) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal lingkaran kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menafsirkan kasus batas pada konvergensi jumlah sudut ke 180° dan e → 0 seperti yang terlihat dalam contoh Segitiga sama sisi 1 km² di Bumi memiliki leb.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Teorema Legendre (pratinjau koreksi kelengkungan)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperkenalkan aturan praktis survei geodesi: kurangi tiap sudut segitiga sferis kecil sebesar E/3 lalu hitung sebagai segitiga datar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan lingkaran besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung teorema legendre (pratinjau koreksi kelengkungan) menggunakan data A' = A − E/3, B' = B − E/3, C' = C − E/3 memenuhi A' + B' + C' = 180°.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan lingkaran besar</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Memperkenalkan aturan praktis survei geodesi: kurangi tiap sudut segitiga sferis kecil sebesar E/3 lalu hitung sebagai segitiga datar; Inti teknis C12: Gunakan koreksi Legendre bila sisi segitiga &lt; 200 km di Bumi; Verifikasi numerik: Bila segitiga geodesi memiliki sudut A = 60°00'03'', B = 60°00'03'', C = 60°00'03'', .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan lingkaran besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>A' = A − E/3, B' = B − E/3, C' = C − E/3 memenuhi A' + B' + C' = 180°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan koreksi Legendre bila sisi segitiga &lt; 200 km di Bumi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila segitiga geodesi memiliki sudut A = 60°00'03'', B = 60°00'03'', C = 60°00'03'', maka E = 9'' sehingga sudut datar ekuivalennya adalah masing-masing 60°00'00''.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan lingkaran besar. Ruang subbab sebelumnya ("Soal lingkaran kecil") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan Taylor hanya valid saat panjang sisi fisik jauh lebih kecil dari R. Khusus 12C (Teorema Legendre (pratinjau koreksi kelengkungan)): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lingkaran kecil" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 12B (Konvergensi jumlah sudut ke 180° dan E → 0) serta menopang 12D (Kapan geometri datar mulai gagal secara signifikan?) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan lingkaran besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai teorema legendre (pratinjau koreksi kelengkungan) di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Kapan geometri datar mulai gagal secara signifikan?</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung ambang ukuran segitiga (s ≈ 100 km, 500 km, 2.000 km) ketika koreksi sferis melampaui toleransi 1% atau 1 menit busur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan lingkaran besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan kapan geometri datar mulai gagal secara signifikan? menggunakan data Galat relatif ≈ (s/R)² / 6.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan lingkaran besar</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Menghitung ambang ukuran segitiga (s ≈ 100 km, 500 km, 2.000 km) ketika koreksi sferis melampaui toleransi 1% atau 1 menit busur; Inti teknis D12: Masukkan panjang sisi s ke (s/R)²/6 untuk memeriksa galat relatif; Verifikasi numerik: Pada s = 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lingkaran besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Galat relatif ≈ (s/R)² / 6.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Masukkan panjang sisi s ke (s/R)²/6 untuk memeriksa galat relatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lingkaran besar diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada s = 1.000 km (s/R ≈ 0,157), galat relatif rumus datar ≈ 0,41%. Pada s = 5.000 km (antar-benua), s/R ≈ 0,785 sehingga geometri datar gagal total (~10% galat)!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan lingkaran besar. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat besar sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan Taylor hanya valid saat panjang sisi fisik jauh lebih kecil dari R. Khusus 12D (Kapan geometri datar mulai gagal secara signifikan?): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan lingkaran besar dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 12C (Teorema Legendre (pratinjau koreksi kelengkungan)) serta menopang 12E (Contoh perhitungan koreksi kelengkungan geodesi) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh kapan geometri datar mulai gagal secara signifikan? tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat besar sudut</h3></summary>
+  <summary><h3>E. Contoh perhitungan koreksi kelengkungan geodesi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan perkiraan E ≈ Luas / R² untuk memverifikasi sudut segitiga survei berskala provinsi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar sudut secara tepat dalam rangkaian latihan lingkaran besar. Pada akhir subbab, pembaca sanggup membedakan mencatat besar sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan lingkaran besar.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi contoh perhitungan koreksi kelengkungan geodesi menggunakan data E(detik busur) ≈ 206265 × Luas / R².</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar sudut dalam latihan lingkaran besar</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menerapkan perkiraan E ≈ Luas / R² untuk memverifikasi sudut segitiga survei berskala provinsi; Inti teknis E12: Kalikan radian dengan 206.265 untuk memperoleh detik busur; Verifikasi numerik: Segitiga survei dengan luas 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat besar sudut, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (mencatat besar sudut) diurai lebih dulu, sebab kekeliruan pada latihan lingkaran besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E(detik busur) ≈ 206265 × Luas / R².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat besar sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat besar sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalikan radian dengan 206.265 untuk memperoleh detik busur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan lingkaran besar yang memuat mencatat besar sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mencatat besar sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat besar sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat besar sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Segitiga survei dengan luas 1.000 km² memiliki lebihan sferis E ≈ 206.265 × 1.000 / 4,059 × 10⁷ ≈ 5,08''.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan lingkaran besar. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan Taylor hanya valid saat panjang sisi fisik jauh lebih kecil dari R. Khusus 12E (Contoh perhitungan koreksi kelengkungan geodesi): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat besar sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan lingkaran besar untuk dipakai pada bab berikutnya, "Latihan unsur segitiga". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 12 setelah 12D dan menjembatani Bab 13 (Kekongruenan Segitiga Sferis) (Smart &amp; Green, 1977).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan contoh perhitungan koreksi kelengkungan geodesi, atau mengabaikan syarat E(detik busur) ≈ 206265 × Luas / R²..</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan unsur segitiga</h2></summary>
+<summary><h2>Bab 13: Kekongruenan Segitiga Sferis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui soal sisi dan sudut; Soal segitiga kutub; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan unsur segitiga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas kriteria kekongruenan segitiga sferis (SSS, SAS, ASA, dan fakta mengejutkan AAA!) yang tidak ada padanannya di bidang datar.</p>
 
   <details>
-  <summary><h3>A. Soal sisi dan sudut</h3></summary>
+  <summary><h3>A. Kriteria SSS, SAS, dan ASA pada bola</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan bahwa ketiga kriteria kekongruenan klasik Euclid tetap berlaku pada bola dengan jari-jari sama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sisi dan sudut secara tepat dalam rangkaian latihan unsur segitiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan kriteria sss, sas, dan asa pada bola menggunakan data Dua segitiga sferis kongruen (atau simetris cermin) bila memiliki SSS,.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sisi dalam latihan unsur segitiga</li>
-    <li>Pokok sudut pada subbab ini</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menjelaskan bahwa ketiga kriteria kekongruenan klasik Euclid tetap berlaku pada bola dengan jari-jari sama; Inti teknis A13: Periksa orientasi titik sudut apakah kongruen langsung atau kongruen refleksi (enantiomorf); Verifikasi numerik: Di permukaan bola, dua segitiga yang merupakan bayangan cermin satu sama lain (sepert.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal sisi dan sudut dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — soal sisi; sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan unsur segitiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua segitiga sferis kongruen (atau simetris cermin) bila memiliki SSS, SAS, atau ASA yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal sisi dan sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal sisi dan sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa orientasi titik sudut apakah kongruen langsung atau kongruen refleksi (enantiomorf).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan unsur segitiga diambil kasus yang memuat soal sisi, lalu soal sisi dan sudut dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal sisi dan sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Di permukaan bola, dua segitiga yang merupakan bayangan cermin satu sama lain (seperti di belahan utara dan selatan) sama luas tetapi tidak dapat digeser langsung tanpa keluar dari bola.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan unsur segitiga. Ruang subbab berikutnya ("Soal segitiga kutub") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menelaah kekongruenan pada satu bola berjari-jari tetap R. Khusus 13A (Kriteria SSS, SAS, dan ASA pada bola): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sisi dan sudut meletakkan bekal bagi seluruh rangkaian latihan unsur segitiga. Ke depan, hasilnya diteruskan ke "Soal segitiga kutub", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan unsur segitiga dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal segitiga kutub</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal segitiga kutub secara tepat dalam rangkaian latihan unsur segitiga. Pada akhir subbab, pembaca sanggup membedakan soal segitiga kutub dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan unsur segitiga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal segitiga kutub dalam latihan unsur segitiga</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal segitiga kutub sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal segitiga kutub — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan unsur segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal segitiga kutub diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal segitiga kutub pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal segitiga kutub dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada soal segitiga kutub, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal segitiga kutub yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal segitiga kutub dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan unsur segitiga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal sisi dan sudut") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sisi dan sudut" sebagai bekal masuk; tanpa bekal itu, soal segitiga kutub kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal segitiga kutub sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan unsur segitiga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan unsur segitiga</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan unsur segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan unsur segitiga diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan unsur segitiga. Ruang subbab sebelumnya ("Soal segitiga kutub") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal segitiga kutub" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan unsur segitiga dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan unsur segitiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan unsur segitiga</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan unsur segitiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan unsur segitiga diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan unsur segitiga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan unsur segitiga dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian latihan unsur segitiga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggambar segitiga sferis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam latihan unsur segitiga</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggambar segitiga sferis sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — menggambar segitiga sferis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan unsur segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggambar segitiga sferis diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggambar segitiga sferis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggambar segitiga sferis dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada menggambar segitiga sferis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggambar segitiga sferis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggambar segitiga sferis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan unsur segitiga. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggambar segitiga sferis sebagai bahan mentahnya.</p>
+  <p>Menindaklanjuti Bab 12 (Batas Geometris Datar (R → ∞) dan Aproksimasi Lokal) dan menyiapkan Subbab 13B (Fakta unik: AAA menjamin kekongruenan (tidak ada kesebangunan!)) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggambar segitiga sferis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan unsur segitiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh kriteria sss, sas, dan asa pada bola tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
+  <summary><h3>B. Fakta unik: AAA menjamin kekongruenan (tidak ada kesebangunan!)</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan melalui segitiga kutub bahwa dua segitiga sferis dengan ketiga sudut sama (AAA) pasti memiliki ketiga sisi sama!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian latihan unsur segitiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung fakta unik: aaa menjamin kekongruenan (tidak ada kesebangunan!) menggunakan data A_1 = A_2, B_1 = B_2, C_1 = C_2 ⇒ a'_1 = a'_2, b'_1 = b'_2, c'_1 = c'_.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam latihan unsur segitiga</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Membuktikan melalui segitiga kutub bahwa dua segitiga sferis dengan ketiga sudut sama (AAA) pasti memiliki ketiga sisi sama!; Inti teknis B13: Di bola berjari-jari tetap R, tidak ada segitiga yang 'sebangun tapi beda ukuran' — ukuran menentukan sudut dan sebaliknya; Verifikasi numerik: Satu-satunya segitiga sama sisi sferis yang memiliki ketiga sudut 90° adalah segitiga.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi busur dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan unsur segitiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>A_1 = A_2, B_1 = B_2, C_1 = C_2 ⇒ a'_1 = a'_2, b'_1 = b'_2, c'_1 = c'_2 ⇒ (oleh SSS kutub) A'_1 = A'_2 ⇒ a_1 = a_2!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi busur bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Di bola berjari-jari tetap R, tidak ada segitiga yang 'sebangun tapi beda ukuran' — ukuran menentukan sudut dan sebaliknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan unsur segitiga diambil kasus yang memuat memeriksa sisi busur, lalu memeriksa sisi busur dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu-satunya segitiga sama sisi sferis yang memiliki ketiga sudut 90° adalah segitiga bersisi 90° (tak mungkin bersisi 45° atau 120°!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan unsur segitiga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menelaah kekongruenan pada satu bola berjari-jari tetap R. Khusus 13B (Fakta unik): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan unsur segitiga untuk dipakai pada bab berikutnya, "Soal cerita jarak dua kota". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan unsur segitiga dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 13A (Kriteria SSS, SAS, dan ASA pada bola) serta menopang 13C (Mengapa kesebangunan gagal pada bola?) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisi busur, kekeliruan khas pembaca adalah tertukar antara memeriksa sisi busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan fakta unik, atau mengabaikan syarat A_1 = A_2, B_1 = B_2, C_1 = C_2 ⇒ a'_1 = a'_2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengapa kesebangunan gagal pada bola?</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara intuitif hubungan skala luas = R²E: memperbesar segitiga otomatis memperbesar lebihan sudut E.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup membuktikan serta membedakan mengapa kesebangunan gagal pada bola? menggunakan data Luas sebanding dengan E = A + B + C − π.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan secara intuitif hubungan skala luas = R²E: memperbesar segitiga otomatis memperbesar lebihan sudut E; Inti teknis C13: Bandingkan dua segitiga datar sama sisi (sama-sama 60°, beda luas) dengan dua segitiga sferis sama sisi; Verifikasi numerik: Jika dua segitiga sferis memiliki sudut identik, lebihan sudut E-nya sama sehingga lu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Luas sebanding dengan E = A + B + C − π.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan dua segitiga datar sama sisi (sama-sama 60°, beda luas) dengan dua segitiga sferis sama sisi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika dua segitiga sferis memiliki sudut identik, lebihan sudut E-nya sama sehingga luasnya R²E wajib persis sama!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menelaah kekongruenan pada satu bola berjari-jari tetap R. Khusus 13C (Mengapa kesebangunan gagal pada bola?): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 13B (Fakta unik: AAA menjamin kekongruenan (tidak ada kesebangunan!)) serta menopang 13D (Kongruen langsung vs simetris (pencerminan)) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Bandingkan dua segitiga datar sama sisi (sama-sama'.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kongruen langsung vs simetris (pencerminan)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan segitiga kongruen orientasi positif dari pasangan refleksinya (seperti tangan kiri dan tangan kanan).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi kongruen langsung vs simetris (pencerminan) menggunakan data Pencerminan terhadap bidang lingkaran besar mempertahankan semua panja.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membedakan segitiga kongruen orientasi positif dari pasangan refleksinya (seperti tangan kiri dan tangan kanan); Inti teknis D13: Uji tanda determinan triple product (A × B) · C; Verifikasi numerik: Segitiga ABC dan segitiga antipodalnya A'B'C' selalu kongruen simetris (enantiomorf),.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pencerminan terhadap bidang lingkaran besar mempertahankan semua panjang sisi dan sudut tetapi membalik orientasi siklis A−B−C.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji tanda determinan triple product (A × B) · C.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Segitiga ABC dan segitiga antipodalnya A'B'C' selalu kongruen simetris (enantiomorf), memiliki luas sama, namun det = −det.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menelaah kekongruenan pada satu bola berjari-jari tetap R. Khusus 13D (Kongruen langsung vs simetris (pencerminan)): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 13C (Mengapa kesebangunan gagal pada bola?) serta menopang 13E (Latihan penentuan jenis kekongruenan) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada kongruen langsung vs simetris (pencerminan) seperti yang terlihat dalam contoh Segitiga ABC dan segitiga antipodalnya A'B'C'.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan penentuan jenis kekongruenan</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengidentifikasi pasangan segitiga pada bola yang kongruen langsung, kongruen simetris, atau tidak kongruen.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan latihan penentuan jenis kekongruenan menggunakan data Gunakan tanda triple product dan daftar 3 sisi/sudut.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengidentifikasi pasangan segitiga pada bola yang kongruen langsung, kongruen simetris, atau tidak kongruen; Inti teknis E13: Bila dua sisi sama (a = b), segitiga dapat diimpitkan dengan bayangan cerminnya sendiri; Verifikasi numerik: Segitiga tri-kuadranal sama dengan bayangan cerminnya sendiri; segitiga dengan sisi (.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gunakan tanda triple product dan daftar 3 sisi/sudut.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila dua sisi sama (a = b), segitiga dapat diimpitkan dengan bayangan cerminnya sendiri.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Segitiga tri-kuadranal sama dengan bayangan cerminnya sendiri; segitiga dengan sisi (50°, 60°, 70°) tidak dapat digeser menutupi cerminnya di permukaan bola.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menelaah kekongruenan pada satu bola berjari-jari tetap R. Khusus 13E (Latihan penentuan jenis kekongruenan): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 setelah 13D dan menjembatani Bab 14 (Koordinat Geografis dan Istilah Dasar Bola Bumi) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan validitas sebelum memakai latihan penentuan jenis kekongruenan di luar domain Eulerian.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita jarak dua kota</h2></summary>
+<summary><h2>Bab 14: Koordinat Geografis dan Istilah Dasar Bola Bumi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui membaca lintang bujur; Menyusun segitiga sferis; Memeriksa sisi; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jarak dua kota sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyelaraskan bahasa geometri sferis abstrak dengan istilah standar bola Bumi: khatulistiwa, meridian, paralel, lintang, dan bujur.</p>
 
   <details>
-  <summary><h3>A. Membaca lintang bujur</h3></summary>
+  <summary><h3>A. Khatulistiwa, kutub, dan meridian sebagai lingkaran besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan unsur bola Bumi dengan objek Bab 2: khatulistiwa dan semua meridian adalah lingkaran besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca lintang bujur secara tepat dalam rangkaian soal cerita jarak dua kota. Pada akhir subbab, pembaca sanggup membedakan membaca lintang bujur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jarak dua kota.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung khatulistiwa, kutub, dan meridian sebagai lingkaran besar menggunakan data Lintang φ ∈ [−90°, 90°].</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca lintang bujur dalam soal cerita jarak dua kota</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menghubungkan unsur bola Bumi dengan objek Bab 2: khatulistiwa dan semua meridian adalah lingkaran besar; Inti teknis A14: Pastikan konvensi tanda konsisten: U (+), S (−), T (+), B (−); Verifikasi numerik: Titik di Banda Aceh (~5,55°U, 95,32°T) memiliki kolatitude 90° − 5,55° = 84,45° dari .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca lintang bujur sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — membaca lintang bujur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak dua kota. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lintang φ ∈ [−90°, 90°]; bujur λ ∈ (−180°, 180°]; kolatitude c = 90° − φ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca lintang bujur diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca lintang bujur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan konvensi tanda konsisten: U (+), S (−), T (+), B (−).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca lintang bujur dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada membaca lintang bujur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca lintang bujur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca lintang bujur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Titik di Banda Aceh (~5,55°U, 95,32°T) memiliki kolatitude 90° − 5,55° = 84,45° dari kutub utara.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jarak dua kota. Ruang subbab berikutnya ("Menyusun segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Istilah geografis dipakai sebagai konteks; perhitungan jalur kapal milik Buku 23. Khusus 14A (Khatulistiwa, kutub, dan meridian sebagai lingkaran besar): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca lintang bujur meletakkan bekal bagi seluruh rangkaian soal cerita jarak dua kota. Ke depan, hasilnya diteruskan ke "Menyusun segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca lintang bujur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun segitiga sferis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun segitiga sferis secara tepat dalam rangkaian soal cerita jarak dua kota. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun segitiga sferis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun segitiga sferis dalam soal cerita jarak dua kota</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun segitiga sferis sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — menyusun segitiga sferis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak dua kota. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun segitiga sferis diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun segitiga sferis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun segitiga sferis dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada menyusun segitiga sferis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun segitiga sferis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun segitiga sferis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jarak dua kota. Ruang subbab sebelumnya ("Membaca lintang bujur") dan subbab berikutnya ("Memeriksa sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca lintang bujur" sebagai bekal masuk; tanpa bekal itu, menyusun segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun segitiga sferis sebagai bahan mentahnya.</p>
+  <p>Menindaklanjuti Bab 13 (Kekongruenan Segitiga Sferis) dan menyiapkan Subbab 14B (Paralel lintang sebagai lingkaran kecil) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun segitiga sferis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jarak dua kota. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan kasus batas pada khatulistiwa, kutub, dan meridian sebagai lingkaran besar seperti yang terlihat dalam contoh Titik di Banda Aceh (~5,55°U, 95,32°T) memili.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa sisi</h3></summary>
+  <summary><h3>B. Paralel lintang sebagai lingkaran kecil</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung keliling dan jarak 1° bujur pada lintang φ tertentu: Δs = 60 cos φ mil laut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi secara tepat dalam rangkaian soal cerita jarak dua kota. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan paralel lintang sebagai lingkaran kecil menggunakan data 1° selisih bujur pada lintang φ ≈ 111,19 cos φ km (atau 60 cos φ mil l.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi dalam soal cerita jarak dua kota</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menghitung keliling dan jarak 1° bujur pada lintang φ tertentu: Δs = 60 cos φ mil laut; Inti teknis B14: Masukkan nilai φ ke cos φ; Verifikasi numerik: Pada khatulistiwa (φ = 0°), 1° bujur ≈ 111,19 km; pada lintang 60°U (cos 60° = 0,5), .</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — memeriksa sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak dua kota. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>1° selisih bujur pada lintang φ ≈ 111,19 cos φ km (atau 60 cos φ mil laut).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Masukkan nilai φ ke cos φ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jarak dua kota diambil kasus yang memuat memeriksa sisi, lalu memeriksa sisi dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada khatulistiwa (φ = 0°), 1° bujur ≈ 111,19 km; pada lintang 60°U (cos 60° = 0,5), 1° bujur hanya ≈ 55,60 km!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak dua kota dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun segitiga sferis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Istilah geografis dipakai sebagai konteks; perhitungan jalur kapal milik Buku 23. Khusus 14B (Paralel lintang sebagai lingkaran kecil): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita jarak dua kota dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jarak dua kota. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jarak dua kota</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak dua kota umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak dua kota yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jarak dua kota. Ruang subbab sebelumnya ("Memeriksa sisi") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 14A (Khatulistiwa, kutub, dan meridian sebagai lingkaran besar) serta menopang 14C (Membentuk segitiga kutub P-A-B dari dua kota) (Smart &amp; Green, 1977).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai paralel lintang sebagai lingkaran kecil di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa sisi busur</h3></summary>
+  <summary><h3>C. Membentuk segitiga kutub P-A-B dari dua kota</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggambarkan segitiga sferis dengan verteks kutub utara P dan dua titik geografis A(φ_A, λ_A) dan B(φ_B, λ_B).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian soal cerita jarak dua kota. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi busur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi membentuk segitiga kutub p-a-b dari dua kota menggunakan data Sisi PA = 90° − φ_A, sisi PB = 90° − φ_B, dan sudut di kutub ∠APB = |λ.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam soal cerita jarak dua kota</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menggambarkan segitiga sferis dengan verteks kutub utara P dan dua titik geografis A(φ_A, λ_A) dan B(φ_B, λ_B); Inti teknis C14: Perhatikan bahwa ini adalah konfigurasi SAS (sisi-sudut-sisi) yang siap diselesaikan di Buku 22–23!; Verifikasi numerik: Untuk A di khatulistiwa (0°, 0°) dan B di (0°, 90°T), segitiga PAB adalah tri-kuadran.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa sisi busur) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak dua kota umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sisi PA = 90° − φ_A, sisi PB = 90° − φ_B, dan sudut di kutub ∠APB = |λ_A − λ_B|.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi busur diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan bahwa ini adalah konfigurasi SAS (sisi-sudut-sisi) yang siap diselesaikan di Buku 22–23!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi busur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa sisi busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk A di khatulistiwa (0°, 0°) dan B di (0°, 90°T), segitiga PAB adalah tri-kuadranal dengan PA = 90°, PB = 90°, dan ∠APB = 90°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak dua kota dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Istilah geografis dipakai sebagai konteks; perhitungan jalur kapal milik Buku 23. Khusus 14C (Membentuk segitiga kutub P-A-B dari dua kota): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jarak dua kota untuk dipakai pada bab berikutnya, "Menaksir jarak busur". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi busur sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 14B (Paralel lintang sebagai lingkaran kecil) serta menopang 14D (Selisih lintang dan bujur sebagai sudut pusat) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh membentuk segitiga kutub p-a-b dari dua kota tanpa memeriksa orientasi atau skala R.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Selisih lintang dan bujur sebagai sudut pusat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung jarak sederhana sepanjang meridian yang sama atau sepanjang khatulistiwa tanpa memerlukan hukum kosinus.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan selisih lintang dan bujur sebagai sudut pusat menggunakan data Jika λ_A = λ_B: d = R |φ_A − φ_B|. Jika φ_A = φ_B = 0°: d = R |λ_A − λ.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menghitung jarak sederhana sepanjang meridian yang sama atau sepanjang khatulistiwa tanpa memerlukan hukum kosinus; Inti teknis D14: Ambil selisih sudut dalam derajat (≤ 180°) lalu ubah ke km atau mil laut; Verifikasi numerik: Kota A (10°U, 100°T) dan B (20°S, 100°T) berada di meridian sama, sehingga jarak sfer.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika λ_A = λ_B: d = R |φ_A − φ_B|. Jika φ_A = φ_B = 0°: d = R |λ_A − λ_B|.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambil selisih sudut dalam derajat (≤ 180°) lalu ubah ke km atau mil laut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kota A (10°U, 100°T) dan B (20°S, 100°T) berada di meridian sama, sehingga jarak sferisnya tepat 30° = 1.800 mil laut ≈ 3.335,8 km.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Istilah geografis dipakai sebagai konteks; perhitungan jalur kapal milik Buku 23. Khusus 14D (Selisih lintang dan bujur sebagai sudut pusat): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 14C (Membentuk segitiga kutub P-A-B dari dua kota) serta menopang 14E (Latihan singkat model bola vs ellipsoid Bumi (batas asumsi)) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan selisih lintang dan bujur sebagai sudut pusat, atau mengabaikan syarat Jika λ_A = λ_B: d = R |φ_A − φ_B|. Jika φ_A =.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan singkat model bola vs ellipsoid Bumi (batas asumsi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencatat batas model bola sempurna (R = 6.371 km) terhadap bentuk Bumi sebenarnya (ellipsoid WGS84 dengan kepepatan f ≈ 1/298,257).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup merumuskan serta menguji latihan singkat model bola vs ellipsoid bumi (batas asumsi) menggunakan data Jari-jari ekuator a ≈ 6.378,1 km, kutub b ≈ 6.356,8 km.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mencatat batas model bola sempurna (R = 6.371 km) terhadap bentuk Bumi sebenarnya (ellipsoid WGS84 dengan kepepatan f ≈ 1/298,257); Inti teknis E14: Untuk pemodelan dasar dan trigonometri sferis, gunakan bola sempurna R = 6.371 km; Verifikasi numerik: Kesalahan model bola dibanding ellipsoid untuk jarak besar umumnya kurang dari 0,5% —.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jari-jari ekuator a ≈ 6.378,1 km, kutub b ≈ 6.356,8 km; selisih relatif ≈ 0,33%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk pemodelan dasar dan trigonometri sferis, gunakan bola sempurna R = 6.371 km.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kesalahan model bola dibanding ellipsoid untuk jarak besar umumnya kurang dari 0,5% — cukup akurat untuk pemahaman awal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Istilah geografis dipakai sebagai konteks; perhitungan jalur kapal milik Buku 23. Khusus 14E (Latihan singkat model bola vs ellipsoid Bumi (batas asumsi)): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 setelah 14D dan menjembatani Bab 15 (Lingkaran Dalam dan Lingkaran Luar Segitiga Sferis) (Green, 1985).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Untuk pemodelan dasar dan trigonometri sferis, gun'.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir jarak busur</h2></summary>
+<summary><h2>Bab 15: Lingkaran Dalam dan Lingkaran Luar Segitiga Sferis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui contoh jarak lintang; Memeriksa hampiran datar; Menyimpulkan selisih; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir jarak busur sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan konstruksi lingkaran kecil dalam (incircle) dan luar (circumcircle) segitiga sferis beserta jari-jari sudutnya r dan R_s.</p>
 
   <details>
-  <summary><h3>A. Contoh jarak lintang</h3></summary>
+  <summary><h3>A. Lingkaran dalam (incircle) dan jari-jari sudut r</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan perpotongan ketiga garis bagi sudut segitiga sferis yang berjarak sferis sama r dari ketiga sisinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jarak lintang secara tepat dalam rangkaian menaksir jarak busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh jarak lintang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan lingkaran dalam (incircle) dan jari-jari sudut r menggunakan data Pusat lingkaran dalam I berada di dalam segitiga dengan 0 &lt; r &lt; π/2.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh jarak lintang dalam menaksir jarak busur</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menjelaskan perpotongan ketiga garis bagi sudut segitiga sferis yang berjarak sferis sama r dari ketiga sisinya; Inti teknis A15: Tarik busur tegak lurus dari I ke sisi a, b, c; Verifikasi numerik: Untuk segitiga tri-kuadranal (90°, 90°, 90°), pusat I berada di (1/√3, 1/√3, 1/√3) se.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh jarak lintang, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (contoh jarak lintang) diurai lebih dulu, sebab kekeliruan pada menaksir jarak busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pusat lingkaran dalam I berada di dalam segitiga dengan 0 &lt; r &lt; π/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh jarak lintang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh jarak lintang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tarik busur tegak lurus dari I ke sisi a, b, c; ketiganya memiliki panjang sudut r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir jarak busur yang memuat contoh jarak lintang: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada contoh jarak lintang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh jarak lintang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh jarak lintang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk segitiga tri-kuadranal (90°, 90°, 90°), pusat I berada di (1/√3, 1/√3, 1/√3) sehingga cos r = √(2/3) dan r ≈ 35,26°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir jarak busur. Ruang subbab berikutnya ("Memeriksa hampiran datar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas r dan R_s secara geometris tanpa memperluas ke lingkaran Malfatti sferis. Khusus 15A (Lingkaran dalam (incircle) dan jari-jari sudut r): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh jarak lintang meletakkan bekal bagi seluruh rangkaian menaksir jarak busur. Ke depan, hasilnya diteruskan ke "Memeriksa hampiran datar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hampiran datar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hampiran datar secara tepat dalam rangkaian menaksir jarak busur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hampiran datar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hampiran datar dalam menaksir jarak busur</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hampiran datar, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa hampiran datar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jarak busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hampiran datar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hampiran datar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir jarak busur yang memuat memeriksa hampiran datar: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa hampiran datar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hampiran datar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hampiran datar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir jarak busur. Ruang subbab sebelumnya ("Contoh jarak lintang") dan subbab berikutnya ("Menyimpulkan selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jarak lintang" sebagai bekal masuk; tanpa bekal itu, memeriksa hampiran datar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menindaklanjuti Bab 14 (Koordinat Geografis dan Istilah Dasar Bola Bumi) dan menyiapkan Subbab 15B (Lingkaran luar (circumcircle) dan jari-jari sudut R_s) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hampiran datar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan lingkaran dalam (incircle) dan jari-jari sudut r, atau mengabaikan syarat Pusat lingkaran dalam I berada di dalam segit.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan selisih</h3></summary>
+  <summary><h3>B. Lingkaran luar (circumcircle) dan jari-jari sudut R_s</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan lingkaran kecil tunggal yang melalui ketiga verteks A, B, C dengan pusat O_s berjarak sferis sama R_s.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan selisih secara tepat dalam rangkaian menaksir jarak busur. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan selisih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir jarak busur.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi lingkaran luar (circumcircle) dan jari-jari sudut r_s menggunakan data Setiap tiga titik tak segaris-besar di S² menentukan satu bidang datar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan selisih dalam menaksir jarak busur</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menjelaskan lingkaran kecil tunggal yang melalui ketiga verteks A, B, C dengan pusat O_s berjarak sferis sama R_s; Inti teknis B15: Normalisasi hasil kali silang (B − A) × (C − A) untuk memperoleh sumbu pusat lingkaran luar; Verifikasi numerik: Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), pusat lingkaran luar adala.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan selisih, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — menyimpulkan selisih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jarak busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap tiga titik tak segaris-besar di S² menentukan satu bidang datar yang memotong bola pada satu lingkaran kecil unik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan selisih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan selisih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Normalisasi hasil kali silang (B − A) × (C − A) untuk memperoleh sumbu pusat lingkaran luar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir jarak busur yang memuat menyimpulkan selisih: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada menyimpulkan selisih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan selisih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan selisih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk segitiga tri-kuadranal A(1,0,0), B(0,1,0), C(0,0,1), pusat lingkaran luar adalah (1/√3, 1/√3, 1/√3) sehingga cos R_s = 1/√3 dan R_s ≈ 54,74° (perhatikan r + R_s = 90°!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir jarak busur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hampiran datar") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas r dan R_s secara geometris tanpa memperluas ke lingkaran Malfatti sferis. Khusus 15B (Lingkaran luar (circumcircle) dan jari-jari sudut R_s): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hampiran datar" sebagai bekal masuk; tanpa bekal itu, menyimpulkan selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir jarak busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menaksir jarak busur</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada menaksir jarak busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir jarak busur diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir jarak busur. Ruang subbab sebelumnya ("Menyimpulkan selisih") dan subbab berikutnya ("Mencatat besar sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan selisih" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir jarak busur dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat besar sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar sudut secara tepat dalam rangkaian menaksir jarak busur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat besar sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar sudut dalam menaksir jarak busur</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat besar sudut sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat besar sudut) diurai lebih dulu, sebab kekeliruan pada menaksir jarak busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat besar sudut diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat besar sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat besar sudut dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat besar sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat besar sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat besar sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir jarak busur. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat besar sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir jarak busur untuk dipakai pada bab berikutnya, "Gabungan bola dan bidang datar". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat besar sudut sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 15A (Lingkaran dalam (incircle) dan jari-jari sudut r) serta menopang 15C (Dualitas r + R'_s = 90° via segitiga kutub) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat besar sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir jarak busur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Normalisasi hasil kali silang (B − A) × (C − A) un'.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Dualitas r + R'_s = 90° via segitiga kutub</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa lingkaran dalam segitiga ABC menjadi kutub bagi lingkaran luar segitiga kutub A'B'C'.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan dualitas r + r'_s = 90° via segitiga kutub menggunakan data r + R'_s = π/2 dan R_s + r' = π/2.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membuktikan bahwa lingkaran dalam segitiga ABC menjadi kutub bagi lingkaran luar segitiga kutub A'B'C'; Inti teknis C15: Karena segitiga tri-kuadranal swadual, langsung diperoleh r + R_s = 90°!; Verifikasi numerik: Uji numerik dari Bab 15A–B: 35,26° + 54,74° = 90,00° — cocok sempurna!.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>r + R'_s = π/2 dan R_s + r' = π/2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Karena segitiga tri-kuadranal swadual, langsung diperoleh r + R_s = 90°!</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji numerik dari Bab 15A–B: 35,26° + 54,74° = 90,00° — cocok sempurna!</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas r dan R_s secara geometris tanpa memperluas ke lingkaran Malfatti sferis. Khusus 15C (Dualitas r + R'_s = 90° via segitiga kutub): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 15B (Lingkaran luar (circumcircle) dan jari-jari sudut R_s) serta menopang 15D (Titik tinggi dan lingkaran singgung luar (pratinjau)) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada dualitas r + r'_s = 90° via segitiga kutub seperti yang terlihat dalam contoh Uji numerik dari Bab 15A–B: 35,26° + 54,74° =.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Titik tinggi dan lingkaran singgung luar (pratinjau)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan secara singkat keberadaan 3 lingkaran singgung luar (escribed circles) di dalam tiga segitiga kolunar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup merumuskan serta menguji titik tinggi dan lingkaran singgung luar (pratinjau) menggunakan data Setiap segitiga kolunar memiliki satu lingkaran dalam yang menyinggung.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan secara singkat keberadaan 3 lingkaran singgung luar (escribed circles) di dalam tiga segitiga kolunar; Inti teknis D15: Gunakan konstruksi garis bagi sudut luar; Verifikasi numerik: Empat lingkaran (1 dalam + 3 luar) menjadi dasar berbagai identitas sudut lanjut.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap segitiga kolunar memiliki satu lingkaran dalam yang menyinggung satu sisi dan perpanjangan dua sisi lainnya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan konstruksi garis bagi sudut luar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Empat lingkaran (1 dalam + 3 luar) menjadi dasar berbagai identitas sudut lanjut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas r dan R_s secara geometris tanpa memperluas ke lingkaran Malfatti sferis. Khusus 15D (Titik tinggi dan lingkaran singgung luar (pratinjau)): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 15C (Dualitas r + R'_s = 90° via segitiga kutub) serta menopang 15E (Latihan mencari pusat lingkaran luar dari 3 titik di bola) (Todhunter, 2025).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan validitas sebelum memakai titik tinggi dan lingkaran singgung luar (pratinjau) di luar domain Eulerian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan mencari pusat lingkaran luar dari 3 titik di bola</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung vektor normal bidang yang melewati tiga titik A, B, C di R³ untuk memperoleh jari-jari sudut R_s.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menganalisis dan menerapkan latihan mencari pusat lingkaran luar dari 3 titik di bola menggunakan data n = (B − A) × (C − A).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menghitung vektor normal bidang yang melewati tiga titik A, B, C di R³ untuk memperoleh jari-jari sudut R_s; Inti teknis E15: Pastikan memilih arah ±n yang memberi O_s · A &gt; 0; Verifikasi numerik: Untuk A(1,0,0), B(0,1,0), C(0,0,1): B − A = (−1,1,0), C − A = (−1,0,1), sehingga n = .</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n = (B − A) × (C − A); O_s = n/||n||; R_s = arccos(O_s · A).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan memilih arah ±n yang memberi O_s · A &gt; 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk A(1,0,0), B(0,1,0), C(0,0,1): B − A = (−1,1,0), C − A = (−1,0,1), sehingga n = (1,1,1) dan cos R_s = 1/√3 ⇒ R_s ≈ 54,74°.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Membahas r dan R_s secara geometris tanpa memperluas ke lingkaran Malfatti sferis. Khusus 15E (Latihan mencari pusat lingkaran luar dari 3 titik di bola): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 setelah 15D dan menjembatani Bab 16 (Proyeksi Datar dan Visualisasi Bola (Ringkas)) (Smart &amp; Green, 1977).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh latihan mencari pusat lingkaran luar dari 3 titik di bola tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Gabungan bola dan bidang datar</h2></summary>
+<summary><h2>Bab 16: Proyeksi Datar dan Visualisasi Bola (Ringkas)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui peta datar dan permukaan bola; Contoh proyeksi sederhana; Memeriksa penyimpangan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan bola dan bidang datar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan secara ringkas bagaimana lingkaran besar digambarkan pada peta datar melalui proyeksi gnomonik dan stereografis.</p>
 
   <details>
-  <summary><h3>A. Peta datar dan permukaan bola</h3></summary>
+  <summary><h3>A. Proyeksi gnomonik: lingkaran besar menjadi garis lurus</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan proyeksi dari pusat bola O ke bidang singgung sehingga setiap lingkaran besar terpetakan menjadi garis lurus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta datar dan permukaan bola secara tepat dalam rangkaian gabungan bola dan bidang datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta datar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi proyeksi gnomonik: lingkaran besar menjadi garis lurus menggunakan data Titik (x, y, z) dengan z &gt; 0 diproyeksikan ke (x/z, y/z) pada bidang z.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peta datar dalam gabungan bola dan bidang datar</li>
-    <li>Pokok permukaan bola pada subbab ini</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menjelaskan proyeksi dari pusat bola O ke bidang singgung sehingga setiap lingkaran besar terpetakan menjadi garis lurus; Inti teknis A16: Keunggulan utama: rute terpendek tampak sebagai garis lurus, tetapi sudut dan luas mengalami distorsi besar; Verifikasi numerik: Titik (0, 0, 1) jatuh ke (0, 0), sedangkan titik pada lintang 45°U (z = 1/√2) jatuh k.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta datar dan permukaan bola dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — peta datar; permukaan bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan bola dan bidang datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik (x, y, z) dengan z &gt; 0 diproyeksikan ke (x/z, y/z) pada bidang z = 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta datar dan permukaan bola bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta datar dan permukaan bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Keunggulan utama: rute terpendek tampak sebagai garis lurus, tetapi sudut dan luas mengalami distorsi besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan bola dan bidang datar diambil kasus yang memuat peta datar, lalu peta datar dan permukaan bola dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta datar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta datar dan permukaan bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Titik (0, 0, 1) jatuh ke (0, 0), sedangkan titik pada lintang 45°U (z = 1/√2) jatuh ke jarak 1 dari pusat peta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan bola dan bidang datar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh proyeksi sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan visual proyeksi datar; rumus kartografi penuh bukan bagian buku ini. Khusus 16A (Proyeksi gnomonik): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta datar dan permukaan bola meletakkan bekal bagi seluruh rangkaian gabungan bola dan bidang datar. Ke depan, hasilnya diteruskan ke "Contoh proyeksi sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan bola dan bidang datar dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti Bab 15 (Lingkaran Dalam dan Lingkaran Luar Segitiga Sferis) dan menyiapkan Subbab 16B (Proyeksi stereografis: pelestarian sudut (konformal)) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta datar dan permukaan bola, kekeliruan khas pembaca adalah tertukar antara peta datar dan permukaan bola, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai proyeksi gnomonik di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh proyeksi sederhana</h3></summary>
+  <summary><h3>B. Proyeksi stereografis: pelestarian sudut (konformal)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan proyeksi dari kutub selatan (0, 0, −1) ke bidang ekuator z = 0 yang melestarikan sudut dan memetakan lingkaran ke lingkaran/garis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh proyeksi sederhana secara tepat dalam rangkaian gabungan bola dan bidang datar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh proyeksi sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan proyeksi stereografis: pelestarian sudut (konformal) menggunakan data X = x/(1 + z), Y = y/(1 + z).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh proyeksi sederhana dalam gabungan bola dan bidang datar</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menjelaskan proyeksi dari kutub selatan (0, 0, −1) ke bidang ekuator z = 0 yang melestarikan sudut dan memetakan lingkaran ke lingkaran/garis; Inti teknis B16: Cek sifat konformal: dua lingkaran besar berpotongan sudut α tetap berpotongan sudut α di peta stereografis; Verifikasi numerik: Khatulistiwa (z = 0) dipetakan tetap menjadi lingkaran satuan X² + Y² = 1; kutub utar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh proyeksi sederhana, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (contoh proyeksi sederhana) diurai lebih dulu, sebab kekeliruan pada gabungan bola dan bidang datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>X = x/(1 + z), Y = y/(1 + z).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh proyeksi sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh proyeksi sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek sifat konformal: dua lingkaran besar berpotongan sudut α tetap berpotongan sudut α di peta stereografis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan bola dan bidang datar yang memuat contoh proyeksi sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada contoh proyeksi sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh proyeksi sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh proyeksi sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Khatulistiwa (z = 0) dipetakan tetap menjadi lingkaran satuan X² + Y² = 1; kutub utara (0, 0, 1) jatuh tepat ke (0, 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan bola dan bidang datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Peta datar dan permukaan bola") dan subbab berikutnya ("Memeriksa penyimpangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan visual proyeksi datar; rumus kartografi penuh bukan bagian buku ini. Khusus 16B (Proyeksi stereografis): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta datar dan permukaan bola" sebagai bekal masuk; tanpa bekal itu, contoh proyeksi sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa penyimpangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 16A (Proyeksi gnomonik: lingkaran besar menjadi garis lurus) serta menopang 16C (Mengapa semua peta datar mendistorsi bola?) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh proyeksi sederhana ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh proyeksi stereografis tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa penyimpangan</h3></summary>
+  <summary><h3>C. Mengapa semua peta datar mendistorsi bola?</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyatakan secara intuitif bahwa karena kelengkungan bola positif (E &gt; 0), tidak ada peta datar yang sekaligus menjaga jarak, sudut, dan luas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa penyimpangan secara tepat dalam rangkaian gabungan bola dan bidang datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa penyimpangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup merumuskan serta menguji mengapa semua peta datar mendistorsi bola? menggunakan data Distorsi peta tak terhindarkan (akibat Teorema Egregium Gauss).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa penyimpangan dalam gabungan bola dan bidang datar</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menyatakan secara intuitif bahwa karena kelengkungan bola positif (E &gt; 0), tidak ada peta datar yang sekaligus menjaga jarak, sudut, dan luas; Inti teknis C16: Pilih proyeksi sesuai keperluan: gnomonik untuk rute, stereografis untuk sudut, Mercator untuk arah kompas tetap; Verifikasi numerik: Pada peta Mercator, Greenland tampak sebesar Afrika padahal luas aslinya hanya sekita.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa penyimpangan dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (memeriksa penyimpangan) diurai lebih dulu, sebab kekeliruan pada gabungan bola dan bidang datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Distorsi peta tak terhindarkan (akibat Teorema Egregium Gauss).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa penyimpangan bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa penyimpangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih proyeksi sesuai keperluan: gnomonik untuk rute, stereografis untuk sudut, Mercator untuk arah kompas tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan bola dan bidang datar diambil kasus yang memuat memeriksa penyimpangan, lalu memeriksa penyimpangan dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa penyimpangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa penyimpangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada peta Mercator, Greenland tampak sebesar Afrika padahal luas aslinya hanya sekitar 1/14 luas Afrika!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan bola dan bidang datar. Ruang subbab sebelumnya ("Contoh proyeksi sederhana") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan visual proyeksi datar; rumus kartografi penuh bukan bagian buku ini. Khusus 16C (Mengapa semua peta datar mendistorsi bola?): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh proyeksi sederhana" sebagai bekal masuk; tanpa bekal itu, memeriksa penyimpangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan bola dan bidang datar dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian gabungan bola dan bidang datar. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan bola dan bidang datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam gabungan bola dan bidang datar</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan bola dan bidang datar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan bola dan bidang datar diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan bola dan bidang datar. Ruang subbab sebelumnya ("Memeriksa penyimpangan") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa penyimpangan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan bola dan bidang datar dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 16B (Proyeksi stereografis: pelestarian sudut (konformal)) serta menopang 16D (Kurva rhumb line (loksodrom) vs lingkaran besar) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan mengapa semua peta datar mendistorsi bola?, atau mengabaikan syarat Distorsi peta tak terhindarkan (akibat Teorem.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
+  <summary><h3>D. Kurva rhumb line (loksodrom) vs lingkaran besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan secara singkat lintasan berarah kompas konstan (loksodrom) dari busur terpendek lingkaran besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian gabungan bola dan bidang datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menggambar segitiga sferis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan kurva rhumb line (loksodrom) vs lingkaran besar menggunakan data Loksodrom tampak lurus di peta Mercator tetapi lebih panjang dari busu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam gabungan bola dan bidang datar</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Membedakan secara singkat lintasan berarah kompas konstan (loksodrom) dari busur terpendek lingkaran besar; Inti teknis D16: Bandingkan rute Jakarta–London atau Tokyo–Seattle di kedua peta; Verifikasi numerik: Pada peta datar, rute terpendek melengkung ke arah kutub.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar segitiga sferis, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — menggambar segitiga sferis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan bola dan bidang datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Loksodrom tampak lurus di peta Mercator tetapi lebih panjang dari busur lingkaran besar (kecuali sepanjang khatulistiwa atau meridian).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar segitiga sferis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar segitiga sferis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan rute Jakarta–London atau Tokyo–Seattle di kedua peta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan bola dan bidang datar yang memuat menggambar segitiga sferis: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada menggambar segitiga sferis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar segitiga sferis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar segitiga sferis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada peta datar, rute terpendek melengkung ke arah kutub.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan bola dan bidang datar. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan visual proyeksi datar; rumus kartografi penuh bukan bagian buku ini. Khusus 16D (Kurva rhumb line (loksodrom) vs lingkaran besar): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 16C (Mengapa semua peta datar mendistorsi bola?) serta menopang 16E (Latihan konversi proyeksi stereografis 3 titik) (Smart &amp; Green, 1977).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar segitiga sferis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Bandingkan rute Jakarta–London atau Tokyo–Seattle '.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
+  <summary><h3>E. Latihan konversi proyeksi stereografis 3 titik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung bayangan stereografis dari titik-titik sudut segitiga tri-kuadranal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian gabungan bola dan bidang datar. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan bola dan bidang datar.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung latihan konversi proyeksi stereografis 3 titik menggunakan data Masukkan (x, y, z) ke (x/(1+z), y/(1+z)).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam gabungan bola dan bidang datar</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menghitung bayangan stereografis dari titik-titik sudut segitiga tri-kuadranal; Inti teknis E16: Verifikasi sudut potong ketiganya tetap 90° di peta datar!; Verifikasi numerik: Bayangan A(1,0,0) → (1,0); B(0,1,0) → (0,1); C(0,0,1) → (0,0).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa sisi busur) diurai lebih dulu, sebab kekeliruan pada gabungan bola dan bidang datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Masukkan (x, y, z) ke (x/(1+z), y/(1+z)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi busur diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi sudut potong ketiganya tetap 90° di peta datar!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi busur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa sisi busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bayangan A(1,0,0) → (1,0); B(0,1,0) → (0,1); C(0,0,1) → (0,0). Ketiga segmen/busur di peta bertemu dengan sudut tepat 90°!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan bola dan bidang datar. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan visual proyeksi datar; rumus kartografi penuh bukan bagian buku ini. Khusus 16E (Latihan konversi proyeksi stereografis 3 titik): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan bola dan bidang datar untuk dipakai pada bab berikutnya, "Model bumi sebagai bola". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi busur sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 16 setelah 16D dan menjembatani Bab 17 (Kesalahan Umum dalam Geometri Sferis) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menafsirkan kasus batas pada latihan konversi proyeksi stereografis 3 titik seperti yang terlihat dalam contoh Bayangan A(1,0,0) → (1,0); B(0,1,0) → (0,1); .</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Model bumi sebagai bola</h2></summary>
+<summary><h2>Bab 17: Kesalahan Umum dalam Geometri Sferis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui jari-jari rata-rata; Contoh keliling bumi; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model bumi sebagai bola sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan paling kerap terjadi akibat membawa kebiasaan geometri bidang datar secara mentah ke permukaan bola.</p>
 
   <details>
-  <summary><h3>A. Jari-jari rata-rata</h3></summary>
+  <summary><h3>A. Memakai A + B + C = 180° pada bola</h3></summary>
 
+  <p><strong>Catatan:</strong> Meluruskan bahwa pada bola jumlah sudut selalu STRICT &gt; 180° dan &lt; 540°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari rata-rata secara tepat dalam rangkaian model bumi sebagai bola. Pada akhir subbab, pembaca sanggup membedakan jari-jari rata-rata dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model bumi sebagai bola.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan memakai a + b + c = 180° pada bola menggunakan data 180° &lt; A + B + C &lt; 540°.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jari-jari rata-rata dalam model bumi sebagai bola</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Meluruskan bahwa pada bola jumlah sudut selalu STRICT &gt; 180° dan &lt; 540°; Inti teknis A17: Selalu cek lebihan sferis E = A + B + C − 180° &gt; 0; Verifikasi numerik: Mencoba mencari C = 180° − A − B saat A = 100° dan B = 90° menghasilkan sudut negatif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jari-jari rata-rata dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — jari-jari rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model bumi sebagai bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>180° &lt; A + B + C &lt; 540°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jari-jari rata-rata bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jari-jari rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu cek lebihan sferis E = A + B + C − 180° &gt; 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model bumi sebagai bola diambil kasus yang memuat jari-jari rata-rata, lalu jari-jari rata-rata dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jari-jari rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jari-jari rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mencoba mencari C = 180° − A − B saat A = 100° dan B = 90° menghasilkan sudut negatif yang mustahil!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model bumi sebagai bola. Ruang subbab berikutnya ("Contoh keliling bumi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit kesalahan khusus konsep Buku 20 sebelum memasuki Buku 21 dan 22. Khusus 17A (Memakai A + B + C = 180° pada bola): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jari-jari rata-rata meletakkan bekal bagi seluruh rangkaian model bumi sebagai bola. Ke depan, hasilnya diteruskan ke "Contoh keliling bumi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan model bumi sebagai bola dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menindaklanjuti Bab 16 (Proyeksi Datar dan Visualisasi Bola (Ringkas)) dan menyiapkan Subbab 17B (Mengira jarak paralel lintang adalah jarak terpendek) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada jari-jari rata-rata, kekeliruan khas pembaca adalah tertukar antara jari-jari rata-rata dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Selalu cek lebihan sferis E = A + B + C − 180° &gt; 0'.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh keliling bumi</h3></summary>
+  <summary><h3>B. Mengira jarak paralel lintang adalah jarak terpendek</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa di luar khatulistiwa, busur paralel adalah lingkaran kecil yang selalu lebih panjang daripada lingkaran besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh keliling bumi secara tepat dalam rangkaian model bumi sebagai bola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh keliling bumi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup merumuskan serta menguji mengira jarak paralel lintang adalah jarak terpendek menggunakan data d_S ≤ R cos φ · Δλ dengan kesamaan hanya di φ = 0° atau Δλ = 0°.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh keliling bumi dalam model bumi sebagai bola</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menunjukkan bahwa di luar khatulistiwa, busur paralel adalah lingkaran kecil yang selalu lebih panjang daripada lingkaran besar; Inti teknis B17: Gunakan selalu sudut pusat d_S = R arccos(P · Q / R²); Verifikasi numerik: Di lintang 60°U, rute paralel bujur 180° lebih panjang sekitar 50% dibanding rute mel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh keliling bumi sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — contoh keliling bumi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model bumi sebagai bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>d_S ≤ R cos φ · Δλ dengan kesamaan hanya di φ = 0° atau Δλ = 0°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh keliling bumi diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh keliling bumi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan selalu sudut pusat d_S = R arccos(P · Q / R²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh keliling bumi dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada contoh keliling bumi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh keliling bumi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh keliling bumi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di lintang 60°U, rute paralel bujur 180° lebih panjang sekitar 50% dibanding rute melintasi kutub utara.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model bumi sebagai bola. Ruang subbab sebelumnya ("Jari-jari rata-rata") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit kesalahan khusus konsep Buku 20 sebelum memasuki Buku 21 dan 22. Khusus 17B (Mengira jarak paralel lintang adalah jarak terpendek): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari rata-rata" sebagai bekal masuk; tanpa bekal itu, contoh keliling bumi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh keliling bumi sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 17A (Memakai A + B + C = 180° pada bola) serta menopang 17C (Lupa mengubah E ke radian saat menghitung luas) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh keliling bumi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model bumi sebagai bola. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan kasus batas pada mengira jarak paralel lintang adalah jarak terpendek seperti yang terlihat dalam contoh Di lintang 60°U, rute paralel bujur 180° lebi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Lupa mengubah E ke radian saat menghitung luas</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperlihatkan galat faktor 180/π ≈ 57,3 kali bila memakai E dalam derajat langsung di rumus R²E.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian model bumi sebagai bola. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model bumi sebagai bola.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan lupa mengubah e ke radian saat menghitung luas menggunakan data Luas = R² · E_rad = R² · E_deg · (π/180).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam model bumi sebagai bola</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Memperlihatkan galat faktor 180/π ≈ 57,3 kali bila memakai E dalam derajat langsung di rumus R²E; Inti teknis C17: Pastikan selalu menuliskan satuan radian sebelum mengalikan dengan R²; Verifikasi numerik: Pada R = 1 dan E = 90° (tri-kuadranal), memakai derajat menghasilkan 90 (salah besar,.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model bumi sebagai bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Luas = R² · E_rad = R² · E_deg · (π/180).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan selalu menuliskan satuan radian sebelum mengalikan dengan R².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model bumi sebagai bola diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada R = 1 dan E = 90° (tri-kuadranal), memakai derajat menghasilkan 90 (salah besar, luas seluruh bola saja 4π ≈ 12,57!), bukan π/2 ≈ 1,571.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model bumi sebagai bola. Ruang subbab sebelumnya ("Contoh keliling bumi") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit kesalahan khusus konsep Buku 20 sebelum memasuki Buku 21 dan 22. Khusus 17C (Lupa mengubah E ke radian saat menghitung luas): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh keliling bumi" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan model bumi sebagai bola dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian model bumi sebagai bola. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam model bumi sebagai bola</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model bumi sebagai bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model bumi sebagai bola diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model bumi sebagai bola. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan model bumi sebagai bola dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa sisi busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian model bumi sebagai bola. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model bumi sebagai bola.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam model bumi sebagai bola</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi busur dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa sisi busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model bumi sebagai bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi busur bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model bumi sebagai bola diambil kasus yang memuat memeriksa sisi busur, lalu memeriksa sisi busur dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model bumi sebagai bola. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model bumi sebagai bola untuk dipakai pada bab berikutnya, "Kajian kasus segitiga sferis kecil". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan model bumi sebagai bola dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bertumpu pada Subbab 17B (Mengira jarak paralel lintang adalah jarak terpendek) serta menopang 17D (Menukar sisi a (sudut) dengan panjang busur fisik s_a) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisi busur, kekeliruan khas pembaca adalah tertukar antara memeriksa sisi busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai lupa mengubah e ke radian saat menghitung luas di luar domain Eulerian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menukar sisi a (sudut) dengan panjang busur fisik s_a</h3></summary>
+
+  <p><strong>Catatan:</strong> Menegaskan bahwa dalam semua rumus trigonometri sferis (terutama Buku 21–22), a, b, c selalu berupa sudut pusat (radian/derajat), bukan kilometer.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menurunkan dan menghitung menukar sisi a (sudut) dengan panjang busur fisik s_a menggunakan data a = s_a / R (dalam radian).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menegaskan bahwa dalam semua rumus trigonometri sferis (terutama Buku 21–22), a, b, c selalu berupa sudut pusat (radian/derajat), bukan kilometer; Inti teknis D17: Bagi panjang fisik s_a dengan R sebelum memasukkannya ke sin a atau cos a; Verifikasi numerik: Jangan pernah menulis sin(500 km); tulis sin(500/6371 rad) = sin(4,497°).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>a = s_a / R (dalam radian).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi panjang fisik s_a dengan R sebelum memasukkannya ke sin a atau cos a.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jangan pernah menulis sin(500 km); tulis sin(500/6371 rad) = sin(4,497°).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Audit kesalahan khusus konsep Buku 20 sebelum memasuki Buku 21 dan 22. Khusus 17D (Menukar sisi a (sudut) dengan panjang busur fisik s_a): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Bertumpu pada Subbab 17C (Lupa mengubah E ke radian saat menghitung luas) serta menopang 17E (Mengira dua segitiga dengan sudut sama (AAA) boleh beda ukuran) (Smart &amp; Green, 1977).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeneralisasi angka tunggal dari contoh menukar sisi a (sudut) dengan panjang busur fisik s_a tanpa memeriksa orientasi atau skala R.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengira dua segitiga dengan sudut sama (AAA) boleh beda ukuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengulang bukti Bab 13B bahwa pada bola tetap R, AAA otomatis menentukan ukuran dan sisi segitiga secara tunggal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup membuktikan serta membedakan mengira dua segitiga dengan sudut sama (aaa) boleh beda ukuran menggunakan data AAA ⇒ SSS (melalui segitiga kutub).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengulang bukti Bab 13B bahwa pada bola tetap R, AAA otomatis menentukan ukuran dan sisi segitiga secara tunggal; Inti teknis E17: Ingat hubungan Luas = R²(A + B + C − π); Verifikasi numerik: Memperbesar segitiga di permukaan bola selalu mengubah besar ketiga sudutnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>AAA ⇒ SSS (melalui segitiga kutub).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ingat hubungan Luas = R²(A + B + C − π).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Memperbesar segitiga di permukaan bola selalu mengubah besar ketiga sudutnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Audit kesalahan khusus konsep Buku 20 sebelum memasuki Buku 21 dan 22. Khusus 17E (Mengira dua segitiga dengan sudut sama (AAA) boleh beda ukuran): tidak merambah bagian lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 setelah 17D dan menjembatani Bab 18 (Latihan Sintesis dan Transisi ke Buku 21–22) (Van Brummelen, 2013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan mengira dua segitiga dengan sudut sama (aaa) boleh beda ukuran, atau mengabaikan syarat AAA ⇒ SSS (melalui segitiga kutub)..</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus segitiga sferis kecil</h2></summary>
+<summary><h2>Bab 18: Latihan Sintesis dan Transisi ke Buku 21–22</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui membaca tiga sisi busur; Memeriksa jumlah sudut; Membandingkan dengan segitiga datar; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus segitiga sferis kecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh materi geometri sferis dalam satu paket soal terpadu serta menjembatani pembaca menuju Aturan Napier (Buku 21) dan Hukum Trigonometri Sferis (Buku 22).</p>
 
   <details>
-  <summary><h3>A. Membaca tiga sisi busur</h3></summary>
+  <summary><h3>A. Peta hubungan Buku 20 ke Buku 21 dan 22</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan seluruh hasil Buku 20 yang langsung menjadi prasyarat Buku 21 (Napier) dan Buku 22 (Hukum Kosinus/Sinus).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca tiga sisi busur secara tepat dalam rangkaian kajian kasus segitiga sferis kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca tiga sisi busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup merumuskan serta menguji peta hubungan buku 20 ke buku 21 dan 22 menggunakan data Segitiga kutub → aturan dualitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca tiga sisi busur dalam kajian kasus segitiga sferis kecil</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Memetakan seluruh hasil Buku 20 yang langsung menjadi prasyarat Buku 21 (Napier) dan Buku 22 (Hukum Kosinus/Sinus); Inti teknis A18: Pastikan batas cakupan antar buku tetap bersih tanpa pengulangan; Verifikasi numerik: Di Buku 21, segitiga siku-siku C = 90° akan diselesaikan cepat dengan lingkaran Napie.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca tiga sisi busur, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (membaca tiga sisi busur) diurai lebih dulu, sebab kekeliruan pada kajian kasus segitiga sferis kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Segitiga kutub → aturan dualitas; jarak sferis sudut pusat → sisi a, b, c; E &gt; 0 → pemeriksaan konsistensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca tiga sisi busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca tiga sisi busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan batas cakupan antar buku tetap bersih tanpa pengulangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus segitiga sferis kecil yang memuat membaca tiga sisi busur: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada membaca tiga sisi busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca tiga sisi busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca tiga sisi busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Di Buku 21, segitiga siku-siku C = 90° akan diselesaikan cepat dengan lingkaran Napier; di Buku 22, segitiga oblik diselesaikan dengan hukum kosinus dan sinus sferis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus segitiga sferis kecil. Ruang subbab berikutnya ("Memeriksa jumlah sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi akhir Buku 20; tidak mengulang penurunan Aturan Napier atau hukum oblik. Khusus 18A (Peta hubungan Buku 20 ke Buku 21 dan 22): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca tiga sisi busur meletakkan bekal bagi seluruh rangkaian kajian kasus segitiga sferis kecil. Ke depan, hasilnya diteruskan ke "Memeriksa jumlah sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menindaklanjuti Bab 17 (Kesalahan Umum dalam Geometri Sferis) dan menyiapkan Subbab 18B (Latihan sintesis 1: irisan bidang, lingkaran besar, dan jarak sferis) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca tiga sisi busur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh peta hubungan buku 20 ke buku 21 dan 22 tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa jumlah sudut</h3></summary>
+  <summary><h3>B. Latihan sintesis 1: irisan bidang, lingkaran besar, dan jarak sferis</h3></summary>
 
+  <p><strong>Catatan:</strong> Soal terpadu menghitung jari-jari lingkaran kecil, normal lingkaran besar, dan jarak sferis dua titik di R³.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jumlah sudut secara tepat dalam rangkaian kajian kasus segitiga sferis kecil. Pada akhir subbab, pembaca sanggup membedakan memeriksa jumlah sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus segitiga sferis kecil.</p>
+  <p>Pembaca sanggup menganalisis dan menerapkan latihan sintesis 1: irisan bidang, lingkaran besar, dan jarak sferis menggunakan data r = √(R² − d²), n = P × Q, θ = arccos(P · Q / R²).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jumlah sudut dalam kajian kasus segitiga sferis kecil</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Soal terpadu menghitung jari-jari lingkaran kecil, normal lingkaran besar, dan jarak sferis dua titik di R³; Inti teknis B18: Verifikasi hasil menggunakan satuan radian dan derajat; Verifikasi numerik: Diberikan P(1,0,0) dan Q(0, 1/√2, 1/√2) di S²: P · Q = 0 sehingga θ = 90° (π/2), norm.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jumlah sudut sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa jumlah sudut) diurai lebih dulu, sebab kekeliruan pada kajian kasus segitiga sferis kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>r = √(R² − d²), n = P × Q, θ = arccos(P · Q / R²).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jumlah sudut diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jumlah sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi hasil menggunakan satuan radian dan derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jumlah sudut dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada memeriksa jumlah sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jumlah sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jumlah sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diberikan P(1,0,0) dan Q(0, 1/√2, 1/√2) di S²: P · Q = 0 sehingga θ = 90° (π/2), normal bidang n = (0, −1/√2, 1/√2), dan kedua kutubnya adalah ±n.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus segitiga sferis kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca tiga sisi busur") dan subbab berikutnya ("Membandingkan dengan segitiga datar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi akhir Buku 20; tidak mengulang penurunan Aturan Napier atau hukum oblik. Khusus 18B (Latihan sintesis 1): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca tiga sisi busur" sebagai bekal masuk; tanpa bekal itu, memeriksa jumlah sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dengan segitiga datar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jumlah sudut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Membandingkan dengan segitiga datar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dengan segitiga datar secara tepat dalam rangkaian kajian kasus segitiga sferis kecil. Pada akhir subbab, pembaca sanggup membedakan membandingkan dengan segitiga datar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus segitiga sferis kecil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dengan segitiga datar dalam kajian kasus segitiga sferis kecil</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dengan segitiga datar, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — membandingkan dengan segitiga datar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus segitiga sferis kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dengan segitiga datar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dengan segitiga datar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus segitiga sferis kecil yang memuat membandingkan dengan segitiga datar: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada membandingkan dengan segitiga datar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dengan segitiga datar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dengan segitiga datar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus segitiga sferis kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jumlah sudut") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jumlah sudut" sebagai bekal masuk; tanpa bekal itu, membandingkan dengan segitiga datar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 18A (Peta hubungan Buku 20 ke Buku 21 dan 22) serta menopang 18C (Latihan sintesis 2: konstruksi segitiga kutub dan verifikasi) (Green, 1985).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dengan segitiga datar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perbandingan demi-sami-desa pada segitiga siku-siku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Keliru menerapkan asumsi datar ketika mengerjakan latihan sintesis 1, atau mengabaikan syarat r = √(R² − d²), n = P × Q, θ = arccos(P · Q /.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>C. Latihan sintesis 2: konstruksi segitiga kutub dan verifikasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Soal konstruksi penuh segitiga kutub dari 3 sudut/sisi dan verifikasi a' + A = 180°.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus segitiga sferis kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup menurunkan dan menghitung latihan sintesis 2: konstruksi segitiga kutub dan verifikasi menggunakan data a' = π − A, b' = π − B, c' = π − C.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus segitiga sferis kecil</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Soal konstruksi penuh segitiga kutub dari 3 sudut/sisi dan verifikasi a' + A = 180°; Inti teknis C18: Cek pertidaksamaan 0 &lt; a' + b' + c' &lt; 360°; Verifikasi numerik: Jika ABC memiliki A = 80°, B = 95°, C = 115°, maka a' = 100°, b' = 85°, c' = 65° (tot.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus segitiga sferis kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>a' = π − A, b' = π − B, c' = π − C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek pertidaksamaan 0 &lt; a' + b' + c' &lt; 360°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika ABC memiliki A = 80°, B = 95°, C = 115°, maka a' = 100°, b' = 85°, c' = 65° (total = 250° &lt; 360°, valid!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus segitiga sferis kecil. Ruang subbab sebelumnya ("Membandingkan dengan segitiga datar") dan subbab berikutnya ("Mencatat besar sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi akhir Buku 20; tidak mengulang penurunan Aturan Napier atau hukum oblik. Khusus 18C (Latihan sintesis 2): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dengan segitiga datar" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 18B (Latihan sintesis 1: irisan bidang, lingkaran besar, dan jarak sferis) serta menopang 18D (Latihan sintesis 3: lebihan sferis, luas lune, dan poligon) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus segitiga sferis kecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perbandingan demi-sami-desa pada segitiga siku-siku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tertukar tanda atau satuan derajat/radian saat mengeksekusi langkah 'Cek pertidaksamaan 0 &lt; a' + b' + c' &lt; 360°.'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat besar sudut</h3></summary>
+  <summary><h3>D. Latihan sintesis 3: lebihan sferis, luas lune, dan poligon</h3></summary>
 
+  <p><strong>Catatan:</strong> Soal perbandingan luas segitiga, segiempat sferis, dan lune pada bola Bumi R = 6.371 km.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar sudut secara tepat dalam rangkaian kajian kasus segitiga sferis kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat besar sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca sanggup membuktikan serta membedakan latihan sintesis 3: lebihan sferis, luas lune, dan poligon menggunakan data L_lune = 2R²A, L_segitiga = R²E, L_poligon = R²(∑ θ_i − (n−2)π).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar sudut dalam kajian kasus segitiga sferis kecil</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Soal perbandingan luas segitiga, segiempat sferis, dan lune pada bola Bumi R = 6.371 km; Inti teknis D18: Ubah semua sudut ke radian sebelum mengalikan R²; Verifikasi numerik: Segitiga sferis dengan sudut (90°, 60°, 60°) memiliki E = 30° = π/6 rad, sehingga lua.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat besar sudut, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat besar sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus segitiga sferis kecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>L_lune = 2R²A, L_segitiga = R²E, L_poligon = R²(∑ θ_i − (n−2)π).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat besar sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat besar sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ubah semua sudut ke radian sebelum mengalikan R².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus segitiga sferis kecil yang memuat mencatat besar sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada mencatat besar sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat besar sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat besar sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Segitiga sferis dengan sudut (90°, 60°, 60°) memiliki E = 30° = π/6 rad, sehingga luasnya tepat πR²/6 (1/24 dari luas total bola!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus segitiga sferis kecil. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi akhir Buku 20; tidak mengulang penurunan Aturan Napier atau hukum oblik. Khusus 18D (Latihan sintesis 3): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat besar sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kajian kasus segitiga sferis kecil untuk dipakai pada bab berikutnya, "Ringkasan unsur geometri sferis". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Ringkasan unsur geometri sferis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Geometri Sferis dan Segitiga Sferis" (Bidang Matematika, cabang Trigonometri, kelompok 05. Trigonometri Sferis). Isi bab bergerak melalui daftar istilah; Contoh tiap unsur; Memeriksa pemahaman; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ringkasan unsur geometri sferis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Daftar istilah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan daftar istilah secara tepat dalam rangkaian ringkasan unsur geometri sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil daftar istilah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok daftar istilah dalam ringkasan unsur geometri sferis</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti daftar istilah sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (daftar istilah) diurai lebih dulu, sebab kekeliruan pada ringkasan unsur geometri sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur daftar istilah diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi daftar istilah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus daftar istilah dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada daftar istilah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data daftar istilah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang daftar istilah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ringkasan unsur geometri sferis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tiap unsur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, daftar istilah meletakkan bekal bagi seluruh rangkaian ringkasan unsur geometri sferis. Ke depan, hasilnya diteruskan ke "Contoh tiap unsur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil daftar istilah sebagai bahan mentahnya.</p>
+  <p>Bertumpu pada Subbab 18C (Latihan sintesis 2: konstruksi segitiga kutub dan verifikasi) serta menopang 18E (Latihan sintesis 4: uji validitas SSS, AAA, dan koreksi Legendre) (Smart &amp; Green, 1977).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada daftar istilah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ringkasan unsur geometri sferis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menafsirkan kasus batas pada latihan sintesis 3: lebihan sferis, luas lune, dan poligon seperti yang terlihat dalam contoh Segitiga sferis dengan sudut (90°, 60°, 60°) .</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh tiap unsur</h3></summary>
+  <summary><h3>E. Latihan sintesis 4: uji validitas SSS, AAA, dan koreksi Legendre</h3></summary>
 
+  <p><strong>Catatan:</strong> Soal diagnostik menolak tripel sisi/sudut mustahil dan menghitung sudut datar ekuivalen segitiga kecil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiap unsur secara tepat dalam rangkaian ringkasan unsur geometri sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tiap unsur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mengevaluasi dan memverifikasi latihan sintesis 4: uji validitas sss, aaa, dan koreksi legendre menggunakan data Gunakan checklist Bab 8E dan koreksi E/3 dari Bab 12C.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tiap unsur dalam ringkasan unsur geometri sferis</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Soal diagnostik menolak tripel sisi/sudut mustahil dan menghitung sudut datar ekuivalen segitiga kecil; Inti teknis E18: Tolak segera jika keliling ≥ 360° atau A + B + C ≤ 180°; Verifikasi numerik: Tripel (120°, 120°, 120°) punya keliling 360° sehingga DEGENERAT (berada pada satu li.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tiap unsur sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — contoh tiap unsur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan unsur geometri sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gunakan checklist Bab 8E dan koreksi E/3 dari Bab 12C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tiap unsur diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tiap unsur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tolak segera jika keliling ≥ 360° atau A + B + C ≤ 180°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tiap unsur dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada contoh tiap unsur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tiap unsur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tiap unsur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tripel (120°, 120°, 120°) punya keliling 360° sehingga DEGENERAT (berada pada satu lingkaran besar penuh!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan unsur geometri sferis. Ruang subbab sebelumnya ("Daftar istilah") dan subbab berikutnya ("Memeriksa pemahaman") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi akhir Buku 20; tidak mengulang penurunan Aturan Napier atau hukum oblik. Khusus 18E (Latihan sintesis 4): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Daftar istilah" sebagai bekal masuk; tanpa bekal itu, contoh tiap unsur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pemahaman", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tiap unsur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa pemahaman</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pemahaman secara tepat dalam rangkaian ringkasan unsur geometri sferis. Pada akhir subbab, pembaca sanggup membedakan memeriksa pemahaman dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ringkasan unsur geometri sferis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa pemahaman dalam ringkasan unsur geometri sferis</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa pemahaman, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa pemahaman) diurai lebih dulu, sebab kekeliruan pada ringkasan unsur geometri sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa pemahaman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa pemahaman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ringkasan unsur geometri sferis yang memuat memeriksa pemahaman: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa pemahaman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa pemahaman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa pemahaman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan unsur geometri sferis. Ruang subbab sebelumnya ("Contoh tiap unsur") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiap unsur" sebagai bekal masuk; tanpa bekal itu, memeriksa pemahaman kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bertumpu pada Subbab 18D (Latihan sintesis 3: lebihan sferis, luas lune, dan poligon) serta menopang 18F (Uji diagnostik akhir: benar/salah geometri sferis) (Todhunter, 2025).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa pemahaman ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompati pemeriksaan validitas sebelum memakai latihan sintesis 4 di luar domain Eulerian.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>F. Uji diagnostik akhir: benar/salah geometri sferis</h3></summary>
 
+  <p><strong>Catatan:</strong> Lima pernyataan uji benar/salah beserta kewajiban alasan matematis atau contoh tandingan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian ringkasan unsur geometri sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca sanggup mensintesis serta menyelesaikan uji diagnostik akhir: benar/salah geometri sferis menggunakan data Mencakup lingkaran besar, jarak antipodal, AAA, E, dan proyeksi gnomon.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam ringkasan unsur geometri sferis</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Lima pernyataan uji benar/salah beserta kewajiban alasan matematis atau contoh tandingan; Inti teknis F18: Beri contoh tandingan eksplisit (misal segitiga tri-kuadranal) untuk setiap pernyataan salah; Verifikasi numerik: (1) 'Dua lingkaran besar berbeda berpotongan di tepat dua titik antipodal' (Benar).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan unsur geometri sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mencakup lingkaran besar, jarak antipodal, AAA, E, dan proyeksi gnomonik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Beri contoh tandingan eksplisit (misal segitiga tri-kuadranal) untuk setiap pernyataan salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan unsur geometri sferis diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>(1) 'Dua lingkaran besar berbeda berpotongan di tepat dua titik antipodal' (Benar). (2) 'Segitiga sferis dapat memiliki tiga sudut 90°' (Benar). (3) 'Dua segitiga sferis dengan AAA sama selalu kongruen pada bola yang sama' (Benar). (4) 'Luas lune 90° adalah πR²/2' (Benar). (5) 'Di luar khatulistiwa, busur paralel adalah jalur terpendek' (Salah).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan unsur geometri sferis. Ruang subbab sebelumnya ("Memeriksa pemahaman") dan subbab berikutnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi akhir Buku 20; tidak mengulang penurunan Aturan Napier atau hukum oblik. Khusus 18F (Uji diagnostik akhir): tidak merambah bagian lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pemahaman" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar segitiga sferis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan ringkasan unsur geometri sferis dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menggambar segitiga sferis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar segitiga sferis secara tepat dalam rangkaian ringkasan unsur geometri sferis. Pada akhir subbab, pembaca sanggup membedakan menggambar segitiga sferis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ringkasan unsur geometri sferis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar segitiga sferis dalam ringkasan unsur geometri sferis</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar segitiga sferis dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — menggambar segitiga sferis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan unsur geometri sferis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar segitiga sferis bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar segitiga sferis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan unsur geometri sferis diambil kasus yang memuat menggambar segitiga sferis, lalu menggambar segitiga sferis dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar segitiga sferis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar segitiga sferis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan unsur geometri sferis. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa sisi busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menggambar segitiga sferis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan ringkasan unsur geometri sferis dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menuntaskan seluruh rangkaian Geometri Sferis dan Segitiga Sferis dan menjadi prasyarat Buku 21 (Aturan Napier) (Van Brummelen, 2013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menggambar segitiga sferis, kekeliruan khas pembaca adalah tertukar antara menggambar segitiga sferis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa sisi busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi busur secara tepat dalam rangkaian ringkasan unsur geometri sferis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi busur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi busur dalam ringkasan unsur geometri sferis</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisi busur, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa sisi busur) diurai lebih dulu, sebab kekeliruan pada ringkasan unsur geometri sferis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisi busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisi busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ringkasan unsur geometri sferis yang memuat memeriksa sisi busur: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa sisi busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisi busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisi busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan unsur geometri sferis. Ruang subbab sebelumnya ("Menggambar segitiga sferis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar segitiga sferis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi busur kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Trigonometri Sferis. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisi busur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggeneralisasi angka tunggal dari contoh uji diagnostik akhir tanpa memeriksa orientasi atau skala R.</p>
 
   </details>
 
