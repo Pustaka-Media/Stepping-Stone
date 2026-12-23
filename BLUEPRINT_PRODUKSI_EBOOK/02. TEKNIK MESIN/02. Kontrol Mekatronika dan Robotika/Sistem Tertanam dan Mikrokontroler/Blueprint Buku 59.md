@@ -11,6 +11,10 @@
 <li>Mazidi, M. A., Naimi, S., &amp; Naimi, S. (2017). <em>AVR Microcontroller and Embedded Systems: Using Assembly and C</em> (Ed. 2). MicroDigitalEd.</li>
 <li>Valvano, J. W. (2016). <em>Embedded Systems: Introduction to ARM Cortex-M Microcontrollers</em> (Vol. 1, Ed. 5). Austin: Jonathan W. Valvano.</li>
 <li>Barr, M., &amp; Massa, A. (2006). <em>Programming Embedded Systems: With C and GNU Development Tools</em> (Ed. 2). Sebastopol: O'Reilly Media.</li>
+<li>Waterman, A., &amp; Asanović, K. (2019). <em>The RISC-V Instruction Set Manual, Volume I: Unprivileged ISA</em>. RISC-V Foundation.</li>
+<li>Doebelin, E. O. (2003). <em>Measurement Systems: Application and Design</em> (Ed. 5). New York: McGraw-Hill.</li>
+<li>Alciatore, D. G., &amp; Histand, M. B. (2018). <em>Introduction to Mechatronics and Measurement Systems</em> (Ed. 5). New York: McGraw-Hill.</li>
+<li>Fraden, J. (2016). <em>Handbook of Modern Sensors: Physics, Designs, and Applications</em> (Ed. 5). Cham: Springer.</li>
 </ul>
 
 <h2>Daftar Bab Buku 59</h2>
@@ -285,7 +289,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membaca pembagian blok alamat tetap untuk Flash, SRAM, periferal, dan sistem inti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca pembagian blok alamat tetap untuk Flash, SRAM, periferal, dan sistem inti.</p>
-  <h4>Poin bahasan</h4><p>Pada ARM Cortex-M, ruang alamat <strong>4 GB</strong> (<code>0x00000000</code>–<code>0xFFFFFFFF</code>) dibagi baku: <strong>Code/Flash</strong> mulai <code>0x08000000</code>, <strong>SRAM</strong> mulai <code>0x20000000</code>, <strong>Periferal</strong> mulai <code>0x40000000</code>, dan <strong>PPB/NVIC</strong> mulai <code>0xE0000000</code>.</p>
+  <h4>Poin bahasan</h4><p>Pada ARM Cortex-M, ruang alamat <strong>4 GB</strong> (<code>0x00000000</code>–<code>0xFFFFFFFF</code>) dibagi baku: <strong>Code</strong> pada <code>0x00000000–0x1FFFFFFF</code> (contoh <code>0x08000000</code> umum dipakai keluarga STM32), <strong>SRAM</strong> mulai <code>0x20000000</code>, <strong>Periferal</strong> mulai <code>0x40000000</code>, dan <strong>PPB/NVIC</strong> mulai <code>0xE0000000</code>.</p>
   <h4>Definisi &amp; notasi</h4><p>Kapasitas alamat 32-bit <code>= 2³² byte = 4.294.967.296 byte = 4 GB</code> (Yiu, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Alamat <code>0x20000100</code> berada di wilayah <strong>SRAM</strong>. 2. Alamat <code>0x40020000</code> berada di wilayah register <strong>Periferal</strong>.</p>
   <h4>Contoh &amp; latihan</h4><p>Tata letak baku mempermudah pengembang berpindah lintas vendor MCU ARM tanpa harus menghafal ulang alamat kontroler interupsi. Latihan: di wilayah mana alamat <code>0x08004000</code> berada?</p>
@@ -413,7 +417,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah satu bit tunggal tanpa mengganggu bit tetangga pada saat interupsi aktif.</p>
   <h4>Poin bahasan</h4><p>Operasi baca-ubah-tulis (<code>GPIOA→ODR |= BIT5</code>) membutuhkan tiga instruksi terpisah dan tidak atomik. Register <strong>BSRR</strong> (<em>Bit Set/Reset Register</em>) mengubah pin dalam satu tulis tunggal yang kebal interupsi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Operasi atomik tunggal menghilangkan kebutuhan mematikan interupsi global hanya untuk toggle satu pin (Yiu, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus alias <strong>Bit-Band</strong> Cortex-M3/M4: <code>alias = base + (offset × 32) + (bit × 4)</code> (base SRAM <code>0x22000000</code>, periferal <code>0x42000000</code>), sementara <code>BSRR</code> memberi atomisitas serupa pada vendor tertentu (Yiu, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tulis <code>GPIOA→BSRR = BIT5</code> untuk set PA5 HIGH. 2. Tulis <code>BIT21</code> untuk set PA5 LOW.</p>
   <h4>Contoh &amp; latihan</h4><p>Teknik ini menjaga keamanan saat task utama dan ISR sama-sama mengontrol pin berbeda di port yang sama. Latihan: jelaskan skenario <em>race condition</em> bila memakai <code>ODR |=</code> pada dua konteks berbeda.</p>
   <h4>Batas Cakupan</h4><p>Keamanan akses register bersama.</p>
@@ -566,12 +570,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan pin <code>BOOT0</code> untuk memilih mulai dari Flash pengguna atau <em>ROM bootloader</em> pabrik.</p>
   <h4>Poin bahasan</h4><p>Sebagian besar MCU memiliki <em>system bootloader</em> permanen di ROM yang aktif bila pin <code>BOOT0</code> ditarik HIGH saat reset, memungkinkan pembaruan firmware lewat UART, USB DFU, atau CAN tanpa programmer eksternal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pengaturan pin boot wajib memakai resistor <em>pull-down</em> eksternal yang pasti agar chip tidak salah masuk mode bootloader (Valvano, 2016).</p>
+  <h4>Definisi &amp; notasi</h4><p>Logika penentuan mode boot dibaca tepat pada tepi naik reset sebelum CPU mengambil Reset Vector dari Flash atau System ROM (Valvano, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kondisi normal: <code>BOOT0 = 0</code> → eksekusi Flash <code>0x08000000</code>. 2. Pemulihan lapangan: <code>BOOT0 = 1</code> + reset → masuk ROM DFU.</p>
   <h4>Contoh &amp; latihan</h4><p>Pin <code>BOOT0</code> yang dibiarkan mengambang (<em>floating</em>) sering membuat perangkat pabrik gagal menyala secara acak. Latihan: sebutkan keuntungan menyediakan <em>header</em> UART boot di PCB produksi.</p>
   <h4>Batas Cakupan</h4><p>Strategi pembaruan firmware lapangan.</p>
   <h4>Keterkaitan</h4><p>Menunjang pemeliharaan Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan pin <code>BOOT0</code> mengambang tanpa resistor <em>pull-down</em>.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah status <code>BOOT0</code> setelah reset selesai dan berharap chip langsung berpindah ke ROM bootloader.</p>
   </details>
   <details>
   <summary><h3>E. Konsep Bootloader Kustom dan Firmware Update Aman (OTA)</h3></summary>
@@ -762,7 +766,7 @@
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mematikan sinyal PWM dalam hitungan nanodetik saat arus berlebih tanpa menunggu CPU.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mematikan sinyal PWM dalam hitungan nanodetik saat arus berlebih tanpa menunggu CPU.</p>
-  <h4>Poin bahasan</h4><p><strong>Komparator internal</strong> membandingkan tegangan pin sensor arus terhadap ambang referensi (dari DAC internal). Bila melampaui batas, keluaran langsung tersambung ke pin <strong>Break</strong> timer PWM.</p>
+  <h4>Poin bahasan</h4><p><strong>Komparator analog internal</strong> membandingkan dua tegangan masukan dengan pilihan histeresis terprogram (mV) untuk mencegah osilasi (<em>chattering</em>) di sekitar titik ambang.</p>
   <h4>Definisi &amp; notasi</h4><p>Respons perangkat keras murni selesai dalam puluhan nanodetik, bebas dari latensi software ISR (Arm, 2021).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Sensor arus memberi <code>0,5 V/A</code>. 2. Target batas <code>5 A</code> → set ambang DAC <code>2,5 V</code>. 3. Hubungkan keluaran komparator ke Timer Break.</p>
   <h4>Contoh &amp; latihan</h4><p>Proteksi cepat tingkat silikon ini menyelamatkan MOSFET daya dari kerusakan hubung singkat sebelum firmware sempat bereaksi. Latihan: mengapa proteksi arus lebih baik menggunakan komparator dibanding polling ADC?</p>
@@ -942,7 +946,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali alternatif set instruksi terbuka yang mulai diadopsi luas di chip tertanam.</p>
   <h4>Poin bahasan</h4><p><strong>RISC-V</strong> adalah arsitektur set instruksi terbuka (<em>open-source ISA</em>) tanpa biaya lisensi royalti inti. Keluarga seperti RV32IMC mulai populer di perangkat IoT murah (misal seri ESP32-C).</p>
-  <h4>Definisi &amp; notasi</h4><p>Modularitas ekstensi (<code>I</code> integer, <code>M</code> multiply, <code>C</code> compressed 16-bit) menyamai kepadatan kode Thumb-2 (Valvano, 2016).</p>
+  <h4>Definisi &amp; notasi</h4><p>Modularitas ekstensi (<code>I</code> integer, <code>M</code> multiply, <code>C</code> compressed 16-bit) menyamai kepadatan kode Thumb-2 (Waterman &amp; Asanović, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cek ekstensi inti (contoh <code>RV32IMC</code>). 2. Gunakan toolchain GCC RISC-V standar.</p>
   <h4>Contoh &amp; latihan</h4><p>Meskipun ekosistem komersial ARM masih jauh lebih matang, RISC-V menjadi alternatif strategis yang tumbuh cepat. Latihan: sebutkan satu keunggulan model lisensi RISC-V dibanding arsitektur tertutup.</p>
   <h4>Batas Cakupan</h4><p>Wawasan perkembangan industri terkini.</p>
@@ -1139,7 +1143,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengirim peringatan daya rendah dan menghentikan penulisan Flash sebelum tegangan kritis.</p>
   <h4>Poin bahasan</h4><p>Sebelum masuk fase kirim radio yang menyedot arus puncak, firmware membaca tegangan baterai lewat <code>VREFINT</code>. Bila di bawah batas aman (<code>2,9 V</code>), sistem menunda kirim dan mencatat peringatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proteksi BOD eksternal/internal mencegah korupsi data parameter saat sel baterai hampir kosong (Arm, 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peringatan dini perangkat lunak melengkapi mekanisme reset perangkat keras (dibahas di Bab 8.A) sebelum tegangan turun kritis (Arm, 2021).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cek <code>V_bat</code> tiap jam. 2. Bila <code>V_bat kurang dari 3,0 V</code>, kirim bit flag <em>Low Battery</em>. 3. Bila <code>&lt; 2,7 V</code>, tahan penulisan Flash.</p>
   <h4>Contoh &amp; latihan</h4><p>Mendeteksi tegangan jatuh lebih awal memberi tim pemeliharaan waktu mengganti baterai sebelum node mati bisu. Latihan: mengapa pemeriksaan tegangan paling baik dilakukan saat beban arus aktif sedang tinggi?</p>
   <h4>Batas Cakupan</h4><p>Keandalan operasi jangka panjang.</p>
