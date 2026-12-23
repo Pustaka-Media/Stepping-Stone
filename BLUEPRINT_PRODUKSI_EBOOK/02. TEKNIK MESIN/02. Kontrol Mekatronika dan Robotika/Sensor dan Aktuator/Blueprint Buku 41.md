@@ -27,7 +27,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Absolut: koordinat langsung valid saat power ON; Inkremental: butuh homing (limit switch / Z-index).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada sumbu utama mesin CNC atau lengan robot, encoder absolut menghemat waktu start-up karena operator tidak perlu mengembalikan semua sumbu ke sakelar batas tiap pagi. Latihan: sebutkan satu kerugian sensor inkremental pada sistem angkat vertikal bila terjadi mati lampu singkat.</p>
   <h4>Batas Cakupan</h4><p>Prinsip dasar penginderaan posisi; aplikasi navigasi robot dibahas di Buku 32.</p>
-  <h4>Keterkaitan</h4><p>Dasar pemilihan LVDT (Bab 3) dan Encoder (Bab 9–10).</p>
+  <h4>Keterkaitan</h4><p>Dasar pemilihan LVDT (Bab 3) dan Encoder (Bab 8–9).</p>
   <h4>Kesalahan umum</h4><p>Memakai encoder inkremental tanpa rutinitas homing lalu berharap posisi nol otomatis benar saat restart.</p>
   </details>
   <details>
@@ -40,7 +40,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hubungan ideal: Resolusi ≤ 1/4 hingga 1/10 dari toleransi posisi target proses.</p>
   <h4>Contoh &amp; latihan</h4><p>Sensor dengan resolusi 1 µm namun linearitas ±50 µm dapat membagi langkah sangat halus tetapi tetap meleset hingga 0,05 mm dari ukuran sebenarnya. Latihan: untuk mesin pick-and-place yang selalu mengulang titik tetap, parameter mana yang paling menentukan?</p>
   <h4>Batas Cakupan</h4><p>Parameter kinerja metrologi dasar; kalibrasi laboratorium dimensi milik rumpun Metrologi.</p>
-  <h4>Keterkaitan</h4><p>Dipakai pada seluruh spesifikasi Bab 2 hingga Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada seluruh spesifikasi Bab 2 hingga Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Membeli sensor mahal hanya berpatokan pada angka resolusi terbesar di brosur tanpa memeriksa linearitas.</p>
   </details>
   <details>
@@ -53,7 +53,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Histeresis (%) = (|y_maju − y_mundur|_max / FS) × 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Sensor linier 0–100 mm yang membaca 50,12 mm saat maju dan 50,06 mm saat mundur memiliki histeresis 0,06 mm (0,06% FS). Latihan: mengapa sensor non-kontak seperti LVDT hampir bebas histeresis mekanis?</p>
   <h4>Batas Cakupan</h4><p>Evaluasi karakteristik statis sensor posisi.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke perlindungan pemasangan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perlindungan pemasangan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan backlash ulir leadscrew ketika memasang encoder hanya di ujung poros motor.</p>
   </details>
   <details>
@@ -93,7 +93,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung tegangan keluaran proporsional terhadap perpindahan sumbu wiper sepanjang elemen resistif.</p>
   <h4>Poin bahasan</h4><p>Potensiometer linier atau putar bekerja seperti pembagi tegangan variabel. Tegangan eksitasi DC (mis. 5 V atau 10 V) dipasang di kedua ujung jalur resistif, dan kontak geser (wiper) mengambil tegangan sebanding dengan posisi mekanisnya.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk resistansi total R_T dan posisi fraksional x/L, tegangan keluaran ideal V_out = V_in · (x / L) pada beban berimpedansi tinggi (Doebelin, 2003).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk resistansi total R_T dan posisi fraksional x/L, tegangan keluaran ideal V_out = V_ex · (x / L_max), dengan V_ex tegangan eksitasi (V), x perpindahan (mm), dan L_max langkah penuh (mm) pada beban berimpedansi tinggi (Doebelin, 2003).</p>
   <h4>Rumus &amp; prosedur</h4><p>V_out = V_ex · (x / L_max) (tanpa efek pembebanan).</p>
   <h4>Contoh &amp; latihan</h4><p>Potensiometer linier langkah 200 mm disuplai 10 VDC menghasilkan 3,5 V tepat pada posisi x = 70 mm. Latihan: hitung posisi x bila V_out terbaca 8,25 V.</p>
   <h4>Batas Cakupan</h4><p>Sensor resistif dasar; efek pembebanan detail tingkat rangkaian dibahas di Bidang 04 Kelistrikan.</p>
@@ -110,7 +110,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Wirewound: resolusi terbatas lilitan, murah; Conductive plastic: resolusi kontinu, umur 10⁷–10⁸ gerakan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk pengendalian posisi katup proporsional halus, potensiometer plastik konduktif mencegah lonjakan sinyal mikro yang membuat katup bergetar. Latihan: mengapa debu dan kelembapan mempercepat noise loncat pada kontak wiper?</p>
   <h4>Batas Cakupan</h4><p>Seleksi material elemen kontak.</p>
-  <h4>Keterkaitan</h4><p>Relevan untuk perawatan keausan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Relevan untuk perawatan keausan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai potensiometer audio karbon biasa untuk umpan balik posisi mesin industri.</p>
   </details>
   <details>
@@ -123,7 +123,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kecepatan tarik dan sudut miring maksimum kabel harus dibatasi sesuai katalog agar pegas tidak melompat keluar jalur.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk mengukur tinggi angkat forklift hingga 4 m, sensor draw-wire kompak di tiang mast jauh lebih praktis daripada memasang batang LVDT sepanjang 4 m. Latihan: sebutkan bahaya melepaskan ujung kabel tarik secara mendadak (<em>snap-back</em>).</p>
   <h4>Batas Cakupan</h4><p>Varian sensor langkah panjang ekonomis.</p>
-  <h4>Keterkaitan</h4><p>Alternatif bagi sensor magnetostrictive Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Alternatif bagi sensor magnetostrictive Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan kabel baja ditarik menyamping tajam sehingga bergesekan mengikis bibir keluar bodi sensor.</p>
   </details>
   <details>
@@ -134,9 +134,9 @@
   <h4>Poin bahasan</h4><p>Ketika sinyal wiper masuk ke input analog berimpedansi terlalu kecil, sebagian arus bocor melewati beban sehingga membelokkan garis lurus keluaran ke bawah. Gunakan rasio impedansi masuk minimal 100 kali resistansi potensiometer.</p>
   <h4>Definisi &amp; notasi</h4><p>Loading error maksimum terjadi di sekitar x/L ≈ 0,67 dengan besar proporsional terhadap rasio R_pot / R_load (Doebelin, 2003).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan praktis: R_input_PLC ≥ 100 · R_pot (mis. R_pot = 5 kΩ → R_in ≥ 500 kΩ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Potensiometer 10 kΩ yang disambung ke input multimeter/PLC berimpedansi hanya 50 kΩ mengalami deviasi melengkung hingga 3% di tengah langkah. Latihan: sebutkan solusi cepat untuk menghilangkan loading error tanpa mengganti potensiometer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Potensiometer 10 kΩ yang disambung ke input multimeter/PLC berimpedansi hanya 50 kΩ mengalami deviasi melengkung hingga ≈ 3,6% di tengah langkah (R_eff = 10 kΩ || 50 kΩ; V_out/V_ex ≈ 0,464 alih-alih 0,500), sedangkan dengan R_in = 1 MΩ deviasi turun ke kurang dari 0,2%. Latihan: sebutkan solusi cepat untuk menghilangkan loading error tanpa mengganti potensiometer.</p>
   <h4>Batas Cakupan</h4><p>Pencegahan kesalahan antarmuka dasar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengira tegangan keluaran 0–10 V dari potensiometer tetap linear bila langsung disambung ke beban arus rendah.</p>
   </details>
   <details>
@@ -149,7 +149,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tanda wajib ganti: muncul jarum grafik &#x27;spike&#x27; tajam atau hysteresis membesar di zona kerja normal.</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin injeksi plastik tua sering beralih dari potensiometer linier ke transduser magnetostrictive atau LVDT agar bebas noise sinyal selama bertahun-tahun. Latihan: mengapa area aus potensiometer biasanya hanya terkumpul di satu segmen pendek langkah?</p>
   <h4>Batas Cakupan</h4><p>Diagnostik keausan dan strategi upgrade.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke teknologi non-kontak Bab 3 hingga Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke teknologi non-kontak Bab 3 hingga Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menambah filter damping besar di PLC untuk menyembunyikan lonjakan noise potensiometer yang sudah aus.</p>
   </details>
 </details>
@@ -180,7 +180,7 @@
   <h4>Rumus &amp; prosedur</h4><p>AC-LVDT: tahan suhu sangat ekstrem (−200 hingga +200 °C+); DC-LVDT: mudah dipasang langsung ke 24 VDC PLC.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada uji turbin panas bersuhu 180 °C, dipilih AC-LVDT murni dengan elektronik demodulator dipasang jauh di kabinet ber-AC ruang kontrol. Latihan: mengapa tegangan eksitasi LVDT tidak memakai listrik jala 50 Hz biasa untuk getaran cepat?</p>
   <h4>Batas Cakupan</h4><p>Pilihan AC vs DC-LVDT praktis.</p>
-  <h4>Keterkaitan</h4><p>Terhubung dengan antarmuka sinyal Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Terhubung dengan antarmuka sinyal Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memasang DC-LVDT ber-elektronik internal di dalam oven bersuhu 150 °C hingga papan sirkuitnya rusak.</p>
   </details>
   <details>
@@ -193,7 +193,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Contoh: S = 40 mV/(V·mm), V_ex = 5 Vrms, x = 10 mm → V_out = 2,0 Vrms.</p>
   <h4>Contoh &amp; latihan</h4><p>LVDT ber-sensitivitas 20 mV/(V·mm) dengan eksitasi 3 Vrms menghasilkan keluaran 0,6 Vrms pada pergeseran 10 mm dari nol. Latihan: hitung V_out jika inti bergerak 25 mm pada sensitivitas dan eksitasi yang sama.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan dasar keluaran LVDT.</p>
-  <h4>Keterkaitan</h4><p>Menunjang kalibrasi lapangan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menunjang kalibrasi lapangan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan batas panjang stroke linear dan memaksa membaca jauh di luar rentang kalibrasi linear.</p>
   </details>
   <details>
@@ -206,7 +206,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sudut kecil (±40°), tanpa aus, tahan ekstrem → RVDT; Rotasi penuh 360°/multi-turn → Encoder/Resolver.</p>
   <h4>Contoh &amp; latihan</h4><p>Aktuator kendali sayap pesawat memakai RVDT ganda (redundan) guna memastikan ketahanan terhadap getaran dan suhu tinggi tanpa sikat aus. Latihan: mengapa RVDT tidak cocok untuk mengukur kecepatan putar poros motor 1.500 rpm?</p>
   <h4>Batas Cakupan</h4><p>Pengenalan varian rotasi RVDT.</p>
-  <h4>Keterkaitan</h4><p>Dibandingkan dengan resolver Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan dengan resolver Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memakai RVDT untuk mengukur putaran poros penuh 360 derajat.</p>
   </details>
   <details>
@@ -219,7 +219,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan pasang: batang ekstensi non-magnetik + dudukan bebas momen samping + opsi spring-return (probe) untuk ukur ketebalan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pengukuran ketebalan lembaran kaca di pabrik, LVDT tipe probe berpegas (<em>gauging LVDT</em>) menyentuh lembut permukaan bergerak dengan keterulangan di bawah 1 µm. Latihan: mengapa memakai batang ekstensi baja karbon biasa justru mengacaukan kurva linearitas LVDT?</p>
   <h4>Batas Cakupan</h4><p>Praktik pemasangan mekanis LVDT.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai batang ulir besi feromagnetik untuk memanjangkan inti LVDT.</p>
   </details>
 </details>
@@ -289,7 +289,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aplikasi khas: <em>shaft vibration</em>, <em>axial thrust position</em>, <em>tachometer keyphasor</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Probe aksial berjarak nominal 1,5 mm pada turbin uap memicu alarm jika poros bergeser lebih dari ±0,4 mm akibat keausan thrust bearing. Latihan: sebutkan alasan minyak oli tipis di celah probe tidak mengganggu bacaan eddy current.</p>
   <h4>Batas Cakupan</h4><p>Pengenalan aplikasi industri berkecepatan tinggi.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan ke bahasan sensor Hall Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan ke bahasan sensor Hall Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan run-out mekanis atau sisa magnetisme poros (<em>electrical runout</em>) yang menimbulkan bacaan getaran palsu.</p>
   </details>
 </details>
@@ -333,7 +333,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lingkungan ideal: ruang bersih, lab metrologi, mesin kering; Hindari: cipratan air, oli, debu berat.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada ruang uji bersih ber-AC dengan kelembapan konstan 45% RH, sensor kapasitif menjaga stabilitas puluhan nanometer sepanjang hari. Latihan: jika harus mengukur jarak poros di ruang penuh kabut oli, pilih kapasitif atau eddy current?</p>
   <h4>Batas Cakupan</h4><p>Batasan operasional lingkungan.</p>
-  <h4>Keterkaitan</h4><p>Membantu seleksi tabel Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Membantu seleksi tabel Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan sensor kapasitif selalu lebih baik daripada eddy current tanpa mengecek kebersihan lingkungan.</p>
   </details>
   <details>
@@ -346,7 +346,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hasil: rentang linear lebih lebar dan kebal terhadap keberadaan objek liar di samping probe.</p>
   <h4>Contoh &amp; latihan</h4><p>Probe kapasitif presisi tiga-terminal selalu menyertakan selubung pelindung aktif hingga ke kabel koaksial agar kapasitansi kabel panjang tidak menenggelamkan sinyal mikro. Latihan: mengapa kabel sensor kapasitif presisi tidak boleh dipotong atau disambung sembarangan?</p>
   <h4>Batas Cakupan</h4><p>Konsep desain dasar probe kapasitif.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pembahasan instalasi Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan instalasi Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menyambung kabel sensor kapasitif presisi memakai terminal blok sekrup biasa.</p>
   </details>
   <details>
@@ -403,7 +403,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Syarat jarak minimum antar magnet agar pulsa pantul tidak saling tumpang tindih (umum ~50–75 mm).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada tangki bahan bakar, satu probe magnetostrictive vertikal dengan dua pelampung magnetik membaca sekaligus tinggi permukaan bensin di atas dan tinggi lapisan air endapan di dasar tangki. Latihan: sebutkan manfaat fitur ini pada pemantauan dua piston berhadapan.</p>
   <h4>Batas Cakupan</h4><p>Fitur khusus efisiensi sistem.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke perbandingan laser/optik di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perbandingan laser/optik di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan dua cincin magnet terlalu rapat sehingga elektronik hanya menangkap satu pulsa gabungan.</p>
   </details>
   <details>
@@ -429,7 +429,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1–50 mm → LVDT; Langkah 200–3.000 mm berat → Magnetostrictive; Murah/ringan → String Pot.</p>
   <h4>Contoh &amp; latihan</h4><p>Pabrik baja mengganti potensiometer geser 1.200 mm di silinder rol penggulung dengan magnetostrictive yang langsung bertahan lebih dari 7 tahun tanpa drift. Latihan: sebutkan dua keuntungan magnetostrictive dibanding string pot di area berlumpur.</p>
   <h4>Batas Cakupan</h4><p>Panduan seleksi rentang langkah.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi matriks seleksi Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi matriks seleksi Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Memilih sensor LVDT langkah 1.500 mm yang sangat mahal dan rapuh daripada magnetostrictive.</p>
   </details>
 </details>
@@ -473,7 +473,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kecepatan (RPM) = (f_pulsa × 60) / N_gigi.</p>
   <h4>Contoh &amp; latihan</h4><p>Roda gigi 60 gigi yang menghasilkan frekuensi pulsa 1.500 Hz berputar pada kecepatan (1.500 × 60) / 60 = 1.500 RPM. Latihan: hitung RPM apabila roda memiliki 36 gigi dan frekuensi terbaca 720 Hz.</p>
   <h4>Batas Cakupan</h4><p>Aplikasi sensor kecepatan putar non-kontak.</p>
-  <h4>Keterkaitan</h4><p>Dibandingkan dengan tachometer dan encoder Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Dibandingkan dengan tachometer dan encoder Bab 8–10.</p>
   <h4>Kesalahan umum</h4><p>Menganggap sensor magnetik pasif (<em>variable reluctance</em>) tetap menghasilkan sinyal kuat pada putaran 1 RPM.</p>
   </details>
   <details>
@@ -486,7 +486,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sudut θ = atan2(B_y, B_x); resolusi komersial umum 10–14 bit (1.024–16.384 langkah/putaran).</p>
   <h4>Contoh &amp; latihan</h4><p>Sensor sudut Hall 14-bit berbiaya murah banyak menggantikan potensiometer putar di engsel robot edukasi dan kontrol kemudi elektrik kendaraan. Latihan: sebutkan dua keuntungan metode <em>angle-sensing</em> dibanding hanya membaca kekuatan fluks satu sumbu.</p>
   <h4>Batas Cakupan</h4><p>Pengenalan magnetic rotary position sensor.</p>
-  <h4>Keterkaitan</h4><p>Jembatan praktis menuju encoder Bab 9–10.</p>
+  <h4>Keterkaitan</h4><p>Jembatan praktis menuju encoder Bab 8–9.</p>
   <h4>Kesalahan umum</h4><p>Memasang magnet aksial di tengah poros miring/eksentrik yang menimbulkan error sudut siklik besar.</p>
   </details>
   <details>
@@ -543,7 +543,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika dipasang pada leadscrew pitch p (mm/putaran): Δx = p / (4 · PPR).</p>
   <h4>Contoh &amp; latihan</h4><p>Encoder 1.000 PPR dengan decoding 4× menghasilkan 4.000 hitungan/putaran (0,09°/count). Jika memutar leadscrew pitch 5 mm, resolusi liniernya 5 / 4.000 = 0,00125 mm (1,25 µm). Latihan: hitung resolusi linier (mm/count) untuk encoder 500 PPR (4×) pada leadscrew pitch 10 mm.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan resolusi sistem gerak dasar.</p>
-  <h4>Keterkaitan</h4><p>Penting untuk batas frekuensi PLC Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Penting untuk batas frekuensi PLC Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan istilah PPR dan CPR di katalog vendor yang berbeda konvensi.</p>
   </details>
   <details>
@@ -569,7 +569,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Syarat aman: f_input_HSC ≥ 1,25 · f_max (atau ≥ 4× bila menghitung mode 4×).</p>
   <h4>Contoh &amp; latihan</h4><p>Encoder 2.500 PPR berputar 3.000 RPM menghasilkan f_max = (2.500 × 3.000)/60 = 125 kHz (500 kHz pada decoding 4×) — wajib memakai kartu HSC/servo drive khusus. Latihan: hitung f_max untuk encoder 1.000 PPR pada 1.800 RPM.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan kecocokan kecepatan antarmuka.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke output Line Driver RS-422 Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke output Line Driver RS-422 Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memasang encoder 2.000 PPR pada motor 1.500 RPM langsung ke input DI standar PLC.</p>
   </details>
   <details>
@@ -639,7 +639,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Parallel: 15+ kabel (hindari pada desain baru); SSI/BiSS: 4–6 kabel diferensial; Fieldbus: 1 kabel jaringan.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengganti encoder paralel 16-kawat dengan versi SSI 6-kawat memangkas ukuran drag chain dan risiko satu kabel putus melumpuhkan nilai posisi. Latihan: sebutkan satu keunggulan antarmuka BiSS-C dibanding SSI standar satu arah.</p>
   <h4>Batas Cakupan</h4><p>Ringkasan antarmuka digital absolut; rancangan logika elektronik dibahas di Bidang 04 Kelistrikan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pembahasan sinyal Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pembahasan sinyal Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan batas panjang kabel terhadap kecepatan clock SSI (frekuensi terlalu tinggi memicu error bit).</p>
   </details>
   <details>
@@ -707,9 +707,9 @@
   <h4>Poin bahasan</h4><p>Encoder rotari dapat dipasang pada roda ukur berlingkar tepat (mis. keliling 200 mm atau 500 mm) yang menekan lembut permukaan lembaran bergerak. Setiap putaran roda langsung mewakili jarak tempuh linier tetap.</p>
   <h4>Definisi &amp; notasi</h4><p>Jarak tempuh L = (Jumlah_count / CPR) · π · D_roda (Alciatore &amp; Histand, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Contoh: roda keliling 500 mm dengan encoder 500 PPR = 1 mm per pulsa kanal A (0,25 mm pada decoding 4×).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada mesin pemotong kertas rol, keausan karet roda ukur sebesar 1 mm diameter menurunkan keliling sekitar 0,6% sehingga menimbulkan selisih panjang 6 mm tiap 1 meter potongan. Latihan: sebutkan penyebab error terbesar pada sistem roda ukur selain keausan karet.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada mesin pemotong kertas rol, keausan karet roda ukur sebesar 1 mm pada roda ukur keliling 500 mm (D ≈ 159,2 mm) menurunkan keliling sekitar 0,63% sehingga menimbulkan selisih panjang ≈ 6,3 mm tiap 1 meter potongan. Latihan: sebutkan penyebab error terbesar pada sistem roda ukur selain keausan karet.</p>
   <h4>Batas Cakupan</h4><p>Aplikasi praktis encoder rotari untuk gerak linier.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8 dengan aplikasi industri Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8 dengan aplikasi industri Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan permukaan roda baja licin yang mudah tergelincir (<em>slip</em>) di atas film plastik.</p>
   </details>
   <details>
@@ -722,7 +722,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Aturan pasang: dilarang memukul poros encoder dengan palu; kencangkan baut set-screw rata pada bidang D-flat poros.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah encoder 2.000 PPR yang dipasang memakai selang karet biasa sebagai kopling darurat meleset sudut karena karet terpelintir elastis saat percepatan cepat. Latihan: sebutkan fungsi lengan penahan torsi (<em>torque arm</em>) pada encoder tipe hollow-shaft.</p>
   <h4>Batas Cakupan</h4><p>Praktik pemasangan mekanis rotari.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke perlindungan lingkungan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke perlindungan lingkungan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai kopling plastik kendur atau selang karet untuk encoder kontrol posisi presisi.</p>
   </details>
 </details>
@@ -792,7 +792,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Cek uji nyata: uji sensor langsung dengan sampel warna paling gelap dan paling mengkilap di produksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada derek pabrik, memasang pelat reflektor retro-reflektif putih di ujung target menjamin pantulan kuat hingga 100 m meski lingkungan sedikit berdebu. Latihan: sebutkan alasan warna hitam matte jauh lebih sulit dideteksi laser daripada warna putih matte.</p>
   <h4>Batas Cakupan</h4><p>Praktik lapangan sensor optik.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke proteksi lingkungan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke proteksi lingkungan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menguji sensor laser hanya menggunakan kertas putih bersih saat uji meja padahal produk aslinya karet hitam.</p>
   </details>
 </details>
@@ -1182,7 +1182,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih encoder untuk sinkronisasi kecepatan dan posisi meja konveyor sepanjang 10 m pada 2.400 RPM.</p>
   <h4>Poin bahasan</h4><p>Kebutuhan: motor 2.400 RPM, kontrol servo presisi tanpa kehilangan posisi, lingkungan berdebu kayu sedang, kabel menuju kabinet 15 m. Pilihan tepat: <strong>encoder magnetik RS-422 diferensial</strong> (atau absolut multi-turn jika dilarang homing pasca-mati listrik) ber-rating IP65.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada 2.400 RPM dan 1.000 PPR, frekuensi pulsa mencapai 40 kHz sehingga antarmuka RS-422 sangat tahan derau pada jarak 15 m (Alciatore &amp; Histand, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sinyal diferensial RS-422 membatalkan derau mode bersama pada jarak kabel menengah-panjang dengan laju pulsa tinggi (Alciatore &amp; Histand, 2018).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek: kopling fleksibel bellow, kabel drag chain twisted-shielded, ground satu sisi di kabinet.</p>
   <h4>Contoh &amp; latihan</h4><p>Pemilihan encoder magnetik tersegel menghindari gangguan debu kayu halus yang sebelumnya sering menutupi piringan optik kaca. Latihan: hitung frekuensi pulsa puncak (Hz) jika resolusi dipilih 2.000 PPR pada 2.400 RPM.</p>
   <h4>Batas Cakupan</h4><p>Studi kasus sumbu rotasi motor.</p>
