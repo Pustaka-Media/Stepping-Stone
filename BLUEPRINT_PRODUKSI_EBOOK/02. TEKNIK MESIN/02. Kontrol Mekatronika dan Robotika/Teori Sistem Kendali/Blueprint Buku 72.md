@@ -295,7 +295,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 5: Kasus Khusus 2: Seluruh Baris Nol (<em>Zero Row</em>)</h2></summary>
+<summary><h2>Bab 5: Kasus Khusus 2: Seluruh Baris Nol (Zero Row)</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas baris nol penuh yang menandakan adanya akar simetris terhadap titik asal, termasuk pole sumbu imajiner <code>±jω</code>.</p>
   <details>
   <summary><h3>A. Arti Fisis dan Geometris Baris Nol Penuh</h3></summary>
@@ -692,7 +692,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mempercepat perhitungan manual karena separuh bawah bidang-s merupakan cermin sempurna dari separuh atas.</p>
   <h4>Poin bahasan</h4><p>Untuk sistem dengan koefisien riil, apabila pole atas <code>−α + jβ</code> memiliki sudut keluar <code>+θ_d</code>, maka pasangan konjugatnya <code>−α − jβ</code> selalu memiliki sudut keluar <strong><code>−θ_d</code></strong> secara eksak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sifat simetri cermin terhadap sumbu riil memastikan <code>θ_d(p<em>) = −θ_d(p)</code> dan <code>θ_a(z</em>) = −θ_a(z)</code> (Franklin et al., 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat simetri cermin terhadap sumbu riil memastikan <code>θ_d(conj(p)) = −θ_d(p)</code> dan <code>θ_a(conj(z)) = −θ_a(z)</code> (Franklin et al., 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung <code>θ_d = +135°</code> untuk <code>p₁ = −1 + j2</code>. 2. Tanpa hitung ulang, tetapkan <code>θ_d = −135°</code> untuk <code>p₂ = −1 − j2</code>.</p>
   <h4>Contoh &amp; latihan</h4><p>Penghematan separuh langkah hitung ini sekaligus berfungsi sebagai kontrol mutu visual ketika memverifikasi sketsa komputer. Latihan: cek simetri kurva saat <code>θ_d = 180°</code> (lurus mendatar ke kiri).</p>
   <h4>Batas Cakupan</h4><p>Aturan percepatan sketsa lokal.</p>
