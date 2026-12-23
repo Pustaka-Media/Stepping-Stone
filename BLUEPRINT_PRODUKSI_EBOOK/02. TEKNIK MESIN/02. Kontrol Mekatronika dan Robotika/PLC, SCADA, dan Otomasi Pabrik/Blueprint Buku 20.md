@@ -73,7 +73,7 @@
   <p><strong>Catatan:</strong> Orientasi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan peran tiap protokol utama (Modbus, PROFINET, EtherNet/IP, EtherCAT, HART, OPC UA) secara adil.</p>
-  <h4>Poin bahasan</h4><p>Peta ekosistem vendor (Siemens/PROFINET, Rockwell/EtherNet-IP, Beckhoff/EtherCAT, multi-vendor/Modbus &amp;amp; OPC UA); batasan keamanan siber (Buku 22).</p>
+  <h4>Poin bahasan</h4><p>Peta ekosistem vendor (Siemens/PROFINET, Rockwell/EtherNet-IP, Beckhoff/EtherCAT, multi-vendor/Modbus &amp; OPC UA); batasan keamanan siber (Buku 22).</p>
   <h4>Definisi &amp; notasi</h4><p>Interoperabilitas: kemampuan perangkat dari merek berbeda bertukar data bermakna menggunakan standar terbuka bersama.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan protokol fieldbus real-time di dalam mesin dan OPC UA atau gateway untuk integrasi lintas merek ke SCADA/MES.</p>
   <h4>Contoh &amp; latihan</h4><p>Sel mesin memakai EtherCAT internal lalu mengekspos ringkasan status melalui server OPC UA ke SCADA pabrik. Latihan: pasangkan 4 protokol utama dengan ekosistem utamanya.</p>
@@ -194,9 +194,9 @@
   <h4>Poin bahasan</h4><p>Big-endian byte order pada Modbus; variasi urutan word (ABCD, CDAB, BADC, DCBA) antar merek sensor; skala bilangan bulat (mis. x10).</p>
   <h4>Definisi &amp; notasi</h4><p>Word Swap (CDAB): pertukaran posisi register tinggi dan register rendah ketika dua perangkat memakai urutan word 32-bit berbeda.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika nilai suhu float terbaca 1.2e+32 padahal seharusnya 25,4 C, uji pertukaran word (ABCD ke CDAB).</p>
-  <h4>Contoh &amp; latihan</h4><p>Power meter mengirim daya aktif sebagai IEEE 754 float 32-bit dalam format CDAB pada register 40100-40101. Latihan: gabungkan dua register HEX 0x41CB dan 0x3333 menjadi nilai float perkiraan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pasangan register CDAB (reg rendah 0x0000, reg tinggi 0x41CC) ditukar menjadi ABCD 0x41CC0000 yang bernilai IEEE-754 float tepat 25,5. Latihan: gabungkan dua register HEX 0x41CB dan 0x3333 menjadi nilai float perkiraan (kunci: ~25,4).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup aritmatika floating-point tingkat bit IEEE 754 penuh.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kunci keberhasilan integrasi meteran energi dan sensor pintar. Sumber: Modbus Specification V1.1b3; John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kunci keberhasilan integrasi meteran energi dan sensor pintar. Sumber: Modbus Specification V1.1b3; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>E. Kode Exception Modbus dan Mekanisme Validasi CRC-16</h3></summary>
@@ -236,7 +236,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pindah state hanya ketika `bDone OR bError`; tambahkan delay kecil sebelum mengulang perangkat yang sedang offline.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika Slave 3 sedang mati, polling engine menandainya offline setelah 3 kali gagal lalu tetap melayani Slave 1, 2, dan 4 dengan normal. Latihan: gambar diagram FSM 5 state untuk 4 perangkat.</p>
   <h4>Batas Cakupan</h4><p>Berbeda dengan protokol siklik otomatis seperti PROFINET IO yang ditangani hardware.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan prinsip FSM dan modularitas POU dari Buku 18. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan prinsip FSM dan modularitas POU dari Buku 18. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>C. Optimasi Blok Baca (Grouping) dan Jeda Komunikasi</h3></summary>
@@ -251,7 +251,7 @@
   <h4>Keterkaitan</h4><p>Menghubungkan teori poll cycle Bab 1D dengan kode nyata. Sumber: Modbus Specification V1.1b3.</p>
   </details>
   <details>
-  <summary><h3>D. Menulis Perintah Aman (Write on Change &amp;amp; Heartbeat)</h3></summary>
+  <summary><h3>D. Menulis Perintah Aman (Write on Change &amp; Heartbeat)</h3></summary>
   <p><strong>Catatan:</strong> Keandalan</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah keausan EEPROM perangkat lapangan akibat penulisan register setpoint berulang tiap siklus.</p>
@@ -322,7 +322,7 @@
   <h4>Tujuan</h4><p>Memilih kelas komunikasi PROFINET sesuai kebutuhan waktu siklus aplikasi.</p>
   <h4>Poin bahasan</h4><p>Non-Real-Time (TCP/IP untuk konfigurasi/web); Real-Time (RT, layer-2 langsung, ~1-10 ms); Isochronous Real-Time (IRT, sinkronisasi gerak &amp;lt; 1 ms).</p>
   <h4>Definisi &amp; notasi</h4><p>RT (Real-Time): melewati tumpukan TCP/IP untuk data I/O siklik sehingga latensi jauh lebih rendah dan deterministik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan RT untuk I/O umum &amp;amp; VFD; gunakan IRT hanya untuk kontrol gerak tersinkronisasi tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan RT untuk I/O umum &amp; VFD; gunakan IRT hanya untuk kontrol gerak tersinkronisasi tinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Lini pengisian botol memakai RT 4 ms untuk seluruh remote I/O dan katup, sementara sumbu sinkronisasi cam memakai IRT 1 ms. Latihan: pasangkan 4 aplikasi ke NRT, RT, atau IRT.</p>
   <h4>Batas Cakupan</h4><p>Detail mekanisme TSN dan scheduling switch ASIC berada di luar cakupan pengantar.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan konsep determinisme Bab 1C ke implementasi nyata. Sumber: IEC 61158; Bolton (2015), ed. ke-6, Bab 8.</p>
@@ -375,7 +375,7 @@
   <h4>Poin bahasan</h4><p>Pemilihan RPI sesuai jenis perangkat; file EDS (Electronic Data Sheet); perbedaan Unicast vs Multicast (IGMP Snooping).</p>
   <h4>Definisi &amp; notasi</h4><p>RPI (Requested Packet Interval): periode waktu yang diminta pengendali agar perangkat mengirimkan pembaruan data I/O secara berkala.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan mode Unicast bila tersedia atau aktifkan IGMP Snooping pada switch managed agar trafik multicast tidak membanjiri seluruh port.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tanpa IGMP Snooping, trafik multicast I/O membanjiri port HMI dan kamera inspeksi yang tidak memerlukannya. Latihan: hitung laju paket per detik jika RPI = 5 ms.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada RPI = 10 ms untuk 1 koneksi I/O, laju paket adalah 1 / 0,01 s = 100 paket/detik (atau 200 paket/detik dua arah; untuk 10 perangkat = 2.000 paket/detik). Latihan: hitung laju paket per detik jika RPI = 5 ms (kunci: 200 paket/detik per arah).</p>
   <h4>Batas Cakupan</h4><p>Konfigurasi switch tingkat lanjut berada di luar cakupan Buku 20.</p>
   <h4>Keterkaitan</h4><p>Menjembatani ke pembahasan switch dan segmentasi Bab 9. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
@@ -401,7 +401,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan Modbus TCP untuk integrasi sederhana/meteran; PROFINET/EtherNet-IP untuk kontrol pabrik umum; EtherCAT untuk mesin sinkronisasi cepat.</p>
   <h4>Contoh &amp; latihan</h4><p>Satu pabrik dapat memiliki EtherCAT di dalam mesin presisi, PROFINET antar panel lini, dan Modbus TCP ke panel genset. Latihan: pilih protokol terbaik untuk 4 skenario mesin baru.</p>
   <h4>Batas Cakupan</h4><p>Pertimbangan biaya lisensi spesifik proyek harus dicek per vendor.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh fieldbus Ethernet Bab 3-6 sebelum masuk HART &amp;amp; OPC UA. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh fieldbus Ethernet Bab 3-6 sebelum masuk HART &amp; OPC UA. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
   <summary><h3>E. Strategi Gateway Lintas Protokol</h3></summary>
@@ -645,7 +645,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika `bMeterCommOK[i] = FALSE`, tahan nilai energi terakhir dan kirim status kualitas `Bad` ke SCADA.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika panel sub-distribusi nomor 5 dimatikan, meteran 1-4 dan 6-8 tetap terbarui normal setiap detik. Latihan: buat logika jeda tunggu 10 s untuk meteran yang sudah dinyatakan offline.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyeimbangan beban otomatis gardu listrik.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan FSM polling Bab 4B dan stale-data guard Bab 4E. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan FSM polling Bab 4B dan stale-data guard Bab 4E. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>D. Verifikasi Kabel Fisik dan Uji Simulasi</h3></summary>
@@ -680,7 +680,7 @@
   <p><strong>Catatan:</strong> Desain</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang komunikasi satu sel produksi yang menggabungkan remote I/O, VFD, dan pelaporan SCADA.</p>
-  <h4>Poin bahasan</h4><p>VLAN 10 (PROFINET IO 4 ms untuk I/O &amp;amp; VFD); server OPC UA PLC pada port 4840; gateway terpisah ke historian.</p>
+  <h4>Poin bahasan</h4><p>VLAN 10 (PROFINET IO 4 ms untuk I/O &amp; VFD); server OPC UA PLC pada port 4840; gateway terpisah ke historian.</p>
   <h4>Definisi &amp; notasi</h4><p>Hybrid Plant Network: memakai protokol real-time deterministik untuk kontrol sel dan protokol semantik OPC UA untuk integrasi vertikal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pisahkan interface Ethernet X1 (I/O lapangan) dan X2 (SCADA/OPC UA) pada CPU PLC bila tersedia.</p>
   <h4>Contoh &amp; latihan</h4><p>Port X1 melayani 6 perangkat PROFINET RT tanpa gangguan saat SCADA mengunduh data tren melalui port X2. Latihan: gambar diagram blok dual-port PLC untuk satu sel pengemasan.</p>
@@ -761,7 +761,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika `iHeartbeatIn == iHeartbeatPrev` selama `T#3S` maka `bPeerAlive := FALSE`.</p>
   <h4>Contoh &amp; latihan</h4><p>Dua PLC lini konveyor saling bertukar heartbeat agar konveyor masuk langsung berhenti jika PLC pengemas mati mendadak. Latihan: tulis 5 baris logika ST pendeteksi heartbeat macet.</p>
   <h4>Batas Cakupan</h4><p>Bukan pengganti sinyal darurat hardwired E-Stop.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan teknik watchdog Buku 18 Bab 16B pada lintas mesin. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik watchdog Buku 18 Bab 16B pada lintas mesin. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
   </details>
   <details>
   <summary><h3>C. Menggunakan Alat Bantu Uji Ringan (Ping, Telnet/Port Check, Modbus Poll)</h3></summary>
@@ -875,7 +875,7 @@
   <h4>Poin bahasan</h4><p>Batas maksimum koneksi TCP/OPC UA CPU; total beban polling Modbus TCP; pemisahan laju update cepat vs lambat.</p>
   <h4>Definisi &amp; notasi</h4><p>Connection Budget: batas atas jumlah sesi komunikasi bersamaan (HMI, SCADA, OPC UA, Modbus TCP) yang mampu ditangani oleh satu CPU PLC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sisakan minimal 25-30% cadangan kapasitas koneksi untuk laptop engineering dan pengembangan masa depan.</p>
-  <h4>Contoh &amp; latihan</h4><p>PLC kelas menengah yang memiliki batas 16 koneksi TCP tidak boleh diserbu 20 klien SCADA/MES langsung; gunakan gateway agregator. Latihan: hitung sisa cadangan koneksi pada proyek 10 klien dari batas 16.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: dari batas 16 koneksi TCP, jika terpakai 12 koneksi maka sisa cadangan = 16 - 12 = 4 koneksi (25% cadangan), sedangkan 20 klien melampaui kapasitas sehingga wajib gateway agregator. Latihan: hitung sisa cadangan koneksi pada proyek 10 klien dari batas 16 (kunci: 6 koneksi atau 37,5%).</p>
   <h4>Batas Cakupan</h4><p>Angka batas koneksi spesifik wajib dicek pada datasheet CPU target.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pertimbangan beban CPU Buku 18-19 ke ranah jaringan. Sumber: IEC 61158; Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
@@ -901,7 +901,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Logika kontrol mesin hanya membaca/menulis `UDT_DriveCmd/Sts`, tidak pernah menyentuh register `%IW`/buffer Modbus langsung.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika pabrik mengganti VFD Modbus RTU lama dengan VFD PROFINET baru, hanya `PRG_CommMapping` yang diperbarui sementara logika konveyor tetap utuh. Latihan: rancang struktur input/output blok adapter VFD.</p>
   <h4>Batas Cakupan</h4><p>Menerapkan pola I/O abstraction yang telah diperkenalkan di Buku 18.</p>
-  <h4>Keterkaitan</h4><p>Menjaga keberlanjutan kode PLC jangka panjang. Sumber: John &amp;amp; Tiegelkamp (2010), ed. ke-2, Bab 3; PLCopen Coding Guidelines v1.0.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keberlanjutan kode PLC jangka panjang. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3; PLCopen Coding Guidelines v1.0.</p>
   </details>
   <details>
   <summary><h3>D. Strategi Migrasi Bertahap dari Serial Lama ke Ethernet</h3></summary>
@@ -920,7 +920,7 @@
   <p><strong>Catatan:</strong> Dokumentasi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun satu paket dokumen jaringan yang mudah dibaca oleh insinyur baru maupun teknisi shift.</p>
-  <h4>Poin bahasan</h4><p>Diagram topologi logis &amp;amp; fisik; IP Plan; daftar VLAN; tabel port TCP/UDP yang digunakan; salinan file deskripsi dan register map.</p>
+  <h4>Poin bahasan</h4><p>Diagram topologi logis &amp; fisik; IP Plan; daftar VLAN; tabel port TCP/UDP yang digunakan; salinan file deskripsi dan register map.</p>
   <h4>Definisi &amp; notasi</h4><p>Network Documentation Pack: bundel dokumen referensi tunggal yang selalu disinkronkan dengan repositori kontrol versi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan simbol dan warna konsisten untuk membedakan kabel serial RS-485, Ethernet I/O, dan Ethernet SCADA/IT.</p>
   <h4>Contoh &amp; latihan</h4><p>Paket dokumentasi jaringan membantu teknisi baru memahami rute komunikasi 4 panel dalam waktu kurang dari 10 menit. Latihan: buat daftar isi 6 dokumen wajib paket jaringan pabrik.</p>
@@ -948,12 +948,12 @@
   <p><strong>Catatan:</strong> Metodologi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menemukan akar masalah komunikasi dengan cepat memakai urutan pemeriksaan lapisan fisik hingga aplikasi.</p>
-  <h4>Poin bahasan</h4><p>Cek daya &amp;amp; LED Link/Activity; cek kabel/konektor; cek alamat IP/Subnet/VLAN; cek Node Address/Device Name; cek port &amp;amp; register/endianness.</p>
+  <h4>Poin bahasan</h4><p>Cek daya &amp; LED Link/Activity; cek kabel/konektor; cek alamat IP/Subnet/VLAN; cek Node Address/Device Name; cek port &amp; register/endianness.</p>
   <h4>Definisi &amp; notasi</h4><p>Bottom-Up Troubleshooting: menyelesaikan pemeriksaan lapisan fisik terlebih dahulu sebelum menghabiskan waktu mengutak-atik kode program.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lebih dari separuh gangguan komunikasi lapangan berasal dari kabel longgar, polaritas terbalik, atau kesalahan konfigurasi alamat dasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Urutan cek sistematis menemukan kabel RJ45 berkarat di switch panel dalam 3 menit tanpa menyentuh program PLC. Latihan: susun diagram alur 5 langkah diagnosis saat status `NO RESPONSE` muncul.</p>
   <h4>Batas Cakupan</h4><p>Wajib mematuhi prosedur keselamatan kerja di dekat panel listrik.</p>
-  <h4>Keterkaitan</h4><p>Merangkum pengalaman Bab 2-12 menjadi metode diagnosis praktis. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Merangkum pengalaman Bab 2-12 menjadi metode diagnosis praktis. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>B. Mengatasi Error Timeout dan Tidak Ada Balasan</h3></summary>
@@ -992,7 +992,7 @@
   <h4>Keterkaitan</h4><p>Menyelesaikan masalah paling sering saat perluasan lini produksi. Sumber: Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
-  <summary><h3>E. Pengantar Analisis Paket Sederhana (Capture &amp;amp; Filter)</h3></summary>
+  <summary><h3>E. Pengantar Analisis Paket Sederhana (Capture &amp; Filter)</h3></summary>
   <p><strong>Catatan:</strong> Alat Bantu</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali cara membaca bukti pertukaran pesan menggunakan filter protokol sederhana (Wireshark).</p>
@@ -1008,62 +1008,62 @@
 <summary><h2>Bab 16: Pola Kesalahan Umum dan Antipattern Jaringan</h2></summary>
 <p><strong>Catatan:</strong> Audit Kualitas</p>
   <details>
-  <summary><h3>A. Menggabungkan Seluruh Perangkat Pabrik dalam Satu Jaringan Datar</h3></summary>
+  <summary><h3>A. Audit Kegagalan Jaringan Datar pada Real-Time Loop</h3></summary>
   <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali bahaya jaringan datar (flat network) tanpa segmentasi VLAN maupun pemisahan OT/IT.</p>
   <h4>Poin bahasan</h4><p>Risiko broadcast storm; kesulitan melacak sumber error; dampak luas satu perangkat bermasalah; risiko keamanan dasar.</p>
   <h4>Definisi &amp; notasi</h4><p>Flat Network Risk: kondisi di mana kamera, printer kantor, PLC, dan remote I/O berada pada satu subnet besar yang sama.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pisahkan minimal menjadi zona I/O Kontrol, zona SCADA/HMI, dan zona IT kantor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Memecah jaringan datar menjadi 3 VLAN segera menstabilkan waktu update PROFINET yang sebelumnya sering drop. Latihan: identifikasi 2 risiko jaringan datar di lini pengemasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Studi audit: saat lalu lintas cetak/kamera melonjak 80 Mbps di jaringan datar tanpa VLAN, jitter paket PROFINET RT 4 ms melonjak hingga 14 ms dan memicu watchdog trip 3 kali/jam. Latihan: analisis mengapa kamera inspeksi wajib dipisah dari kontrol real-time.</p>
   <h4>Batas Cakupan</h4><p>Solusi firewall detail berada di Buku 22.</p>
   <h4>Keterkaitan</h4><p>Mengingatkan kembali manfaat segmentasi Bab 9B. Sumber: NIST SP 800-82 (ringkasan); Petruzella (2023), ed. ke-6, Bab 14.</p>
   </details>
   <details>
-  <summary><h3>B. Menulis Register Modbus Terus-Menerus Tanpa Guard</h3></summary>
+  <summary><h3>B. Konflik Multi-Penulis dan Beban Antrean Write Flooding</h3></summary>
   <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah pemborosan bandwidth dan kerusakan memori perangkat lapangan akibat spam tulis.</p>
   <h4>Poin bahasan</h4><p>Menulis setpoint tiap scan CPU; banjir trafik jaringan; potensi keausan EEPROM; konflik dengan perubahan lokal HMI.</p>
   <h4>Definisi &amp; notasi</h4><p>Write Flooding: mengirim perintah tulis FC06/FC16 berulang kali padahal nilai setpoint tidak pernah berubah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu terapkan pola `write-on-change` atau pemicu tombol perintah dari operator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengubah blok tulis Modbus dari trigger clock 50 ms menjadi write-on-change memangkas utilisasi bus hingga 80%. Latihan: jelaskan efek buruk write flooding pada VFD serial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Audit kasus: PLC dan HMI lokal menulis register setpoint VFD yang sama tanpa prioritas sehingga terjadi race condition dan antrean serial melonjak dari 12% menjadi 95% utilisasi bus. Latihan: rancang aturan pemilik tulis tunggal (single writer) antara PLC dan HMI.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas protokol khusus yang memang menuntut refresh periodik.</p>
   <h4>Keterkaitan</h4><p>Mempertegas praktik aman dari Bab 4D. Sumber: Modbus Specification V1.1b3.</p>
   </details>
   <details>
-  <summary><h3>C. Mengabaikan Timeout, Stale Data, dan Kualitas Sinyal</h3></summary>
+  <summary><h3>C. Dampak Silent Freeze pada Interlock dan Totalisator Produksi</h3></summary>
   <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari bahaya logika kontrol yang terus memproses angka terakhir meski komunikasi sudah mati.</p>
   <h4>Poin bahasan</h4><p>Alarm palsu/terlambat; pompa tetap berputar dengan angka level basi; operator salah mengambil keputusan.</p>
   <h4>Definisi &amp; notasi</h4><p>Silent Freeze: kegagalan tersembunyi ketika angka HMI tampak normal padahal tidak pernah diperbarui sejak sejam lalu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Wajib sertakan `bCommOK` dan timestamp atau heartbeat di setiap blok komunikasi lintas perangkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tanpa deteksi stale data, nilai suhu terakhir 65 C membuat pengendali membiarkan pemanas menyala saat kabel sensor jaringan putus. Latihan: rancang aksi aman untuk 3 kasus stale data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Audit dampak: kegagalan diam (silent freeze) pada flow meter jaringan menahan angka 12,0 L/s selama 15 menit saat pipa kosong sehingga totalisator batch salah mencatat kelebihan 10.800 L produk. Latihan: jelaskan mengapa bit kualitas wajib memutus totalisator saat komunikasi beku.</p>
   <h4>Batas Cakupan</h4><p>Bukan pengganti perangkat proteksi keselamatan keras.</p>
   <h4>Keterkaitan</h4><p>Memperkuat keandalan integrasi dari Bab 4E dan Bab 12B. Sumber: NAMUR NE 43; Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
   <details>
-  <summary><h3>D. Kesalahan Pengalamatan 0-Based vs 1-Based dan Word Swap</h3></summary>
+  <summary><h3>D. Diagnosis Cepat Gejala Salah Peta Register di Lapangan</h3></summary>
   <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah bug pembacaan register yang selalu meleset satu alamat atau menghasilkan nilai float tak masuk akal.</p>
   <h4>Poin bahasan</h4><p>Tabel perbandingan cepat 0-based PDU vs 1-based register; urutan word ABCD vs CDAB; uji titik referensi wajib.</p>
   <h4>Definisi &amp; notasi</h4><p>Offset Confusion: kebingungan antara nomor tabel manusia (`40001`) dan offset paket aktual (`0`).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu catat kedua kolom (Nomor Manual Vendor dan Offset Driver PLC) pada tabel Register Map.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mencatat `40001 (offset 0)` pada lembar kerja mengakhiri kesalahpahaman antara tim elektrikal dan programmer SCADA. Latihan: verifikasi cara menguji apakah perangkat memakai CDAB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Panduan gejala-ke-penyebab: nilai terbaca selalu 0 atau Exception 0x02 mengarah ke off-by-one alamat; nilai float melonjak 1e+32 mengarah ke mismatch urutan word (CDAB vs ABCD); bit status VFD bergeser 1 posisi mengarah ke beda endianness byte. Latihan: hubungkan 3 gejala angka aneh ke dugaan penyebabnya.</p>
   <h4>Batas Cakupan</h4><p>Periksa selalu manual produk terkait.</p>
   <h4>Keterkaitan</h4><p>Mengulas kembali pelajaran kunci Bab 3B dan 3D. Sumber: Modbus Specification V1.1b3.</p>
   </details>
   <details>
-  <summary><h3>E. Tidak Mendokumentasikan Perubahan Lapangan (Configuration Drift)</h3></summary>
+  <summary><h3>E. Prosedur Audit Diff Konfigurasi Switch dan PLC terhadap Arsip Git</h3></summary>
   <p><strong>Catatan:</strong> Antipattern</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari kondisi di mana IP, Slave ID, atau port switch aktual berbeda dari gambar desain.</p>
   <h4>Poin bahasan</h4><p>Bahaya saat penggantian darurat shift malam; keharusan memperbarui IP Plan dan lembar as-built segera setelah perubahan.</p>
   <h4>Definisi &amp; notasi</h4><p>Network Drift: selisih antara topologi/alamat yang berjalan di lantai produksi dan dokumen yang tersimpan di arsip.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jadwalkan verifikasi silang dokumen jaringan minimal setiap kali ada penambahan mesin baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tim pemeliharaan yang rajin memperbarui spreadsheet IP Plan memangkas waktu pemulihan gangguan hingga setengahnya. Latihan: tuliskan 3 aturan disiplin tim untuk menjaga dokumen tetap mutakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Audit berkala: setiap kuartal tim mengekspor konfigurasi switch managed dan daftar tag PLC lalu menjalankan perbandingan diff terhadap arsip Git sehingga 2 perubahan port sementara langsung terdeteksi. Latihan: jadwalkan langkah rekonsiliasi diff konfigurasi triwulanan.</p>
   <h4>Batas Cakupan</h4><p>Bukan sistem manajemen aset IT otomatis.</p>
   <h4>Keterkaitan</h4><p>Menutup evaluasi kesalahan umum sebelum rangkuman Bab 17-18. Sumber: PLCopen Coding Guidelines v1.0.</p>
   </details>
@@ -1076,7 +1076,7 @@
   <p><strong>Catatan:</strong> Referensi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan lembar contekan cepat nomor port jaringan untuk konfigurasi firewall dasar dan troubleshooting.</p>
-  <h4>Poin bahasan</h4><p>Modbus TCP (TCP 502; TLS 802); OPC UA (TCP 4840); EtherNet/IP Explicit (TCP 44818) &amp;amp; Implicit I/O (UDP 2222); PROFINET (Layer-2 RT/IRT + UDP 34964).</p>
+  <h4>Poin bahasan</h4><p>Modbus TCP (TCP 502; TLS 802); OPC UA (TCP 4840); EtherNet/IP Explicit (TCP 44818) &amp; Implicit I/O (UDP 2222); PROFINET (Layer-2 RT/IRT + UDP 34964).</p>
   <h4>Definisi &amp; notasi</h4><p>Well-Known OT Ports: nomor port baku yang digunakan oleh layanan protokol otomasi untuk bertukar data.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar port ini saat menguji konektivitas lapisan transport atau menyusun aturan izin lintas VLAN.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat firewall antar VLAN memblokir akses SCADA ke PLC, teknisi langsung mengecek izin TCP 4840 (OPC UA) atau TCP 502 (Modbus TCP). Latihan: hafalkan 4 port utama protokol Buku 20.</p>
@@ -1096,7 +1096,7 @@
   <h4>Keterkaitan</h4><p>Membantu pengambilan keputusan arsitektur dari Bab 1-11. Sumber: IEC 61158; IEC 62541-1:2025.</p>
   </details>
   <details>
-  <summary><h3>C. Ringkasan File Deskripsi Perangkat Industri</h3></summary>
+  <summary><h3>C. Matriks Perbandingan Overhead &amp; Peran File Deskripsi Lintas Protokol</h3></summary>
   <p><strong>Catatan:</strong> Referensi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan peran dan format file deskripsi perangkat antar ekosistem protokol.</p>
@@ -1108,14 +1108,14 @@
   <h4>Keterkaitan</h4><p>Merangkum disiplin arsip dari Bab 4-6 dan 13D. Sumber: IEC 61158; IEC 61131-9.</p>
   </details>
   <details>
-  <summary><h3>D. Ringkasan Batas Ukuran Paket dan Kapasitas Dasar</h3></summary>
+  <summary><h3>D. Matriks Perbandingan Overhead Frame dan Batas Kapasitas Protokol</h3></summary>
   <p><strong>Catatan:</strong> Referensi</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengingat batasan angka praktis pada transmisi pesan Modbus dan serial RS-485.</p>
   <h4>Poin bahasan</h4><p>Modbus PDU maks 253 byte; RTU ADU maks 256 byte; TCP ADU maks 260 byte; FC03 maks 125 register; FC16 maks 123 register; RS-485 maks 1200 m (baud rendah).</p>
   <h4>Definisi &amp; notasi</h4><p>Protocol Ceiling: batas teknis keras dalam spesifikasi standar yang tidak boleh dilampaui saat merancang blok baca/tulis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu bagi permintaan baca besar menjadi beberapa blok &amp;lt;= 120 register agar aman di seluruh implementasi server.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menghitung bahwa membaca 140 register sekaligus harus dipecah menjadi dua panggilan FC03 (70 + 70 register). Latihan: hitung total byte balasan FC03 untuk 10 register holding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: frame balasan FC03 Modbus RTU untuk 5 register = 1 (Addr) + 1 (FC) + 1 (ByteCount) + 2x5 (data) + 2 (CRC) = 15 byte; sedangkan membaca 140 register wajib dipecah menjadi dua panggilan FC03 (70 + 70 register). Latihan: hitung total byte balasan FC03 RTU untuk 10 register holding (kunci: 25 byte).</p>
   <h4>Batas Cakupan</h4><p>Batas aktual perangkat murah terkadang lebih kecil dari batas maksimum standar.</p>
   <h4>Keterkaitan</h4><p>Merangkum spesifikasi resmi Bab 2-3. Sumber: Modbus Application Protocol Specification V1.1b3.</p>
   </details>
@@ -1142,7 +1142,7 @@
   <h4>Tujuan</h4><p>Menyatukan pemahaman serial RS-485, Modbus, Ethernet real-time, HART gateway, dan OPC UA dalam satu gambaran utuh.</p>
   <h4>Poin bahasan</h4><p>Peran komplementer tiap lapisan (sensorbus, fieldbus, integrasi vertikal semantik); disiplin pemisahan jaringan dan pemantauan.</p>
   <h4>Definisi &amp; notasi</h4><p>Cohesive OT Networking: arsitektur komunikasi yang sederhana, deterministik, terdokumentasi, dan siap dihubungkan ke sistem bisnis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kematangan Jaringan = Pemilihan Protokol Tepat + Topologi &amp;amp; Segmentasi Bersih + Diagnostik Watchdog + Dokumentasi Mutakhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kematangan Jaringan = Pemilihan Protokol Tepat + Topologi &amp; Segmentasi Bersih + Diagnostik Watchdog + Dokumentasi Mutakhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Seluruh tim otomasi memahami mengapa pabrik memakai protokol berbeda di lapisan mesin vs lapisan SCADA/MES. Latihan: jelaskan peta komunikasi pabrik Anda dalam satu paragraf singkat.</p>
   <h4>Batas Cakupan</h4><p>Ringkasan konseptual tanpa menambah standar baru.</p>
   <h4>Keterkaitan</h4><p>Merangkum seluruh Bab 1 hingga Bab 17 Buku 20. Sumber: IEC 61158; IEC 62541-1:2025; Modbus Specification V1.1b3.</p>
@@ -1152,12 +1152,12 @@
   <p><strong>Catatan:</strong> Tata Kelola</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan daftar periksa biner final sebelum jaringan dinyatakan siap mendukung produksi penuh.</p>
-  <h4>Poin bahasan</h4><p>Cek fisik kabel &amp;amp; label; cek terminasi RS-485 (~60 Ohm) atau ring MRP; cek IP Plan bebas konflik; cek heartbeat/stale data; uji cabut kabel; arsip konfigurasi.</p>
+  <h4>Poin bahasan</h4><p>Cek fisik kabel &amp; label; cek terminasi RS-485 (~60 Ohm) atau ring MRP; cek IP Plan bebas konflik; cek heartbeat/stale data; uji cabut kabel; arsip konfigurasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Network Acceptance Gate: daftar verifikasi wajib sebelum serah terima proyek otomasi dari kontraktor ke tim pemeliharaan.</p>
   <h4>Rumus &amp; prosedur</h4><p>100% butir kritis (penamaan/IP unik, terminasi, timeout/safe-state, backup switch/gateway) wajib LULUS.</p>
   <h4>Contoh &amp; latihan</h4><p>Checklist 12 butir ditandatangani pada hari SAT lini pengisian untuk memastikan seluruh koneksi bersih dan teruji. Latihan: adaptasikan checklist untuk satu proyek Modbus TCP di pabrik Anda.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan sertifikasi keamanan siber pihak ketiga.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan standar kualitas seluruh bab Buku 20. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp;amp; 14.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan standar kualitas seluruh bab Buku 20. Sumber: Petruzella (2023), ed. ke-6, Bab 13 &amp; 14.</p>
   </details>
   <details>
   <summary><h3>C. Panduan Ringkas Serah Terima ke Teknisi Pemeliharaan</h3></summary>
@@ -1208,5 +1208,10 @@
 <li>Modbus Organization (2012). <em>MODBUS Application Protocol Specification V1.1b3</em>. https://www.modbus.org/file/secure/modbusprotocolspecification.pdf</li>
 <li>Omron. <em>Outline of OPC UA: The Industrial Interoperability Standard</em>. https://www.ia.omron.com/product/special/sysmac/nx1/opcua.html</li>
 <li>Petruzella, F. D. (2023). <em>Programmable Logic Controllers</em> (ed. ke-6). McGraw-Hill LLC.</li>
+<li>IEC 61131-9. <em>Programmable controllers - Part 9: Single-drop digital communication interface for small sensors and actuators (SDCI / IO-Link)</em>.</li>
+<li>IEC 62541-2. <em>OPC Unified Architecture - Part 2: Security Model</em>.</li>
+<li>IEC 62541-14. <em>OPC Unified Architecture - Part 14: PubSub</em>.</li>
+<li>NAMUR NE 43. <em>Standardization of the Signal Level for the Failure Information of Digital Transmitters</em>.</li>
+<li>NIST SP 800-82. <em>Guide to Operational Technology (OT) Security</em>. National Institute of Standards and Technology.</li>
 <li>PLCopen. <em>PLCopen Logic / IEC 61131-3 &amp; Coding Guidelines v1.0</em>. https://www.plcopen.org/standards/logic/</li>
 </ul>
