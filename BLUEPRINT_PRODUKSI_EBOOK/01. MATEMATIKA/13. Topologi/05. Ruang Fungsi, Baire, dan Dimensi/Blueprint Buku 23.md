@@ -19,13 +19,13 @@
   <p>Memahami intuisi Poincaré: dimensi ditentukan batas pemisah minimal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</li><li>Mulai dari ruang kosong ($\dim=-1$): batas kosong ($\dim=0$), titik diskrit ($\dim=1$), kurva ($\dim=2$).</li><li>$\mathbb{R}$ terpisah oleh $1$ titik ($\dim=1$); $\mathbb{R}^2$ terpisah oleh $S^1$ ($\dim=2$).</li></ul>
+  <ul><li>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</li><li>1. Periksa apakah ruang kosong ($\dim=-1$); 2. Pilih dua titik berbeda dan cari himpunan pemisah tertutup minimal $S$; 3. Evaluasi dimensi $S$ secara induktif untuk menetapkan $\dim(X)=\dim(S)+1$.</li><li>$\mathbb{R}$ terpisah oleh $1$ titik ($\dim=1$); $\mathbb{R}^2$ terpisah oleh $S^1$ ($\dim=2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari ruang kosong ($\dim=-1$): batas kosong ($\dim=0$), titik diskrit ($\dim=1$), kurva ($\dim=2$).</p>
+  <p>1. Periksa apakah ruang kosong ($\dim=-1$); 2. Pilih dua titik berbeda dan cari himpunan pemisah tertutup minimal $S$; 3. Evaluasi dimensi $S$ secara induktif untuk menetapkan $\dim(X)=\dim(S)+1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: $\mathbb{R}$ terpisah oleh $1$ titik ($\dim=1$); $\mathbb{R}^2$ terpisah oleh $S^1$ ($\dim=2$). Latihan: pemisah minimal di silinder $\mathbb{R}\times S^1$.</p>
@@ -927,7 +927,7 @@
   <p>Induksi via inklusi batas relatif $\partial_Y(Y\cap U)\subset Y\cap\partial_X U$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: seluruh subruang $\mathbb{R}^2$ berdimensi $\le 2$. Latihan: buktikan inklusi batas relatif.</p>
+  <p>Contoh: $\dim(S^1\setminus\{(1,0)\})\le\dim(S^1)=1$ dan $\dim(\mathbb{Q}\times\{0\})\le\dim(\mathbb{R}^2)=2$. Latihan: buktikan inklusi batas relatif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pewarisan ke bawah mutlak.</p>
@@ -1547,13 +1547,13 @@
   <p>Memahami homeomorfisma proyeksi vertikal untuk grafik kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</li><li>Tidak mensyaratkan turunan; cukup kontinuitas $f$.</li><li>$y=|x|$ di $\mathbb{R}^2$ tetap lokal-Euklides $1$-dimensi meski tajam di $0$.</li></ul>
+  <ul><li>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</li><li>1. Definisikan $\pi(x,f(x))=x$ dan invers $\sigma(x)=(x,f(x))$; 2. Pastikan $\pi$ kontinu sebagai restriksi proyeksi koordinat; 3. Pastikan $\sigma$ kontinu karena kedua komponennya ($\mathrm{id}$ dan $f$) kontinu.</li><li>$y=|x|$ di $\mathbb{R}^2$ tetap lokal-Euklides $1$-dimensi meski tajam di $0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tidak mensyaratkan turunan; cukup kontinuitas $f$.</p>
+  <p>1. Definisikan $\pi(x,f(x))=x$ dan invers $\sigma(x)=(x,f(x))$; 2. Pastikan $\pi$ kontinu sebagai restriksi proyeksi koordinat; 3. Pastikan $\sigma$ kontinu karena kedua komponennya ($\mathrm{id}$ dan $f$) kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: $y=|x|$ di $\mathbb{R}^2$ tetap lokal-Euklides $1$-dimensi meski tajam di $0$. Latihan: $z=x^2+y^2$ berdimensi $2$.</p>
@@ -1753,13 +1753,13 @@
   <p>Memahami tabel ringkas sifat kunci ruang dimensi rendah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</li><li>Sajikan sejajar dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</li><li>Cantor ($0$, kompak, bukan lokal-Euklides); $S^1$ ($1$, kompak, 1-mfd).</li></ul>
+  <ul><li>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</li><li>1. Tentukan apakah ruang memenuhi metrik separabel; 2. Bandingkan nilai $\operatorname{ind}$, $\operatorname{Ind}$, dan $\dim$ mulai dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</li><li>Cantor ($0$, kompak, bukan lokal-Euklides); $S^1$ ($1$, kompak, 1-mfd).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sajikan sejajar dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</p>
+  <p>1. Tentukan apakah ruang memenuhi metrik separabel; 2. Bandingkan nilai $\operatorname{ind}$, $\operatorname{Ind}$, dan $\dim$ mulai dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Cantor ($0$, kompak, bukan lokal-Euklides); $S^1$ ($1$, kompak, 1-mfd). Latihan: tambah $[0,1)$ dan angka 8.</p>
@@ -1961,7 +1961,7 @@
   <p>Wajib periksa injektivitas dan kontinuitas invers.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\dim([0,1])=1<2=\dim([0,1]^2)$. Latihan: syarat bijeksi kontinu kompak-Hausdorff menjadi homeomorfisma.</p>
+  <p>Contoh: kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ surjektif kontinu tetapi gagal injektif (ada titik dikunjungi $\ge 3$ kali), sehingga tidak melanggar $\dim([0,1])=1<2=\dim([0,1]^2)$. Latihan: syarat bijeksi kontinu kompak-Hausdorff menjadi homeomorfisma.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas peta kontinu biasa.</p>
@@ -3027,7 +3027,7 @@
   <p>Cek apakah subruang yang dikuncupkan kompak sebelum mengklaim sifat manifold.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lingkungan titik rekat memuat pita tak terbatas. Latihan: bandingkan dengan $[0,1]\times\{0\}$.</p>
+  <p>Contoh: lingkungan titik rekat memuat pita terbuka $|y|<\varepsilon/(1+x^2)$ yang tetap memanjang tak terbatas sepanjang sumbu-$x$, sehingga gagal memiliki basis lingkungan kompak terhitung. Latihan: bandingkan dengan $[0,1]\times\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bahaya kuotien tak kompak.</p>
@@ -3143,6 +3143,6 @@
   <li>Hurewicz, W., &amp; Wallman, H. (1948). <em>Dimension Theory</em>. Princeton University Press.</li>
   <li>Engelking, R. (1978). <em>Dimension Theory</em>. North-Holland. <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>.</li>
   <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed., &sect;50). Prentice Hall.</li>
-  <li>Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds. <em>Invariance of domain</em> (Brouwer, 1912). .</li>
+  <li>Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds. <em>Invariance of domain</em> (Brouwer, 1912).</li>
   <li>Tao, T. (2011). <em>Brouwer&rsquo;s fixed point and invariance of domain theorems, and Hilbert&rsquo;s fifth problem</em>. <a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>.</li>
 </ul>
