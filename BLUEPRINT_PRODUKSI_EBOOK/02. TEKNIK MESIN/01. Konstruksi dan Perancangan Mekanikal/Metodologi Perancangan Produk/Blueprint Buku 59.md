@@ -524,7 +524,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan konflik sasaran antarfungsi dan menyelesaikannya melalui analisis trade-off dua variabel (massa dan biaya) berbasis batas teknis defleksi yang terukur.</p>
   <h4>Poin bahasan</h4>
-  <p>Konflik dapat timbul ketika pemasaran mengutamakan fitur dan waktu peluncuran, manufaktur menekankan kemudahan proses, kualitas menuntut kendali risiko, dan rantai pasok mempertimbangkan ketersediaan bahan. Tim sebaiknya merumuskan kriteria yang disepakati, mengumpulkan data dengan satuan dan sumber yang jelas, serta membandingkan alternatif sebelum menetapkan keputusan. Pembobotan membantu memperlihatkan kompromi, sedangkan batas keselamatan, regulasi, dan persyaratan wajib harus dipenuhi terlebih dahulu (Ulrich dkk., 2020).</p>
+  <p>Konflik dapat timbul ketika pemasaran mengutamakan fitur dan waktu peluncuran, manufaktur menekankan kemudahan proses, kualitas menuntut kendali risiko, dan rantai pasok mempertimbangkan ketersediaan bahan. Tim sebaiknya merumuskan kriteria yang disepakati, mengumpulkan data dengan satuan dan sumber yang jelas, serta membandingkan alternatif sebelum menetapkan keputusan. Analisis trade-off dua variabel (massa dan biaya) terhadap batas defleksi membantu memperlihatkan kompromi, sedangkan batas keselamatan, regulasi, dan persyaratan wajib harus dipenuhi terlebih dahulu (Ulrich dkk., 2020).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>t = tebal dinding (mm); m = massa komponen (kg); B = biaya produksi per unit (Rp); δ = defleksi aktual akibat beban desain (mm); δ_izin = batas defleksi maksimum yang diperbolehkan (mm); Δm = selisih massa terhadap desain awal (kg); ΔB = selisih biaya terhadap desain awal (Rp).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -532,7 +532,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: konflik antara tim desain (menginginkan dinding aluminium 4,0 mm bermassa 2,4 kg) dan tim biaya (menginginkan dinding 2,5 mm bermassa 1,5 kg seharga Rp150.000 dibanding Rp240.000) diselesaikan melalui analisis trade-off dua variabel terhadap uji defleksi. Pengukuran menunjukkan tebal 3,0 mm menghasilkan massa 1,8 kg (hemat 0,6 kg dari desain awal), biaya Rp180.000 (hemat Rp60.000 per unit), dan defleksi 0,42 mm di bawah batas izin 0,50 mm. Latihan: hitung persentase penghematan massa dan biaya tahunan untuk produksi 2.000 unit bila tebal dinding diturunkan dari 5,0 mm (Rp300.000) menjadi 3,5 mm (Rp210.000) sambil tetap memenuhi batas defleksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Contoh memakai skala penilaian ilustratif dan tidak menggantikan pengujian, analisis keselamatan, atau pemenuhan regulasi. Metode pengumpulan Voice of Customer mendalam dan House of Quality berada di luar cakupan bab ini.</p>
+  <p>Contoh mengasumsikan kondisi pembebanan statis dan biaya unit konstan pada satu komponen, tanpa menggantikan pengujian prototipe atau analisis kelelahan/keselamatan menyeluruh.</p>
   <h4>Keterkaitan</h4>
   <p>Penyelesaian konflik memanfaatkan catatan keputusan dan pembagian wewenang yang dibahas pada Subbab C. Keputusan lintas fungsi yang cepat dan berbasis bukti mendukung rekayasa serempak pada Subbab E.</p>
   <h4>Kesalahan umum</h4>
@@ -1454,7 +1454,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: sebuah mesin pemotong memiliki waktu henti total t = 0,25 s sejak tirai cahaya terputus. Menggunakan kecepatan uluran tangan standar v = 1,6 m/s (1.600 mm/s), jarak aman minimum pelindung adalah S_min = v × t + C = 1.600 × 0,25 + 100 = 500 mm (dengan kelonggaran penetrasi C = 100 mm). Desain awal menempatkan pelindung pada jarak 420 mm sehingga harus dimundurkan minimal 80 mm agar aman. Latihan: hitung jarak aman minimum bila waktu henti rem dipercepat menjadi 0,18 s dengan C = 100 mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan batang ini merupakan pemeriksaan statis awal dan tidak menggantikan analisis kelelahan, benturan, kestabilan, atau pengujian standar keselamatan. Penetapan tingkat risiko formal dan kepatuhan regulasi memerlukan data penggunaan serta standar yang berlaku.</p>
+  <p>Perhitungan jarak aman ini merupakan estimasi awal satu dimensi untuk pendekatan tangan standar dan belum menggantikan pengukuran waktu henti aktual di lapangan maupun penilaian risiko formal sesuai standar keselamatan mesin.</p>
   <h4>Keterkaitan</h4>
   <p>Prasyaratnya adalah fungsi, material kandidat, dan beban yang diperkirakan dari konsep serta tata letak. Hasil pemeriksaan keselamatan membatasi orientasi dan jalur beban pada Subbab E, lalu diteruskan ke perancangan detail untuk verifikasi.</p>
   <h4>Kesalahan umum</h4>
@@ -1475,7 +1475,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: meja kerja kantilever sepanjang L = 1,2 m menahan beban titik F = 500 N di ujung bebas. Dari kesetimbangan gaya vertikal dan momen terhadap tumpuan A, diperoleh gaya reaksi R_A = 500 N ke atas dan momen jepit M_A = F × L = 500 × 1,2 = 600 N·m. Penambahan kaki penopang di ujung mengubah beban menjadi simetris dengan dua reaksi tumpuan masing-masing 250 N sehingga momen lentur puncak turun menjadi 150 N·m. Latihan: hitung reaksi tumpuan dan momen maksimum balok bertumpu sederhana sepanjang 2,0 m dengan beban titik 800 N di tengah bentang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Model linier dan tegangan nominal mengabaikan bentuk tiga dimensi, konsentrasi tegangan, getaran, toleransi produksi, dan deformasi. Penetapan dimensi final, toleransi, serta verifikasi komponen struktural diserahkan ke perancangan detail.</p>
+  <p>Model kesetimbangan statis 2D beban titik ini mengabaikan berat sendiri struktur, defleksi, beban dinamis, serta pemilihan dimensi penampang dan tegangan yang diserahkan ke tahap perancangan detail.</p>
   <h4>Keterkaitan</h4>
   <p>Prasyaratnya adalah tata letak awal, fungsi komponen, batas ruang, dan perkiraan beban. Hasilnya menutup prinsip dasar perancangan wujud dan menjadi masukan bagi perancangan detail serta evaluasi siklus hidup produk pada bagian berikutnya.</p>
   <h4>Kesalahan umum</h4>
