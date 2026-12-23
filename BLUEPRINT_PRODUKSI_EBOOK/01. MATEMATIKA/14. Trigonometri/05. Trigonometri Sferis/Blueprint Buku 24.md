@@ -2,2165 +2,2686 @@
 
 <h2>Daftar Bab Buku 24</h2>
 
-<p><strong>Batas Cakupan:</strong> koordinat langit, sistem horizon dan khatulistiwa, jam sudut, serta perhitungan posisi benda langit; pengukuran astronomi di bidang datar menjadi milik Buku 19, jalur pelayaran lingkaran besar menjadi milik Buku 23.</p>
+<p><strong>Batas Cakupan:</strong> koordinat langit (horizontal, ekuator, dan ekliptika), waktu sideris dan sudut waktu lokal, segitiga paralaktik, penentuan lintang dari bintang kutub maupun transit meridian, waktu terbit-terbenam dan perata waktu, tabel ephemeris ringkas, koreksi atmosfer dan instrumen, serta kajian kasus penentuan arah kiblat dengan bayangan Matahari; pengukuran astronomi di bidang datar menjadi milik Buku 19, teorema dasar segitiga sferis menjadi milik Buku 20–22, sedangkan navigasi jalur pelayaran lingkaran besar di permukaan bumi menjadi milik Buku 23.</p>
 
-<h2>Sumber Rujukan Primer</h2>
+<details>
+<summary><h2>Bab 1: Landasan Bola Langit dan Gerak Harian Bintang</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membangun model geometris bola langit tempat seluruh bintang, Matahari, dan planet diproyeksikan untuk perhitungan sudut astronomis.</p>
+  <details>
+  <summary><h3>A. Pengertian bola langit geosentris</h3></summary>
+  <p><strong>Catatan:</strong> Memahami model bola khayal berjari-jari tak hingga dengan pengamat di titik pusat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan alasan bintang berjarak berbeda dapat dipetakan pada satu permukaan bola sudut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Radius bola langit dipilih sembarang karena hanya posisi sudut yang diukur.</li>
+    <li>Bumi dianggap titik pusat pengamat (model geosentris koordinat).</li>
+    <li>Bintang-bintang jauh seolah menempel di permukaan dalam bola langit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bola langit adalah proyeksi matematis semua arah pandang dari pusat Bumi ke sebuah bola satuan khayal, sehingga jarak fisik tiga dimensi diabaikan sementara arah sudut tetap eksak. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tempatkan pengamat di titik O pusat bola. 2. Tarik sinar ke benda langit hingga memotong permukaan bola. 3. Nyatakan posisi cukup dengan dua sudut koordinat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Meski Rigel berjarak ratusan tahun cahaya dan Sirius hanya 8,6 tahun cahaya, posisi keduanya di peta langit dinyatakan cukup oleh sudut asensio rekta dan deklinasi. Latihan: Jelaskan mengapa model bola langit tetap tepat untuk bintang meskipun Bumi mengelilingi Matahari.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup paralaks trigonometri tahunan untuk pengukuran jarak bintang terdekat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memindahkan konsep lingkaran besar bola bumi dari Buku 20 dan Buku 23 ke ruang astronomi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bola langit merupakan kubah fisik nyata berjari-jari sama bagi semua bintang.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kutub langit dan ekuator langit</h3></summary>
+  <p><strong>Catatan:</strong> Memproyeksikan sumbu rotasi bumi dan bidang khatulistiwa ke bola langit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi Kutub Langit Utara (NCP), Kutub Langit Selatan (SCP), dan Ekuator Langit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>NCP terletak tepat di atas Kutub Utara Bumi.</li>
+    <li>SCP terletak tepat di atas Kutub Selatan Bumi.</li>
+    <li>Ekuator langit membelah bola langit menjadi belahan utara dan selatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perpanjangan sumbu rotasi Bumi memotong bola langit di Kutub Langit Utara (KLU/NCP) dan Kutub Langit Selatan (KLS/SCP). Bidang yang tegak lurus sumbu ini memotong bola pada Ekuator Langit. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi arah utara/selatan geografis pengamat. 2. Tentukan ketinggian kutub langit sama dengan lintang pengamat |φ|. 3. Lukis ekuator langit tegak lurus sumbu kutub.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bagi pengamat di Jakarta (6,2° LS), Kutub Langit Selatan tampak hanya 6,2° di atas cakrawala selatan, sedangkan ekuator langit hampir melintas tepat di atas kepala (zenit). Latihan: Tentukan ketinggian KLU untuk pengamat di London (51,5° LU).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan gerak presesi ekuinoks sangat lambat (~50,3 detik busur per tahun).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi sumbu referensi utama bagi sistem koordinat ekuator pada Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap Kutub Langit Utara selalu tepat berada di atas kepala pengamat di segala lintang.</p>
+  </details>
+  <details>
+  <summary><h3>C. Gerak semu harian bintang</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan lintasan lingkaran paralel harian akibat rotasi bumi dari barat ke timur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvisualisasikan lintasan terbit, kulminasi, dan terbenam benda langit di berbagai lintang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bintang bergerak dari timur ke barat mengikuti lingkaran kecil paralel ekuator.</li>
+    <li>Di khatulistiwa, semua bintang terbit dan terbenam tegak lurus horizon.</li>
+    <li>Di kutub, semua bintang bergerak sejajar horizon tanpa pernah terbit atau terbenam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena Bumi berotasi 360° per hari sideris (23 jam 56 menit 4,1 detik), seluruh bola langit tampak berputar berlawanan arah (timur ke barat) mengelilingi sumbu KLU–KLS. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan deklinasi δ bintang. 2. Tentukan lintang φ pengamat. 3. Bandingkan lingkaran harian bintang terhadap bidang horizon lokal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bintang dengan deklinasi δ = 0° (di ekuator langit) selalu tepat 12 jam di atas horizon dan 12 jam di bawah horizon bagi pengamat di luar kutub. Latihan: Jelaskan bagaimana lintasan harian bintang tampak dari pengamat di Kutub Utara (φ = +90°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan pembiasan atmosfer (refraksi) dekat horizon.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan intuitif konsep sudut waktu (Bab 5) dan terbit-terbenam (Bab 9).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap lama hari sideris sama persis dengan 24 jam penuh hari matahari.</p>
+  </details>
+  <details>
+  <summary><h3>D. Lingkaran ekliptika dan kemiringan sumbu bumi</h3></summary>
+  <p><strong>Catatan:</strong> Memahami lintasan tahunan Matahari di bola langit akibat kemiringan sumbu rotasi ε ≈ 23,44°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan perubahan deklinasi Matahari antara −23,44° hingga +23,44° sepanjang tahun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ekliptika miring sebesar ε ≈ 23,44° terhadap ekuator langit.</li>
+    <li>Titik potong ekuinoks vernal (sekitar 21 Maret) dan ekuinoks gugur (sekitar 22 September).</li>
+    <li>Solstis juni (δ ≈ +23,44°) dan solstis desember (δ ≈ −23,44°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekliptika adalah lingkaran besar yang ditempuh pusat Matahari sepanjang tahun pada bola langit akibat kemiringan sumbu rotasi Bumi sebesar ε ≈ 23° 26'. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi tanggal pengamatan terhadap titik ekuinoks/solstis. 2. Taksir deklinasi Matahari δ ≈ 23,44° × sin(360° × (N − 81)/365). 3. Periksa kuadran musim.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tanggal 21 Juni (N ≈ 172), sudut (172 − 81)/365 × 360° ≈ 90°, sehingga δ ≈ +23,44°. Pada 21 Maret (N ≈ 80), δ ≈ 0°. Latihan: Taksir deklinasi Matahari sekitar tanggal 22 Desember menggunakan rumus pendekatan sinus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi sinus sederhana mengabaikan eksentrisitas orbit Bumi (galat ±1°–2°).</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung untuk perhitungan terbit/terbenam Matahari dan arah kiblat di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira perubahan musim disebabkan oleh jarak Bumi–Matahari, bukan kemiringan sumbu 23,44°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Hari sideris vs hari matahari rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan periode rotasi sejati bumi terhadap bintang jauh dari periode transit Matahari berturut-turut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan selisih 3 menit 56 detik antara hari sideris dan hari matahari.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>1 hari sideris = 23 jam 56 menit 4,09 detik.</li>
+    <li>1 hari matahari rata-rata = 24 jam 00 menit 00 detik.</li>
+    <li>Bintang terbit sekitar 3 menit 56 detik lebih awal setiap malam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selama satu rotasi penuh terhadap bintang, Bumi juga bergerak sekitar 1° (≈ 360°/365,25) pada orbitnya mengelilingi Matahari, sehingga perlu tambahan rotasi ±3 menit 56 detik agar Matahari kembali ke meridian. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung pergeseran orbit harian 360° / 365,2422 ≈ 0,9856°/hari. 2. Konversi ke waktu: 0,9856° / 15°/jam ≈ 3,94 menit. 3. Tambahkan ke hari sideris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah bintang yang melintas meridian tepat pukul 22:00 malam ini akan melintas sekitar pukul 21:56 besok malam, dan sekitar 2 jam lebih awal satu bulan kemudian. Latihan: Taksir pukul berapa bintang tersebut melintas meridian 3 bulan kemudian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas waktu atom internasional (TAI) atau detik kabisat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar waktu sideris lokal (LST) untuk sudut waktu bintang pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan jam dinding sipil langsung sebagai waktu sideris ketika menghitung posisi bintang.</p>
+  </details>
+  <details>
+  <summary><h3>F. Peta keterkaitan buku ini dengan navigasi lingkaran besar</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan geometri segitiga bola bumi (Buku 23) dengan segitiga bola langit (Buku 24).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan korespondensi langsung variabel Buku 23 ke koordinat astronomi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lintang pengamat φ sama dengan lintang asal.</li>
+    <li>Deklinasi benda langit δ sejajar dengan lintang tujuan.</li>
+    <li>Sudut waktu lokal H sejajar dengan selisih bujur Δλ.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Secara matematis, segitiga paralaktik astronomi Z-P-X isomorfik dengan segitiga navigasi P-A-B di permukaan bumi. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ganti kutub bumi P dengan Kutub Langit P. 2. Ganti titik awal A dengan Zenit pengamat Z. 3. Ganti tujuan B dengan Benda Langit X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rumus jarak sudut kosinus sferis Buku 23 berubah persis menjadi sin h = sin φ sin δ + cos φ cos δ cos H untuk menghitung ketinggian bintang h. Latihan: Sebutkan pasangan analogi dari jarak sudut σ di bumi terhadap posisi bintang di atas horizon.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menjelaskan paralelisme geometris; aplikasi pelayaran dibahas tuntas di Buku 23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani Buku 23 dan seluruh bab koordinat Bab 3–6 Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap astronomi sferis memerlukan rumus trigonometri baru yang sama sekali berbeda dari navigasi.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Horizon, Zenit, Nadir, dan Meridian Lokal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan lingkaran besar acuan utama yang terikat langsung pada posisi pengamat di permukaan bumi.</p>
+  <details>
+  <summary><h3>A. Zenit, nadir, dan horizon astronomis</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan horizon sejati astronomis (tegak lurus arah gravitasi) dari horizon tampak di laut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendefinisikan tiga unsur dasar kerangka acuan lokal pengamat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Zenit (Z) tepat 90° di atas kepala pengamat; Nadir (Na) tepat 90° di bawah kaki.</li>
+    <li>Horizon astronomis adalah lingkaran besar yang berjarak 90° dari zenit.</li>
+    <li>Dip of the horizon terjadi karena ketinggian mata pengamat di atas permukaan laut.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Horizon astronomis (celestial horizon) adalah lingkaran besar pada bola langit yang tegak lurus garis vertikal lokal (zenit–nadir). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan arah unting-unting gravitasi untuk memperoleh Z dan Na. 2. Buat bidang tegak lurus melalui pusat bola. 3. Bila berada di atas laut setinggi E meter, koreksi kerendahan ufuk ≈ 1,76' × √E.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Seorang pengamat di dek kapal setinggi E = 9 meter mengalami kerendahan ufuk (dip) sebesar 1,76' × √9 = 5,28 menit busur sehingga ufuk laut tampak sedikit lebih rendah dari horizon astronomis. Latihan: Hitung besar koreksi dip bila pengamat berdiri di tebing setinggi 25 meter.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup refraksi atmosfer yang dibahas khusus pada Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bidang dasar bagi koordinat horizontal (azimut dan ketinggian) di Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan antara horizon tampak laut dan horizon sejati saat mengukur sudut rendah.</p>
+  </details>
+  <details>
+  <summary><h3>B. Meridian langit lokal dan titik kulminasi</h3></summary>
+  <p><strong>Catatan:</strong> Menggambarkan lingkaran besar yang melewati KLU, Zenit, KLS, dan Nadir.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali posisi kulminasi atas dan kulminasi bawah suatu bintang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meridian membelah bola langit menjadi belahan timur dan barat.</li>
+    <li>Titik Utara dan Selatan horizon adalah perpotongan meridian dengan horizon.</li>
+    <li>Kulminasi atas terjadi saat benda langit mencapai ketinggian maksimum.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meridian langit lokal adalah lingkaran besar yang melalui titik Utara, Zenit, titik Selatan, dan Kutub Langit. Benda langit melewati meridian dua kali dalam satu putaran harian (kulminasi atas dan bawah). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tarik lingkaran besar melalui KLU, Z, KLS, dan Na. 2. Tandai perpotongan timur/barat untuk menentukan saat transit. 3. Hitung ketinggian kulminasi atas h_max = 90° − |φ − δ|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bagi pengamat di Bandung (6,9° LS), Matahari pada solstis Juni (δ = +23,44°) berkulminasi atas di utara zenit pada ketinggian h_max = 90° − |−6,9° − 23,44°| = 59,66°. Latihan: Hitung ketinggian kulminasi atas bintang berdeklinasi δ = −10° dari Jakarta (φ = −6,2°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada transit atas; kulminasi bawah dibahas untuk bintang sirkumpolar di Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar pengukuran lintang melalui transit meridian pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan nilai mutlak |φ − δ| ketika bintang berada di sebelah utara zenit pengamat belahan selatan.</p>
+  </details>
+  <details>
+  <summary><h3>C. Vertikal utama (prime vertical)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal lingkaran besar vertikal yang melewati timur, zenit, dan barat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan meridian lokal dan vertikal utama secara geometris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prime vertical tegak lurus terhadap meridian lokal.</li>
+    <li>Memotong horizon tepat di titik Timur (090°) dan Barat (270°).</li>
+    <li>Benda langit di ekuator (δ = 0°) melintas tepat di titik Timur dan Barat horizon.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Vertikal utama (prime vertical) adalah lingkaran besar vertikal melalui titik Timur, Zenit, Barat, dan Nadir. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tarik lingkaran besar tegak lurus meridian melalui Z. 2. Tandai titik potong E (090°) dan W (270°) pada horizon. 3. Amati benda langit berdeklinasi sama tanda dengan lintang pengamat yang dapat melintasinya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tanggal 21 Maret (ekuinoks vernal, δ = 0°), Matahari tepat terbit di titik Timur (azimut 090°) dan terbenam di titik Barat (azimut 270°) di seluruh permukaan bumi. Latihan: Jelaskan apakah sebuah bintang dengan δ = −20° pernah melintasi prime vertical bagi pengamat di London (51,5° LU).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak digunakan langsung pada semua transformasi, tetapi sangat membantu saat menaksir arah bayangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu visualisasi tiga dimensi segitiga paralaktik pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Matahari selalu terbit tepat di azimut 090° sepanjang tahun.</p>
+  </details>
+  <details>
+  <summary><h3>D. Lingkaran vertikal dan jarak zenit</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan ketinggian benda langit (altitude h) dengan jarak zenit (z).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi secara instan antara altitude dan jarak zenit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lingkaran vertikal adalah setengah lingkaran besar dari Zenit ke Nadir melalui benda langit.</li>
+    <li>Relasi dasar: z = 90° − h.</li>
+    <li>Di horizon h = 0° (z = 90°); di zenit h = 90° (z = 0°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak zenit z adalah sudut pusat antara arah Zenit dan arah benda langit sepanjang lingkaran vertikalnya, sehingga selalu melengkapi ketinggian: z + h = 90°. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca ketinggian sudut h di atas horizon. 2. Kurangkan dari 90° untuk memperoleh z. 3. Nilai h negatif menunjukkan benda langit berada di bawah horizon (z lebih dari 90°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah bintang berada di ketinggian h = 38,5°, maka jarak zenitnya adalah z = 90° − 38,5° = 51,5°. Latihan: Berapakah ketinggian benda langit yang memiliki jarak zenit z = 102°?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan koreksi refraksi atmosfer atau paralaks horizontal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sisi ZX pada segitiga paralaktik Bab 6 selalu bernilai z = 90° − h.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan ketinggian h langsung sebagai sisi ZX dalam hukum kosinus segitiga paralaktik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan posisi relatif pengamat di khatulistiwa, menengah, dan kutub</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan sudut kemiringan ekuator langit terhadap horizon pada tiga rezim lintang bumi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuat sketsa orientasi bola langit di sembarang lintang pengamat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Khatulistiwa (φ = 0°): kutub tepat di horizon; ekuator tegak lurus horizon.</li>
+    <li>Lintang menengah (misal 45° LU): ekuator miring 45° dari zenit.</li>
+    <li>Kutub (φ = 90° LU): KLU di zenit; ekuator berimpit dengan horizon.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut antara ekuator langit dan horizon selalu sama dengan kolintang pengamat (90° − |φ|). Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Letakkan kutub langit setinggi |φ| di atas horizon. 2. Tarik ekuator langit 90° dari kutub tersebut. 3. Cek bahwa sudut kemiringannya terhadap horizon sama dengan 90° − |φ|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Banda Aceh (5,55° LU), sudut kemiringan ekuator langit terhadap horizon adalah 84,45° (hampir tegak lurus). Di Oslo (59,9° LU), kemiringannya hanya 30,1°. Latihan: Hitung sudut kemiringan ekuator langit di Surabaya (7,25° LS).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada geometri bola ideal tanpa halangan topografi bukit/gedung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan visual untuk analisis terbit-terbenam dan bintang sirkumpolar di Bab 7 dan Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar KLU dan ekuator langit dengan kemiringan sama besar padahal keduanya harus selalu berjumlah 90°.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Sistem Koordinat Horizontal (Azimut dan Ketinggian)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas koordinat paling intuitif bagi pengamat lapangan yang diukur langsung menggunakan teodolit, sekstan, atau aplikasi planetarium.</p>
+  <details>
+  <summary><h3>A. Definisi ketinggian (altitude) dan azimut</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan rentang standar h ∈ [−90°, +90°] dan konvensi azimut astronomis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca dan menuliskan pasangan koordinat (A, h) tanpa ambiguitas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketinggian h diukur dari horizon ke atas (+0° hingga +90°) atau bawah (−90° hingga 0°).</li>
+    <li>Azimut modern (dan navigasi) diukur searah jarum jam dari Utara Sejati: U=0°, T=90°, S=180°, B=270°.</li>
+    <li>Beberapa buku astronomi klasik mengukur azimut dari titik Selatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem koordinat horizontal memetakan posisi sesaat benda langit relatif terhadap horizon lokal menggunakan sudut azimut A dan ketinggian h. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan secara eksplisit konvensi titik nol azimut (buku ini memakai Utara = 0° melalui Timur). 2. Ukur sudut arah proyeksi benda di horizon. 3. Ukur sudut elevasi di atas horizon.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bintang yang tampak tepat di arah Barat Laut pada elevasi setengah jalan antara horizon dan zenit memiliki koordinat A = 315°, h = +45°. Latihan: Sebutkan koordinat (A, h) bagi titik tepat di Timur horizon dan titik Zenit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinat horizontal bergantung sepenuhnya pada lokasi dan waktu pengamat sehingga terus berubah tiap menit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi keluaran utama transformasi koordinat di Bab 6 dan perhitungan arah kiblat di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur konvensi azimut dari Selatan (buku lama) dengan azimut dari Utara (navigasi/modern).</p>
+  </details>
+  <details>
+  <summary><h3>B. Konversi altitude ke sudut depresi dan jarak zenit</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola sudut negatif di bawah horizon untuk analisis senja (twilight) dan waktu terbit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca ambang sudut Matahari pada fajar dan senja sipil, nautika, serta astronomi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Senja sipil: h = −6°.</li>
+    <li>Senja nautika: h = −12°.</li>
+    <li>Senja astronomi: h = −18°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut depresi Matahari di bawah horizon menentukan tingkat gelap langit serta syarat pengamatan benda redup. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan ketinggian standar h₀ yang diinginkan (misal −6° atau −18°). 2. Konversikan ke jarak zenit z₀ = 90° − h₀ (menjadi 96°, 102°, atau 108°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada awal fajar astronomi, pusat Matahari berada pada h = −18°, yang setara dengan jarak zenit z = 108°. Latihan: Berapakah jarak zenit Matahari saat batas akhir senja nautika?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ambang twilight bergantung pula pada kecerahan polusi cahaya dan awan lokal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai pada perhitungan waktu terbit/terbenam terkoreksi di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai sudut depresi positif +18° menggantikan −18° pada rumus ketinggian.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengukur posisi langsung dengan sekstan dan teodolit</h3></summary>
+  <p><strong>Catatan:</strong> Memahami prinsip alat ukur sudut lapangan yang menghasilkan data mentah (A, h).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencatat komponen bacaan dasar alat beserta perlunya koreksi indeks.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sekstan mengukur sudut ketinggian di atas horizon laut.</li>
+    <li>Teodolit mengukur azimut horizontal dan sudut elevasi/zenit sekaligus.</li>
+    <li>Koreksi indeks wajib dicatat sebelum pengamatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengamatan astronomi posisi mengubah bacaan sudut instrumen (h_teramati) menjadi ketinggian sejati (h_sejati) setelah koreksi indeks, dip, refraksi, semidiameter, dan paralaks. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nol-kan alat dan catat galat indeks (IE). 2. Baca ketinggian pusat atau tepi bawah piringan Matahari. 3. Terapkan koreksi secara berurutan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika bacaan sekstan h_obs = 42° 15,0' dengan galat indeks −2,0', ketinggian terkoreksi indeks awal menjadi 42° 13,0'. Latihan: Sebutkan satu alasan mengapa pengamat laut umumnya membidik tepi bawah piringan Matahari (lower limb).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manual kalibrasi mekanik instrumen teodolit digital modern.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi konteks praktis bagi koreksi galat pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bacaan awal sekstan sudah sama dengan ketinggian geosentris pusat benda langit.</p>
+  </details>
+  <details>
+  <summary><h3>D. Keterbatasan koordinat horizontal untuk katalog bintang</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa katalog bintang dunia tidak pernah memakai (A, h).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan dua ketergantungan utama sistem horizontal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Berubah setiap detik karena rotasi Bumi.</li>
+    <li>Berbeda antar pengamat di kota yang berbeda pada waktu yang sama.</li>
+    <li>Tidak cocok untuk arsip peta bintang universal.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem horizontal bersifat lokal dan sesaat (toposentris & tergantung waktu), sehingga tidak efisien untuk katalog benda langit tetap. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji apakah koordinat berubah terhadap lokasi pengamat. 2. Uji apakah koordinat berubah terhadap rotasi Bumi. 3. Pilih sistem ekuator (Bab 4) untuk katalog.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada saat yang sama, bintang Sirius mungkin sudah terbit tinggi di Makassar tetapi belum tampak di horizon Banda Aceh karena perbedaan bujur 24°. Latihan: Jelaskan mengapa koordinat horizontal tetap sangat berguna saat mengarahkan teleskop manual.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada kebutuhan koordinat permanen; tidak membahas katalog modern Gaia ICRF.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memotivasi perkenalan sistem koordinat ekuator pada Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencatat koordinat bintang di buku observasi sebagai (A, h) tanpa mencantumkan lokasi dan waktu UTC.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan pembacaan dan konversi azimut antar-konvensi</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin ketelitian penukaran notasi Utara-ke-Timur terhadap Selatan-ke-Barat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menukar kedua konvensi azimut astronomis secara bebas galat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>A_utara = (A_selatan + 180°) mod 360°.</li>
+    <li>Timur = 090° (dari U) setara 270° (dari S).</li>
+    <li>Barat = 270° (dari U) setara 090° (dari S).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbedaan konvensi titik nol azimut antara literatur navigasi (Utara) dan sebagian buku astronomi klasik (Selatan) dapat disatukan dengan pergeseran tepat 180°. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa sumber tabel/rumus apakah nol berada di Utara atau Selatan. 2. Tambahkan 180° lalu ambil modulo 360° bila perlu menyamakan konvensi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Suatu bintang berada di azimut 316,4° (dari Utara, yaitu barat laut). Dalam konvensi dari Selatan, nilainya menjadi (316,4° + 180°) mod 360° = 136,4°. Latihan: Konversi azimut 248,1° (dari Utara) ke konvensi dari Selatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengatur pergeseran titik nol azimut dengan arah putar sama (searah jarum jam).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah tafsir arah ketika membaca tabel astronomi dari sumber berbeda.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa apakah rumus yang dikutip mengukur azimut dari titik Utara atau Selatan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Sistem Koordinat Ekuator (Asensio Rekta dan Deklinasi)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan sistem koordinat standar katalog bintang internasional yang bebas dari posisi pengamat.</p>
+  <details>
+  <summary><h3>A. Deklinasi (δ) sebagai analog lintang di langit</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pengukuran sudut utara-selatan benda langit dari ekuator langit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan deklinasi dalam derajat bertanda dan memahami maknanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rentang deklinasi −90° (KLS) hingga +90° (KLU).</li>
+    <li>Ekuator langit memiliki δ = 0°.</li>
+    <li>Benda langit bernilai positif di belahan langit utara.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Deklinasi δ adalah jarak sudut suatu benda langit di sebelah utara (+) atau selatan (−) ekuator langit, diukur sepanjang lingkaran jamnya. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi belahan langit utara (+) atau selatan (−). 2. Konversi DMS ke derajat desimal bila dipakai dalam rumus trigonometri. 3. Hitung kodeklinasi p = 90° − δ untuk segitiga paralaktik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Betelgeuse memiliki δ = +7° 24' (+7,40°), sedangkan Rigel memiliki δ = −8° 12' (−8,20°). Latihan: Hitung kodeklinasi (jarak sudut dari KLU) bagi kedua bintang tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan gerak diri (proper motion) atau presesi jangka panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Analog langsung dari lintang geografis φ pada Bab 2 Buku 23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tanda minus pada deklinasi bintang selatan saat menghitung sin δ.</p>
+  </details>
+  <details>
+  <summary><h3>B. Asensio rekta (α) dan titik ekuinoks vernal (γ)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bujur langit yang diukur ke timur dari titik Aries/ekuinoks vernal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menukar satuan waktu (jam-menit-detik) ke derajat busur untuk α.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik nol α adalah titik ekuinoks vernal (γ, posisi Matahari sekitar 21 Maret).</li>
+    <li>Diukur ke arah timur sepanjang ekuator langit dari 0h hingga 24h.</li>
+    <li>1 jam asensio rekta = 15°; 1 menit waktu = 15'; 1 detik waktu = 15".</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asensio rekta (right ascension, α atau RA) adalah sudut dihedral ke arah timur antara lingkaran jam titik ekuinoks vernal dan lingkaran jam benda langit. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah α dari jam-menit-detik ke jam desimal: H_dec = h + m/60 + s/3600. 2. Kalikan dengan 15 untuk memperoleh derajat busur: α° = 15 × H_dec.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Betelgeuse memiliki α = 5h 55m = 5,9167 jam, sehingga dalam derajat α = 5,9167 × 15° = 88,75° (≈ 88° 45'). Latihan: Konversi asensio rekta Rigel (α = 5h 14m) ke satuan derajat desimal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada nilai epos standar J2000.0 tanpa koreksi presesi/nutasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan langsung dengan waktu sideris lokal untuk menghasilkan sudut waktu di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengonversi 1 menit asensio rekta menjadi 1 menit busur padahal nilainya 15 menit busur!</p>
+  </details>
+  <details>
+  <summary><h3>C. Koordinat ekliptika dan hubungannya dengan musim</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal bujur ekliptika λ dan lintang ekliptika β sebagai koordinat alami tata surya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi koordinat ekuator (α, δ) ke ekliptika (λ, β).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bidang acuan adalah ekliptika dengan kemiringan ε ≈ 23,44°.</li>
+    <li>Pusat Matahari selalu memiliki β ≈ 0°.</li>
+    <li>Titik solstis Juni terjadi pada λ = 90°; solstis Desember pada λ = 270°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Transformasi ekuator ke ekliptika memenuhi sin β = sin δ cos ε − cos δ sin ε sin α dan tan λ = (sin α cos ε + tan δ sin ε) / cos α. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan ε = 23,4393°. 2. Evaluasi sin β lalu arcsin untuk memperoleh β. 3. Evaluasi atan2(sin α cos ε + tan δ sin ε, cos α) dan normalisasi ke [0°, 360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Betelgeuse (α = 88,79°, δ = +7,41°), diperoleh bujur ekliptika λ ≈ 88,75° dan lintang ekliptika β ≈ −16,02° (di sebelah selatan bidang orbit Bumi). Latihan: Tentukan koordinat ekliptika (λ, β) Matahari tepat pada saat ekuinoks musim gugur.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan kemiringan ε tetap tanpa variasi sekuler jangka panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan posisi planet dan siklus zodiak secara astronomis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira lintang ekliptika Matahari berubah sebesar ±23,44° sepanjang tahun (yang berubah adalah deklinasi δ!).</p>
+  </details>
+  <details>
+  <summary><h3>D. Kelebihan katalog ekuator dan epos J2000.0</h3></summary>
+  <p><strong>Catatan:</strong> Memahami alasan astronom memakai tahun epos baku agar katalog tetap presisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan label epos (J2000.0) di sebelah koordinat bintang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Koordinat ekuator hampir tetap terhadap rotasi harian dan lokasi bumi.</li>
+    <li>Presesi sumbu Bumi menggeser titik γ perlahan sepanjang ribuan tahun.</li>
+    <li>Epos J2000.0 menetapkan acuan per 1 Januari 2000 pukul 12:00 TT.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Presesi lunisolar menyebabkan sumbu rotasi Bumi melukis kerucut berperiode sekitar 25.772 tahun, sehingga katalog presisi wajib mencantumkan epos referensi. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan semua koordinat dalam satu perhitungan menggunakan epos yang sama. 2. Untuk perhitungan edukatif, selisih presesi dua dekade masih di bawah ~0,3°. 3. Gunakan koreksi presesi bila dibutuhkan akurasi detik busur.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bintang Polaris (δ ≈ +89,26° pada J2000.0) perlahan makin mendekati Kutub Langit Utara hingga puncaknya sekitar tahun 2100. Latihan: Mengapa katalog bintang kuno Yunani tidak dapat langsung dipakai pada teleskop presisi modern?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan matriks rotasi presesi IAU secara penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi catatan ketelitian penting pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan data bintang epos B1950 dengan epos J2000 dalam satu perhitungan sudut sempit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan cepat konversi waktu ke derajat dan deklinasi</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan keterampilan aritmetika dasar koordinat ekuator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi lima koordinat bintang terang dengan tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi α dari (jam, menit) ke derajat.</li>
+    <li>Konversi δ dari DMS ke desimal bertanda.</li>
+    <li>Identifikasi bintang mana yang selalu terlihat dari Indonesia.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kefasihan konversi α (1h = 15°) dan δ bertanda adalah syarat mutlak sebelum memasuki transformasi koordinat di Bab 6. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah α ke jam desimal lalu kali 15°. 2. Ubah δ ke derajat desimal bertanda. 3. Periksa rentang α ∈ [0°, 360°) dan δ ∈ [−90°, +90°].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Vega (α = 18h 37m, δ = +38° 47') setara α = 279,25° dan δ = +38,78°. Latihan: Konversi koordinat Sirius (α = 6h 45m, δ = −16° 43') ke derajat desimal penuh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memakai ketelitian menit waktu/busur untuk perhitungan latihan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan data uji untuk Bab 5 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi menit waktu dengan 100 alih-alih 60 saat membentuk jam desimal.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Sudut Waktu (Hour Angle) dan Waktu Sideris</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan waktu jam dinding pengamat dengan posisi sudut benda langit relatif terhadap meridian lokal.</p>
+  <details>
+  <summary><h3>A. Pengertian sudut waktu lokal (LHA / H)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan konvensi sudut waktu H yang mengukur lama waktu sejak transit meridian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan tanda positif dan negatif dari sudut waktu lokal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>H = 0h (0°) saat benda langit tepat melintas meridian atas (kulminasi atas).</li>
+    <li>H positif (0h hingga 12h): benda berada di belahan barat meridian (menuju terbenam).</li>
+    <li>H negatif (−12h hingga 0h): benda berada di belahan timur meridian (sedang naik).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut waktu lokal (Local Hour Angle, H atau LHA) adalah sudut dihedral di kutub langit antara meridian pengamat dan lingkaran jam benda langit, diukur ke arah barat. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan apakah bintang berada di timur (H negatif) atau barat (H positif) meridian. 2. Konversi jam ke derajat dengan faktor 15°/jam. 3. Normalisasi bila perlu ke (−180°, +180°].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Matahari tepat berkulminasi pukul 12:00 waktu matahari sejati, maka pukul 14:00 sudut waktunya H = +2 jam = +30°, sedangkan pukul 10:00 adalah H = −2 jam = −30°. Latihan: Berapakah sudut waktu bintang yang baru akan melintas meridian 3 jam 20 menit lagi?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sebagian pustaka navigasi menuliskan LHA selalu positif 0°–360° ke arah barat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Variabel masukan paling utama untuk segitiga paralaktik Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tanda positif bagi benda yang berada di sebelah timur meridian sehingga azimut terbalik.</p>
+  </details>
+  <details>
+  <summary><h3>B. Hubungan fundamental: H = LST − α</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan waktu sideris lokal (LST), asensio rekta (α), dan sudut waktu (H).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung sudut waktu sembarang bintang bila LST dan α diketahui.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LST adalah sudut waktu titik ekuinoks vernal (γ).</li>
+    <li>Relasi dasar: H = LST − α.</li>
+    <li>Ketika bintang berkulminasi atas, LST tepat sama dengan α.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu Sideris Lokal (LST) didefinisikan sebagai asensio rekta titik-titik yang sedang berada tepat di meridian atas pengamat. Dari definisi ini berlaku H = LST − α. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan LST dan α dalam satuan jam desimal yang sama. 2. Kurangkan H = LST − α. 3. Jika perlu, tambahkan atau kurangkan 24 jam agar berada dalam (−12h, +12h].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika LST = 8h 00m dan Betelgeuse memiliki α = 5h 55m, maka H = 8h 00m − 5h 55m = +2h 05m (+31,25° di barat meridian). Latihan: Hitung sudut waktu Rigel (α = 5h 14m) pada saat LST = 4h 00m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup rumus astronomi penuh Julian Date untuk menghitung GMST.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung dipakai pada perhitungan ketinggian dan azimut bintang Bab 6 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar urutan pengurangan menjadi α − LST sehingga arah timur/barat terbalik.</p>
+  </details>
+  <details>
+  <summary><h3>C. Waktu sideris lokal dari waktu sideris Greenwich (GST)</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan bujur pengamat λ dengan selisih waktu sideris lokal terhadap Greenwich.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung LST untuk kota mana pun dari nilai GMST dan bujur lokal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LST = GST + λ/15 (dengan λ bertanda: BT +, BB −).</li>
+    <li>Setiap 15° bujur timur menambah 1 jam waktu sideris lokal.</li>
+    <li>Normalisasi ke rentang [0h, 24h).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena Bumi berotasi 360° per 24 jam sideris, selisih bujur λ terhadap Greenwich tepat setara selisih waktu sideris sebesar λ/15 jam. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi bujur kota ke derajat bertanda. 2. Bagi λ dengan 15°/jam. 3. Tambahkan ke GST dan modulo 24 jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jakarta berada di λ = +106,80° BT (+7,12 jam). Jika pada suatu saat GST = 02:00, maka LST Jakarta = 02:00 + 7h 07m = 09:07. Latihan: Hitung LST di London (0,13° BB) dan Tokyo (139,77° BT) pada saat GST = 15:00.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan beda kecil antara GMST dan GAST (persamaan ekuinoks kurang dari 1 detik waktu).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan bujur geografis dari Buku 23 dengan koordinat langit Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi bujur dengan 15 namun menggunakan nilai tanda negatif untuk bujur timur.</p>
+  </details>
+  <details>
+  <summary><h3>D. Sudut waktu matahari (LHA) dan waktu matahari sejati</h3></summary>
+  <p><strong>Catatan:</strong> Memahami hubungan sederhana antara jam matahari lokal dan sudut waktu Matahari.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah waktu matahari sejati menjadi sudut waktu H dalam derajat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tengah hari matahari sejati (kulminasi): H = 0°.</li>
+    <li>Rumus cepat: H = 15° × (t_LMT − 12).</li>
+    <li>Dipakai pada perhitungan bayangan tongkat dan arah kiblat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu matahari sejati (local apparent solar time, LAT) adalah sudut waktu pusat Matahari ditambah tepat 12 jam, sehingga H = 15° × (LAT − 12). Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah waktu matahari lokal ke jam desimal. 2. Kurangkan 12. 3. Kalikan dengan 15°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada pukul 15:30 waktu matahari sejati, H = 15° × (15,5 − 12) = +52,5°. Pada pukul 09:00, H = 15° × (9 − 12) = −45,0°. Latihan: Hitung sudut waktu Matahari pada pukul 10:40 dan pukul 16:15 waktu matahari sejati.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan perata waktu (equation of time) yang dibahas pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar bab penentuan waktu dari posisi Matahari (Bab 9) dan kasus kiblat (Bab 18).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jam standar WIB/WITA/WIT langsung tanpa mengoreksi bujur lokal kota terhadap meridian zona waktu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan singkat konversi sudut waktu jam ke derajat</h3></summary>
+  <p><strong>Catatan:</strong> Melatih ketepatan perhitungan H dari LST, α, serta waktu lokal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menukar kedua satuan tanpa kesalahan tanda maupun faktor 15.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>1 jam = 15°; 4 menit waktu = 1°.</li>
+    <li>Pastikan normalisasi (−180°, +180°].</li>
+    <li>Periksa posisi benda di timur atau barat meridian.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor skala 1° = 4 menit waktu memungkinkan pengecekan mental cepat terhadap hasil kalkulator. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung selisih menit waktu dari transit. 2. Bagi 4 untuk memperoleh derajat sudut waktu. 3. Beri tanda + bila lewat transit, − bila sebelum transit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2 jam 12 menit setelah kulminasi = 132 menit; dibagi 4 = +33,0°. Latihan: Ubah −1 jam 48 menit dan +4 jam 24 menit ke sudut waktu dalam derajat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup konversi jam sideris ke jam matahari.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin kelancaran input bagi rumus segitiga paralaktik Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan menit waktu dengan 4 alih-alih membaginya dengan 4.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Segitiga Paralaktik dan Transformasi Koordinat</h2></summary>
+<p><strong>Catatan:</strong> Bab inti ini menurunkan dan menerapkan transformasi dua arah antara sistem ekuator (δ, H) dan sistem horizontal (A, h) menggunakan segitiga bola Z-P-X.</p>
+  <details>
+  <summary><h3>A. Tiga titik sudut dan tiga sisi segitiga paralaktik</h3></summary>
+  <p><strong>Catatan:</strong> Melabeli segitiga sferis Z-P-X yang menghubungkan Zenit (Z), Kutub Langit (P), dan benda langit (X).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan panjang ketiga sisi dan besar sudut segitiga paralaktik secara tepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sisi PZ = kolintang pengamat (90° − φ).</li>
+    <li>Sisi PX = kodeklinasi benda langit (90° − δ).</li>
+    <li>Sisi ZX = jarak zenit (90° − h).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Segitiga astronomi (paralaktik) dibentuk oleh busur lingkaran besar melalui Zenit (Z), Kutub Langit Utara (P), dan benda langit (X). Sudut di P adalah |H|, sudut di Z terkait azimut A, dan sudut di X adalah sudut paralaktik q. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar segitiga Z-P-X. 2. Isi ketiga sisi sebagai 90° − φ, 90° − δ, dan 90° − h. 3. Pasangkan sudut kutub P dengan sudut waktu lokal H.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di London (51,5° LU), sebuah bintang berdeklinasi +23,4° yang diamati pada ketinggian 45,7° membentuk segitiga dengan sisi PZ = 38,5°, PX = 66,6°, dan ZX = 44,3°. Latihan: Tuliskan ketiga sisi segitiga paralaktik bagi pengamat di Jakarta (−6,2°) yang mengamati Matahari dengan δ = −23,4° di ketinggian 72,8°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bila benda tepat di meridian (H = 0°), segitiga meruntuh menjadi satu garis busur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan terapan langsung segitiga navigasi P-A-B dari Buku 23.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis sisi PZ sebagai lintang φ alih-alih kolintang 90° − φ.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menghitung ketinggian benda langit (h) dari (φ, δ, H)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan hukum kosinus sferis untuk memperoleh altitude sesaat benda langit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung ketinggian h dengan akurasi tinggi pada sembarang lintang dan waktu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus: sin h = sin φ sin δ + cos φ cos δ cos H.</li>
+    <li>Jepit hasil pada [−1, +1] sebelum arcsin.</li>
+    <li>Nilai h positif artinya di atas horizon (tampak).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerapan hukum kosinus sisi ZX pada segitiga paralaktik Z-P-X menghasilkan sin h = sin φ sin δ + cos φ cos δ cos H. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah φ, δ, dan H ke radian. 2. Evaluasi sin h. 3. Hitung h = arcsin(sin h) dalam derajat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Jakarta (φ = −6,20°), untuk Matahari saat solstis Juni (δ = +23,44°) pukul 14:00 (H = +30°), diperoleh h = 48,33°. Latihan: Hitung ketinggian Matahari di London (51,51° LU) pada δ = +23,44° saat H = +45° (pukul 15:00 waktu matahari sejati).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menghasilkan ketinggian geometris sejati sebelum dikoreksi refraksi atmosfer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar bab penentuan posisi matahari, waktu, dan terbit-terbenam (Bab 8–9).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan cos h menggantikan sin h pada ruas kiri rumus.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghitung azimut (A) dengan atan2 bebas kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan arah kompas benda langit sejati dari utara melalui timur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung azimut A dalam rentang [0°, 360°) tanpa salah kuadran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>y = −sin H · cos δ.</li>
+    <li>x = sin δ · cos φ − cos δ · sin φ · cos H.</li>
+    <li>A = (deg(atan2(y, x)) + 360°) mod 360°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari hukum sinus dan kosinus segitiga paralaktik, komponen timur (y) dan utara (x) menentukan azimut sejati dari titik Utara melalui Timur secara eksak. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung y dan x dalam radian. 2. Evaluasi deg(atan2(y, x)). 3. Tambahkan 360° jika hasil negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Jakarta (−6,20°) dengan δ = +23,44° dan H = +30° (sore), diperoleh azimut A = 316,4° (barat laut). Latihan: Tentukan azimut Matahari di London (51,51° LU) pada δ = +23,44° saat H = +45°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan konvensi azimut modern dari Utara melalui Timur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung untuk menguji kesesuaian arah bayangan dengan arah kiblat pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tanda minus pada pembilang y = −sin H cos δ sehingga benda sore tampak berada di timur.</p>
+  </details>
+  <details>
+  <summary><h3>D. Transformasi balik: dari (A, h) ke (δ, H)</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi hasil pengamatan lapangan (azimut dan elevasi) kembali ke koordinat ekuator.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi sebuah bintang yang tidak dikenal dari bacaan arah dan tingginya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>sin δ = sin φ sin h + cos φ cos h cos A.</li>
+    <li>H diperoleh dari aturan atan2 menggunakan A dan h.</li>
+    <li>Kemudian asensio rekta α = LST − H.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena segitiga paralaktik simetris terhadap penukaran (A, h) dengan (H, δ), hukum kosinus balik langsung memberikan deklinasi dan sudut waktu benda yang diamati. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan φ, A (dari Utara), dan h dalam radian. 2. Hitung sin δ lalu arcsin. 3. Hitung H via atan2(−sin A cos h, sin h cos φ − cos h sin φ cos A). 4. Hitung α = LST − H.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada lintang φ = −6,20°, pengamatan menunjukkan objek tepat di meridian utara (A = 0°) pada ketinggian h = 60,36°. Hasilnya sin δ = sin(−6,20°) sin(60,36°) + cos(−6,20°) cos(60,36°) = 0,3978, memberi δ = +23,44°! Latihan: Hitung deklinasi bila di Jakarta objek berada di selatan (A = 180°) pada ketinggian h = 72,76°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mengoreksi refraksi atmosfer dari bacaan h lapangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memungkinkan identifikasi objek langit dan verifikasi silang Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa tanda sudut waktu balik mengikuti tanda −sin A.</p>
+  </details>
+  <details>
+  <summary><h3>E. Sudut paralaktik q dan rotasi medan teleskop</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal sudut ketiga di puncak bintang X yang menjelaskan kemiringan bulan sabit dan rotasi kamera.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir secara kualitatif mengapa orientasi bulan sabit berputar antara terbit dan terbenam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sudut paralaktik q adalah sudut antara lingkaran jam dan lingkaran vertikal di benda langit.</li>
+    <li>Di meridian (H = 0°), q tepat bernilai 0°.</li>
+    <li>Dapat dihitung dari aturan sinus sferis: sin q = sin H cos φ / cos h.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut paralaktik q mengukur orientasi sumbu utara-selatan langit terhadap arah vertikal lokal zenit. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung h dan A lebih dahulu. 2. Evaluasi sin q = sin H cos φ / cos h. 3. Gunakan untuk memahami rotasi bidang pandang teleskop alt-azimuth.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bagi pengamat di dekat khatulistiwa (cos φ ≈ 1), ketika Bulan berada rendah di barat (h ≈ 0°, H ≈ +90°), sudut paralaktik mendekati 90° sehingga bulan sabit tampak seperti 'perahu' telentang. Latihan: Mengapa kamera yang dipasang pada dudukan alt-azimuth mengalami rotasi bidang pada pemotretan eksposur panjang?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya dibahas pada level konsep sudut; tidak menurunkan kecepatan sudut rotasi medan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemahaman ketiga sudut segitiga paralaktik Z-P-X.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sudut paralaktik sama dengan paralaks jarak bintang.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Menentukan Lintang dari Bintang Kutub dan Bintang Sirkumpolar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan teknik navigasi langit klasik untuk menentukan lintang geografis pengamat hanya dari ketinggian bintang di dekat kutub.</p>
+  <details>
+  <summary><h3>A. Prinsip dasar: ketinggian kutub langit = lintang pengamat</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara geometris bahwa sudut elevasi KLU tepat sama dengan φ.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir lintang lokasi secara cepat dari pengamatan Polaris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sudut dari horizon utara ke zenit adalah 90°.</li>
+    <li>Sudut dari ekuator ke zenit sama dengan lintang φ.</li>
+    <li>Oleh karena itu tinggi KLU di atas horizon selalu sama dengan |φ|.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Geometri lingkaran meridian membuktikan bahwa busur dari titik Utara ke KLU tepat bernilai φ (belahan utara) atau busur Selatan ke KLS bernilai |φ| (belahan selatan). Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari arah utara sejati dan temukan KLU. 2. Ukur ketinggian sudut di atas horizon. 3. Nilai sudut tersebut adalah taksiran lintang φ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika seorang pelaut di Samudra Atlantik mengukur ketinggian Kutub Langit Utara sekitar 36° di atas ufuk utara, maka kapalnya berada dekat lintang 36° LU. Latihan: Mengapa metode pengamatan bintang Polaris tidak dapat digunakan di Kota Surabaya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Polaris tidak tepat berada di titik KLU (jaraknya sekitar 0,74° pada epos J2000.0).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pendekatan awal sebelum koreksi teliti di subbab 7.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ketinggian Polaris tepat di segala jam selalu sama persis dengan lintang tanpa koreksi.</p>
+  </details>
+  <details>
+  <summary><h3>B. Koreksi offset kutub pada bintang Polaris</h3></summary>
+  <p><strong>Catatan:</strong> Memperhitungkan jarak sudut p = 90° − δ Polaris sebesar ~0,74° (44 menit busur).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lintang presisi dari tinggi Polaris (h) dan sudut waktunya (H).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus orde pertama: φ ≈ h − p cos H.</li>
+    <li>Saat H = 0° (Polaris di atas KLU), φ ≈ h − 0,74°.</li>
+    <li>Saat H = 180° (Polaris di bawah KLU), φ ≈ h + 0,74°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena Polaris mengitari KLU pada radius kecil p = 90° − δ ≈ 0,74°, ketinggiannya berosilasi harian sebesar ±0,74° terhadap lintang sejati pengamat. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ukur ketinggian h bintang Polaris (terkoreksi refraksi). 2. Tentukan sudut waktu H Polaris. 3. Evaluasi φ ≈ h − p cos H.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Polaris (p = 0,74°) diamati pada ketinggian h = 42,50° saat kulminasi atas (H = 0°), maka lintang pengamat adalah φ ≈ 42,50° − 0,74° = 41,76° LU. Latihan: Hitung lintang pengamat apabila pada saat H = 180° (kulminasi bawah) ketinggian Polaris terbaca 41,02°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus orde pertama sangat akurat (galat di bawah 0,01° untuk lintang menengah).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan contoh koreksi nyata pada navigasi astronomi klasik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan p cos H alih-alih mengurangkannya saat Polaris berada di atas kutub.</p>
+  </details>
+  <details>
+  <summary><h3>C. Syarat bintang sirkumpolar (tidak pernah terbenam)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan ketidaksamaan |δ| ≥ 90° − |φ| agar suatu bintang selalu berada di atas horizon.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji apakah suatu bintang selalu tampak sepanjang malam di kotanya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Belahan utara: bintang sirkumpolar bila δ ≥ 90° − φ.</li>
+    <li>Belahan selatan: bintang sirkumpolar bila δ ≤ −(90° − |φ|).</li>
+    <li>Di khatulistiwa (φ = 0°), tidak ada bintang sirkumpolar.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebuah bintang bersifat sirkumpolar apabila ketinggian kulminasi bawahnya tetap lebih dari atau sama dengan 0°, yang setara dengan syarat kodeklinasi p ≤ |φ|. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil lintang pengamat φ dan deklinasi δ bintang. 2. Hitung batas sirkumpolar δ_batas = 90° − |φ|. 3. Periksa apakah δ melebihi batas tersebut ke arah kutub pengamat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di London (51,5° LU), batas sirkumpolar adalah 90° − 51,5° = +38,5°, sehingga Vega (δ = +38,78°) bersifat sirkumpolar dan tidak pernah terbenam! Latihan: Uji apakah bintang Crux/Alpha Crucis (δ = −63,1°) bersifat sirkumpolar di Sydney (33,9° LS) dan di Jakarta (6,2° LS).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan sedikit pengaruh refraksi atmosfer sebesar ~34 menit busur di horizon.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan pula untuk menjelaskan fenomena matahari tengah malam di atas Lingkaran Arktik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan batas sirkumpolar sebagai |δ| ≥ |φ| alih-alih |δ| ≥ 90° − |φ|.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghitung lintang dari rata-rata dua kulminasi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan bintang sirkumpolar yang diamati pada kulminasi atas dan kulminasi bawah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan lintang pengamat tanpa perlu mengetahui deklinasi bintang sama sekali!</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tinggi kulminasi atas: h_atas = φ + p.</li>
+    <li>Tinggi kulminasi bawah: h_bawah = φ − p.</li>
+    <li>Jumlahkan keduanya: φ = (h_atas + h_bawah) / 2.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode dua kulminasi (upper and lower transit) menghilangkan peubah kodeklinasi p sehingga lintang diperoleh langsung dari rata-rata kedua ketinggian. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ukur ketinggian tertinggi h_atas dan terendah h_bawah suatu bintang sirkumpolar. 2. Hitung rata-rata φ = (h_atas + h_bawah) / 2. 3. Hitung pula p = (h_atas − h_bawah) / 2 sebagai bonus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika sebuah bintang sirkumpolar mencapai h_atas = 68° 20' dan turun ke h_bawah = 34° 40', maka lintang pengamat adalah φ = (68°20' + 34°40')/2 = 51° 30' LU dan kodeklinasi bintang p = 16° 50' (δ = +73° 10'). Latihan: Hitung lintang lokasi bila h_atas = 58° dan h_bawah = 24°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan waktu pengamatan berselang tepat 12 jam sideris.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi metode verifikasi independen bagi metode transit meridian Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangi h_atas − h_bawah lalu membagi dua (itu menghasilkan kodeklinasi p, bukan lintang φ!).</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan batas pengamatan di belahan bumi selatan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan ketiadaan bintang terang dekat KLS dan peran rasi Crux (Salib Selatan).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir arah selatan sejati dari geometri rasi bintang di belahan selatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sigma Octantis sangat redup (magnitudo ~5,5) sehingga sulit diamati dengan mata telanjang.</li>
+    <li>Navigator selatan menggunakan perpanjangan 4,5 kali sumbu panjang rasi Crux.</li>
+    <li>Hasilnya dipakai untuk mengestimasi titik KLS dan lintang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena tidak ada bintang terang sedekat Polaris di sekitar KLS, navigasi selatan tradisional mengandalkan geometri rasi Salib Selatan (Crux) untuk mencari titik selatan sejati. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hubungkan Gacrux ke Acrux (sumbu panjang Crux). 2. Perpanjang garis sekitar 4,5 kali panjangnya ke arah selatan. 3. Turunkan tegak lurus ke horizon untuk memperoleh arah Selatan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Banda Aceh atau Jakarta, rasi Crux mudah diamati rendah di langit selatan pada musim kemarau sebagai penunjuk arah selatan kasar. Latihan: Sebutkan mengapa rasi Crux tidak pernah tampak dari wilayah Skandinavia.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan teknik estimasi visual lapangan dengan ketelitian ±2°–3°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemahaman navigasi bintang kedua belahan bumi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bintang Acrux terletak tepat di Kutub Langit Selatan.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Menentukan Lintang dari Transit Meridian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memaparkan metode paling klasik dan teliti di laut maupun darat untuk memperoleh lintang φ dari pengukuran tinggi maksimum Matahari atau bintang.</p>
+  <details>
+  <summary><h3>A. Rumus dasar lintang dari tinggi meridian (noon sight)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan jarak zenit z = 90° − h dan deklinasi δ tepat saat transit meridian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lintang pengamat dari tinggi maksimum benda langit di meridian.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bila benda melintas di selatan zenit: φ = δ + z.</li>
+    <li>Bila benda melintas di utara zenit: φ = δ − z.</li>
+    <li>Notasi terpadu: z bertanda positif bila benda di selatan zenit, negatif bila di utara zenit.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat benda langit melintas tepat di meridian lokal (H = 0°), seluruh titik Z, P, dan X terletak pada satu lingkaran besar sehingga berlaku relasi aljabar sederhana φ = δ + z (dengan z bertanda). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan ketinggian maksimum h_max dan hitung jarak zenit z = 90° − h_max. 2. Tentukan arah benda dari zenit (di selatan +, di utara −). 3. Hitung φ = δ + z.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada 21 Maret (δ = 0°), jika Matahari berkulminasi di selatan zenit pada ketinggian h = 50°, maka z = +40° sehingga φ = 0° + 40° = 40° LU. Bila berkulminasi di utara zenit pada h = 83,8°, maka z = −6,2° sehingga φ = −6,2° (6,2° LS). Latihan: Hitung lintang sebuah kapal bila Matahari berdeklinasi +15,0° berkulminasi di selatan zenit pada ketinggian h = 62,5°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku akurat bila benda diukur jauh di luar meridian (butuh koreksi ex-meridian).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi metode utama pada soal cerita penentuan posisi kapal di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan apakah benda langit tampak di arah utara atau selatan zenit saat menjumlahkan δ dan z.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menentukan deklinasi Matahari untuk hari pengamatan</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir deklinasi Matahari dari almanak atau rumus siklus tahunan untuk noon sight.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan tanda dan besaran deklinasi Matahari di keempat musim.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>21 Maret dan 22 September: δ ≈ 0°.</li>
+    <li>21 Juni: δ ≈ +23,44°; 21 Desember: δ ≈ −23,44°.</li>
+    <li>Laju perubahan tercepat terjadi di sekitar ekuinoks (~0,4°/hari).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk perhitungan astronomi edukatif tanpa almanak laut lengkap, deklinasi Matahari dapat ditaksir dari δ ≈ 23,44° sin[360° (N − 81)/365], dengan N adalah nomor hari dalam tahun. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung nomor hari N (1 Jan = 1, 1 Apr = 91 dst.). 2. Evaluasi δ. 3. Untuk presisi tinggi (detik busur), rujuk Nautical Almanac harian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tanggal 15 Mei (N = 135), δ ≈ 23,44° × sin(360° × 54/365) = 23,44° × 0,8006 ≈ +18,8°. Latihan: Taksir deklinasi Matahari pada tanggal 10 Oktober (N = 283).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi sinus memiliki galat ±1° akibat orbit elips Bumi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi input deklinasi langsung bagi prosedur noon sight Bab 8.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus tahunan dengan angka hari yang tidak memperhitungkan bulan kabisat Februari (29 hari).</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengamati ketinggian maksimum di sekitar tengah hari</h3></summary>
+  <p><strong>Catatan:</strong> Memahami kurva parabola dangkal ketinggian Matahari di dekat transit meridian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa penentuan detik persis transit tidak mudah hanya dari tinggi sekstan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di puncak transit, laju perubahan ketinggian dh/dt = 0.</li>
+    <li>Ketinggian hampir datar selama beberapa menit sebelum dan sesudah puncak.</li>
+    <li>Rekam serangkaian data sebelum dan sesudah puncak lalu ambil nilai tertinggi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kurva ketinggian di sekitar transit meridian bersifat simetris kuadratis (parabolik) terhadap sudut waktu H = 0°, sehingga sangat akurat untuk mencari h_max namun kurang sensitif untuk menentukan waktu persis transit. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Mulai pengukuran 10–15 menit sebelum perkiraan transit lokal. 2. Catat h dan waktu tiap 1 menit. 3. Setelah h mulai turun, pilih nilai maksimum sebagai h_meridian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada saat tengah hari di lintang sedang, tinggi Matahari biasanya berubah kurang dari 1 menit busur dalam rentang ±3 menit di sekitar kulminasi. Latihan: Mengapa pengamat lebih akurat menentukan bujur menggunakan pengamatan pagi/sore dibandingkan saat tengah hari?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya benar apabila kapal diam; kapal berkecepatan tinggi ke utara/selatan menggeser sedikit waktu puncak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan metode garis posisi (LOP) pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil hanya satu bacaan tepat pukul 12:00 waktu jam tangan tanpa memantau puncak sebenarnya.</p>
+  </details>
+  <details>
+  <summary><h3>D. Transit bintang terang di malam hari</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas rumus noon sight ke pengamatan bintang yang deklinasinya tetap sepanjang malam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan lintang lokasi dari kulminasi atas bintang terang seperti Sirius atau Vega.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deklinasi bintang hampir tidak berubah sepanjang tahun.</li>
+    <li>Waktu transit terjadi saat LST = α bintang.</li>
+    <li>Gunakan rumus sama: φ = δ + z bertanda.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dibandingkan Matahari yang tidak memiliki titik tajam sempurna, bintang merupakan titik cahaya sehingga memberi akurasi jarak zenit tinggi pada transit meridian malam. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih bintang terang dari katalog ekuator. 2. Hitung perkiraan waktu transit. 3. Ukur h_max dan hitung φ = δ + z.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Sirius (δ = −16,72°) melintas di selatan zenit dengan ketinggian h = 79,48° (z = +10,52°), maka lintang pengamat adalah φ = −16,72° + 10,52° = −6,20° (6,2° LS, Jakarta!). Latihan: Hitung lintang pengamat bila bintang Vega (δ = +38,78°) melintas di utara zenit pada ketinggian h = 75,00°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memerlukan penerangan horizon yang baik (umumnya saat senja nautika di laut).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 4 (katalog bintang) dengan Bab 8 (lintang).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa apakah bintang berada di selatan atau utara zenit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan uji silang transit meridian dua arah</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan satu bintang di utara zenit dan satu bintang di selatan zenit untuk mengeliminasi galat indeks.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu meningkatkan akurasi lintang melalui pasangan pengamatan berlawanan arah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat indeks sistematis memengaruhi kedua pembacaan dengan tanda yang sama.</li>
+    <li>Dalam z bertanda, galat bergeser saling meniadakan ketika dirata-rata.</li>
+    <li>Teknik klasik astronomi geodesi (metode Talcott sederhana).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengamatan berpasangan satu objek di selatan zenit dan satu objek di utara zenit meniadakan bias nol instrumen secara langsung. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung φ₁ dari bintang selatan. 2. Hitung φ₂ dari bintang utara. 3. Ambil rata-rata φ = (φ₁ + φ₂)/2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila galat alat menambah semua bacaan h sebesar +0,2°, maka φ₁ bergeser −0,2° dan φ₂ bergeser +0,2°, sehingga rata-rata keduanya tetap tepat sama dengan lintang sejati! Latihan: Buktikan secara aljabar mengapa bias +ε pada ketinggian h saling meniadakan dalam (φ₁ + φ₂)/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan waktu dan langit cerah di kedua arah utara dan selatan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian penentuan lintang sebelum beralih ke waktu dan bujur di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memilih dua bintang di sisi selatan yang sama sehingga galat sistematis tidak pernah terhapus.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Menentukan Waktu, Terbit-Terbenam, dan Perata Waktu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan segitiga paralaktik untuk menghitung jam terbit/terbenam Matahari, panjang siang, perata waktu, dan koreksi zona waktu.</p>
+  <details>
+  <summary><h3>A. Sudut waktu terbit dan terbenam (H₀)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan cos H₀ = −tan φ tan δ untuk kasus horizon geometris h₀ = 0°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung sudut waktu dan lama siang suatu tempat pada tanggal tertentu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tetapkan h = 0° pada rumus sin h = sin φ sin δ + cos φ cos δ cos H.</li>
+    <li>Diperoleh cos H₀ = −tan φ tan δ.</li>
+    <li>Lama siang dalam jam = (2 × H₀°) / 15.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk horizon geometris tanpa refraksi (h₀ = 0°), setengah busur siang dinyatakan oleh cos H₀ = −tan φ tan δ. Bila −tan φ tan δ kurang dari −1, benda bersifat sirkumpolar; bila lebih dari +1, tidak pernah terbit. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi v = −tan φ tan δ. 2. Periksa batas [−1, +1]. 3. Hitung H₀ = arccos(v). 4. Hitung panjang siang T = 2H₀ / 15 jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di London (51,51° LU) pada solstis Juni (δ = +23,44°), H₀ = 123,0°, sehingga lama siang mencapai 16,41 jam (16 jam 24 menit!). Pada solstis Desember (δ = −23,44°), lama siang turun menjadi 7,59 jam (7 jam 36 menit). Latihan: Hitung lama siang di Jakarta (−6,20°) pada solstis Juni.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan koreksi refraksi atmosfer dan radius sudut Matahari (dibahas di subbab 9.B).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan perhitungan waktu lokal dan jadwal ibadah/sipil harian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai −tan φ tan δ yang melebihi 1 langsung ke arccos pada lintang Arktik atau Antarktika.</p>
+  </details>
+  <details>
+  <summary><h3>B. Koreksi refraksi dan semidiameter matahari (h₀ = −0,833°)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa matahari sudah tampak terbit saat pusatnya masih 50 menit busur di bawah horizon.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung waktu terbit/terbenam standar astronomis yang akurat hingga ±1 menit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Refraksi atmosfer standar di horizon ≈ 34' (0,567°).</li>
+    <li>Radius sudut (semidiameter) Matahari ≈ 16' (0,267°).</li>
+    <li>Total ambang pusat Matahari: h₀ = −50' = −0,833°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus umum terbit/terbenam tepi atas Matahari memenuhi cos H₀ = (sin(−0,833°) − sin φ sin δ) / (cos φ cos δ). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan h₀ = −0,833°. 2. Evaluasi cos H₀. 3. Bandingkan selisih lama siang terhadap rumus geometris h₀ = 0°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Koreksi −0,833° memperpanjang waktu siang sekitar 7 menit di khatulistiwa dan lebih dari 10 menit di lintang menengah dibandingkan rumus geometris polos. Latihan: Mengapa di kutub Matahari dapat tampak di horizon saat pusat geometrisnya masih sedikit di bawah garis 0°?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Refraksi atmosfer nyata berubah menurut suhu dan tekanan udara permukaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi akurasi rumus Bab 9.A untuk tabel almanak nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda minus pada sin(−0,833°) sehingga durasi siang justru memendek.</p>
+  </details>
+  <details>
+  <summary><h3>C. Perata waktu (equation of time, EoT)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami selisih antara waktu matahari sejati (jam bayangan) dan waktu matahari rata-rata (jam dinding).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan dua penyebab fisis EoT dan menerapkannya pada jam lokal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>EoT = LAT − LMT (berkisar antara −14 menit hingga +16 menit).</li>
+    <li>Disebabkan oleh kemiringan sumbu bumi (23,44°) dan eksentrisitas orbit elips bumi.</li>
+    <li>Bernilai sekitar 0 menit pada pertengahan April, Juni, September, dan Desember.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perata waktu (Equation of Time, EoT) mengoreksi ketidakteraturan gerak semu Matahari di sepanjang tahun sehingga jam dinding sipil dapat berjalan seragam 24 jam penuh. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan nilai EoT harian (dari grafik/rumus B = 360°(N−81)/365: EoT ≈ 9,87 sin 2B − 7,53 cos B − 1,5 sin B menit). 2. Gunakan relasi LAT = LMT + EoT.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada awal November (EoT ≈ +16 menit), Matahari sudah berada di meridian (puncak siang sejati) sekitar 16 menit lebih awal daripada pukul 12:00 waktu rata-rata lokal! Latihan: Hitung waktu matahari sejati (LAT) bila waktu matahari rata-rata lokal pukul 12:00 dan EoT = −14 menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi harmonik memiliki galat di bawah ±1 menit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Wajib dipakai pada kajian kasus arah kiblat menggunakan Matahari (Bab 18).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik tanda koreksi EoT saat mengonversi dari jam sipil ke waktu matahari sejati.</p>
+  </details>
+  <details>
+  <summary><h3>D. Konversi waktu matahari rata-rata ke jam zona waktu sipil</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan koreksi bujur lokal kota terhadap meridian standar zona waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan jam transit matahari (solar noon) tepat dalam WIB, WITA, atau WIT.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Meridian standar: WIB = 105° BT (UTC+7), WITA = 120° BT (UTC+8), WIT = 135° BT (UTC+9).</li>
+    <li>Koreksi bujur = (λ_meridian_zona − λ_kota) × 4 menit/derajat.</li>
+    <li>Waktu transit sipil = 12:00 + koreksi bujur − EoT.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kota di sebelah timur meridian standar mengalami siang lebih awal daripada pukul 12:00 jam sipil sebesar 4 menit per derajat bujur. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung selisih Δλ = λ_zona − λ_kota. 2. Kalikan 4 menit untuk koreksi bujur. 3. Kurangkan EoT untuk memperoleh waktu kulminasi Matahari pada jam tangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Jakarta (λ = 106,8° BT, zona WIB 105° BT), koreksi bujur = (105° − 106,8°) × 4 = −7,2 menit. Jika EoT = 0 menit, Matahari berkulminasi sekitar pukul 11:53 WIB. Untuk Banda Aceh (95,32° BT, WIB), koreksi = +38,7 menit sehingga transit baru terjadi sekitar 12:39 WIB! Latihan: Hitung koreksi bujur bagi Surabaya (112,75° BT) dalam zona WIB.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan perbedaan Daylight Saving Time di negara empat musim.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi langkah krusial pada penjadwalan pengamatan bayangan kiblat Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh kota di dalam satu zona waktu WIB mengalami pukul 12:00 siang matahari pada detik yang sama.</p>
+  </details>
+  <details>
+  <summary><h3>E. Azimut terbit dan terbenam benda langit</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung arah mata angin tepat saat Matahari atau bintang muncul di horizon.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan pergeseran titik terbit matahari antara solstis Juni dan Desember.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus horizon h = 0°: cos A_terbit = sin δ / cos φ.</li>
+    <li>Terbit berada di belahan timur (0°–180°); terbenam di belahan barat (360° − A_terbit).</li>
+    <li>Pada ekuinoks (δ = 0°), cos A = 0 sehingga A_terbit = 090°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada saat h = 0°, segitiga paralaktik menghasilkan cos A_terbit = sin δ / cos φ (A diukur dari titik Utara). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi sin δ / cos φ. 2. Hitung A_terbit = arccos(sin δ / cos φ). 3. Hitung A_terbenam = 360° − A_terbit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di London (51,51° LU) pada solstis Juni (δ = +23,44°), cos A = 0,3978 / 0,6224 = 0,6391, memberi A_terbit = 50,3° (timur laut) dan A_terbenam = 309,7° (barat laut). Latihan: Hitung azimut terbit Matahari di Jakarta (−6,20°) pada solstis Desember (δ = −23,44°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bagi bintang sirkumpolar maupun objek yang tidak pernah terbit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu memprediksi arah bayangan fajar/senja dan tata letak arsitektur surya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung sudut arccos tanpa memperhatikan bahwa benda terbenam berada di 360° − A_terbit.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Menyusun Tabel Koordinat dan Ephemeris Ringkas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengorganisasi data astronomi menjadi tabel terstruktur yang siap dipakai pengamat lapangan maupun navigator.</p>
+  <details>
+  <summary><h3>A. Kolom wajib tabel posisi harian matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kolom standar: Tanggal, N, Deklinasi δ, Perata Waktu EoT, Transit, Terbit, dan Terbenam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang satu lembar ephemeris matahari ringkas yang bebas salah baca.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sertakan tanda positif/negatif eksplisit pada δ dan EoT.</li>
+    <li>Cantumkan zona waktu resmi (misal WIB / UTC+7).</li>
+    <li>Tambahkan catatan akurasi (misal pendekatan sinus ±1° atau almanak penuh).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ephemeris adalah tabel posisi terjadwal benda langit berdasarkan waktu standar sehingga pengamat tidak perlu menurunkan rumus dari awal di lapangan. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih rentang tanggal dan interval (mingguan atau bulanan). 2. Isi kolom N, δ, dan EoT. 3. Hitung transit lokal, terbit, dan terbenam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Satu baris tanggal 21 Maret untuk Jakarta (−6,20°, 106,80° BT) memuat δ ≈ 0,0°, EoT ≈ −7 menit, transit ≈ 12:00 WIB, terbit ≈ 05:57 WIB, dan terbenam ≈ 18:03 WIB. Latihan: Sebutkan 5 kolom informasi minimum untuk sebuah tabel pengamatan matahari.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan ketelitian menit; ephemeris observatorium presisi memakai resolusi milidetik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi format luaran standar untuk kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak mencantumkan apakah waktu pada tabel dinyatakan dalam UTC atau waktu lokal.</p>
+  </details>
+  <details>
+  <summary><h3>B. Interpolasi linear antar-baris tabel almanak</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan nilai δ atau EoT pada jam di antara dua baris data harian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menginterpolasi nilai almanak secara cepat dan akurat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus: y(t) = y₀ + (y₁ − y₀) × (t − t₀)/(t₁ − t₀).</li>
+    <li>Paling akurat untuk perubahan lambat seperti deklinasi Matahari.</li>
+    <li>Laju perubahan δ maksimum sekitar 0,4°/hari (≈ 1'/jam).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Interpolasi linear memadai untuk menyisipkan data harian Nautical Almanac dengan galat jauh di bawah 0,1 menit busur bagi sebagian besar keperluan navigasi. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari dua baris tabel yang mengapit waktu pengamatan. 2. Hitung fraksi waktu f = (t − t₀)/24 jam. 3. Terapkan y = y₀ + f·(y₁ − y₀).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila δ pukul 00:00 UTC bernilai +10,00° dan pukul 00:00 UTC esok hari bernilai +10,36°, maka pada pukul 06:00 UTC (f = 0,25) nilainya adalah 10,00° + 0,25 × 0,36° = +10,09°. Latihan: Interpolasi deklinasi pada pukul 18:00 UTC dari pasangan data yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurang akurat bagi posisi Bulan yang bergerak sangat cepat (~13°/hari) — perlu interpolasi kuadratik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan setiap kali mengambil data dari almanak astronomi tercetak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perubahan tanda deklinasi dari negatif ke positif di sekitar 21 Maret.</p>
+  </details>
+  <details>
+  <summary><h3>C. Katalog ringkas bintang navigasi terang</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun daftar 6–10 bintang acuan beserta (α, δ) dan belahan pengamatannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih bintang panduan terbaik untuk penentuan lintang dan arah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bintang utara: Polaris, Vega, Capella, Arcturus.</li>
+    <li>Bintang khatulistiwa: Betelgeuse, Rigel, Altair.</li>
+    <li>Bintang selatan: Sirius, Canopus, Alpha Crucis.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Katalog navigasi standar memuat sekitar 57 bintang terang terpilih yang tersebar merata di seluruh bola langit agar pengamat selalu menemukan bintang pemandu. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kelompokkan bintang berdasarkan deklinasi (+, 0, −). 2. Catat (α, δ) beserta epos J2000.0. 3. Uji apakah bintang tersebut tampak di atas horizon lokasi Anda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sirius (α = 6h 45m, δ = −16,7°) dan Betelgeuse (α = 5h 55m, δ = +7,4°) sangat mudah dikenali di langit Indonesia sebagai pasangan orientasi arah timur-barat malam. Latihan: Sebutkan dua bintang terang yang berada di belahan langit utara dan dua di selatan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memuat beberapa bintang ikonik untuk latihan, bukan katalog 57 bintang Nautical Almanac penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan data input bagi latihan Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih bintang deklinasi +75° untuk menentukan posisi kapal di perairan Tasmania (42° LS).</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel konversi ketinggian dan azimut per jam</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan jadwal posisi objek langit tiap jam agar mudah dilacak oleh pengamat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membangun tabel (Waktu, H, h, A) dari satu set (φ, δ).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pilih interval tiap 1 jam dari terbit hingga terbenam.</li>
+    <li>Hitung H = 15°(LAT − 12) tiap baris.</li>
+    <li>Evaluasi h dan A menggunakan rumus segitiga paralaktik Bab 6.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel pelacakan per jam memperlihatkan pola simetri ketinggian terhadap tengah hari sekaligus kecepatan perubahan azimut yang paling cepat saat benda langit berada dekat zenit. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan φ dan δ. 2. Iterasi nilai H misalnya −60°, −30°, 0°, +30°, +60°. 3. Catat pasangan (h, A) untuk tiap baris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bagi pengamat di Jakarta (−6,2°) saat solstis Juni (δ = +23,44°), pada H = 0° Matahari ada di h = 60,36°, A = 0,0°; dua jam kemudian (H = +30°) turun ke h = 48,33°, A = 316,4°. Latihan: Jelaskan mengapa azimut berubah jauh lebih lambat pada pagi hari dibandingkan dekat tengah hari ketika Matahari melintas hampir di zenit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum memasukkan koreksi jam dinding EoT dan bujur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi format tabel pemantauan pada kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa A bergerak berlawanan arah jarum jam di belahan selatan ketika benda melintas utara zenit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa kewajaran isi tabel koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Menguji integritas seluruh baris tabel menggunakan sifat simetri sebelum dipublikasikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangkap satu baris salah hitung di dalam tabel koordinat secara cepat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nilai h harus naik monoton hingga H = 0° lalu turun simetris.</li>
+    <li>Ketinggian h pada −H dan +H wajib persis sama.</li>
+    <li>Azimut pada −H dan +H saling mencerminkan terhadap sumbu meridian (0°/180°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simetri pantulan terhadap meridian lokal (H = 0°) merupakan uji mutu paling ampuh untuk mendeteksi kesalahan salin maupun salah tanda pada tabel ephemeris. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan baris H = −30° dengan H = +30°. 2. Pastikan h sama dan A₁ + A₂ = 360° (modulo 360°). 3. Periksa titik maksimum tepat pada H = 0°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika pada H = −30° tertulis h = 48,33°, A = 43,6°, maka pada H = +30° wajib h = 48,33° dan A = 360° − 43,6° = 316,4°. Latihan: Audit apabila satu baris tabel menunjukkan ketinggian lebih tinggi pada H = +30° dibandingkan pada H = 0°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memeriksa konsistensi internal untuk deklinasi konstan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar pemeriksaan awal sebelum audit penuh Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji simetri kiri-kanan sehingga satu tanda salah ketik lolos ke lapangan.</p>
+  </details>
+  <details>
+  <summary><h3>F. Contoh tabel harian ringkas: Matahari di Jakarta saat solstis</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan satu contoh numerik lengkap posisi Matahari untuk 5 nilai sudut waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mereplikasi setiap sel tabel menggunakan rumus Bab 6.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lokasi: Jakarta (φ = −6,20°).</li>
+    <li>Tanggal referensi: solstis Juni (δ = +23,44°).</li>
+    <li>Menunjukkan pergerakan azimut di utara zenit (timur laut → utara → barat laut).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Data hasil hitung Python eksak membuktikan simetri sempurna ketinggian dan pencerminan azimut terhadap arah utara sejati (000°). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan φ = −6,20° dan δ = +23,44°. 2. Hitung (h, A) untuk H = −45°, −30°, 0°, +30°, +45°. 3. Cek simetri h dan jumlah A₁ + A₂ = 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada H = 0°: h = 60,36°, A = 0,0°; pada H = ±30°: h = 48,33°, A = 43,6° / 316,4°; pada H = ±45°: h = 37,01°, A = 54,3° / 305,7°. Latihan: Hitung pasangan (h, A) tambahan untuk H = +60°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum dikoreksi refraksi atmosfer dan perata waktu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi model acuan langsung untuk perhitungan bayangan kiblat pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Matahari pada bulan Juni berada di selatan zenit untuk pengamat di Jakarta.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Kesalahan Umum dan Diagnosis Galat Astronomi Sferis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengidentifikasi lima kesalahan fatal dalam perhitungan posisi benda langit serta cara mendeteksinya sebelum turun ke lapangan.</p>
+  <details>
+  <summary><h3>A. Salah konversi jam asensio rekta ke derajat</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi kekeliruan menyamakan 1 jam RA dengan 1° alih-alih 15°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangkap dan mengoreksi kesalahan skala waktu-sudut pada koordinat ekuator.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>1 jam RA = 15°; 1 menit RA = 15 menit busur (0,25°).</li>
+    <li>Salah faktor 15 membuat bintang meleset hingga ratusan derajat dari posisi nyata.</li>
+    <li>Selalu cantumkan satuan (h atau °) di setiap baris kerja.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena satu putaran penuh bola langit (360°) berlangsung selama 24 jam, konversi eksak antara satuan waktu dan sudut busur wajib memakai faktor 15°/jam. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah α masih dalam satuan h-m-s. 2. Ubah ke jam desimal. 3. Kalikan tepat 15 sebelum menghitung fungsi trigonometri.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Vega (α = 18h 37m), bila keliru dianggap 18,62° alih-alih 18,62 × 15° = 279,25°, maka sudut waktu meleset lebih dari 17 jam! Latihan: Hitung selisih derajat akibat melupakan faktor 15 pada asensio rekta α = 6h 00m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bagi deklinasi δ yang sudah dalam satuan derajat-menit-detik busur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah galat input utama dari Bab 4.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan deklinasi δ dengan 15 atau membiarkan α dalam jam saat masuk ke cos H.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menukar tanda sudut waktu (timur vs barat meridian)</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi kesalahan tanda H yang membalik posisi pagi menjadi sore atau sebaliknya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kesesuaian tanda H terhadap azimut hasil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Benda di timur meridian (pagi/sedang naik): H bertanda negatif.</li>
+    <li>Benda di barat meridian (sore/sedang turun): H bertanda positif.</li>
+    <li>Salah tanda H menghasilkan azimut cerminan 360° − A.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konvensi H = LST − α menjamin tanda negatif terjadi sebelum transit meridian (timur) dan positif sesudah transit (barat). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan apakah benda langit sedang naik atau turun. 2. Periksa tanda H sesuai aturan tersebut. 3. Cocokkan azimut A (timur = 0°–180°, barat = 180°–360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada pukul 10:00 waktu matahari sejati (sebelum siang), H = −30° menghasilkan Matahari di timur. Jika keliru ditulis +30°, hasil azimut justru menunjuk ke barat. Latihan: Tentukan tanda H untuk bintang yang baru akan berkulminasi 2 jam 30 menit lagi.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Beberapa buku navigasi memakai LHA positif penuh [0°, 360°) sehingga rumus sinusnya tetap sama namun perlu konversi mental.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melindungi akurasi transformasi Bab 6 dan kasus arah kiblat Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan |H| tanpa memperhatikan apakah pengamatan dilakukan sebelum atau sesudah tengah hari.</p>
+  </details>
+  <details>
+  <summary><h3>C. Mengabaikan perbedaan konvensi azimut (Utara vs Selatan)</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi selisih 180° ketika menyalin rumus dari buku klasik vs buku navigasi modern.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu segera mendeteksi pembalikan arah 180° pada keluaran azimut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku ini dan navigasi modern mengukur A dari Utara (0°) melalui Timur (90°).</li>
+    <li>Sebagian buku astronomi klasik mengukur A dari Selatan (0°) melalui Barat (90°).</li>
+    <li>Uji sederhana: pada siang hari di lintang utara menengah, Matahari berada di arah Selatan (A = 180° dari Utara).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan konvensi titik nol azimut selalu menghasilkan arah yang tepat berlawanan 180° dengan arah sebenarnya di lapangan. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi arah Matahari tengah hari sebagai kalibrasi cepat. 2. Jika rumus memberi 0° padahal Matahari ada di selatan, berarti titik nol rumus berada di Selatan. 3. Tambahkan 180° modulo 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di London (51,5° LU), pada saat transit meridian (H = 0°), Matahari selalu berada di selatan (A = 180°). Jika hasil rumus menulis 000°, pastikan konvensi rumus sudah diselaraskan. Latihan: Jelaskan posisi azimut Matahari saat H = 0° pada bulan Juni di Jakarta (−6,2°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berkaitan dengan variasi magnetik kompas lapangan (lihat Bab 11.D).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah arah pemasangan teleskop maupun pengukuran arah kiblat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan rumus ketinggian dari satu buku dengan rumus azimut dari buku lain yang berbeda konvensi nol.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menggunakan jam dinding sipil tanpa koreksi bujur dan EoT</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan dampak galat 10° hingga 15° jika menganggap pukul 12:00 WIB selalu sama dengan H = 0°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperkirakan seberapa besar pergeseran bayangan akibat perbedaan bujur kota.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di Banda Aceh (95,3° BT, WIB 105° BT), transit terjadi ~39 menit setelah 12:00 WIB.</li>
+    <li>Selisih 39 menit setara hampir 10° pergeseran sudut waktu H.</li>
+    <li>Ditambah EoT (−14 hingga +16 menit), total geseran dapat melampaui 50 menit!</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggunaan jam sipil langsung sebagai waktu matahari sejati adalah kesalahan paling umum dalam pengamatan bayangan Matahari maupun penentuan arah kiblat. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung koreksi bujur (λ_zona − λ_kota) × 4 menit. 2. Terapkan koreksi perata waktu EoT. 3. Baru hitung H = 15° × (LAT − 12).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Banda Aceh pukul 12:00 WIB saat EoT = −14 menit, waktu matahari sejati baru pukul 11:07 (belum tengah hari!). Latihan: Hitung selisih waktu antara pukul 12:00 WITA dan transit matahari sejati di Makassar (119,43° BT) saat EoT = +10 menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi DST di negara empat musim.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pengingat kritis sebelum mengerjakan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tongkat bayangan tepat pukul 12:00 WIB untuk mencari garis utara-selatan tanpa mengoreksi bujur dan EoT.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengabaikan tanda lintang selatan dan deklinasi selatan</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kesalahan pencerminan utara-selatan pada perhitungan terbit-terbenam dan kulminasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa tanda geografis pengamat dan benda langit secara konsisten.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lintang selatan (LS) wajib bertanda negatif (−).</li>
+    <li>Deklinasi selatan (seperti Sirius atau Matahari Desember) wajib bertanda negatif (−).</li>
+    <li>Uji logika: di Indonesia pada Desember, Matahari berada di selatan sehingga bayangan jatuh ke utara.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh rumus astronomi sferis berlaku seragam untuk kedua belahan bumi asalkan konvensi tanda (+U/−S) dijaga konsisten tanpa pengecualian. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis φ dan δ bertanda lengkap di baris data. 2. Periksa hasil kulminasi: jika δ lebih besar dari φ, benda melintas di utara zenit. 3. Jika δ lebih kecil dari φ, melintas di selatan zenit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Jakarta (φ = −6,2°), pada solstis Desember (δ = −23,44°), Matahari berkulminasi di selatan zenit pada ketinggian h = 72,76°, A = 180°. Latihan: Jelaskan kesalahan arah yang terjadi jika φ Jakarta keliru dimasukkan sebagai +6,2°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memverifikasi tanda pada koordinat input.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga keandalan seluruh latihan Bab 12 hingga Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus tanda minus pada lintang Jakarta karena mengira lintang kecil di dekat khatulistiwa tidak berpengaruh.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Latihan Terstruktur: Koordinat dan Transformasi</h2></summary>
+<p><strong>Catatan:</strong> Bab latihan ini melatih konversi satuan, sudut waktu, transformasi ekuator ke horizontal, dan transformasi balik menggunakan angka terverifikasi.</p>
+  <details>
+  <summary><h3>A. Latihan konversi asensio rekta, deklinasi, dan sudut waktu</h3></summary>
+  <p><strong>Catatan:</strong> Melatih ketelitian aritmetika konversi jam-menit ke derajat desimal dan perhitungan H.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyiapkan seluruh input sudut sebelum masuk ke rumus segitiga paralaktik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi α = 6h 45m (Sirius) dan α = 18h 37m (Vega) ke derajat.</li>
+    <li>Hitung H bila LST = 9h 00m.</li>
+    <li>Tentukan posisi bintang (timur atau barat meridian).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penguasaan konversi α (1h = 15°) dan H = LST − α memastikan bebas dari kesalahan input berulang. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah α dan LST ke jam desimal. 2. Kurangkan H = LST − α. 3. Kalikan 15° dan normalisasi ke (−180°, +180°].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada LST = 9h 00m, Sirius (α = 6h 45m) memiliki H = +2h 15m = +33,75° (sudah di barat meridian). Latihan: Hitung sudut waktu Vega (α = 18h 37m) pada LST yang sama dan nyatakan apakah di timur atau barat meridian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan perbedaan detik waktu presisi tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung menyambung ke latihan transformasi Bab 12.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis H = +2h 15m sebagai 2,15 × 15° alih-alih 2,25 × 15°.</p>
+  </details>
+  <details>
+  <summary><h3>B. Latihan transformasi (δ, H) ke (A, h)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung ketinggian dan azimut benda langit di belahan utara dan selatan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan dua transformasi lengkap beserta uji kuadran.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus 1: Jakarta (−6,20°), δ = +23,44°, H = +30°.</li>
+    <li>Kasus 2: London (51,51°), δ = +23,44°, H = +45°.</li>
+    <li>Verifikasi apakah bintang sedang di timur atau barat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penerapan hukum kosinus dan atan2 memberi nilai h dan A eksak tanpa tebakan kuadran. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi sin h dan arcsin. 2. Evaluasi komponen y dan x lalu atan2(y, x). 3. Normalisasi A ke [0°, 360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di London (51,51° LU), δ = +23,44°, H = +45° memberi ketinggian h = 45,65° dan azimut A = 248,1° (barat daya). Latihan: Hitung (h, A) untuk kasus yang sama saat pagi hari pukul 09:00 waktu matahari sejati (H = −45°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan koreksi refraksi atmosfer dekat horizon.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar verifikasi bayangan pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus A = 360° − A_pagi secara tidak tepat tanpa menjaga ketelitian desimal.</p>
+  </details>
+  <details>
+  <summary><h3>C. Latihan transformasi balik (A, h) ke (δ, H)</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi deklinasi benda langit dari data pengamatan arah dan tinggi lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membalik transformasi segitiga paralaktik untuk mengenali objek.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan keluaran (A, h) dari Bab 12.B.</li>
+    <li>Hitung kembali δ dan H.</li>
+    <li>Pastikan hasil balik cocok dengan input awal dalam batas pembulatan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji bolak-balik (round-trip) dari (δ, H) → (A, h) → (δ, H) adalah verifikasi aljabar paling kuat dalam astronomi sferis. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan φ, A, dan h. 2. Evaluasi sin δ = sin φ sin h + cos φ cos h cos A. 3. Evaluasi H via atan2. 4. Bandingkan dengan data semula.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari hasil London (h = 45,65°, A = 248,14°), transformasi balik mengembalikan tepat δ = +23,44° dan H = +45,00°. Latihan: Lakukan transformasi balik untuk pengamatan di Jakarta (φ = −6,20°, A = 316,37°, h = 48,33°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menguji aljabar koordinat; belum mencakup ketidakpastian bacaan alat ukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi protokol audit utama pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa tanda sinus dalam transformasi balik tetap menggunakan konvensi Utara = 0°.</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan transformasi ekuator ke ekliptika</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi posisi bintang terang dan titik solstis ke koordinat tata surya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah sebuah bintang berada di utara atau selatan bidang orbit Bumi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan ε = 23,44°.</li>
+    <li>Uji pada Betelgeuse (α = 88,79°, δ = +7,41°).</li>
+    <li>Uji pada titik ekuinoks vernal (α = 0°, δ = 0°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koordinat ekliptika memudahkan penentuan kedekatan bintang terhadap lintasan tahunan Matahari, Bulan, dan planet. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan α, δ, dan ε = 23,4393° dalam radian. 2. Evaluasi β = arcsin(sin δ cos ε − cos δ sin ε sin α). 3. Evaluasi λ via atan2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Betelgeuse memiliki (λ, β) ≈ (88,75°, -16,02°). Latihan: Hitung koordinat ekliptika titik solstis juni (α = 90°, δ = +23,44°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup konversi ke koordinat galaktik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkaya pemahaman Bab 4.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tanda positif pada suku sin δ cos ε + cos δ sin ε sin α sehingga tanda β terbalik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan menghitung durasi siang dan azimut terbit</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan lama siang di kota khatulistiwa vs kota lintang tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan secara kuantitatif perbedaan musiman antara Jakarta, London, dan Oslo.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jakarta (−6,20°), London (51,51°), dan Oslo (59,91°).</li>
+    <li>Bandingkan solstis Juni (δ = +23,44°) dan Desember (δ = −23,44°).</li>
+    <li>Abaikan refraksi dulu (h₀ = 0°) lalu jelaskan pengaruh koreksinya.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan lintas lintang memperjelas efek kemiringan sumbu bumi 23,44° terhadap variasi panjang siang tahunan. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi cos H₀ = −tan φ tan δ. 2. Hitung T = 2H₀ / 15 jam. 3. Evaluasi A_terbit = arccos(sin δ / cos φ).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada solstis Juni, Oslo menikmati siang selama 18,46 jam (18 jam 28 menit!), sedangkan Jakarta (−6,20°) hanya 11,64 jam (11 jam 38 menit!). Latihan: Hitung lama siang di Jakarta saat solstis Desember (δ = −23,44°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koreksi refraksi atmosfer −0,833° akan menambah beberapa menit ekstra pada hasil geometris.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup paket latihan transformasi sebelum masuk ke penentuan lintang Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan hasil H₀/15 dengan 2 sehingga hanya mendapatkan setengah lama siang.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Latihan Terstruktur: Penentuan Lintang dan Waktu</h2></summary>
+<p><strong>Catatan:</strong> Bab latihan ini memfokuskan keterampilan menentukan posisi lintang pengamat dari Polaris, transit meridian, dan jam lokal dari posisi Matahari.</p>
+  <details>
+  <summary><h3>A. Latihan penentuan lintang dari bintang kutub Polaris</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan koreksi p cos H pada beberapa sudut waktu berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lintang pengamat dari data tinggi Polaris dengan galat minimal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak kutub Polaris p = 0,74°.</li>
+    <li>Kasus kulminasi atas (H = 0°), bawah (H = 180°), dan elongasi (H = 90°).</li>
+    <li>Pastikan hanya berlaku di belahan bumi utara.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus koreksi φ ≈ h − p cos H mengubah bacaan tinggi Polaris menjadi estimasi lintang sejati pengamat. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Masukkan h (terkoreksi refraksi) dan H. 2. Evaluasi p cos H dengan p = 0,74°. 3. Hitung φ = h − p cos H.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada saat H = 90° (elongasi barat), cos 90° = 0 sehingga ketinggian Polaris hampir tepat sama dengan lintang pengamat (jika h = 35,20°, maka φ ≈ 35,20° LU). Latihan: Hitung lintang apabila Polaris diamati pada h = 48,10° saat H = 60°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan suku koreksi orde kedua yang sangat kecil di lintang rendah-menengah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemahaman Bab 7.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sin H menggantikan cos H sehingga koreksi bernilai nol di kulminasi atas.</p>
+  </details>
+  <details>
+  <summary><h3>B. Latihan uji sirkumpolar dan rata-rata dua kulminasi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan bintang mana yang selalu terlihat sepanjang malam dan menghitung lintang tanpa katalog deklinasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai pasangan kulminasi atas dan bawah untuk menentukan φ.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat sirkumpolar: |δ| ≥ 90° − |φ|.</li>
+    <li>Rata-rata kulminasi: φ = (h_atas + h_bawah) / 2.</li>
+    <li>Kodeklinasi: p = (h_atas − h_bawah) / 2.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan pengamatan berselang 12 jam sideris menghilangkan ketergantungan pada nilai deklinasi bintang. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jumlahkan h_atas dan h_bawah lalu bagi dua untuk φ. 2. Kurangkan lalu bagi dua untuk p. 3. Pastikan hasilnya memenuhi syarat sirkumpolar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah bintang sirkumpolar diamati pada h_atas = 75° dan h_bawah = 29°; maka lintang pengamat adalah (75° + 29°)/2 = 52° LU dan kodeklinasi bintang p = 23° (δ = +67°). Latihan: Uji apakah bintang tersebut tetap sirkumpolar di kota berlintang 40° LU.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bintang wajib memiliki deklinasi sama tanda dengan lintang pengamat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan konsep Bab 7.C–D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa bila h_bawah bernilai positif, bintang tersebut dapat terbenam di musim lain.</p>
+  </details>
+  <details>
+  <summary><h3>C. Latihan noon sight (transit meridian Matahari)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan lintang kapal di empat musim berbeda menggunakan z bertanda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah Matahari berada di utara atau selatan zenit dan menghitung φ.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan rumus φ = δ + z (z positif bila Matahari di selatan zenit, negatif bila di utara).</li>
+    <li>Latihan mencakup kapal di belahan utara, khatulistiwa, dan belahan selatan.</li>
+    <li>Cek kewajaran tanda lintang terhadap posisi musim.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Noon sight merupakan prosedur harian klasik tercepat dalam navigasi laut untuk menetapkan garis lintang kapal. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung z = 90° − h_max. 2. Beri tanda + jika Matahari di selatan zenit, − jika di utara. 3. Hitung φ = δ + z.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tanggal 21 Juni (δ = +23,44°), seorang pelaut mengamati Matahari berkulminasi di utara zenit dengan tinggi h = 76,56°. Maka z = −13,44° sehingga φ = 23,44° − 13,44° = +10,0° LU. Latihan: Tentukan lintang kapal jika pada tanggal 21 Desember (δ = −23,44°) Matahari berkulminasi di selatan zenit dengan tinggi h = 65,00°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Data contoh dianggap sudah terkoreksi refraksi dan semidiameter.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan latihan penentuan posisi penuh kapal di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menjumlahkan δ + z sebagai angka positif tanpa membedakan sisi utara vs selatan zenit.</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan menghitung bujur dari selisih waktu transit</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi selisih waktu kulminasi lokal terhadap UTC (Greenwich) menjadi bujur kota.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan bujur geografis pengamat hanya dari jam transit Matahari!</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transit di timur Greenwich terjadi lebih awal dari 12:00 UTC.</li>
+    <li>Rumus: λ = (12:00 − t_UTC_transit_sejati) × 15°/jam.</li>
+    <li>Sertakan koreksi EoT bila memakai waktu rata-rata.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penentuan bujur dari kronometer UTC adalah terobosan besar navigasi abad ke-18 yang memanfaatkan laju rotasi bumi konstan 15°/jam. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat waktu UTC saat Matahari tepat mencapai kulminasi atas. 2. Koreksi dengan EoT untuk mendapat waktu rata-rata Greenwich. 3. Hitung selisih dari 12:00 UTC lalu kalikan 15°/jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika Matahari berkulminasi pada pukul 04:53 UTC (dan EoT = 0 menit), maka selisihnya +7 jam 7 menit = +7,117 jam lebih awal dari Greenwich, memberi bujur λ = 7,117 × 15° = +106,75° BT (dekat Jakarta!). Latihan: Tentukan bujur sebuah kapal bila transit Matahari (EoT = 0) terjadi pada pukul 15:20 UTC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Akurasi waktu 4 detik menghasilkan ketelitian bujur 1 menit busur (~1 nm di khatulistiwa).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan secara langsung waktu UTC dengan penentuan posisi di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan bujur barat sebagai positif ketika waktu transit terjadi setelah pukul 12:00 UTC.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan koreksi bujur dan perata waktu pada jam sipil</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh langkah penentuan waktu matahari sejati (LAT) dari jam tangan lokal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah jam WIB/WITA/WIT menjadi sudut waktu H yang siap pakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Koreksi bujur = (λ_zona − λ_kota) × 4 menit.</li>
+    <li>LAT = jam sipil − koreksi bujur + EoT.</li>
+    <li>Sudut waktu H = 15° × (LAT − 12).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kombinasi koreksi bujur zona dan EoT mutlak diperlukan sebelum mengambil sudut waktu Matahari dari jam dinding. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan λ_meridian_zona (WIB 105°, WITA 120°, WIT 135°). 2. Evaluasi selisih bujur × 4 menit. 3. Masukkan EoT bertanda lalu ubah ke H.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Surabaya (112,75° BT, WIB 105° BT), Matahari melewati meridian 31 menit lebih awal (koreksi bujur = −31 menit). Pada pukul 12:00 WIB dengan EoT = +5 menit, maka LAT = 12:00 + 31m + 5m = 12:36, sehingga H = +9,0°! Latihan: Hitung sudut waktu H di Medan (98,67° BT, WIB) pukul 12:00 WIB saat EoT = 0 menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup koreksi posisi geografis dengan akurasi sub-detik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung pada kajian kasus arah kiblat di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membalik tanda koreksi bujur sehingga kota di sebelah timur Jakarta tampak mengalami tengah hari lebih lambat.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Soal Cerita Penentuan Posisi Kapal di Laut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan lima skenario navigasi astronomi klasik yang menggabungkan penentuan lintang, bujur, dan pengenalan garis posisi (LOP).</p>
+  <details>
+  <summary><h3>A. Skenario noon sight kapal di Samudra Hindia</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan lintang kapal dan waktu perkiraan tiba dari pengamatan tengah hari.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan posisi lintang kapal yang terverifikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tanggal pengamatan dengan deklinasi Matahari δ = −12,0°.</li>
+    <li>Ketinggian maksimum terkoreksi h_max = 75,5° di sebelah selatan zenit.</li>
+    <li>Uji kewajaran posisi kapal terhadap rute pelayaran.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Noon sight di laut terbuka menjadi rutinitas harian perwira navigasi untuk memantau kemajuan lintang utara-selatan. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung z = 90° − 75,5° = +14,5° (selatan zenit). 2. Hitung φ = δ + z = −12,0° + 14,5° = +2,5° LU. 3. Verifikasi apakah sesuai perkiraan rute.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Apabila deklinasi −12,0° dan Matahari tepat berada di zenit (h = 90°, z = 0°), kapal berada tepat di lintang 12,0° LS. Latihan: Jika kapal bergerak lebih jauh ke selatan hingga Matahari berada di utara zenit dengan h = 80°, tentukan lintang barunya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menganggap data ketinggian telah selesai dikoreksi indeks, dip, refraksi, dan semidiameter.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan langsung rumus Bab 8.A dalam konteks maritim.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan kapal berada di selatan khatulistiwa hanya karena deklinasi Matahari negatif.</p>
+  </details>
+  <details>
+  <summary><h3>B. Skenario penentuan bujur dari kronometer UTC</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan bujur kapal di Samudra Pasifik menggunakan pencatatan waktu transit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan lintang dan bujur menjadi satu titik koordinat penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan selisih waktu transit terhadap 12:00 UTC.</li>
+    <li>Masukkan nilai EoT = −8 menit.</li>
+    <li>Pastikan tanda bujur BT atau BB tepat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengamatan gabungan noon sight dan kronometer memberi posisi lengkap (φ, λ) secara independen tanpa sinyal satelit GPS. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah waktu transit UTC ke waktu rata-rata dengan EoT. 2. Hitung Δt dari 12:00 UTC. 3. Kalikan Δt (jam) dengan 15°/jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kapal mencatat puncak Matahari pukul 02:08 UTC dengan EoT = −8 menit (berarti transit rata-rata pukul 02:00 UTC). Selisih 10 jam lebih awal dari Greenwich menempatkan kapal tepat pada 150° BT. Latihan: Tentukan bujur kapal bila puncak Matahari (EoT = 0) terjadi pukul 20:30 UTC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kesalahan jam kronometer 1 menit menimbulkan galat bujur 15 mil laut di khatulistiwa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi penentuan lintang Bab 14.A menjadi posisi penuh kapal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan bahwa penyeberangan 12:00 UTC dapat terjadi pada hari kalender yang berbeda dengan tanggal lokal.</p>
+  </details>
+  <details>
+  <summary><h3>C. Konsep garis posisi (Line of Position, LOP)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami lingkaran posisi (circle of equal altitude) di permukaan bumi dari satu pengamatan bintang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa satu pengamatan bintang belum cukup menentukan satu titik tunggal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik substellar (GP) benda langit berada di lintang φ_GP = δ dan bujur λ_GP = −GHA.</li>
+    <li>Seluruh pengamat berjarak zenit z membentuk lingkaran berjari-jari 60×z nm di sekitar GP.</li>
+    <li>Di sekitar kapal, busur kecil lingkaran ini dapat dianggap garis lurus (LOP).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap satu pengukuran ketinggian benda langit menetapkan satu Lingkaran Ketinggian Sama (circle of equal altitude) pada bola bumi yang berpusat di titik geografis benda langit tersebut. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak zenit z = 90° − h dalam derajat. 2. Kalikan z dengan 60 nm untuk radius lingkaran posisi. 3. Gunakan perpotongan dua lingkaran dari dua bintang berbeda untuk memperoleh posisi kapal (fix).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika ketinggian bintang diukur h = 60° (z = 30°), maka kapal berada pada sebuah lingkaran raksasa berjari-jari 1.800 nm mengelilingi titik geografis bintang tersebut. Latihan: Jelaskan mengapa dua bintang yang dipilih untuk menentukan posisi fix sebaiknya memiliki beda azimut sekitar 90°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode potong grafik Marcq St. Hilaire (intercept method) dibahas pada tingkat konsep saja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kesatuan utuh antara astronomi sferis (Buku 24) dan jarak lingkaran besar (Buku 23).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih dua bintang yang hampir berdekatan azimutnya (misal 10°) sehingga perpotongan garis posisi sangat tidak stabil.</p>
+  </details>
+  <details>
+  <summary><h3>D. Skenario darurat cadangan tanpa GPS</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun urutan pengamatan langit saat sistem satelit mengalami gangguan di tengah laut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih kombinasi alat dan bintang terbaik sesuai waktu dalam sehari.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pagi/sore: gunakan Matahari untuk arah dan garis posisi.</li>
+    <li>Tengah hari: gunakan noon sight untuk lintang.</li>
+    <li>Senja nautika: amati 2–3 bintang terang untuk posisi fix akurat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keterampilan astronomi posisi tetap menjadi kompetensi cadangan keselamatan wajib bagi pelaut samudra apabila perangkat GNSS gagal. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Siapkan waktu UTC terkalibrasi. 2. Pilih jendela pengamatan dengan ufuk jelas (senja/fajar). 3. Catat urutan h, waktu, dan azimut kasar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di perairan dekat khatulistiwa saat senja nautika, pasangan bintang Sirius (selatan) dan Vega/Arcturus (utara/barat) memberi sudut potong hampir tegak lurus yang sangat ideal. Latihan: Mengapa saat tengah malam gelap gulita sulit melakukan pengamatan sekstan di laut terbuka?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada strategi perencanaan pengamatan, bukan perawatan mekanis sekstan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup skenario aplikasi maritim sebelum masuk ke analisis ketelitian Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan hanya satu bintang tanpa mencatat waktu UTC yang tepat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Skenario evaluasi jarak pergeseran kapal antara dua pengamatan</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan jarak loxodrom singkat untuk memajukan garis posisi (running fix).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan perlunya memperhitungkan perpindahan kapal selama selang waktu pengamatan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika kapal berlayar 15 knot selama 3 jam, posisinya sudah bergeser 45 nm.</li>
+    <li>Pergeseran 45 nm setara 0,75° sudut pusat bumi.</li>
+    <li>Garis posisi pagi wajib digeser maju sepanjang jalur kapal sebelum dipotong dengan LOP siang.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam metode running fix, garis posisi pengamatan pertama dipindahkan sejajar sejauh kecepatan × selang waktu ke arah haluan kapal sebelum berpotongan dengan pengamatan kedua. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jarak tempuh kapal s = V × Δt selama jeda pengamatan. 2. Geser estimasi posisi sebesar s pada haluan kapal. 3. Perpotongkan dengan garis posisi terbaru.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah kapal melaju ke timur sejauh 16 knot selama 2,5 jam antara pukul 09:30 dan 12:00 akan bergeser sejauh 40 nm (≈ 0,67° bujur di khatulistiwa). Latihan: Berapa menit waktu transit lokal berubah akibat perpindahan kapal 0,67° ke arah timur tersebut?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan hanyutan arus laut yang tak terukur.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan konsep kecepatan knot dari Buku 23 dengan garis posisi Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memotong langsung garis posisi pukul 09:00 dan pukul 12:00 seolah kapal diam di satu titik selama 3 jam.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Menaksir Ketelitian Pengukuran dan Koreksi Atmosfer</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan lima faktor fisik yang menggeser bacaan sudut benda langit di bumi beserta batas ketelitian model bola sederhana.</p>
+  <details>
+  <summary><h3>A. Refraksi atmosfer dan pembesaran ketinggian tampak</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa bintang dekat horizon tampak lebih tinggi daripada posisi geometris sebenarnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir besar koreksi refraksi atmosfer pada ketinggian rendah, sedang, dan zenit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Di zenit (h = 90°): refraksi = 0'.</li>
+    <li>Di ketinggian 45°: refraksi ≈ 1' (0,017°).</li>
+    <li>Di horizon (h = 0°): refraksi rata-rata ≈ 34' (0,567°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembiasan cahaya oleh lapisan atmosfer bumi membuat sinar dari benda langit melengkung ke bawah, sehingga ketinggian tampak selalu lebih besar daripada ketinggian geometris sejati (h_sejati = h_tampak − R). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Untuk h lebih dari 15°, gunakan pendekatan R ≈ 1' × cot(h). 2. Untuk horizon rendah, gunakan tabel standar (34' di h = 0°). 3. Selalu kurangkan R dari ketinggian tampak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bintang yang tampak pada ketinggian h = 45° memiliki koreksi refraksi ≈ 1' × cot(45°) = 1,0 menit busur, sehingga ketinggian geometrisnya 44° 59'. Latihan: Taksir koreksi refraksi pada ketinggian h = 30° menggunakan rumus cot(h).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada kondisi atmosfer standar (tekanan 1013 hPa, suhu 10°C); cuaca ekstrem dapat mengubah refraksi dekat ufuk.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan ambang h₀ = −0,833° pada waktu terbit Matahari (Bab 9.B).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan koreksi refraksi alih-alih mengurangkannya dari ketinggian teramati.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kerendahan ufuk (dip of the horizon)</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi penurunan horizon tampak akibat tinggi mata pengamat di atas laut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung besar koreksi dip dari ketinggian dek kapal dalam meter.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus praktis: dip ≈ 1,76' × √(E_meter).</li>
+    <li>Semakin tinggi mata pengamat, horizon tampak makin jauh di bawah bidang datar sejati.</li>
+    <li>Selalu dikurangkan dari bacaan sekstan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dip of the horizon adalah sudut antara bidang horizon sejati mendatar dan garis singgung ke lengkungan permukaan laut dari ketinggian mata pengamat E meter. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ukur ketinggian mata pengamat E di atas permukaan air laut. 2. Hitung √E dan kalikan 1,76'. 3. Kurangkan nilai tersebut dari tinggi tampak.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pengamat di anjungan kapal setinggi E = 16 meter mengalami dip = 1,76' × √16 = 7,04 menit busur (~0,12°). Latihan: Hitung selisih bacaan dip antara pengamat di perahu kecil (E = 1 m) dan di kapal pesiar tinggi (E = 36 m).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak diperlukan bila pengamatan memakai waterpass buatan (artificial horizon) atau teodolit di darat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi koreksi instrumen lapangan Bab 3.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan koreksi dip sehingga posisi kapal tampak meleset beberapa mil laut.</p>
+  </details>
+  <details>
+  <summary><h3>C. Semidiameter (jari-jari sudut) piringan Matahari dan Bulan</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi pergeseran dari tepi bawah (lower limb) atau tepi atas ke titik pusat piringan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan apakah koreksi semidiameter ditambah atau dikurangkan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jari-jari sudut rata-rata Matahari ≈ 16' (0,267°).</li>
+    <li>Bila membidik tepi bawah (lower limb): tambahkan semidiameter (+16').</li>
+    <li>Bila membidik tepi atas (upper limb): kurangkan semidiameter (−16').</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena Matahari dan Bulan bukan titik cahaya melainkan piringan selebar sekitar 0,5°, pengukuran ke salah satu tepinya wajib digeser sebesar semidiameter untuk mendapatkan koordinat pusat piringan. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi tepi yang dibidik (bawah/atas). 2. Tambahkan +16' bila tepi bawah atau −16' bila tepi atas. 3. Bintang jauh tidak memerlukan koreksi ini.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika tepi bawah Matahari terbaca pada ketinggian 40° 00' (telah dikoreksi dip & refraksi), maka pusat Matahari berada pada 40° 16'. Latihan: Berapakah ketinggian pusat Matahari bila tepi atasnya teramati tepat pada horizon (h = 0°)?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai semidiameter Matahari bervariasi sedikit antara 15,8' (Juli) hingga 16,3' (Januari) akibat orbit elips.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan suku −16' pada rumus terbit/terbenam standar Bab 9.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan koreksi semidiameter untuk pengamatan bintang.</p>
+  </details>
+  <details>
+  <summary><h3>D. Paralaks geosentris benda tata surya dekat</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan benda sangat jauh (bintang) dari Bulan yang memiliki paralaks sudut hingga ~1°.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali kapan paralaks horizontal perlu dimasukkan dalam perhitungan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Paralaks bintang = 0' (jaraknya jutaan kali jari-jari bumi).</li>
+    <li>Paralaks horizontal Matahari sangat kecil (~8,8 detik busur).</li>
+    <li>Paralaks horizontal Bulan sangat besar (~54'–61', mendekati 1°!).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Paralaks geosentris adalah selisih arah pandang suatu benda langit antara pengamat di permukaan Bumi dan pusat teoritis Bumi. Rumus pendekatannya p ≈ p_H cos h. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Abaikan paralaks untuk bintang. 2. Untuk Matahari, koreksi sangat kecil (≤ 0,15'). 3. Untuk Bulan, wajib tambahkan +p_H cos h pada ketinggian teramati.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat Bulan berada tepat di horizon (h = 0°), posisi sejati geosentrisnya hampir 1° lebih tinggi dibandingkan yang dilihat pengamat permukaan! Latihan: Mengapa paralaks Bulan dapat mencapai ~1° sementara Matahari hanya ~0,002°?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas paralaks tahunan bintang (digunakan dalam astrofisika untuk menentukan jarak parsec).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas kejujuran model bola geosentris Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan paralaks ketika menghitung posisi Bulan di langit.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan urutan koreksi dan rambatan galat waktu</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh koreksi bacaan sudut serta menilai dampak kesalahan jam 1–10 detik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir ketidakpastian akhir posisi dari gabungan galat alat dan jam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan baku: IE → Dip → Refraksi → Semidiameter → Paralaks.</li>
+    <li>Galat sudut 1' ≈ 1 mil laut garis posisi.</li>
+    <li>Galat waktu 4 detik ≈ 1' bujur (1 nm di khatulistiwa).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akurasi posisi astronomi di laut merupakan gabungan akar jumlah kuadrat dari ketelitian bacaan sudut, estimasi refraksi, serta ketepatan waktu UTC. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Terapkan kelima koreksi secara berurutan. 2. Taksir galat waktu Δt (detik) menjadi Δλ = Δt/4 menit busur. 3. Gabungkan dengan ketidakpastian bacaan alat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika seorang pengamat memiliki ketidakpastian sudut ±2' dan kesalahan jam ±8 detik (±2' bujur), ketidakpastian posisi gabungannya sekitar √(2² + 2²) ≈ ±2,8 mil laut. Latihan: Hitung galat bujur dalam mil laut di khatulistiwa apabila jam tangan pengamat meleset 1 menit (60 detik).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan estimasi rambatan galat orde pertama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan prosedur pemeriksaan ketelitian pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim hasil posisi akurat hingga 10 meter dari pengukuran sekstan manual dengan jam dinding biasa.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Integrasi Astronomi Sferis dan Navigasi Bumi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menutup lingkaran konseptual antara Buku 23 dan Buku 24 dengan menunjukkan bagaimana arah suatu tempat di bumi (seperti Ka'bah) dipetakan ke posisi benda langit.</p>
+  <details>
+  <summary><h3>A. Titik geografis benda langit (substellar point)</h3></summary>
+  <p><strong>Catatan:</strong> Memproyeksikan benda langit lurus ke bawah menuju satu titik koordinat (φ_GP, λ_GP) di permukaan bumi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan koordinat tempat di bumi yang sedang melihat Matahari tepat di zenit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lintang titik subsolar φ_GP tepat sama dengan deklinasi Matahari δ.</li>
+    <li>Bujur titik subsolar ditentukan oleh saat kulminasi Matahari (pukul 12:00 waktu sejati).</li>
+    <li>Benda langit berada tepat di zenit pengamat yang berdiri di titik GP.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik substellar atau subsolar (Geographic Position, GP) adalah perpotongan garis dari pusat Bumi ke benda langit dengan permukaan Bumi. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil lintang φ_GP = δ. 2. Hitung bujur λ_GP = (12:00 − UTC_LAT) × 15° (normalisasi ke [−180°, +180°]). 3. Catat posisi titik tersebut pada peta dunia.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat Matahari memiliki deklinasi δ = +21,42° (sekitar 28 Mei dan 16 Juli) pada saat tengah hari waktu matahari sejati di Mekah (λ = 39,83° BT), titik subsolar jatuh tepat di atas Ka'bah! Latihan: Tentukan lintang dan bujur titik subsolar saat ekuinoks vernal pukul 12:00 UTC.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan kegepengan elipsoid bumi pada posisi GP.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan langsung fenomena Rashdul Qiblah pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira titik subsolar dapat berada di luar sabuk tropis (±23,44°).</p>
+  </details>
+  <details>
+  <summary><h3>B. Analogi sudut azimut benda langit vs haluan awal kapal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa arah bayangan tongkat ke benda langit sama persis dengan arah ortodrom menuju titik GP.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan mengapa arah ke Matahari saat subsolar di Mekah tepat menunjuk kiblat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Azimut benda langit A dari pengamat = haluan awal ortodrom menuju titik GP!</li>
+    <li>Jarak zenit z = jarak sudut σ dari pengamat ke titik GP.</li>
+    <li>Membuktikan kesatuan penuh antara Buku 23 dan Buku 24.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena segitiga paralaktik Z-P-X memiliki proyeksi persis segitiga navigasi P-Pengamat-GP di permukaan bumi, maka azimut ke bintang/Matahari identik dengan haluan awal lingkaran besar menuju titik geografisnya. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ganti posisi tujuan (φ₂, λ₂) pada rumus haluan awal Buku 23 dengan (φ_GP, λ_GP). 2. Cek kesamaannya dengan rumus azimut Bab 6.C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari Jakarta (−6,20°, 106,80°) menuju Ka'bah (21,42°, 39,83°), rumus haluan awal ortodrom memberi arah tepat 295,2°. Pada saat Matahari berada tepat di atas Ka'bah, azimut Matahari dari Jakarta juga persis 295,2°! Latihan: Jelaskan hubungan antara arah bayangan tongkat vertikal dan arah hadap kiblat pada saat tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bayangan tongkat jatuh tepat berlawanan arah (180°) dari arah Matahari.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prinsip inti kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghadap mengikuti ujung bayangan menjauhi Matahari alih-alih menghadap ke arah datangnya cahaya (ke Matahari).</p>
+  </details>
+  <details>
+  <summary><h3>C. Fenomena Rashdul Qiblah tahunan (dua hari utama)</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi dua tanggal dalam setahun ketika deklinasi Matahari tepat sama dengan lintang Mekah (+21,42°).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan alasan fisik mengapa peristiwa ini terjadi dua kali setiap tahun.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lintang Ka'bah ≈ +21,42° LU berada di dalam sabuk tropis (kurang dari 23,44°).</li>
+    <li>Terjadi sekitar 27–28 Mei dan 15–16 Juli tiap tahun.</li>
+    <li>Seluruh bayangan benda tegak di belahan bumi siang menghadap lurus dari arah kiblat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena lintang Ka'bah (+21,42° LU) lebih kecil daripada kemiringan sumbu bumi (+23,44°), gerak tahunan deklinasi Matahari melintasi lintang Mekah tepat dua kali setahun (saat naik menuju solstis Juni dan saat turun setelah solstis Juni). Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari tanggal saat δ_Matahari ≈ +21,42°. 2. Tentukan jam tengah hari sejati di Mekah (λ = 39,83° BT). 3. Konversi ke waktu zona lokal pengamat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada 28 Mei pukul 12:18 waktu Arab Saudi (UTC+3), yaitu 09:18 UTC, jam di Jakarta (WIB, UTC+7) menunjukkan pukul 16:18 WIB. Latihan: Mengapa di benua Amerika bagian barat tidak dapat memanfaatkan peristiwa Rashdul Qiblah ini secara langsung?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Wilayah yang sedang mengalami malam hari pada pukul 09:18 UTC tidak melihat Matahari.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan siklus ekliptika Bab 1.D dengan verifikasi praktis arah kiblat Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira peristiwa ini hanya terjadi di Indonesia padahal berlaku di seluruh belahan bumi yang tersinari Matahari saat itu.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghitung arah kiblat harian dengan bayangan matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara menemukan arah kiblat pada hari mana pun menggunakan selisih azimut Matahari.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengubah arah bayangan sesaat menjadi arah kiblat akurat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung azimut kiblat A_kiblat dari koordinat lokal ke Ka'bah.</li>
+    <li>Hitung azimut Matahari A_sun pada jam pengamatan.</li>
+    <li>Sudut putar dari arah Matahari ke kiblat = A_kiblat − A_sun.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di luar tanggal Rashdul Qiblah, arah kiblat tetap dapat ditentukan secara eksak setiap hari cerah dengan mengukur sudut mendatar antara arah Matahari (berlawanan bayangan) dan A_kiblat. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung A_kiblat menggunakan rumus ortodrom. 2. Hitung A_sun pada jam pengamatan yang telah dikoreksi EoT dan bujur. 3. Tandai arah bayangan tongkat, lalu putar sesuai selisih sudut A_kiblat − A_sun.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika di Jakarta (A_kiblat = 295,2°) pada sore hari pukul 15:00 Matahari terhitung berada di A_sun = 285,0°, maka arah kiblat hanya bergeser 10,2° ke kanan (ke arah utara) dari garis datangnya sinar Matahari. Latihan: Tentukan sudut putar bila A_kiblat = 292,2° (Banda Aceh) dan A_sun = 270,0°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan permukaan tanah rata dan tongkat tegak lurus (uji dengan unting-unting).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi alternatif fleksibel selain dua hari Rashdul Qiblah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kompas magnetik biasa di dekat bangunan beton bertulang untuk menggantikan metode bayangan matahari.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan perbandingan rumus astronomi vs navigasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan peta korespondensi satu-satu antara simbol Buku 23 dan Buku 24.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memanfaatkan satu paket rumus inti untuk kedua bidang aplikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jarak sudut σ ↔ Jarak zenit z = 90° − h.</li>
+    <li>Lintang tujuan φ₂ ↔ Deklinasi δ.</li>
+    <li>Beda bujur Δλ ↔ Sudut waktu H; Haluan awal θ ↔ Azimut A.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Isomorfisme segitiga sferis memastikan penguasaan satu himpunan hukum kosinus/sinus/atan2 cukup untuk menyelesaikan persoalan pelayaran bumi sekaligus astronomi langit. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi masalah sebagai navigasi bumi atau langit. 2. Petakan ketiga sudut segitiga bola. 3. Jalankan algoritma yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Baik menghitung jarak Jakarta–Singapura maupun menghitung ketinggian Matahari di Jakarta, inti perhitungannya adalah hukum kosinus sferis yang sama persis. Latihan: Pasangkan simbol {φ₁, φ₂, Δλ, σ, θ_awal} dari Buku 23 dengan simbol padanannya di Buku 24.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup koreksi atmosfer yang hanya relevan pada pengamatan astronomi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh materi rumpun 05. Trigonometri Sferis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal rumus terpisah secara mentah tanpa melihat kesamaan bentuk geometrisnya.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Pemeriksaan dan Audit Hasil Posisi Astronomi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun daftar periksa verifikasi independen untuk mengaudit kebenaran perhitungan koordinat, waktu, serta arah benda langit.</p>
+  <details>
+  <summary><h3>A. Validasi koordinat, epos, dan satuan sudut/waktu</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kelengkapan data masukan sebelum melakukan transformasi koordinat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangkap seluruh kesalahan format di tahap awal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pastikan φ ∈ [−90°, +90°] dan δ ∈ [−90°, +90°].</li>
+    <li>Pastikan α dikonversi dengan faktor 15°/jam.</li>
+    <li>Pastikan epos katalog (misal J2000.0) seragam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit awal input mencegah kesalahan skala 15 kali lipat atau tanda belahan yang memengaruhi seluruh langkah berikutnya. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek tanda (+U/−S, +BT/−BB). 2. Cek satuan derajat vs jam. 3. Cek mode kalkulator (DEG/RAD).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebelum menghitung bintang Sirius dari Jakarta, pastikan tertulis φ = −6,20°, δ = −16,72°, dan α = 6h 45m = 101,25°. Latihan: Temukan dua kesalahan pada data input "φ = 105,2° LU, α = 5h 55m = 5,92°".</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memeriksa keabsahan input numerik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merupakan kelanjutan langsung disiplin Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memulai perhitungan tanpa menuliskan tanda positif/negatif eksplisit pada φ dan δ.</p>
+  </details>
+  <details>
+  <summary><h3>B. Uji bolak-balik (round-trip) transformasi koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Mentransformasi balik (A, h) kembali ke (δ, H) untuk memastikan tidak ada salah rumus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvalidasi transformasi Bab 6 dengan toleransi di bawah 0,02°.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung (δ, H) → (A, h).</li>
+    <li>Hitung balik (A, h) → (δ', H').</li>
+    <li>Verifikasi |δ' − δ| ≈ 0 dan |H' − H| ≈ 0.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji bolak-balik memastikan rumus ketinggian, rumus azimut, serta penanganan kuadran atan2 berjalan konsisten secara sempurna. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Simpan hasil (A, h) presisi penuh. 2. Masukkan ke rumus balik Bab 6.D. 3. Bandingkan keluaran dengan nilai awal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari Jakarta (−6,20°), δ = +23,44° dan H = +30° memberi (h = 48,33°, A = 316,4°); uji balik tepat memulihkan δ = +23,44°, H = +30,00°. Latihan: Mengapa uji round-trip tetap lulus meski input awal φ salah tanda?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mendeteksi kesalahan data lapangan atau salah konversi zona waktu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Standar audit utama sebelum menyajikan hasil Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan A dan h menjadi bilangan bulat saat melakukan uji balik.</p>
+  </details>
+  <details>
+  <summary><h3>C. Uji simetri meridian untuk jadwal harian</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kurva ketinggian dan azimut simetris sempurna terhadap saat transit (H = 0°).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit satu tabel harian hanya dengan membandingkan pasangan ±H.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>h(−H) harus sama dengan h(+H).</li>
+    <li>A(−H) + A(+H) = 360° (modulo 360°).</li>
+    <li>Puncak ketinggian h_max harus sama dengan 90° − |φ − δ|.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simetri pantulan terhadap meridian adalah hukum geometris pasti untuk setiap objek langit berdeklinasi konstan. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek baris H = 0° terhadap rumus h_max = 90° − |φ − δ|. 2. Bandingkan baris H negatif dengan H positif yang sama besar. 3. Catat bila ada penyimpangan lebih dari 0,05°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Jakarta (−6,20°) dan δ = +23,44°, puncak wajib tepat 90° − |−6,20° − 23,44°| = 60,36° pada A = 000°. Latihan: Diagnosa kesalahan bila pada H = 0° diperoleh h_max = 72°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan sedikit pergeseran harian deklinasi Matahari (~0,4°/hari).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi protokol Bab 10.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji puncak ketinggian tanpa mengecek pencerminan azimut timur-barat.</p>
+  </details>
+  <details>
+  <summary><h3>D. Verifikasi arah kiblat menggunakan hukum kosinus dan uji balik</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa konsistensi hasil azimut kiblat dari berbagai kota di Indonesia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan tidak ada loncatan arah aneh antar-kota bertetangga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Seluruh kota di Indonesia menghadap ke barat laut (sekitar 290°–296°).</li>
+    <li>Makin ke barat (Aceh), makin dekat ke 292°.</li>
+    <li>Makin ke timur/selatan (Surabaya/Jakarta), makin mendekati 294°–295°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemeriksaan gradien geografis antar-kota memastikan perhitungan tidak meleset ke kuadran timur atau barat daya. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung A_kiblat untuk dua kota terdekat. 2. Bandingkan apakah pergeseran sudut sesuai letak relatif di peta. 3. Cek dengan proyeksi ortodrom di globe.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Gradien arah kiblat dari barat ke timur Indonesia bergerak halus: Banda Aceh 292,2°, Medan 292,8°, Jakarta 295,2°, Surabaya 294,0°. Latihan: Jelaskan mengapa arah kiblat di Indonesia menghadap barat laut, bukan tepat ke barat (270°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas koreksi elipsoid WGS 84 (perbedaannya di bawah ~0,1°–0,2° untuk Indonesia).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi cek mutu wajib sebelum kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan arah barat murni (270°) sebagai perkiraan arah kiblat tanpa memperhitungkan lintang utara Mekah.</p>
+  </details>
+  <details>
+  <summary><h3>E. Dokumentasi asumsi model dan koreksi belum diterapkan</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat batas ketelitian bola sempurna, refraksi, EoT, dan datum koordinat secara eksplisit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghasilkan laporan astronomi yang transparan dan dapat direplikasi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Catat apakah nilai ketinggian bersifat geometris atau sudah terkoreksi refraksi.</li>
+    <li>Catat koordinat lokasi, zona waktu, dan tanggal pengamatan lengkap.</li>
+    <li>Nyatakan sumber nilai deklinasi dan EoT.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kejujuran batas model membedakan perhitungan teknis siap pakai dari angka tanpa konteks. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cantumkan daftar parameter masukan lengkap. 2. Tulis koreksi yang dipakai dan yang diabaikan. 3. Cantumkan estimasi ketelitian akhir (misal ±0,1°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Laporan arah kiblat harus mencantumkan lintang/bujur masjid, datum, azimut sejati (bukan magnetik), dan waktu UTC pengukuran bayangan. Latihan: Sebutkan 3 item informasi wajib yang harus ditulis saat melaporkan hasil pengukuran transit bintang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan pedoman resmi lembaga falakiyah atau observatorium nasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan standar laporan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan jam Rashdul Qiblah lokal tanpa menyebutkan apakah waktu sudah dalam WIB, WITA, atau WIT.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Kajian Kasus Terpadu: Penentuan Arah Kiblat dengan Matahari</h2></summary>
+<p><strong>Catatan:</strong> Bab puncak ini mendemonstrasikan seluruh alur astronomi sferis untuk menentukan dan memverifikasi arah kiblat di lapangan menggunakan bayangan Matahari.</p>
+  <details>
+  <summary><h3>A. Profil kasus dan parameter geografis</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan koordinat kota pengamat di Indonesia serta koordinat referensi Ka'bah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyiapkan data masukan yang tervalidasi penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ka'bah di Mekah: φ_K = +21,4225° LU, λ_K = +39,8262° BT.</li>
+    <li>Kota kasus utama: Jakarta (φ = −6,20° LS, λ = +106,80° BT, zona WIB / UTC+7).</li>
+    <li>Pembanding regional: Banda Aceh (φ = +5,55° LU, λ = +95,32° BT, WIB).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model penentuan arah kiblat merupakan aplikasi langsung kombinasi haluan awal ortodrom (Buku 23) dan azimut benda langit (Buku 24). Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Validasi tanda lintang dan bujur bertanda. 2. Hitung selisih bujur Δλ terhadap Mekah. 3. Pastikan semua sudut siap diubah ke radian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk Jakarta ke Ka'bah, Δλ = 39,8262° − 106,80° = −66,9738° (ke arah barat). Latihan: Hitung selisih bujur Δλ dari Banda Aceh (95,32° BT) menuju Ka'bah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan koordinat referensi pusat kota; pengukuran masjid spesifik memakai koordinat GPS tapak bangunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan validasi awal Bab 17.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai bujur Mekah bertanda negatif sehingga arah mengarah ke Samudra Pasifik.</p>
+  </details>
+  <details>
+  <summary><h3>B. Menghitung azimut kiblat sejati dari koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rumus haluan awal atan2 untuk memperoleh arah kiblat dari utara melalui timur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung azimut kiblat eksak untuk kota mana pun di Indonesia.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>y = sin(Δλ) cos(φ_K).</li>
+    <li>x = cos(φ) sin(φ_K) − sin(φ) cos(φ_K) cos(Δλ).</li>
+    <li>A_kiblat = (deg(atan2(y, x)) + 360°) mod 360°.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus lingkaran besar ini menghasilkan sudut azimut sejati searah jarum jam dari Utara Sejati menuju posisi geografis Ka'bah. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversi φ, φ_K, dan Δλ ke radian. 2. Evaluasi y dan x. 3. Hitung atan2(y, x) lalu normalisasi ke [0°, 360°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Jakarta (−6,20°, 106,80°), diperoleh A_kiblat = 295,2° (25,2° di sebelah utara titik barat). Di Banda Aceh (5,55°, 95,32°), diperoleh A_kiblat = 292,2°. Latihan: Hitung azimut kiblat untuk Kota Medan (3,59° LU, 98,67° BT) dan bandingkan terhadap kunci 292,8°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Selisih model bola terhadap geodesik elipsoid WGS 84 untuk Indonesia sangat kecil (~0,05°–0,1°).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi target arah yang akan dicocokkan terhadap bayangan Matahari pada subbab berikut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira arah kiblat di seluruh Indonesia tepat 270° (barat lurus).</p>
+  </details>
+  <details>
+  <summary><h3>C. Menentukan jadwal Rashdul Qiblah dalam waktu lokal (WIB)</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi saat tengah hari sejati di Mekah pada 28 Mei dan 16 Juli ke jam dinding Indonesia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjadwalkan menit tepat pelaksanaan kalibrasi bayangan kiblat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saat transit Matahari di Mekah (39,83° BT): ≈ 09:18 UTC (sekitar 28 Mei) dan ≈ 09:27 UTC (sekitar 16 Juli).</li>
+    <li>WIB = UTC + 7 jam.</li>
+    <li>WITA = UTC + 8 jam; WIT = UTC + 9 jam.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada hari Rashdul Qiblah, titik subsolar melintas tepat di atas Ka'bah sehingga semua benda tegak lurus di belahan bumi siang menghasilkan bayangan searah perpanjangan garis kiblat. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan waktu UTC tengah hari sejati di Mekah (12:00 − λ_K/15° − EoT). 2. Tambahkan offset zona waktu lokal (+7 jam untuk WIB). 3. Catat jendela pengamatan ±5 menit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada 28 Mei (EoT ≈ +2,8 menit), transit sejati di Mekah (39,8262° BT) terjadi pada 12:00 − 2h 39,3m − 2,8m ≈ 09:18 UTC, atau tepat pukul 16:18 WIB (17:18 WITA). Pada 16 Juli (EoT ≈ −6,0 menit), terjadi sekitar pukul 09:27 UTC = 16:27 WIB! Latihan: Tentukan waktu WIT (UTC+9) untuk pelaksanaan Rashdul Qiblah 28 Mei.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bergantung sedikit pada tahun kabisat (geser ±1 hari antara 27–28 Mei atau 15–16 Juli).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan konversi bujur-EoT Bab 9 dengan konsep subsolar Bab 16.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan perbedaan zona waktu sehingga pengamat menunggu di luar masjid pada pukul 09:18 pagi WIB.</p>
+  </details>
+  <details>
+  <summary><h3>D. Menghitung selisih sudut pada hari biasa di luar Rashdul Qiblah</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan contoh praktis pengukuran arah kiblat menggunakan bayangan sore di Jakarta.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan segitiga paralaktik untuk memverifikasi kiblat pada tanggal sembarang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tentukan δ dan EoT untuk hari pengamatan.</li>
+    <li>Hitung waktu matahari sejati (LAT) lalu sudut waktu H.</li>
+    <li>Hitung azimut Matahari A_sun dan selisihnya terhadap A_kiblat.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di luar tanggal Rashdul Qiblah, metode selisih azimut memungkinkan kalibrasi akurat sepanjang tahun tanpa bergantung cuaca pada dua hari tertentu. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung A_sun pada waktu pengamatan memakai rumus Bab 6.C. 2. Hitung θ_putar = A_kiblat − A_sun. 3. Tarik garis arah datangnya Matahari (berlawanan bayangan) dan putar sebesar θ_putar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Jakarta pada solstis Juni (δ = +23,44°) saat H = +45° (pukul 15:00 waktu matahari sejati), terhitung A_sun = 305,7° dan h = 37,01°. Karena A_kiblat = 295,2°, maka arah kiblat terletak tepat 10,5° di sebelah kiri (selatan) dari garis arah Matahari! Latihan: Tentukan sudut putar bila A_sun terhitung 280,0° di Jakarta.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan ketepatan waktu jam lokal minimal ±1 menit untuk akurasi sudut di bawah ±0,5°.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan penuh transformasi Bab 6 dengan aplikasi praktis masyarakat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur sudut putar dari ujung bayangan (menjauhi Matahari) alih-alih dari arah datangnya cahaya Matahari.</p>
+  </details>
+  <details>
+  <summary><h3>E. Prosedur lapangan pengukuran bayangan tegak lurus</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan langkah fisik bebas gangguan magnetik menggunakan tongkat/benang berbandul.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memperoleh garis arah kiblat yang rapi dan bebas bias kemiringan alat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan bidang lantai datar (cek dengan waterpass).</li>
+    <li>Gantung benang berbandul atau pasang tongkat vertikal tepat 90°.</li>
+    <li>Tandai garis bayangan tepat pada menit yang telah dihitung.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggunaan benang berbandul (plumb line) menjamin garis referensi benar-benar sejajar garis vertikal lokal zenit–nadir tanpa pengaruh gangguan medan magnet besi bangunan. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan bidang alas rata mendatar. 2. Gantung bandul hingga diam tidak bergoyang. 3. Tandai dua titik pada garis bayangan tepat saat waktu pengamatan tercapai. 4. Hubungkan kedua titik menjadi garis arah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada jam Rashdul Qiblah 16:18 WIB, bayangan benang berbandul mengarah ke tenggara (115,2°), sehingga perpanjangan garis sebaliknya menuju barat laut (295,2°) tepat menunjuk arah kiblat Jakarta! Latihan: Sebutkan mengapa bayangan terlalu pendek (dekat tengah hari saat h lebih dari 80°) menurunkan akurasi penarikan garis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membutuhkan langit cukup cerah sehingga bayangan tampak tajam.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi panduan eksekusi lapangan atas seluruh perhitungan analitis Bab 18.B–D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menancapkan tongkat yang miring 3° sehingga garis bayangan melenceng jauh dari posisi sebenarnya.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan audit akhir dan verifikasi silang</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa seluruh angka kajian kasus Jakarta dengan uji balik dan gradien regional.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menutup studi kasus dengan verifikasi ilmiah penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji balik A_kiblat terhadap arah balik dari Mekah ke Jakarta.</li>
+    <li>Uji kewajaran ketinggian dan azimut Matahari saat pengukuran.</li>
+    <li>Catat batas galat bola vs elipsoid dan pengaruh refraksi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Audit penutup memastikan hasil arah kiblat tidak mengandung galat konvensi nol, tanda lintang/bujur, maupun waktu UTC. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan uji silang A_kiblat dengan rumus kosinus independen. 2. Pastikan bayangan jatuh di kuadran tenggara saat Matahari di barat laut. 3. Catat ketelitian akhir (±0,1°–0,2°).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Azimut Jakarta 295,2° konsisten dengan Banda Aceh 292,2° dan Surabaya 294,0°; pada 28 Mei 16:18 WIB, bayangan tepat berlawanan arah 115,2°. Latihan: Sebutkan dua keunggulan metode bayangan Matahari dibandingkan kompas magnetik biasa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model geodesik presisi tinggi menambahkan koreksi elipsoid WGS 84 di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup komprehensif kajian kasus sebelum sintesis Bab 19–20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak mendokumentasikan jam UTC dan sumber nilai deklinasi saat mengarsipkan hasil kalibrasi masjid.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Batas Cakupan dan Jembatan ke Astronomi Modern</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menegaskan batas model bola klasik serta memperkenalkan topik astronomi posisional lanjutan yang berada di luar cakupan buku ini.</p>
+  <details>
+  <summary><h3>A. Efek elipsoid bumi dan koreksi geodetik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan selisih lintang geografis (geodetik) terhadap lintang geosentris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami kapan koreksi kegepengan bumi mulai terasa dalam astronomi presisi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kegepengan bumi f ≈ 1/298,257 menyebabkan garis normal permukaan tidak tepat melewati pusat bumi.</li>
+    <li>Selisih maksimum lintang geodetik vs geosentris ≈ 11,5 menit busur (pada lintang 45°).</li>
+    <li>Untuk akurasi detik busur, wajib memakai datum WGS 84.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbedaan kecil antara sumbu kutub dan khatulistiwa Bumi hanya memengaruhi sudut arah lintas benua kurang dari 0,1°–0,2°, tetapi penting pada pemetaan satelit dan geodesi presisi. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan model bola untuk edukasi dan estimasi lapangan. 2. Identifikasi bila toleransi proyek di bawah 0,1°. 3. Beralih ke algoritma elipsoid penuh bila diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada lintang 45°, selisih antara lintang geodetik dan geosentris mencapai puncak ≈ 11,5 menit busur (0,19°). Latihan: Mengapa pada khatulistiwa dan kutub selisih kedua lintang tersebut tepat nol?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus transformasi lintang geodetik ke geosentris.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kejujuran batas model Buku 23 dan Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap model bola memiliki ketelitian hingga detik busur untuk survei batas wilayah.</p>
+  </details>
+  <details>
+  <summary><h3>B. Presesi, nutasi, dan aberasi cahaya bintang</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan secara konseptual pergeseran koordinat bintang dalam skala puluhan hingga ribuan tahun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan presesi jangka panjang dari gerak harian rotasi bumi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Presesi aksial memiliki periode sekitar 25.772 tahun.</li>
+    <li>Nutasi adalah osilasi kecil tambahan akibat tarikan gravitasi Bulan (periode ~18,6 tahun).</li>
+    <li>Aberasi cahaya bintang terjadi karena kecepatan orbit Bumi (~30 km/dtk).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk keperluan pengamatan observatorium modern, koordinat bintang epos J2000.0 diubah ke koordinat tampak hari ini (apparent place) dengan koreksi presesi, nutasi, dan aberasi. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa rentang waktu antara epos katalog dan tahun pengamatan. 2. Untuk edukasi beberapa dekade, gunakan J2000 langsung. 3. Untuk presisi detik busur, terapkan algoritma IAU terbaru.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pergeseran presesi selama 26 tahun (2000 ke 2026) sekitar 26 × 50,3" ≈ 22 menit busur (~0,36°), cukup kecil bagi mata telanjang namun besar bagi bidang pandang teleskop berfokus panjang. Latihan: Sebutkan satu dampak nyata presesi terhadap posisi Kutub Langit Utara dalam 12.000 tahun mendatang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyajikan penurunan matriks rotasi presesi-nutasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkaya wawasan pembaca yang melanjutkan ke buku astronomi posisional lanjutan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan presesi dengan perubahan deklinasi harian Matahari.</p>
+  </details>
+  <details>
+  <summary><h3>C. Koordinat galaktik dan aplikasi astrofisika</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan sistem koordinat berbasis bidang Bima Sakti untuk kajian struktur galaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan sistem horizontal, ekuator, ekliptika, dan galaktik menurut bidang dasarnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Horizontal ↔ horizon lokal.</li>
+    <li>Ekuator ↔ ekuator langit; Ekliptika ↔ bidang orbit Bumi.</li>
+    <li>Galaktik ↔ bidang piringan Galaksi Bima Sakti.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh sistem koordinat bola astronomi memiliki struktur matematis identik; perbedaannya hanya terletak pada pemilihan bidang dasar dan titik nol bujur. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih bidang dasar yang paling sesuai dengan fenomena yang diamati. 2. Nyatakan kedua sudut (lintang dan bujur sistem tersebut). 3. Gunakan rotasi bola untuk berpindah antarsistem.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Teleskop radio pemetaan awan hidrogen netral memakai bujur dan lintang galaktik (l, b) agar posisi pusat Bima Sakti terletak tepat di (0°, 0°). Latihan: Sebutkan bidang acuan dasar bagi keempat sistem koordinat langit tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus matriks transformasi ekuator-ke-galaktik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menempatkan isi Buku 24 dalam peta besar astrofisika modern.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sistem ekuator adalah satu-satunya sistem koordinat bola yang ada di astronomi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Peran perangkat lunak ephemeris dan verifikasi manual</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan pentingnya pemahaman manual sebagai penguji kewajaran keluaran aplikasi planetarium.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan kecepatan perangkat lunak dengan ketelitian verifikasi analitis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perangkat lunak sangat unggul dalam koreksi presisi, nutasi, dan posisi planet.</li>
+    <li>Rumus analitis buku ini menjadi alat audit cepat terhadap salah setting lokasi/zona waktu.</li>
+    <li>Selalu uji satu tanggal referensi (misal ekuinoks) pada aplikasi baru.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Otomasi tanpa pemahaman geometri dasar rentan meloloskan kesalahan konfigurasi zona waktu atau konvensi azimut. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jalankan simulasi pada aplikasi pilihan Anda. 2. Bandingkan satu nilai ketinggian dan azimut dengan rumus manual Bab 6. 3. Pastikan selisihnya hanya sebesar koreksi atmosfer/presesi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila aplikasi menampilkan tinggi Matahari di Jakarta pukul 12:00 WIB pada 21 Maret sebesar 55° (padahal seharusnya ~83,8°), pasti setting lintang atau zona waktu aplikasi keliru! Latihan: Sebutkan satu uji cepat untuk memastikan zona waktu sebuah aplikasi planetarium sudah tepat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mempromosikan atau memberi tutorial antarmuka perangkat lunak komersial tertentu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi sikap kerja profesional di akhir rumpun Trigonometri Sferis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima mentah-mentah keluaran aplikasi tanpa membandingkannya dengan batas akal sehat geometris.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan posisi Buku 24 di cabang Trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan seluruh rangkaian Buku 01–24 secara utuh dari dasar sudut hingga bola langit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca memiliki peta mental utuh perkembangan konsep dari trigonometri datar ke sferis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumpun 01–04: sudut datar, grafik, identitas, persamaan, dan segitiga bidang.</li>
+    <li>Rumpun 05 (Buku 20–22): teori segitiga sferis dan aturan Napier.</li>
+    <li>Rumpun 05 (Buku 23–24): aplikasi bumi (navigasi) dan langit (astronomi).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan menguasai segitiga bola di permukaan bumi maupun bola langit, pembaca telah menyelesaikan puncak aplikasi klasik trigonometri. Sumber: (Todhunter, 1886), Spherical Trigonometry (Macmillan, Segitiga Sferis & Hukum Kosinus).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Review keterkaitan antar-rumpun. 2. Identifikasi topik lanjutan yang diminati (astrofisika, geodesi, atau kalkulus multivariabel). 3. Tutup dengan proyek pengamatan nyata.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Rumus hukum kosinus bidang datar c² = a² + b² − 2ab cos C pada akhirnya berevolusi menjadi hukum kosinus sferis yang memetakan pelayaran samudra hingga posisi bintang. Latihan: Tuliskan satu refleksi singkat mengenai hubungan antara segitiga datar dan segitiga bola yang paling berkesan bagi Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup seluruh cabang 14. Trigonometri dalam kurikulum Stepping-Stone.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berfungsi sebagai penutup cabang Trigonometri secara utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melihat navigasi laut dan astronomi posisi sebagai disiplin terpisah tanpa hubungan matematis.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Ringkasan Rumus Inti dan Proyek Pengamatan Mandiri</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menghimpun seluruh persamaan kunci astronomi sferis dalam satu lembar acuan dan memberikan panduan proyek lapangan mandiri.</p>
+  <details>
+  <summary><h3>A. Peta rumus transformasi dan sudut waktu</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh rumus inti dari Bab 4 hingga Bab 6.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih persamaan transformasi dengan cepat saat menghitung posisi bintang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>α° = 15 × α_jam; H = LST − α; H_matahari = 15°(LAT − 12).</li>
+    <li>sin h = sin φ sin δ + cos φ cos δ cos H.</li>
+    <li>A = atan2(−sin H cos δ, sin δ cos φ − cos δ sin φ cos H).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga persamaan ini membentuk inti komputasi seluruh posisi harian benda langit di mana pun pengamat berada. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Siapkan (φ, δ, H) dalam radian. 2. Evaluasi h lalu A. 3. Jalankan uji bolak-balik bila diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Cukup dengan 3 baris rumus tersebut, Anda dapat memprediksi jam naik bintang, ketinggian puncak, serta arah bayangan Matahari sepanjang tahun. Latihan: Tuliskan ketiga rumus tersebut dari ingatan lalu cocokkan dengan Bab 5 dan Bab 6.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencakup transformasi ekuator-horizontal tanpa koreksi refraksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi lembar contekan konseptual resmi bagi pembaca Buku 24.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan normalisasi modulo 360° pada keluaran atan2.</p>
+  </details>
+  <details>
+  <summary><h3>B. Peta rumus lintang, waktu, dan terbit-terbenam</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum persamaan utama penentuan posisi pengamat serta lama siang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lintang dan durasi siang tanpa membuka ulang banyak bab.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Polaris: φ ≈ h − 0,74° cos H; Dua kulminasi: φ = (h_atas + h_bawah)/2.</li>
+    <li>Noon sight: φ = δ + z bertanda.</li>
+    <li>Terbit/terbenam: cos H₀ = −tan φ tan δ (atau h₀ = −0,833°).</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus-rumus khusus meridian dan horizon adalah penyederhanaan langsung segitiga paralaktik saat H = 0° atau h = 0°. Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih kondisi khusus (transit H = 0° atau horizon h = 0°). 2. Masukkan φ dan δ bertanda. 3. Terapkan koreksi atmosfer bila dituntut ketelitian menit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ekuinoks (δ = 0°), cos H₀ = 0 langsung memberi H₀ = 90° (lama siang tepat 12 jam di mana pun). Latihan: Sebutkan kondisi matematis agar suatu bintang bersifat sirkumpolar dari rumus terbit-terbenam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku akurat bila benda diukur jauh dari meridian pada noon sight.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi lembar acuan Bab 20.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus Polaris untuk pengamatan di Pulau Jawa atau Bali.</p>
+  </details>
+  <details>
+  <summary><h3>C. Panduan proyek mini pengamatan bayangan Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan langkah proyek lapangan aman dan murah untuk memverifikasi perhitungan buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melaksanakan eksperimen mandiri penentuan garis utara-selatan dan arah kiblat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Alat: benang berbandul, alas datar, penggaris, dan jam UTC tersinkronisasi.</li>
+    <li>Ukur panjang dan arah bayangan setiap 15 menit di sekitar tengah hari lokal.</li>
+    <li>Bandingkan kurva hasil ukur terhadap prediksi Bab 6 dan Bab 9.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengamatan bayangan gnomon sederhana (tongkat vertikal) adalah eksperimen astronomi paling akurat yang dapat dilakukan tanpa teleskop. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan tanggal dan hitung waktu transit lokal (koreksi bujur + EoT). 2. Catat ujung bayangan 30 menit sebelum hingga 30 menit sesudah transit. 3. Garis bayangan terpendek tepat menunjuk arah utara-selatan sejati!</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Jakarta pada tanggal 21 Juni, panjang bayangan tepat saat transit bagi tongkat setinggi L = 100 cm adalah 100 / tan(60,36°) = 56,9 cm tepat mengarah ke selatan sejati (180°). Latihan: Hitung panjang bayangan tongkat 100 cm di Jakarta tepat saat transit pada solstis Desember (h = 72,76°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jangan pernah menatap Matahari secara langsung tanpa filter surya resmi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan teori analitis dan bukti empiris di luar ruangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bayangan terpendek terjadi tepat pukul 12:00 jam dinding lokal.</p>
+  </details>
+  <details>
+  <summary><h3>D. Panduan proyek mini identifikasi satu bintang malam</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca menggunakan koordinat (α, δ) dan waktu sideris untuk mengenali bintang terang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merencanakan jam pengamatan terbaik untuk sebuah bintang pilihan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pilih satu bintang terang (misal Sirius, Vega, atau Arcturus).</li>
+    <li>Hitung kapan bintang tersebut melintas meridian (LST = α).</li>
+    <li>Tentukan tinggi kulminasi atas h_max = 90° − |φ − δ|.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memprediksi jam dan tinggi transit satu bintang melatih integrasi penuh antara katalog ekuator dan horizon lokal pengamat. Sumber: (Fraknoi, Morrison, & Wolff, 2022), Astronomy 2e (OpenStax, Bab 4.1–4.3).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil (α, δ) bintang. 2. Pastikan bintang tidak di bawah horizon selamanya dari kota Anda. 3. Hitung h_max dan arah utara/selatan zenit. 4. Amati pada malam cerah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di Bandung (6,9° LS), bintang Sirius (δ = −16,7°) berkulminasi atas di arah selatan zenit pada ketinggian sangat tinggi h_max = 90° − |−6,9° − (−16,7°)| = 80,2°! Latihan: Hitung ketinggian kulminasi atas bintang Vega (δ = +38,8°) dari kota Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada bintang terang magnitudo kurang dari 1 agar mudah dilihat di wilayah perkotaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi pengalaman visual langsung tentang sistem koordinat langit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih jadwal pengamatan di siang hari atau saat bintang terlalu dekat dengan arah Matahari.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa akhir penguasaan Astronomi Sferis</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan checklist lima kompetensi inti penanda kesiapan penuh lulus Buku 24.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai sendiri penguasaan seluruh konsep kunci sebelum menutup buku.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mampu mengonversi jam RA, DMS, dan sudut waktu tanpa salah faktor 15.</li>
+    <li>Mampu menjalankan transformasi (δ, H) ↔ (A, h) lengkap dengan uji balik.</li>
+    <li>Mampu menentukan lintang dari transit, waktu terbit/terbenam, dan arah kiblat dengan Matahari.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi kompetensi diri menutup seluruh rangkaian perjalanan belajar rumpun Trigonometri Sferis (Buku 20–24). Sumber: (Roy & Clarke, 2003), Astronomy: Principles and Practice (IOP Publishing, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Beri tanda centang pada tiap butir kompetensi yang telah berhasil Anda praktikkan. 2. Ulangi satu bab latihan bila masih ada keraguan tanda atau satuan. 3. Arsipkan lembar hasil proyek mandiri.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembaca yang sanggup menghitung dan memverifikasi sendiri arah kiblat kotanya serta jadwal Rashdul Qiblah lokal dalam WIB/WITA/WIT telah menguasai seluruh inti terapan Buku 24. Latihan: Pilih satu kota baru di luar pulau tempat tinggal Anda dan hitung lengkap (A_kiblat, h_max Matahari solstis Juni, dan lama siang solstis Juni).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfungsi sebagai penutup evaluasi mandiri tanpa ujian formal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 24 sekaligus mengakhiri cabang 14. Trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan tahap uji silang saat menerapkan rumus baru di lokasi geografis yang belum pernah diuji.</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
 <ul>
-  <li>Smart, W. M., &amp; Green, R. M. (1977). <em>Textbook on Spherical Astronomy</em> (6th ed.). Cambridge University Press. ISBN 978-0-521-29180-4.</li>
-  <li>Green, R. M. (1985). <em>Spherical Astronomy</em>. Cambridge University Press. ISBN 978-0-521-31779-7.</li>
-  <li>Roy, A. E., &amp; Clarke, D. (2003). <em>Astronomy: Principles and Practice</em> (4th ed.). CRC Press. ISBN 978-0-7503-0917-2.</li>
-  <li>Meeus, J. (1998). <em>Astronomical Algorithms</em> (2nd ed.). Willmann-Bell. ISBN 978-0-943396-61-3.</li>
+  <li>Fraknoi, A., Morrison, D., &amp; Wolff, S. (2022). <em>Astronomy 2e</em>. OpenStax, Bab 4.1–4.3 (Earth and Sky, The Seasons, Keeping Time).</li>
+  <li>Roy, A. E., &amp; Clarke, D. (2003). <em>Astronomy: Principles and Practice</em> (4th ed.). Bristol: Institute of Physics Publishing, Bab 8 (Celestial Coordinate Systems).</li>
+  <li>Todhunter, I. (1886). <em>Spherical Trigonometry: For the Use of Colleges and Schools</em>. London: Macmillan and Co.</li>
 </ul>
-
-<details>
-<summary><h2>Bab 1: Bola Langit dan Geometri Lingkaran Besar Pengamat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membangun dasar geometris untuk mendeskripsikan arah benda langit dari pengamat di permukaan Bumi. Pembahasan mencakup bola langit ideal, lingkaran pada bola, unsur horizon dan meridian lokal, serta notasi sudut. Bab ini menyiapkan penggunaan koordinat horizon dan khatulistiwa, tanpa membahas pengukuran astronomi di bidang datar atau jalur pelayaran lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Definisi bola langit berjari-jari sembarang dan pengamat toposentris</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bola langit sebagai model geometris berpusat pada pengamat dan berjari-jari sembarang. Sudut arah benda langit dipisahkan dari jarak fisiknya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan peran bola langit dalam merepresentasikan arah benda langit. Mahasiswa dapat membedakan jarak radial model dari jarak benda yang sebenarnya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bola langit adalah bola khayal yang berpusat pada pengamat, dengan jari-jari R yang dipilih untuk kemudahan geometris dan bukan sebagai jarak ke benda langit. Pengamat toposentris berada pada lokasi tertentu di permukaan Bumi, sehingga arah benda dinyatakan relatif terhadap lokasi itu. Dalam model arah, benda diproyeksikan secara radial ke permukaan bola tanpa mengubah arah garis pandang. Pendekatan ini mendasari pemakaian koordinat bola untuk astronomi sferis (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bola langit adalah permukaan bola berjari-jari R &gt; 0 dengan pusat O pada pengamat; R memiliki satuan panjang arbitrer. Pengamat toposentris adalah pengamat pada titik permukaan Bumi tertentu. Arah benda dinyatakan oleh garis pandang dari O, sedangkan jarak benda tidak ditentukan oleh model; sudut diukur dalam derajat (°), menit busur (′), atau detik busur (″).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika posisi benda relatif terhadap pengamat adalah v = (x, y, z) ≠ (0, 0, 0), arah satuannya adalah u = v/√(x² + y² + z²). Titik proyeksi pada bola berjari-jari R ialah P = R u. Langkah: tentukan v, hitung panjangnya, normalisasi menjadi u, lalu kalikan dengan R; perubahan R tidak mengubah arah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: v = (3, 4, 0) satuan panjang memiliki panjang √(3² + 4²) = 5, sehingga u = (0,6; 0,8; 0). Untuk R = 10, titik proyeksinya P = (6; 8; 0); arah tetap sama meskipun R diganti. Latihan: Untuk v = (5, 0, 12), tentukan u dan P jika R = 26.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Model ini menetapkan arah geometris dan tidak menghitung jarak benda, paralaks, atau posisi geosentris. Penerapan koordinat horizon dan khatulistiwa dibahas pada bagian berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman arah dari pusat pengamat menjadi prasyarat untuk mengenali lingkaran pada bola langit di Subbab B. Besaran sudut yang digunakan akan dinyatakan dengan notasi pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menafsirkan R sebagai jarak nyata ke bintang; R hanya skala konstruksi bola. Hindari membandingkan v yang belum dinormalisasi ketika yang dibutuhkan adalah arah.</p>
-  </details>
-  <details>
-  <summary><h3>B. Lingkaran besar dan lingkaran kecil pada bola langit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan irisan bola oleh bidang yang melalui pusat dari irisan oleh bidang yang tidak melalui pusat. Sifat tersebut menentukan apakah lingkaran membagi bola menjadi dua bagian sama besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengidentifikasi lingkaran besar dan lingkaran kecil berdasarkan posisi bidang irisan. Mahasiswa dapat menghitung panjang busur dari jari-jari bola dan sudut pusat dalam radian.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lingkaran besar terbentuk ketika bidang pemotong melewati pusat bola, sedangkan lingkaran kecil terbentuk ketika bidang pemotong tidak melewati pusat. Setiap lingkaran besar membagi bola menjadi dua hemisfer yang sama luas dan menjadi lintasan busur terpendek pada permukaan antara dua titik yang tidak berhadapan antipodal. Untuk bola berjari-jari R, panjang busur bergantung pada sudut pusat dalam radian. Lingkaran langit yang sejajar dengan bidang ekuator langit tetapi tidak berimpit dengannya merupakan lingkaran kecil (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Lingkaran besar adalah irisan bola oleh bidang yang memuat pusat O; lingkaran kecil adalah irisan oleh bidang yang tidak memuat O. R ialah jari-jari bola dalam satuan panjang, θ ialah sudut pusat dalam radian, dan s ialah panjang busur dalam satuan yang sama dengan R. Hubungan satuan sudut ialah 180° = π rad.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panjang busur pada lingkaran berjari-jari r adalah s = rθ, dengan θ dalam radian. Untuk lingkaran besar, r = R; untuk lingkaran kecil pada jarak tegak lurus d dari pusat, r = √(R² − d²). Prosedur: identifikasi jenis irisan, tentukan r, ubah θ dari derajat ke radian dengan θ(rad) = θ(°)π/180°, lalu hitung s.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bola dengan R = 6 satuan, busur lingkaran besar dengan sudut pusat 30° memiliki θ = 30π/180 = π/6 rad. Maka s = 6 × π/6 = π ≈ 3,1416 satuan. Latihan: Pada bola berjari-jari 8 satuan, hitung panjang busur lingkaran besar untuk sudut pusat 45°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan hanya mencakup geometri busur dan lingkaran pada bola, bukan penentuan lintasan kapal atau navigasi. Jalur pelayaran lingkaran besar menjadi cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Konsep bidang irisan dan lingkaran besar diperlukan untuk memahami horizon serta lingkaran vertikal pada Subbab C. Konversi sudut yang dipakai dalam panjang busur diperdalam pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyebut semua irisan bola sebagai lingkaran besar; bidang harus melewati pusat. Kesalahan umum lainnya ialah memasukkan sudut dalam derajat langsung ke s = rθ tanpa mengubahnya ke radian.</p>
-  </details>
-  <details>
-  <summary><h3>C. Zenit, nadir, horizon astronomi, dan lingkaran vertikal utama</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan arah atas dan bawah setempat serta bidang horizon astronomi. Hubungan antara ketinggian benda dan jarak zenit diperkenalkan sebagai dasar koordinat horizon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengenali zenit, nadir, horizon astronomi, dan lingkaran vertikal utama pada bola langit. Mahasiswa dapat mengonversi ketinggian benda menjadi jarak zenit dan sebaliknya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Zenit adalah titik bola langit tepat di atas pengamat, sedangkan nadir adalah titik yang berlawanan tepat di bawahnya. Horizon astronomi merupakan lingkaran besar yang tegak lurus terhadap garis zenit-nadir dan membagi langit menjadi belahan atas serta bawah. Lingkaran vertikal melewati zenit dan nadir; lingkaran vertikal utama melewati titik-titik Utara dan Selatan pada horizon. Ketinggian dan jarak zenit saling melengkapi hingga 90° (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Zenit ialah titik pada arah vertikal ke atas dan nadir ialah titik antipodalnya. Horizon astronomi adalah lingkaran besar pada bidang yang melalui pusat bola dan tegak lurus garis zenit-nadir. Ketinggian h diukur dari horizon, positif ke atas; jarak zenit z diukur dari zenit. Untuk benda pada hemisfer atas, 0° ≤ h ≤ 90° dan 0° ≤ z ≤ 90°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk benda pada hemisfer atas, z = 90° − h dan h = 90° − z. Prosedur: nyatakan h atau z dalam derajat, lakukan pengurangan dari 90°, lalu periksa bahwa hasil berada antara 0° dan 90°. Lingkaran vertikal utama merupakan lingkaran vertikal yang melalui arah Utara dan Selatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika ketinggian benda h = 32°15′, maka z = 90°00′ − 32°15′ = 57°45′. Pemeriksaan balik memberi 90°00′ − 57°45′ = 32°15′. Latihan: Sebuah benda memiliki jarak zenit 41°20′; tentukan ketinggiannya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hubungan ini berlaku pada geometri horizon astronomi ideal dan tidak memasukkan refraksi atmosfer atau koreksi tinggi pengamat. Pengukuran astronomi di bidang datar berada di luar cakupan buku ini dan menjadi milik Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Definisi horizon dan vertikal setempat menjadi prasyarat untuk menentukan arah mata angin pada Subbab D. Besaran h dan z akan digunakan dalam pembahasan koordinat horizon selanjutnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan mengukur ketinggian dari zenit; ketinggian diukur dari horizon, sedangkan jarak zenit diukur dari zenit. Dalam pengurangan DMS, pinjam 1° sebagai 60′ bila menit pada sudut yang dikurangi tidak mencukupi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Meridian langit lokal dan titik mata angin Utara, Selatan, Timur, Barat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan meridian langit lokal dengan garis Utara–Selatan pada horizon dan menetapkan arah Timur–Barat secara tegak lurus. Orientasi tersebut menjadi kerangka untuk menyatakan posisi lokal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengidentifikasi meridian lokal dan empat titik mata angin pada horizon. Mahasiswa dapat menentukan kuadran arah berdasarkan azimut yang dinyatakan dari Utara ke Timur.</p>
-  <h4>Poin bahasan</h4>
-  <p>Meridian langit lokal adalah lingkaran besar yang melalui zenit, nadir, dan kutub langit yang tampak di atas horizon setempat. Perpotongannya dengan horizon astronomi menentukan titik Utara dan Selatan. Titik Timur dan Barat berada pada horizon, masing-masing 90° dari Utara dan Selatan menurut arah keliling horizon. Dengan konvensi azimut dari Utara searah jarum jam, Timur bernilai 90°, Selatan 180°, dan Barat 270° (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Meridian lokal ialah lingkaran besar pada bola langit yang melewati zenit dan kedua kutub langit. Titik Utara dan Selatan adalah perpotongan meridian lokal dengan horizon; titik Timur dan Barat berada 90° dari arah Utara pada horizon. Azimut A diukur searah jarum jam dari Utara, dengan 0° ≤ A &lt; 360°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dengan konvensi azimut dari Utara searah jarum jam: Utara A = 0° atau 360°, Timur A = 90°, Selatan A = 180°, dan Barat A = 270°. Untuk arah di antara mata angin, tentukan nilai A lalu bandingkan dengan batas kuadran: 0°–90° Timur Laut, 90°–180° Tenggara, 180°–270° Barat Daya, dan 270°–360° Barat Laut, dengan batas tepat sebagai arah mata angin.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Azimut A = 135° berada di antara 90° dan 180°. Selisihnya dari Timur ialah 135° − 90° = 45°, sehingga arah berada di kuadran Tenggara, tepat di antara Timur dan Selatan. Latihan: Tentukan mata angin dan kuadran untuk azimut 225°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penentuan arah ini menggunakan horizon astronomi ideal dan konvensi azimut yang dinyatakan secara eksplisit. Subbab ini tidak membahas pengukuran astronomi di bidang datar, yang menjadi cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Arah mata angin memberi orientasi lokal bagi koordinat horizon yang akan dibahas pada bagian berikutnya. Notasi derajat dan pecahannya harus dipahami melalui konversi pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan mencampur konvensi azimut dari Selatan atau arah berlawanan jarum jam dengan konvensi yang digunakan di sini. Selalu nyatakan titik awal dan arah pengukuran sebelum menafsirkan azimut.</p>
-  </details>
-  <details>
-  <summary><h3>E. Sudut busur derajat-menit-detik (DMS) versus derajat desimal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas dua cara penulisan sudut dan langkah konversi di antara keduanya. Ketelitian tanda satuan dan penanganan tanda negatif ditekankan agar sudut dapat digunakan konsisten dalam perhitungan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengubah sudut DMS menjadi derajat desimal dan sebaliknya. Mahasiswa dapat memeriksa hasil konversi melalui nilai tempat dan satuan sudut.</p>
-  <h4>Poin bahasan</h4>
-  <p>Satu derajat dibagi menjadi 60 menit busur, dan satu menit busur dibagi menjadi 60 detik busur; simbolnya ialah °, ′, dan ″. Derajat desimal menyatakan bagian sudut sebagai pecahan desimal dari satu derajat, bukan sebagai menit dan detik. Dalam konversi DMS ke derajat desimal, menit dibagi 60 dan detik dibagi 3600. Notasi sudut dan konversi yang konsisten penting dalam perhitungan astronomi (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>DMS adalah representasi sudut D° M′ S″, dengan D derajat, M menit busur, dan S detik busur; untuk bentuk baku, 0 ≤ M &lt; 60 dan 0 ≤ S &lt; 60. Derajat desimal d menyatakan sudut dalam satuan derajat. Kesetaraan satuannya ialah 1° = 60′ = 3600″. Untuk sudut bertanda, tanda diterapkan pada keseluruhan nilai sudut.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi DMS ke derajat desimal: d = D + M/60 + S/3600 untuk sudut positif; terapkan tanda negatif pada seluruh d bila sudut negatif. Konversi balik: D = bagian bilangan bulat |d|, M = bagian bilangan bulat dari 60 kali pecahan desimal, dan S = sisa pecahan menit dikali 60; pulihkan tanda pada hasil akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 12°34′56″ = 12 + 34/60 + 56/3600 = 12 + 0,566666… + 0,015555… = 12,582222…°, atau 12,5822° setelah pembulatan empat angka di belakang koma. Latihan: Ubah 7°18′30″ menjadi derajat desimal dan bulatkan hingga empat angka di belakang koma.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konversi ini hanya mengubah representasi satuan sudut dan tidak menambahkan informasi tentang arah atau jarak benda langit. Penerapan lanjut pada koordinat, jam sudut, dan perhitungan posisi dibahas pada bab-bab berikutnya.</p>
-  <h4>Keterkaitan</h4>
-  <p>DMS dan derajat desimal digunakan untuk menyatakan semua sudut geometris yang diperkenalkan pada Subbab A sampai D. Konversi ini menjadi prasyarat bagi hubungan jam sudut dan derajat pada pembahasan berikutnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan membagi detik dengan 60; detik harus dibagi 3600 saat dikonversi ke derajat. Untuk sudut negatif, hindari hanya memberi tanda negatif pada D sementara M dan S ditambahkan positif.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 2: Sistem Koordinat Horizon (Altazimuth)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan koordinat horizon untuk menyatakan arah benda langit relatif terhadap cakrawala pengamat melalui azimut dan ketinggian. Pembahasan mencakup konvensi sudut, hubungan ketinggian dengan jarak zenit dan kuadran langit, perubahan koordinat menurut lokasi serta waktu, dan pengubahan bacaan instrumen menjadi pasangan koordinat. Pengukuran astronomi di bidang datar dan pelayaran lingkaran besar tidak dibahas.</p>
-  <details>
-  <summary><h3>A. Definisi azimut (A) dengan konvensi Utara ke Timur (0°–360°)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan azimut sebagai arah mendatar benda langit yang dihitung dari utara sejati menuju timur. Konvensi dan rentang sudutnya digunakan agar nilai azimut dapat dibaca secara konsisten.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan titik acuan dan arah pengukuran azimut. Mahasiswa dapat mengubah arah mata angin yang dinyatakan dengan sudut menjadi azimut dalam rentang 0° sampai 360°.</p>
-  <h4>Poin bahasan</h4>
-  <p>Azimut A adalah sudut pada bidang horizon antara arah utara sejati dan proyeksi benda langit pada horizon, diukur searah jarum jam melalui timur. Dengan demikian, timur bernilai 90°, selatan 180°, dan barat 270°. Jika hasil sudut mencapai atau melampaui 360°, kurangi dengan kelipatan 360° untuk memperoleh nilai dalam rentang baku (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A menyatakan azimut, yaitu sudut arah pada bidang horizon yang diukur dari utara sejati ke arah timur, selatan, lalu barat. Domain bakunya 0° ≤ A &lt; 360°; satuan dapat dinyatakan dalam derajat (°), menit busur (′), dan detik busur (″). Azimut 0° dan 360° menunjukkan arah yang sama, yaitu utara.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi arah kuadran: utara θ timur → A = θ; timur θ selatan → A = 90° + θ; selatan θ barat → A = 180° + θ; barat θ utara → A = 270° + θ. Normalisasi: A_baku = A mod 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: arah benda 25° ke timur dari selatan berarti A = 180° + 25° = 205°, sehingga azimutnya 205°. Latihan: tentukan azimut arah 40° ke selatan dari timur dengan konvensi utara ke timur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Azimut pada subbab ini mengacu pada utara sejati, bukan otomatis utara magnetik atau arah nol instrumen. Penentuan koreksi magnetik dan survei pengukuran astronomi di bidang datar termasuk cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman azimut menjadi prasyarat untuk membaca pasangan koordinat horizon bersama ketinggian pada subbab B. Konvensi yang sama digunakan dalam pengubahan bacaan instrumen pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghitung azimut berlawanan arah jarum jam atau menjadikan timur sebagai 0°. Hindari kekeliruan dengan menetapkan utara sebagai nol dan mengikuti arah putaran ke timur.</p>
-  </details>
-  <details>
-  <summary><h3>B. Definisi ketinggian atau altitude (a/h) dan jarak zenit (z = 90° − a)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan ketinggian sebagai sudut benda langit di atas atau di bawah horizon dan menghubungkannya dengan jarak zenit. Hubungan komplemennya menjadi dasar untuk mengubah bacaan lingkaran vertikal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membedakan ketinggian dari jarak zenit dan menetapkan tanda ketinggian bagi benda di atas atau di bawah horizon. Mahasiswa dapat menghitung salah satu besaran dari besaran lainnya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ketinggian a, yang juga dapat ditulis h, diukur dari horizon menuju benda langit sepanjang lingkaran vertikal. Jarak zenit z diukur dari zenit pengamat menuju benda pada lingkaran vertikal yang sama, sehingga keduanya saling berkomplemen. Untuk benda di atas horizon, ketinggian bernilai positif, sedangkan benda di bawah horizon memiliki ketinggian negatif (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>a atau h adalah ketinggian benda langit terhadap horizon lokal; z adalah jarak zenit, yakni sudut antara arah zenit dan garis pandang benda. Untuk benda yang berada pada setengah bola langit tampak, 0° ≤ a ≤ 90° dan 0° ≤ z ≤ 90°; secara bertanda, ketinggian benda di bawah horizon dapat bernilai kurang dari 0°. Satuan sudut ialah derajat (°), menit (′), dan detik (″).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk benda di atas horizon, z = 90° − a dan a = 90° − z. Langkah: samakan satuan sudut, lakukan pengurangan dari 90°, lalu nyatakan hasil dalam °, ′, dan ″ bila diperlukan. Untuk pengamatan bertanda di bawah horizon, gunakan z = 90° − a dengan a negatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika a = 32°18′, maka z = 90°00′ − 32°18′. Pinjam 1° sebagai 60′: z = 89°60′ − 32°18′ = 57°42′. Latihan: hitung jarak zenit untuk ketinggian 46°35′.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hubungan ini menganggap horizon lokal dan zenit telah ditentukan untuk pengamat serta tidak membahas koreksi refraksi atmosfer. Perhitungan koreksi pengamatan yang lebih lanjut berada di luar fokus definisi dasar subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab A menyediakan arah mendatar, sedangkan subbab ini menyediakan sudut vertikal; keduanya bersama-sama membentuk koordinat horizon. Jarak zenit juga diperlukan ketika instrumen mengukur sudut dari arah vertikal pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai z = 90° + a untuk benda di atas horizon. Periksa bahwa ketinggian dan jarak zenit saling berjumlah 90° dalam kasus tersebut.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pengaitan ketinggian bintang dengan kuadran langit pengamat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengaitkan posisi vertikal bintang dengan bagian langit yang tampak bagi pengamat serta menggunakan azimut untuk menentukan kuadran arah. Penekanan diberikan pada pembacaan bersama, bukan penarikan kuadran dari ketinggian saja.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengklasifikasikan benda sebagai di atas horizon, pada horizon, atau di bawah horizon berdasarkan ketinggiannya. Mahasiswa dapat menentukan kuadran arah benda dengan menggabungkan azimut dan ketinggian.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ketinggian menunjukkan seberapa jauh benda berada di atas atau di bawah horizon, tetapi tidak menentukan arah utara, timur, selatan, atau barat. Kuadran arah ditetapkan dari azimut: 0° sampai kurang dari 90° berada di timur laut, 90° sampai kurang dari 180° di tenggara, 180° sampai kurang dari 270° di barat daya, dan 270° sampai kurang dari 360° di barat laut. Pasangan azimut dan ketinggian memberikan arah mendatar serta sudut vertikal benda (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuadran langit pengamat adalah sektor arah pada horizon lokal: timur laut untuk 0° ≤ A &lt; 90°, tenggara untuk 90° ≤ A &lt; 180°, barat daya untuk 180° ≤ A &lt; 270°, dan barat laut untuk 270° ≤ A &lt; 360°. Tanda a membedakan benda di atas horizon (a &gt; 0°), tepat pada horizon (a = 0°), dan di bawah horizon (a &lt; 0°).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan kuadran dengan membandingkan A terhadap batas sektor 0°, 90°, 180°, 270°, dan 360°. Tentukan status vertikal dari tanda a. Nyatakan hasil sebagai kuadran arah ditambah ketinggian, misalnya barat daya, 18° di atas horizon.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk A = 225° dan a = 18°, nilai A berada antara 180° dan 270°, sehingga benda berada di arah barat daya; a positif menunjukkan benda 18° di atas horizon. Latihan: tentukan kuadran dan status vertikal benda dengan A = 315° dan a = 12°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Klasifikasi kuadran menggunakan horizon lokal dan azimut yang telah dinyatakan dengan konvensi subbab A. Subbab ini tidak menghitung perubahan posisi bintang dari koordinat khatulistiwa; hal itu termasuk pembahasan perhitungan posisi benda langit dalam cakupan buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Konsep azimut dari subbab A dan ketinggian dari subbab B menjadi prasyarat klasifikasi kuadran. Ketergantungan nilai keduanya pada pengamat dan waktu dijelaskan pada subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konsep ialah menyimpulkan bahwa ketinggian positif berarti benda berada di utara. Ketinggian hanya menunjukkan posisi terhadap horizon; gunakan azimut untuk menentukan kuadran arah.</p>
-  </details>
-  <details>
-  <summary><h3>D. Ketergantungan koordinat horizon terhadap lokasi dan waktu pengamatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa koordinat horizon bersifat lokal dan berubah mengikuti lokasi pengamat serta waktu pengamatan. Perubahan tersebut dibedakan dari koordinat benda pada sistem yang tidak berpusat pada horizon lokal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan mengapa azimut dan ketinggian suatu bintang tidak menjadi koordinat tetap untuk semua pengamat dan waktu. Mahasiswa dapat mengenali lokasi serta waktu sebagai data yang harus dicatat bersama hasil pengamatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bidang horizon dan arah zenit ditentukan oleh lokasi pengamat, sehingga pengamat di tempat berbeda dapat memperoleh koordinat horizon berbeda untuk benda yang sama pada saat yang sama. Akibat rotasi Bumi, azimut dan ketinggian benda langit umumnya berubah terhadap waktu bagi pengamat tetap. Karena itu, pelaporan koordinat horizon perlu menyertakan lokasi dan waktu pengamatan (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat horizon adalah pasangan (A, a) yang ditentukan relatif terhadap horizon lokal pada lokasi dan waktu pengamatan tertentu. Lokasi dapat dicirikan oleh lintang φ dan bujur λ, sedangkan waktu dinyatakan sebagai waktu pengamatan dengan skala waktu yang dijelaskan secara eksplisit. Simbol φ dan λ menunjukkan lokasi, bukan komponen pasangan horizon.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tidak ada pasangan (A, a) universal tanpa lokasi dan waktu. Prosedur pencatatan: tulis lokasi pengamat (φ, λ), waktu pengamatan beserta skalanya, lalu catat A dan a dengan konvensi yang dinyatakan. Untuk membandingkan dua pengamatan, pastikan lokasi, waktu, dan definisi utara acuannya diketahui.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lokasi dan waktu pertama, pengamat mencatat sebuah bintang pada A = 80° dan a = 40°; dua jam kemudian di lokasi yang sama, pengamat mencatat A = 110° dan a = 35°. Pasangan tersebut berbeda karena waktu pengamatan berubah, sehingga kedua catatan harus diberi waktu masing-masing. Latihan: buat format catatan lengkap untuk pengamatan pada lintang 6° LS, bujur 107° BT, pukul 20.00 waktu setempat, dengan A = 145° dan a = 32°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menjelaskan ketergantungan koordinat secara kualitatif dan tidak menyajikan algoritme transformasi lengkap dari koordinat khatulistiwa. Jalur pelayaran lingkaran besar tidak termasuk cakupan buku dan menjadi milik Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Definisi pasangan (A, a) pada subbab A dan B diperlukan untuk memahami perubahan koordinat lokal. Kebutuhan mencatat arah acuan, lokasi, dan waktu menjadi landasan prosedur pembacaan instrumen pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap azimut dan ketinggian suatu bintang tetap sama sepanjang malam atau bagi semua kota. Cantumkan lokasi serta waktu dan jangan membandingkan bacaan tanpa memeriksa kondisi acuannya.</p>
-  </details>
-  <details>
-  <summary><h3>E. Konversi pembacaan sudut instrumen teodolit/sekstan ke pasangan (A, a)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyusun prosedur mengubah bacaan lingkaran horizontal dan vertikal instrumen menjadi azimut serta ketinggian. Konversi dilakukan dengan terlebih dahulu mengenali titik nol dan arah pertumbuhan setiap skala.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengidentifikasi acuan nol pada skala horizontal dan vertikal instrumen. Mahasiswa dapat mengonversi bacaan sudut dalam derajat dan menit menjadi pasangan (A, a) dengan konvensi yang ditetapkan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bacaan horizontal menjadi azimut hanya jika titik nol instrumen telah diselaraskan dengan utara sejati dan skala bertambah ke arah timur. Bacaan vertikal yang dihitung dari zenit adalah jarak zenit, sehingga ketinggian diperoleh dari selisihnya terhadap 90°. Instrumen dengan nol atau arah skala berbeda memerlukan koreksi orientasi sebelum hasil dinyatakan sebagai koordinat horizon (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bacaan horizontal H adalah sudut pada lingkaran mendatar instrumen; bacaan vertikal V dapat berupa jarak zenit atau sudut dari horizon, bergantung pada skala. A dan a adalah azimut dan ketinggian hasil konversi. Semua sudut dinyatakan dalam °, ′, dan ″, dengan A dalam rentang 0° ≤ A &lt; 360°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika lingkaran horizontal bernol utara sejati dan bertambah searah jarum jam, A = H. Jika skala vertikal memberi jarak zenit V, gunakan a = 90° − V. Jika skala vertikal bernol pada horizon dan positif ke atas, gunakan a = V. Langkah: periksa nol dan arah skala, terapkan koreksi orientasi yang diketahui, ubah V sesuai jenis skala, lalu tulis hasil sebagai (A, a).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: teodolit telah diselaraskan dengan utara sejati dan bacaan horizontalnya 124°10′; lingkaran vertikal menunjukkan jarak zenit 61°20′. Maka A = 124°10′ dan a = 90°00′ − 61°20′ = 28°40′, sehingga pasangan koordinatnya (124°10′, 28°40′). Latihan: untuk H = 210°30′ dengan nol utara sejati dan bacaan jarak zenit V = 73°15′, tentukan pasangan (A, a).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Prosedur mengasumsikan bacaan instrumen telah dikoreksi terhadap orientasi nol sebagaimana dinyatakan dan tidak membahas kalibrasi, kesalahan kolimasi, atau refraksi atmosfer. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan definisi azimut pada subbab A serta hubungan ketinggian dan jarak zenit pada subbab B. Catatan lokasi dan waktu dari subbab D melengkapi pasangan hasil pengamatan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan hitung yang umum ialah memakai bacaan jarak zenit langsung sebagai ketinggian, padahal nilainya harus dikurangkan dari 90°. Hindari pula menganggap bacaan horizontal sebagai azimut sebelum memeriksa nol dan arah pertumbuhan skala.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 3: Rotasi Semu Langit dan Lingkaran Diurnal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan geometri kutub dan ekuator langit serta gerak semu harian bintang akibat rotasi Bumi. Pembahasan menghubungkan lintang pengamat dengan kedudukan kutub langit, kemudian menggunakan deklinasi dan lintang untuk mengklasifikasikan lintasan bintang serta menentukan ketinggian kulminasinya. Cakupan dibatasi pada geometri koordinat langit, bukan pengukuran astronomi di bidang datar atau jalur pelayaran lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Kutub langit utara (NCP), kutub langit selatan (SCP), dan ekuator langit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan kutub langit sebagai perpotongan sumbu rotasi Bumi dengan bola langit dan ekuator langit sebagai proyeksi ekuator Bumi. Ketiganya membentuk kerangka dasar untuk memahami lingkaran diurnal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membedakan NCP, SCP, dan ekuator langit berdasarkan definisi geometrisnya. Mahasiswa dapat menyatakan jarak sudut ekuator langit dari setiap kutub sebagai 90°.</p>
-  <h4>Poin bahasan</h4>
-  <p>NCP dan SCP adalah titik-titik pada bola langit yang terletak pada arah sumbu rotasi Bumi; NCP mengarah ke kutub geografis utara dan SCP ke kutub geografis selatan. Ekuator langit merupakan lingkaran besar yang bidangnya tegak lurus terhadap sumbu tersebut dan membagi bola langit menjadi belahan utara dan selatan. Jarak sudut dari ekuator langit ke masing-masing kutub adalah 90°, sedangkan jarak sudut antara kedua kutub adalah 180°. Kerangka ini mendasari definisi deklinasi dan gerak diurnal (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bola langit adalah bola khayal berpusat pada pengamat yang digunakan untuk menyatakan arah benda langit. NCP dan SCP ialah dua titik kutub langit, sedangkan ekuator langit ialah lingkaran besar dengan deklinasi δ = 0°; δ positif di utara ekuator dan negatif di selatan, dengan domain −90° ≤ δ ≤ +90°. Sudut diukur dalam derajat (°), menit busur (′), dan detik busur (″).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jarak sudut ekuator langit ke NCP = 90°; jarak sudut ekuator langit ke SCP = 90°; jarak sudut NCP ke SCP = 180° = π rad. Untuk mengubah derajat ke radian, kalikan nilai derajat dengan π/180°; untuk mengubah radian ke derajat, kalikan dengan 180°/π.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah titik berada pada ekuator langit, sehingga δ = 0°. Jarak sudutnya ke NCP adalah |90° − 0°| = 90°, dan ke SCP juga |0° − (−90°)| = 90°. Jarak NCP ke SCP adalah 90° + 90° = 180°. Latihan: Tentukan jarak sudut sebuah titik dengan δ = +25° ke NCP dan SCP.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan mengidealkan Bumi sebagai benda berotasi dengan sumbu tetap untuk mendefinisikan geometri bola langit. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman tentang ekuator langit dan kutub merupakan prasyarat bagi hubungan antara lintang pengamat dan ketinggian kutub pada Subbab B. Kerangka ini juga digunakan untuk menjelaskan lintasan bintang pada Subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan kutub langit dengan titik zenit atau nadir; kutub langit ditentukan oleh arah sumbu rotasi Bumi. Pastikan pula tanda deklinasi menunjukkan belahan langit, bukan ketinggian bintang.</p>
-  </details>
-  <details>
-  <summary><h3>B. Hubungan ketinggian kutub langit dengan lintang geografis pengamat φ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan hubungan antara lintang geografis pengamat dan ketinggian kutub langit yang tampak di atas horizon. Tanda lintang menentukan kutub langit mana yang berada di atas horizon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung ketinggian kutub langit dari lintang geografis bertanda. Mahasiswa dapat menentukan apakah NCP atau SCP tampak di atas horizon bagi pengamat di belahan utara maupun selatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada model Bumi sferis, ketinggian NCP di atas horizon sama dengan lintang geografis pengamat di belahan utara. Secara umum, ketinggian kutub langit yang berada di atas horizon adalah nilai mutlak lintang, sedangkan jenis kutubnya mengikuti belahan pengamat. Jika φ = 0°, kedua kutub berada pada horizon; jika φ = ±90°, kutub pada belahan yang sama berada di zenit. Hubungan ini merupakan konsekuensi geometri bola langit (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Lintang geografis pengamat φ adalah sudut bertanda antara bidang ekuator Bumi dan garis dari pusat Bumi menuju pengamat, dengan domain −90° ≤ φ ≤ +90°; φ positif di utara dan negatif di selatan. Ketinggian h diukur dari horizon menuju zenit, bernilai 0° pada horizon dan 90° di zenit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk φ ≥ 0°, ketinggian NCP hₙ = φ dan SCP berada pada ketinggian −φ, yakni di bawah horizon. Untuk φ kurang dari 0°, ketinggian SCP hₛ = |φ| dan NCP berada pada ketinggian φ. Secara umum, ketinggian kutub yang tampak di atas horizon adalah hₖ = |φ|; sisi kutub ditentukan oleh tanda φ. Langkah: tentukan tanda φ, pilih kutub pada belahan yang sama, lalu ambil nilai mutlak φ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengamat berada pada φ = −35°20′. Karena lintangnya negatif, SCP berada di atas horizon. Ketinggian SCP adalah |−35°20′| = 35°20′, sedangkan NCP berada 35°20′ di bawah horizon. Latihan: Tentukan kutub langit yang tampak di atas horizon dan ketinggiannya bagi pengamat pada φ = +42°15′.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hubungan ini mengasumsikan horizon astronomis ideal dan Bumi sferis, tanpa koreksi refraksi atmosfer atau tinggi pengamat. Penentuan lintang melalui pengukuran di bidang datar termasuk cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab A menyediakan definisi kutub langit yang diperlukan untuk menerapkan hubungan ini. Nilai φ selanjutnya dipakai bersama deklinasi untuk menentukan lintasan diurnal dan sifat keterlihatan bintang pada Subbab C sampai F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menetapkan ketinggian NCP sebagai positif bagi semua pengamat; di belahan selatan, SCP-lah yang berada di atas horizon. Periksa tanda φ sebelum mengambil nilai mutlak untuk ketinggian.</p>
-  </details>
-  <details>
-  <summary><h3>C. Lintasan diurnal bintang sejajar ekuator langit sepanjang hari sideris</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas gerak semu harian bintang sebagai akibat rotasi Bumi dan menjelaskan lingkaran diurnal yang sejajar dengan ekuator langit. Deklinasi bintang tetap dalam pendekatan gerak harian, sementara sudut jamnya berubah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan mengapa lintasan diurnal bintang sejajar ekuator langit. Mahasiswa dapat mengubah selang waktu sideris menjadi perubahan sudut jam dalam derajat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Rotasi Bumi dari barat ke timur membuat benda langit tampak bergerak dari timur ke barat pada bola langit. Dalam satu hari sideris, bintang menyelesaikan satu putaran semu 360° terhadap meridian setempat. Lintasan diurnal bintang berupa lingkaran kecil yang sejajar dengan ekuator langit, kecuali bintang pada ekuator yang lintasannya berimpit dengan ekuator. Dengan demikian, deklinasi bintang tetap, sedangkan sudut jam berubah 15° untuk setiap jam sideris (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Lingkaran diurnal adalah lintasan semu harian bintang pada bola langit. Deklinasi δ menyatakan jarak sudut bertanda dari ekuator langit dan tetap sepanjang lintasan dalam pendekatan ini; sudut jam H diukur ke arah barat dari meridian setempat. Satu hari sideris berdurasi kira-kira 23 jam 56 menit waktu Matahari rata-rata.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Perubahan sudut jam ΔH = 15° × Δt, dengan Δt dalam jam sideris; ekuivalen dengan 360° dalam 24 jam sideris. Jika Δt dinyatakan dalam menit sideris, ΔH = 0,25° × Δt. Langkah: nyatakan selang waktu dalam jam atau menit sideris, kalikan faktor yang sesuai, lalu tentukan arah perubahan berdasarkan gerak semu ke barat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dalam 6 jam sideris, perubahan sudut jam adalah ΔH = 15° × 6 = 90°. Bintang bergerak semu 90° ke arah barat sepanjang lingkaran diurnalnya, sementara δ tetap. Latihan: Hitung perubahan sudut jam selama 3 jam 20 menit sideris.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan mengabaikan gerak diri bintang dan perubahan orientasi sumbu Bumi selama selang pengamatan. Pembahasan hanya mengubah waktu sideris menjadi sudut, bukan membahas instrumen atau pengukuran astronomi di bidang datar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Konsep lingkaran diurnal memakai ekuator langit dan deklinasi yang didefinisikan pada Subbab A. Posisi lintasan terhadap horizon, yang bergantung pada φ dan δ, menjadi dasar klasifikasi pada Subbab D dan E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menggunakan 24 jam Matahari rata-rata sebagai definisi tepat satu hari sideris; hari sideris sedikit lebih pendek. Pastikan pula perubahan 15° per jam diterapkan pada waktu sideris.</p>
-  </details>
-  <details>
-  <summary><h3>D. Syarat bintang sirkumpolar (selalu di atas horizon) di lintang φ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan syarat geometris agar seluruh lingkaran diurnal suatu bintang berada di atas horizon. Klasifikasi menggunakan lintang pengamat dan deklinasi bertanda serta membedakan lintasan yang menyinggung horizon dari yang selalu di atasnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menguji apakah bintang pada lintang tertentu bersifat sirkumpolar. Mahasiswa dapat membedakan kondisi selalu di atas horizon dari kondisi tepat menyinggung horizon.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bintang sirkumpolar tidak pernah terbenam bagi pengamat karena lingkaran diurnalnya seluruhnya berada di atas horizon. Di belahan utara, syaratnya adalah δ lebih besar dari 90° − φ, dengan φ positif; di belahan selatan, syaratnya adalah δ kurang dari −(90° − |φ|). Secara terpadu, bintang harus berada pada belahan langit yang sama dengan pengamat dan memenuhi |δ| lebih besar dari 90° − |φ|. Kesamaan menandai lintasan yang tepat menyinggung horizon, bukan selalu berada di atasnya (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bintang sirkumpolar ialah bintang yang lingkaran diurnalnya berada seluruhnya di atas horizon pengamat. φ adalah lintang geografis bertanda dan δ adalah deklinasi bertanda, keduanya dalam derajat dengan domain −90° sampai +90°. Untuk pengamat di kutub, semua bintang pada belahan langit yang sama, selain batas horizon, memenuhi kondisi sirkumpolar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat umum sirkumpolar ketat: φδ lebih dari 0 dan |δ| &gt; 90° − |φ|. Untuk pengamat φ = 0°, tidak ada bintang yang selalu di atas horizon berdasarkan syarat ketat ini. Prosedur: hitung ambang δ₀ = 90° − |φ|; pastikan tanda δ sama dengan tanda φ; bandingkan |δ| dengan δ₀. Jika |δ| = δ₀, lintasan menyinggung horizon.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk φ = +60° dan δ = +35°, ambang sirkumpolar adalah 90° − 60° = 30°. Tanda φ dan δ sama, serta |δ| = 35° lebih besar dari 30°, sehingga bintang sirkumpolar. Latihan: Tentukan apakah bintang dengan δ = −48° sirkumpolar bagi pengamat pada φ = −55°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Klasifikasi memakai horizon geometris ideal dan mengabaikan refraksi atmosfer, tinggi pengamat, serta penghalang lokal. Jalur pelayaran lingkaran besar tidak dibahas dan menjadi cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab B menyediakan makna dan nilai φ, sedangkan Subbab C menjelaskan lingkaran diurnal yang diuji terhadap horizon. Kondisi kebalikannya, termasuk bintang yang tidak pernah terbit, dibahas pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan memakai |δ| saja tanpa memeriksa belahan langit; bintang yang deklinasinya berlawanan tanda dengan φ tidak sirkumpolar. Pada kesamaan dengan ambang, lintasan menyinggung horizon sehingga tidak memenuhi syarat selalu di atas horizon.</p>
-  </details>
-  <details>
-  <summary><h3>E. Syarat bintang tidak pernah terbit dan bintang yang terbit-terbenam</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan bintang yang seluruh lintasan diurnalnya berada di bawah horizon dari bintang yang memotong horizon. Syarat dirumuskan dengan lintang pengamat dan deklinasi bertanda, termasuk kasus lintasan yang menyinggung horizon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengklasifikasikan bintang sebagai tidak pernah terbit, terbit-terbenam, atau sirkumpolar dari φ dan δ. Mahasiswa dapat mengenali kasus batas saat lingkaran diurnal menyinggung horizon.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bintang tidak pernah terbit apabila lingkaran diurnalnya seluruhnya berada di bawah horizon. Untuk pengamat di belahan utara, syaratnya δ kurang dari −(90° − φ); di belahan selatan, syaratnya δ lebih dari 90° − |φ|. Bintang yang terbit dan terbenam memiliki lintasan yang memotong horizon, sedangkan kesamaan dengan ambang menunjukkan lintasan yang menyinggung horizon. Klasifikasi tersebut diperoleh dari jarak sudut lingkaran diurnal ke kutub langit dan posisi horizon (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bintang tidak pernah terbit ialah bintang yang seluruh lingkaran diurnalnya berada di bawah horizon. Bintang terbit-terbenam ialah bintang yang lingkaran diurnalnya memotong horizon pada dua titik. φ menyatakan lintang geografis pengamat dan δ deklinasi bintang; keduanya bertanda utara positif dan selatan negatif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat tidak pernah terbit: φδ kurang dari 0 dan |δ| &gt; 90° − |φ|. Syarat terbit-terbenam: |δ| &lt; 90° − |φ|. Jika |δ| = 90° − |φ|, lintasan menyinggung horizon. Prosedur: hitung ambang 90° − |φ|, periksa apakah φ dan δ bertanda sama atau berlawanan, lalu bandingkan |δ| dengan ambang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk φ = +30° dan δ = −65°, ambang adalah 90° − 30° = 60°. Tanda φ dan δ berlawanan dan |δ| = 65° lebih besar dari 60°, sehingga bintang tidak pernah terbit. Latihan: Klasifikasikan bintang dengan δ = −40° bagi pengamat pada φ = +45°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Klasifikasi mengasumsikan horizon astronomis geometris dan tidak memperhitungkan refraksi yang dapat mengubah waktu terbit atau terbenam tampak. Tidak dibahas penentuan posisi untuk pelayaran lingkaran besar, yang diserahkan kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab D memberikan syarat sirkumpolar, yaitu lintasan yang berada seluruhnya di atas horizon; subbab ini melengkapinya dengan kasus di bawah horizon dan lintasan yang memotong horizon. Klasifikasi sirkumpolar menjadi prasyarat untuk menghitung kulminasi bawah pada Subbab F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyebut bintang dengan δ berlawanan tanda sebagai tidak pernah terbit tanpa membandingkan besar deklinasinya dengan ambang. Pada kasus batas, lintasan hanya menyinggung horizon dan tidak memotongnya pada dua titik.</p>
-  </details>
-  <details>
-  <summary><h3>F. Ketinggian kulminasi atas dan kulminasi bawah bintang sirkumpolar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghitung ketinggian bintang sirkumpolar ketika melintasi meridian atas dan meridian bawah. Rumus dinyatakan untuk pengamat dan bintang pada belahan langit yang sama, sesuai syarat sirkumpolar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung ketinggian kulminasi atas dan bawah bintang sirkumpolar dari φ dan δ. Mahasiswa dapat memeriksa hasil dengan memastikan kulminasi bawah berada di atas horizon.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kulminasi atas terjadi saat bintang melintasi meridian setempat pada posisi tertinggi dalam lingkaran diurnalnya. Untuk bintang sirkumpolar, kulminasi bawah terjadi pada lintasan meridian berlawanan, tetapi tetap di atas horizon. Jika φ dan δ bertanda sama, ketinggian kulminasi atas adalah 90° dikurangi selisih mutlak lintang dan deklinasi, sedangkan ketinggian kulminasi bawah adalah jumlah nilai mutlak keduanya dikurangi 90°. Hasil kulminasi bawah positif sesuai syarat sirkumpolar (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketinggian h adalah sudut benda langit di atas horizon. Kulminasi atas adalah lintasan meridian saat bintang mencapai ketinggian maksimum pada lingkaran diurnalnya; kulminasi bawah adalah lintasan meridian berlawanan. φ dan δ dinyatakan dalam derajat bertanda; untuk bintang sirkumpolar, φδ lebih dari 0.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk bintang sirkumpolar: hₐ = 90° − |φ − δ| dan hᵦ = |φ| + |δ| − 90°, dengan hₐ ketinggian kulminasi atas dan hᵦ ketinggian kulminasi bawah. Langkah: pastikan φ dan δ bertanda sama serta memenuhi |δ| &gt; 90° − |φ|; hitung kedua rumus; periksa 0° &lt; hᵦ ≤ hₐ ≤ 90°. Sudut dapat dinyatakan dalam °, ′, dan ″ dengan 60′ = 1° serta 60″ = 1′.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk φ = +55° dan δ = +70°, hₐ = 90° − |55° − 70°| = 75°. Ketinggian kulminasi bawah hᵦ = 55° + 70° − 90° = 35°; nilainya positif sehingga lintasan tidak menyentuh horizon. Latihan: Hitung ketinggian kulminasi atas dan bawah bintang dengan δ = +60° bagi pengamat pada φ = +40°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus ini diterapkan pada bintang sirkumpolar dan horizon geometris, tanpa refraksi atmosfer atau koreksi koordinat. Perhitungan jalur pelayaran lingkaran besar berada di luar cakupan bab dan menjadi materi Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab D menetapkan syarat sirkumpolar yang harus diperiksa sebelum rumus kulminasi bawah digunakan. Hasil ketinggian ini menghubungkan koordinat khatulistiwa dengan koordinat horizon yang dibahas dalam cakupan buku.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menggunakan rumus kulminasi bawah untuk bintang yang tidak sirkumpolar, karena hasil negatif menunjukkan lintasan berada di bawah horizon. Periksa tanda φ dan δ serta gunakan nilai mutlak secara tepat, terutama ketika menentukan selisih pada kulminasi atas.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 4: Sistem Koordinat Khatulistiwa Lokal (Jam Sudut dan Deklinasi)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas deklinasi dan jam sudut lokal sebagai koordinat benda langit terhadap ekuator langit dan meridian pengamat. Materi mencakup definisi, satuan, konversi, konvensi tanda, serta kegunaan koordinat untuk mengikuti gerak harian. Pembahasan dibatasi pada geometri bola langit, bukan pengukuran astronomi pada bidang datar atau jalur pelayaran lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Definisi deklinasi (δ) dari −90° ke +90° terhadap ekuator langit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan deklinasi sebagai jarak sudut benda langit ke utara atau selatan ekuator langit. Tanda deklinasi menunjukkan sisi ekuator tempat benda langit berada.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan tanda dan nilai deklinasi dari posisi benda langit terhadap ekuator langit. Pembaca dapat menafsirkan batas domain deklinasi dari −90° hingga +90°.</p>
-  <h4>Poin bahasan</h4>
-  <p>Deklinasi, dilambangkan δ, diukur sepanjang lingkaran jam dari ekuator langit menuju benda langit. Nilai δ positif berada di utara ekuator langit, sedangkan nilai negatif berada di selatan. Benda pada ekuator langit memiliki δ = 0°, sementara kutub langit utara dan selatan masing-masing memiliki δ = +90° dan δ = −90°. Definisi dan rentang ini merupakan bagian dasar sistem koordinat khatulistiwa (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Deklinasi δ adalah koordinat sudut benda langit yang menyatakan jarak sudutnya ke utara atau selatan ekuator langit. Domainnya −90° ≤ δ ≤ +90°; satuan lazimnya derajat (°), menit busur (′), dan detik busur (″).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan ekuator langit sebagai δ = 0°. Untuk posisi di utara, tulis δ = +|δ|; untuk posisi di selatan, tulis δ = −|δ|. Konversi DMS ke derajat desimal: δ = tanda × (D + M/60 + S/3600)°, dengan D derajat, M menit busur, dan S detik busur.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: posisi 23° 30′ di selatan ekuator memiliki tanda negatif. δ = −(23 + 30/60)° = −23,5°. Latihan: Nyatakan posisi 18° 24′ 36″ di utara ekuator sebagai derajat desimal bertanda.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas definisi dan notasi deklinasi, bukan penentuan deklinasi dari pengukuran astronomi pada bidang datar. Teknik pengukuran tersebut menjadi cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman ekuator langit dan arah utara-selatan menjadi prasyarat untuk membaca koordinat khatulistiwa. Subbab B melengkapi δ dengan koordinat jam sudut lokal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memberi tanda positif pada posisi selatan ekuator atau menganggap δ dapat melebihi ±90°. Tentukan sisi ekuator terlebih dahulu dan periksa bahwa hasil berada dalam rentang yang sah.</p>
-  </details>
-  <details>
-  <summary><h3>B. Definisi jam sudut lokal (LHA/H) dalam satuan jam, menit, detik dan derajat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan jam sudut lokal H atau LHA sebagai jarak sudut benda langit dari meridian lokal, diukur ke arah barat. Materi memperkenalkan satuan waktu sudut dan hubungannya dengan asensio rekta.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan makna tanda jam sudut lokal dan membedakan satuan waktu sudut dari waktu jam biasa. Pembaca dapat menghitung H dari waktu sideris lokal dan asensio rekta dengan konvensi yang dinyatakan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jam sudut lokal, H atau LHA, adalah sudut antara meridian lokal dan lingkaran jam benda langit, dengan pengukuran lazim ke arah barat. Dalam konvensi barat, LHA = LST − α, dengan LST waktu sideris lokal dan α asensio rekta; nilai sudut dinyatakan dalam satuan waktu atau derajat. Karena hasil selisih dapat berada di luar rentang yang dipilih, nilainya perlu dinormalisasi menurut konvensi yang digunakan (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jam sudut lokal H adalah koordinat sudut yang menyatakan jarak benda langit dari meridian pengamat sepanjang ekuator langit. H positif menunjukkan arah barat dan H negatif arah timur dalam konvensi bertanda; satuannya jam (j), menit waktu (m), detik waktu (d), atau derajat (°). LST dan α juga dapat dinyatakan dalam jam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung H = LST − α dalam jam sudut. Jika hasil akan ditulis dalam rentang −12j sampai +12j, tambahkan atau kurangi 24j hingga masuk rentang tersebut; jika digunakan konvensi barat 0°–360°, ubah jam ke derajat dengan mengalikan 15° per jam lalu normalkan modulo 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: LST = 8j 20m dan α = 6j 50m. H = 8j 20m − 6j 50m = 1j 30m, sehingga benda berada 1,5 jam sudut ke barat meridian atau 22,5°. Latihan: Jika LST = 3j 10m dan α = 5j 40m, tentukan H dalam rentang simetris dan derajat bertanda.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan mengasumsikan koordinat ekuator dan meridian lokal telah ditetapkan, serta tidak mencakup algoritme lengkap untuk memperoleh LST dari pengamatan. Jalur pelayaran lingkaran besar berada di luar buku ini dan menjadi cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan α dan LST sebagai besaran yang sudah dikenal dalam koordinat khatulistiwa. Subbab C merinci konversi antara satuan waktu sudut dan satuan derajat.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan jam sudut dengan waktu sipil atau mengabaikan arah pengukuran. Nyatakan konvensi tanda dan rentang sebelum mengurangkan α dari LST.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konversi 1 jam sudut = 15°, 1 menit = 15′, dan 1 detik = 15″</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan kesetaraan satuan waktu sudut dan sudut dalam derajat, menit busur, serta detik busur. Perhatian diberikan pada penggunaan menit dan detik waktu agar tidak tertukar dengan satuan busur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengonversi jam, menit, dan detik waktu sudut menjadi derajat, menit busur, dan detik busur, serta melakukan konversi balik. Pembaca dapat memeriksa hasil dengan hubungan dasar rotasi 360° dalam 24 jam.</p>
-  <h4>Poin bahasan</h4>
-  <p>Rotasi penuh 360° dalam 24 jam menghasilkan kesetaraan 1 jam sudut = 15°, 1 menit waktu = 15′, dan 1 detik waktu = 15″. Simbol m dan d pada satuan waktu perlu dibedakan dari ′ dan ″ pada satuan busur. Konversi berlaku untuk besar sudut maupun nilai bertanda, dengan tanda dipertahankan selama proses (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satuan jam sudut menyatakan besar sudut melalui ekuivalen waktu rotasi: 1j = 15°, 1m = 15′, dan 1d = 15″. Satuan busur adalah derajat (°), menit busur (′), dan detik busur (″); 1° = 60′ dan 1′ = 60″.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengubah T = h j m m s d menjadi derajat, hitung θ = 15° × (h + m/60 + s/3600). Untuk bentuk derajat desimal θ, konversi ke jam sudut dengan T = θ/15 jam. Untuk DMS, pecah bagian desimal: menit busur = bagian desimal × 60, lalu detik busur = sisa bagian menit × 60.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2j 14m 20d = 15° × (2 + 14/60 + 20/3600) = 33,583333…° = 33° 35′ 00″. Pemeriksaan: 2j = 30°, 14m = 3° 30′, dan 20d = 5′, sehingga jumlahnya 33° 35′. Latihan: Konversikan 4j 08m 12d ke DMS dan derajat desimal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konversi ini hanya mengubah satuan sudut dan tidak menentukan posisi benda langit dengan sendirinya. Pengukuran astronomi pada bidang datar tidak dibahas dan diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab C memakai definisi H pada subbab B dan menyiapkan pembaca untuk menafsirkan dua konvensi rentang pada subbab D. Penguasaan konversi juga diperlukan saat menyajikan hasil perhitungan posisi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan hitung yang sering terjadi ialah memakai 60° untuk satu jam sudut atau mencampur menit waktu dengan menit busur. Gunakan faktor 15 pada setiap tingkat waktu dan periksa kembali hasil dengan 1j = 15°.</p>
-  </details>
-  <details>
-  <summary><h3>D. Rentang simetris jam sudut (−12j sampai +12j) versus konvensi barat (0°–360°)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membandingkan penyajian jam sudut dalam rentang simetris −12j sampai +12j dengan konvensi barat 0° sampai 360°. Fokusnya ialah pemetaan nilai dan konsistensi tanda dalam kedua bentuk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengubah nilai jam sudut antara rentang simetris dan konvensi barat tanpa mengubah posisi yang diwakili. Pembaca dapat menjelaskan hubungan tanda negatif dengan arah timur meridian dalam konvensi bertanda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Rentang simetris menuliskan H dari −12j sampai +12j, dengan nilai negatif untuk arah timur dan positif untuk arah barat. Konvensi barat menyatakan sudut dari 0° sampai 360° ke arah barat, sehingga H negatif dapat ditulis sebagai sudut positif dengan menambahkan 24j atau ekuivalen 360°. Nilai tepat pada batas perlu mengikuti aturan normalisasi yang dinyatakan agar tidak memberi dua label berbeda untuk posisi yang sama (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rentang simetris adalah representasi jam sudut bertanda dengan −12j ≤ H ≤ +12j, dengan perlakuan batas 12j ditetapkan secara konsisten. Konvensi barat adalah representasi sudut 0° ≤ W &lt; 360° yang bertambah ke arah barat; 24j setara dengan 360°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah H jam ke sudut bertanda dengan θ = 15H°. Untuk memperoleh W dalam derajat, gunakan W = θ modulo 360°, dengan hasil 0° ≤ W &lt; 360°. Contoh pemetaan: H = −xj menghasilkan W = (360° − 15x°) untuk 0 &lt; x &lt; 12; arah sebaliknya diperoleh dari H = W/15, lalu normalkan ke rentang simetris.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: H = −3j 20m = −(3 + 20/60)j = −3,333333…j, sehingga θ = −50°. Dalam konvensi barat, W = 360° − 50° = 310°. Latihan: Ubah H = +7j 12m ke sudut konvensi barat dan tentukan arah relatifnya terhadap meridian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pemetaan ini hanya mengubah representasi sudut jam pada koordinat khatulistiwa lokal, bukan menghitung azimut atau ketinggian. Jalur pelayaran lingkaran besar tidak termasuk cakupan dan diserahkan kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini bergantung pada konversi waktu-sudut di subbab C. Pemahaman rentang dan tanda menjadi dasar penggunaan H dan δ bersama untuk melacak gerak harian pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengubah tanda H tanpa menambahkan satu putaran penuh saat beralih ke konvensi barat. Periksa arah rotasi, gunakan modulo 360°, dan pastikan hasil berada pada rentang yang ditetapkan.</p>
-  </details>
-  <details>
-  <summary><h3>E. Kelebihan koordinat lokal (H, δ) dalam pelacakan gerak harian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan kegunaan pasangan H dan δ untuk menyatakan posisi benda langit relatif terhadap pengamat dan mengikuti perubahan harian. Deklinasi memberi posisi utara-selatan, sedangkan jam sudut menunjukkan perubahan posisi terhadap meridian lokal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguraikan peran H dan δ dalam merepresentasikan posisi benda langit sepanjang gerak harian. Pembaca dapat menghitung perubahan H akibat perubahan LST dengan α dan δ tetap sebagai pendekatan gerak harian.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pasangan (H, δ) memisahkan posisi benda langit terhadap meridian lokal dari kedudukannya terhadap ekuator langit. Untuk benda dengan α tetap, perubahan LST mengubah H, sedangkan δ tetap dalam pendekatan gerak harian. Karena H langsung menunjukkan kedekatan benda terhadap meridian serta arah timur atau baratnya, pasangan ini berguna untuk menelusuri perubahan posisi terhadap waktu sideris lokal (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat lokal (H, δ) adalah pasangan koordinat khatulistiwa yang terdiri atas jam sudut lokal H dan deklinasi δ. H berubah terhadap waktu sideris lokal, sementara δ menyatakan posisi sudut utara-selatan ekuator langit; α adalah asensio rekta dan LST adalah waktu sideris lokal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan H = LST − α. Untuk dua waktu pengamatan dengan α tetap, ΔH = ΔLST, lalu ubah selisih ke sudut dengan Δθ = 15° × ΔH dalam jam. Catat δ tetap dalam pendekatan ini; normalisasi H sesuai rentang simetris atau konvensi barat sebelum membandingkan posisi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: α = 10j 00m dan δ = +20° tetap. Pada LST = 10j 00m, H = 0j; satu jam kemudian LST = 11j 00m, sehingga H = +1j = +15° dan δ tetap +20°. Ini menunjukkan perubahan sudut terhadap meridian tanpa perubahan deklinasi pada pendekatan tersebut. Latihan: Untuk α = 4j 30m dan δ = −12°, hitung H pada LST = 6j 00m dan perubahan sudut terhadap meridian setelah 2j.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan membatasi pelacakan pada perubahan koordinat khatulistiwa lokal dan tidak mengembangkan transformasi lengkap ke koordinat horizon atau efek gerak diri. Pengukuran astronomi pada bidang datar tetap menjadi cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum penggunaan definisi δ, H, konversi satuan, dan konvensi tanda dari subbab A sampai D. Pasangan (H, δ) menjadi landasan untuk perhitungan posisi benda langit dalam pembahasan selanjutnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menganggap H tetap saat waktu sideris lokal berubah, atau menyimpulkan bahwa δ ikut berubah hanya karena benda tampak bergerak harian. Dengan α tetap, hitung perubahan H dari perubahan LST dan pertahankan δ pada pendekatan yang dinyatakan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Sistem Koordinat Khatulistiwa Tetap (Asensio Rekta dan Deklinasi)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan sistem koordinat khatulistiwa, dengan asensio rekta dan deklinasi sebagai pasangan koordinat posisi benda langit yang dirujuk pada ekuator langit dan titik vernal equinox. Pembahasan mencakup titik nol, satuan, sifat koordinat, epok J2000.0, serta pembacaan data katalog dan almanak; tidak membahas pengukuran astronomi bidang datar ataupun jalur pelayaran lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Titik vernal equinox (♈) sebagai titik nol asensio rekta</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan kedudukan titik vernal equinox pada ekuator langit dan fungsinya sebagai titik awal pengukuran asensio rekta. Arah pengukuran ditetapkan sepanjang ekuator langit menuju timur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan hubungan titik vernal equinox dengan ekuator langit serta menentukan nilai asensio rekta suatu titik yang berimpit dengannya. Mahasiswa juga dapat membedakan titik acuan ini dari titik-titik acuan pada sistem koordinat lain.</p>
-  <h4>Poin bahasan</h4>
-  <p>Titik vernal equinox adalah salah satu titik perpotongan ekliptika dengan ekuator langit, yang pada gerak tahunan tampak dilalui Matahari dari selatan ke utara. Titik ini diberi simbol ♈ dan menjadi titik nol asensio rekta. Asensio rekta bertambah ke arah timur di sepanjang ekuator langit, sehingga titik vernal equinox memiliki α = 0j atau 0°. Acuan dan orientasi ini merupakan dasar bagi definisi sistem koordinat khatulistiwa (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik vernal equinox (♈) adalah titik pada ekuator langit tempat bujur ekliptika λ tampak bernilai 0° dalam konvensi ekuinoks musim semi. Asensio rekta α diukur dari titik tersebut ke arah timur pada ekuator langit; untuk titik acuan itu, α = 0j = 0° (modulo 24j atau 360°).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan titik ♈ sebagai asal: α(♈) = 0j. Untuk busur ekuator berarah θ ke timur, α = θ; ubah satuan dengan α dalam derajat = 15° × α dalam jam. Jika pengukuran melintasi 360°, kurangi kelipatan 360° agar hasil berada pada rentang 0° hingga kurang dari 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Titik P berada tepat pada titik vernal equinox. Langkah: gunakan definisi titik nol, sehingga αP = 0j; dalam derajat, 0j × 15°/j = 0°. Hasil: αP = 0j = 0°. Latihan: titik Q berjarak 42° ke timur dari ♈ sepanjang ekuator langit; tentukan αQ dalam derajat dan jam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menetapkan asal dan arah pengukuran asensio rekta, bukan menghitung koordinat ekliptika atau posisi Matahari sepanjang tahun. Pembahasan lintang dan bujur pada bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman tentang ekuator langit dan arah timur menjadi prasyarat untuk membaca definisi asensio rekta pada Subbab B. Titik nol ini juga digunakan saat menafsirkan koordinat katalog pada Subbab D dan E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengukur asensio rekta ke arah barat atau menganggap titik ♈ sebagai titik pada horizon. Hindari kekeliruan dengan selalu menelusuri ekuator langit ke arah timur dari titik vernal equinox.</p>
-  </details>
-  <details>
-  <summary><h3>B. Definisi asensio rekta (RA/α) dalam satuan jam (0j–24j) atau derajat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merumuskan asensio rekta sebagai koordinat sudut sepanjang ekuator langit dari titik vernal equinox ke arah timur. Fokusnya meliputi satuan jam sudut, satuan derajat, rentang nilai, dan konversi di antara keduanya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengonversi asensio rekta antara jam sudut dan derajat, termasuk notasi jam, menit, dan detik waktu. Mahasiswa dapat menyajikan hasil dalam rentang baku 0j sampai kurang dari 24j atau 0° sampai kurang dari 360°.</p>
-  <h4>Poin bahasan</h4>
-  <p>Asensio rekta, disingkat RA dan dilambangkan α, menyatakan busur pada ekuator langit yang diukur ke arah timur dari titik vernal equinox. Karena 360° ekuator setara dengan 24j, satu jam sudut setara dengan 15°, satu menit waktu setara dengan 15′ busur, dan satu detik waktu setara dengan 15″ busur. Nilai α lazim dinyatakan dalam 0j sampai kurang dari 24j atau 0° sampai kurang dari 360°. Menit dan detik waktu tidak sama dengan menit dan detik busur (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Asensio rekta α adalah koordinat sudut pada ekuator langit yang diukur ke timur dari ♈. Domainnya 0j ≤ α &lt; 24j, setara dengan 0° ≤ α &lt; 360°; satuan yang dipakai ialah jam waktu (j), menit waktu (m), detik waktu (d), atau derajat (°), menit busur (′), dan detik busur (″). Konversi dasar: 1j = 15°, 1m waktu = 15′, dan 1d waktu = 15″.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah jam waktu ke derajat dengan α° = 15 × (j + m/60 + d/3600). Ubah derajat ke jam waktu dengan αwaktu = α°/15, lalu pecah bagian pecahan menjadi menit dan detik waktu. Normalisasikan hasil dengan menambah atau mengurangi 24j, atau 360°, hingga masuk rentang baku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Diketahui α = 5j 20m 00d. Langkah: α = 15 × (5 + 20/60 + 0/3600)° = 15 × 5⅓° = 80°. Hasil: 5j 20m = 80°. Latihan: konversikan α = 7j 12m 00d ke derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konversi ini hanya mengubah satuan koordinat sudut dan tidak mengubah posisi benda langit. Hubungan asensio rekta dengan waktu sideris dan sudut jam dibahas pada bagian tentang jam sudut, bukan sebagai pengganti definisi koordinat tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab A menyediakan titik asal yang diperlukan untuk mengukur α. Setelah menguasai satuan pada subbab ini, pembaca dapat menelaah sifat koordinat α dan δ terhadap waktu serta lokasi pengamat pada Subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konkret ialah menganggap 5j 20m setara dengan 5,20 jam; menit waktu harus dibagi 60 sebelum dikalikan 15°. Periksa hasil dengan mengingat bahwa 1j tepat sama dengan 15°.</p>
-  </details>
-  <details>
-  <summary><h3>C. Invariansi relatif (α, δ) terhadap waktu dan posisi pengamat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa koordinat khatulistiwa suatu benda langit dinyatakan relatif terhadap kerangka acuan langit, bukan terhadap horizon setempat. Subbab ini juga membedakan kestabilan koordinat pada epok tertentu dari perubahan koordinat yang terjadi akibat gerak benda atau perubahan kerangka acuan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan mengapa perubahan waktu dan lokasi pengamat tidak dengan sendirinya mengubah pasangan α, δ dalam kerangka acuan yang sama. Mahasiswa dapat mengidentifikasi bahwa rotasi harian mengubah posisi tampak terhadap horizon, bukan koordinat khatulistiwa tetap.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pasangan (α, δ) menyatakan arah benda langit dalam sistem yang sumbunya terkait dengan ekuator langit dan titik vernal equinox pada epok acuan. Rotasi Bumi membuat posisi benda terhadap horizon berubah menurut waktu dan lokasi pengamat, tetapi tidak secara langsung mengubah koordinatnya dalam kerangka khatulistiwa yang sama. Koordinat katalog dapat berubah bila epok atau kerangka acuannya berubah; gerak diri benda juga dapat mengubah nilai koordinat dari waktu ke waktu. Karena itu, sifat tetap koordinat harus dipahami relatif terhadap kerangka dan epok yang dinyatakan (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan koordinat khatulistiwa (α, δ) terdiri atas asensio rekta α dan deklinasi δ, dengan δ berupa sudut dari ekuator langit ke arah utara atau selatan. Untuk kerangka serta epok yang sama, α dan δ tidak bergantung langsung pada waktu sideris atau φ dan λ pengamat; perubahan kerangka, epok, atau posisi benda dapat menghasilkan nilai koordinat berbeda. Satuan α dapat berupa jam atau derajat, sedangkan δ dinyatakan dalam derajat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk koordinat yang dirujuk pada kerangka dan epok sama, tulis (α, δ)pengamat 1 = (α, δ)pengamat 2 ketika hanya waktu pengamatan atau lokasi pengamat yang berubah. Jangan menerapkan kesamaan itu jika epok, kerangka, atau posisi benda berubah tanpa transformasi yang sesuai. Untuk memeriksa satuan, ubah α dengan 15° per jam, tanpa mengubah δ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah bintang memiliki koordinat katalog α = 8j 00m dan δ = +20° pada kerangka serta epok tertentu. Pengamat di dua lokasi berbeda membaca katalog yang sama pada waktu berbeda; dalam kerangka tersebut, keduanya tetap memakai α = 8j 00m dan δ = +20°. Konversi α: 8 × 15° = 120°. Hasil pasangan setara: (120°, +20°). Latihan: untuk α = 3j 40m dan δ = −12°, nyatakan α dalam derajat dan tuliskan pasangan koordinatnya bagi pengamat kedua yang memakai kerangka serta epok sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pernyataan invariansi berlaku hanya bila kerangka dan epok acuan sama serta perubahan posisi benda diabaikan. Perhitungan posisi terhadap horizon dan transformasi ke sistem koordinat lain dibahas pada bagian terkait, bukan diasumsikan sebagai perubahan langsung pada katalog koordinat tetap.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini mengandalkan definisi α dari Subbab B dan memperkenalkan pentingnya menyebutkan epok. Konsep tersebut menjadi prasyarat untuk memahami J2000.0 dan koordinat katalog pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan koordinat katalog berubah hanya karena pengamat berpindah lokasi atau waktu pengamatan berganti. Bedakan koordinat khatulistiwa dari posisi terhadap horizon, lalu periksa apakah epok dan kerangka acuannya tetap.</p>
-  </details>
-  <details>
-  <summary><h3>D. Katalog bintang dan epok standar J2000.0 sebagai acuan posisi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas fungsi katalog bintang, makna epok koordinat, dan penggunaan J2000.0 sebagai acuan standar. Fokusnya adalah membaca koordinat sebagai data yang melekat pada kerangka dan epok tertentu serta mengenali perlunya transformasi sebelum membandingkan data dari epok berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengidentifikasi epok yang menyertai koordinat katalog dan menjelaskan peran J2000.0 sebagai acuan. Mahasiswa dapat membedakan pencatatan koordinat katalog dari posisi tampak pada waktu pengamatan lain.</p>
-  <h4>Poin bahasan</h4>
-  <p>Katalog bintang menyajikan posisi benda langit dalam suatu kerangka koordinat dengan epok acuan yang dinyatakan. J2000.0 adalah epok standar yang berpusat pada 1 Januari 2000, pukul 12.00 TT, dan digunakan untuk menyatakan koordinat rujukan. Akibat presesi, orientasi kerangka khatulistiwa berubah terhadap waktu sehingga koordinat pada epok berbeda tidak boleh dibandingkan seolah-olah memakai kerangka identik. Gerak diri bintang juga dapat membuat posisinya berubah dan perlu diperhitungkan bila data menuntut ketelitian tinggi (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Epok adalah tanggal acuan untuk menyatakan orientasi kerangka koordinat dan nilai posisi benda langit. J2000.0 merujuk pada 1 Januari 2000 pukul 12.00 TT; koordinat katalog pada epok tersebut dinyatakan sebagai (αJ2000, δJ2000). Simbol α menyatakan asensio rekta dan δ deklinasi; satuan yang lazim ialah jam, menit, detik waktu untuk α, serta derajat, menit, detik busur untuk δ.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca entri katalog dengan urutan: identifikasi nama benda, satuan α, tanda dan satuan δ, lalu epok. Catat sebagai (α, δ; epok). Jika membandingkan koordinat dari epok berbeda, jangan langsung mengurangkan nilainya; samakan kerangka dan epok dengan prosedur transformasi astronomi yang sesuai, serta perhitungkan gerak diri bila tersedia.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Entri ilustratif mencatat P sebagai α = 10j 00m 00d, δ = +15° 00′ 00″, epok J2000.0. Langkah: tandai α dalam jam waktu, δ positif di utara ekuator langit, dan epok sebagai acuan; ubah α ke derajat: 10 × 15° = 150°. Hasil: (150°, +15°; J2000.0). Latihan: entri R mencatat α = 6j 24m 00d, δ = −08° 30′ 00″, epok J2000.0; ubah α ke derajat dan tuliskan tanda δ.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh katalog pada subbab ini bersifat ilustratif dan bukan klaim posisi bintang tertentu. Subbab ini tidak melakukan transformasi numerik lengkap antarepok ataupun perhitungan gerak diri; untuk itu diperlukan data dan metode astronomi yang sesuai.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman tentang kerangka tetap dari Subbab C menjadi prasyarat untuk menafsirkan koordinat katalog. Subbab E menerapkan konsep epok dan satuan saat membaca pasangan koordinat pada almanak astronomi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap angka J2000.0 sebagai waktu pengamatan, bukan epok acuan, atau mengabaikan epok saat membandingkan katalog. Selalu catat epok bersama pasangan koordinat dan lakukan transformasi sebelum perbandingan lintas epok.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pembacaan pasangan koordinat (α, δ) pada almanak astronomi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini melatih pembacaan praktis pasangan asensio rekta dan deklinasi dalam almanak astronomi. Perhatian diberikan pada urutan koordinat, satuan, tanda deklinasi, epok, dan cara mengubah nilai agar mudah ditafsirkan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menyalin pasangan (α, δ) dari entri almanak dengan satuan dan tanda yang benar. Mahasiswa dapat mengonversi α ke derajat serta menguraikan δ dalam derajat, menit, dan detik busur tanpa menghilangkan tanda utara atau selatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pasangan koordinat biasanya ditulis dengan asensio rekta lebih dahulu, kemudian deklinasi: (α, δ). Asensio rekta dapat ditampilkan sebagai jam, menit, dan detik waktu, sedangkan deklinasi ditampilkan sebagai derajat, menit, dan detik busur dengan tanda positif atau negatif. Periksa judul kolom, satuan, dan epok sebelum menafsirkan angka almanak. Untuk mengubah α ke derajat, kalikan jumlah jam desimal dengan 15; tanda δ tetap melekat pada nilai deklinasinya (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan almanak (α, δ) adalah koordinat benda langit yang dicantumkan menurut kerangka dan epok tertentu. α diukur dari ♈ ke timur, dengan 0j ≤ α &lt; 24j; δ diukur dari ekuator langit, dengan nilai positif ke utara dan negatif ke selatan, −90° ≤ δ ≤ +90°. Notasi δ = −20° 15′ berarti 20° 15′ ke selatan ekuator langit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Baca urutan kolom dan epok, lalu salin α dan δ beserta tanda serta satuannya. Konversi α = j m d menjadi derajat dengan α° = 15 × (j + m/60 + d/3600). Untuk δ = ±(D° M′ S″), nilai derajat desimal bertanda adalah ±(D + M/60 + S/3600)°. Pertahankan tanda δ saat menyajikan hasil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Almanak mencatat α = 12j 30m 00d dan δ = −20° 15′ 00″. Langkah: α = 15 × (12 + 30/60)° = 15 × 12,5° = 187,5°; δ tetap negatif dan setara dengan −(20 + 15/60)° = −20,25°. Hasil: (187,5°, −20° 15′). Latihan: almanak mencatat α = 9j 16m 00d dan δ = +07° 42′ 00″; ubah α ke derajat dan tuliskan arah δ terhadap ekuator langit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembacaan ini menafsirkan koordinat yang sudah disediakan almanak dan tidak menentukan koordinat dari pengukuran lapangan. Pengukuran astronomi di bidang datar termasuk cakupan Buku 19, sedangkan jalur pelayaran lingkaran besar termasuk cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggabungkan titik nol pada Subbab A, satuan pada Subbab B, invariansi kerangka pada Subbab C, dan epok katalog pada Subbab D. Kemampuan membaca (α, δ) menjadi dasar untuk menggunakan koordinat dalam perhitungan posisi benda langit pada bagian berikutnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konkret ialah membaca δ = −20° 15′ sebagai nilai positif atau memperlakukan 12j 30m sebagai 12,30 jam. Pertahankan tanda deklinasi dan ubah menit waktu dengan membaginya 60 sebelum mengonversi α ke derajat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 6: Segitiga Astronomi (PZS) dan Unsur-Unsurnya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan segitiga bola yang dibentuk kutub langit, zenit, dan benda langit sebagai kerangka untuk menghubungkan koordinat khatulistiwa dengan koordinat horizon. Pembahasan mencakup sisi, sudut, orientasi tanda menurut belahan bumi, serta keadaan khusus saat benda langit berada di meridian. Bab ini tidak membahas pengukuran astronomi bidang datar ataupun jalur pelayaran lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Konstruksi segitiga bola kutub langit (P), zenit (Z), dan benda langit (S)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan pembentukan segitiga bola PZS pada bola langit dan hubungan geometrisnya dengan pengamat. Titik P, Z, dan S menjadi pangkal untuk menafsirkan koordinat ekuatorial dan horizon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi P, Z, dan S serta menandai busur lingkaran besar yang menghubungkan ketiganya. Pembaca dapat menjelaskan bagaimana posisi S ditentukan oleh lintang pengamat, deklinasi, dan jam sudut.</p>
-  <h4>Poin bahasan</h4>
-  <p>P adalah kutub langit yang tampak, Z adalah zenit pengamat, dan S adalah posisi benda langit pada bola langit. Busur PZ terletak pada meridian lokal, busur PS pada lingkaran jam benda langit, dan busur ZS pada lingkaran vertikal benda langit. Ketiganya membentuk segitiga bola dengan sisi berupa busur lingkaran besar, bukan jarak lurus di ruang. Konstruksi ini menjadi dasar hubungan trigonometri sferis antara koordinat khatulistiwa dan horizon (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Segitiga PZS ialah daerah pada permukaan bola langit yang dibatasi busur lingkaran besar PZ, PS, dan ZS. P menyatakan kutub langit, Z zenit, S benda langit; φ adalah lintang astronomis pengamat, δ deklinasi, H jam sudut, dan a ketinggian. Sudut dinyatakan dalam derajat (°), menit busur (′), atau detik busur (″); H dapat pula dinyatakan dalam jam. Domain lintang dan deklinasi ialah −90° ≤ φ, δ ≤ 90°, sedangkan jarak sudut berada pada 0° sampai 180°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengonstruksi segitiga, tempatkan P dan Z pada meridian lokal, lalu tempatkan S menurut lingkaran jam yang ditentukan oleh H dan lingkaran deklinasi yang ditentukan oleh δ. Panjang busur PZ = 90° − φ untuk lintang bertanda pada konvensi utara positif; panjang PS = 90° − δ. Hubungan pemeriksaan posisi ialah sin a = sin φ sin δ + cos φ cos δ cos H.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 30°, δ = 20°, dan H = 60°. Maka sin a = sin 30° sin 20° + cos 30° cos 20° cos 60° = 0,1710 + 0,4069 = 0,5779, sehingga a = asin(0,5779) ≈ 35,3°. Busur PZ = 60° dan PS = 70°; titik S berada pada perpotongan lingkaran jam dan lingkaran deklinasi tersebut. Latihan: Untuk φ = 45°, δ = 10°, dan H = 30°, hitung ketinggian a dengan persamaan konstruksi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konstruksi menganggap bola langit sebagai model geometris dan menggunakan koordinat pusat benda langit. Pengukuran astronomi pada bidang datar diserahkan kepada Buku 19, sedangkan lintasan pelayaran lingkaran besar diserahkan kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pembaca perlu memahami lintang, deklinasi, dan jam sudut dari pembahasan sistem koordinat langit. Busur yang dikonstruksi di sini menjadi dasar pengenalan tiga sisi pada subbab B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan busur sisi segitiga dengan jarak lurus antara titik-titik di ruang. Periksa pula tanda lintang dan deklinasi sebelum memasukkannya ke persamaan ketinggian.</p>
-  </details>
-  <details>
-  <summary><h3>B. Tiga sisi segitiga PZS: kolintang 90° − φ, jarak kutub 90° − δ, jarak zenit 90° − a</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan makna dan cara memperoleh tiga panjang sisi segitiga PZS dari lintang, deklinasi, dan ketinggian. Perhatian khusus diberikan pada konvensi tanda lintang dan deklinasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung kolintang, jarak kutub, dan jarak zenit dari koordinat yang diberikan. Pembaca dapat menentukan nilai sisi yang benar tanpa mencampur ketinggian dengan jarak zenit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kolintang adalah jarak sudut dari zenit ke kutub langit dan bernilai 90° − φ pada konvensi lintang bertanda utara positif. Jarak kutub adalah busur dari kutub langit ke benda langit, yaitu 90° − δ. Jarak zenit adalah busur dari zenit ke benda langit, yaitu 90° − a; karena itu ketinggian positif menghasilkan jarak zenit kurang dari 90°. Ketiga sisi ini digunakan dalam hukum kosinus bola untuk menghubungkan koordinat (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kolintang zₚ adalah sisi PZ, jarak kutub pₛ adalah sisi PS, dan jarak zenit zₛ adalah sisi ZS. Simbol φ menyatakan lintang bertanda, δ deklinasi bertanda, dan a ketinggian bertanda; semua sudut sisi merupakan jarak sudut nonnegatif dalam rentang 0° sampai 180°. Notasi 90° − φ mengandaikan φ diukur dari ekuator dengan utara positif; bila memakai lintang sebagai besar sudut lokal, sisi PZ adalah 90° dikurangi besar lintang ke kutub yang bersangkutan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung sisi dengan zₚ = 90° − φ, pₛ = 90° − δ, dan zₛ = 90° − a. Periksa bahwa semua hasil berada pada 0° sampai 180°. Hubungan pemeriksaan alternatif ialah cos zₛ = cos zₚ cos pₛ + sin zₚ sin pₛ cos H.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengamat berada pada φ = 40° LU, benda langit memiliki δ = −20° dan ketinggian a = 30°. Kolintang = 90° − 40° = 50°; jarak kutub = 90° − (−20°) = 110°; jarak zenit = 90° − 30° = 60°. Latihan: Untuk φ = 15° LS, δ = 25° selatan, dan a = −10°, hitung ketiga sisi dengan konvensi lintang dan deklinasi bertanda utara positif.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas panjang sisi sudut pada bola langit, bukan jarak fisik benda langit atau pengukuran pada bidang datar. Pemakaian rumus 90° − φ mensyaratkan konvensi lintang bertanda yang dinyatakan secara eksplisit.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman sudut koordinat pada subbab A menjadi prasyarat untuk menghitung sisi-sisi ini. Sisi PZ, PS, dan ZS kemudian dipasangkan dengan sudut H, A, dan q pada subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghitung jarak zenit sebagai 90° + a, padahal hubungan yang benar ialah 90° − a. Untuk deklinasi selatan, gunakan δ negatif sehingga 90° − δ menghasilkan jarak kutub lebih dari 90°.</p>
-  </details>
-  <details>
-  <summary><h3>C. Tiga sudut segitiga PZS: jam sudut H, sudut azimut A, dan sudut paralaktik q</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan tiga sudut pada titik-titik P, Z, dan S serta mengaitkannya dengan jam sudut, arah horizon, dan orientasi lingkaran vertikal. Konvensi arah dan satuan dinyatakan agar tanda sudut dapat ditafsirkan konsisten.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memasangkan H, A, dan q dengan titik sudut yang tepat pada segitiga PZS. Pembaca dapat mengonversi jam sudut ke derajat serta mengidentifikasi konvensi azimut yang digunakan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jam sudut H adalah sudut di P antara meridian lokal dan lingkaran jam benda langit; dalam konvensi umum astronomi, H bertambah ke arah barat. Azimut A adalah arah lingkaran vertikal benda langit pada horizon dan dalam konvensi yang dipakai di sini diukur dari utara ke timur melalui 0°–360°. Sudut paralaktik q terletak di S antara lingkaran jam dan lingkaran vertikal. Penetapan konvensi penting karena sumber dan bidang pemakaian dapat memakai arah azimut atau tanda H yang berbeda (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>H ialah sudut di P, A ialah azimut arah ZS pada bidang horizon, dan q ialah sudut di S antara busur SP dan SZ. H dapat ditulis dalam jam atau derajat dengan 24 jam = 360°; A lazimnya berada pada 0° ≤ A &lt; 360°, sedangkan q adalah sudut dalam segitiga 0° sampai 180°. Untuk rumus di bab ini, H positif ke barat dan A diukur dari utara ke timur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi jam ke derajat: H(°) = 15° × H(jam), dengan 1 jam = 60 menit waktu = 15°. Bentuk umum hukum kosinus bola ialah cos zₛ = cos zₚ cos pₛ + sin zₚ sin pₛ cos H. Untuk mendapatkan azimut secara kuadran-terjaga, gunakan sin A = −cos δ sin H / cos a dan cos A = (sin δ cos φ − cos δ sin φ cos H) / cos a, lalu tentukan A dari kedua nilai tersebut dengan fungsi atan2 dan konvensi yang telah ditetapkan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jam sudut H = 2 jam 20 menit. Ubah 20 menit menjadi 20/60 jam = 1/3 jam, sehingga H = 2⅓ × 15° = 35°. Dengan konvensi barat positif, benda langit berada 35° ke barat dari meridian lokal; A dan q tetap merupakan sudut berbeda yang masing-masing berada di Z dan S. Latihan: Konversikan H = 5 jam 12 menit ke derajat dan nyatakan arahnya menurut konvensi barat positif.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus azimut yang dicantumkan berlaku dengan H positif ke barat dan A diukur dari utara melalui timur; jangan memindahkan rumus ke konvensi lain tanpa mengubah tandanya. Subbab ini tidak membahas pengukuran sudut menggunakan instrumen bidang datar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab B menyediakan panjang sisi yang diperlukan dalam hukum kosinus bola. Konvensi sudut pada subbab ini menjadi dasar pembahasan orientasi tanda menurut belahan bumi pada subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menganggap satu jam sudut sama dengan satu derajat: satu jam waktu bersesuaian dengan 15°. Penggunaan fungsi invers sinus saja untuk azimut dapat menghasilkan kuadran keliru; gunakan kedua komponen azimut atau fungsi atan2.</p>
-  </details>
-  <details>
-  <summary><h3>D. Orientasi tanda segitiga PZS untuk belahan bumi utara dan selatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menjaga konsistensi tanda lintang, deklinasi, jam sudut, dan azimut ketika pengamat berada di belahan bumi yang berbeda. Penekanan diberikan pada orientasi kutub yang tampak dan pilihan konvensi koordinat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan konvensi tanda yang dipakai dan menerapkannya pada koordinat pengamat di belahan utara maupun selatan. Pembaca dapat mengenali kapan orientasi kutub tampak memerlukan penafsiran ulang terhadap sketsa segitiga.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dalam konvensi aljabar, lintang utara bernilai positif dan lintang selatan negatif; deklinasi utara juga positif dan deklinasi selatan negatif. Kutub langit yang tampak di atas horizon adalah kutub utara bagi pengamat di belahan utara dan kutub selatan bagi pengamat di belahan selatan. Jika P selalu berarti kutub utara langit, rumus sisi PZ = 90° − φ berlaku dengan lintang bertanda, tetapi busur PZ dapat melebihi 90° di belahan selatan. Rumus dan diagram harus memakai definisi P serta arah positif yang sama (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>φ adalah lintang geografis bertanda, dengan φ &gt; 0 di utara dan φ &lt; 0 di selatan; δ &gt; 0 untuk benda di utara ekuator langit dan δ &lt; 0 untuk benda di selatan. P dalam rumus aljabar ini berarti kutub utara langit. H positif ke barat, sementara azimut A diukur dari utara ke timur; bila memakai kutub yang tampak sebagai P, definisi sisi dan arah sudut harus ditulis ulang secara konsisten.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan zₚ = 90° − φ dan pₛ = 90° − δ jika P adalah kutub utara langit. Untuk φ = −30°, diperoleh zₚ = 90° − (−30°) = 120°, yang menandakan busur minor PZ melebihi 90°. Untuk sketsa lokal yang memakai kutub selatan sebagai P, kolintang terhadap kutub tampak ialah 90° − |φ|; jangan mencampurkan definisi ini dengan rumus yang memakai kutub utara.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengamat pada 30° LS memiliki φ = −30°. Jika P didefinisikan sebagai kutub utara langit, sisi PZ = 90° − (−30°) = 120°; kutub utara berada 30° di bawah horizon utara. Kutub selatan yang tampak berada 30° di atas horizon selatan dan berjarak 60° dari zenit. Latihan: Pengamat pada 45° LU memiliki φ = +45°; hitung PZ jika P adalah kutub utara, lalu nyatakan kutub mana yang tampak di atas horizon.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Orientasi tanda ini membahas geometri koordinat langit dan bukan prosedur navigasi atau pengukuran astronomi bidang datar. Definisi kutub P harus dipertahankan tetap dalam satu perhitungan; perubahan ke kutub tampak memerlukan perubahan rumus yang dinyatakan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai definisi sisi dan sudut dari subbab B dan C. Konsistensi orientasi tanda diperlukan sebelum menangani kasus khusus meridian pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang sering terjadi ialah memasukkan lintang selatan sebagai angka positif ke rumus yang mensyaratkan lintang bertanda, sehingga sisi PZ salah. Tulis tanda φ dan definisi P sebelum menggambar atau menghitung segitiga.</p>
-  </details>
-  <details>
-  <summary><h3>E. Kasus degenerasi ketika benda langit tepat berada di meridian lokal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas keadaan ketika jam sudut bernilai nol atau setengah putaran sehingga titik P, Z, dan S berada pada satu lingkaran meridian. Keadaan ini menyederhanakan hubungan sisi, tetapi membuat beberapa sudut tidak terdefinisi secara tunggal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali kondisi transit meridian dari nilai H dan menjelaskan degenerasi segitiga PZS. Pembaca dapat menentukan kapan azimut atau sudut paralaktik tidak unik dan menghindari penggunaan rumus yang membagi dengan nol.</p>
-  <h4>Poin bahasan</h4>
-  <p>Benda langit berada pada meridian lokal ketika H = 0° pada transit atas atau |H| = 180° pada transit bawah. Pada keadaan tersebut P, Z, dan S terletak pada satu lingkaran besar meridian, sehingga segitiga PZS menjadi degenerat dan luasnya nol. Sudut azimut atau sudut paralaktik dapat kehilangan keunikan, khususnya ketika benda tepat di zenit atau nadir; rumus yang melibatkan pembagian dengan cos a juga tidak dapat dipakai saat cos a = 0. Posisi meridian sebaiknya ditangani melalui geometri dan batas koordinat, bukan dengan menganggap sudut degenerat memiliki nilai biasa (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Degenerasi PZS adalah keadaan ketika tiga titik P, Z, dan S segaris pada lingkaran besar yang sama, sehingga salah satu sudut segitiga tidak memiliki orientasi unik. Transit atas terjadi pada H = 0°, sedangkan transit bawah pada H = ±180°; sudut dinyatakan dalam derajat atau jam dengan 15° per jam. Di zenit, a = 90° dan azimut tidak terdefinisi; di nadir, a = −90° dan arah horizon juga tidak menentukan azimut benda.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji meridian dengan H = 0° atau H = ±180° (setara dengan 0 jam atau ±12 jam). Pada meridian, persamaan ketinggian menjadi sin a = sin φ sin δ + cos φ cos δ cos H; untuk H = 0°, sin a = cos(φ − δ), sedangkan untuk H = 180°, sin a = −cos(φ + δ). Sebelum menghitung A dari rumus yang memuat cos a sebagai penyebut, periksa cos a ≠ 0; jika benda tepat di zenit atau nadir, tandai A sebagai tidak terdefinisi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 35°, δ = 20°, dan H = 0°. Maka sin a = sin 35° sin 20° + cos 35° cos 20° = cos(35° − 20°) = cos 15° ≈ 0,9659, sehingga a = asin(0,9659) = 75°. Benda berada di meridian atas; segitiga degenerat dan azimutnya mengikuti arah meridian, bukan sudut segitiga yang unik. Latihan: Untuk φ = 20°, δ = 10°, dan H = 0°, hitung sin a serta ketinggian a, lalu nyatakan apakah benda berada tepat di zenit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kasus ini membatasi pembahasan pada geometri posisi saat meridian dan titik singular koordinat horizon. Perhitungan instrumen bidang datar tetap menjadi cakupan Buku 19, sedangkan lintasan pelayaran lingkaran besar menjadi cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggabungkan sisi pada subbab B, sudut pada subbab C, serta orientasi pada subbab D. Pemahaman degenerasi diperlukan agar perhitungan posisi pada bab berikutnya tidak memberi nilai azimut atau sudut yang semu.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyimpulkan bahwa azimut selalu nol ketika H = 0°; arah azimut bergantung pada apakah benda transit di sisi utara atau selatan zenit. Periksa pula apakah benda tepat di zenit, sebab pada kondisi itu azimut tidak terdefinisi meskipun jam sudut dapat diketahui.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 7: Transformasi Koordinat Khatulistiwa ke Horizon</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan transformasi posisi benda langit dari koordinat khatulistiwa setempat, yang dinyatakan oleh lintang pengamat, deklinasi, dan sudut jam, ke koordinat horizon berupa azimut dan ketinggian. Pembahasan mencakup persamaan, pemilihan kuadran, prosedur hitung, serta pemeriksaan kasus batas. Pengukuran astronomi pada bidang datar dan jalur pelayaran lingkaran besar berada di luar cakupan buku ini.</p>
-  <details>
-  <summary><h3>A. Rumus cosinus sferis untuk menghitung ketinggian sin a = sin φ sin δ + cos φ cos δ cos H</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan hubungan antara lintang pengamat, deklinasi benda, dan sudut jam untuk memperoleh ketinggian. Tanda sudut jam harus mengikuti konvensi positif ke arah barat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung ketinggian dari φ, δ, dan H serta memeriksa bahwa hasilnya berada antara −90° dan 90°. Pembaca juga dapat mengidentifikasi pengaruh perubahan sudut jam terhadap ketinggian.</p>
-  <h4>Poin bahasan</h4>
-  <p>Segitiga bola yang dibentuk oleh kutub langit, zenit, dan benda langit menghasilkan sin a = sin φ sin δ + cos φ cos δ cos H. Sudut φ adalah lintang geografis, δ deklinasi, dan H sudut jam; ketiganya harus memakai satuan sudut yang sama dalam evaluasi trigonometri. Ketinggian a positif di atas horizon dan negatif di bawahnya. Hubungan ini merupakan bentuk dasar transformasi koordinat khatulistiwa ke horizon (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>φ adalah lintang pengamat dan δ adalah deklinasi benda, masing-masing dalam rentang −90° hingga 90°; H adalah sudut jam, positif ke barat dan negatif ke timur, dengan rentang siklik 0° ≤ H &lt; 360°; a adalah ketinggian, −90° ≤ a ≤ 90°. Sudut dapat dinyatakan dalam derajat (°), menit busur (′), dan detik busur (″); π radian = 180°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung S = sin φ sin δ + cos φ cos δ cos H, lalu a = asin(S). Karena pembulatan, jika S sedikit di luar rentang −1 hingga 1, batasi ke nilai terdekat dalam rentang itu hanya jika penyimpangannya berasal dari galat numerik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 20°, δ = 10°, H = 30°. sin a = sin 20° sin 10° + cos 20° cos 10° cos 30° = 0,342020 × 0,173648 + 0,939693 × 0,984808 × 0,866025 = 0,862120, sehingga a = asin(0,862120) ≈ 59,55°. Latihan: hitung ketinggian untuk φ = 30°, δ = 15°, H = 60°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan mengasumsikan koordinat setempat dan sudut jam pada saat pengamatan yang sama; koreksi refraksi atmosfer tidak termasuk. Pengukuran astronomi pada bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai definisi koordinat khatulistiwa setempat dan sudut jam yang telah dibahas sebelumnya. Nilai ketinggian yang diperoleh menjadi masukan untuk menentukan azimut pada subbab B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menggunakan cos H dengan H dalam jam waktu tanpa mengubahnya ke sudut, atau mencampur derajat dan radian pada kalkulator. Ubah satuan terlebih dahulu dan pastikan hasil asin berada pada rentang ketinggian yang sah.</p>
-  </details>
-  <details>
-  <summary><h3>B. Rumus penentuan azimut dari cos A dan aturan resolusi kuadran memakai tanda sin H</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan rumus cosinus untuk azimut serta menjelaskan mengapa nilai cos A saja tidak menentukan kuadran secara unik. Tanda sin H digunakan untuk memilih azimut yang konsisten dengan arah gerak sudut jam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung cos A dari φ, δ, dan a, lalu menentukan kuadran azimut dengan memeriksa tanda sin H. Pembaca dapat menyatakan azimut dalam konvensi dari utara ke timur.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dengan azimut A diukur dari utara ke timur, berlaku cos A = (sin δ − sin φ sin a) ÷ (cos φ cos a). Persamaan ini menentukan nilai cosinus, tetapi nilai kosinus yang sama dimiliki dua sudut dalam satu putaran. Untuk 0° kurang dari H kurang dari 180°, sin H positif dan sin A negatif, sehingga benda berada pada sisi barat; untuk 180° kurang dari H kurang dari 360°, sin A positif dan benda berada pada sisi timur. Pemeriksaan tanda mencegah pemilihan kuadran yang keliru (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A adalah azimut astronomis dari utara sejati ke arah timur, 0° ≤ A &lt; 360°; a ialah ketinggian; φ ialah lintang; δ ialah deklinasi; H ialah sudut jam positif ke barat. Fungsi cos menerima sudut, sedangkan sin A = −cos δ sin H ÷ cos a menyediakan tanda azimut yang melengkapi cos A.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah memperoleh a, hitung X = (sin δ − sin φ sin a) ÷ (cos φ cos a) dan Y = −cos δ sin H ÷ cos a. Tetapkan cos A = X dan sin A = Y; jika hanya memakai X, pilih A = acos(X) ketika Y ≥ 0, dan A = 360° − acos(X) ketika Y &lt; 0. Kasus cos φ cos a = 0 memerlukan perlakuan khusus karena azimut tidak terdefinisi di zenit atau nadir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk φ = 20°, δ = 10°, H = 30°, dari subbab A diperoleh a ≈ 59,55°. cos A = (0,173648 − 0,342020 × 0,862120) ÷ (0,939693 × 0,5069) ≈ −0,398; sin A = −0,984808 × 0,5 ÷ 0,5069 ≈ −0,972. Kedua tanda negatif menunjukkan kuadran III, sehingga A ≈ 247,7°. Latihan: tentukan kuadran dan azimut untuk φ = 15°, δ = 20°, H = 240° dengan rumus yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus menganggap azimut diukur dari utara ke timur dan mengabaikan refraksi. Jalur pelayaran lingkaran besar bukan bagian dari penggunaan azimut astronomis ini dan dibahas dalam Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan ketinggian hasil subbab A dan konvensi sudut jam yang sama. Subbab C menyajikan cara komputasi yang menyatukan komponen sinus dan cosinus untuk mengatasi ambiguitas kuadran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil A = acos(cos A) tanpa memeriksa sin H dapat menghasilkan azimut cermin yang salah. Periksa tanda sin A atau sin H, lalu sesuaikan azimut ke rentang 0° hingga kurang dari 360°.</p>
-  </details>
-  <details>
-  <summary><h3>C. Formulasi fungsi atan2 untuk mencegah ambiguitas kuadran azimut</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merumuskan azimut menggunakan fungsi atan2 agar kedua komponen arah dipakai sekaligus. Konvensi urutan argumen dan penormalan hasil perlu dinyatakan karena implementasi perangkat lunak dapat berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung azimut dengan atan2 tanpa kehilangan informasi kuadran. Pembaca dapat mengubah hasil sudut bertanda menjadi azimut dalam rentang 0° sampai kurang dari 360°.</p>
-  <h4>Poin bahasan</h4>
-  <p>Gunakan komponen y = −cos δ sin H dan x = sin δ cos φ − cos δ sin φ cos H. Azimut adalah atan2(y, x), dengan urutan argumen y lalu x sebagaimana definisi matematika umum; beberapa pustaka komputer menamai argumen secara berbeda. Jika hasil berada di bawah 0°, tambahkan 360° agar sesuai dengan konvensi azimut. Bentuk ini menghindari ambiguitas yang muncul ketika hanya memakai acos (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>atan2(y, x) adalah fungsi invers tangen dua argumen yang menggunakan tanda x dan y untuk mengembalikan sudut bertanda dalam rentang lazim −180° hingga 180°. x dan y merupakan komponen searah sumbu azimut dan tidak bersatuan; A adalah azimut ternormalisasi 0° ≤ A &lt; 360°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung y = −cos δ sin H dan x = sin δ cos φ − cos δ sin φ cos H. Hitung A₀ = atan2(y, x), lalu A = A₀ jika A₀ ≥ 0°, atau A = A₀ + 360° jika A₀ &lt; 0°. Jika x = 0 dan y = 0, arah azimut tidak terdefinisi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 20°, δ = 10°, H = 30°. y = −cos 10° sin 30° = −0,492404; x = sin 10° cos 20° − cos 10° sin 20° cos 30° = −0,2015. Maka atan2(−0,492404, −0,2015) ≈ −112,3°; setelah ditambah 360°, A ≈ 247,7°. Latihan: hitung azimut untuk φ = 25°, δ = 5°, H = 210° dengan atan2 dan normalisasikan hasilnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Definisi ini berlaku untuk azimut yang diukur dari utara ke timur dan untuk posisi yang azimutnya terdefinisi. Penerapan numerik tetap memerlukan penanganan khusus ketika benda tepat di zenit atau nadir.</p>
-  <h4>Keterkaitan</h4>
-  <p>Komponen atan2 berasal dari hubungan yang dijelaskan pada subbab B dan konsisten dengan ketinggian pada subbab A. Subbab D menggabungkan perhitungan ketinggian dan azimut ini ke dalam satu prosedur.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah membalik urutan argumen atan2 atau menggunakan atan(y ÷ x), yang menghilangkan informasi kuadran. Pastikan konvensi perangkat lunak diketahui dan uji hasil dengan tanda x serta y.</p>
-  </details>
-  <details>
-  <summary><h3>D. Prosedur numerik langkah demi langkah transformasi (φ, δ, H) ke (A, a)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengurutkan transformasi menjadi langkah-langkah yang dapat diterapkan secara manual maupun dengan kalkulator atau program. Pemeriksaan domain dan konvensi satuan menjadi bagian dari prosedur, bukan sekadar pemeriksaan akhir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengubah masukan φ, δ, dan H menjadi pasangan A dan a dengan prosedur yang dapat diulang. Pembaca dapat memeriksa domain fungsi invers dan konsistensi hasil azimut.</p>
-  <h4>Poin bahasan</h4>
-  <p>Langkah pertama ialah menyamakan satuan sudut dan memastikan H positif ke barat, lalu menghitung sin a dari persamaan sferis. Langkah kedua ialah memperoleh a dengan asin setelah memastikan argumennya berada pada rentang −1 hingga 1. Langkah ketiga ialah menghitung x dan y untuk atan2, lalu menormalisasi A ke rentang 0° hingga kurang dari 360°. Prosedur berurutan ini mengurangi kesalahan tanda dan kuadran (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Masukan transformasi ialah φ, δ, dan H dalam derajat atau radian yang seragam; keluaran ialah azimut A dari utara ke timur dan ketinggian a dari horizon. DMS berarti derajat, menit busur, dan detik busur; 1° = 60′ = 3600″, sedangkan 1 jam waktu = 15°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) konversi seluruh sudut ke satuan seragam; (2) hitung S = sin φ sin δ + cos φ cos δ cos H; (3) a = asin(S); (4) hitung y = −cos δ sin H dan x = sin δ cos φ − cos δ sin φ cos H; (5) A = atan2(y, x), lalu tambahkan 360° jika A &lt; 0°; (6) laporkan hasil dan satuan. Untuk H dalam jam waktu, kalikan dengan 15° per jam sebelum menghitung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 30°, δ = 20°, H = 2 jam waktu. Konversi H = 2 × 15° = 30°. S = sin 30° sin 20° + cos 30° cos 20° cos 30° = 0,171010 + 0,704770 = 0,875780, sehingga a ≈ 61,1°. y = −cos 20° sin 30° = −0,469846 dan x = sin 20° cos 30° − cos 20° sin 30° cos 30° ≈ −0,0363; atan2 menghasilkan A ≈ 265,6°. Latihan: transformasikan φ = 10°, δ = −5°, H = 1 jam waktu, dengan mengubah H ke derajat terlebih dahulu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Prosedur ini menghitung koordinat horizon geometris dan tidak memasukkan refraksi, paralaks, atau koreksi waktu pengamatan. Pengukuran pada bidang datar dan navigasi lingkaran besar tetap berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prosedur merangkum persamaan ketinggian pada A serta resolusi kuadran pada B dan C. Subbab E menguji prosedur pada sudut jam khusus, sedangkan subbab F menerapkannya pada contoh bintang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan 2 jam langsung sebagai 2° menghasilkan keluaran keliru karena satu jam waktu setara dengan 15°. Catat konversi satuan sebelum menghitung dan jangan membulatkan komponen antara terlalu dini.</p>
-  </details>
-  <details>
-  <summary><h3>E. Uji validitas batas hasil pada saat H = 0 dan H = 180°</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memeriksa persamaan transformasi saat benda berada pada meridian atas atau meridian bawah. Kasus batas digunakan untuk menguji tanda, nilai ketinggian, dan keterbatasan azimut pada konfigurasi tertentu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyederhanakan rumus ketinggian untuk H = 0° dan H = 180°. Pembaca dapat mengenali bahwa azimut pada meridian dapat berupa utara atau selatan, serta tidak terdefinisi tepat di zenit atau nadir.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada H = 0°, cos H = 1 sehingga sin a = cos(φ − δ); pada H = 180°, cos H = −1 sehingga sin a = −cos(φ + δ). Nilai a harus tetap dihitung dengan asin pada cabang −90° hingga 90°, bukan disimpulkan hanya dari identitas kosinus. Di meridian, sin A = 0 untuk posisi biasa, sehingga arah azimut berada di utara atau selatan; jika benda tepat di zenit atau nadir, azimut tidak bermakna. Uji batas ini membantu mendeteksi kesalahan tanda dalam transformasi (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>H = 0° menyatakan meridian atas setempat dan H = 180° meridian bawah. a adalah ketinggian geometris; A adalah azimut dari utara ke timur. Identitas cos(φ − δ) atau −cos(φ + δ) memberi sin a, bukan langsung nilai a.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk H = 0°: a = asin[cos(φ − δ)]. Untuk H = 180°: a = asin[−cos(φ + δ)]. Setelah itu, tentukan arah meridian melalui cos A = (sin δ − sin φ sin a) ÷ (cos φ cos a); nilai cos A = 1 berarti utara dan −1 berarti selatan, selama penyebut tidak nol.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 30°, δ = 10°. Pada H = 0°, sin a = cos 20° = 0,939693, sehingga a = 70°; cos A = 1, maka A = 0° (utara). Pada H = 180°, sin a = −cos 40° = −0,766044, sehingga a = −50°; cos A = −1, maka A = 180° (selatan). Latihan: untuk φ = 45° dan δ = 20°, hitung a pada H = 0° dan H = 180°, lalu tentukan arah meridiannya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Penyederhanaan ini berlaku pada nilai sudut jam tepat yang disebutkan dan tidak menggantikan pemeriksaan posisi zenit atau nadir. Kasus benda tepat di zenit atau nadir memerlukan pernyataan bahwa azimut tidak terdefinisi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menguji konsistensi rumus dan prosedur pada subbab A sampai D. Subbab F menerapkan metode umum pada bintang terang di lintang tropis dan sedang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sin a = cos(φ − δ) berarti a selalu sama dengan φ − δ mengabaikan cabang fungsi asin dan rentang sudut. Hitung nilai sinusnya terlebih dahulu, lalu gunakan asin pada rentang ketinggian yang ditetapkan.</p>
-  </details>
-  <details>
-  <summary><h3>F. Contoh transformasi lengkap bintang terang di lintang tropis dan sedang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerapkan prosedur pada Sirius dengan deklinasi pendekatan −16,7° untuk dua lintang pengamat. Perbandingan menunjukkan bahwa koordinat horizon berubah menurut lokasi, meskipun deklinasi dan sudut jam yang dipakai sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyelesaikan transformasi lengkap untuk bintang terang pada dua lintang berbeda. Pembaca dapat membandingkan perubahan ketinggian dan azimut tanpa mengubah koordinat khatulistiwa benda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sirius digunakan dengan deklinasi pendekatan δ = −16,7° sebagai contoh, sedangkan φ dan H menyatakan kondisi pengamatan setempat. Untuk lintang tropis φ = 20° dan lintang sedang φ = 45°, gunakan H = 40° pada kedua perhitungan. Terapkan persamaan ketinggian, kemudian hitung azimut dengan atan2 agar kuadrannya tetap benar. Nilai contoh bersifat geometris dan tidak memasukkan koreksi refraksi (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>δ = −16,7° adalah deklinasi pendekatan Sirius; φ = 20° mewakili lintang tropis dan φ = 45° lintang sedang; H = 40° adalah sudut jam positif ke barat. Keluaran A dinyatakan dari utara ke timur dan a terhadap horizon, dalam derajat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk setiap lintang, hitung S = sin φ sin δ + cos φ cos δ cos 40°, lalu a = asin(S). Hitung y = −cos δ sin 40° dan x = sin δ cos φ − cos δ sin φ cos 40°; azimut ialah A = atan2(y, x), dinormalisasi ke 0° hingga kurang dari 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh tropis: φ = 20°, δ = −16,7°, H = 40°. S = sin 20° sin(−16,7°) + cos 20° cos(−16,7°) cos 40° ≈ −0,097997 + 0,674805 = 0,576808, sehingga a ≈ 35,2°. y ≈ −0,5890 dan x ≈ −0,4890, sehingga A ≈ 230,3°. Pada lintang sedang φ = 45° dengan δ dan H sama, S ≈ −0,2032 + 0,5680 = 0,3648, sehingga a ≈ 21,4°; y ≈ −0,5890 dan x ≈ −0,5780, sehingga A ≈ 225,5°. Latihan: hitung A dan a untuk Sirius dengan φ = 35°, δ = −16,7°, H = 25°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Deklinasi Sirius di sini dibulatkan untuk latihan, sehingga hasil merupakan pendekatan; posisi presisi memerlukan koordinat bintang dan epoch yang ditentukan. Buku ini tidak membahas pengukuran astronomi pada bidang datar atau jalur pelayaran lingkaran besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menggabungkan rumus, resolusi kuadran, dan prosedur numerik pada subbab A sampai E. Perbedaan hasil antarlintang menegaskan bahwa koordinat horizon bergantung pada lintang pengamat dan sudut jam.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai deklinasi sebagai ketinggian atau mempertahankan azimut yang sama ketika lintang berubah. Hitung ulang kedua komponen untuk setiap φ dan gunakan deklinasi hanya sebagai masukan khatulistiwa.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 8: Transformasi Balik Koordinat Horizon ke Khatulistiwa</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas transformasi koordinat horizon, yaitu azimut dan tinggi, menjadi deklinasi dan jam sudut, lalu menghubungkan jam sudut dengan asensio rekta melalui waktu sideris lokal. Pembahasan mencakup konvensi tanda, pemeriksaan silang, satuan sudut dan waktu, serta asumsi pengamatan pada bola langit ideal; pengukuran astronomi di bidang datar dan jalur pelayaran lingkaran besar berada di luar cakupan buku ini.</p>
-  <details>
-  <summary><h3>A. Rumus sin δ = sin φ sin a + cos φ cos a cos A</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan dan menggunakan hubungan untuk memperoleh deklinasi δ dari lintang pengamat φ, tinggi benda a, dan azimut A. Konvensi azimut harus dinyatakan agar tanda suku cos A ditafsirkan dengan benar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung δ dari φ, A, dan a dengan kalkulator sudut dalam derajat serta membulatkan hasil secara konsisten. Mahasiswa dapat menjelaskan konvensi azimut yang mendasari persamaan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Gunakan φ sebagai lintang geografis, a sebagai tinggi di atas horizon, dan A sebagai azimut yang diukur dari utara ke timur, dari 0° sampai kurang dari 360°. Hubungan sin δ = sin φ sin a + cos φ cos a cos A diperoleh dari segitiga sferis yang dibentuk zenit, kutub langit, dan benda. Hitung ruas kanan, pastikan nilainya berada pada interval dari −1 sampai 1, lalu terapkan fungsi asin dengan satuan sudut yang sesuai. Hubungan ini merupakan bagian dari transformasi antara koordinat horizon dan khatulistiwa (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>δ adalah deklinasi, sudut benda dari khatulistiwa langit, dengan domain −90° ≤ δ ≤ 90°; φ adalah lintang geografis pengamat, dengan domain −90° ≤ φ ≤ 90°; a adalah tinggi benda, dengan domain −90° ≤ a ≤ 90°; A adalah azimut dari utara ke timur, 0° ≤ A &lt; 360°. Sudut dinyatakan dalam derajat (°), menit busur (′), atau detik busur (″); π radian = 180°. Simbol α menyatakan asensio rekta, λ bujur, dan ω kecepatan sudut; ketiganya bukan variabel dalam rumus ini. Notasi sin, cos, tan, asin, acos, √, dan ² menyatakan fungsi trigonometri, fungsi invers, akar, dan kuadrat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>sin δ = sin φ sin a + cos φ cos a cos A. Langkah: samakan satuan sudut; evaluasi setiap fungsi trigonometri; jumlahkan kedua suku; periksa −1 ≤ sin δ ≤ 1; hitung δ = asin(sin φ sin a + cos φ cos a cos A). Jika hasil akan dipakai pada transformasi berikutnya, simpan presisi internal sebelum pembulatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 30°, a = 30°, A = 60°. sin δ = sin 30° sin 30° + cos 30° cos 30° cos 60° = 0,5 × 0,5 + 0,8660254 × 0,8660254 × 0,5 = 0,625. Maka δ = asin(0,625) = 38,6822° ≈ 38° 40′ 56″. Latihan: hitung δ untuk φ = 45°, a = 20°, dan A = 120°; laporkan hasil dalam derajat dan DMS.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus ini mengasumsikan koordinat horizon dan khatulistiwa merujuk pada bola langit serta arah azimut yang telah ditetapkan. Pengukuran astronomi di bidang datar merupakan cakupan Buku 19, sedangkan lintasan pelayaran lingkaran besar merupakan cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah pemahaman lintang, tinggi, azimut, dan fungsi trigonometri sferis. Nilai δ yang diperoleh menjadi masukan untuk menentukan H pada Subbab B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah memakai azimut yang dihitung dari selatan atau berlawanan arah tanpa mengubah konvensi, sehingga tanda cos A keliru. Periksa definisi azimut dan pastikan nilai masukan asin berada antara −1 dan 1.</p>
-  </details>
-  <details>
-  <summary><h3>B. Rumus cosinus dan sinus sferis untuk memperoleh jam sudut H dari (φ, A, a)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperoleh kedua komponen trigonometri H dari koordinat horizon dan lintang pengamat. Pemakaian pasangan sinus dan cosinus, bukan acos saja, mempertahankan kuadran jam sudut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung sin H dan cos H dari φ, A, a, serta δ yang telah ditentukan, lalu memperoleh H dengan fungsi atan2. Mahasiswa dapat mengidentifikasi kuadran hasil dan menyatakan jam sudut dalam derajat atau jam waktu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dengan azimut A diukur dari utara ke timur, persamaan sin A = −cos δ sin H / cos a memberikan sin H = −cos a sin A / cos δ. Persamaan tinggi sin a = sin φ sin δ + cos φ cos δ cos H memberikan cos H = (sin a − sin φ sin δ) / (cos φ cos δ). Hitung H = atan2(sin H, cos H), kemudian normalkan ke rentang −180° sampai 180°; cara ini menghindari ambiguitas acos. Rumus terkait transformasi koordinat sferis dibahas dalam teks astronomi sferis (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>H adalah jam sudut, yaitu sudut antara meridian pengamat dan lingkaran jam benda; dalam konvensi ini H positif ke barat dan negatif ke timur, dengan rentang utama −180° ≤ H ≤ 180°. φ, A, a, dan δ masing-masing menyatakan lintang geografis, azimut dari utara ke timur, tinggi, dan deklinasi. Sudut dapat dinyatakan dalam °, ′, ″ atau jam waktu; 15° = 1 jam waktu. Fungsi atan2(y, x) menentukan sudut dari tanda kedua komponennya; π radian = 180°. α adalah asensio rekta, λ bujur, dan ω laju sudut; simbol tersebut tidak diperlukan untuk menghitung H.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan δ terlebih dahulu. Hitung s = sin H = −cos a sin A / cos δ dan c = cos H = (sin a − sin φ sin δ) / (cos φ cos δ). Kemudian H = atan2(s, c), dalam derajat, dan ubah ke jam waktu dengan membagi derajat dengan 15° per jam. Jika cos δ atau penyebut rumus c bernilai nol, gunakan relasi yang tidak singular dan tangani kasus kutub secara khusus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gunakan φ = 30°, a = 30°, A = 60°, dan δ = 38,6822° dari Subbab A. Diperoleh cos δ ≈ 0,780625, sin H = −(0,8660254 × 0,8660254) / 0,780625 ≈ −0,960769, dan cos H = (0,5 − 0,5 × 0,625) / (0,8660254 × 0,780625) ≈ 0,27712. Maka H = atan2(−0,960769, 0,27712) ≈ −73,91°, atau sekitar −4 jam 55 menit 38 detik waktu. Latihan: tentukan H untuk φ = 20°, a = 25°, A = 110°; hitung δ terlebih dahulu dan gunakan atan2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan menganggap benda tidak berada pada keadaan singular yang membuat penyebut nol dan menggunakan konvensi H positif ke barat. Subbab ini tidak membahas penentuan posisi melalui pengukuran bidang datar atau perencanaan lintasan pelayaran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai deklinasi hasil Subbab A dan menghasilkan jam sudut untuk Subbab C. Pemahaman kuadran fungsi atan2 menjadi prasyarat penting bagi penentuan arah timur atau barat meridian.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan H = acos(cos H) saja hanya memberi nilai tak bertanda dan dapat menempatkan benda pada sisi meridian yang salah. Gunakan atan2(sin H, cos H), dengan tanda sinus dan cosinus yang dihitung dari konvensi azimut yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>C. Penentuan tanda H (timur atau barat meridian) berdasarkan sin A</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan sisi meridian dari tanda sinus azimut, dengan memperhatikan bahwa hasilnya bergantung pada konvensi azimut dan jam sudut. Kasus benda tepat pada meridian dibedakan dari kasus timur atau barat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menentukan apakah benda berada di timur atau barat meridian dari tanda sin A dan menghubungkannya dengan tanda H. Mahasiswa dapat mengenali keadaan meridian ketika sin A = 0.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk azimut dari utara ke timur dan jam sudut positif ke barat, relasi sin A = −cos δ sin H / cos a menentukan tanda H. Pada kondisi biasa, cos δ dan cos a positif, sehingga sin A positif berarti sin H negatif dan benda berada di timur meridian, dengan H negatif; sin A negatif berarti H positif dan benda berada di barat meridian. Jika sin A = 0, benda berada pada meridian, sehingga H = 0° atau ±180° bergantung pada apakah benda melintasi meridian atas atau bawah. Pemeriksaan tanda merupakan langkah penting dalam penyelesaian koordinat sferis (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tanda H menunjukkan arah dari meridian pengamat: H &lt; 0° berarti timur meridian, sedangkan H &gt; 0° berarti barat meridian, dalam rentang utama −180° ≤ H ≤ 180°. A adalah azimut dari utara ke timur; sin A adalah sinus azimut. δ adalah deklinasi dan a adalah tinggi; kondisi biasa mencakup cos δ &gt; 0 dan cos a &gt; 0. Besaran sudut ditulis dalam °, ′, atau ″, dengan π radian = 180° dan 15° setara satu jam waktu. Simbol φ adalah lintang, α asensio rekta, λ bujur, ω laju sudut; √ dan ² masing-masing berarti akar dan kuadrat, sedangkan ≤, ≥, dan ≠ berarti relasi kurang dari atau sama dengan, lebih dari atau sama dengan, dan tidak sama dengan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sin H = −cos a sin A / cos δ. Untuk kondisi biasa: sin A &gt; 0 mengakibatkan H &lt; 0° (timur meridian); sin A &lt; 0 mengakibatkan H &gt; 0° (barat meridian); sin A = 0 memerlukan pemeriksaan cos H untuk membedakan H = 0° dari H = ±180°. Tetapkan nilai akhir dan kuadrannya dengan H = atan2(sin H, cos H), bukan dari tanda sin A saja jika kondisi mendekati singular.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk A = 60°, sin A = sin 60° = 0,8660254 &gt; 0. Dengan φ = 30°, a = 30°, dan δ = 38,6822°, Subbab B menghasilkan sin H ≈ −0,960769 dan cos H ≈ 0,27712; maka H ≈ −73,91°, sehingga benda berada di timur meridian. Latihan: tentukan sisi meridian dan tanda H untuk φ = 30°, a = 30°, dan A = 300°; hitung sin A serta verifikasi dengan relasi sin H.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aturan tanda berlaku untuk azimut yang diukur dari utara ke timur dan konvensi H positif ke barat, serta perlu kehati-hatian dekat kutub atau titik singular. Subbab ini hanya menentukan orientasi jam sudut, bukan mengukur posisi pada bidang datar atau menghitung rute lingkaran besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah relasi sinus pada Subbab B dan pemahaman rentang azimut 0° sampai kurang dari 360°. H bertanda yang diperoleh dipakai dalam pemeriksaan silang Subbab D dan penentuan asensio rekta pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menyimpulkan arah timur atau barat hanya dari apakah A lebih kecil atau lebih besar dari 180°, tanpa menghitung tanda sin A. Evaluasi sin A dan pertahankan konvensi H positif ke barat secara konsisten.</p>
-  </details>
-  <details>
-  <summary><h3>D. Verifikasi silang hasil (H, δ) dengan transformasi balik ke (A, a)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguji pasangan H dan δ hasil transformasi dengan menghitung kembali tinggi dan azimut. Verifikasi memakai persamaan yang sesuai konvensi serta pemeriksaan kuadran azimut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung kembali a dan A dari φ, H, dan δ, lalu membandingkannya dengan koordinat horizon awal. Mahasiswa dapat mengukur selisih sudut dan menjelaskan sumber ketidakcocokan akibat pembulatan atau konvensi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Hitung sin a = sin φ sin δ + cos φ cos δ cos H, lalu tentukan a = asin(sin a). Untuk azimut, gunakan sin A = −cos δ sin H / cos a dan cos A = (sin δ − sin φ sin a) / (cos φ cos a), kemudian A = atan2(sin A, cos A) yang dinormalkan ke 0° sampai kurang dari 360°. Bandingkan koordinat hasil dengan A dan a awal menggunakan selisih sudut terkecil, bukan selisih aritmetika yang mengabaikan perputaran 360°. Pemeriksaan numerik merupakan praktik kendali hasil dalam astronomi posisi (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Transformasi balik adalah pemetaan dari (φ, H, δ) ke tinggi a dan azimut A. φ adalah lintang pengamat, H jam sudut positif ke barat, δ deklinasi, a tinggi, dan A azimut dari utara ke timur. Hasil azimut dinormalkan dalam 0° ≤ A &lt; 360°; tinggi berada pada −90° ≤ a ≤ 90°. Sudut dinyatakan dalam °, ′, ″ atau jam waktu, dengan 15° = 1 jam waktu dan π radian = 180°. α menyatakan asensio rekta, λ bujur, ω laju sudut; √ dan ² menyatakan akar dan kuadrat, sedangkan ≤, ≥, dan ≠ adalah simbol perbandingan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>sin a = sin φ sin δ + cos φ cos δ cos H; a = asin(sin a). Selanjutnya sA = −cos δ sin H / cos a dan cA = (sin δ − sin φ sin a) / (cos φ cos a); A = atan2(sA, cA), dinormalkan dengan menambahkan 360° jika hasil negatif. Bandingkan A balik dengan A awal melalui ΔA = nilai terkecil antara |A balik − A awal| dan 360° − |A balik − A awal|; bandingkan pula |a balik − a awal|.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gunakan φ = 30°, δ = 38,6822°, dan H = −73,91° dari contoh sebelumnya. Perhitungan balik memberi sin a ≈ 0,5, sehingga a ≈ 30,00°. Selanjutnya sin A ≈ 0,8660 dan cos A ≈ 0,5000; atan2 menghasilkan A ≈ 60,00°. Hasil sesuai dengan koordinat awal dalam batas pembulatan. Latihan: lakukan transformasi balik untuk φ = 20°, δ = 10°, dan H = 30°; laporkan a dan A hingga dua angka desimal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Verifikasi mengasumsikan pasangan masukan dan keluaran memakai kerangka koordinat serta konvensi tanda yang sama. Pemeriksaan ini tidak menggantikan koreksi pengamatan nyata, dan tidak mencakup pengukuran astronomi bidang datar Buku 19 maupun jalur pelayaran lingkaran besar Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah rumus transformasi maju Subbab A–C dan kemampuan memakai atan2. Setelah konsistensi H dan δ dikonfirmasi, Subbab E menghubungkan H dengan waktu sideris lokal untuk memperoleh α.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan lazim adalah memakai acos atau asin tunggal untuk menentukan A sehingga kuadran salah, atau membandingkan azimut 359° dengan 1° sebagai berbeda 358°. Gunakan atan2 dan selisih sudut terkecil yang memperhitungkan siklus 360°.</p>
-  </details>
-  <details>
-  <summary><h3>E. Identifikasi asensio rekta α dari waktu sideris lokal LST dan H</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan jam sudut lokal dengan asensio rekta melalui waktu sideris lokal. Konversi harus menjaga keseragaman satuan waktu dan sudut serta menormalisasi hasil pada satu putaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung α dari LST dan H dengan konvensi H positif ke barat. Mahasiswa dapat mengonversi H antara derajat dan jam waktu serta menormalkan α ke rentang satu hari sideris.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi jam sudut adalah H = LST − α, sehingga α = LST − H. Nyatakan LST dan H dalam satuan yang sama sebelum pengurangan; bila H dalam derajat, ubah menjadi jam waktu dengan membagi 15° per jam. Normalisasikan α ke rentang 0 jam sampai kurang dari 24 jam dengan menambah atau mengurangi 24 jam sesuai kebutuhan. Hubungan ini mengaitkan koordinat ekuatorial dengan waktu sideris setempat (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α adalah asensio rekta, diukur ke arah timur sepanjang khatulistiwa langit, dengan rentang 0 jam ≤ α &lt; 24 jam. LST adalah waktu sideris lokal dalam jam waktu, dan H adalah jam sudut, positif ke barat; hubungan sudut dan waktu ialah 15° = 1 jam waktu. φ adalah lintang, δ deklinasi, A azimut, a tinggi, λ bujur, dan ω laju sudut. Derajat, menit busur, dan detik busur ditulis °, ′, dan ″; π radian = 180°. Simbol sin, cos, tan, asin, acos, √, ², ≤, ≥, dan ≠ memiliki arti trigonometri, akar, kuadrat, serta relasi perbandingan yang lazim.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>H = LST − α, maka α = LST − H. Jika H dinyatakan dalam derajat, tetapkan Hjam = Hderajat / 15°. Hitung α = LST − Hjam, lalu normalkan dengan menambahkan atau mengurangi 24 jam hingga 0 jam ≤ α &lt; 24 jam. Bila LST ditulis dalam jam, menit, dan detik waktu, lakukan pengurangan dalam satuan detik waktu atau bentuk desimal jam tanpa mencampur satuan sudut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: LST = 10 jam 00 menit 00 detik dan H = −60° = −4 jam waktu. Maka α = 10 jam − (−4 jam) = 14 jam, sehingga asensio rekta adalah 14 jam 00 menit 00 detik. Latihan: hitung α jika LST = 2 jam 30 menit 00 detik dan H = +45°; nyatakan hasil dalam jam, menit, dan detik waktu setelah normalisasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hubungan ini mengasumsikan LST dan H merujuk pada lokasi serta saat yang sama, dengan H positif ke barat; koreksi waktu dan model pengamatan di luar hubungan koordinat dasar tidak dibahas di sini. Bab ini tidak mencakup pengukuran astronomi bidang datar Buku 19 atau navigasi lingkaran besar Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah nilai H bertanda yang telah diverifikasi pada Subbab D dan pemahaman konversi 15° per jam. Hasil α melengkapi pasangan koordinat khatulistiwa (α, δ) yang diperoleh melalui Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan tanda yang sering terjadi ialah memakai α = LST + H meskipun H didefinisikan positif ke barat; gunakan α = LST − H. Kesalahan lain adalah mengurangkan derajat langsung dari jam, sehingga ubah H ke jam waktu terlebih dahulu.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 9: Sistem Koordinat Ekliptika dan Kemiringan Sumbu Bumi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan bidang ekliptika, kemiringannya terhadap khatulistiwa langit, koordinat bujur dan lintang ekliptika, serta hubungan geometrisnya dengan titik ekuinoks dan solstis. Pembahasan mencakup transformasi dua arah antara koordinat khatulistiwa dan ekliptika melalui rotasi sferis. Fokusnya ialah posisi sudut benda langit, bukan pengukuran astronomi di bidang datar atau perencanaan jalur pelayaran.</p>
-  <details>
-  <summary><h3>A. Definisi bidang ekliptika dan kemiringan ekliptika ε ≈ 23,4393° (J2000.0)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan bidang ekliptika dan menjelaskan sudut antara bidang tersebut dengan bidang khatulistiwa langit. Nilai kemiringan yang digunakan dinyatakan untuk epok J2000.0.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan hubungan geometris bidang ekliptika dan bidang khatulistiwa langit. Pembaca dapat mengubah nilai kemiringan dari derajat desimal ke derajat-menit-detik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bidang ekliptika adalah bidang orbit rata-rata Bumi mengelilingi Matahari, yang diproyeksikan ke bola langit sebagai lingkaran besar. Kemiringan ekliptika, ε, adalah sudut antara bidang ekliptika dan bidang khatulistiwa langit; untuk J2000.0 nilainya sekitar 23,4393°. Nilai ini setara dengan sekitar 23°26′21,5″, dan nilainya berubah perlahan seiring waktu (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ekliptika ialah lingkaran besar pada bola langit yang terletak pada bidang orbit rata-rata Bumi. Kemiringan ekliptika ε adalah sudut antara bidang ekliptika dan bidang khatulistiwa langit; untuk J2000.0, ε ≈ 23,4393°. Sudut dinyatakan dalam derajat (°), menit busur (′), atau detik busur (″), dengan 1° = 60′ dan 1′ = 60″.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi derajat desimal ke DMS: derajat = bagian bulat nilai; menit = bagian bulat dari 60 kali sisa derajat; detik = 60 kali sisa menit. Untuk ε = 23,4393°, sisa setelah 23° ialah 0,4393°; 0,4393 × 60 = 26,358′; 0,358 × 60 = 21,48″, sehingga ε = 23°26′21,48″.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ubah ε = 23,4393° ke DMS. Bagian bulatnya 23°; sisa 0,4393° × 60 = 26,358′; sisa 0,358′ × 60 = 21,48″. Hasilnya 23°26′21,48″. Latihan: Ubah 23,5° ke DMS.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai ε yang dicantumkan berlaku sebagai pendekatan untuk J2000.0, bukan nilai tetap untuk semua tanggal. Perubahan presisi kemiringan terhadap waktu dan model orbit terperinci berada di luar fokus subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman ε diperlukan untuk mendefinisikan orientasi sumbu koordinat ekliptika pada subbab B. Konsep ini juga menjadi parameter dasar bagi transformasi pada subbab D dan E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap 0,4393° sebagai 0°43,93′; konversi yang benar mengalikan sisa derajat dengan 60. Jangan mencampur menit busur dengan menit waktu.</p>
-  </details>
-  <details>
-  <summary><h3>B. Bujur ekliptika (λ) dan lintang ekliptika (β)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan bujur ekliptika λ dan lintang ekliptika β sebagai pasangan koordinat sudut pada bola langit. Arah acuan dan rentang koordinat dijelaskan agar penentuan posisi dapat dilakukan secara konsisten.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi λ dan β pada suatu posisi langit serta menyatakan rentang koordinatnya. Pembaca dapat membedakan bujur ekliptika dari bujur geografis dan lintang ekliptika dari lintang geografis.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bujur ekliptika λ diukur sepanjang ekliptika dari titik ekuinoks Maret ke arah timur, umumnya dalam rentang 0° hingga kurang dari 360°. Lintang ekliptika β diukur tegak lurus terhadap ekliptika, positif ke arah kutub ekliptika utara dan negatif ke arah kutub selatan. Koordinat ini menggunakan bidang ekliptika sebagai bidang acuan, bukan bidang khatulistiwa langit (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat ekliptika suatu benda langit adalah pasangan (λ, β). Bujur ekliptika λ merupakan sudut pada bidang ekliptika yang dihitung dari titik ekuinoks Maret; lintang ekliptika β merupakan jarak sudut bertanda dari bidang ekliptika. Secara lazim, 0° ≤ λ &lt; 360° dan −90° ≤ β ≤ 90°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan bujur sebagai λ modulo 360° agar hasil berada pada 0° ≤ λ &lt; 360°. Tanda β menentukan sisi bidang: β &gt; 0 menunjukkan belahan utara ekliptika dan β &lt; 0 menunjukkan belahan selatan. Pada bola satuan, koordinat Kartesius terkait ialah x = cosβ cosλ, y = cosβ sinλ, dan z = sinβ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah benda berada pada λ = 135° dan β = −10°. Bujurnya 135° dari ekuinoks Maret ke arah timur, sedangkan lintang negatif menempatkannya 10° di selatan ekliptika. Latihan: Nyatakan posisi dengan λ = 725° dan β = 8° menggunakan rentang baku bujur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Koordinat dalam subbab ini menyatakan arah pada bola langit dan tidak memberikan jarak benda. Pengukuran astronomi di bidang datar merupakan cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab A memberikan bidang acuan dan kemiringan yang diperlukan untuk menafsirkan λ dan β. Subbab C menghubungkan nilai bujur ekliptika dengan ekuinoks dan solstis.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang sering terjadi ialah memberi tanda positif pada lintang di selatan ekliptika atau mengukur λ dari titik yang keliru. Periksa arah kutub ekliptika dan gunakan ekuinoks Maret sebagai titik asal.</p>
-  </details>
-  <details>
-  <summary><h3>C. Titik solstis musim panas, solstis musim dingin, dan ekuinoks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerangkan posisi ekliptika yang bersesuaian dengan solstis musim panas, solstis musim dingin, dan ekuinoks. Hubungan titik-titik tersebut dengan bujur ekliptika dan deklinasi dijadikan acuan untuk membaca koordinat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyebutkan bujur ekliptika empat titik musim utama pada konvensi geosentrik. Pembaca dapat menjelaskan hubungan titik ekuinoks dengan deklinasi nol dan titik solstis dengan deklinasi ekstrem Matahari.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada konvensi bujur ekliptika geosentrik, ekuinoks Maret berada pada λ = 0° dan ekuinoks September pada λ = 180°. Solstis Juni berada pada λ = 90°, sedangkan solstis Desember pada λ = 270°. Untuk Matahari, ekuinoks bersesuaian dengan δ = 0°, sementara solstis bersesuaian dengan deklinasi sekitar +ε atau −ε, bergantung pada solstisnya (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ekuinoks ialah saat Matahari melintasi bidang khatulistiwa langit; solstis ialah saat deklinasi Matahari mencapai nilai utara atau selatan maksimum. Dalam koordinat ekliptika geosentrik, titik ekuinoks Maret dan September masing-masing memiliki λ = 0° dan 180°; solstis Juni dan Desember memiliki λ = 90° dan 270°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pendekatan geosentrik, gunakan δ = asin(sin ε sin λ) dengan ε = 23,4393°. Substitusi λ = 0°, 90°, 180°, dan 270° menghasilkan δ masing-masing 0°, +23,4393°, 0°, dan −23,4393°. Fungsi asin mengembalikan sudut dalam rentang −90° sampai 90°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada solstis Juni, λ = 90°. Maka sin δ = sin 23,4393° × sin 90° = 0,3978, sehingga δ = asin(0,3978) ≈ +23,4393°. Latihan: Hitung deklinasi pendekatan Matahari pada ekuinoks September jika λ = 180° dan ε = 23,4393°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai bujur dan deklinasi di sini merupakan hubungan geometris ideal, bukan prediksi tanggal atau waktu kejadian solstis dan ekuinoks. Efek presesi, nutasi, dan rincian ephemeris tidak dihitung dalam subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Konsep λ pada subbab B menjadi dasar untuk mengenali empat titik musim. Hubungan antara ε dan δ yang diperkenalkan di sini mendukung rumus transformasi koordinat pada subbab D dan E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan solstis Juni dengan bujur 270° dalam konvensi geosentrik yang dipakai di sini; nilainya 90°. Periksa pula tanda deklinasi: solstis Juni utara positif dan solstis Desember selatan negatif.</p>
-  </details>
-  <details>
-  <summary><h3>D. Transformasi koordinat khatulistiwa (α, δ) ke ekliptika (λ, β)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan transformasi dari asensio rekta α dan deklinasi δ ke bujur λ dan lintang β ekliptika. Rumus diturunkan sebagai rotasi sumbu dengan sudut ε dan prosedurnya mempertahankan kuadran koordinat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung λ dan β dari α dan δ dengan kemiringan ekliptika yang diketahui. Pembaca dapat memilih kuadran bujur secara benar menggunakan fungsi atan2.</p>
-  <h4>Poin bahasan</h4>
-  <p>Transformasi dilakukan dengan merotasi sumbu koordinat terhadap garis perpotongan bidang khatulistiwa dan ekliptika sebesar ε. Komponen lintang memenuhi sin β = sin δ cos ε − cos δ sin ε sin α. Bujur dihitung dengan λ = atan2(sin α cos ε + tan δ sin ε, cos α), lalu dinormalkan ke rentang 0° hingga kurang dari 360° (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α adalah asensio rekta yang diukur dari ekuinoks Maret ke arah timur, lazimnya dalam jam waktu; δ adalah deklinasi dari khatulistiwa langit; λ dan β adalah bujur serta lintang ekliptika. Untuk rumus, sudut dapat dimasukkan dalam derajat dengan fungsi trigonometri konsisten, dan ε adalah kemiringan ekliptika.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Samakan satuan sudut terlebih dahulu: 1 jam waktu = 15° dan α dalam jam dikalikan 15° untuk memperoleh derajat. Hitung β = asin(sin δ cos ε − cos δ sin ε sin α). Hitung λ = atan2(sin α cos ε + tan δ sin ε, cos α), kemudian tambahkan 360° jika hasil negatif; atan2 memilih kuadran berdasarkan kedua argumennya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ambil α = 0°, δ = 0°, dan ε = 23,4393°. sin β = 0 × cos ε − 1 × sin ε × 0 = 0, sehingga β = asin(0) = 0°. λ = atan2(0, 1) = 0°. Hasilnya (λ, β) = (0°, 0°). Latihan: Transformasikan α = 6 jam dan δ = 0° dengan ε = 23,4393°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Transformasi menganggap koordinat sudut merujuk pada kerangka dan epok yang sama serta menggunakan ε yang sesuai. Perhitungan ini tidak menentukan jarak benda atau koreksi posisi presisi seperti refraksi atmosfer.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab A menyediakan nilai ε, sedangkan subbab B menetapkan makna λ dan β. Subbab E menggunakan geometri rotasi yang sama untuk melakukan transformasi balik.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan α dalam jam langsung ke fungsi sinus tanpa mengubahnya ke derajat menimbulkan hasil salah karena 1 jam waktu = 15°. Penggunaan arctan biasa juga dapat kehilangan kuadran; gunakan atan2.</p>
-  </details>
-  <details>
-  <summary><h3>E. Transformasi balik ekliptika (λ, β) ke khatulistiwa (α, δ)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membalik transformasi sebelumnya, dari bujur λ dan lintang β ekliptika ke asensio rekta α dan deklinasi δ. Prosedur menekankan penanganan kuadran asensio rekta serta konversi hasilnya ke jam waktu bila diperlukan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memperoleh α dan δ dari λ dan β dengan nilai ε yang ditentukan. Pembaca dapat menormalkan α ke satu lingkaran penuh dan mengubahnya dari derajat menjadi jam waktu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Transformasi balik memakai rotasi dengan kemiringan ε yang sama, tetapi arah rotasinya berlawanan. Deklinasi diperoleh dari sin δ = sin β cos ε + cos β sin ε sin λ. Asensio rekta dihitung dengan α = atan2(sin λ cos ε − tan β sin ε, cos λ), kemudian dinormalkan dan, bila perlu, dibagi 15 untuk dinyatakan dalam jam waktu (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α ialah asensio rekta, δ ialah deklinasi, λ ialah bujur ekliptika, β ialah lintang ekliptika, dan ε ialah kemiringan ekliptika. Sudut hasil α dapat dinyatakan pada rentang 0° ≤ α &lt; 360° atau setara dengan 0 jam ≤ α &lt; 24 jam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung δ = asin(sin β cos ε + cos β sin ε sin λ). Hitung α = atan2(sin λ cos ε − tan β sin ε, cos λ), lalu normalkan ke 0° ≤ α &lt; 360°. Konversi ke jam waktu dengan αjam = αderajat ÷ 15; menit dan detik waktu diperoleh dari bagian pecahan jam dengan pengalian berturut-turut 60.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk λ = 180°, β = 0°, dan ε = 23,4393°, sin δ = 0 + 1 × sin ε × sin 180° = 0, sehingga δ = 0°. α = atan2(0, −1) = 180° = 12 jam. Hasilnya α = 12 jam dan δ = 0°. Latihan: Transformasikan λ = 90°, β = 0° dengan ε = 23,4393°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus ini berlaku untuk koordinat sudut yang dinyatakan pada kerangka dan epok konsisten, dengan ε yang bersesuaian. Jalur pelayaran lingkaran besar bukan bagian cakupan buku ini dan dibahas dalam Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab D memberikan transformasi maju yang dapat dipakai untuk memeriksa hasil balik. Setelah menguasai kedua arah transformasi, pembaca dapat membandingkan posisi benda dalam kerangka koordinat yang sesuai.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menafsirkan α = 180° sebagai 180 jam; pembagian dengan 15 menghasilkan 12 jam. Pastikan argumen atan2 ditulis dengan urutan yang benar dan sudut hasil dinormalkan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 10: Sistem Koordinat Galaktik dan Transformasi Antar-Sistem</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan koordinat galaktik sebagai kerangka untuk menyatakan posisi benda langit terhadap bidang dan pusat Bima Sakti, lalu menghubungkannya dengan koordinat khatulistiwa melalui geometri bola. Pembahasan mencakup letak kutub galaktik pada J2000.0, rotasi bola, dan penerapan untuk membaca distribusi bintang. Bab ini tidak membahas teknik pengukuran astronomi di bidang datar maupun jalur pelayaran lingkaran besar.</p>
-  <details>
-  <summary><h3>A. Bidang galaksi Bima Sakti, bujur galaktik (l), dan lintang galaktik (b)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bidang galaksi sebagai bidang acuan koordinat galaktik serta makna bujur dan lintang galaktik. Konvensi sudut dan arah pengukuran digunakan untuk membaca posisi benda langit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan arti l dan b serta mengidentifikasi posisi benda yang berada pada bidang galaksi. Pembaca juga dapat menyatakan arah posisi dalam komponen Kartesius pada bola satuan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bidang galaksi menjadi bidang acuan, sedangkan titik perpotongannya dengan bola langit membentuk lingkaran besar yang disebut ekuator galaktik. Bujur galaktik l diukur sepanjang ekuator galaktik dari arah pusat galaksi, umumnya dalam rentang 0° hingga 360°; lintang galaktik b diukur dari ekuator galaktik, dengan nilai positif ke kutub utara galaktik dan negatif ke kutub selatan. Posisi pada bidang galaksi memiliki b = 0°, sedangkan kutub galaktik memiliki |b| = 90°. Untuk vektor satuan dengan sumbu x menuju l = 0°, komponen koordinatnya adalah (cos b cos l, cos b sin l, sin b) (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat galaktik menyatakan arah benda langit dengan pasangan (l, b), dengan l sebagai bujur galaktik dan b sebagai lintang galaktik. Domain baku ialah 0° ≤ l &lt; 360° dan −90° ≤ b ≤ +90°; sudut dinyatakan dalam derajat (°), menit busur (′), atau detik busur (″). Pada bola satuan, x = cos b cos l, y = cos b sin l, dan z = sin b; π radian = 180°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk mengubah (l, b) menjadi komponen vektor satuan, hitung x = cos b cos l, y = cos b sin l, dan z = sin b. Langkahnya: pastikan kalkulator memakai derajat, evaluasi cos b, lalu hitung masing-masing komponen; periksa x² + y² + z² = 1. Untuk kembali dari komponen, gunakan l = atan2(y, x) yang dinormalkan ke rentang 0° ≤ l &lt; 360° dan b = asin(z).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk l = 30° dan b = 10°, cos 10° = 0,9848, sin 30° = 0,5000, dan cos 30° = 0,8660. Maka x = 0,9848 × 0,8660 = 0,8529, y = 0,9848 × 0,5000 = 0,4924, dan z = 0,1736; pemeriksaan x² + y² + z² ≈ 1,0000. Latihan: tentukan x, y, dan z untuk l = 120° dan b = −20°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas penetapan dan interpretasi koordinat galaktik pada bola langit, bukan pengukuran jarak benda dari Matahari atau pemetaan bidang datar. Penggunaan koordinat ini untuk mengkaji sebaran bintang dibahas pada subbab D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pembaca perlu memahami sudut pada bola dan makna koordinat sudut sebelum menggunakan sistem ini. Definisi l dan b menjadi landasan untuk memahami posisi kutub galaktik pada subbab B dan rotasi antar-sistem pada subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap b sebagai jarak sudut dari pusat galaksi; b sebenarnya diukur dari bidang galaksi. Periksa tanda b dan pastikan kalkulator menggunakan derajat, bukan radian.</p>
-  </details>
-  <details>
-  <summary><h3>B. Posisi kutub utara galaktik pada koordinat J2000.0</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan koordinat ekuatorial kutub utara galaktik dalam kerangka J2000.0 dan menunjukkan cara membaca serta mengonversinya. Posisi tersebut menjadi acuan orientasi koordinat galaktik terhadap koordinat khatulistiwa.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengubah koordinat asensio rekta kutub galaktik dari jam-menit-detik menjadi derajat. Pembaca juga dapat menyatakan deklinasinya dalam derajat desimal dan menjelaskan fungsi kedua koordinat itu dalam transformasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kutub utara galaktik pada kerangka ekuatorial J2000.0 berada pada αₚ = 12ʰ 51ᵐ 26,28ˢ dan δₚ = +27° 07′ 42,0″, dengan pembulatan yang lazim digunakan. Konversi asensio rekta memakai 24ʰ = 360°, sehingga satu jam waktu setara dengan 15°; menit dan detik waktu harus dibagi 60 dan 3.600 sebelum dikalikan 15°. Koordinat kutub menetapkan orientasi sumbu galaktik relatif terhadap sumbu khatulistiwa, tetapi nilai numerik transformasi lengkap juga memerlukan arah pusat galaksi atau sudut asal bujur galaktik (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>J2000.0 adalah epocha acuan koordinat ekuatorial pada 1 Januari 2000, pukul 12 waktu dinamik. Asensio rekta α diukur sepanjang ekuator langit ke arah timur dari titik Aries, sedangkan deklinasi δ diukur dari ekuator langit; αₚ dan δₚ menyatakan posisi kutub utara galaktik. Asensio rekta dapat ditulis dalam jam (ʰ), menit waktu (ᵐ), dan detik waktu (ˢ), atau dalam derajat, dengan 1ʰ = 15°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi asensio rekta: α(°) = 15° × (h + m/60 + s/3.600). Konversi deklinasi: δ(°) = tanda × (d + m′/60 + s″/3.600). Masukkan komponen waktu dan busur secara terpisah, pertahankan tanda deklinasi, lalu bulatkan hanya pada hasil akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: αₚ = 12ʰ 51ᵐ 26,28ˢ. Dalam jam desimal, αₚ = 12 + 51/60 + 26,28/3.600 = 12,8573ʰ; dalam derajat, αₚ = 12,8573 × 15° = 192,8595°. Untuk δₚ = +27° 07′ 42,0″, δₚ = 27 + 7/60 + 42/3.600 = +27,1283°. Latihan: ubah α = 18ʰ 20ᵐ 00ˢ dan δ = −30° 15′ 00″ ke derajat desimal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai koordinat yang diberikan mengacu pada J2000.0 dan dapat berbeda sedikit jika memakai pembulatan atau realisasi kerangka lain. Perubahan koordinat akibat presesi untuk epocha lain berada di luar fokus perhitungan dasar bab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Konversi jam ke derajat dan pembacaan koordinat ekuatorial merupakan prasyarat untuk memakai posisi kutub sebagai parameter rotasi. Subbab C menggunakan orientasi ini dalam segitiga sferis kutub langit–kutub galaktik–bintang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengalikan nilai jam desimal dengan 360° atau memperlakukan menit waktu sebagai menit busur. Gunakan faktor 15° per jam dan konversikan menit serta detik waktu dengan penyebut 60 dan 3.600.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konsep rotasi bola melalui segitiga sferis kutub langit–kutub galaktik–bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan geometris antara koordinat khatulistiwa dan galaktik menggunakan segitiga sferis yang dibentuk oleh kutub langit, kutub galaktik, dan bintang. Persamaan kosinus sferis dan aturan kuadran menjadi dasar penentuan lintang galaktik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi sisi dan sudut segitiga sferis yang diperlukan untuk transformasi. Pembaca dapat menghitung jarak sudut dari kutub galaktik dan menghubungkannya dengan lintang galaktik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada segitiga sferis tersebut, jarak sudut antara kutub langit utara dan bintang adalah 90° − δ, sedangkan jarak antara kutub langit utara dan kutub galaktik adalah 90° − δₚ. Selisih asensio rekta bintang dan kutub galaktik, α − αₚ, merupakan sudut di antara kedua meridian yang bertemu di kutub langit. Hukum kosinus sferis memberi sin b = sin δ sin δₚ + cos δ cos δₚ cos(α − αₚ); penentuan bujur galaktik memerlukan pula orientasi lingkaran besar dan fungsi atan2 agar kuadrannya benar (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Segitiga sferis adalah bangun pada permukaan bola yang sisinya merupakan busur lingkaran besar. Dalam notasi ini α dan δ adalah asensio rekta serta deklinasi bintang, αₚ dan δₚ adalah koordinat kutub utara galaktik, dan b adalah lintang galaktik. Jarak sudut dari kutub galaktik ke bintang ialah 90° − b; semua sudut dalam persamaan trigonometri harus memakai satuan yang konsisten.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung lintang galaktik dengan b = asin[sin δ sin δₚ + cos δ cos δₚ cos(α − αₚ)]. Untuk bujur, tetapkan A = cos δ sin(α − αₚ) dan B = sin δ cos δₚ − cos δ sin δₚ cos(α − αₚ); kemudian tentukan l dari fungsi atan2(A, B), tambahkan atau kurangi 360° agar hasil berada pada 0° ≤ l &lt; 360°, dan terapkan orientasi bujur yang telah ditetapkan untuk sistem galaktik. Verifikasi lintang dengan persamaan kosinus dan tangani kasus dekat kutub secara khusus karena bujur tidak terdefinisi tepat di kutub.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk kutub galaktik J2000.0 dengan δₚ = +27,1283°, jarak sudutnya dari kutub langit utara adalah 90° − 27,1283° = 62,8717°. Pemeriksaan trigonometri: sin 27,1283° ≈ 0,45598, sehingga cos(62,8717°) = sin 27,1283° ≈ 0,45598; hasil ini sesuai dengan identitas cos(90° − x) = sin x. Latihan: hitung jarak sudut dari kutub langit utara untuk kutub dengan δₚ = +30° 00′ 00″.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan ini menjelaskan transformasi arah pada bola langit, bukan transformasi jarak atau kecepatan benda. Pemakaian koordinat untuk menghitung posisi benda pada waktu pengamatan tetap memerlukan model gerak dan data waktu yang sesuai.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman koordinat kutub pada subbab B dan konvensi l serta b pada subbab A diperlukan untuk menafsirkan persamaan. Hasil transformasi menjadi dasar penggunaan koordinat galaktik untuk analisis distribusi bintang pada subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai tanda αₚ − α sebagai pengganti α − αₚ tanpa mengubah tanda komponen terkait, atau memakai arctan biasa yang kehilangan kuadran. Gunakan definisi sudut yang konsisten dan fungsi atan2, lalu normalkan l ke rentang yang ditetapkan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Pemanfaatan koordinat galaktik dalam studi struktur distribusi bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerangkan bagaimana l dan b membantu mengelompokkan serta membandingkan arah pandang dalam kajian struktur Bima Sakti. Fokusnya ialah interpretasi distribusi sudut, bukan penentuan jarak tiga dimensi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa sebaran bintang terhadap b memuat informasi tentang struktur bidang galaksi. Pembaca dapat menghitung kerapatan hitungan sederhana pada suatu wilayah sudut dan menyebutkan batas interpretasinya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Koordinat galaktik memudahkan pemisahan arah dekat bidang galaksi dari arah menuju kutub, sehingga distribusi jumlah bintang terhadap b dapat digunakan untuk mengkaji konsentrasi pada bidang dan penyebaran ke arah vertikal. Perbandingan jumlah objek menurut l dapat membantu menelusuri perubahan sebaran sepanjang bidang galaksi, sementara perbandingan menurut b menyoroti struktur tegak lurus bidang. Hitungan pada suatu petak sudut harus dibandingkan dengan luas sudut dan kelengkapan survei; serapan debu, batas terang, serta seleksi pengamatan dapat mengubah jumlah teramati (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Distribusi sudut adalah sebaran arah objek yang dinyatakan melalui l dan b tanpa menyertakan jarak. Kerapatan hitungan sederhana Σₙ didefinisikan sebagai jumlah objek N dibagi luas petak Ω, dengan satuan objek per derajat persegi jika Ω dinyatakan dalam derajat persegi. Distribusi sudut tidak identik dengan kerapatan ruang tiga dimensi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk petak pengamatan, hitung Σₙ = N/Ω. Langkah operasional: tentukan batas l dan b, hitung jumlah objek di dalam petak, tentukan luas sudut petak dengan geometri yang sesuai, lalu bagi N dengan Ω; bandingkan petak hanya setelah memperhitungkan perbedaan kelengkapan dan seleksi data.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sebuah petak dengan luas 20 derajat persegi memuat 240 bintang terpilih. Kerapatan hitungannya Σₙ = 240/20 = 12 bintang per derajat persegi; nilai ini menyatakan jumlah teramati per luas sudut, bukan kerapatan ruang. Latihan: petak lain seluas 15 derajat persegi memuat 135 bintang; hitung kerapatan hitungannya dalam bintang per derajat persegi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan dibatasi pada interpretasi distribusi arah dan hitungan per luas sudut; penentuan struktur tiga dimensi memerlukan jarak dan koreksi seleksi yang tidak dibahas di sini. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan koordinat dan transformasi yang dibahas pada subbab A–C. Perbandingan karakter empat sistem koordinat langit pada subbab E membantu menentukan kerangka paling sesuai untuk menyajikan data.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konsep yang umum ialah menyamakan jumlah bintang per petak dengan kerapatan ruang tanpa memperhitungkan jarak dan kelengkapan survei. Nyatakan satuan hasil secara eksplisit dan batasi kesimpulan pada distribusi sudut jika jarak tidak tersedia.</p>
-  </details>
-  <details>
-  <summary><h3>E. Ringkasan perbandingan empat sistem koordinat langit utama</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkum sistem horizon, khatulistiwa, ekliptika, dan galaktik berdasarkan bidang acuan, titik asal, serta koordinat yang digunakan. Perbandingan menekankan pemilihan kerangka yang sesuai dengan masalah astronomi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyebutkan pasangan koordinat dan bidang acuan untuk keempat sistem. Pembaca dapat memilih sistem yang sesuai untuk menyatakan posisi terhadap horizon lokal, ekuator langit, ekliptika, atau bidang galaksi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sistem horizon memakai azimut dan ketinggian terhadap horizon pengamat; azimut bergantung pada konvensi arah asal yang digunakan. Sistem khatulistiwa memakai asensio rekta α dan deklinasi δ terhadap ekuator langit serta titik Aries. Sistem ekliptika memakai bujur dan lintang ekliptika terhadap bidang orbit tampak Matahari, sedangkan sistem galaktik memakai l dan b terhadap bidang Bima Sakti. Pemilihan sistem mengikuti kebutuhan: horizon untuk arah lokal, khatulistiwa untuk katalog dan gerak harian, ekliptika untuk geometri tata surya, dan galaktik untuk struktur Bima Sakti (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Empat sistem koordinat langit utama dalam bab ini ialah horizon (azimut A dan ketinggian h), khatulistiwa (asensio rekta α dan deklinasi δ), ekliptika (bujur λ dan lintang β), serta galaktik (bujur l dan lintang b). Masing-masing menetapkan bidang acuan dan titik asal berbeda; koordinat sudut dinyatakan dalam derajat atau, untuk α, dapat dinyatakan dalam jam waktu dengan 24ʰ = 360°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi sudut waktu ke sudut derajat mengikuti θ(°) = 15° × θ(ʰ); sebaliknya θ(ʰ) = θ(°)/15°. Prosedur pemilihan kerangka: identifikasi bidang atau acuan yang relevan, tentukan apakah koordinat harus merujuk pada pengamat atau kerangka langit, lalu gunakan pasangan koordinat sistem tersebut; transformasi numerik antar-sistem memerlukan orientasi kedua kerangka dan waktu atau epocha yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selang asensio rekta 3ʰ dikonversi menjadi sudut ekuivalen 3 × 15° = 45°; perhitungan ini mengubah satuan sudut waktu, bukan menyatakan bahwa asensio rekta sama dengan azimut lokal. Latihan: ubah sudut ekuivalen 7ʰ 20ᵐ menjadi derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perbandingan ini merangkum fungsi serta acuan sistem, bukan prosedur lengkap transformasi horizon yang memerlukan lintang pengamat dan waktu sideris. Jalur pelayaran lingkaran besar merupakan cakupan Buku 23 dan tidak dibahas dalam bab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman subbab A–D diperlukan untuk mengenali alasan penggunaan sistem galaktik dan hubungannya dengan koordinat khatulistiwa. Rangkuman ini menghubungkan transformasi bola dalam Bab 10 dengan perhitungan posisi benda langit pada bab-bab berikutnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap pasangan koordinat dari dua sistem berbeda dapat dibandingkan langsung tanpa rotasi kerangka. Sebelum menghitung, tetapkan bidang acuan, titik asal, konvensi arah, dan epocha setiap koordinat.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 11: Waktu Sideris, Waktu Matahari, dan Hubungan Jam Sudut</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan ukuran waktu yang menghubungkan rotasi Bumi, posisi titik Aries, dan posisi semu Matahari dengan koordinat ekuatorial serta jam sudut benda langit. Pembahasan mencakup waktu sideris lokal dan Greenwich, waktu matahari rata-rata, zona waktu, serta konversi selang waktu. Pengukuran astronomi pada bidang datar dan jalur pelayaran lingkaran besar berada di luar cakupan buku ini.</p>
-  <details>
-  <summary><h3>A. Definisi hari sideris (≈ 23j 56m 4,09d) dan waktu sideris lokal (LST)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan hari sideris dari hari matahari rata-rata dan menjelaskan cara membaca waktu sideris lokal sebagai ukuran posisi rotasi Bumi terhadap titik Aries. Fokusnya adalah definisi dan interpretasi waktu, bukan penentuan posisi melalui pengamatan instrumen.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan panjang hari sideris dalam jam, menit, dan detik serta membedakan waktu sideris lokal dari waktu matahari. Pembaca juga dapat menjelaskan hubungan konseptual waktu sideris lokal dengan meridian pengamat dan titik Aries.</p>
-  <h4>Poin bahasan</h4>
-  <p>Hari sideris adalah selang antara dua kali lintas berturut-turut titik Aries pada meridian lokal yang sama; nilainya kira-kira 23j 56m 4,09d waktu matahari rata-rata. Waktu sideris lokal (LST) menyatakan sudut jam titik Aries di meridian pengamat dan biasanya dinyatakan dalam jam, menit, dan detik waktu. Karena titik Aries bergeser ke arah barat relatif terhadap pengamat akibat revolusi Bumi, satu putaran sideris lebih singkat daripada satu hari matahari rata-rata (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hari sideris adalah durasi satu putaran rotasi Bumi relatif terhadap titik Aries, dengan nilai pendekatan 23j 56m 4,09d. LST adalah waktu sideris pada meridian pengamat, setara dengan sudut jam titik Aries; satuan waktu sideris memakai 24j untuk satu putaran 360°, sehingga 1j = 15° dan 1m waktu = 15′ sudut. Nilai LST dibatasi pada 0j ≤ LST &lt; 24j.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Panjang hari sideris ≈ 23j + 56m + 4,09d. Untuk mengubah waktu sideris menjadi sudut ekuivalen, kalikan jam dengan 15° per jam; misalnya 6j = 90°. LST dibaca sebagai koordinat waktu titik Aries pada meridian setempat, bukan sebagai jam sipil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 23j 56m 4,09d = 23 + 56/60 + 4,09/3600 = 23,934469j waktu matahari rata-rata. Selisih terhadap 24j adalah 24 − 23,934469 = 0,065531j = 3m 55,91d. Jadi hari sideris lebih pendek sekitar 3m 55,91d daripada hari matahari rata-rata. Latihan: Nyatakan 12j waktu sideris sebagai sudut dalam derajat dan tentukan berapa jam lagi hingga 24j jika LST sekarang 19j 35m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai panjang hari sideris yang diberikan merupakan pendekatan untuk pengenalan konsep, bukan model presisi bagi perubahan rotasi Bumi. Penentuan astronomi berbasis pengukuran pada bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman LST menjadi prasyarat untuk menghubungkan waktu sideris dengan sudut jam dan asensio rekta pada Subbab B. Konsep ini juga digunakan ketika waktu sideris dinyatakan terhadap meridian Greenwich pada Subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan hari sideris dengan 24j waktu matahari rata-rata; selisihnya mendekati 3m 56d. Hindari pula memperlakukan LST sebagai waktu sipil yang langsung dibaca dari jam zona.</p>
-  </details>
-  <details>
-  <summary><h3>B. Persamaan fundamental jam sudut LHA = LST − α</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan hubungan antara waktu sideris lokal, asensio rekta, dan jam sudut lokal. Perhatian diberikan pada konsistensi satuan, arah tanda, serta pembungkusan hasil ke rentang satu putaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung jam sudut lokal (LHA) dari LST dan asensio rekta (α) yang dinyatakan dalam satuan waktu atau sudut ekuivalen. Pembaca dapat menentukan apakah hasil perlu ditambah atau dikurangi satu putaran agar berada dalam rentang 0j sampai kurang dari 24j.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jam sudut lokal suatu benda langit diperoleh dari selisih waktu sideris lokal dan asensio rekta benda tersebut. Persamaan fundamentalnya adalah LHA = LST − α, dengan semua besaran terlebih dahulu dinyatakan dalam satuan yang serasi. Hasil negatif ditambah 24j, sedangkan hasil 24j atau lebih dikurangi kelipatan 24j; tanda ini mengikuti konvensi jam sudut yang bertambah ke arah barat dari meridian (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>LHA adalah jam sudut lokal, yakni sudut antara meridian pengamat dan lingkaran jam benda langit, positif ke arah barat dalam konvensi yang digunakan di sini. LST adalah waktu sideris lokal dan α adalah asensio rekta, keduanya dapat dinyatakan dalam jam waktu dengan 24j = 360°. Domain hasil yang dinormalisasi adalah 0j ≤ LHA &lt; 24j.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>LHA = LST − α. Jika LST dan α dalam jam waktu, kurangi langsung lalu normalisasi modulo 24j; jika dinyatakan dalam derajat, gunakan 360° sebagai satu putaran. Untuk konversi, sudut dalam derajat = 15° × nilai dalam jam waktu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: LST = 8j 20m dan α = 5j 45m. Pengurangan memberi LHA = 2j 35m, setara dengan 2 × 15° + 35 × 15′ = 38° 45′. Hasil sudah berada dalam rentang 0j hingga kurang dari 24j. Latihan: Jika LST = 3j 10m dan α = 7j 25m, hitung LHA dalam jam dan derajat setelah normalisasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan ini memakai koordinat ekuatorial dan konvensi jam sudut positif ke barat; persamaan ini bukan rumus untuk menghitung ketinggian atau azimut. Perhitungan lengkap posisi benda langit dengan koordinat horizon dibahas pada bagian lain buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab A menyediakan makna LST, sedangkan α berasal dari koordinat ekuatorial benda langit. Hubungan ini menjadi dasar penggunaan GMST dan koreksi bujur pada Subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah mengurangkan besaran yang satu dalam jam dan yang lain dalam derajat tanpa konversi. Periksa juga tanda dan normalisasi modulo 24j agar jam sudut negatif tidak keliru dilaporkan.</p>
-  </details>
-  <details>
-  <summary><h3>C. Greenwich Mean Sidereal Time (GMST) dan koreksi bujur pengamat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas GMST sebagai waktu sideris pada meridian Greenwich serta cara memperoleh LST dengan koreksi bujur geografis. Konvensi bujur timur positif dan bujur barat negatif dinyatakan secara eksplisit agar tanda koreksi tidak tertukar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung LST dari GMST dan bujur pengamat, kemudian menormalkan hasil ke rentang satu hari sideris. Pembaca dapat menjelaskan mengapa bujur timur menambah waktu sideris lokal dan bujur barat menguranginya.</p>
-  <h4>Poin bahasan</h4>
-  <p>GMST adalah waktu sideris rata-rata yang dirujuk pada meridian Greenwich. Untuk bujur λ bertanda positif ke timur, LST = GMST + λ dalam satuan sudut, atau LST = GMST + λ/15° dalam satuan jam waktu. Hasil harus dinormalisasi ke satu putaran 360° atau 24j; hubungan ini mengandaikan bahwa GMST dan LST merujuk pada saat yang sama (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>GMST adalah sudut jam titik Aries pada meridian Greenwich, dinyatakan sebagai waktu sideris atau sudut. λ adalah bujur geografis pengamat, positif ke timur dan negatif ke barat, dengan domain −180° ≤ λ ≤ 180°. LST adalah waktu sideris lokal pengamat; konversi sudut-waktu memakai 15° = 1j.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Dalam satuan sudut: LST = GMST + λ. Dalam satuan jam: LST = GMST + λ/15° per jam. Normalisasikan dengan menambah atau mengurangi 24j sampai 0j ≤ LST &lt; 24j; untuk λ barat, masukkan λ sebagai nilai negatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: GMST = 10j 00m dan bujur pengamat λ = 75° timur. Koreksi bujur = 75°/15° per jam = 5j, sehingga LST = 10j + 5j = 15j 00m. Latihan: GMST = 22j 40m dan bujur pengamat 30° barat; hitung LST dalam jam dan menit setelah normalisasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus koreksi bujur mengubah acuan meridian, bukan mengubah GMST menjadi waktu zona sipil. Penentuan GMST presisi dari tanggal dan saat pengamatan memerlukan prosedur astronomis yang sesuai dengan skala waktu dan tingkat ketelitian yang dikehendaki.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai definisi LST dari Subbab A dan mendukung perhitungan LHA pada Subbab B. Pembedaan antara waktu sideris dan waktu sipil kemudian diperjelas melalui waktu matahari rata-rata dan zona waktu pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menambahkan nilai bujur barat sebagai nilai positif; gunakan tanda negatif sesuai konvensi. Pastikan konversi bujur ke jam memakai 15° per jam, bukan 15 jam per derajat.</p>
-  </details>
-  <details>
-  <summary><h3>D. Waktu matahari rata-rata, waktu lokal rata-rata, dan zona waktu standar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan waktu matahari rata-rata, waktu lokal rata-rata, dan waktu standar yang digunakan dalam kehidupan sipil. Fokusnya adalah hubungan bujur dengan waktu lokal rata-rata serta peran zona waktu sebagai aturan administratif.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan ketiga skala waktu berdasarkan acuan dan penggunaannya. Pembaca dapat menghitung waktu lokal rata-rata dari waktu Greenwich dengan koreksi bujur dan menjelaskan mengapa waktu standar tidak selalu sama dengan waktu lokal rata-rata.</p>
-  <h4>Poin bahasan</h4>
-  <p>Waktu matahari rata-rata memakai Matahari rata-rata khayal yang bergerak seragam sepanjang ekuator langit sebagai acuan, sehingga panjang hari rata-ratanya didefinisikan 24 jam. Waktu lokal rata-rata mengikuti meridian setempat dan berbeda dari waktu Greenwich menurut bujur, dengan kira-kira 4 menit per derajat. Zona waktu standar menetapkan waktu sipil bersama untuk suatu wilayah dan dapat berbeda dari waktu lokal rata-rata karena batas administratif atau ketentuan musim (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Waktu matahari rata-rata adalah ukuran waktu berdasarkan gerak seragam Matahari rata-rata; waktu lokal rata-rata adalah waktu tersebut pada meridian geografis pengamat. Waktu standar adalah waktu sipil yang ditetapkan bagi zona tertentu, biasanya dinyatakan sebagai selisih dari UTC. Jika λ positif ke timur, waktu lokal rata-rata mendahului waktu Greenwich sebesar λ/15° jam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu lokal rata-rata = waktu Greenwich rata-rata + λ/15° jam, dengan λ dalam derajat bertanda positif ke timur. Koreksi waktu bujur dapat dihitung sebagai 4 menit × λ dalam derajat. Waktu standar = UTC + ofset zona yang ditetapkan; ofset zona tidak harus sama dengan λ/15° jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada bujur 30° timur, koreksi waktu lokal rata-rata = 30 × 4 menit = 120 menit = 2 jam. Jika waktu Greenwich rata-rata 12.00, waktu lokal rata-rata adalah 14.00. Apabila wilayah itu memakai zona UTC+2 dan UTC saat itu 12.00, waktu standarnya juga 14.00, tetapi kesamaan ini terjadi karena ofset zona tersebut cocok dengan bujur contoh. Latihan: Pada bujur 45° barat, jika waktu Greenwich rata-rata 18.30, hitung waktu lokal rata-rata.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan membatasi diri pada hubungan waktu rata-rata, bujur, dan zona standar; waktu matahari tampak serta koreksi persamaan waktu tidak dihitung. Aturan penetapan zona waktu adalah administratif dan tidak diturunkan hanya dari posisi astronomis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab C membahas koreksi bujur untuk waktu sideris, sedangkan subbab ini menerapkan gagasan koreksi bujur pada waktu matahari rata-rata. Pembedaan kedua jenis waktu diperlukan sebelum memakai faktor konversi selang pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang sering terjadi adalah menganggap zona waktu standar selalu sama dengan waktu lokal rata-rata. Hindari kekeliruan tanda dengan mengingat bahwa bujur timur memiliki waktu lokal rata-rata lebih dahulu daripada Greenwich.</p>
-  </details>
-  <details>
-  <summary><h3>E. Konversi selang waktu matahari ke selang waktu sideris dengan faktor 1,0027379</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan faktor konversi praktis antara selang waktu matahari rata-rata dan selang waktu sideris. Langkah hitung menunjukkan penggunaan faktor, penafsiran satuan, serta perubahan pecahan jam menjadi menit dan detik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengubah selang waktu matahari rata-rata menjadi selang waktu sideris dengan faktor 1,0027379. Pembaca dapat mengubah hasil desimal dalam jam menjadi jam, menit, dan detik serta mempertahankan ketelitian yang sesuai.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karena hari sideris lebih pendek daripada hari matahari rata-rata, selang waktu sideris yang bersesuaian sedikit lebih panjang jika dinyatakan dalam satuan jam sideris. Untuk selang yang tidak terlalu panjang, faktor praktisnya adalah 1,0027379: kalikan selang waktu matahari dengan faktor tersebut untuk memperoleh selang waktu sideris. Faktor ini merupakan pendekatan standar untuk konversi selang dan tidak menggantikan model presisi bagi kebutuhan astrometri (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Δt☉ adalah selang waktu matahari rata-rata dan Δt_sid adalah selang waktu sideris yang bersesuaian. Keduanya dapat dinyatakan dalam jam, menit, atau detik, tetapi satuan sebelum dan sesudah perkalian harus konsisten. Faktor konversi praktis 1,0027379 tidak berdimensi dan berlaku untuk selang waktu.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Δt_sid = 1,0027379 × Δt☉. Untuk hasil dalam jam desimal, bagian pecahan jam dikalikan 60 untuk memperoleh menit; bagian pecahan menit berikutnya dikalikan 60 untuk memperoleh detik. Jika mengubah arah, pendekatannya adalah Δt☉ = Δt_sid/1,0027379.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk Δt☉ = 6j, Δt_sid = 1,0027379 × 6 = 6,0164274j. Bagian pecahan memberi 0,0164274 × 60 = 0,985644 menit, lalu 0,985644 × 60 = 59,1386 detik. Jadi hasilnya sekitar 6j 00m 59,14d. Latihan: Konversikan selang waktu matahari rata-rata 12j menjadi selang sideris dalam jam, menit, dan detik, dengan pembulatan detik ke dua angka di belakang koma.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Faktor tersebut digunakan sebagai pendekatan untuk konversi selang, bukan untuk mengubah langsung pembacaan waktu zona menjadi LST. Untuk perhitungan presisi tinggi, gunakan prosedur yang mempertimbangkan skala waktu, tanggal, dan definisi waktu sideris yang relevan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab D membedakan waktu matahari rata-rata dari waktu standar, sehingga besaran masukan pada konversi ini dapat dikenali dengan tepat. Hasil konversi dapat membantu menafsirkan perubahan LST dan penerapan persamaan LHA pada Subbab B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan mengurangi faktor dari selang waktu; selang sideris yang bersesuaian sedikit lebih besar daripada selang matahari rata-rata. Saat mengubah pecahan jam, kalikan berturut-turut dengan 60 dan 60, bukan membulatkan terlalu awal.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 12: Gerak Semu Matahari dan Persamaan Waktu</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas perubahan koordinat Matahari sepanjang tahun, perbedaan waktu Matahari sejati dan rata-rata, serta geometri kulminasi dan bayangan Matahari. Uraian dibatasi pada koordinat langit dan perhitungan posisi benda langit; bab ini tidak membahas pengukuran astronomi di bidang datar maupun jalur pelayaran lingkaran besar, yang masing-masing menjadi cakupan Buku 19 dan Buku 23.</p>
-  <details>
-  <summary><h3>A. Perubahan deklinasi matahari sepanjang tahun akibat kemiringan sumbu bumi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan hubungan antara kemiringan sumbu rotasi Bumi, ekliptika, dan perubahan deklinasi Matahari. Perubahan tersebut ditinjau melalui bujur ekliptika Matahari sepanjang tahun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung deklinasi Matahari dari bujur ekliptikanya dan kemiringan ekliptika. Pembaca dapat mengidentifikasi nilai deklinasi pada ekuinoks dan solstis.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kemiringan ekliptika terhadap ekuator langit, ε, menyebabkan deklinasi Matahari berubah secara periodik antara sekitar −23,44° dan +23,44°. Dengan bujur ekliptika Matahari λ, hubungan koordinatnya adalah sin δ = sin ε sin λ. Pada ekuinoks, λ bernilai 0° atau 180° dan δ bernilai 0°; pada solstis, λ bernilai 90° atau 270° dan deklinasi mencapai nilai ekstrem. Pengubahan antara koordinat ekliptika dan ekuator langit merupakan dasar analisis koordinat Matahari (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Deklinasi Matahari δ adalah jarak sudut bertanda benda langit dari ekuator langit, dengan δ ∈ [−90°, +90°]. Bujur ekliptika geosentris Matahari λ diukur pada ekliptika dari titik Aries ke arah timur, 0° ≤ λ &lt; 360°; kemiringan ekliptika ε bernilai kira-kira 23,44°. Sudut dinyatakan dalam derajat (°), menit busur (′), atau detik busur (″).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>sin δ = sin ε sin λ; δ = asin(sin ε sin λ). Gunakan λ dan ε dalam satuan sudut yang sama: tentukan λ untuk tanggal yang dikaji, hitung sin ε sin λ, lalu ambil asin dengan hasil δ pada rentang −90° sampai +90°. Untuk pemeriksaan, λ = 90° memberi δ = +ε dan λ = 270° memberi δ = −ε.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ambil ε = 23,44° dan λ = 90°. sin δ = sin 23,44° × sin 90° = 0,3978 × 1 = 0,3978; δ = asin(0,3978) = 23,44°, yaitu solstis dengan deklinasi utara maksimum. Latihan: hitung δ jika ε = 23,44° dan λ = 210°; nyatakan hasil dalam derajat dengan dua angka di belakang koma.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan ini menganggap nilai ε tetap dan menggunakan bujur ekliptika geosentris, sehingga perubahan kecil akibat variasi jangka panjang ε dan koreksi posisi rinci tidak dibahas. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah pemahaman sudut, trigonometri, dan koordinat ekliptika serta ekuator. Hasil δ digunakan pada subbab B hingga E untuk menghubungkan gerak tahunan Matahari dengan waktu dan posisi lokal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memasukkan λ dalam radian ketika kalkulator berada pada mode derajat, atau menganggap δ selalu positif. Periksa mode sudut dan tanda sin λ sebelum mengambil asin.</p>
-  </details>
-  <details>
-  <summary><h3>B. Perbedaan matahari sejati dan matahari rata-rata (Equation of Time)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan persamaan waktu sebagai selisih waktu Matahari sejati dan waktu Matahari rata-rata. Fokusnya ialah interpretasi tanda dan penggunaan selisih tersebut untuk mengonversi waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan makna dan tanda persamaan waktu. Pembaca dapat mengonversi waktu Matahari rata-rata menjadi waktu Matahari sejati dengan selisih yang diberikan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Matahari sejati adalah posisi Matahari tampak yang berubah tidak seragam pada sepanjang tahun, sedangkan Matahari rata-rata merupakan acuan fiktif yang bergerak seragam sepanjang ekuator langit. Dengan konvensi E = waktu Matahari sejati − waktu Matahari rata-rata, E positif berarti Matahari sejati mendahului Matahari rata-rata. Nilai E berubah sepanjang tahun dan lazim dinyatakan dalam menit atau menit dan detik waktu. Definisi serta penerapan persamaan waktu dibahas dalam astronomi sferis dan algoritme astronomi (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan waktu E adalah selisih sudut jam Matahari sejati dan sudut jam Matahari rata-rata yang dinyatakan sebagai waktu: E = waktu sejati − waktu rata-rata. Satu jam waktu setara dengan 15° sudut, satu menit waktu dengan 15′ sudut, dan satu detik waktu dengan 15″ sudut. Dalam subbab ini E dinyatakan dalam menit waktu; tanda positif menunjukkan waktu sejati lebih maju.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>E = t_sejati − t_rata-rata; t_sejati = t_rata-rata + E. Untuk mengubah menit waktu menjadi sudut, kalikan dengan 15′ per menit waktu; untuk mengubah sudut jam menjadi waktu, bagi jumlah derajat dengan 15° per jam. Pertahankan tanda E saat penjumlahan dan samakan satuan waktu sebelum menghitung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada suatu tanggal, E = −3 menit 10 detik waktu dan waktu Matahari rata-rata setempat 12 jam 00 menit 00 detik. Maka waktu Matahari sejati = 12:00:00 − 00:03:10 = 11:56:50. Pemeriksaan konversi sudut: 3 menit 10 detik waktu = 3,1667 menit waktu × 15′ = 47,5′ sudut = 0°47′30″. Latihan: jika E = +5 menit 20 detik waktu dan waktu Matahari rata-rata 09:40:00, tentukan waktu Matahari sejati.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh menggunakan E yang sudah diketahui dan tidak menghitungnya dari ephemeris atau unsur orbit. Pengamatan waktu sipil, zona waktu, dan koreksi jam standar berada di luar pembahasan koordinat langit buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah pengertian sudut jam dan konversi jam-waktu ke derajat. Subbab C menjelaskan penyebab utama variasi E, sedangkan subbab D dan E menerapkan geometri Matahari pada posisi lokal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah membalik konvensi tanda E sehingga nilai negatif justru ditambahkan. Tuliskan terlebih dahulu definisi E = waktu sejati − waktu rata-rata, lalu lakukan operasi aritmetika sesuai tanda.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pengaruh eksentrisitas orbit elips dan kemiringan ekliptika pada EoT</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan dua penyebab utama persamaan waktu: laju gerak orbit yang tidak seragam dan kemiringan ekliptika terhadap ekuator. Pendekatan harmonik digunakan untuk memperlihatkan kontribusi keduanya sepanjang tahun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan kontribusi eksentrisitas orbit dan kemiringan ekliptika terhadap EoT. Pembaca dapat menghitung perkiraan EoT menggunakan pendekatan tahunan yang diberikan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Eksentrisitas orbit Bumi membuat laju sudut Matahari tampak berubah sepanjang tahun, sehingga Matahari sejati tidak bergerak seragam dalam bujur ekliptika. Kemiringan ekliptika membuat proyeksi gerak Matahari pada ekuator langit juga tidak seragam terhadap waktu. Kedua pengaruh tersebut berpadu dan menghasilkan variasi EoT yang berganti tanda selama tahun. Rumus harmonik memberikan pendekatan, sedangkan hasil presisi memerlukan tanggal dan algoritme yang lebih lengkap (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Eksentrisitas orbit Bumi e adalah ukuran penyimpangan orbit dari lingkaran dan tidak bersatuan; nilai rata-ratanya sekitar 0,0167. Kemiringan ekliptika ε adalah sudut antara bidang ekliptika dan ekuator langit, sekitar 23,44°. EoT atau E dinyatakan dalam menit waktu dengan konvensi Matahari sejati dikurangi Matahari rata-rata; n adalah nomor hari dalam tahun, dengan n = 1 untuk 1 Januari.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk pendekatan tahunan, B = 360°(n − 81)/364, lalu E (menit waktu) ≈ 9,87 sin 2B − 7,53 cos B − 1,5 sin B. Masukkan n, hitung B dalam derajat, evaluasi fungsi trigonometri dalam derajat, kemudian jumlahkan ketiga suku dengan tandanya. Rumus ini pendekatan harmonik, bukan pengganti algoritme ephemeris berpresisi tinggi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk n = 81, B = 360°(81 − 81)/364 = 0°. Maka E ≈ 9,87 sin 0° − 7,53 cos 0° − 1,5 sin 0° = 0 − 7,53 − 0 = −7,53 menit waktu, atau −7 menit 31,8 detik. Latihan: gunakan pendekatan yang sama untuk n = 100; hitung B dan E dalam menit waktu dengan dua angka di belakang koma.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus harmonik mengabaikan rincian perubahan unsur orbit dan koreksi presisi tinggi, sehingga hasilnya merupakan perkiraan. Perhitungan efemeris lengkap dan koreksi astronomi rinci tidak menjadi cakupan subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah definisi E dan konversi sudut serta waktu pada subbab B. Nilai deklinasi dari subbab A dan EoT dari subbab ini mendukung perhitungan posisi Matahari pada subbab D dan E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konkret ialah memakai n = 0 untuk 1 Januari atau menghitung B dengan mode radian, sehingga hasil bergeser. Tetapkan nomor hari secara konsisten dan pastikan kalkulator menggunakan derajat.</p>
-  </details>
-  <details>
-  <summary><h3>D. Ketinggian kulminasi matahari tengah hari pada solstis dan ekuinoks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menentukan ketinggian Matahari ketika melintasi meridian lokal berdasarkan lintang pengamat dan deklinasi Matahari. Kondisi solstis serta ekuinoks digunakan untuk membandingkan kulminasi tahunan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung ketinggian kulminasi atas dari lintang dan deklinasi. Pembaca dapat menentukan nilai untuk solstis dan ekuinoks serta menafsirkan apakah Matahari berkulminasi di utara atau selatan zenit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada kulminasi atas, sudut jam Matahari bernilai 0° dan ketinggian geometrisnya ditentukan oleh lintang pengamat serta deklinasi Matahari. Hubungan umum ketinggian kulminasi ialah h = 90° − |φ − δ|, dengan hasil antara 0° dan 90° untuk kulminasi atas. Pada ekuinoks δ = 0°, sedangkan pada solstis δ mendekati +23,44° atau −23,44°. Penggunaan koordinat horizon dan ekuator untuk menentukan posisi kulminasi merupakan bagian dasar astronomi sferis (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketinggian h adalah jarak sudut benda langit di atas horizon, 0° ≤ h ≤ 90° untuk kulminasi atas yang tampak. Lintang geografis φ bernilai positif di utara dan negatif di selatan; deklinasi Matahari δ bernilai positif di utara ekuator langit. Kulminasi atas terjadi saat sudut jam H = 0°; semua sudut dinyatakan dalam derajat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kulminasi atas, h = 90° − |φ − δ|. Prosedur: tetapkan tanda φ dan δ, hitung selisih φ − δ, ambil nilai mutlaknya, lalu kurangkan dari 90°. Jika hasil kurang dari 0°, Matahari tidak mencapai horizon pada kulminasi atas; untuk lintang dan deklinasi biasa, periksa kembali tanda serta asumsi pengamatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pengamat berada pada φ = −6,00° saat solstis Juni, dengan δ = +23,44°. Selisih φ − δ = −6,00° − 23,44° = −29,44°; h = 90° − |−29,44°| = 60,56°. Karena δ lebih besar daripada φ, Matahari berkulminasi di sisi utara zenit. Latihan: hitung ketinggian kulminasi saat ekuinoks (δ = 0°) bagi pengamat pada φ = 35,00° LU.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan menganggap horizon astronomis datar, tidak memasukkan refraksi atmosfer, paralaks, elevasi pengamat, atau penghalang setempat. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah tanda koordinat lintang dan deklinasi dari subbab A serta konsep meridian dan kulminasi. Ketinggian yang diperoleh melengkapi sudut jam untuk menghitung azimut Matahari dan bayangannya pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengabaikan tanda lintang selatan dan menghitung selisih sebagai φ + δ secara keliru. Pertahankan tanda koordinat dalam pengurangan, baru ambil nilai mutlak.</p>
-  </details>
-  <details>
-  <summary><h3>E. Perhitungan azimut bayangan matahari untuk orientasi arah sejati</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghitung azimut Matahari dari koordinat ekuatorial dan posisi pengamat, kemudian menentukan arah azimut bayangan yang berlawanan. Acuan arah sejati ditetapkan terhadap utara geografis dan searah jarum jam.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung azimut Matahari dengan fungsi atan2 dari lintang, deklinasi, dan sudut jam. Pembaca dapat memperoleh azimut bayangan serta menormalkannya ke rentang 0° hingga kurang dari 360°.</p>
-  <h4>Poin bahasan</h4>
-  <p>Azimut A diukur dari utara sejati ke arah timur, dengan rentang 0° sampai kurang dari 360°. Dengan lintang φ, deklinasi δ, dan sudut jam H yang positif ke arah barat, komponen timur dan utara arah Matahari dapat dihitung lalu dimasukkan ke atan2. Azimut bayangan pada bidang datar horizontal berlawanan arah dengan azimut Matahari, sehingga berbeda 180° dan dinormalisasi ke rentang yang ditetapkan. Konvensi kuadran dan transformasi koordinat harus dijaga agar arah tidak tertukar (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Azimut Matahari A adalah sudut arah horizontal dari utara sejati, bertambah searah jarum jam; A ∈ [0°, 360°). Lintang pengamat φ dan deklinasi Matahari δ menggunakan tanda utara positif; sudut jam H positif ke barat. Fungsi atan2(y, x) mempertahankan kuadran berdasarkan kedua argumennya; azimut bayangan A_b adalah arah proyeksi bayangan pada bidang horizontal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung y = −cos δ sin H dan x = sin δ cos φ − cos δ cos H sin φ. Lalu A = atan2(y, x); jika hasil negatif, tambahkan 360°, dan jika hasilnya 360° atau lebih, kurangi 360° berulang kali. Azimut bayangan A_b = (A + 180°) mod 360°. Gunakan atan2, bukan atan(y/x), agar kuadran tidak hilang; rumus mengandaikan Matahari tidak tepat di zenit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 0°, δ = 0°, H = +45°. Maka y = −cos 0° sin 45° = −0,7071 dan x = sin 0° cos 0° − cos 0° cos 45° sin 0° = 0. Jadi A = atan2(−0,7071, 0) = −90°; setelah normalisasi A = 270° (barat). Azimut bayangan A_b = (270° + 180°) mod 360° = 90° (timur). Latihan: untuk φ = 0°, δ = 0°, dan H = −30°, hitung azimut Matahari serta azimut bayangannya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan mengandaikan bidang bayangan horizontal, utara sejati sebagai acuan, dan Matahari tidak tepat di zenit; kompas magnetik dan koreksi deklinasi magnetik tidak dibahas. Jalur pelayaran lingkaran besar merupakan cakupan Buku 23, bukan subbab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah koordinat horizon dan ekuator, tanda sudut jam, serta deklinasi dari subbab A dan ketinggian kulminasi dari subbab D. Hasilnya menghubungkan posisi Matahari dengan orientasi arah sejati tanpa membahas navigasi lingkaran besar.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai atan(y/x) sehingga kuadran azimut salah, atau menambahkan 180° pada arah Matahari alih-alih pada bayangannya. Gunakan atan2(y, x), periksa arah kardinal pada hasil, lalu terapkan pembalikan 180° hanya untuk bayangan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 13: Perhitungan Terbit, Terbenam, dan Lama Siang Benda Langit</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penentuan waktu terbit dan terbenam, lama siang, senja, serta azimut benda langit melalui koordinat horizon dan khatulistiwa. Pembahasan mencakup koreksi ketinggian semu serta keadaan khusus di lintang tinggi. Cakupannya terbatas pada geometri dan perhitungan posisi langit; pengukuran astronomi di bidang datar dan jalur pelayaran lingkaran besar dibahas dalam Buku 19 dan Buku 23.</p>
-  <details>
-  <summary><h3>A. Persamaan jam sudut saat horizon geometris cos H₀ = −tan φ tan δ</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan hubungan antara lintang pengamat, deklinasi benda langit, dan jam sudut ketika benda berada tepat pada horizon geometris. Persamaan tersebut digunakan untuk menentukan apakah terbit dan terbenam dapat terjadi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu menghitung jam sudut terbit atau terbenam dari lintang dan deklinasi, lalu mengubah hasilnya menjadi selang waktu dari transit. Mahasiswa juga mampu mengenali kasus ketika persamaan tidak mempunyai solusi nyata.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada horizon geometris, ketinggian pusat benda langit ditetapkan h = 0°. Hubungan koordinat horizon dan khatulistiwa menghasilkan cos H₀ = −tan φ tan δ, dengan H₀ sebagai besar jam sudut saat terbit atau terbenam. Jika nilai ruas kanan berada dalam interval −1 sampai 1, jam sudut dapat dihitung dengan fungsi arccos; di luar interval itu, benda tidak memotong horizon geometris pada lintang tersebut. Hubungan ini dan penafsirannya dibahas dalam astronomi sferis (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>H₀ adalah besar jam sudut terbit atau terbenam, dalam derajat atau jam sudut; H bernilai negatif di sisi timur meridian dan positif di sisi barat. φ adalah lintang geografis pengamat, bertanda positif di utara dan negatif di selatan; δ adalah deklinasi benda langit, bertanda positif di utara khatulistiwa langit. h adalah ketinggian geometris di atas horizon, dan kondisi horizon geometris ialah h = 0°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari sin h = sin φ sin δ + cos φ cos δ cos H. Tetapkan h = 0°, lalu susun cos H₀ = −tan φ tan δ dan hitung H₀ = acos(−tan φ tan δ). Syarat solusi nyata ialah −1 ≤ −tan φ tan δ ≤ 1. Konversi jam sudut ke waktu: 15° = 1 jam, sehingga selang waktu dari transit ke terbit atau terbenam adalah H₀ ÷ 15° per jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 40° dan δ = 20°. tan 40° = 0,8391 dan tan 20° = 0,3640, sehingga cos H₀ = −(0,8391 × 0,3640) = −0,3054. Maka H₀ = acos(−0,3054) ≈ 107,78° = 7 jam 11 menit 7 detik dari transit; terbit terjadi sekitar 7 jam 11 menit sebelum transit dan terbenam sekitar 7 jam 11 menit sesudahnya. Latihan: Hitung H₀ dan selang waktunya dari transit untuk φ = 35° dan δ = 15°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan ini menganggap horizon geometris, benda sebagai titik, dan koordinat serta deklinasi tetap selama perhitungan. Koreksi ketinggian semu dibahas pada subbab B dan C; penanganan lintang tinggi dilanjutkan pada subbab E.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah memahami koordinat khatulistiwa, koordinat horizon, dan konversi derajat ke jam sudut. Hasil H₀ menjadi dasar perhitungan lama siang pada subbab D dan azimut pada subbab F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghilangkan tanda negatif dalam cos H₀ atau memakai arccos dalam mode radian ketika masukan dinyatakan dalam derajat. Pertahankan tanda lintang dan deklinasi, gunakan satuan sudut yang konsisten, dan periksa apakah argumen arccos berada antara −1 dan 1.</p>
-  </details>
-  <details>
-  <summary><h3>B. Koreksi ketinggian semu h₀ ≈ −0,833° untuk terbit/terbenam Matahari</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan penggunaan ketinggian pusat Matahari sekitar −0,833° untuk memperkirakan saat tepi atas Matahari tampak menyentuh horizon. Nilai tersebut menggabungkan pengaruh semidiameter Matahari dan refraksi atmosfer standar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu mengganti kondisi horizon geometris dengan ketinggian semu yang sesuai dan menghitung jam sudut terbit atau terbenam Matahari. Mahasiswa mampu membedakan pendekatan ini dari perhitungan untuk benda titik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Saat terbit atau terbenam yang tampak, pusat Matahari berada sedikit di bawah horizon geometris. Untuk kondisi standar, ketinggian pusat yang digunakan ialah h₀ ≈ −0,833°, sebagai pendekatan gabungan semidiameter Matahari dan refraksi atmosfer dekat horizon. Jam sudut diperoleh dengan memasukkan h₀ ke persamaan koordinat horizon, bukan dengan memakai persamaan h = 0° secara langsung. Nilai ini merupakan konvensi praktis dan dapat berubah menurut kondisi atmosfer serta definisi waktu terbit yang digunakan (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>h₀ adalah ketinggian geometris pusat Matahari pada saat terbit atau terbenam tampak, dengan nilai pendekatan −0,833°. H₀ adalah besar jam sudut pada kejadian tersebut; φ ialah lintang pengamat dan δ ialah deklinasi Matahari pada tanggal yang dihitung. Sudut dinyatakan dalam derajat, dan waktu sudut dapat dinyatakan dalam jam dengan 15° setara 1 jam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sin h₀ = sin φ sin δ + cos φ cos δ cos H₀. Susun cos H₀ = (sin h₀ − sin φ sin δ) ÷ (cos φ cos δ), lalu hitung H₀ = acos(cos H₀). Periksa bahwa argumen arccos berada dalam interval −1 sampai 1. Waktu terbit dan terbenam lokal terhadap transit masing-masing adalah sebelum dan sesudah transit sebesar H₀ ÷ 15° jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk φ = 0° dan δ = 0°, sin φ sin δ = 0 dan cos φ cos δ = 1. Dengan h₀ = −0,833°, cos H₀ = sin(−0,833°) ≈ −0,01454, sehingga H₀ ≈ 90,833°. Lama siang pendekatannya 2H₀ ÷ 15° = 12,111 jam, yaitu sekitar 12 jam 6 menit 40 detik. Latihan: Untuk φ = 30° dan δ = 10°, hitung H₀ dengan h₀ = −0,833° dan tentukan lama siang pendekatannya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai −0,833° berlaku sebagai pendekatan standar, bukan koreksi atmosfer universal; keadaan tekanan, suhu, dan profil refraksi dapat mengubah waktu tampak. Perhitungan ini tidak menggantikan efemeris presisi yang memperhitungkan perubahan posisi Matahari dan kondisi pengamatan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah persamaan ketinggian dalam koordinat horizon dan penggunaan fungsi trigonometri sudut. Subbab C membandingkan koreksi untuk bintang, sedangkan subbab D menggunakan jam sudut untuk lama siang.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menerapkan −0,833° sebagai koreksi refraksi murni, padahal nilai itu juga mencakup semidiameter Matahari. Jangan menambahkan koreksi semidiameter sekali lagi jika sudah menggunakan nilai gabungan tersebut.</p>
-  </details>
-  <details>
-  <summary><h3>C. Koreksi refraksi atmosfer standar h₀ ≈ −0,567° untuk bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas ketinggian pusat bintang yang digunakan untuk memperkirakan terbit atau terbenam tampak dengan refraksi atmosfer standar. Fokusnya ialah membedakan koreksi bintang dari konvensi Matahari.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu menghitung jam sudut terbit atau terbenam bintang dengan h₀ ≈ −0,567°. Mahasiswa mampu menjelaskan mengapa koreksi ini tidak sama dengan koreksi gabungan yang digunakan untuk Matahari.</p>
-  <h4>Poin bahasan</h4>
-  <p>Refraksi atmosfer membelokkan cahaya sehingga benda dekat horizon tampak lebih tinggi daripada posisi geometrisnya. Untuk bintang yang diperlakukan sebagai titik, pendekatan standar saat terbit atau terbenam menggunakan ketinggian geometris pusat h₀ ≈ −0,567°. Nilai ini berbeda dari nilai Matahari karena tidak memasukkan semidiameter piringan Matahari. Refraksi dekat horizon bergantung pada keadaan atmosfer, sehingga angka standar tersebut merupakan pendekatan (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>h₀ adalah ketinggian geometris pusat bintang ketika posisi tampaknya berada pada horizon, dengan nilai pendekatan −0,567° dalam atmosfer standar. φ menyatakan lintang pengamat, δ deklinasi bintang, dan H₀ besar jam sudut terbit atau terbenam. Sudut dinyatakan dalam derajat, sedangkan waktu sudut dapat dinyatakan dalam jam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Masukkan h₀ = −0,567° ke persamaan sin h₀ = sin φ sin δ + cos φ cos δ cos H₀. Hitung cos H₀ = (sin h₀ − sin φ sin δ) ÷ (cos φ cos δ), kemudian H₀ = acos(cos H₀). Jika argumen arccos tidak berada dalam interval −1 sampai 1, tidak ada perpotongan horizon pada model tersebut. Konversi H₀ menjadi waktu dengan membaginya dengan 15° per jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk φ = 0° dan δ = 0°, cos H₀ = sin(−0,567°) ≈ −0,00990. Maka H₀ = acos(−0,00990) ≈ 90,567°, setara 6 jam 2 menit 16 detik dari transit. Latihan: Untuk bintang dengan δ = 25° pada φ = 20°, hitung H₀ menggunakan h₀ = −0,567° dan nyatakan hasilnya dalam derajat serta jam-menit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Koreksi ini mengasumsikan refraksi atmosfer standar dan bintang sebagai titik, sehingga tidak mencakup variasi meteorologi atau ukuran piringan benda. Nilainya tidak boleh dipertukarkan dengan h₀ Matahari pada subbab B.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah persamaan ketinggian horizon dan pemahaman bahwa refraksi mengubah posisi tampak. Hasil H₀ dapat dipakai untuk menentukan lama benda berada di atas horizon dengan prosedur subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai −0,833° untuk bintang atau menganggap −0,567° sebagai koreksi yang selalu terukur tepat. Pilih nilai sesuai jenis benda dan nyatakan bahwa hasilnya mengikuti atmosfer standar.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perhitungan lama siang hari dan durasi senja sipil, nautika, dan astronomi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengubah jam sudut menjadi lama benda berada di atas horizon dan menghitung durasi senja dari batas ketinggian Matahari. Batas senja sipil, nautika, dan astronomi ditetapkan menurut ketinggian pusat Matahari.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu menghitung lama siang dari H₀ serta menentukan durasi setiap tahap senja dari selisih jam sudut. Mahasiswa mampu mengidentifikasi asumsi yang membuat hasilnya menjadi pendekatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jika terbit dan terbenam simetris terhadap transit, lama siang geometris atau tampak adalah 2H₀ ÷ 15° jam. Senja sipil berlangsung saat pusat Matahari bergerak dari ketinggian −0,833° hingga −6°, senja nautika dari −6° hingga −12°, dan senja astronomi dari −12° hingga −18°. Durasi tiap tahap diperoleh dari selisih jam sudut pada dua ketinggian batas, dikalikan 2 dan dikonversi dengan 15° per jam. Perhitungan ini menganggap gerak harian seragam dan mengabaikan perubahan deklinasi selama interval senja (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Lama siang ialah selang waktu antara terbit dan terbenam menurut ketinggian batas yang dipilih. Senja sipil, nautika, dan astronomi adalah interval Matahari di bawah horizon dengan batas ketinggian masing-masing −6°, −12°, dan −18°; perhitungan terbit atau terbenam tampak Matahari dapat memakai −0,833°. H₀(h) adalah besar jam sudut pada ketinggian h, dan selang waktunya dinyatakan dalam jam atau menit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk setiap batas h, hitung cos H(h) = (sin h − sin φ sin δ) ÷ (cos φ cos δ), lalu H(h) = acos(cos H(h)). Lama siang ialah 2H(h₀) ÷ 15° jam, dengan h₀ sesuai konvensi. Durasi satu tahap senja ialah 2|H(h₂) − H(h₁)| ÷ 15° jam, dengan h₁ dan h₂ sebagai ketinggian awal dan akhir tahap; ubah pecahan jam ke menit dengan mengalikannya dengan 60.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di khatulistiwa dengan δ = 0°, H(h) = acos(sin h). Pada terbenam tampak Matahari h = −0,833°, H ≈ 90,833°; pada batas senja sipil h = −6°, H = 96°. Selisihnya 5,167°, sehingga durasi senja sipil setelah terbenam ≈ 2 × 5,167° ÷ 15° jam = 0,689 jam, atau sekitar 41 menit 20 detik. Latihan: Di khatulistiwa dengan δ = 0°, hitung durasi senja nautika dari h = −6° sampai h = −12°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batas senja adalah konvensi berdasarkan ketinggian pusat Matahari, bukan ukuran langsung terang langit yang sama pada semua keadaan atmosfer. Perhitungan sederhana menganggap lintang dan deklinasi tetap selama siang atau senja; pemodelan waktu presisi memerlukan posisi Matahari yang berubah terhadap waktu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah menghitung jam sudut pada beberapa ketinggian dan mengonversi derajat ke waktu. Kasus ketika batas horizon tidak tercapai di lintang tinggi dibahas pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghitung selisih jam sudut hanya sekali, padahal durasi tahap senja mencakup sisi pagi dan sore yang simetris. Kalikan selisih jam sudut dengan dua, lalu bagi dengan 15° per jam.</p>
-  </details>
-  <details>
-  <summary><h3>E. Kasus matahari tengah malam dan malam kutub di lintang tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguji ada atau tidaknya terbit dan terbenam Matahari pada lintang tinggi. Kondisi tersebut ditentukan oleh hubungan antara lintang pengamat dan deklinasi Matahari, bukan oleh perubahan persamaan jam sudut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu menentukan apakah Matahari terbit dan terbenam, mengalami matahari tengah malam, atau tidak terbit pada suatu tanggal dan lintang. Mahasiswa mampu menerapkan batas lintang-deklinasi secara benar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk horizon geometris, syarat terbit dan terbenam berasal dari −1 ≤ −tan φ tan δ ≤ 1. Di belahan utara, bila φ + δ lebih dari 90°, Matahari dapat tetap berada di atas horizon sepanjang putaran harian; keadaan ini disebut matahari tengah malam. Bila φ − δ lebih dari 90°, Matahari dapat tetap berada di bawah horizon; keadaan ini disebut malam kutub. Di belahan selatan, tanda lintang dan deklinasi harus dipertahankan atau analisis dilakukan dengan nilai mutlak serta musim yang sesuai (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matahari tengah malam adalah keadaan ketika pusat Matahari tidak terbenam selama satu putaran harian; malam kutub adalah keadaan ketika pusat Matahari tidak terbit. φ ialah lintang geografis, δ deklinasi Matahari, dan batas geometris dinyatakan dengan h = 0°. Untuk pengamatan tampak, refraksi dan nilai h₀ dapat menggeser batas kejadian.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji nilai X = −tan φ tan δ. Jika −1 ≤ X ≤ 1, hitung H₀ = acos(X) dan terdapat dua perpotongan horizon. Jika X kurang dari −1, Matahari berada di atas horizon geometris sepanjang hari; jika X lebih dari 1, Matahari berada di bawah horizon geometris sepanjang hari. Untuk belahan utara, kondisi ekuivalennya ialah φ + δ lebih dari 90° untuk matahari tengah malam dan φ − δ lebih dari 90° untuk malam kutub.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada φ = 70° LU dan δ = 23,44°, φ + δ = 93,44°, lebih dari 90°. Selain itu, tan 70° ≈ 2,747 dan tan 23,44° ≈ 0,434, sehingga X ≈ −1,192, di luar interval fungsi arccos; Matahari tidak terbenam pada model geometris. Latihan: Tentukan apakah terjadi malam kutub geometris pada φ = 70° LU dan δ = −23,44°; tunjukkan pemeriksaan dengan jumlah atau hasil kali tangen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kriteria utama menggunakan Matahari sebagai titik dan horizon geometris; refraksi serta semidiameter dapat menggeser waktu atau batas lintang beberapa saat. Pembahasan ini tidak mencakup dampak cuaca, bentuk horizon lokal, maupun variasi iklim kutub.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah memeriksa domain arccos dan memahami tanda lintang serta deklinasi. Setelah mengetahui ada tidaknya perpotongan horizon, subbab F menentukan arah azimut saat perpotongan itu terjadi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyatakan adanya matahari tengah malam hanya dari lintang tinggi tanpa mempertimbangkan tanda dan besar deklinasi musim. Hitung φ dan δ dengan tanda yang konsisten, lalu verifikasi hasilnya melalui domain cos H₀.</p>
-  </details>
-  <details>
-  <summary><h3>F. Penentuan azimut titik terbit dan terbenam benda langit</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menentukan arah pada horizon tempat benda langit terbit atau terbenam, dengan azimut dihitung dari utara sejati ke arah timur. Hasilnya dihubungkan dengan lintang pengamat dan deklinasi benda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu menghitung azimut terbit dan terbenam pada horizon geometris serta menentukan kuadran arah yang benar. Mahasiswa mampu memeriksa hasil melalui simetri azimut terbit dan terbenam.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada horizon geometris, azimut A diukur dari utara sejati searah jarum jam, sehingga timur bernilai 90° dan barat 270°. Persamaan koordinat horizon memberi cos A = sin δ ÷ cos φ saat h = 0°. Untuk benda yang terbit dan terbenam, azimut terbit berada di sisi timur dan azimut terbenam di sisi barat; pada model simetris keduanya memenuhi Aₜₑᵣᵇₑₙₐₘ = 360° − Aₜₑᵣᵦᵢₜ. Konvensi azimut dan persamaan sferis ini mengikuti pembahasan astronomi sferis (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>A adalah azimut yang dihitung dari utara sejati searah jarum jam dalam rentang 0° ≤ A &lt; 360°. φ ialah lintang pengamat dan δ deklinasi benda langit. Aₜₑᵣᵦᵢₜ menunjukkan azimut pada sisi timur horizon, sedangkan Aₜₑᵣᵦₑₙₐₘ menunjukkan azimut pada sisi barat; persamaan dasar menganggap h = 0°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sin h = sin φ sin δ + cos φ cos δ cos H dan cos h sin A = −cos δ sin H. Pada h = 0°, eliminasi H menghasilkan cos A = sin δ ÷ cos φ. Hitung Aₜₑᵣᵦᵢₜ = acos(sin δ ÷ cos φ) pada rentang 0° sampai 180° untuk sisi timur, lalu Aₜₑᵣᵦₑₙₐₘ = 360° − Aₜₑᵣᵦᵢₜ. Pastikan argumen arccos berada antara −1 dan 1 dan kondisi terbit-terbenam terpenuhi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk φ = 40° dan δ = 20°, sin 20° ≈ 0,3420 dan cos 40° ≈ 0,7660. Maka cos A = 0,3420 ÷ 0,7660 ≈ 0,4465, sehingga Aₜₑᵣᵦᵢₜ = acos(0,4465) ≈ 63,46° dan Aₜₑᵣᵦₑₙₐₘ = 360° − 63,46° = 296,54°. Latihan: Hitung azimut terbit dan terbenam geometris untuk φ = 30° dan δ = −10°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus azimut berlaku untuk horizon geometris dan kondisi benda benar-benar memotong horizon; refraksi dapat mengubah azimut tampak secara kecil. Pengukuran astronomi di bidang datar dan jalur pelayaran lingkaran besar berada di luar cakupan buku ini dan dibahas masing-masing dalam Buku 19 dan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah memahami koordinat horizon, tanda deklinasi, serta cabang fungsi arccos. Hasil azimut melengkapi waktu terbit-terbenam dan lama siang dari subbab A sampai E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah membaca hasil arccos sebagai azimut terbenam atau mengukur azimut dari selatan. Gunakan konvensi utara searah jarum jam, pilih sisi timur untuk terbit, lalu hitung sisi barat dengan 360° dikurangi azimut terbit.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 14: Refraksi Atmosfer dan Koreksi Ketinggian Semu</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan pembelokan cahaya oleh atmosfer dan cara mengoreksi ketinggian benda langit yang diamati agar mendekati ketinggian geometrisnya. Pembahasan mencakup pendekatan refraksi untuk ketinggian menengah hingga tinggi, rumus Bennett untuk berbagai ketinggian, serta perubahan bentuk semu Matahari dekat horizon. Pengukuran astronomi pada bidang datar dan navigasi lingkaran besar berada di luar cakupan.</p>
-  <details>
-  <summary><h3>A. Prinsip pembelokan berkas cahaya bintang oleh lapisan atmosfer bumi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perubahan arah cahaya ketika melewati lapisan atmosfer dengan kerapatan dan indeks bias yang berubah terhadap ketinggian. Fokusnya ialah menghubungkan pembelokan tersebut dengan kenaikan ketinggian semu benda langit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa berkas cahaya bintang melengkung menuju lapisan udara yang lebih rapat. Pembaca juga dapat membedakan arah datang cahaya di atmosfer dari arah garis pandang yang diekstrapolasi oleh pengamat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Indeks bias udara umumnya meningkat ketika kerapatan udara meningkat ke arah permukaan, sehingga berkas cahaya melengkung secara bertahap saat melewati atmosfer. Pengamat menganggap cahaya merambat lurus pada arah singgung berkas di lokasi pengamatan, sehingga posisi benda tampak lebih tinggi daripada posisi geometrisnya. Besar pembelokan bergantung pada ketinggian benda, tekanan, suhu, kelembapan, dan keadaan atmosfer sepanjang lintasan cahaya. Model astronomi dasar menganggap atmosfer berlapis secara mendekati horizontal dan kondisi lokal cukup stabil (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Refraksi astronomi R ialah selisih sudut antara ketinggian semu a dan ketinggian sebenarnya h, dengan R = a − h. Ketinggian diukur dari horizon matematis, bernilai dalam derajat (°), menit busur (′), atau detik busur (″); pada kondisi atmosfer normal benda di atas horizon umumnya memiliki R ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Lintasan sinar secara kualitatif membelok ke arah indeks bias lebih besar. Hubungan pengamatan: a = h + R; karena itu koreksi ketinggian dilakukan dengan h = a − R. Prosedur: tentukan ketinggian semu, pilih model refraksi sesuai domain dan kondisi atmosfer, hitung R, lalu kurangkan R dari a.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah bintang diamati pada ketinggian semu 30° dan refraksi diperkirakan 1,7′. Ubah 1,7′ menjadi derajat: 1,7 ÷ 60 = 0,0283°. Ketinggian sebenarnya adalah 30° − 0,0283° = 29,9717°, atau 29°58,3′. Latihan: Sebuah bintang memiliki ketinggian semu 40° dan refraksi 1,2′; hitung ketinggian sebenarnya dalam derajat dan menit busur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan menggunakan gambaran atmosfer berlapis dan tidak memodelkan turbulensi atau variasi cuaca secara rinci. Pengukuran astronomi pada bidang datar diserahkan kepada Buku 19, sedangkan jalur pelayaran lingkaran besar diserahkan kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman sudut ketinggian dalam sistem horizon menjadi prasyarat untuk menafsirkan arah berkas yang diamati. Prinsip ini menjadi dasar pendekatan numerik pada subbab B dan C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap refraksi menurunkan posisi semu atau menambahkan koreksi pada ketinggian semu untuk memperoleh ketinggian sebenarnya. Hindari kekeliruan dengan memakai definisi R = a − h sehingga koreksi selalu dikurangkan dari a.</p>
-  </details>
-  <details>
-  <summary><h3>B. Rumus pendekatan refraksi R ≈ 1′ cot a untuk ketinggian di atas 15°</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membahas pendekatan sederhana refraksi yang sesuai untuk ketinggian lebih dari 15°. Penekanan diberikan pada penggunaan cotangen, satuan menit busur, dan koreksi ketinggian semu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung refraksi pendekatan dari ketinggian semu lebih dari 15° dengan kalkulator bersatuan derajat. Pembaca dapat menerapkan hasilnya untuk memperoleh ketinggian sebenarnya dan menyatakan hasil dalam satuan sudut yang konsisten.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk ketinggian yang lebih dari 15°, pendekatan R ≈ 1′ cot a memberikan perkiraan refraksi dalam menit busur. Simbol a menyatakan ketinggian semu, sedangkan cot a = 1/tan a dan sudut a harus dimasukkan dalam derajat. Pendekatan ini makin tidak memadai ketika benda mendekati horizon, karena refraksi meningkat tajam dan bergantung kuat pada keadaan atmosfer. Gunakan nilai ini sebagai pendekatan, bukan pengganti model yang lebih lengkap (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>R ialah refraksi dalam menit busur (′), a ialah ketinggian semu dalam derajat (°), dan cot a ialah cotangen sudut a yang tidak berdimensi. Domain praktis rumus ini adalah a lebih dari 15° dan sampai 90°; pada a = 90°, cot a = 0 dalam model pendekatan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>R ≈ 1′ cot a = 1′/tan a. Prosedur: masukkan a dalam mode derajat, hitung tan a, ambil kebalikannya, kalikan dengan 1′, lalu hitung h = a − R. Jika a dinyatakan dalam derajat, ubah R ke derajat dengan membagi nilai menit busurnya dengan 60.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 30°, tan 30° = 0,57735 dan cot 30° = 1,73205. Maka R ≈ 1,73205′ = 1,73205 ÷ 60° = 0,02887°. Ketinggian sebenarnya h ≈ 30° − 0,02887° = 29,97113°, atau 29°58,27′. Latihan: Untuk a = 45°, hitung R dalam menit busur dan h dalam derajat-menit menggunakan rumus pendekatan ini.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus ini hanya pendekatan untuk ketinggian lebih dari 15° dan mengandaikan kondisi atmosfer standar secara kasar. Untuk ketinggian yang lebih rendah, gunakan rumus Bennett pada subbab C dengan perhatian pada keterbatasan atmosfer dekat horizon.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan definisi ketinggian semu dan refraksi dari subbab A. Hasil pendekatan menjadi pembanding bagi rumus Bennett dan koreksi yang dibahas pada subbab C dan D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghitung tan a dalam mode radian atau mencampur menit busur dengan derajat. Pastikan kalkulator berada pada mode derajat dan ubah R ke derajat sebelum mengurangkannya dari a dalam derajat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Rumus Bennett sederhana untuk refraksi astronomi pada berbagai ketinggian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini mengenalkan rumus Bennett sebagai pendekatan praktis untuk memperkirakan refraksi pada rentang ketinggian yang lebih luas daripada pendekatan cotangen. Subbab juga menegaskan perlunya kehati-hatian pada kondisi sangat dekat horizon.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan rumus Bennett dengan sudut dalam derajat dan memperoleh refraksi dalam menit busur. Pembaca dapat menggunakan nilai refraksi itu untuk menghitung ketinggian sebenarnya dari ketinggian semu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Rumus Bennett sederhana menyatakan R dalam menit busur sebagai 1,02 dibagi tan dari a + 10,3/(a + 5,11), dengan semua sudut dan konstanta sudut dinyatakan dalam derajat. Rumus ini lazim digunakan sebagai pendekatan astronomi praktis pada ketinggian di atas horizon, tetapi tidak menghilangkan ketergantungan refraksi pada tekanan dan suhu. Perhitungan di dekat horizon tetap rentan terhadap kondisi lokal dan penyimpangan atmosfer dari model standar (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam rumus Bennett, R adalah refraksi dalam menit busur (′), a adalah ketinggian semu dalam derajat (°), dan 1,02, 10,3, serta 5,11 adalah konstanta empiris dengan satuan sudut yang sesuai dalam bentuk rumus. Rumus diterapkan untuk benda di atas horizon; hasil dekat 0° harus ditafsirkan sebagai perkiraan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>R ≈ 1,02′/tan[a + 10,3°/(a + 5,11°)], dengan bentuk numerik konvensional memakai a dalam derajat. Prosedur: hitung q = 10,3/(a + 5,11), hitung u = a + q, evaluasi tan u dalam mode derajat, lalu hitung R = 1,02/tan u menit busur. Terakhir, hitung h = a − R/60 dalam derajat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk a = 10°, q = 10,3/(10 + 5,11) = 0,6817° dan u = 10,6817°. tan u ≈ 0,1885, sehingga R ≈ 1,02/0,1885 = 5,41′. Maka h ≈ 10° − 5,41/60° = 9,9098°, atau sekitar 9°54,59′. Latihan: Untuk a = 20°, hitung R dalam menit busur dan ketinggian sebenarnya dalam derajat-menit dengan rumus Bennett.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus Bennett merupakan pendekatan empiris, bukan model lengkap atmosfer yang berubah menurut tempat dan waktu. Pengukuran pada bidang datar dan lintasan pelayaran lingkaran besar tetap berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Rumus ini memperluas pendekatan pada subbab B, terutama ketika ketinggian lebih rendah. Nilai R yang diperoleh digunakan untuk membedakan ketinggian semu dan sebenarnya pada subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konkret yang sering terjadi ialah menghitung 10,3/(a + 5,11) sebagai bagian dalam tan yang terpisah, bukan menambahkan hasilnya pada a. Gunakan urutan q, u, tan u, lalu pembagian agar tanda kurung dan satuan tetap benar.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbedaan ketinggian semu (apparent) dan ketinggian sebenarnya (true)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan ketinggian yang ditunjukkan oleh arah pengamatan dari ketinggian geometris tanpa pembelokan atmosfer. Fokusnya ialah tanda koreksi dan alur perhitungan dari pengamatan menuju posisi sebenarnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mendefinisikan ketinggian semu, ketinggian sebenarnya, dan refraksi dengan hubungan sudut yang benar. Pembaca dapat mengoreksi pengamatan numerik dengan mengurangi nilai refraksi dalam satuan yang seragam.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ketinggian semu a adalah sudut arah pandang yang ditentukan dari berkas cahaya setelah mengalami refraksi di atmosfer. Ketinggian sebenarnya h adalah sudut geometris arah benda jika pembelokan atmosfer tidak terjadi. Untuk benda di atas horizon dalam kondisi normal, a lebih besar daripada h dan R = a − h. Karena itu, dari ketinggian semu yang terukur, refraksi harus dikurangkan untuk memperoleh ketinggian sebenarnya (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>a ialah ketinggian semu, h ialah ketinggian sebenarnya, dan R ialah refraksi, semuanya berupa sudut yang dapat dinyatakan dalam °, ′, atau ″. Hubungan definisionalnya a = h + R dan h = a − R; untuk refraksi normal di atas horizon, R ≥ 0 dan a ≥ h.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>R = a − h; h = a − R. Prosedur: tentukan a, hitung R dengan model yang sesuai, samakan satuan, kurangkan R dari a, lalu ubah hasil ke notasi yang diminta. Konversi satuan: 1° = 60′ dan 1′ = 60″.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Diketahui a = 45° dan R = 1,0′. Ubah R menjadi derajat: 1,0′/60 = 0,01667°. Maka h = 45° − 0,01667° = 44,98333° = 44°59,0′. Latihan: Jika ketinggian semu 25° dan refraksi 2,4′, tentukan ketinggian sebenarnya dalam derajat-menit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Koreksi ini hanya menangani refraksi atmosfer dan tidak mencakup koreksi lain seperti paralaks, aberasi, atau kesalahan alat. Sistem koordinat dan pengukuran astronomi bidang datar dibahas sesuai cakupan buku atau buku lain yang relevan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pembaca memerlukan definisi refraksi pada subbab A serta salah satu metode menghitung R dari subbab B atau C. Pemisahan kedua ketinggian ini membantu memahami distorsi citra dekat horizon pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konsep yang umum ialah menambahkan R pada a untuk memperoleh h, padahal penambahan menghasilkan ketinggian semu dari ketinggian sebenarnya. Periksa kembali definisi R = a − h sebelum menerapkan koreksi.</p>
-  </details>
-  <details>
-  <summary><h3>E. Dampak refraksi pada bentuk pipih piringan matahari di dekat horizon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa refraksi yang lebih besar pada bagian bawah piringan Matahari membuat bentuk tampaknya terpipihkan saat terbit atau terbenam. Pembahasan menghubungkan variasi refraksi terhadap ketinggian dengan perubahan dimensi vertikal citra.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan secara kualitatif penyebab piringan Matahari tampak pipih dekat horizon. Pembaca dapat memperkirakan selisih refraksi antara tepi bawah dan tepi atas piringan dengan pendekatan Bennett.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dekat horizon, refraksi berubah cepat terhadap ketinggian sehingga cahaya dari tepi bawah piringan Matahari dibelokkan lebih besar daripada cahaya dari tepi atas. Perbedaan pembelokan ini menaikkan citra tepi bawah lebih banyak dan mengurangi diameter vertikal semu, sedangkan diameter mendatar relatif kurang terpengaruh. Besar dan bentuk distorsi berubah mengikuti gradien suhu, tekanan, dan struktur lapisan udara, sehingga piringan dapat tampak berbeda pada pengamatan yang berlainan (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Piringan Matahari adalah citra tampak Matahari dengan diameter sudut sekitar setengah derajat; tepi bawah dan tepi atas memiliki ketinggian semu berbeda. Pemipihan semu adalah pengurangan diameter vertikal citra akibat selisih refraksi R bawah dan R atas, dengan R dinyatakan dalam menit busur (′).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk perkiraan, hitung R bawah dan R atas secara terpisah menggunakan rumus Bennett pada ketinggian masing-masing. Selisih refraksi ΔR = R bawah − R atas memperkirakan perubahan jarak sudut vertikal citra; karena refraksi biasanya lebih besar di bawah, ΔR umumnya positif. Gunakan pendekatan hanya sebagai ilustrasi, sebab atmosfer dekat horizon dapat menyimpang kuat dari model standar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai ilustrasi, ambil tepi bawah pada a = 5,0° dan tepi atas pada a = 5,266°, selisih 0,266° atau sekitar 16′. Dengan Bennett, tepi bawah memberi q = 10,3/(5 + 5,11) = 1,0188°, u = 6,0188°, tan u ≈ 0,1055, sehingga R bawah ≈ 9,67′. Untuk tepi atas, q = 10,3/(5,266 + 5,11) ≈ 0,9927°, u ≈ 6,2587°, tan u ≈ 0,1097, sehingga R atas ≈ 9,30′. Maka ΔR ≈ 0,37′, yang menunjukkan pemipihan vertikal semu. Latihan: Gunakan rumus Bennett untuk menghitung R pada ketinggian 3,0° dan 3,266°, lalu tentukan selisih refraksinya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh numerik tidak memprediksi bentuk piringan secara presisi karena refraksi dekat horizon sangat peka terhadap profil atmosfer lokal. Pembahasan tidak mencakup pengukuran astronomi pada bidang datar maupun navigasi lintasan lingkaran besar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan hubungan ketinggian semu dan sebenarnya dari subbab D serta rumus Bennett dari subbab C. Pemahaman tersebut melengkapi penggunaan koreksi refraksi dalam perhitungan posisi benda langit.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap refraksi mengubah semua bagian piringan dengan besar yang sama sehingga bentuknya hanya bergeser. Bandingkan refraksi pada ketinggian tepi bawah dan atas untuk mengenali perubahan ukuran vertikal.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 15: Paralaks Diurnal dan Reduksi Toposentris ke Geosentris</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pergeseran posisi tampak benda langit akibat pengamat berada di permukaan Bumi, serta cara mereduksi posisi toposentris menjadi geosentris. Uraian mencakup definisi paralaks diurnal, pendekatan koreksi ketinggian, pengaruh jarak dan radius Bumi, kombinasi dengan refraksi, serta batas pengabaian untuk bintang jauh. Pengukuran astronomi di bidang datar dan pelayaran lingkaran besar berada di luar cakupan.</p>
-  <details>
-  <summary><h3>A. Definisi paralaks diurnal horizontal dan perbedaannya dengan paralaks tahunan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan paralaks diurnal sebagai efek perpindahan pengamat dari pusat ke permukaan Bumi dari paralaks tahunan akibat perubahan posisi Bumi pada orbitnya. Penekanan diberikan pada definisi paralaks horizontal dan geometri dasar pengukurannya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan sumber kedua jenis paralaks dan membedakan garis dasar pengukurannya. Pembaca dapat menghitung paralaks horizontal dari radius Bumi dan jarak benda langit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Paralaks diurnal adalah perubahan arah tampak benda langit akibat pengamat berada di permukaan Bumi, bukan di pusat Bumi. Paralaks horizontal, πₕ, ialah sudut antara arah geosentris dan toposentris saat benda berada di horizon geometri; sin πₕ = R⊕/Δ. Sebaliknya, paralaks tahunan menggunakan garis dasar orbit Bumi dan menjadi dasar definisi parsek. Untuk benda yang sama, paralaks diurnal bergantung pada radius Bumi dan jarak benda, sedangkan paralaks tahunan bergantung pada jarak benda terhadap Bumi dan garis dasar orbitnya (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Paralaks horizontal πₕ adalah sudut di pusat benda langit yang dibentuk oleh arah ke pusat Bumi dan arah ke pengamat di permukaan Bumi ketika benda berada pada horizon geometri. R⊕ ialah radius Bumi dalam km, Δ ialah jarak geosentris benda dalam km, dan πₕ dinyatakan dalam derajat, menit busur, atau detik busur; domainnya 0° ≤ πₕ ≤ 90° untuk Δ ≥ R⊕.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan segitiga siku-siku dengan sisi depan R⊕ dan sisi miring Δ: sin πₕ = R⊕/Δ, sehingga πₕ = asin(R⊕/Δ). Pastikan R⊕ dan Δ memakai satuan yang sama. Untuk Δ jauh lebih besar daripada R⊕, pendekatan sudut kecil memberi πₕ dalam radian ≈ R⊕/Δ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ambil R⊕ = 6.378 km dan jarak geosentris Bulan Δ = 384.400 km. Rasio R⊕/Δ = 0,016592; πₕ = asin(0,016592) ≈ 0,9507° ≈ 0°57′02,5″. Ini adalah paralaks diurnal horizontal, bukan paralaks tahunan. Latihan: untuk benda berjarak 1.000.000 km dan R⊕ = 6.378 km, hitung πₕ dalam derajat dan menit busur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan memakai Bumi sferis dengan radius yang dinyatakan dan jarak geosentris sesaat; perataan Bumi serta variasi jarak dapat memerlukan koreksi tersendiri. Penentuan paralaks tahunan dan pengukuran astronomi di bidang datar tidak dikembangkan di sini; bahasan bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah pemahaman segitiga dan fungsi sinus pada geometri sferis. Definisi πₕ menjadi dasar hubungan koreksi paralaks dengan ketinggian pada Subbab B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan garis dasar radius Bumi dengan garis dasar orbit Bumi pada paralaks tahunan. Hindari mencampur km dengan satuan jarak lain sebelum menghitung rasio R⊕/Δ.</p>
-  </details>
-  <details>
-  <summary><h3>B. Hubungan paralaks ketinggian p ≈ Hₚ cos a untuk Bulan dan planet dekat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menurunkan hubungan antara paralaks horizontal dan koreksi paralaks pada ketinggian benda. Pendekatan sudut kecil digunakan untuk Bulan dan planet dekat, dengan tanda koreksi yang sesuai untuk reduksi ke posisi geosentris.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung koreksi paralaks ketinggian dari paralaks horizontal dan ketinggian tampak. Pembaca dapat menjelaskan mengapa koreksi maksimum dekat horizon dan mengecil menuju zenit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Misalkan Hₚ menyatakan paralaks horizontal dan a ketinggian geosentris benda; besar paralaks ketinggian p memenuhi sin p = sin Hₚ cos a. Untuk sudut kecil, hubungan ini menjadi p ≈ Hₚ cos a, dengan sudut konsisten dalam satuan yang sama. Pada horizon, cos a mendekati satu sehingga koreksi mendekati Hₚ; di zenit, cos a = 0 sehingga koreksi mendekati nol. Dalam reduksi dari arah toposentris ke geosentris, koreksi paralaks menambah ketinggian setelah pengaruh refraksi dipisahkan (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>p ialah besar sudut paralaks ketinggian, Hₚ ialah paralaks horizontal, dan a ialah ketinggian benda di atas horizon geometri. Sudut dinyatakan dalam °, ′, atau ″; pada rumus pendekatan, p dan Hₚ harus memakai satuan yang sama, dengan 0° ≤ a ≤ 90° untuk benda di atas horizon.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung bentuk geometri p = asin(sin Hₚ × cos a). Untuk sudut kecil gunakan p ≈ Hₚ cos a. Prosedur: tetapkan Hₚ dan a, pastikan kalkulator memakai derajat bila masukan dalam derajat, hitung cos a, lalu kalikan Hₚ dengan hasilnya; tambahkan p pada ketinggian toposentris yang telah dikoreksi dari refraksi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bulan memiliki Hₚ = 0,950° dan ketinggian a = 30,0°. cos 30° = 0,866025; pendekatan memberi p ≈ 0,950° × 0,866025 = 0,82272° ≈ 0°49′21,8″. Latihan: sebuah planet dekat memiliki Hₚ = 0,020° pada ketinggian 45°; hitung p dengan pendekatan sudut kecil dalam derajat dan detik busur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hubungan pendekatan menganggap sudut paralaks kecil dan ketinggian telah dirujukkan pada horizon geometri, bukan langsung pada bacaan yang masih mengandung refraksi. Model tidak menggantikan perhitungan topocentris teliti bila diperlukan ketelitian tinggi atau koordinat pengamat dan waktu pengamatan yang rinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memakai definisi paralaks horizontal pada Subbab A dan trigonometri sferis dasar. Nilai koreksi yang diperoleh digunakan bersama koreksi refraksi pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai sin a sebagai pengganti cos a, sehingga koreksi justru dianggap terbesar di zenit. Periksa bahwa ketinggian diukur dari horizon dan bahwa kalkulator menggunakan satuan sudut yang sesuai.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pengaruh radius bumi dan jarak objek terhadap besarnya koreksi paralaks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana radius Bumi dan jarak geosentris menentukan paralaks horizontal, lalu bagaimana ketinggian memodulasi koreksi yang diterapkan. Contoh membandingkan benda dekat dengan objek yang lebih jauh.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memprediksi perubahan paralaks ketika radius Bumi atau jarak objek berubah. Pembaca dapat menghitung dan membandingkan paralaks untuk dua jarak menggunakan pendekatan sudut kecil atau fungsi invers sinus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan sin Hₚ = R⊕/Δ menunjukkan bahwa, pada jarak tetap, radius Bumi yang lebih besar menghasilkan paralaks lebih besar; pada radius tetap, objek yang lebih jauh menghasilkan paralaks lebih kecil. Untuk R⊕ jauh lebih kecil daripada Δ, Hₚ dalam radian mendekati R⊕/Δ. Koreksi pada ketinggian a selanjutnya berkurang kira-kira menurut faktor cos a. Perbedaan jarak yang besar antara Bulan dan planet atau bintang menjelaskan mengapa besar koreksi paralaksnya sangat berbeda (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>R⊕ ialah radius Bumi yang dipakai dalam model, Δ ialah jarak geosentris objek, Hₚ ialah paralaks horizontal, dan p ialah paralaks ketinggian. R⊕ serta Δ harus memakai satuan panjang yang sama; Hₚ dan p merupakan sudut dalam °, ′, atau ″.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk setiap objek, hitung Hₚ = asin(R⊕/Δ), lalu hitung p = asin(sin Hₚ × cos a) atau gunakan p ≈ Hₚ cos a. Pada pendekatan sudut kecil, Hₚ dalam detik busur ≈ 206.265 × R⊕/Δ, dengan R⊕ dan Δ dalam satuan panjang yang sama. Bandingkan hasil hanya setelah menyamakan satuan sudut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan R⊕ = 6.378 km dan Δ = 74.800.000 km, rasio R⊕/Δ ≈ 0,00008527; Hₚ ≈ 0,004884° ≈ 17,58″. Pada a = 30°, p ≈ 17,58″ × 0,866025 ≈ 15,22″. Latihan: gunakan R⊕ = 6.378 km, Δ = 384.400 km, dan a = 60° untuk menghitung Hₚ serta p dengan pendekatan sudut kecil.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh memperlakukan Bumi sebagai bola dan jarak objek sebagai jarak geosentris pada saat pengamatan. Perubahan jarak selama orbit, bentuk Bumi, serta penentuan posisi benda dari efemeris tidak dihitung secara terperinci.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pembahasan bertumpu pada persamaan paralaks horizontal Subbab A dan hubungan ketinggian Subbab B. Perkiraan besar p menjadi masukan bagi penggabungan koreksi pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menganggap jarak yang lebih besar memperbesar paralaks; rasio R⊕/Δ justru mengecil. Pastikan konversi derajat ke detik busur memakai 1° = 3.600″.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kombinasi koreksi refraksi dan paralaks pada pengamatan ketinggian Bulan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan urutan koreksi pada ketinggian Bulan yang diamati dari permukaan Bumi. Refraksi atmosfer dan paralaks diurnal dipisahkan karena keduanya memiliki sebab fisik serta arah koreksi yang berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengubah ketinggian teramati menjadi ketinggian geosentris dengan menerapkan koreksi refraksi dan paralaks secara berurutan. Pembaca dapat menyatakan asumsi yang diperlukan ketika nilai refraksi diberikan sebagai masukan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Refraksi atmosfer mengangkat posisi tampak sehingga ketinggian teramati lebih besar daripada ketinggian topocentris geometris; koreksi refraksi R dikurangkan dari bacaan. Paralaks Bulan membuat ketinggian toposentris lebih rendah daripada ketinggian geosentris, sehingga koreksi p ditambahkan untuk memperoleh arah geosentris. Secara pendekatan, a_geo ≈ a_obs − R + p, dengan p dihitung menggunakan ketinggian yang telah dikoreksi dari refraksi. Nilai refraksi bergantung pada kondisi atmosfer dan ketinggian, sehingga harus ditentukan terpisah dari paralaks (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>a_obs ialah ketinggian tampak teramati, R ialah besar koreksi refraksi atmosfer, a_topo ialah ketinggian geometris toposentris, p ialah koreksi paralaks ketinggian, dan a_geo ialah ketinggian geosentris. Semua besaran sudut dinyatakan dalam satuan yang sama; R dan p diperlakukan sebagai nilai positif dalam prosedur koreksi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional: hitung a_topo ≈ a_obs − R; hitung p ≈ Hₚ cos a_topo; lalu hitung a_geo ≈ a_topo + p. Dengan demikian, a_geo ≈ a_obs − R + p. Untuk ketelitian lebih tinggi, gunakan rumus eksak paralaks dan model refraksi yang sesuai dengan tekanan, suhu, serta kondisi pengamatan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: a_obs = 30°01′44″, R = 1′44″, Hₚ = 0,950°, sehingga a_topo = 30°. Karena cos 30° = 0,866025, p ≈ 0,82272° = 49′21,8″; maka a_geo ≈ 30° + 49′21,8″ = 30°49′21,8″. Latihan: untuk a_obs = 20°02′00″, R = 2′00″, dan Hₚ = 0,900°, hitung a_geo dengan pendekatan yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh menganggap nilai refraksi sudah diketahui dan memakai pendekatan sudut kecil untuk paralaks; nilai refraksi ilustratif bukan tabel universal. Pembahasan tidak mencakup pengukuran astronomi di bidang datar, yang menjadi cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah kemampuan menghitung p dari Hₚ dan ketinggian sebagaimana dijelaskan pada Subbab B dan C. Pemisahan kedua koreksi ini menyiapkan pembahasan tentang kapan paralaks dapat diabaikan pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menambahkan refraksi dan mengurangkan paralaks: tanda keduanya berlawanan saat mereduksi bacaan ke ketinggian geosentris. Gunakan ketinggian setelah koreksi refraksi sebagai masukan cos a dan jangan mencampur menit busur dengan derajat.</p>
-  </details>
-  <details>
-  <summary><h3>E. Batas pengabaian paralaks diurnal pada bintang jauh</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menilai kapan koreksi paralaks diurnal pada bintang jauh lebih kecil daripada ketelitian pengamatan yang dituju. Batas pengabaian dinyatakan secara operasional melalui perbandingan besar paralaks dengan ambang galat yang ditetapkan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memperkirakan paralaks diurnal bintang dari radius Bumi dan jaraknya. Pembaca dapat memutuskan apakah koreksi boleh diabaikan berdasarkan ambang ketelitian yang dinyatakan secara eksplisit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk bintang jauh, rasio R⊕/Δ sangat kecil sehingga paralaks diurnal umumnya jauh di bawah satu detik busur. Besar maksimum terjadi dekat horizon dan mendekati Hₚ; pada ketinggian a, besar koreksi mendekati Hₚ cos a. Pengabaian bukan aturan mutlak, melainkan keputusan berdasarkan apakah p lebih kecil daripada ambang galat yang dapat diterima untuk pengamatan tersebut. Bintang dekat atau pengamatan berketelitian tinggi tetap memerlukan pemeriksaan kuantitatif (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ambang pengabaian ε ialah galat sudut maksimum yang masih dapat diterima, dalam ″ atau satuan sudut lain. Paralaks diurnal Hₚ ≈ R⊕/Δ untuk sudut kecil, dan koreksi pada ketinggian a ialah p ≈ Hₚ cos a; paralaks boleh diabaikan menurut kriteria praktis hanya jika p &lt; ε.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung Hₚ ≈ 206.265 × R⊕/Δ dalam detik busur dengan R⊕ dan Δ dalam satuan panjang sama. Hitung p ≈ Hₚ cos a, lalu bandingkan dengan ε yang ditetapkan. Jika p &lt; ε, koreksi dapat diabaikan untuk sasaran ketelitian tersebut; jika p ≥ ε, terapkan koreksi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada jarak 1 pc = 3,086 × 10¹³ km, dengan R⊕ = 6.378 km, Hₚ ≈ 206.265 × 6.378/(3,086 × 10¹³) ≈ 0,0000426″. Pada horizon, p sekitar 0,0000426″; bila ambang ε = 0,01″, koreksi dapat diabaikan karena nilainya lebih kecil daripada ambang. Latihan: bintang berjarak 0,10 pc diamati pada ketinggian 30°; gunakan R⊕ = 6.378 km dan 1 pc = 3,086 × 10¹³ km untuk menghitung p dalam detik busur dan bandingkan dengan ε = 0,001″.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kriteria pengabaian hanya berlaku terhadap ambang galat yang ditentukan untuk suatu pengamatan dan tidak menyatakan bahwa paralaks secara fisik bernilai nol. Pembahasan berhenti pada koreksi posisi sferis dan tidak mencakup jalur pelayaran lingkaran besar, yang menjadi cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan rumus paralaks horizontal dari Subbab A dan faktor ketinggian dari Subbab B. Kriteria ε menghubungkan teori koreksi dengan pemilihan ketelitian pada perhitungan posisi benda langit.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyimpulkan bahwa semua bintang memiliki paralaks diurnal yang dapat diabaikan tanpa membandingkannya dengan ambang ketelitian. Pastikan jarak dan radius memakai satuan sama serta gunakan faktor cos a untuk posisi yang tidak berada di horizon.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 16: Presesi Ekuinoks dan Nutasi Sumbu Bumi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan perubahan jangka panjang dan periodik pada arah sumbu rotasi Bumi serta dampaknya terhadap koordinat ekuatorial. Pembahasan mencakup mekanisme dan laju presesi, pendekatan perubahan koordinat, nutasi, serta reduksi posisi bintang dari epok katalog ke epok pengamatan. Pengukuran astronomi di bidang datar dan jalur pelayaran lingkaran besar tidak dibahas.</p>
-  <details>
-  <summary><h3>A. Mekanisme presesi aksial bumi dengan periode sekitar 25.772 tahun</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerangkan bagaimana torsi gravitasi Matahari dan Bulan pada tonjolan ekuator Bumi mengubah arah sumbu rotasinya. Gerak kerucut sumbu itu menghasilkan presesi aksial dengan periode sekitar 25.772 tahun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan hubungan antara torsi pada tonjolan ekuator dan perubahan arah sumbu Bumi. Mahasiswa dapat menghitung perpindahan sudut ideal sumbu untuk selang waktu tertentu dengan menganggap laju presesi konstan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bumi bukan bola sempurna: tonjolan ekuatornya mengalami torsi gravitasi dari Matahari dan Bulan, sementara rotasi Bumi mempertahankan momentum sudutnya. Akibatnya, arah sumbu rotasi bergerak mengitari kutub ekliptika dalam lintasan kerucut, bukan berubah dengan cepat mengikuti arah torsi. Periode presesi aksial saat ini sekitar 25.772 tahun, sehingga model laju seragam memberi perpindahan sudut sekitar 360° dibagi periode tersebut. Gerak presesi memengaruhi kerangka koordinat ekuatorial dan letak titik ekuinoks (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Presesi aksial adalah perubahan lambat arah sumbu rotasi Bumi akibat torsi eksternal pada Bumi yang pepat. Periode presesi P ≈ 25.772 tahun; sudut fase presesi ψ dinyatakan dalam ° atau radian, dengan 360° = 2π radian. Model laju konstan hanya berlaku sebagai pendekatan untuk rentang waktu terbatas.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Laju sudut ideal ωₚ = 360° ÷ P. Untuk selang waktu Δt dalam tahun, perpindahan sudut ideal Δψ = ωₚ × Δt. Prosedur: nyatakan Δt dan P dalam satuan tahun yang sama, hitung ωₚ, lalu kalikan dengan Δt; hasil dalam derajat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Δt = 100 tahun dan P = 25.772 tahun, ωₚ = 360° ÷ 25.772 = 0,0139686° per tahun. Maka Δψ = 0,0139686° × 100 = 1,39686°, atau sekitar 1,397°. Latihan: Dengan P = 25.772 tahun, hitung perpindahan sudut ideal selama 250 tahun dalam derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Model ini mengidealkan laju presesi sebagai konstan dan tidak menghitung nutasi atau perubahan laju dari waktu ke waktu. Perhitungan koordinat akibat presesi dibahas pada subbab C dan E.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman tentang gerak sumbu menjadi prasyarat untuk memahami pergeseran titik vernal equinox pada subbab B. Konsep torsi dan momentum sudut digunakan sebagai penjelasan fisik, bukan sebagai pembahasan mekanika benda tegar secara lengkap.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menyamakan periode presesi 25.772 tahun dengan perubahan 25.772°; periode itu menyatakan waktu untuk satu putaran ideal 360°. Pastikan selang waktu dibagi periode sebelum dikalikan 360°.</p>
-  </details>
-  <details>
-  <summary><h3>B. Pergeseran titik vernal equinox ke barat sekitar 50,29″ per tahun</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan presesi sumbu Bumi dengan pergeseran titik vernal equinox terhadap latar bintang. Fokusnya adalah laju rata-rata sekitar 50,29″ per tahun dan konversinya ke satuan sudut lain.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat mengonversi laju pergeseran titik vernal equinox dari detik busur per tahun ke menit busur, derajat, atau waktu. Mahasiswa dapat menghitung besar pergeseran untuk selang waktu tertentu dengan menyatakan konvensi arah secara benar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Akibat presesi, titik vernal equinox bergeser ke arah barat sepanjang ekliptika terhadap bintang-bintang jauh. Laju rata-ratanya sekitar 50,29″ per tahun, setara dengan sekitar 0,013969° per tahun karena 1° = 3.600″. Dalam 100 tahun, pendekatan laju konstan memberi pergeseran sekitar 1,3969°. Arah barat menunjukkan perubahan kerangka koordinat ekuatorial, bukan gerak tahunan semu Matahari di sepanjang ekliptika (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik vernal equinox adalah salah satu perpotongan ekliptika dan ekuator langit, yang menjadi titik asal asensio rekta α. Laju pergeserannya dinyatakan sebagai 50,29″ per tahun; 60″ = 1′ dan 3.600″ = 1°. Arah barat merujuk pada arah sepanjang ekliptika dalam konvensi astronomi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk selang Δt tahun, besar pergeseran busur s = 50,29″ × Δt. Konversi: s dalam derajat = s dalam detik busur ÷ 3.600; s dalam menit busur = s dalam detik busur ÷ 60. Prosedur: hitung s, konversikan satuannya, lalu cantumkan arah barat secara terpisah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Selama 20 tahun, s = 50,29″ × 20 = 1.005,8″. Karena 1.005,8″ = 16′ × 60″ + 45,8″, hasilnya 16′45,8″; dalam derajat, 1.005,8″ ÷ 3.600 = 0,2793889°, atau sekitar 0,2794° ke barat. Latihan: Hitung pergeseran titik vernal equinox selama 35 tahun dalam detik busur dan derajat, dengan laju 50,29″ per tahun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Laju 50,29″ per tahun digunakan sebagai nilai rata-rata pendekatan, bukan model presisi tinggi untuk semua epok. Pengukuran astronomi di bidang datar dan navigasi lingkaran besar berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan mekanisme presesi dari subbab A pada titik asal koordinat ekuatorial. Besar pergeseran tersebut menjadi konteks bagi pendekatan perubahan α dan δ pada subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan mengonversi detik busur ke derajat dengan membagi 60; pembaginya 3.600. Jangan pula membalik arah: pergeseran titik vernal equinox yang dibahas di sini adalah ke barat.</p>
-  </details>
-  <details>
-  <summary><h3>C. Pendekatan perubahan koordinat Δα dan Δδ akibat presesi tahunan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan pendekatan laju perubahan asensio rekta dan deklinasi akibat presesi tahunan. Rumus digunakan untuk perubahan kecil pada koordinat ekuatorial dan mensyaratkan satuan sudut serta konvensi tanda yang konsisten.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung Δα dan Δδ untuk bintang dengan koordinat α dan δ yang diketahui serta selang waktu dalam tahun. Mahasiswa dapat membedakan perubahan asensio rekta sebagai sudut dari perubahan asensio rekta yang dinyatakan dalam jam waktu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dalam pendekatan tahunan di sekitar epok acuan J2000, laju perubahan koordinat dapat ditulis dα/dt ≈ 46,1″ + 20,0″ sin α tan δ dan dδ/dt ≈ 20,0″ cos α, dengan t dalam tahun. Di sini Δα mula-mula merupakan perubahan sudut asensio rekta, bukan detik waktu. Jika hasil Δα perlu dinyatakan sebagai waktu, gunakan 15° = 1 jam dan 15″ sudut = 1 detik waktu. Bentuk pendekatan dan koefisiennya harus digunakan hanya untuk selang serta epok yang sesuai (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α adalah asensio rekta dalam rentang 0ʰ ≤ α &lt; 24ʰ, δ adalah deklinasi dengan −90° ≤ δ ≤ 90°, dan Δt adalah selang waktu dalam tahun. Δα dan Δδ pada rumus dinyatakan dalam detik busur; trigonometri memakai sudut α dan δ yang konsisten. Koefisien pendekatan dα/dt dan dδ/dt masing-masing berunit detik busur per tahun.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Δα ≈ (46,1″ + 20,0″ sin α tan δ) × Δt; Δδ ≈ 20,0″ cos α × Δt. Prosedur: masukkan α dan δ, hitung sin α, tan δ, dan cos α, lalu kalikan laju masing-masing dengan Δt. Jika Δα hendak dinyatakan sebagai detik waktu, bagi hasil sudut dalam detik busur dengan 15.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Diketahui α = 6ʰ = 90°, δ = 30°, dan Δt = 10 tahun. sin 90° = 1, tan 30° ≈ 0,577350, dan cos 90° = 0. Maka laju dα/dt ≈ 46,1″ + 20,0″ × 1 × 0,577350 = 57,647″ per tahun, sehingga Δα ≈ 576,47″ = 38,431 detik waktu. Δδ ≈ 20,0″ × 0 × 10 = 0″. Latihan: Untuk α = 3ʰ = 45°, δ = 20°, dan Δt = 5 tahun, hitung Δα dan Δδ dalam detik busur; nyatakan juga Δα dalam detik waktu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus merupakan pendekatan laju presesi di sekitar epok acuan dan menganggap perubahan koordinat kecil; rumus ini bukan pengganti transformasi presisi untuk rentang waktu besar. Pengukuran astronomi di bidang datar termasuk cakupan Buku 19, sedangkan lintasan pelayaran lingkaran besar termasuk cakupan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memerlukan konversi jam dan derajat serta pemahaman koordinat ekuatorial. Hasilnya digunakan secara operasional dalam reduksi posisi bintang pada subbab E, sementara pengaruh nutasi dibahas pada subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah membaca Δα dalam detik busur sebagai detik waktu; konversinya memerlukan pembagian dengan 15. Hindari memakai derajat untuk satu faktor trigonometrik dan radian untuk faktor lain dalam satu perhitungan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Konsep nutasi sebagai osilasi periodik kecil berperiode utama 18,6 tahun</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini membedakan nutasi dari presesi dengan menekankan sifat osilasi periodiknya yang kecil. Periode utama nutasi sekitar 18,6 tahun dan terutama berkaitan dengan perubahan periodik geometri orbit Bulan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan perbedaan fisik dan temporal antara presesi dan nutasi. Mahasiswa dapat menggunakan pendekatan suku utama nutasi untuk menghitung koreksi periodik bujur ekliptika dan kemiringan ekliptika pada fase yang diberikan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Nutasi adalah osilasi kecil yang menumpang pada gerak presesi sumbu rotasi dan menyebabkan perubahan periodik pada kerangka langit. Komponen utamanya memiliki periode sekitar 18,6 tahun, terkait dengan gerak mundur garis simpul orbit Bulan. Dalam pendekatan suku utama, nutasi bujur Δψ ≈ −17,2″ sin Ω dan nutasi kemiringan ekliptika Δε ≈ 9,2″ cos Ω, dengan Ω sebagai bujur simpul naik Bulan. Model dua suku ini menjelaskan komponen utama, tetapi tidak mencakup seluruh komponen nutasi (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nutasi adalah variasi periodik kecil pada orientasi sumbu Bumi yang bertumpang tindih dengan presesi. Δψ menyatakan koreksi nutasi bujur ekliptika, Δε menyatakan koreksi kemiringan ekliptika, dan Ω adalah bujur simpul naik orbit Bulan; sudut dinyatakan dalam ° atau radian, sedangkan hasil koreksi dapat dinyatakan dalam ″.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Suku utama: Δψ ≈ −17,2″ sin Ω; Δε ≈ 9,2″ cos Ω. Prosedur: tentukan Ω pada epok yang dimaksud, evaluasi sin Ω dan cos Ω dengan sudut dalam satuan konsisten, lalu kalikan masing-masing hasil dengan amplitudo suku utama. Periode utama osilasi sekitar 18,6 tahun.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada fase Ω = 90°, sin 90° = 1 dan cos 90° = 0. Maka Δψ ≈ −17,2″ × 1 = −17,2″ dan Δε ≈ 9,2″ × 0 = 0″. Tanda negatif menunjukkan arah koreksi menurut konvensi rumus. Latihan: Untuk Ω = 180°, hitung Δψ dan Δε menggunakan suku utama di atas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan hanya memakai suku utama nutasi dan tidak menghasilkan koreksi presisi penuh untuk suatu tanggal. Efek nutasi tidak boleh disamakan dengan gerak presesi jangka panjang atau gerak tahunan semu Matahari.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini mengembangkan gambaran presesi dari subbab A dengan menambahkan osilasi periodik. Koreksi nutasi merupakan salah satu hal yang perlu dipertimbangkan ketika posisi katalog direduksi ke epok pengamatan pada subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan memperlakukan nutasi sebagai perubahan monoton searah selama puluhan tahun; fase sinusoidalnya membuat tanda dan nilainya berubah. Pastikan Ω dalam kalkulator trigonometri ditafsirkan dalam satuan sudut yang benar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Reduksi posisi bintang dari epok katalog ke epok pengamatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkum penggunaan perubahan koordinat akibat presesi untuk membawa posisi bintang dari epok katalog ke epok pengamatan. Prosedur menuntut pencatatan epok, koordinat awal, selang waktu, konvensi tanda, serta tingkat ketelitian pendekatan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menentukan selang waktu antara epok katalog dan epok pengamatan serta menghitung koordinat ekuatorial hasil reduksi dengan pendekatan tahunan. Mahasiswa dapat menyatakan keterbatasan hasil apabila koreksi nutasi atau transformasi presisi belum diterapkan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Reduksi dimulai dengan mencatat epok katalog, epok pengamatan, dan α serta δ pada epok katalog dalam kerangka koordinat yang sama. Selang Δt ditentukan dalam tahun, kemudian pendekatan pada subbab C dipakai untuk memperoleh Δα dan Δδ; koreksi ditambahkan dengan tanda sesuai arah transformasi yang dipilih. Asensio rekta hasil dapat dinyatakan dalam jam setelah perubahan sudut dikonversi menggunakan 15° = 1 jam. Untuk kebutuhan presisi tinggi, reduksi harus menggunakan model presesi dan nutasi yang sesuai dengan epok serta ketelitian pengamatan (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Epok adalah waktu acuan yang menentukan orientasi kerangka koordinat dan nilai koordinat benda langit. α₀ dan δ₀ adalah koordinat katalog; α₁ dan δ₁ adalah koordinat pada epok pengamatan; Δt adalah selang dalam tahun. Dalam pendekatan ini, Δα dan Δδ adalah perubahan sudut, dengan rentang α dinormalisasi ke 0ʰ ≤ α &lt; 24ʰ dan deklinasi tetap pada −90° ≤ δ ≤ 90°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung Δt = epok pengamatan − epok katalog dalam tahun. Gunakan Δα ≈ (46,1″ + 20,0″ sin α₀ tan δ₀) × Δt dan Δδ ≈ 20,0″ cos α₀ × Δt; kemudian α₁ ≈ α₀ + Δα dan δ₁ ≈ δ₀ + Δδ, dengan sudut dijumlahkan dalam satuan seragam. Konversi Δα dari detik busur menjadi detik waktu dengan membagi 15, lalu normalkan α₁ ke rentang 24 jam bila perlu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk bintang dengan α₀ = 6ʰ dan δ₀ = 30° pada epok katalog, cari posisi 10 tahun kemudian memakai pendekatan subbab C. Karena α₀ = 90°, sin α₀ = 1 dan cos α₀ = 0; tan 30° ≈ 0,577350. Maka Δα ≈ (46,1″ + 20,0″ × 0,577350) × 10 = 576,47″ sudut = 38,431 detik waktu, sedangkan Δδ ≈ 0″. Hasil pendekatan: α₁ ≈ 6ʰ00ᵐ38,431ˢ dan δ₁ ≈ 30°. Latihan: Untuk α₀ = 12ʰ, δ₀ = 0°, dan selang 5 tahun, hitung α₁ dan δ₁ dengan pendekatan yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh dan prosedur ini memakai pendekatan tahunan sederhana, menganggap perubahan kecil, dan tidak memasukkan koreksi nutasi numerik, gerak diri bintang, atau koreksi lain. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19 dan jalur pelayaran lingkaran besar kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini mengintegrasikan koordinat ekuatorial, konversi jam-derajat, perubahan presesi pada subbab C, dan konsep nutasi pada subbab D. Pemahaman epok dan transformasi koordinat menjadi dasar untuk perhitungan posisi benda langit pada bagian berikutnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jangan menambahkan koreksi tanpa memastikan bahwa Δt dan arah transformasi sesuai dengan definisi epok katalog menuju epok pengamatan. Jangan menjumlahkan detik busur langsung pada jam waktu; konversikan Δα dengan faktor 15 terlebih dahulu.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 17: Jarak Sudut dan Sudut Posisi antara Dua Benda Langit</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan cara menghitung jarak sudut dan sudut posisi dua benda langit dari koordinat ekuatorial serta memeriksa hasilnya, termasuk untuk pemisahan yang sangat kecil. Pembahasan dibatasi pada geometri bola langit dan penerapannya dalam pengamatan; pengukuran astronomi di bidang datar dibahas dalam Buku 19, sedangkan jalur pelayaran lingkaran besar dibahas dalam Buku 23.</p>
-  <details>
-  <summary><h3>A. Rumus cosinus sferis untuk jarak sudut θ antara (α₁, δ₁) dan (α₂, δ₂)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan dua koordinat ekuatorial dengan jarak sudut di sepanjang lingkaran besar pada bola langit. Perhitungan menggunakan asensio rekta dan deklinasi kedua benda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung jarak sudut θ dari pasangan koordinat (α₁, δ₁) dan (α₂, δ₂). Pembaca dapat mengubah asensio rekta dari jam ke derajat sebelum menerapkan rumus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jarak sudut θ adalah sudut pusat bola langit antara arah kedua benda, bukan jarak lurus di ruang. Untuk selisih asensio rekta Δα = α₂ − α₁, rumus cosinus sferis memberi cos θ = sin δ₁ sin δ₂ + cos δ₁ cos δ₂ cos Δα. Semua sudut harus dinyatakan dalam satuan yang konsisten saat evaluasi trigonometri. Hubungan ini digunakan dalam astronomi sferis untuk menghubungkan koordinat ekuatorial dan pemisahan benda langit (Smart & Green, 1977).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>α₁ dan α₂ adalah asensio rekta dalam derajat atau jam; δ₁ dan δ₂ adalah deklinasi dalam rentang −90° hingga +90°; Δα adalah selisih asensio rekta yang dapat direduksi modulo 360°; θ ∈ [0°, 180°] adalah jarak sudut. Satu jam asensio rekta setara dengan 15°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung Δα = α₂ − α₁, lalu evaluasi C = sin δ₁ sin δ₂ + cos δ₁ cos δ₂ cos Δα. Jarak sudutnya θ = acos(C). Jika α dinyatakan dalam jam, ubah terlebih dahulu dengan α(°) = 15° × α(jam); pastikan seluruh argumen fungsi trigonometri memakai satuan sudut yang sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: α₁ = 0°, δ₁ = 0°, α₂ = 60°, dan δ₂ = 30°. Δα = 60°; C = sin 0° sin 30° + cos 0° cos 30° cos 60° = 0 + 1 × 0,8660 × 0,5 = 0,4330. Maka θ = acos(0,4330) ≈ 64,33°. Latihan: Hitung θ untuk α₁ = 2 jam, δ₁ = 10°, α₂ = 6 jam, dan δ₂ = 10°; nyatakan hasil dalam derajat hingga dua angka di belakang koma.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus mengasumsikan koordinat kedua benda merujuk pada sistem dan epoch yang sama, serta tidak memasukkan koreksi gerak atau refraksi. Pengukuran astronomi di bidang datar diserahkan kepada Buku 19 dan jalur pelayaran lingkaran besar kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pembaca perlu memahami koordinat ekuatorial dan konversi jam ke derajat. Hasil subbab ini menjadi dasar rumus haversine pada Subbab B dan penerapan pengamatan pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memasukkan selisih asensio rekta dalam jam langsung ke fungsi cosinus yang mengharapkan derajat, sehingga sudutnya meleset. Ubah jam ke derajat dengan faktor 15° per jam dan periksa konsistensi satuan sebelum menghitung.</p>
-  </details>
-  <details>
-  <summary><h3>B. Rumus haversine sferis untuk menjaga presisi numerik sudut sangat kecil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan bentuk haversine untuk mengurangi kehilangan presisi ketika dua arah langit hampir berimpit. Bentuk ini sangat berguna ketika selisih sudut kecil membuat nilai cos θ sangat dekat dengan satu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung jarak sudut kecil menggunakan rumus haversine. Pembaca dapat menjelaskan mengapa bentuk ini lebih stabil secara numerik daripada mengambil acos dari nilai yang sangat dekat dengan satu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Haversine didefinisikan sebagai hav(x) = sin²(x/2). Untuk koordinat ekuatorial, hav θ = hav(δ₂ − δ₁) + cos δ₁ cos δ₂ hav(Δα). Jarak sudut diperoleh dari θ = 2 asin(√h), dengan h sebagai nilai ruas kanan yang telah dihitung. Bentuk haversine menghindari pengurangan numerik yang sensitif pada perhitungan 1 − cos θ (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>h adalah haversine jarak sudut dan merupakan bilangan tanpa satuan dalam rentang 0 hingga 1; θ adalah jarak sudut dalam derajat atau radian; Δα = α₂ − α₁; δ₁ dan δ₂ adalah deklinasi. Fungsi asin menghasilkan sudut dengan satuan yang sesuai dengan pengaturan perhitungan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung h = sin²((δ₂ − δ₁)/2) + cos δ₁ cos δ₂ sin²(Δα/2). Kemudian hitung θ = 2 asin(√h). Untuk satuan derajat, pastikan kalkulator berada pada mode derajat; jika koordinat asensio rekta diberikan dalam jam, ubah ke derajat terlebih dahulu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: δ₁ = δ₂ = 0° dan Δα = 1″ = 1/3600° ≈ 0,00027778°. Maka h = sin²(0,00013889°) ≈ 5,876 × 10⁻¹² dan θ = 2 asin(√h) ≈ 0,00027778° = 1″. Latihan: Gunakan rumus haversine untuk δ₁ = δ₂ = 20° dan Δα = 0,01°; hitung θ dalam derajat hingga enam angka di belakang koma.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus ini meningkatkan kestabilan perhitungan sudut kecil, tetapi tidak menggantikan keseragaman sistem koordinat atau pemeriksaan mutu data. Penanganan pengukuran citra pada bidang datar tetap berada dalam cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan koordinat dan selisih sudut yang diperkenalkan pada Subbab A. Hasilnya dapat dipakai dalam penentuan posisi relatif dan pemeriksaan batas numerik pada Subbab E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung θ = acos(cos θ) untuk pemisahan amat kecil dapat gagal bila pembulatan membuat cos θ tepat menjadi 1 atau sedikit di luar domain fungsi. Gunakan haversine, dan batasi h akibat galat pembulatan ke rentang 0 hingga 1 sebelum mengambil akar.</p>
-  </details>
-  <details>
-  <summary><h3>C. Definisi sudut posisi (PA) diukur dari arah utara langit ke timur</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan konvensi sudut posisi sebagai arah relatif satu benda terhadap benda acuan pada bola langit. Arah diukur dari utara langit menuju timur dan dinyatakan dalam rentang satu putaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung sudut posisi PA dari dua koordinat ekuatorial dengan fungsi atan2. Pembaca dapat mengubah hasil ke rentang 0° hingga kurang dari 360° sesuai konvensi arah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sudut posisi PA diukur di titik benda acuan, mulai dari arah utara langit dan bertambah ke arah timur. Dengan Δα = α₂ − α₁, komponen pembilangnya adalah sin Δα dan komponen penyebutnya adalah cos δ₁ tan δ₂ − sin δ₁ cos Δα. Fungsi atan2 mempertahankan informasi kuadran yang hilang jika hanya memakai fungsi arctan biasa. Konvensi arah dan penggunaan koordinat ekuatorial perlu dinyatakan secara eksplisit dalam pelaporan (Green, 1985).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>PA adalah sudut posisi benda kedua relatif terhadap benda pertama, diukur dari utara langit ke timur, dalam rentang 0° hingga kurang dari 360°. δ₁ adalah deklinasi benda acuan, δ₂ deklinasi benda sasaran, dan Δα selisih asensio rekta; semua sudut masukan harus memakai satuan konsisten.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung Y = sin Δα dan X = cos δ₁ tan δ₂ − sin δ₁ cos Δα. Tentukan PA = atan2(Y, X), lalu normalkan dengan PA = (PA + 360°) modulo 360° bila keluaran awal negatif. Jika X = 0 dan Y = 0, arah tidak terdefinisi dan tidak boleh diberi nilai sudut posisi biasa.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: benda acuan memiliki α₁ = 0°, δ₁ = 0° dan benda sasaran α₂ = 90°, δ₂ = 0°. Maka Δα = 90°, Y = sin 90° = 1, X = cos 0° tan 0° − sin 0° cos 90° = 0, sehingga PA = atan2(1, 0) = 90°, yaitu arah timur dari utara langit. Latihan: Hitung PA untuk α₁ = 0°, δ₁ = 0°, α₂ = 0°, dan δ₂ = 20°; nyatakan hasil dalam derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sudut posisi bergantung pada urutan benda acuan dan benda sasaran serta pada konvensi arah yang dipakai. Tepat pada arah yang berimpit, PA tidak terdefinisi; geometri pelayaran lingkaran besar bukan bagian pembahasan ini dan diserahkan kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini mengandaikan pembaca memahami koordinat ekuatorial dan fungsi trigonometri sferis. Jarak sudut dari Subbab A atau B bersama PA memberi deskripsi posisi relatif yang digunakan dalam Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai arctan(Y/X) tanpa pemeriksaan kuadran dapat menghasilkan PA yang berbeda 180° dari arah sebenarnya. Gunakan atan2(Y, X), lalu normalkan hasil negatif ke rentang yang ditetapkan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Aplikasi jarak sudut pada pengamatan pasangan bintang dan okultasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menerapkan jarak sudut dan sudut posisi untuk menggambarkan konfigurasi dua benda di langit. Contohnya mencakup pemisahan pasangan bintang serta pemeriksaan kedekatan benda latar dalam peristiwa okultasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan pemisahan sudut dan arah relatif pasangan bintang dari koordinatnya. Pembaca dapat menggunakan hasil jarak sudut sebagai ukuran geometris awal dalam menilai kedekatan pada pengamatan okultasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk pasangan bintang, jarak sudut menyatakan pemisahan tampak pada bola langit, sedangkan PA menyatakan orientasi garis penghubungnya. Dalam pengamatan okultasi, pemisahan sudut dapat dibandingkan dengan skala sudut benda penutup atau lintasan prediksi untuk menilai kedekatan konfigurasi. Perbandingan tersebut memerlukan koordinat pada epoch dan kerangka acuan yang sama. Perhitungan posisi dan algoritme astronomi menjadi dasar penerapan kuantitatif semacam ini (Meeus, 1998).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan bintang adalah dua bintang yang posisi tampaknya dibandingkan; okultasi adalah peristiwa ketika satu benda langit menutupi benda lain dari sudut pandang pengamat. θ menyatakan pemisahan sudut, PA orientasi relatif dari utara langit ke timur, dan satuan sudut dapat berupa derajat, menit busur, atau detik busur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil koordinat ekuatorial kedua benda pada epoch yang sama. Hitung θ dengan rumus cosinus sferis pada Subbab A atau haversine pada Subbab B; hitung PA dengan rumus Subbab C bila arah diperlukan. Bandingkan θ dengan ukuran sudut atau kriteria prediksi pengamatan yang dinyatakan dalam satuan sama, tanpa menafsirkan perbandingan itu sebagai jarak fisik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua bintang memiliki α₁ = 0°, δ₁ = 0° dan α₂ = 60°, δ₂ = 30°. Dari perhitungan cosinus sferis, cos θ = 0,4330 dan θ ≈ 64,33°. Komponen PA memberi Y = sin 60° = 0,8660 dan X = cos 0° tan 30° − sin 0° cos 60° = 0,5774, sehingga PA = atan2(0,8660, 0,5774) = 56,31°. Latihan: Hitung θ untuk dua benda dengan α₁ = 0°, δ₁ = 0°, α₂ = 30°, dan δ₂ = 0°; nyatakan hasil dalam derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jarak sudut dan PA hanya mendeskripsikan arah tampak, bukan jarak tiga dimensi atau kepastian terjadinya okultasi. Pengukuran citra pada bidang datar diserahkan kepada Buku 19, sementara prediksi lintasan pelayaran lingkaran besar berada dalam Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menerapkan rumus jarak sudut dari Subbab A dan B serta konvensi PA dari Subbab C. Pemeriksaan rentang sudut dan perilaku dekat nol pada Subbab E penting sebelum hasil dipakai dalam interpretasi pengamatan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Jarak sudut kecil tidak dengan sendirinya membuktikan dua bintang terikat secara fisik atau bahwa okultasi pasti terjadi. Bedakan pemisahan tampak dari jarak ruang dan gunakan data posisi serta waktu yang sesuai untuk menilai peristiwa.</p>
-  </details>
-  <details>
-  <summary><h3>E. Verifikasi batas 0° ≤ θ ≤ 180° dan penanganan kasus sudut mendekati 0°</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memeriksa domain hasil jarak sudut dan menangani keadaan ketika kedua arah hampir berimpit. Pemeriksaan tersebut mencegah hasil tak terdefinisi akibat pembulatan dan kesalahan pemilihan cabang fungsi invers.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memverifikasi bahwa jarak sudut berada pada rentang 0° hingga 180°. Pembaca dapat mengenali arah berimpit dan memilih metode numerik yang sesuai ketika pemisahannya mendekati nol.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jarak sudut pada bola selalu memenuhi 0° ≤ θ ≤ 180°, dengan 0° untuk arah berimpit dan 180° untuk arah berlawanan. Pada rumus cosinus sferis, nilai masukan acos secara matematis berada di antara −1 dan 1, tetapi galat pembulatan dapat sedikit melampaui batas tersebut. Karena itu, nilai kosinus terhitung perlu dibatasi ke rentang −1 hingga 1 sebelum evaluasi acos. Untuk pemisahan sangat kecil, bentuk haversine lebih aman secara numerik (Roy & Clarke, 2003).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>θ adalah jarak sudut utama antara dua arah pada bola langit dan memenuhi 0° ≤ θ ≤ 180°. Arah berimpit terjadi ketika koordinat menyatakan arah yang sama, sedangkan arah berlawanan memiliki jarak 180°; PA pada arah berimpit tidak terdefinisi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung C = sin δ₁ sin δ₂ + cos δ₁ cos δ₂ cos Δα, lalu gunakan C′ = min(1, max(−1, C)) dan θ = acos(C′). Jika C′ sangat dekat dengan 1, hitung pula θ melalui haversine h = sin²((δ₂ − δ₁)/2) + cos δ₁ cos δ₂ sin²(Δα/2), kemudian θ = 2 asin(√h). Laporkan θ dalam rentang 0° hingga 180° dan nyatakan nol bila koordinat identik dalam ketelitian data.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk dua arah identik, δ₁ = δ₂ = 12° dan Δα = 0°. Rumus cosinus memberi C = sin² 12° + cos² 12° = 1, sehingga θ = acos(1) = 0°; haversine memberi h = 0 dan θ = 2 asin(0) = 0°. Latihan: Untuk δ₁ = δ₂ = 0° dan Δα = 180°, hitung C dan verifikasi bahwa θ = 180°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembatasan nilai C hanya memperbaiki penyimpangan kecil akibat pembulatan dan tidak membenarkan data koordinat yang salah. Pemeriksaan ini berlaku pada geometri bola langit; pengukuran astronomi di bidang datar tetap menjadi cakupan Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini memeriksa hasil dari rumus cosinus sferis pada Subbab A dan melengkapi metode sudut kecil pada Subbab B. Aturan ini juga berlaku saat hasil jarak sudut dan PA digunakan untuk pasangan bintang atau okultasi pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konkret ialah langsung menghitung acos(1,0000000002), yang tidak memiliki hasil riil karena argumennya di luar domain fungsi. Batasi nilai kosinus ke rentang −1 hingga 1 untuk galat pembulatan kecil, lalu gunakan haversine bila sudut mendekati nol.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 18: Waktu Transit Meridian dan Penentuan Posisi Pengamat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas pemanfaatan transit meridian dan waktu sideris untuk menghubungkan koordinat benda langit dengan lintang dan bujur pengamat. Uraiannya mencakup hubungan waktu transit dengan asensio rekta, penentuan lintang melalui kulminasi, peredaman bias refraksi, serta penentuan bujur dari waktu sideris lokal dan Greenwich. Pengukuran astronomi di bidang datar dan jalur pelayaran lingkaran besar berada di luar cakupan.</p>
-  <details>
-  <summary><h3>A. Penentuan waktu transit meridian lokal saat LST = α</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan syarat transit atas meridian lokal melalui kesamaan waktu sideris lokal dan asensio rekta. Fokusnya adalah mengubah asensio rekta menjadi waktu sideris transit dan membedakannya dari waktu sipil.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan waktu sideris lokal saat sebuah benda melintasi meridian serta mengonversi asensio rekta antara jam, menit, dan detik waktu. Pembaca juga dapat menyatakan syarat transit menggunakan sudut jam.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sudut jam H menyatakan jarak sudut benda dari meridian lokal dan memenuhi H = LST − α, sehingga transit terjadi ketika H = 0 dan LST = α (Smart & Green, 1977). Asensio rekta dapat dinyatakan dalam jam waktu, dengan 24 jam setara 360° dan 1 jam setara 15°. Kesamaan tersebut menentukan waktu sideris lokal transit, bukan secara langsung waktu sipil, karena konversi ke waktu sipil memerlukan tanggal, zona waktu, dan hubungan waktu sideris dengan waktu Matahari.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>LST adalah waktu sideris lokal dalam jam waktu, α adalah asensio rekta dalam jam waktu atau derajat, dan H adalah sudut jam dalam jam waktu atau derajat. Transit meridian atas terjadi saat H = 0; hubungan sudutnya menggunakan 1 jam waktu = 15° dan 1° = 4 menit waktu. Besaran sudut dinyatakan dalam rentang 0° ≤ α &lt; 360° atau padanan 0 jam ≤ α &lt; 24 jam.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>H = LST − α (modulo 24 jam). Pada transit meridian atas, H = 0 sehingga LST = α (modulo 24 jam). Prosedur: samakan satuan α dan LST, ubah α ke rentang 0–24 jam bila perlu, lalu catat nilai itu sebagai waktu sideris lokal transit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: α = 5 jam 35 menit 17 detik. Karena transit terjadi saat LST = α, waktu sideris lokal transit adalah 5 jam 35 menit 17 detik, atau 5 + 35/60 + 17/3600 = 5,5881 jam sideris. Dalam derajat, 5 jam × 15° + 35 menit × 15°/60 + 17 detik × 15°/3600 = 83,8208°. Latihan: Benda memiliki α = 12 jam 18 menit 40 detik. Tentukan LST transitnya dalam jam waktu dan derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kesamaan LST = α berlaku untuk transit meridian atas dan tidak dengan sendirinya menentukan waktu sipil atau transit bawah. Konversi ke waktu sipil dan penentuan posisi pengamat dibahas pada subbab lain.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah pemahaman asensio rekta, sudut jam, dan sistem koordinat khatulistiwa. Hasil waktu transit menjadi dasar pengamatan kulminasi untuk menentukan lintang pada subbab B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyamakan waktu sideris dengan waktu sipil atau memakai faktor 15° per menit waktu. Gunakan 15° per jam waktu dan bedakan secara konsisten satuan waktu sudut dari jam sipil.</p>
-  </details>
-  <details>
-  <summary><h3>B. Penentuan lintang geografis pengamat dari ketinggian kulminasi bintang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan ketinggian bintang saat kulminasi meridian dan deklinasi bintang untuk memperoleh lintang pengamat. Rumus dibedakan menurut apakah bintang berkulminasi di sisi selatan atau utara zenit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung lintang dari ketinggian kulminasi dan deklinasi bintang dengan konvensi tanda yang dinyatakan jelas. Pembaca dapat memeriksa hasil melalui hubungan jarak zenit, deklinasi, dan lintang.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada kulminasi atas, posisi bintang terhadap meridian dan zenit menentukan hubungan antara ketinggian h, deklinasi δ, dan lintang φ (Green, 1985). Untuk pengamat di belahan utara yang melihat bintang berkulminasi di selatan zenit, φ = 90° − h + δ. Jika bintang berkulminasi di utara zenit, φ = h − 90° + δ, dengan tanda lintang dan deklinasi dipertahankan. Pengukuran mengandaikan ketinggian telah dikoreksi terhadap refraksi atmosfer dan nilai deklinasi merujuk pada waktu pengamatan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>φ adalah lintang geografis bertanda, positif di utara dan negatif di selatan; δ adalah deklinasi bertanda, positif di utara khatulistiwa langit; h adalah ketinggian geometris bintang di atas horizon, 0° ≤ h ≤ 90° untuk objek di atas horizon. z = 90° − h adalah jarak zenit. Semua sudut dinyatakan dalam derajat, menit busur, dan detik busur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kulminasi di selatan zenit: φ = 90° − h + δ. Untuk kulminasi di utara zenit: φ = h − 90° + δ. Prosedur: tentukan sisi zenit tempat bintang berkulminasi, koreksi h terhadap refraksi, masukkan δ dengan tandanya, lalu hitung φ dan periksa bahwa hasil berada dalam rentang −90° hingga +90°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengamat di belahan utara mengukur bintang yang berkulminasi di selatan zenit dengan h = 70°00′ dan δ = +20°00′. Maka φ = 90°00′ − 70°00′ + 20°00′ = +40°00′, sehingga lintang pengamat 40°00′ LU. Latihan: Bintang berkulminasi di selatan zenit dengan h = 58°30′ dan δ = +12°15′. Hitung lintang pengamat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus mengandaikan kulminasi atas, horizon lokal yang terdefinisi, koordinat bintang yang sesuai dengan epoch pengamatan, dan ketinggian geometris yang telah dikoreksi. Instrumen pengukuran sudut di bidang datar bukan cakupan bab ini dan dibahas dalam Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah sistem koordinat horizon dan khatulistiwa serta konvensi tanda deklinasi. Subbab C mengembangkan penentuan lintang dengan pasangan bintang untuk mengurangi pengaruh bias refraksi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang sering terjadi ialah memakai rumus sisi selatan zenit untuk bintang yang berkulminasi di utara zenit atau menghilangkan tanda negatif δ. Tentukan posisi relatif terhadap zenit terlebih dahulu dan pertahankan tanda semua besaran.</p>
-  </details>
-  <details>
-  <summary><h3>C. Metode pasangan bintang utara-selatan untuk meredam bias refraksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memadukan pengamatan kulminasi satu bintang di selatan zenit dan satu bintang di utara zenit. Rata-rata dua estimasi lintang digunakan untuk mengurangi bias refraksi yang searah pada ketinggian teramati.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung dua estimasi lintang dari pasangan bintang dan memperoleh rata-ratanya. Pembaca dapat menjelaskan syarat pendekatan pembatalan refraksi serta mengenali kapan koreksi refraksi terpisah tetap diperlukan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Untuk bintang selatan zenit, φS = 90° − hS + δS, sedangkan untuk bintang utara zenit, φU = hU − 90° + δU (Roy & Clarke, 2003). Jika bias refraksi menaikkan kedua ketinggian teramati dengan besar hampir sama, estimasi pertama bergeser ke bawah dan estimasi kedua ke atas. Rata-rata kedua estimasi meredam bias bersama tersebut, terutama bila kedua pengamatan dilakukan pada kondisi atmosfer dan ketinggian yang sebanding. Metode ini tidak menghapus galat refraksi yang berbeda nyata antara kedua arah atau galat instrumen.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>hS dan hU adalah ketinggian teramati saat kulminasi bintang masing-masing di selatan dan utara zenit; δS dan δU adalah deklinasi bertandanya; φS dan φU adalah estimasi lintang. R adalah koreksi refraksi ketinggian, umumnya positif untuk benda di atas horizon. Semua sudut memakai derajat busur, dengan tanda deklinasi positif ke utara.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>φS = 90° − hS + δS; φU = hU − 90° + δU; φrata-rata = (φS + φU)/2. Jika hS dan hU memuat bias refraksi yang sama sebesar R, maka φS bergeser −R dan φU bergeser +R sehingga rata-ratanya tidak bergeser oleh komponen bersama itu. Prosedur: amati kedua kulminasi, hitung masing-masing lintang, lalu ambil rata-rata.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bintang selatan memiliki hS = 60°00′ dan δS = +10°00′, sehingga φS = 90°00′ − 60°00′ + 10°00′ = 40°00′. Bintang utara memiliki hU = 70°00′ dan δU = +60°00′, sehingga φU = 70°00′ − 90°00′ + 60°00′ = 40°00′. Rata-rata lintang = (40°00′ + 40°00′)/2 = 40°00′ LU. Latihan: Untuk hS = 55°20′, δS = +8°10′, hU = 73°40′, dan δU = +56°20′, hitung φS, φU, dan lintang rata-rata.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembatalan hanya berlaku sebagai pendekatan ketika refraksi pada kedua pengamatan hampir sama; pasangan bintang tidak menggantikan koreksi atmosfer bila kondisi atau ketinggiannya berbeda. Pembahasan dibatasi pada geometri koordinat langit, bukan rancangan instrumen pengukuran bidang datar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah rumus lintang dari kulminasi pada subbab B dan pemahaman arah utara-selatan zenit. Estimasi lintang dapat dipadukan dengan penentuan bujur melalui waktu transit pada subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konkret ialah menggabungkan ketinggian kedua bintang sebelum memasukkan deklinasinya, sehingga tanda koreksi lintang menjadi keliru. Hitung φS dan φU secara terpisah, baru ambil rata-rata dan nyatakan asumsi refraksinya.</p>
-  </details>
-  <details>
-  <summary><h3>D. Penentuan bujur pengamat dari selisih waktu transit lokal dan Greenwich</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menghubungkan selisih waktu sideris lokal dan Greenwich pada saat yang sama dengan bujur geografis. Konvensi bujur timur positif dan bujur barat negatif digunakan secara konsisten.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung bujur dari selisih LST dan GST serta mengonversi jam waktu menjadi derajat, menit, dan detik busur. Pembaca dapat menentukan arah timur atau barat dari tanda selisih tersebut.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pada saat yang sama, waktu sideris lokal berbeda dari waktu sideris Greenwich sebesar bujur pengamat dalam satuan jam waktu (Meeus, 1998). Dengan bujur timur positif, λ = LST − GST, dan selisih satu jam waktu setara 15° bujur. Nilai selisih perlu dinormalisasi agar berada pada rentang yang sesuai sebelum ditafsirkan sebagai timur atau barat. Transit lokal dapat membantu menetapkan LST, tetapi pembandingan dengan GST harus merujuk pada epoch yang sama.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>λ adalah bujur geografis bertanda, positif ke timur dan negatif ke barat; LST adalah waktu sideris lokal; GST adalah waktu sideris Greenwich pada saat yang sama. Selisih waktu dinyatakan dalam jam sideris, sedangkan bujur dinyatakan dalam derajat, menit, dan detik busur. Konversi sudut memakai 24 jam sideris = 360°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Δt = LST − GST; λ = 15° × Δt dalam jam waktu, dengan hasil dinormalisasi ke rentang −12 jam hingga +12 jam sebelum dikalikan. Prosedur: samakan epoch LST dan GST, hitung Δt, normalkan tandanya, kalikan dengan 15° per jam, lalu ubah pecahan derajat menjadi menit dan detik busur.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada saat yang sama, LST = 8 jam 00 menit dan GST = 6 jam 30 menit. Δt = 1 jam 30 menit = 1,5 jam, sehingga λ = 1,5 × 15° = +22,5° = 22°30′ BT. Latihan: Pada saat yang sama, LST = 3 jam 20 menit dan GST = 5 jam 00 menit. Tentukan bujur bertanda dalam derajat dan arah timurnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan mengandaikan LST dan GST merujuk pada saat yang sama serta telah ditentukan dalam skala waktu sideris yang konsisten. Penentuan lintasan atau jalur pelayaran lingkaran besar berada di luar cakupan dan menjadi materi Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah hubungan LST, GST, asensio rekta, dan transit meridian pada subbab A. Bujur dari waktu sideris melengkapi lintang yang diperoleh melalui kulminasi pada subbab B atau C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah membalik pengurangan LST − GST sehingga arah bujur tertukar, atau mengalikan jam waktu dengan 24° alih-alih 15°. Catat konvensi timur positif dan gunakan 360°/24 jam = 15° per jam.</p>
-  </details>
-  <details>
-  <summary><h3>E. Keterkaitan historis pengukuran lintang-bujur dengan astronomi bola</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menempatkan penentuan posisi pengamat dalam perkembangan astronomi bola dan pengamatan meridian. Uraian menautkan pengamatan bintang dengan lintang dan waktu sideris dengan bujur tanpa mengubah fokus bab menjadi sejarah instrumen atau navigasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan secara ringkas mengapa kulminasi bintang berguna untuk menentukan lintang dan mengapa perbandingan waktu diperlukan untuk menentukan bujur. Pembaca dapat membedakan prinsip astronomi bola dari teknik pengukuran lapangan dan penerapannya pada pelayaran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Astronomi bola menyediakan kerangka untuk menghubungkan arah benda langit, meridian pengamat, dan koordinat geografis (Smart & Green, 1977). Ketinggian benda saat kulminasi memberi informasi lintang melalui geometri antara zenit, khatulistiwa langit, dan deklinasi. Penentuan bujur memerlukan perbandingan waktu lokal dengan acuan meridian lain karena selisih waktu sideris menyatakan selisih bujur. Secara historis, ketepatan hasil bergantung pada mutu ephemeris, pengamatan waktu, koreksi atmosfer, dan instrumen, sementara rincian pengukuran lapangan serta navigasi memiliki cakupan tersendiri.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Astronomi bola adalah pendekatan geometris yang merepresentasikan arah benda langit pada bola khayal berpusat pada pengamat atau bumi. Meridian lokal adalah lingkaran besar melalui zenit dan kutub langit; lintang φ mengukur posisi utara-selatan dari khatulistiwa, sedangkan bujur λ mengukur posisi timur-barat dari meridian acuan. Besaran φ dan λ dinyatakan dalam derajat, menit, dan detik busur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prinsip lintang: untuk bintang yang berkulminasi di selatan zenit, φ = 90° − h + δ. Prinsip bujur: λ = 15° × (LST − GST) dalam jam waktu, dengan bujur timur positif dan selisih dinormalisasi. Prosedur konseptual: tentukan koordinat benda, amati kulminasi dan waktu sideris, terapkan koreksi yang relevan, lalu tafsirkan hasil menurut konvensi tanda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah bintang berkulminasi di selatan zenit dengan h = 60°00′ dan δ = +10°00′ memberi φ = 90°00′ − 60°00′ + 10°00′ = 40°00′ LU. Pada saat yang sama, LST = 8 jam dan GST = 6 jam 30 menit memberi λ = 15° × 1,5 = 22°30′ BT. Latihan: Pada kulminasi selatan zenit, h = 65°00′ dan δ = +15°00′; pada saat yang sama LST = 10 jam 40 menit dan GST = 12 jam 00 menit. Hitung lintang dan bujur bertanda.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas prinsip dan konteks historis secara ringkas, bukan sejarah rinci instrumen, prosedur survei geodesi, atau pengukuran astronomi di bidang datar. Jalur pelayaran lingkaran besar tetap menjadi materi Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyaratnya adalah pemahaman koordinat horizon dan khatulistiwa, transit meridian, dan konversi waktu sudut. Subbab ini merangkum keterhubungan hasil A sampai D dan mengantar penerapan koordinat langit pada pembahasan berikutnya dalam buku.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan konsep ialah menganggap lintang dan bujur diperoleh dari pengamatan yang sama dengan cara identik: lintang terutama diturunkan dari geometri ketinggian, sedangkan bujur memerlukan pembandingan waktu. Pisahkan kedua prinsip dan nyatakan acuan meridian serta koreksi pengamatan.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 19: Sintesis Algoritma Posisi Langit dan Verifikasi Numerik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyatukan alur penentuan posisi benda langit dari waktu universal hingga koordinat horizon, disertai pemeriksaan konvensi tanda dan konsistensi numerik. Cakupannya terbatas pada koordinat langit, sistem horizon dan khatulistiwa, jam sudut, serta perhitungan posisi; pengukuran astronomi di bidang datar dan navigasi lingkaran besar dibahas dalam Buku 19 dan Buku 23.</p>
-  <details>
-  <summary><h3>A. Alur hitung terpadu: tanggal-jam UT → LST → (H, δ) → (A, a) terkoreksi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini merangkai waktu UT, waktu sideris lokal, sudut jam, deklinasi, dan koordinat horizon dalam satu prosedur. Koreksi yang dibahas dibatasi pada konsistensi waktu, lokasi, dan konvensi azimut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengubah waktu sideris lokal dan asensio rekta menjadi sudut jam, lalu menghitung tinggi dan azimut dengan konvensi yang dinyatakan. Pembaca dapat memeriksa hasil antara dalam satuan jam dan derajat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Waktu sideris lokal diperoleh dari waktu sideris Greenwich ditambah bujur timur, dengan bujur barat bernilai negatif; konversi waktu sideris ke sudut menggunakan 15° per jam (Meeus, 1998). Sudut jam dihitung dari selisih LST dan asensio rekta, lalu direduksi ke rentang −180° hingga 180°. Persamaan tinggi memakai lintang pengamat, deklinasi, dan sudut jam. Azimut diukur dari utara ke arah timur, sehingga kuadrannya harus ditetapkan dari kedua komponen sinus dan kosinus, bukan dari satu fungsi invers saja.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>UT ialah waktu universal; LST ialah waktu sideris lokal; α ialah asensio rekta dalam jam atau derajat; δ ialah deklinasi; H ialah sudut jam; φ ialah lintang geografis; λ ialah bujur timur positif; A ialah azimut dari utara ke timur; a ialah tinggi dari horizon. Sudut dinyatakan dalam °, ′, ″, dan waktu sideris dalam jam; 1 jam = 15°.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>LST = GST + λ/15° (dalam jam), dengan λ bertanda positif ke timur; H = LST − α, kemudian direduksi modulo 24 jam atau 360°. sin a = sin φ sin δ + cos φ cos δ cos H. Komponen azimut: X = −cos δ sin H dan Y = sin δ cos φ − cos δ cos H sin φ; A = atan2(X, Y), direduksi ke 0°–360°. a = asin(sin a).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = −30°, LST = 10ʰ00ᵐ, α = 08ʰ00ᵐ, δ = +20°. H = 2ʰ = 30°. sin a = (−0,5)(0,3420) + (0,8660)(0,9397)(0,8660) = 0,5335, sehingga a = asin(0,5335) = 32,24°. X = −0,9397(0,5) = −0,4698 dan Y = 0,3420(0,8660) − 0,9397(0,8660)(−0,5) = 0,7036; A = atan2(−0,4698; 0,7036) = 326,27°. Latihan: φ = +45°, LST = 06ʰ00ᵐ, α = 04ʰ00ᵐ, δ = +15°; hitung H, a, dan A dengan azimut dari utara ke timur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Prosedur menganggap koordinat dan waktu telah dirujuk pada kerangka serta skala waktu yang sesuai dan tidak mengembangkan koreksi astrometri tingkat lanjut. Pengukuran sudut pada bidang datar diserahkan kepada Buku 19.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan definisi waktu sideris, koordinat khatulistiwa, dan koordinat horizon yang dibahas pada bab-bab sebelumnya. Hasil alur hitung menjadi bahan pemeriksaan konvensi pada Subbab B dan audit transformasi pada Subbab C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menambahkan bujur barat seolah-olah positif atau mencampur jam dengan derajat; tandai arah bujur dan ubah 1 jam menjadi 15° sebelum menghitung. Menggunakan asin untuk azimut tanpa pemeriksaan kuadran dapat menghasilkan arah yang keliru.</p>
-  </details>
-  <details>
-  <summary><h3>B. Daftar periksa konvensi tanda: lintang utara/selatan, bujur timur/barat, azimut</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menetapkan tanda geografis dan arah pengukuran azimut agar hasil perhitungan dapat direproduksi. Daftar periksa diterapkan sebelum substitusi angka ke rumus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memberikan tanda yang benar pada lintang dan bujur berdasarkan lokasi pengamat. Pembaca dapat menyatakan konvensi azimut dan menguji arah hasil menggunakan kuadran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lintang utara bernilai positif dan lintang selatan bernilai negatif dalam konvensi yang digunakan pada buku ini (Smart & Green, 1977). Bujur timur bernilai positif dan bujur barat bernilai negatif ketika ditambahkan pada waktu sideris Greenwich. Azimut didefinisikan dari utara searah jarum jam menuju timur, sehingga timur bernilai 90°, selatan 180°, dan barat 270°. Catat konvensi ini bersama setiap hasil agar tidak tertukar dengan sistem yang mengukur azimut dari selatan atau ke arah barat.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>φ adalah lintang geografis dengan domain −90° ≤ φ ≤ +90°; φ positif di utara khatulistiwa. λ adalah bujur geografis dengan domain −180° ≤ λ ≤ +180°; λ positif ke timur Greenwich. A adalah azimut pada rentang 0° ≤ A &lt; 360°, diukur dari utara ke timur.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan tanda: φ = +|φ| untuk utara dan φ = −|φ| untuk selatan; λ = +|λ| untuk timur dan λ = −|λ| untuk barat. Konversi bujur ke jam sideris: Δt = λ/15° jam. Pemeriksaan arah azimut: utara 0°, timur 90°, selatan 180°, barat 270°; normalisasi A modulo 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lokasi 35° 30′ LS, 58° 24′ BT ditulis φ = −35,5° dan λ = +58,4°. Konversi bujur: 58,4° ÷ 15° per jam = 3,8933 jam = 3ʰ53ᵐ36ˢ; nilai ini ditambahkan pada GST. Azimut 225° berada di kuadran barat daya karena 180° &lt; 225° &lt; 270°. Latihan: tuliskan φ dan λ bertanda untuk lokasi 12° 15′ LU, 77° 30′ BB, lalu ubah bujurnya ke jam dan menit.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Daftar periksa ini menetapkan konvensi untuk perhitungan koordinat langit, bukan prosedur survei atau pengukuran astronomi di bidang datar. Pemakaian konvensi alternatif hanya dapat dilakukan jika seluruh rumus dan label arah diubah secara konsisten.</p>
-  <h4>Keterkaitan</h4>
-  <p>Pemahaman tanda sudut dan arah geografis merupakan prasyarat langsung bagi alur pada Subbab A. Konvensi yang sama dipakai dalam pemeriksaan bolak-balik pada Subbab C dan studi kasus pada Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis bujur barat sebagai positif akan menggeser LST ke arah yang salah; periksa label timur/barat sebelum konversi. Menyebut azimut hanya sebagai sudut tanpa menyatakan titik nol dan arah ukur membuat hasil ambigu.</p>
-  </details>
-  <details>
-  <summary><h3>C. Audit konsistensi sudut melalui transformasi bolak-balik khatulistiwa-horizon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguji konsistensi transformasi koordinat khatulistiwa ke horizon dan kembali lagi. Pemeriksaan mencakup rentang sudut, kuadran, serta galat numerik akibat pembulatan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung koordinat horizon dari H, δ, dan φ, lalu memulihkan H dan δ dari hasil tersebut. Pembaca dapat mengidentifikasi ketidaksesuaian melalui selisih sudut hasil pulang-pergi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Transformasi ke horizon menggunakan persamaan tinggi dan komponen azimut yang sama dengan Subbab A (Green, 1985). Transformasi balik dapat memakai sin δ = sin φ sin a + cos φ cos a cos A dan komponen untuk H yang mempertahankan kuadran. Audit dilakukan dengan membandingkan H dan δ awal dengan nilai hasil balik setelah normalisasi sudut. Selisih kecil dapat muncul karena pembulatan, tetapi ketidakcocokan kuadran menandakan kesalahan tanda atau pemilihan fungsi invers.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>H ialah sudut jam bertanda, positif ke barat meridian; δ ialah deklinasi; φ ialah lintang; A dan a ialah azimut dan tinggi. Galat pulang-pergi dH dan dδ adalah selisih sudut hasil balik terhadap nilai awal, direduksi ke rentang sudut terkecil dan dinyatakan dalam °.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>sin a = sin φ sin δ + cos φ cos δ cos H. X = −cos δ sin H; Y = sin δ cos φ − cos δ cos H sin φ; A = atan2(X, Y). Untuk balik: sin δ′ = sin φ sin a + cos φ cos a cos A; δ′ = asin(sin δ′). H′ diperoleh dari X′ = −cos a sin A dan Y′ = sin φ cos a cos A − cos φ sin a; H′ = atan2(X′, Y′). Audit: dδ = δ′ − δ dan dH = H′ − H setelah normalisasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: φ = 0°, δ = 0°, H = 60°. sin a = cos 0° cos 60° = 0,5, sehingga a = 30°. X = −sin 60° = −0,8660 dan Y = 0, maka A = 270°. Transformasi balik memberi sin δ′ = cos 30° cos 270° = 0, sehingga δ′ = 0°; X′ = −cos 30° sin 270° = 0,8660 dan Y′ = 0, sehingga H′ = 90° menurut komponen yang tertulis? Pemeriksaan ini memperlihatkan perlunya menetapkan komponen balik yang benar sebelum dipakai; bentuk operasionalnya ialah sin H = −cos a sin A / cos δ dan cos H = (sin a − sin φ sin δ)/(cos φ cos δ), dengan H ditentukan melalui atan2. Nilai baliknya H′ = 60°. Latihan: φ = 0°, δ = 0°, H = 30°; hitung a dan A, lalu pulihkan H dan δ.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Audit mengasumsikan koordinat berada pada kerangka yang sama dan mengabaikan refraksi atmosfer serta koreksi posisi lainnya. Subbab ini tidak membahas pengukuran sudut di bidang datar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini menggunakan rumus koordinat horizon dari Subbab A dan tanda azimut yang ditetapkan pada Subbab B. Metode audit diterapkan pada contoh pengamatan lengkap dalam Subbab D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai asin saja untuk memulihkan H dapat menukar solusi H dan 180° − H; gunakan kedua komponen sinus-kosinus melalui atan2. Periksa kembali rumus komponen balik sebelum substitusi, karena kesalahan tanda dapat menghasilkan transformasi yang tidak konsisten.</p>
-  </details>
-  <details>
-  <summary><h3>D. Studi kasus perhitungan lengkap posisi bintang acuan pada satu malam pengamatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menyajikan satu kasus numerik dari data waktu dan lokasi hingga posisi horizon bintang. Setiap tahap disertai pemeriksaan satuan, tanda, dan kewajaran hasil.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyusun tabel data pengamatan dan menghitung posisi bintang secara berurutan. Pembaca dapat memverifikasi hasil dengan transformasi balik serta pembulatan yang dinyatakan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kasus menggunakan bintang acuan dengan α = 08ʰ00ᵐ dan δ = +20° pada malam pengamatan ketika GST yang telah ditentukan bernilai 08ʰ00ᵐ; contoh ini mengisolasi transformasi koordinat dari penurunan GST kalender (Roy & Clarke, 2003). Pengamat berada pada φ = −30° dan λ = +30°. LST dihitung dari GST dan bujur, lalu H, a, dan A ditentukan dengan konvensi azimut utara-ke-timur. Hasil dibulatkan sampai 0,01° dan diperiksa melalui substitusi balik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Data kasus: α = 08ʰ00ᵐ, δ = +20°, φ = −30°, λ = +30°, GST = 08ʰ00ᵐ. LST adalah waktu sideris lokal, H sudut jam, A azimut dari utara ke timur, dan a tinggi dari horizon. Angka trigonometris ditampilkan hingga empat angka desimal untuk audit.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>LST = GST + λ/15°; H = LST − α. Hitung s = sin φ sin δ + cos φ cos δ cos H, lalu a = asin(s). Hitung X = −cos δ sin H dan Y = sin δ cos φ − cos δ cos H sin φ; A = atan2(X, Y), dinormalisasi ke 0°–360°. Verifikasi δ melalui sin δ = sin φ sin a + cos φ cos a cos A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh lengkap: λ/15° = 30°/15° = 2ʰ, maka LST = 08ʰ + 2ʰ = 10ʰ dan H = 10ʰ − 08ʰ = 2ʰ = 30°. Dengan sin φ = −0,5000, sin δ = 0,3420, cos φ = 0,8660, cos δ = 0,9397, dan cos H = 0,8660, diperoleh s = −0,1710 + 0,7045 = 0,5335; a = asin(0,5335) = 32,24°. X = −0,4698 dan Y = 0,7036, sehingga A = atan2(−0,4698; 0,7036) = 326,27°. Pemeriksaan: sin δ′ = (−0,5000)(0,5335) + (0,8660)(0,8460)cos 326,27° ≈ 0,3420, sehingga δ′ ≈ 20,00°. Latihan: gunakan GST = 12ʰ00ᵐ, λ = 15° BB, α = 10ʰ00ᵐ, δ = +10°, dan φ = +20° untuk menghitung LST, H, a, dan A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>GST pada kasus ini diberikan sebagai data agar fokus tetap pada sintesis algoritma, bukan perhitungan kalender untuk mendapat GST. Koreksi refraksi, presesi, nutasi, dan gerak diri tidak dihitung; navigasi lingkaran besar diserahkan kepada Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Kasus menerapkan alur Subbab A, konvensi tanda Subbab B, dan pemeriksaan Subbab C. Prosedur ini menjadi model untuk menyajikan hasil numerik pada bab-bab perhitungan posisi sebelumnya.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah 2ʰ menjadi 2° akan menghasilkan posisi yang salah; gunakan 1ʰ = 15°. Pembulatan nilai sinus sebelum mengambil asin dapat menggeser hasil, sehingga simpan angka antara lebih banyak digit dan bulatkan pada hasil akhir.</p>
-  </details>
-  <details>
-  <summary><h3>E. Penegasan batas cakupan terhadap Buku 19 (bidang datar) dan Buku 23 (navigasi lingkaran besar)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memisahkan persoalan koordinat langit dari pengukuran astronomi pada bidang datar dan perencanaan navigasi. Batas tersebut menjaga penggunaan rumus dan keluaran sesuai tujuan masing-masing buku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengelompokkan persoalan berdasarkan objek dan geometri yang digunakan. Pembaca dapat menentukan apakah persoalan termasuk perhitungan koordinat langit, materi Buku 19, atau materi Buku 23.</p>
-  <h4>Poin bahasan</h4>
-  <p>Astronomi sferis dalam buku ini memodelkan arah benda langit pada bola langit dan menghitung hubungan koordinat khatulistiwa dengan horizon (Smart & Green, 1977). Pengukuran astronomi yang menjadikan bidang datar sebagai objek utama, termasuk metode dan instrumen pengukurannya, berada dalam cakupan Buku 19. Penentuan lintasan pelayaran pada lingkaran besar, termasuk persoalan rute dan navigasi, berada dalam cakupan Buku 23. Kesamaan penggunaan sudut tidak menghapus perbedaan objek, asumsi, dan keluaran kedua bidang tersebut.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koordinat langit menyatakan arah benda langit menggunakan sudut seperti α, δ, A, dan a. Bidang datar merujuk pada objek pengukuran planar, sedangkan lingkaran besar ialah lingkaran pada bola yang bidangnya melalui pusat bola; penerapan rutenya termasuk navigasi, bukan keluaran perhitungan posisi langit bab ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Klasifikasikan tugas melalui objek dan keluaran: arah benda langit → gunakan koordinat langit dan transformasi khatulistiwa-horizon; pengukuran objek pada bidang datar → Buku 19; penentuan rute pelayaran lingkaran besar → Buku 23. Untuk tugas koordinat langit, gunakan H = LST − α dan persamaan transformasi horizon pada Subbab A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tugas menghitung tinggi sebuah bintang dari φ, δ, dan H termasuk buku ini karena keluarannya adalah koordinat horizon a dan A. Tugas mengukur sudut pada bidang datar termasuk Buku 19, sedangkan memilih lintasan pelayaran lingkaran besar antara dua pelabuhan termasuk Buku 23. Latihan: klasifikasikan tiga tugas berikut: menentukan azimut bintang, mengukur arah pada bidang datar, dan menghitung rute kapal lingkaran besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bab ini tidak menguraikan prosedur pengukuran astronomi di bidang datar dan tidak menghitung lintasan navigasi lingkaran besar. Kedua topik tersebut secara tegas diserahkan kepada Buku 19 dan Buku 23.</p>
-  <h4>Keterkaitan</h4>
-  <p>Subbab ini merangkum batas materi seluruh buku dan membantu pembaca memilih perangkat konsep yang tepat. Hasil posisi pada Subbab D tetap berada dalam cakupan selama keluaran yang dicari adalah arah benda langit.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap semua persoalan yang memakai sudut sebagai astronomi sferis dapat mencampur metode dan asumsi yang berbeda. Periksa objek, geometri, dan keluaran sebelum memilih rumus atau merujuk ke buku lain.</p>
-  </details>
-</details>
