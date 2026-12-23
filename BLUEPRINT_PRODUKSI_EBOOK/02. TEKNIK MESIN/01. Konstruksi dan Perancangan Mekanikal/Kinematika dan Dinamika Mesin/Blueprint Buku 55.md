@@ -110,7 +110,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur m_rod, l_A, dan momen inersia I_G (uji ayunan pendulum). Langkah 2: periksa apakah l_A * l_B sama dengan I_G / m_rod. Langkah 3: bila tidak sama, catat kopel koreksi T_c.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: batang 0,80 kg dengan I_G = 0,0040 kg.m^2 memiliki k_G^2 = 0,0050 m^2; bila l_A = 0,05 m dan l_B = 0,10 m maka l_A l_B = 0,0050 m^2 tepat setara. Latihan: apa makna jika l_A l_B lebih kecil dari k_G^2 (kunci: perlu kopel koreksi kecil T_c).</p>
   <h4>Batas Cakupan</h4><p>Untuk perancangan awal, pembagian dua titik tetap standar industri.</p>
-  <h4>Keterkaitan</h4><p>Landasan teoretis model batang penghubung. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Landasan teoretis model batang penghubung. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 13; Beer, Johnston, Cornwell, Self, &amp; Sanghi (2020), Vector Mechanics for Engineers: Dynamics, ed. ke-12, Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan syarat ketiga sehingga tidak sadar adanya sisa kopel inersia kecil pada kecepatan sangat tinggi.</p>
   </details>
   <details>
@@ -1114,7 +1114,7 @@
   <h4>Poin bahasan</h4><p>m_rec = 0,55 kg, r = 0,048 m, l = 0,160 m (lambda = 3,33), n = 4.500 rpm.</p>
   <h4>Definisi &amp; notasi</h4><p>m_lan r_lan = m_rec r / (2 lambda).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa bahwa m_lan tidak bergantung pada omega! Langkah 2: hitung ruas kanan. Langkah 3: bagi dengan r_lan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: m_lan = (0,55 * 48) / (2 * 3,333 * 30) = 0,132 kg (132 g) tiap poros. Gaya 4 F_2 di 4.500 rpm sendiri adalah 7.018 N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: m_lan = (0,55 * 48) / (2 * 3,333 * 30) = 0,132 kg (132 g) tiap poros. Gaya 4 F_2 di 4.500 rpm sendiri adalah 7.035 N.</p>
   <h4>Batas Cakupan</h4><p>Dua poros berputar berlawanan pada 2 omega.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 8.D dan 11.B. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14 & 15.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan angka omega ke rumus m_lan lalu keliru saat melakukan penyederhanaan.</p>
@@ -1158,7 +1158,7 @@
   <h4>Poin bahasan</h4><p>N = 3, m_rec = 0,45 kg, r = 0,050 m, m_rot_tot = 1,20 kg, n = 3.000 rpm.</p>
   <h4>Definisi &amp; notasi</h4><p>m_cw r_cw = (m_rot + 1,5 m_rec) r.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung 1,5 m_rec = 0,675 kg. Langkah 2: tambahkan m_rot menjadi 1,875 kg. Langkah 3: konversi ke r_cw.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jawab: gaya primer murni = 6.662 N; massa counterweight m_cw = 1,875 * 50 / 60 = 1,563 kg di 180 deg belakang pena engkol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jawab: gaya primer murni = 3.331 N; massa counterweight m_cw = 1,875 * 50 / 60 = 1,563 kg di 180 deg belakang pena engkol.</p>
   <h4>Batas Cakupan</h4><p>Satu bidang silinder.</p>
   <h4>Keterkaitan</h4><p>Penguatan Bab 4.D. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14 & 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai faktor 0,5 bukan 1,5 untuk mesin radial 3 silinder.</p>
