@@ -11,6 +11,17 @@
 <li>Breiman, L. (2001). Random Forests. Machine Learning, 45, 5–32. https://doi.org/10.1023/A:1010933404324</li>
 <li>Cortes, C., &amp; Vapnik, V. (1995). Support-Vector Networks. Machine Learning, 20(3), 273–297. https://doi.org/10.1007/BF00994018</li>
 <li>Wold, S., Sjöström, M., &amp; Eriksson, L. (2001). PLS-regression: a basic tool of chemometrics. Chemometrics and Intelligent Laboratory Systems, 58, 109–130. https://doi.org/10.1016/S0169-7439(01)00155-1</li>
+<li>Liu, F. T., Ting, K. M., &amp; Zhou, Z.-H. (2008). Isolation Forest. Proceedings of the 2008 Eighth IEEE International Conference on Data Mining (ICDM), 413–422.</li>
+<li>van der Maaten, L., &amp; Hinton, G. (2008). Visualizing Data using t-SNE. Journal of Machine Learning Research, 9, 2579–2605.</li>
+<li>McInnes, L., Healy, J., &amp; Melville, J. (2018). UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. arXiv:1802.03426.</li>
+<li>Pomerantsev, A. L., &amp; Rodionova, O. Ye. (2014). Concept and role of extreme objects in PCA/SIMCA. Journal of Chemometrics, 28(5), 429–438.</li>
+<li>Chen, T., &amp; Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, 785–794.</li>
+<li>Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., &amp; Liu, T.-Y. (2017). LightGBM: A Highly Efficient Gradient Boosting Decision Tree. Advances in Neural Information Processing Systems (NeurIPS), 30.</li>
+<li>Goodfellow, I., Bengio, Y., &amp; Courville, A. (2016). Deep Learning. MIT Press.</li>
+<li>Lundberg, S. M., &amp; Lee, S.-I. (2017). A Unified Approach to Interpreting Model Predictions. Advances in Neural Information Processing Systems (NeurIPS), 30.</li>
+<li>Shafer, G., &amp; Vovk, V. (2008). A Tutorial on Conformal Prediction. Journal of Machine Learning Research, 9, 371–421.</li>
+<li>Wilkinson, M. D., dkk. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, 160018.</li>
+<li>World Health Organization (WHO) (2021). Guideline on data integrity. WHO Technical Report Series, No. 1033, Annex 4.</li>
 </ol>
 
 <h2>Daftar Bab Buku 29</h2>
@@ -47,12 +58,12 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang alur kerja ujung-ke-ujung yang dapat direproduksi dari data mentah instrumen hingga penerapan rutin.</p>
 <h4>Poin bahasan</h4><p>Tahap audit data, pemisahan data awal, prapemrosesan, seleksi fitur, penyetelan hiperparameter, validasi eksternal, interpretasi, serta pemantauan drift.</p>
-<h4>Definisi &amp; notasi</h4><p>Pipeline pemodelan $\mathcal{P} = T_{\text{pre}} \circ T_{\text{sel}} \circ f_{\theta}$ yang seluruh parameternya hanya dipasang pada data latih.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Kunci set uji eksternal sebelum eksplorasi. 2. Jalankan prapemrosesan dan seleksi fitur di dalam lipatan validasi. 3. Dokumentasikan versi perangkat lunak, seed acak, dan metrik penerimaan.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan tahapan kerja dari akuisisi data mentah, penguncian set uji, pemodelan tervalidasi, hingga pemantauan rutin.</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Tetapkan tujuan dan kunci set uji eksternal sejak awal. 2. Rancang tahapan berurutan mulai prapemrosesan hingga validasi (rincian anti-kebocoran pada Bab 13.D). 3. Dokumentasikan versi perangkat lunak, seed acak, dan metrik penerimaan.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Skrip evaluasi FTIR yang menyisihkan 25% batch terpisah untuk pengujian akhir mencegah estimasi akurasi semu. Latihan: Gambarkan diagram alir pipeline untuk prediksi kadar gula sari buah.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada tata kelola alur kerja analitik; tidak membahas MLOps rekayasa perangkat lunak skala besar. Sumber: Kuhn & Johnson (2013); Varmuza & Filzmoser (2009).</p>
 <h4>Keterkaitan</h4><p>Menjadi kerangka utama yang dirinci ulang secara ketat pada Bab 13 (Validasi) dan Bab 23 (Implementasi).</p>
-<h4>Kesalahan umum</h4><p>Menghitung rata-rata penskalaan atau SNV global sebelum membagi data latih dan uji.</p>
+<h4>Kesalahan umum</h4><p>Melompati tahap penguncian set uji atau tidak mendokumentasikan urutan langkah pemodelan.</p>
 </details>
 <details>
 <summary><h3>D. Jenis Data Kimia Multivariat dan Karakteristik Derau</h3></summary>
@@ -89,9 +100,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghilangkan efek pergeseran aditif dan penguatan multiplikatif akibat variasi ukuran partikel atau panjang lintasan optik.</p>
 <h4>Poin bahasan</h4><p>Perbedaan Multiplicative Scatter Correction (MSC) berbasis spektrum acuan versus Standard Normal Variate (SNV) per sampel; perluasan EMSC untuk interferensi kimiawi diketahui.</p>
-<h4>Definisi &amp; notasi</h4><p>SNV: $x_{ij}^{\text{SNV}} = (x_{ij} - \bar{x}_i)/s_i$; MSC: $x_i \approx a_i + b_i \bar{x}_{\text{ref}}$ sehingga $x_i^{\text{MSC}} = (x_i - a_i)/b_i$.</p>
+<h4>Definisi &amp; notasi</h4><p>SNV: $x_{ij}^{\text{SNV}} = (x_{ij} - \bar{x}_i)/s_i$ (syarat $s_i > 0$, spektrum tidak datar); MSC: $x_i \approx a_i + b_i \bar{x}_{\text{ref}}$ sehingga $x_i^{\text{MSC}} = (x_i - a_i)/b_i$ (syarat $b_i \ne 0$).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Pada MSC, hitung $\bar{x}_{\text{ref}}$ hanya dari data latih. 2. Pada SNV, standarkan setiap baris spektrum secara mandiri. 3. Evaluasi apakah bentuk puncak utama tidak terbalik atau terdistorsi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Spektra NIR serbuk tepung gandum dengan variasi ukuran butir menunjukkan pengurangan variansi garis dasar yang tajam setelah SNV. Latihan: Hitung nilai SNV untuk spektrum mini 4 kanal $[0{,}2; 0{,}4; 0{,}6; 0{,}8]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Spektrum 4 kanal $[0{,}2; 0{,}4; 0{,}6; 0{,}8]$ memiliki $\bar{x}_i = 0{,}5$ dan simpangan baku sampel $s_i \approx 0{,}258$, menghasilkan $x^{\text{SNV}} \approx [-1{,}16; -0{,}39; +0{,}39; +1{,}16]$ sehingga variasi skala optik tereliminasi. Latihan: Hitung nilai SNV untuk spektrum $[1{,}0; 1{,}5; 2{,}0; 2{,}5]$.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada aplikasi spektra kontinu; tidak menurunkan teori optika hamburan Mie. Sumber: Rinnan, van den Berg & Engelsen (2009).</p>
 <h4>Keterkaitan</h4><p>Berkaitan dengan pembandingan strategi prapemrosesan pada pipeline Bab 2.E dan validasi Bab 13.</p>
 <h4>Kesalahan umum</h4><p>Menghitung spektrum acuan MSC dari gabungan data latih dan uji sehingga memicu kebocoran informasi.</p>
@@ -125,9 +136,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyamakan skala pengaruh variabel dengan rentang intensitas berbeda tanpa meledakkan bobot derau.</p>
 <h4>Poin bahasan</h4><p>Mean-centering, autoscaling (unit variance), Pareto scaling, vast scaling, transformasi logaritmik/akar kuadrat, dan normalisasi area/vektor $L_2$.</p>
-<h4>Definisi &amp; notasi</h4><p>Autoscaling: $z_{ij} = (x_{ij} - \bar{x}_j)/s_j$; Pareto scaling: $z_{ij} = (x_{ij} - \bar{x}_j)/\sqrt{s_j}$.</p>
+<h4>Definisi &amp; notasi</h4><p>Autoscaling: $z_{ij} = (x_{ij} - \bar{x}_j)/s_j$; Pareto scaling: $z_{ij} = (x_{ij} - \bar{x}_j)/\sqrt{s_j}$ (keduanya mensyaratkan $s_j > 0$; buang variabel bervariansi nol terlebih dahulu).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Gunakan mean-centering saja untuk spektra terkalibrasi seragam. 2. Gunakan Pareto pada data metabolomik/LC-MS untuk meredam puncak kecil berderau. 3. Gunakan autoscaling pada tabel sifat fisikokimia berbeda satuan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada dataset campuran pH (0–14) dan konduktivitas (10–5000 $\mu$S/cm), tanpa autoscaling fitur konduktivitas mendominasi jarak Euclidean 99%. Latihan: Hitung skor z dan Pareto untuk vektor $[2, 4, 6]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk vektor fitur $[2, 4, 6]$ ($\bar{x}_j = 4$, $s_j = 2$), autoscaling menghasilkan $[-1{,}0; 0; +1{,}0]$ sedangkan Pareto scaling menghasilkan $[-1{,}41; 0; +1{,}41]$; pada campuran pH dan konduktivitas, hal ini mencegah fitur berskala besar mendominasi jarak Euclidean. Latihan: Hitung skor z dan Pareto untuk vektor $[10, 15, 20]$.</p>
 <h4>Batas Cakupan</h4><p>Hanya untuk data numerik analitik; tidak membahas encoding teks kompleks. Sumber: Brereton (2007); Varmuza & Filzmoser (2009).</p>
 <h4>Keterkaitan</h4><p>Wajib dijalankan sebelum PCA/kNN/SVM (Bab 7 dan Bab 9) agar jarak metrik tidak bias skala.</p>
 <h4>Kesalahan umum</h4><p>Melakukan autoscaling pada spektra yang memuat wilayah derau murni sehingga derau diberi bobot sama dengan puncak analit.</p>
@@ -155,9 +166,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengukur seberapa jauh posisi suatu sampel berada di dalam ruang fitur/laten dari pusat distribusi latih.</p>
 <h4>Poin bahasan</h4><p>Statistik Hotelling $T^2$ pada ruang skor PCA/PLS; jarak Mahalanobis dengan matriks kovariansi terregulasi; ambang batas berbasis distribusi $F$ atau $\chi^2$.</p>
-<h4>Definisi &amp; notasi</h4><p>$T_i^2 = \sum_{a=1}^A t_{ia}^2 / s_a^2$; jarak Mahalanobis $D_M(\mathbf{x}) = \sqrt{(\mathbf{x} - \boldsymbol{\mu})^\top \mathbf{\Sigma}^{-1} (\mathbf{x} - \boldsymbol{\mu})}$.</p>
+<h4>Definisi &amp; notasi</h4><p>$T_i^2 = \sum_{a=1}^A t_{ia}^2 / s_a^2$ ($s_a^2 > 0$); jarak Mahalanobis $D_M(\mathbf{x}) = \sqrt{(\mathbf{x} - \boldsymbol{\mu})^\top \mathbf{\Sigma}^{-1} (\mathbf{x} - \boldsymbol{\mu})}$ (syarat $\mathbf{\Sigma}$ definit positif dan dapat dibalik, yang sering gagal pada $p > n$ tanpa reduksi PCA atau regularisasi).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung matriks kovariansi dari data latih. 2. Hitung $T_i^2$ atau $D_M$ setiap sampel. 3. Tandai sampel yang melewati batas kuantil 95% atau 99% untuk inspeksi laboratorium.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Satu botol standar yang salah pengenceran menghasilkan $T^2 = 18{,}4$ jauh melampaui batas kritis $T^2_{0{,}99} = 9{,}8$. Latihan: Hitung $T_i^2$ untuk skor 2 komponen $[2{,}0; -1{,}5]$ dengan variansi $[1{,}2; 0{,}5]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk skor 2 komponen $[2{,}0; -1{,}5]$ dengan variansi komponen $[1{,}2; 0{,}5]$, diperoleh $T_i^2 = 2{,}0^2/1{,}2 + (-1{,}5)^2/0{,}5 = 3{,}33 + 4{,}50 = 7{,}83$; sampel salah pengenceran bisa melonjak jauh di atas batas kritis $T^2_{0{,}99} = 9{,}8$. Latihan: Hitung $T_i^2$ untuk skor $[1{,}8; 2{,}4]$ dengan variansi $[1{,}5; 0{,}8]$.</p>
 <h4>Batas Cakupan</h4><p>Berfokus pada deteksi multivariat parametrik; tidak membahas uji univariat Dixon/Grubbs rinci. Sumber: Varmuza & Filzmoser (2009); Brereton (2007).</p>
 <h4>Keterkaitan</h4><p>Menjadi dasar pemetaan domain keberlakuan model pada Bab 16.</p>
 <h4>Kesalahan umum</h4><p>Menghapus sampel dengan $T^2$ tinggi secara otomatis tanpa memverifikasi catatan preparasi laboratorium.</p>
@@ -191,10 +202,10 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menangani dataset yang mengandung persentase kontaminasi pencilan tinggi saat mean/kovariansi klasik gagal.</p>
 <h4>Poin bahasan</h4><p>Minimum Covariance Determinant (MCD), ROBPCA, Isolation Forest, dan Local Outlier Factor (LOF) pada fitur spektral terkompresi.</p>
-<h4>Definisi &amp; notasi</h4><p>Isolation Forest menilai skor anomali berdasarkan rata-rata panjang jalur isolasi $s(\mathbf{x}, n) = 2^{-E(h(\mathbf{x}))/c(n)}$.</p>
+<h4>Definisi &amp; notasi</h4><p>Isolation Forest menilai skor anomali $s(\mathbf{x}, n) = 2^{-E(h(\mathbf{x}))/c(n)}$ ($n > 2$), dengan faktor normalisasi $c(n) = 2H(n-1) - 2(n-1)/n$ dan bilangan harmonik $H(i) \approx \ln(i) + 0{,}5772$.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Kompres spektra dengan PCA agar dimensi terjaga. 2. Terapkan MCD atau Isolation Forest pada skor komponen. 3. Bandingkan daftar kandidat anomali dengan inspeksi $T^2/Q$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Saat 12% sampel batch mengalami degradasi termal selama pengiriman, MCD berhasil mendeteksi seluruh kelompok menyimpang tanpa masking effect. Latihan: Bandingkan risiko masking pada jarak Mahalanobis klasik vs robust.</p>
-<h4>Batas Cakupan</h4><p>Pengantar praktis metode robust/nonparametrik untuk kimia analitik. Sumber: Varmuza & Filzmoser (2009); Hastie, Tibshirani & Friedman (2009).</p>
+<h4>Batas Cakupan</h4><p>Pengantar praktis metode robust/nonparametrik untuk kimia analitik. Sumber: Varmuza & Filzmoser (2009); Liu, Ting & Zhou (2008).</p>
 <h4>Keterkaitan</h4><p>Berkaitan dengan ketahanan model pohon dan SVM di Bab 9–10.</p>
 <h4>Kesalahan umum</h4><p>Menjalankan Isolation Forest pada ribuan kanal spektra mentah tanpa reduksi dimensi atau pengurangan kolinearitas.</p>
 </details>
@@ -326,7 +337,7 @@
 <h4>Definisi &amp; notasi</h4><p>UMAP meminimalkan cross-entropy antara graf fuzzy berdimensi tinggi dan representasi berdimensi rendah.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Mulai dengan reduksi awal PCA (30–50 komponen). 2. Jalankan t-SNE/UMAP dengan beberapa nilai parameter untuk uji kestabilan. 3. Jangan melatih klasifikasi kuantitatif di atas koordinat visual t-SNE.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Peta UMAP 400 profil metabolit tanaman obat memisahkan dengan jelas varietas berbeda lokasi tanam. Latihan: Jelaskan mengapa ukuran klaster t-SNE tidak mencerminkan variansi kimia sebenarnya.</p>
-<h4>Batas Cakupan</h4><p>Fokus pada interpretasi visual aman untuk data kimia; tidak membahas optimasi graf teori mendalam. Sumber: Hastie, Tibshirani & Friedman (2009).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada interpretasi visual aman untuk data kimia; tidak membahas optimasi graf teori mendalam. Sumber: van der Maaten & Hinton (2008); McInnes, Healy & Melville (2018).</p>
 <h4>Keterkaitan</h4><p>Melengkapi eksplorasi data pada Bab 17 (Klasifikasi Spektra) dan autentikasi di Bab 19.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan satu hasil t-SNE dengan seed tunggal sebagai bukti pemisahan kelas yang sahih secara statistik.</p>
 </details>
@@ -389,9 +400,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga performa PLS-DA saat membedakan lebih dari dua kelas atau ketika salah satu kelas minoritas.</p>
 <h4>Poin bahasan</h4><p>Strategi one-vs-rest vs one-vs-one; efek ketidakseimbangan proporsi kelas pada vektor centering PLS-DA; pembobotan ulang kelas.</p>
-<h4>Definisi &amp; notasi</h4><p>Balanced error rate (BER) $= \frac{1}{G} \sum_{g=1}^G (1 - \mathrm{Sens}_g)$ sebagai metrik adil multikelas.</p>
+<h4>Definisi &amp; notasi</h4><p>Pergeseran titik pusat (*centering shift*) pada PLS-DA terjadi saat satu kelas memiliki jauh lebih banyak sampel sehingga vektor rata-rata ditarik mendekati kelas mayoritas.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Periksa proporsi setiap kelas di data latih. 2. Gunakan mean-centering berbobot atau pembagian berimbang pada tiap lipatan. 3. Laporkan matriks konfusi penuh dan BER.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Autentikasi 90 sampel madu asli vs 10 sampel madu oplosan menunjukkan akurasi total 90% padahal sensitivitas deteksi oplosan 0% tanpa penyeimbangan. Latihan: Hitung BER dari matriks konfusi 3x3.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada diskriminasi 80 sampel kelas A dan 20 sampel kelas B, mean-centering biasa menggeser titik nol proyeksi ke arah kelas A sehingga ambang batas dummy $0{,}5$ perlu digeser atau memakai pembobotan kelas seimbang. Latihan: Jelaskan mengapa *class-weighted centering* memperbaiki batas PLS-DA tanpa menggandakan sampel.</p>
 <h4>Batas Cakupan</h4><p>Pengantar penanganan ketidakseimbangan khusus PLS-DA; teknik SMOTE/pembobotan umum ada di Bab 14. Sumber: Brereton (2007); Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Melengkapi strategi evaluasi metrik ketidakseimbangan di Bab 14.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan akurasi global untuk menilai PLS-DA pada dataset pemalsuan dengan rasio 9:1.</p>
@@ -524,7 +535,7 @@
 <h4>Definisi &amp; notasi</h4><p>$c_i = N_h \frac{h_i}{h_0} + N_v \frac{v_i}{v_0} \sim \chi^2(N_h + N_v)$ dengan batas penerimaan $c_{\text{crit}} = \chi^{-2}(1-\alpha, N_h + N_v)$.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Pasang PCA pada kelas target murni. 2. Estimasi $(h_0, N_h)$ dan $(v_0, N_v)$ secara klasik atau robust. 3. Tetapkan $\alpha$ (misalnya 0,01 atau 0,05) dan periksa plot penerimaan $\ln(1+v/v_0)$ vs $\ln(1+h/h_0)$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: DD-SIMCA pada spektra NIR minyak zaitun murni ($\alpha = 0{,}01$) mencapai sensitivitas 98,5% dan menolak 96% sampel campuran 5% minyak nabati lain. Latihan: Jelaskan perbedaan sampel ekstrem dan outlier pada batas $\gamma$.</p>
-<h4>Batas Cakupan</h4><p>Membahas penerapan praktis DD-SIMCA; tidak menurunkan pembuktian distribusi kuadrat penuh. Sumber: Varmuza & Filzmoser (2009).</p>
+<h4>Batas Cakupan</h4><p>Membahas penerapan praktis DD-SIMCA; tidak menurunkan pembuktian distribusi kuadrat penuh. Sumber: Pomerantsev & Rodionova (2014); Varmuza & Filzmoser (2009).</p>
 <h4>Keterkaitan</h4><p>Menjadi pilihan utama autentikasi produk bernilai tinggi pada Bab 19.</p>
 <h4>Kesalahan umum</h4><p>Mengestimasi batas penerimaan memakai sampel kelas target yang masih terkontaminasi pencilan.</p>
 </details>
@@ -547,7 +558,7 @@
 <h4>Poin bahasan</h4><p>Sensitivitas (laju penerimaan kelas target $\approx 1-\alpha$), spesifisitas terhadap berbagai tingkat pencampuran (5%, 10%, 20%), dan kurva penolakan terhadap kadar adulteran.</p>
 <h4>Definisi &amp; notasi</h4><p>Efisiensi model satu kelas $\mathrm{Eff} = \sqrt{\mathrm{Sensitivitas} \times \mathrm{Spesifisitas}}$.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung sensitivitas pada set uji independen kelas target. 2. Hitung spesifisitas secara terpisah per jenis dan kadar pemalsu. 3. Laporkan efisiensi dan batas deteksi pemalsuan praktis.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Model DD-SIMCA menolak 100% campuran $\ge 10\%$ namun hanya 55% campuran $2\%$; pelaporan bertingkat jauh lebih jujur daripada rata-rata tunggal. Latihan: Hitung efisiensi jika sensitivitas 0,95 dan spesifisitas 0,88.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika model DD-SIMCA memiliki sensitivitas $0{,}95$ dan spesifisitas $0{,}88$ pada campuran kadar 5%, efisiensinya adalah $\mathrm{Eff} = \sqrt{0{,}95 \times 0{,}88} \approx 0{,}914$ ($91{,}4\%$); laporkan pula terpisah pada kadar 2% dan 10%. Latihan: Hitung efisiensi jika sensitivitas $0{,}98$ dan spesifisitas $0{,}82$.</p>
 <h4>Batas Cakupan</h4><p>Menekankan pelaporan performa jujur untuk autentikasi laboratorium. Sumber: Brereton (2007); Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Menghubungkan langsung dengan Bab 19 (Autentikasi Pangan, Farmasi, dan Herbal).</p>
 <h4>Kesalahan umum</h4><p>Menyatakan sensitivitas model 100% padahal diuji menggunakan sampel latih yang sama.</p>
@@ -631,7 +642,7 @@
 <h4>Poin bahasan</h4><p>Kriteria pemisahan Gini/entropi (klasifikasi) dan MSE (regresi); pemangkasan (`max_depth`, `min_samples_leaf`); ketidakstabilan pohon tunggal.</p>
 <h4>Definisi &amp; notasi</h4><p>Indeks Gini $G = 1 - \sum_{g=1}^G p_g^2$; penurunan impuritas berbobot menentukan fitur pemisah terbaik.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pohon dangkal hanya untuk eksplorasi aturan intuitif awal. 2. Periksa ketidakstabilan dengan mengganti sedikit sampel latih. 3. Beralih ke metode ansambel untuk prediksi rutin yang andal.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Aturan sederhana pada kromatogram (rasio puncak A/B $> 1{,}4$ dan pH $< 5{,}2$) mudah dikomunikasikan ke teknisi QC tetapi rapuh saat ada batch baru. Latihan: Hitung nilai Gini untuk simpul dengan komposisi kelas $[8, 2]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Simpul dengan komposisi kelas $[8, 2]$ ($p_1 = 0{,}8$, $p_2 = 0{,}2$) memiliki indeks Gini $G = 1 - (0{,}8^2 + 0{,}2^2) = 0{,}32$; aturan sederhana semacam ini mudah dibaca teknisi QC tetapi rapuh saat ada batch baru. Latihan: Hitung indeks Gini untuk simpul dengan komposisi $[5, 5]$ dan $[10, 0]$.</p>
 <h4>Batas Cakupan</h4><p>Pengantar ringkas pohon keputusan sebagai fondasi ansambel Bab 10.B–10.D. Sumber: Breiman (2001); Hastie, Tibshirani & Friedman (2009).</p>
 <h4>Keterkaitan</h4><p>Menjadi blok bangunan Random Forest (Bab 10.B) dan Gradient Boosting (Bab 10.D).</p>
 <h4>Kesalahan umum</h4><p>Membiarkan pohon tumbuh tanpa batas kedalaman sehingga menghasilkan 100% akurasi latih tetapi gagal di data uji.</p>
@@ -668,7 +679,7 @@
 <h4>Definisi &amp; notasi</h4><p>$\hat{f}_m(\mathbf{x}) = \hat{f}_{m-1}(\mathbf{x}) + \eta h_m(\mathbf{x})$ dengan $\eta$ laju pembelajaran ($0{,}01$–$0{,}1$).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Mulai dengan pohon dangkal (`max_depth` 2–4) dan $\eta$ kecil. 2. Gunakan early stopping berbasis set validasi terpisah. 3. Bandingkan ketat terhadap Random Forest dan PLS pada validasi silang.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pada dataset metabolomik tabular berukuran $n = 600$ sampel, Gradient Boosting mencapai AUC 0,94 sedikit di atas Random Forest (0,91). Latihan: Sebutkan kondisi dataset laboratorium saat Random Forest lebih aman daripada boosting.</p>
-<h4>Batas Cakupan</h4><p>Pengantar terapan boosting untuk kimia analitik; rincian matematis loss gradient dirujuk ke Bidang 08. Sumber: Hastie, Tibshirani & Friedman (2009); Kuhn & Johnson (2013).</p>
+<h4>Batas Cakupan</h4><p>Pengantar terapan boosting untuk kimia analitik; rincian matematis loss gradient dirujuk ke Bidang 08. Sumber: Hastie, Tibshirani & Friedman (2009); Chen & Guestrin (2016); Ke dkk. (2017).</p>
 <h4>Keterkaitan</h4><p>Digunakan sebagai pembanding dalam benchmark industri pada Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan konfigurasi default boosting tanpa regularisasi pada dataset kecil ($n < 100$).</p>
 </details>
@@ -722,7 +733,7 @@
 <h4>Definisi &amp; notasi</h4><p>$\mathrm{RE}(\mathbf{x}) = \|\mathbf{x} - \hat{\mathbf{x}}\|_2^2$ dengan $\hat{\mathbf{x}} = D(E(\mathbf{x}))$.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Latih autoencoder hanya pada spektra normal/target yang terverifikasi. 2. Tetapkan ambang $\mathrm{RE}$ dari kuantil data validasi normal. 3. Uji deteksi terhadap spektra kontaminan atau gangguan instrumen.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Autoencoder bottleneck 5 neuron mengidentifikasi kerusakan lampu sumber spektrometer dari lonjakan galat rekonstruksi spektra harian. Latihan: Bandingkan kelebihan dan kekurangan autoencoder vs PCA untuk deteksi anomali.</p>
-<h4>Batas Cakupan</h4><p>Pengantar konseptual autoencoder analitik; bukan riset generative deep learning. Sumber: Hastie, Tibshirani & Friedman (2009).</p>
+<h4>Batas Cakupan</h4><p>Pengantar konseptual autoencoder analitik; bukan riset generative deep learning. Sumber: Goodfellow, Bengio & Courville (2016).</p>
 <h4>Keterkaitan</h4><p>Melengkapi metode deteksi anomali pada Bab 3 dan DD-SIMCA pada Bab 8.</p>
 <h4>Kesalahan umum</h4><p>Melatih autoencoder dengan ukuran bottleneck terlalu besar sehingga spektra anomali pun ikut direkonstruksi sempurna.</p>
 </details>
@@ -734,7 +745,7 @@
 <h4>Definisi &amp; notasi</h4><p>Konvolusi diskrit 1D mengekstrak pola bentuk puncak, bahu, dan kemiringan lokal secara otomatis.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi apakah ukuran dataset dan variasi cukup besar untuk CNN 1D. 2. Gunakan augmentasi data fisik yang sah (pergeseran kecil, derau ringan). 3. Selalu bandingkan melawan PLS/SVM yang telah dipraproses baik.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Pustaka spektra tanah nasional berisi 15.000 sampel NIR dapat memanfaatkan CNN 1D untuk memprediksi beberapa sifat tanah sekaligus. Latihan: Sebutkan 3 alasan mengapa CNN 1D jarang unggul pada $n = 120$.</p>
-<h4>Batas Cakupan</h4><p>Hanya tinjauan konseptual sekilas; detail teknis CNN dirujuk ke Bidang 08 ILMU KOMPUTER. Sumber: Kuhn & Johnson (2013); Hastie, Tibshirani & Friedman (2009).</p>
+<h4>Batas Cakupan</h4><p>Hanya tinjauan konseptual sekilas; detail teknis CNN dirujuk ke Bidang 08 ILMU KOMPUTER. Sumber: Goodfellow, Bengio & Courville (2016).</p>
 <h4>Keterkaitan</h4><p>Memperlihatkan batas antara kemometrika harian dan proyek deep learning skala besar.</p>
 <h4>Kesalahan umum</h4><p>Menganggap CNN 1D dapat menggantikan pemahaman kimiawi dan validasi sampel pada dataset kecil.</p>
 </details>
@@ -893,9 +904,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghindari ilusi akurasi global dengan menilai kinerja tiap kelas secara terpisah dan terukur.</p>
 <h4>Poin bahasan</h4><p>TP, TN, FP, FN; presisi, recall/sensitivitas, spesifisitas, $F_1$-score, dan Matthews Correlation Coefficient (MCC).</p>
-<h4>Definisi &amp; notasi</h4><p>$\mathrm{MCC} = \frac{TP\cdot TN - FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}$ dengan rentang $[-1, +1]$.</p>
+<h4>Definisi &amp; notasi</h4><p>$\mathrm{MCC} = \frac{TP\cdot TN - FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}$ dengan rentang $[-1, +1]$ (jika salah satu penyebut bernilai nol karena kelas tak terprediksi/absen, MCC ditetapkan $0$).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Selalu laporkan matriks konfusi mentah beserta jumlah sampelnya. 2. Gunakan MCC atau balanced accuracy untuk evaluasi ringkas biner. 3. Pilih presisi atau recall sesuai risiko domain.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pada skrining cemaran langka (98 aman, 2 tercemar), model bodoh menebak semua aman meraih akurasi 98% tetapi sensitivitas 0% dan MCC 0. Latihan: Hitung presisi, recall, $F_1$, dan MCC dari matriks konfusi $[TP=18, FN=2, FP=4, TN=76]$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dari matriks konfusi $[TP=18, FN=2, FP=4, TN=76]$, diperoleh recall $= 18/20 = 0{,}90$, presisi $= 18/22 \approx 0{,}818$, $F_1 \approx 0{,}857$, dan $\mathrm{MCC} = (1368 - 8)/\sqrt{22 \times 20 \times 80 \times 78} \approx 0{,}821$. Latihan: Hitung metrik serupa untuk $[TP=14, FN=6, FP=3, TN=77]$.</p>
 <h4>Batas Cakupan</h4><p>Fokus pada evaluasi klasifikasi diagnostik laboratorium. Sumber: Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Menjadi dasar evaluasi model pada Bab 17 dan Bab 19.</p>
 <h4>Kesalahan umum</h4><p>Mengandalkan akurasi total tanpa menampilkan matriks konfusi.</p>
@@ -953,9 +964,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan apakah satu model benar-benar mengungguli model lain atau sekadar menang secara acak pada sampel uji.</p>
 <h4>Poin bahasan</h4><p>Uji McNemar untuk dua klasifier berpasangan; uji Wilcoxon signed-rank/paired bootstrap pada galat lipatan CV; aturan 1-SE untuk memilih model lebih sederhana.</p>
-<h4>Definisi &amp; notasi</h4><p>Uji McNemar menilai signifikansi perbedaan pada sel diskordan ($n_{01}$ vs $n_{10}$): $\chi^2 = (|n_{01} - n_{10}| - 1)^2 / (n_{01} + n_{10})$.</p>
+<h4>Definisi &amp; notasi</h4><p>Uji McNemar (syarat $n_{01} + n_{10} > 0$) menilai sel diskordan: $\chi^2 = (|n_{01} - n_{10}| - 1)^2 / (n_{01} + n_{10})$; gunakan uji binomial eksak apabila $n_{01} + n_{10} < 25$.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi semua kandidat model pada pembagian lipatan CV yang persis sama. 2. Jalankan uji statistik berpasangan terhadap model terbaik. 3. Jika selisih tidak signifikan ($p > 0{,}05$), pilih model paling sederhana dan mudah ditafsirkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Random Forest meraih akurasi 93,2% vs PLS-DA 92,5%, tetapi uji McNemar memberi $p = 0{,}62$ sehingga PLS-DA dipilih karena lebih mudah diaudit. Latihan: Hitung statistik McNemar untuk $n_{01}=6, n_{10}=2$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $n_{01} = 18$ dan $n_{10} = 10$ ($n_{01}+n_{10}=28 \ge 25$), diperoleh $\chi^2 = (|18-10|-1)^2 / 28 = 49/28 = 1{,}75$ ($p \approx 0{,}19$, selisih belum signifikan) sehingga model lebih sederhana dipilih. Latihan: Tentukan apakah perlu uji binomial eksak bila $n_{01}=6$ dan $n_{10}=2$.</p>
 <h4>Batas Cakupan</h4><p>Menjaga objektivitas keputusan pemilihan algoritma. Sumber: Hastie, Tibshirani & Friedman (2009); Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Menutup kerangka evaluasi sebelum memasuki interpretabilitas Bab 15.</p>
 <h4>Kesalahan umum</h4><p>Mengklaim model A lebih baik daripada model B hanya karena skor CV berbeda 0,3% tanpa uji ketidakpastian.</p>
@@ -998,7 +1009,7 @@
 <h4>Definisi &amp; notasi</h4><p>$f(\mathbf{x}) = \phi_0 + \sum_{j=1}^p \phi_j$ dengan $\phi_j$ kontribusi marginal rata-rata fitur ke-$j$.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Gunakan TreeSHAP untuk model pohon atau KernelSHAP pada skor PCA/fitur terpilih. 2. Kelompokkan pita spektral berdekatan saat menafsirkan spektra kontinu. 3. Periksa penjelasan lokal pada sampel salah klasifikasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Waterfall plot SHAP menjelaskan mengapa satu sampel kopi ditolak sebagai Robusta: rendahnya skor pita asam klorogenat dan tingginya rasio kafein mendorong peluang ke kelas Robusta. Latihan: Jelaskan mengapa $\sum \phi_j$ harus sama dengan selisih prediksi terhadap nilai dasar.</p>
-<h4>Batas Cakupan</h4><p>Pengantar praktis SHAP untuk kimia analitik; tidak menurunkan teori permainan koperatif penuh. Sumber: Hastie, Tibshirani & Friedman (2009); Kuhn & Johnson (2013).</p>
+<h4>Batas Cakupan</h4><p>Pengantar praktis SHAP untuk kimia analitik; tidak menurunkan teori permainan koperatif penuh. Sumber: Lundberg & Lee (2017).</p>
 <h4>Keterkaitan</h4><p>Membantu diagnosis kesalahan prediksi pada Bab 17–19.</p>
 <h4>Kesalahan umum</h4><p>Menghitung SHAP langsung pada 2.000 kanal spektra mentah berkorelasi tinggi sehingga atribusi terpecah tak stabil.</p>
 </details>
@@ -1021,7 +1032,7 @@
 <h4>Poin bahasan</h4><p>Indeks stabilitas Jaccard atau Kuncheva antar lipatan CV; pelaporan peta spektra penting beserta pita toleransi panjang gelombang.</p>
 <h4>Definisi &amp; notasi</h4><p>Indeks Jaccard $J(S_1, S_2) = |S_1 \cap S_2| / |S_1 \cup S_2|$ antara himpunan fitur terpilih dua lipatan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Ekstrak daftar 15 fitur teratas di setiap lipatan CV. 2. Hitung rata-rata indeks Jaccard antar pasangan lipatan. 3. Hanya laporkan fitur yang frekuensi kemunculannya tinggi (misalnya $> 70\%$).</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Analisis biomarker metabolomik yang menguji stabilitas di 50 bootstrap memastikan 8 dari 12 penanda memiliki frekuensi kemunculan $> 85\%$. Latihan: Hitung indeks Jaccard untuk dua himpunan fitur berukuran 10 dengan 6 irisan sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika dua lipatan CV masing-masing memilih 10 fitur dengan 6 fitur yang sama, indeks Jaccard-nya adalah $J = 6 / (10 + 10 - 6) = 6/14 \approx 0{,}429$; fitur penanda wajib diuji lintas 50 bootstrap agar frekuensi kemunculannya tinggi. Latihan: Hitung indeks Jaccard bila dua himpunan berukuran 12 memiliki 9 irisan sama.</p>
 <h4>Batas Cakupan</h4><p>Menutup kerangka interpretabilitas dengan standar keterulangan ilmiah. Sumber: Brereton (2007); Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Mendukung validasi publikasi riset di Bab 21 dan audit regulasi di Bab 23.</p>
 <h4>Kesalahan umum</h4><p>Mengumumkan satu panjang gelombang tunggal sebagai penanda universal tanpa uji stabilitas bootstrap.</p>
@@ -1051,7 +1062,7 @@
 <h4>Poin bahasan</h4><p>Batas leverage Williams plot ($h^* = 3(A+1)/n$ atau $2(A+1)/n$); rata-rata jarak ke $k$ tetangga terdekat; kombinasi $T^2$ dan $Q$-residual pada spektra.</p>
 <h4>Definisi &amp; notasi</h4><p>Aturan gabungan konservatif: sampel masuk AD hanya jika $T^2 \le T^2_{\text{crit}}$ dan $Q \le Q_{\text{crit}}$ (atau $d_{k\text{NN}} \le d_{\text{crit}}$).</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung ambang AD dari kuantil 95% atau 99% data latih. 2. Verifikasi pada set uji normal dan sampel asing sengaja. 3. Kalibrasi ambang bila tingkat alarm palsu terlalu tinggi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Williams plot pada model QSAR/prediksi kelarutan mengisolasi tiga senyawa bercincin makro dengan $h_i = 0{,}48 > h^* = 0{,}30$ sebagai kandidat ekstrapolasi berisiko. Latihan: Hitung batas $h^* = 3(A+1)/n$ untuk $A=4$ dan $n=60$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk model dengan $A = 4$ komponen dan $n = 60$ sampel latih, batas kritis leverage Williams adalah $h^* = 3(4+1)/60 = 0{,}25$; senyawa baru dengan $h_i = 0{,}48 > 0{,}25$ ditandai sebagai ekstrapolasi berisiko. Latihan: Hitung batas $h^*$ untuk $A = 5$ dan $n = 90$.</p>
 <h4>Batas Cakupan</h4><p>Berfokus pada kriteria berbasis ruang fitur. Sumber: Varmuza & Filzmoser (2009); Brereton (2007).</p>
 <h4>Keterkaitan</h4><p>Digunakan langsung pada sistem pengawasan rutin QC Bab 22.</p>
 <h4>Kesalahan umum</h4><p>Hanya menggunakan rentang minimum-maksimum tiap fitur terpisah (bounding box) yang mengabaikan korelasi antarfitur.</p>
@@ -1064,7 +1075,7 @@
 <h4>Definisi &amp; notasi</h4><p>Conformal prediction menjamin cakupan marginal $P(Y_{\text{uji}} \in \mathcal{C}(\mathbf{x}_{\text{uji}})) \ge 1 - \alpha$ pada data yang dapat dipertukarkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Sisihkan himpunan kalibrasi terpisah untuk menghitung skor nonkonformitas $|y_i - \hat{y}_i|$. 2. Ambil kuantil ke-$(1-\alpha)$ sebagai lebar interval $\hat{q}$. 3. Laporkan prediksi sebagai $\hat{y}_{\text{baru}} \pm \hat{q}$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Prediksi kadar air tablet memakai PLS disertai interval prediksi conformal 95% memberi $4{,}20 \pm 0{,}38\%$, memudahkan keputusan lulus/gagal terhadap batas spesifikasi $5{,}0\%$. Latihan: Jelaskan perbedaan interval kepercayaan rata-rata vs interval prediksi sampel tunggal.</p>
-<h4>Batas Cakupan</h4><p>Pengantar praktis estimasi ketidakpastian keluaran model ML; ketidakpastian ISO 17025 rinci ada di Buku 28. Sumber: Kuhn & Johnson (2013); Varmuza & Filzmoser (2009).</p>
+<h4>Batas Cakupan</h4><p>Pengantar praktis estimasi ketidakpastian keluaran model ML; ketidakpastian ISO 17025 rinci ada di Buku 28. Sumber: Shafer & Vovk (2008); Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Menghubungkan keluaran model kemometrika dengan aturan keputusan di Buku 28.</p>
 <h4>Kesalahan umum</h4><p>Melaporkan hanya nilai prediksi titik tanpa rentang ketidakpastian saat sampel berada dekat batas spesifikasi.</p>
 </details>
@@ -1406,7 +1417,7 @@
 <h4>Definisi &amp; notasi</h4><p>Prinsip FAIR (Findable, Accessible, Interoperable, Reusable) untuk arsip spektra dan skrip analitik.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Simpan data mentah terpisah dari data hasil olahan. 2. Sediakan skrip/notebook berurutan dari prapemrosesan hingga gambar akhir. 3. Catat semua parameter seperti lebar jendela Savitzky-Golay dan nilai $C, \gamma$.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Repositori riset menyertakan berkas CSV spektra anonim, skrip pemodelan, dan berkas lingkungan dependensi sehingga seluruh tabel artikel dapat dibuat ulang persis sama. Latihan: Susun daftar periksa 6 butir untuk paket reproduksibilitas manuskrip.</p>
-<h4>Batas Cakupan</h4><p>Praktik terbaik reproduksibilitas riset analitik. Sumber: Kuhn & Johnson (2013).</p>
+<h4>Batas Cakupan</h4><p>Praktik terbaik reproduksibilitas riset analitik. Sumber: Wilkinson dkk. (2016); Kuhn & Johnson (2013).</p>
 <h4>Keterkaitan</h4><p>Mendukung tata kelola implementasi industri di Bab 23.</p>
 <h4>Kesalahan umum</h4><p>Hanya menyatakan `dianalisis dengan machine learning` tanpa mencatat metode prapemrosesan dan skema pembagian data.</p>
 </details>
@@ -1538,7 +1549,7 @@
 <h4>Definisi &amp; notasi</h4><p>Prinsip ALCOA+ (Attributable, Legible, Contemporaneous, Original, Accurate) diterapkan pada rekaman spektra dan log prediksi.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Catat identitas operator, waktu ukur, versi model, nilai prediksi, serta status AD secara otomatis. 2. Batasi hak akses pengubahan ambang keputusan dan bobot model. 3. Libatkan tim QA sejak tahap desain validasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: Saat terjadi selisih hasil pada satu lot ekspor, log audit membuktikan sampel tersebut memang berstatus `luar domain` dan langsung dialihkan ke metode acuan. Latihan: Sebutkan 3 catatan minimum yang harus tersimpan per prediksi rutin.</p>
-<h4>Batas Cakupan</h4><p>Pengantar keselarasan mutu dan audit umum; rincian ISO/IEC 17025 ada di Buku 28. Sumber: Brereton (2007); Kuhn & Johnson (2013).</p>
+<h4>Batas Cakupan</h4><p>Pengantar keselarasan mutu dan audit umum; rincian ISO/IEC 17025 ada di Buku 28. Sumber: World Health Organization (2021); Brereton (2007).</p>
 <h4>Keterkaitan</h4><p>Selaras dengan prinsip pelaporan jujur pada Buku 28.</p>
 <h4>Kesalahan umum</h4><p>Mengizinkan analis lapangan mengubah ambang klasifikasi langsung tanpa pencatatan dan persetujuan mutu.</p>
 </details>
