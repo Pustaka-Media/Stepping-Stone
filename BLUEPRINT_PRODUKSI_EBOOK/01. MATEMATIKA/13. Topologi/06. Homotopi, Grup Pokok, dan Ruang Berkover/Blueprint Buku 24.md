@@ -2199,7 +2199,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dari keempat ruang terdapat 3 kelas homeomorfisma ($\{A\}, \{M\}, \{A^\circ, P\}$) dan 1 kelas homotopi ($S^1$), namun semuanya jatuh pada <em>satu</em> kelas homotopi $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Sajikan tabel ringkas 4 ruang terhadap 6 atribut; 2) Buktikan tidak ada pasangan yang homeomorfik ($A$ vs $M$: 2 vs 1 batas; $A$ vs $A^\circ$: kompak vs tak kompak; $A^\circ$ vs $P$: periksa? Oh, $A^\circ$ dan $P$ ternyata <em>homeomorfik</em>! Catat pengecualian itu secara jujur!); 3) Simpulkan kekuatan invarian homotopi.</p>
+  <p>1) Sajikan tabel ringkas 4 ruang terhadap 6 atribut; 2) Buktikan tidak ada pasangan yang homeomorfik ($A$ vs $M$: 2 vs 1 batas; $A$ vs $A^\circ$: kompak vs tak kompak; $A^\circ$ dan $P$ homeomorfik melalui pemetaan radial $r\mapsto\tan(\frac{\pi}{2}(r-1))$, sehingga hanya ada tiga kelas homeomorfisma); 3) Simpulkan kekuatan invarian homotopi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh temuan jujur laporan: <strong>$A^\circ$ dan $\mathbb{R}^2\setminus\{0\}$ sebenarnya homeomorfik</strong> (lewat fungsi jari-jari $r\mapsto\tan(\frac{\pi}{2}(r-1))$!), sehingga dari 4 ruang terdapat tepat 3 kelas homeomorfisma ($\{A\}, \{M\}, \{A^\circ, P\}$) dan tepat 1 kelas homotopi ($S^1$)!; latihan: tuliskan rumus homeomorfisma eksplisit $A^\circ\xrightarrow{\cong}\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
