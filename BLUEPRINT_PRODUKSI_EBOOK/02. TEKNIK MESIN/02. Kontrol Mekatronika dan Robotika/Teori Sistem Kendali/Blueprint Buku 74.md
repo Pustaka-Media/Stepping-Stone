@@ -1,20 +1,22 @@
-# Blueprint Buku 74: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan
+<h1>Blueprint Buku 74: PID yang Bekerja: Proporsional, Integral, Derivatif, dan Penalaan</h1>
 
 <p><strong>Batas Cakupan:</strong> Buku 74 membahas teori praktis dan implementasi lapangan kontroler PID: aksi Proporsional (P), Integral (I), dan Derivatif (D), bentuk paralel vs standar/seri, offset keadaan tunak, metode penalaan klasik dan modern (Ziegler-Nichols open/closed-loop, Cohen-Coon, SIMC/IMC, relay autotuning), mitigasi implementasi nyata (integrator windup & anti-windup, filter derivatif orde-1, derivative-on-measurement, bumpless transfer manual-auto, deadband), diskretisasi PID pada mikrokontroler (Euler/Tustin, velocity form), serta dua studi kasus (pengendali suhu pemanas dan pengendali kecepatan motor DC). Tidak membahas analisis penuh domain frekuensi Bode/Nyquist (Buku 73), kontrol optimal LQR/MPC, atau perancangan PLC/SCADA pabrik (Buku 13-24).</p>
 
-## Daftar Rujukan Utama
+<h2>Daftar Rujukan Utama</h2>
 <ol>
   <li>Åström, K. J., & Murray, R. M. (2021). <em>Feedback Systems: An Introduction for Scientists and Engineers</em> (ed. ke-2). Princeton University Press. ISBN <code>978-0-691-19398-4</code>. https://books.google.com/books/about/Feedback_Systems.html?hl=id&id=l50DEAAAQBAJ</li>
   <li>Ogata, K. (2010). <em>Modern Control Engineering</em> (ed. ke-5). Pearson. ISBN <code>978-0-13-615673-4</code>. https://www.pearson.com/en-us/subject-catalog/p/modern-control-engineering/P200000003521/9780136156734</li>
   <li>Nise, N. S. (2019). <em>Control Systems Engineering</em> (ed. ke-8). John Wiley & Sons. ISBN <code>978-1-119-47422-7</code>. https://www.wiley.com/en-us/shop/general-introductory-electrical-electronics-engineering/control-systems-engineering-8th-edition-p-9781119474227</li>
 </ol>
 
+<h2>Daftar Bab Buku 74</h2>
+
 <details>
 <summary><h2>Bab 1: Anatomi Kontroler PID dan Tanda Umpan Balik</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 memfokuskan pembahasan pada anatomi kontroler pid dan tanda umpan balik sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Anatomi Kontroler PID dan Tanda Umpan Balik: memetakan empat sinyal dasar pada lup umpan balik negatif sebelum menyusun persamaan pid hingga menentukan kombinasi suku paling sederhana yang sudah cukup memenuhi kebutuhan mesin tanpa menambah kerumitan tak perlu.</p>
 <details>
-<summary><h3>1.A Pengertian error, setpoint, process variable, dan output kendali</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Pengertian error, setpoint, process variable, dan output kendali</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.A: Memetakan empat sinyal dasar pada lup umpan balik negatif sebelum menyusun persamaan PID. Batas: Tidak membahas arsitektur kaskade multi-lup (dibahas di Bab 12.A).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memetakan empat sinyal dasar pada lup umpan balik negatif sebelum menyusun persamaan PID.</p>
@@ -32,15 +34,15 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada tungku $SP = 80\,^\circ$C dan suhu aktual $PV = 72\,^\circ$C, error bernilai $e = +8\,^\circ$C sehingga pemanas harus menambah daya. Latihan: bila ruang ber-AC sedang bersuhu $28\,^\circ$C dengan target $22\,^\circ$C, apakah error positif atau negatif dan ke mana arah output kompresor? Jawaban: $e = -6\,^\circ$C, dan pendingin wajib menambah daya (direct-acting).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas arsitektur kaskade multi-lup (dibahas di Bab 13).</p>
+  <p>Tidak membahas arsitektur kaskade multi-lup (dibahas di Bab 12.A).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar seluruh Bab 2 hingga Bab 18. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa membalik tanda error pada sistem pendingin sehingga suhu ruangan justru makin panas.</p>
 </details>
 <details>
-<summary><h3>1.B Tiga bentuk persamaan PID: paralel, standar (ISA), dan seri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Tiga bentuk persamaan PID: paralel, standar (ISA), dan seri</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.B: Mengonversi parameter antara bentuk paralel ($K_p, K_i, K_d$) dan bentuk ISA ($K_p, T_i, T_d$) tanpa salah satuan. Batas: Tidak membahas rumus konversi seri ke paralel ketika $T_i < 4 T_d$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengonversi parameter antara bentuk paralel ($K_p, K_i, K_d$) dan bentuk ISA ($K_p, T_i, T_d$) tanpa salah satuan.</p>
@@ -65,8 +67,8 @@
   <p>Memasukkan angka $T_i$ (detik) langsung ke variabel $K_i$ pada rumus bentuk paralel.</p>
 </details>
 <details>
-<summary><h3>1.C Normalisasi rentang fisik, persentase (%), dan satuan rekayasa</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Normalisasi rentang fisik, persentase (%), dan satuan rekayasa</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.C: Menghindari pergeseran penguatan tak sengaja akibat mencampur satuan Celsius, kode ADC, dan duty cycle PWM. Batas: Tidak membahas kalibrasi sensor (sudah di Buku 61 Bab 12.E).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghindari pergeseran penguatan tak sengaja akibat mencampur satuan Celsius, kode ADC, dan duty cycle PWM.</p>
@@ -86,13 +88,13 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kalibrasi sensor (sudah di Buku 61 Bab 12.E).</p>
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah skala pada studi kasus Bab 16-17. Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <p>Mencegah salah skala pada studi kasus Bab 14-15. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah resolusi ADC atau satuan suhu (°C ke °F) tanpa menyesuaikan nilai penguatan $K_p, K_i, K_d$.</p>
 </details>
 <details>
-<summary><h3>1.D Peran bias / feedforward $u_0$ pada titik kerja nominal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Peran bias / feedforward $u_0$ pada titik kerja nominal</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Memahami mengapa keluaran proporsional membutuhkan nilai dasar $u_0$ agar aktuator tidak mulai dari nol saat error nol. Batas: Tidak membahas model feedforward invers penuh (dibahas di Bab 12.B).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami mengapa keluaran proporsional membutuhkan nilai dasar $u_0$ agar aktuator tidak mulai dari nol saat error nol.</p>
@@ -110,15 +112,15 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: tungku membutuhkan daya $35\%$ agar stabil di $100\,^\circ$C. Menetapkan $u_0 = 35\%$ membuat kontroler P bekerja simetris di sekitar daya $35\%$ alih-alih turun ke $0\%$ tiap kali suhu menyentuh target. Latihan: mengapa kontroler PI secara otomatis menghilangkan keharusan menebak $u_0$ secara persis? Jawaban: karena suku integral akan menaikkan atau menurunkan nilainya sendiri sampai tepat sama dengan $u_0$ yang dibutuhkan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas model feedforward invers penuh (dibahas ringkas di Bab 13.C).</p>
+  <p>Tidak membahas model feedforward invers penuh (dibahas di Bab 12.B).</p>
   <h4>Keterkaitan</h4>
   <p>Menjelaskan konsep offset Bab 2.B. Rujukan: Ogata (2010), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan kontroler P murni tanpa bias mampu menahan suhu $100\,^\circ$C dengan error $0,0\,^\circ$C.</p>
 </details>
 <details>
-<summary><h3>1.E Kriteria mutu respons kendali: rise time, overshoot, dan settling</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Kriteria mutu respons kendali: rise time, overshoot, dan settling</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Menetapkan indikator kuantitatif terukur untuk menilai apakah hasil penalaan PID sudah baik atau belum. Batas: Tidak membahas rumus margin frekuensi GM/PM (fokus Buku 73).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menetapkan indikator kuantitatif terukur untuk menilai apakah hasil penalaan PID sudah baik atau belum.</p>
@@ -143,8 +145,8 @@
   <p>Memilih parameter yang sedikit lebih cepat tetapi memperburuk keausan mekanis akibat overshoot besar dan dering berkepanjangan.</p>
 </details>
 <details>
-<summary><h3>1.F Perbandingan P, PI, PD, dan PID pada satu bagan keputusan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 1.F menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>F. Perbandingan P, PI, PD, dan PID pada satu bagan keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Menentukan kombinasi suku paling sederhana yang sudah cukup memenuhi kebutuhan mesin tanpa menambah kerumitan tak perlu. Batas: Tidak membahas kontrol adaptif atau fuzzy logic.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menentukan kombinasi suku paling sederhana yang sudah cukup memenuhi kebutuhan mesin tanpa menambah kerumitan tak perlu.</p>
@@ -171,10 +173,10 @@
 </details>
 <details>
 <summary><h2>Bab 2: Aksi Proporsional (P) dan Offset Keadaan Tunak</h2></summary>
-<p><strong>Catatan:</strong> Bab 2 memfokuskan pembahasan pada aksi proporsional (p) dan offset keadaan tunak sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 2 mencakup 5 subbab (A s.d. E) dengan fokus pada Aksi Proporsional (P) dan Offset Keadaan Tunak: memahami hubungan langsung antara besarnya penguatan $k_p$ dengan kecepatan reaksi dan kecenderungan berosilasi hingga mengenali situasi praktis di mana kesederhanaan kontroler p lebih unggul daripada menambahkan i dan d.</p>
 <details>
-<summary><h3>2.A Prinsip kerja aksi proporsional $u_P = K_p e(t)$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Prinsip kerja aksi proporsional $u_P = K_p e(t)$</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 2.A: Memahami hubungan langsung antara besarnya penguatan $K_p$ dengan kecepatan reaksi dan kecenderungan berosilasi. Batas: Tidak membahas penalaan $K_u$ (Bab 6.B).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami hubungan langsung antara besarnya penguatan $K_p$ dengan kecepatan reaksi dan kecenderungan berosilasi.</p>
@@ -199,8 +201,8 @@
   <p>Mengira $PB$ besar berarti aksi kontrol lebih agresif (padahal sebaliknya: $PB$ kecil = $K_p$ besar = agresif).</p>
 </details>
 <details>
-<summary><h3>2.B Mengapa kontroler P murni selalu menyisakan offset tunak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Mengapa kontroler P murni selalu menyisakan offset tunak</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 2.B: Membuktikan secara aljabar bahwa pada plant Tipe 0, error tidak dapat menjadi nol selama keluaran dibutuhkan bukan nol. Batas: Tidak membahas plant ber-integrator (Tipe 1).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membuktikan secara aljabar bahwa pada plant Tipe 0, error tidak dapat menjadi nol selama keluaran dibutuhkan bukan nol.</p>
@@ -225,8 +227,8 @@
   <p>Terus menaikkan $K_p$ demi menghapus 100% offset hingga mesin mulai bergetar dan tidak stabil.</p>
 </details>
 <details>
-<summary><h3>2.C Dampak penguatan P terhadap respons undak plant orde-2</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Dampak penguatan P terhadap respons undak plant orde-2</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 2.C: Melihat bagaimana $K_p$ menggeser rasio redaman $\zeta$ dan frekuensi alami lup tertutup pada beban mekanis. Batas: Tidak membahas nonlinieritas gesekan statis (stiction).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melihat bagaimana $K_p$ menggeser rasio redaman $\zeta$ dan frekuensi alami lup tertutup pada beban mekanis.</p>
@@ -251,8 +253,8 @@
   <p>Mengharapkan penaikan $K_p$ saja mampu membuat motor lebih cepat sekaligus mengurangi overshoot.</p>
 </details>
 <details>
-<summary><h3>2.D Penguatan proporsional tinggi dan saturasi aktuator</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Penguatan proporsional tinggi dan saturasi aktuator</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 2.D: Menghitung batas nilai error di mana keluaran proporsional langsung mentok ke 100%. Batas: Tidak membahas kontrol time-optimal bang-bang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung batas nilai error di mana keluaran proporsional langsung mentok ke 100%.</p>
@@ -277,8 +279,8 @@
   <p>Menaikkan $K_p$ sepuluh kali lipat untuk mempercepat lonjakan besar saat motor sebenarnya sudah jenuh di 100%.</p>
 </details>
 <details>
-<summary><h3>2.E Kapan kontroler P saja sudah memadai</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 2.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Kapan kontroler P saja sudah memadai</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 2.E: Mengenali situasi praktis di mana kesederhanaan kontroler P lebih unggul daripada menambahkan I dan D. Batas: Tidak membahas kontrol rasio.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengenali situasi praktis di mana kesederhanaan kontroler P lebih unggul daripada menambahkan I dan D.</p>
@@ -305,10 +307,10 @@
 </details>
 <details>
 <summary><h2>Bab 3: Aksi Integral (I) dan Penghapusan Offset</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 memfokuskan pembahasan pada aksi integral (i) dan penghapusan offset sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 3 mencakup 5 subbab (A s.d. E) dengan fokus pada Aksi Integral (I) dan Penghapusan Offset: memahami bagaimana penjumlahan error terhadap waktu terus mendorong aktuator hingga selisih tepat menjadi nol hingga menghitung penjumlahan integral waktu-diskrit pada periode sampling $t_s$ tetap dengan akurat.</p>
 <details>
-<summary><h3>3.A Mekanisme memori masa lalu aksi integral $u_I = K_i \int e\,dt$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Mekanisme memori masa lalu aksi integral $u_I = K_i \int e\,dt$</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.A: Memahami bagaimana penjumlahan error terhadap waktu terus mendorong aktuator hingga selisih tepat menjadi nol. Batas: Tidak membahas integrator windup saat saturasi (dibahas mendalam di Bab 8).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami bagaimana penjumlahan error terhadap waktu terus mendorong aktuator hingga selisih tepat menjadi nol.</p>
@@ -333,8 +335,8 @@
   <p>Mengira $T_i$ besar berarti aksi integral makin kuat (padahal sebaliknya: $T_i$ kecil = $K_i$ besar = makin kuat).</p>
 </details>
 <details>
-<summary><h3>3.B Penghapusan gangguan beban konstan oleh kontroler PI</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Penghapusan gangguan beban konstan oleh kontroler PI</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.B: Menganalisis mengapa penambahan beban mendadak (step disturbance) akhirnya kembali pulih sempurna ke setpoint. Batas: Tidak membahas gangguan periodik cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menganalisis mengapa penambahan beban mendadak (step disturbance) akhirnya kembali pulih sempurna ke setpoint.</p>
@@ -359,8 +361,8 @@
   <p>Mengecilkan $T_i$ ke angka mendekati nol untuk mempercepat pemulihan gangguan hingga lup berosilasi lambat.</p>
 </details>
 <details>
-<summary><h3>3.C Trade-off stabilitas saat menambahkan suku integral</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Trade-off stabilitas saat menambahkan suku integral</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Memahami kerugian fasa $-90^\circ$ di frekuensi rendah dari integrator dan aturan memilih $T_i$ aman. Batas: Tidak membahas desain pole placement PI penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami kerugian fasa $-90^\circ$ di frekuensi rendah dari integrator dan aturan memilih $T_i$ aman.</p>
@@ -385,8 +387,8 @@
   <p>Menyalin nilai $K_p$ batas atas dari kontroler P lalu langsung menambahkan $K_i$ besar.</p>
 </details>
 <details>
-<summary><h3>3.D Perbedaan kebutuhan integral pada plant Tipe 0 vs Tipe 1</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Perbedaan kebutuhan integral pada plant Tipe 0 vs Tipe 1</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.D: Mengetahui kapan suku I wajib ada dan kapan kehadirannya justru perlu dihindari atau diperkecil. Batas: Tidak membahas kompensasi backlash lanjut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengetahui kapan suku I wajib ada dan kapan kehadirannya justru perlu dihindari atau diperkecil.</p>
@@ -411,8 +413,8 @@
   <p>Memakai nilai integral besar pada motor posisi presisi ber-backlash mekanis.</p>
 </details>
 <details>
-<summary><h3>3.E Implementasi integral diskrit: persegi panjang vs trapesium</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 3.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Implementasi integral diskrit: persegi panjang vs trapesium</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.E: Menghitung penjumlahan integral waktu-diskrit pada periode sampling $T_s$ tetap dengan akurat. Batas: Tidak membahas anti-windup (Bab 8).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung penjumlahan integral waktu-diskrit pada periode sampling $T_s$ tetap dengan akurat.</p>
@@ -439,10 +441,10 @@
 </details>
 <details>
 <summary><h2>Bab 4: Aksi Derivatif (D), Filter Noise, dan Derivative-on-Measurement</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 memfokuskan pembahasan pada aksi derivatif (d), filter noise, dan derivative-on-measurement sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 4 mencakup 5 subbab (A s.d. E) dengan fokus pada Aksi Derivatif (D), Filter Noise, dan Derivative-on-Measurement: memahami bagaimana kemiringan perubahan error membantu mengerem gerakan sistem sebelum melewati setpoint hingga mengenali kondisi plant di mana suku d membawa lebih banyak masalah daripada manfaat.</p>
 <details>
-<summary><h3>4.A Prinsip kerja aksi derivatif sebagai peredam prediktif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Prinsip kerja aksi derivatif sebagai peredam prediktif</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.A: Memahami bagaimana kemiringan perubahan error membantu mengerem gerakan sistem sebelum melewati setpoint. Batas: Tidak membahas observasi kecepatan lewat Kalman filter.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami bagaimana kemiringan perubahan error membantu mengerem gerakan sistem sebelum melewati setpoint.</p>
@@ -467,8 +469,8 @@
   <p>Mengharapkan suku D membantu memperbaiki kesalahan suhu tunak yang tidak bergerak.</p>
 </details>
 <details>
-<summary><h3>4.B Mengapa derivatif murni gagal: masalah amplifikasi noise</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Mengapa derivatif murni gagal: masalah amplifikasi noise</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.B: Menghitung seberapa parah lonjakan kecil derau sensor diperbesar ketika diturunkan secara langsung. Batas: Tidak membahas filter FIR diferensiator Savitzky-Golay.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung seberapa parah lonjakan kecil derau sensor diperbesar ketika diturunkan secara langsung.</p>
@@ -493,8 +495,8 @@
   <p>Mengimplementasikan <code>(e - e_prev) / dt</code> murni tanpa filter pada sinyal sensor dunia nyata.</p>
 </details>
 <details>
-<summary><h3>4.C Filter derivatif orde-1 dan pemilihan konstanta $N$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Filter derivatif orde-1 dan pemilihan konstanta $N$</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.C: Membatasi penguatan frekuensi tinggi suku D agar tetap efektif meredam gerak tanpa meneruskan noise. Batas: Tidak membahas filter orde-2 Butterworth.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membatasi penguatan frekuensi tinggi suku D agar tetap efektif meredam gerak tanpa meneruskan noise.</p>
@@ -519,8 +521,8 @@
   <p>Menyetel $N = 1000$ pada sensor bising sehingga filter hampir tidak berfungsi sama sekali.</p>
 </details>
 <details>
-<summary><h3>4.D Derivative kick dan solusi Derivative-on-Measurement ($-dPV/dt$)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Derivative kick dan solusi Derivative-on-Measurement ($-dPV/dt$)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.D: Menghapus lonjakan tajam aktuator saat operator mengubah setpoint secara mendadak. Batas: Tidak membahas pembobotan setpoint pada suku P ($b \cdot r - y$, dibahas di Bab 9.B).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghapus lonjakan tajam aktuator saat operator mengubah setpoint secara mendadak.</p>
@@ -545,8 +547,8 @@
   <p>Menurunkan variabel <code>error</code> alih-alih <code>measurement</code> pada antarmuka yang sering diubah operator.</p>
 </details>
 <details>
-<summary><h3>4.E Kapan mematikan suku derivatif sepenuhnya (cukup PI)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 4.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Kapan mematikan suku derivatif sepenuhnya (cukup PI)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 4.E: Mengenali kondisi plant di mana suku D membawa lebih banyak masalah daripada manfaat. Batas: Tidak membahas kontrol prediktif model (MPC).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengenali kondisi plant di mana suku D membawa lebih banyak masalah daripada manfaat.</p>
@@ -573,10 +575,10 @@
 </details>
 <details>
 <summary><h2>Bab 5: Uji Langkah Terbuka (Step Test) dan Model FOPDT</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 memfokuskan pembahasan pada uji langkah terbuka (step test) dan model fopdt sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 5 mencakup 5 subbab (A s.d. E) dengan fokus pada Uji Langkah Terbuka (Step Test) dan Model FOPDT: mengambil kurva reaksi proses nyata ($k, l, \tau$) secara aman tanpa mendorong mesin melewati batas operasi hingga memeriksa apakah kurva teoritis $y(t) = k\delta u(1 - e^{-(t-l)/\tau})$ cukup berimpit dengan data pengukuran sebelum menala.</p>
 <details>
-<summary><h3>5.A Pelaksanaan uji bump/step test lup terbuka yang aman</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Pelaksanaan uji bump/step test lup terbuka yang aman</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 5.A: Mengambil kurva reaksi proses nyata ($K, L, \tau$) secara aman tanpa mendorong mesin melewati batas operasi. Batas: Tidak membahas identifikasi PRBS multi-variabel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengambil kurva reaksi proses nyata ($K, L, \tau$) secara aman tanpa mendorong mesin melewati batas operasi.</p>
@@ -601,8 +603,8 @@
   <p>Memulai uji bump test saat suhu plant masih sedang naik atau turun tajam.</p>
 </details>
 <details>
-<summary><h3>5.B Ekstraksi parameter $K, \tau,$ dan $L$ (metode dua titik 28,3% dan 63,2%)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Ekstraksi parameter $K, \tau,$ dan $L$ (metode dua titik 28,3% dan 63,2%)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 5.B: Menghitung konstanta waktu $\tau$ dan waktu tunda $L$ secara objektif tanpa harus menggambar garis singgung yang rawan salah. Batas: Tidak membahas fitting kuadrat terkecil non-linier.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung konstanta waktu $\tau$ dan waktu tunda $L$ secara objektif tanpa harus menggambar garis singgung yang rawan salah.</p>
@@ -627,8 +629,8 @@
   <p>Mengira $t_{63,2\%}$ langsung sama dengan $\tau$ tanpa mengurangkan waktu tunda $L$ terlebih dahulu.</p>
 </details>
 <details>
-<summary><h3>5.C Rasio tunda waktu ternormalisasi ($L / \tau$) dan tingkat kesulitan kontrol</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Rasio tunda waktu ternormalisasi ($L / \tau$) dan tingkat kesulitan kontrol</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 5.C: Menilai seberapa sulit sebuah proses dikendalikan hanya dari perbandingan waktu tunda $L$ terhadap konstanta waktu $\tau$. Batas: Tidak membahas kontrol adaptif prediktor Smith penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menilai seberapa sulit sebuah proses dikendalikan hanya dari perbandingan waktu tunda $L$ terhadap konstanta waktu $\tau$.</p>
@@ -653,8 +655,8 @@
   <p>Menerapkan aturan penalaan agresif pada plant ber-rasio $L/\tau > 1$.</p>
 </details>
 <details>
-<summary><h3>5.D Plant pemanas non-simetris dan perbedaan pemanasan vs pendinginan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Plant pemanas non-simetris dan perbedaan pemanasan vs pendinginan</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 5.D: Mengenali mengapa laju kenaikan suhu sering jauh lebih cepat daripada laju pendinginan pasif. Batas: Tidak membahas kontrol split-range pemanas-pendingin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengenali mengapa laju kenaikan suhu sering jauh lebih cepat daripada laju pendinginan pasif.</p>
@@ -679,8 +681,8 @@
   <p>Melakukan uji bump pada suhu kamar lalu mengharapkan parameter sama persis di suhu $250\,^\circ$C.</p>
 </details>
 <details>
-<summary><h3>5.E Validasi model FOPDT terhadap data eksperimen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 5.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Validasi model FOPDT terhadap data eksperimen</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 5.E: Memeriksa apakah kurva teoritis $y(t) = K\Delta u(1 - e^{-(t-L)/\tau})$ cukup berimpit dengan data pengukuran sebelum menala. Batas: Tidak membahas identifikasi orde-2 SOPDT penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memeriksa apakah kurva teoritis $y(t) = K\Delta u(1 - e^{-(t-L)/\tau})$ cukup berimpit dengan data pengukuran sebelum menala.</p>
@@ -707,10 +709,10 @@
 </details>
 <details>
 <summary><h2>Bab 6: Metode Penalaan Klasik: Ziegler-Nichols dan Cohen-Coon</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 memfokuskan pembahasan pada metode penalaan klasik: ziegler-nichols dan cohen-coon sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 6 mencakup 5 subbab (A s.d. E) dengan fokus pada Metode Penalaan Klasik: Ziegler-Nichols dan Cohen-Coon: menghitung parameter awal p, pi, dan pid dari $(k, l, \tau)$ memakai tabel klasik 1942 beserta pemahaman batasannya hingga memahami mengapa para praktisi modern lebih memilih metode berbasis parameter tunggal $\tau_c$ (seperti simc/imc).</p>
 <details>
-<summary><h3>6.A Ziegler-Nichols lup terbuka (kurva reaksi FOPDT)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Ziegler-Nichols lup terbuka (kurva reaksi FOPDT)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 6.A: Menghitung parameter awal P, PI, dan PID dari $(K, L, \tau)$ memakai tabel klasik 1942 beserta pemahaman batasannya. Batas: Tidak membahas metode Tyreus-Luyben penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung parameter awal P, PI, dan PID dari $(K, L, \tau)$ memakai tabel klasik 1942 beserta pemahaman batasannya.</p>
@@ -735,8 +737,8 @@
   <p>Memakai hasil Ziegler-Nichols mentah tanpa pemangkasan $K_p$ pada sistem yang peka terhadap overshoot.</p>
 </details>
 <details>
-<summary><h3>6.B Ziegler-Nichols lup tertutup (penguatan batas $K_u$ dan periode $P_u$)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Ziegler-Nichols lup tertutup (penguatan batas $K_u$ dan periode $P_u$)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 6.B: Menemukan batas osilasi kontinu pada mode P murni untuk menghitung parameter awal P, PI, dan PID. Batas: Tidak membahas bahaya osilasi pada peralatan tekanan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menemukan batas osilasi kontinu pada mode P murni untuk menghitung parameter awal P, PI, dan PID.</p>
@@ -761,8 +763,8 @@
   <p>Menunggu osilasi membesar terus tanpa membatasi amplitudo sehingga mesin terhentak.</p>
 </details>
 <details>
-<summary><h3>6.C Metode Cohen-Coon untuk plant dengan rasio $L/\tau$ menengah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Metode Cohen-Coon untuk plant dengan rasio $L/\tau$ menengah</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 6.C: Menggunakan koreksi rasio $r = L/\tau$ agar penalaan lebih cocok untuk plant berwaktu tunda agak besar ($0,3 < L/\tau < 1$). Batas: Tidak membahas optimasi ITAE penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menggunakan koreksi rasio $r = L/\tau$ agar penalaan lebih cocok untuk plant berwaktu tunda agak besar ($0,3 < L/\tau < 1$).</p>
@@ -787,8 +789,8 @@
   <p>Menganggap Cohen-Coon menjamin nol overshoot pada perubahan setpoint.</p>
 </details>
 <details>
-<summary><h3>6.D Varian lembut 'No Overshoot' dan 'Some Overshoot' dari ZN</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Varian lembut 'No Overshoot' dan 'Some Overshoot' dari ZN</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 6.D: Menyesuaikan faktor pengali Ziegler-Nichols tertutup agar aman untuk beban rapuh dan suhu pemanas. Batas: Tidak membahas filter derivatif (tetap wajib dipasang).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyesuaikan faktor pengali Ziegler-Nichols tertutup agar aman untuk beban rapuh dan suhu pemanas.</p>
@@ -813,8 +815,8 @@
   <p>Memakai varian No Overshoot tanpa memasang filter derivatif padahal $T_d$ naik lebih dari dua kali lipat.</p>
 </details>
 <details>
-<summary><h3>6.E Ringkasan kelemahan metode klasik dan alasan beralih ke SIMC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 6.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Ringkasan kelemahan metode klasik dan alasan beralih ke SIMC</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 6.E: Memahami mengapa para praktisi modern lebih memilih metode berbasis parameter tunggal $\tau_c$ (seperti SIMC/IMC). Batas: Tidak membahas penalaan adaptif AI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami mengapa para praktisi modern lebih memilih metode berbasis parameter tunggal $\tau_c$ (seperti SIMC/IMC).</p>
@@ -841,10 +843,10 @@
 </details>
 <details>
 <summary><h2>Bab 7: Penalaan Modern: SIMC/IMC, Relay Autotuning, dan Fine-Tuning</h2></summary>
-<p><strong>Catatan:</strong> Bab 7 memfokuskan pembahasan pada penalaan modern: simc/imc, relay autotuning, dan fine-tuning sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 7 mencakup 5 subbab (A s.d. E) dengan fokus pada Penalaan Modern: SIMC/IMC, Relay Autotuning, dan Fine-Tuning: menghitung parameter pi tenang dan kokoh hanya dari model fopdt $(k, \tau, l)$ dan satu pilihan kecepatan $\tau_c$ hingga mengunci hasil penalaan terbaik dengan bukti rekaman uji setpoint step maupun uji gangguan beban.</p>
 <details>
-<summary><h3>7.A Metode SIMC (Skogestad Internal Model Control) untuk PI/PID</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Metode SIMC (Skogestad Internal Model Control) untuk PI/PID</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.A: Menghitung parameter PI tenang dan kokoh hanya dari model FOPDT $(K, \tau, L)$ dan satu pilihan kecepatan $\tau_c$. Batas: Tidak membahas aturan SIMC untuk plant orde-2 SOPDT penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghitung parameter PI tenang dan kokoh hanya dari model FOPDT $(K, \tau, L)$ dan satu pilihan kecepatan $\tau_c$.</p>
@@ -869,8 +871,8 @@
   <p>Menetapkan $\tau_c$ jauh lebih kecil daripada waktu tunda $L$ sehingga margin ketahanan runtuh.</p>
 </details>
 <details>
-<summary><h3>7.B Penalaan SIMC untuk plant integrator (level tangki dan posisi)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Penalaan SIMC untuk plant integrator (level tangki dan posisi)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.B: Menala kontroler PI pada sistem tanpa peredaman sendiri ($P(s) = k' e^{-sL} / s$). Batas: Tidak membahas kompensasi feedforward aliran keluar tangki.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menala kontroler PI pada sistem tanpa peredaman sendiri ($P(s) = k' e^{-sL} / s$).</p>
@@ -895,8 +897,8 @@
   <p>Menggunakan $T_i$ kecil pada tangki level sehingga level terus mengayun naik-turun perlahan.</p>
 </details>
 <details>
-<summary><h3>7.C Relay autotuning Åström-Hägglund yang aman</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Relay autotuning Åström-Hägglund yang aman</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.C: Menemukan $K_u$ dan $P_u$ secara otomatis tanpa mendorong mesin ke tepi ketidakstabilan menggunakan osilasi relay terbatas. Batas: Tidak membahas desain relay asimetris untuk identifikasi FOPDT lengkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menemukan $K_u$ dan $P_u$ secara otomatis tanpa mendorong mesin ke tepi ketidakstabilan menggunakan osilasi relay terbatas.</p>
@@ -921,8 +923,8 @@
   <p>Memasang amplitudo relay $d$ sebesar 100% yang dapat merusak plant saat autotune.</p>
 </details>
 <details>
-<summary><h3>7.D Panduan penalaan manual berurutan (fine-tuning di lapangan)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Panduan penalaan manual berurutan (fine-tuning di lapangan)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.D: Menyempurnakan angka hasil tabel atau autotune berdasarkan pengamatan langsung grafik respons PV dan CO. Batas: Tidak membahas penalaan otomatis berbasis Bayesian optimization.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyempurnakan angka hasil tabel atau autotune berdasarkan pengamatan langsung grafik respons PV dan CO.</p>
@@ -942,13 +944,13 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penalaan otomatis berbasis Bayesian optimization.</p>
   <h4>Keterkaitan</h4>
-  <p>Digunakan pada tahap akhir kedua studi kasus (Bab 16-17). Rujukan: Åström & Murray (2021), Bab 11.</p>
+  <p>Digunakan pada tahap akhir kedua studi kasus (Bab 14-15). Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah tiga parameter sekaligus berdasarkan tebakan tanpa menyimpan angka lama yang sudah bekerja.</p>
 </details>
 <details>
-<summary><h3>7.E Pencatatan baseline dan metrik keberhasilan sebelum selesai</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 7.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Pencatatan baseline dan metrik keberhasilan sebelum selesai</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 7.E: Mengunci hasil penalaan terbaik dengan bukti rekaman uji setpoint step maupun uji gangguan beban. Batas: Tidak membahas audit mutu ISO 9001.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengunci hasil penalaan terbaik dengan bukti rekaman uji setpoint step maupun uji gangguan beban.</p>
@@ -975,10 +977,10 @@
 </details>
 <details>
 <summary><h2>Bab 8: Saturasi Aktuator, Integrator Windup, dan Anti-Windup</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 memfokuskan pembahasan pada saturasi aktuator, integrator windup, dan anti-windup sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 8 mencakup 5 subbab (A s.d. E) dengan fokus pada Saturasi Aktuator, Integrator Windup, dan Anti-Windup: memahami bagaimana nilai akumulator integral terus membengkak saat aktuator sudah mentok di batas 0% atau 100% hingga membuktikan perbedaan nyata kedua skenario pada satu uji pemanasan besar dari suhu ruang ke setpoint.</p>
 <details>
-<summary><h3>8.A Fenomena integrator windup dan mengapa menyebabkan overshoot besar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Fenomena integrator windup dan mengapa menyebabkan overshoot besar</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 8.A: Memahami bagaimana nilai akumulator integral terus membengkak saat aktuator sudah mentok di batas 0% atau 100%. Batas: Tidak membahas saturasi kecepatan (rate limit) aktuator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memahami bagaimana nilai akumulator integral terus membengkak saat aktuator sudah mentok di batas 0% atau 100%.</p>
@@ -1003,8 +1005,8 @@
   <p>Menambahkan perintah <code>clamp(u, 0, 100)</code> hanya di keluaran akhir tanpa menghentikan atau mengoreksi akumulator integral.</p>
 </details>
 <details>
-<summary><h3>8.B Anti-windup metode clamping (conditional integration)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Anti-windup metode clamping (conditional integration)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 8.B: Menghentikan penjumlahan integral secara cerdas hanya ketika keluaran sudah jenuh dan error masih mendorong makin dalam ke arah jenuh. Batas: Tidak membahas model anti-windup berbasis observer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghentikan penjumlahan integral secara cerdas hanya ketika keluaran sudah jenuh dan error masih mendorong makin dalam ke arah jenuh.</p>
@@ -1029,8 +1031,8 @@
   <p>Menghentikan update integral saat output jenuh tanpa memeriksa apakah error sudah berbalik tanda.</p>
 </details>
 <details>
-<summary><h3>8.C Anti-windup metode back-calculation (tracking)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Anti-windup metode back-calculation (tracking)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 8.C: Menyalurkan balik selisih antara keluaran tak-terbatas ($u_{\text{raw}}$) dan keluaran tersaturasi ($u_{\text{sat}}$) untuk menguras integral secara mulus. Batas: Tidak membahas sintesis anti-windup LMI modern.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyalurkan balik selisih antara keluaran tak-terbatas ($u_{\text{raw}}$) dan keluaran tersaturasi ($u_{\text{sat}}$) untuk menguras integral secara mulus.</p>
@@ -1055,8 +1057,8 @@
   <p>Salah tanda $(u_{\text{raw}} - u_{\text{sat}})$ yang justru memperparah windup menjadi ledakan tak terhingga.</p>
 </details>
 <details>
-<summary><h3>8.D Pembatasan akumulator integral dan skala aman</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Pembatasan akumulator integral dan skala aman</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 8.D: Menambahkan pengaman sederhana batas atas-bawah khusus untuk suku integral $[I_{\text{min}}, I_{\text{maks}}]$. Batas: Tidak membahas proteksi hardware sekering termal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menambahkan pengaman sederhana batas atas-bawah khusus untuk suku integral $[I_{\text{min}}, I_{\text{maks}}]$.</p>
@@ -1081,8 +1083,8 @@
   <p>Membiarkan <code>I_min = -100</code> pada aktuator pemanas searah yang hanya bekerja pada rentang $0\text{--}100\%$.</p>
 </details>
 <details>
-<summary><h3>8.E Perbandingan visual respons dengan dan tanpa anti-windup</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Perbandingan visual respons dengan dan tanpa anti-windup</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 8.E: Membuktikan perbedaan nyata kedua skenario pada satu uji pemanasan besar dari suhu ruang ke setpoint. Batas: Tidak membahas pengujian otomasi CI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membuktikan perbedaan nyata kedua skenario pada satu uji pemanasan besar dari suhu ruang ke setpoint.</p>
@@ -1109,10 +1111,10 @@
 </details>
 <details>
 <summary><h2>Bab 9: Fitur Industri: Setpoint Weighting, Bumpless Transfer, dan Deadband</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 memfokuskan pembahasan pada fitur industri: setpoint weighting, bumpless transfer, dan deadband sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 9 mencakup 5 subbab (A s.d. E) dengan fokus pada Fitur Industri: Setpoint Weighting, Bumpless Transfer, dan Deadband: memisahkan respons penolakan gangguan dari respons perubahan setpoint menggunakan dua derajat kebebasan (2-dof pid) hingga mengendalikan proses yang memiliki dua aktuator berbeda arah atau membutuhkan nilai bias nominal.</p>
 <details>
-<summary><h3>9.A Setpoint weighting ($b$ dan $c$) untuk meredam lonjakan respons target</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Setpoint weighting ($b$ dan $c$) untuk meredam lonjakan respons target</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 9.A: Memisahkan respons penolakan gangguan dari respons perubahan setpoint menggunakan dua derajat kebebasan (2-DOF PID). Batas: Tidak membahas gain scheduling multi-titik (lihat Bab 12.C).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memisahkan respons penolakan gangguan dari respons perubahan setpoint menggunakan dua derajat kebebasan (2-DOF PID).</p>
@@ -1130,15 +1132,15 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: dengan $K_p = 3$, $b = 0,5$, $c = 0$, kenaikan setpoint mendadak $\Delta r = +10$ hanya menghasilkan lonjakan proporsional $3 \times 0,5 \times 10 = 15$ (setengah dari $30$ bila $b = 1$). Latihan: gangguan beban memengaruhi $y$ atau $r$? Jawaban: memengaruhi $y$, sehingga penolakan gangguan tetap menggunakan $K_p$ penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas gain scheduling multi-titik (lihat Bab 13).</p>
+  <p>Tidak membahas gain scheduling multi-titik (lihat Bab 12.C).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi anti-windup Bab 8 dan filter derivatif Bab 4. Rujukan: Åström & Murray (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menurunkan nilai $K_p$ terlalu kecil demi meredam overshoot setpoint, padahal cukup menurunkan bobot $b$.</p>
 </details>
 <details>
-<summary><h3>9.B Bumpless transfer saat berpindah mode Manual ke Otomatis</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Bumpless transfer saat berpindah mode Manual ke Otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 9.B: Mencegah hentakan aktuator ketika operator mengembalikan kendali dari mode manual ke mode PID otomatis. Batas: Tidak membahas protokol komunikasi SCADA.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mencegah hentakan aktuator ketika operator mengembalikan kendali dari mode manual ke mode PID otomatis.</p>
@@ -1163,8 +1165,8 @@
   <p>Mereset akumulator integral ke nol setiap kali operator menekan tombol Auto.</p>
 </details>
 <details>
-<summary><h3>9.C Deadband error dan pembatasan laju perubahan output (slew-rate limit)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Deadband error dan pembatasan laju perubahan output (slew-rate limit)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 9.C: Melindungi katup mekanis, relai, dan kontaktor dari keausan akibat osilasi kecil maupun perintah mendadak. Batas: Tidak membahas model gesekan statis Stribeck secara rinci.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melindungi katup mekanis, relai, dan kontaktor dari keausan akibat osilasi kecil maupun perintah mendadak.</p>
@@ -1189,8 +1191,8 @@
   <p>Memakai deadband lebar untuk menyembunyikan masalah penalaan $K_p$ yang terlalu agresif.</p>
 </details>
 <details>
-<summary><h3>9.D Batas keluaran (clamping) dan pengamanan fail-safe sensor putus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Batas keluaran (clamping) dan pengamanan fail-safe sensor putus</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 9.D: Merancang logika pengaman bila sensor terlepas, bernilai NaN, atau keluar rentang pengukuran fisik. Batas: Tidak mencakup standar keselamatan fungsional SIL/IEC 61508.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Merancang logika pengaman bila sensor terlepas, bernilai NaN, atau keluar rentang pengukuran fisik.</p>
@@ -1215,8 +1217,8 @@
   <p>Hanya membatasi nilai <code>u</code> di akhir fungsi PID tanpa memeriksa validitas pembacaan <code>PV</code>.</p>
 </details>
 <details>
-<summary><h3>9.E Penanganan asimetri pemanas-pendingin (split-range) dan kompensasi bias</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 9.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Penanganan asimetri pemanas-pendingin (split-range) dan kompensasi bias</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 9.E: Mengendalikan proses yang memiliki dua aktuator berbeda arah atau membutuhkan nilai bias nominal. Batas: Tidak membahas katup tiga arah hidraulik khusus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengendalikan proses yang memiliki dua aktuator berbeda arah atau membutuhkan nilai bias nominal.</p>
@@ -1243,10 +1245,10 @@
 </details>
 <details>
 <summary><h2>Bab 10: Diskretisasi PID: Euler, Backward Difference, dan Tustin</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 memfokuskan pembahasan pada diskretisasi pid: euler, backward difference, dan tustin sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 10 mencakup 5 subbab (A s.d. E) dengan fokus pada Diskretisasi PID: Euler, Backward Difference, dan Tustin: menentukan frekuensi eksekusi loop pid agar kinerja setara kontroler kontinu tanpa memboroskan cpu hingga menganalisis bagaimana resolusi sensor dan aktuator membatasi kinerja loop pid digital.</p>
 <details>
-<summary><h3>10.A Pemilihan periode sampling $T_s$ berdasarkan dinamika plant</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Pemilihan periode sampling $T_s$ berdasarkan dinamika plant</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 10.A: Menentukan frekuensi eksekusi loop PID agar kinerja setara kontroler kontinu tanpa memboroskan CPU. Batas: Tidak membahas teori aliasing filter anti-aliasing orde tinggi secara mendalam.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menentukan frekuensi eksekusi loop PID agar kinerja setara kontroler kontinu tanpa memboroskan CPU.</p>
@@ -1271,8 +1273,8 @@
   <p>Memakai <code>delay()</code> variabel atau sampling tidak teratur di loop utama mikrokontroler.</p>
 </details>
 <details>
-<summary><h3>10.B Aproksimasi integral: forward Euler, backward Euler, dan trapesium (Tustin)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Aproksimasi integral: forward Euler, backward Euler, dan trapesium (Tustin)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 10.B: Mengubah suku integral kontinu menjadi persamaan beda yang stabil dan akurat pada sistem digital. Batas: Tidak membahas metode integrasi Runge-Kutta.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengubah suku integral kontinu menjadi persamaan beda yang stabil dan akurat pada sistem digital.</p>
@@ -1297,8 +1299,8 @@
   <p>Lupa mengalikan koefisien integral dengan $T_s$, sehingga nilai integral bergantung pada kecepatan CPU.</p>
 </details>
 <details>
-<summary><h3>10.C Diskretisasi derivatif terfilter (Tustin dan backward difference)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Diskretisasi derivatif terfilter (Tustin dan backward difference)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 10.C: Menghasilkan suku derivatif diskrit yang selalu stabil secara numerik dan tahan derau sensor. Batas: Tidak membahas filter notch digital untuk resonansi mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menghasilkan suku derivatif diskrit yang selalu stabil secara numerik dan tahan derau sensor.</p>
@@ -1323,8 +1325,8 @@
   <p>Memakai <code>Tustin</code> dengan $T_f < T_s / 2$ tanpa memeriksa osilasi kutub negatif $z \approx -1$.</p>
 </details>
 <details>
-<summary><h3>10.D Menjaga waktu sampling deterministik menggunakan timer interrupt</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Menjaga waktu sampling deterministik menggunakan timer interrupt</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 10.D: Memastikan jeda antar siklus PID tetap seragam (jitter rendah) agar hitungan integral dan derivatif akurat. Batas: Tidak membahas konfigurasi register timer spesifik satu seri chip.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memastikan jeda antar siklus PID tetap seragam (jitter rendah) agar hitungan integral dan derivatif akurat.</p>
@@ -1349,8 +1351,8 @@
   <p>Memakai <code>HAL_Delay(10)</code> di akhir <code>while(1)</code> sehingga waktu eksekusi PID menambah panjang periode aktual.</p>
 </details>
 <details>
-<summary><h3>10.E Efek kuantisasi ADC/PWM dan presisi bilangan (float vs fixed-point)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 10.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Efek kuantisasi ADC/PWM dan presisi bilangan (float vs fixed-point)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 10.E: Menganalisis bagaimana resolusi sensor dan aktuator membatasi kinerja loop PID digital. Batas: Tidak membahas arsitektur DSP SIMD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menganalisis bagaimana resolusi sensor dan aktuator membatasi kinerja loop PID digital.</p>
@@ -1377,10 +1379,10 @@
 </details>
 <details>
 <summary><h2>Bab 11: Implementasi Kode PID: Positional Form dan Velocity Form</h2></summary>
-<p><strong>Catatan:</strong> Bab 11 memfokuskan pembahasan pada implementasi kode pid: positional form dan velocity form sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 11 mencakup 5 subbab (A s.d. E) dengan fokus pada Implementasi Kode PID: Positional Form dan Velocity Form: menulis struktur data dan fungsi c/python bersih untuk pid posisional standar industri hingga memvalidasi skala satuan, orientasi aktuator, dan frekuensi pwm sebelum menutup umpan balik.</p>
 <details>
-<summary><h3>11.A Bentuk posisional (positional form) lengkap dengan anti-windup</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Bentuk posisional (positional form) lengkap dengan anti-windup</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 11.A: Menulis struktur data dan fungsi C/Python bersih untuk PID posisional standar industri. Batas: Tidak membahas pustaka pihak ketiga CMSIS-DSP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menulis struktur data dan fungsi C/Python bersih untuk PID posisional standar industri.</p>
@@ -1405,8 +1407,8 @@
   <p>Menyimpan variabel <code>prev_error</code> atau <code>integrator</code> sebagai <code>static</code> di dalam fungsi sehingga tidak bisa dipakai ulang untuk dua motor.</p>
 </details>
 <details>
-<summary><h3>11.B Bentuk inkremental (velocity form) untuk aktuator berintegrator</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Bentuk inkremental (velocity form) untuk aktuator berintegrator</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 11.B: Menulis persamaan beda $\Delta u(k)$ yang secara alami tahan terhadap windup dan mempermudah bumpless transfer. Batas: Tidak mencakup versi velocity form dengan filter derivatif orde-2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menulis persamaan beda $\Delta u(k)$ yang secara alami tahan terhadap windup dan mempermudah bumpless transfer.</p>
@@ -1431,8 +1433,8 @@
   <p>Menambahkan perintah <code>clamp</code> pada <code>du</code> saja tetapi lupa membatasi total <code>u</code>.</p>
 </details>
 <details>
-<summary><h3>11.C Uji unit (unit test) dan verifikasi kode sebelum dihubungkan ke perangkat keras</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Uji unit (unit test) dan verifikasi kode sebelum dihubungkan ke perangkat keras</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 11.C: Membangun skenario uji otomatis pada PC agar bug tanda, pembagian nol, atau overflow tertangkap sebelum merusak mesin. Batas: Tidak membahas Hardware-in-the-Loop (HIL) berkecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membangun skenario uji otomatis pada PC agar bug tanda, pembagian nol, atau overflow tertangkap sebelum merusak mesin.</p>
@@ -1457,8 +1459,8 @@
   <p>Melewatkan uji simulasi di PC dan langsung menyalakan aktuator penuh saat debugging pertama.</p>
 </details>
 <details>
-<summary><h3>11.D Pencatatan data (data logging) dan visualisasi real-time</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Pencatatan data (data logging) dan visualisasi real-time</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 11.D: Merekam sinyal penting ($SP, PV, P, I, D, u_{\text{unsat}}, u$) untuk diagnosis akurat di lapangan. Batas: Tidak membahas protokol telemetri MQTT/InfluxDB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Merekam sinyal penting ($SP, PV, P, I, D, u_{\text{unsat}}, u$) untuk diagnosis akurat di lapangan.</p>
@@ -1483,8 +1485,8 @@
   <p>Hanya mencetak <code>PV</code> dan <code>SP</code> tanpa mencetak komponen <code>P</code>, <code>I</code>, <code>D</code>, dan <code>u</code>.</p>
 </details>
 <details>
-<summary><h3>11.E Daftar periksa integrasi antarmuka sensor dan aktuator</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 11.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Daftar periksa integrasi antarmuka sensor dan aktuator</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 11.E: Memvalidasi skala satuan, orientasi aktuator, dan frekuensi PWM sebelum menutup umpan balik. Batas: Tidak mencakup desain PCB EMC/EMI.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memvalidasi skala satuan, orientasi aktuator, dan frekuensi PWM sebelum menutup umpan balik.</p>
@@ -1511,10 +1513,10 @@
 </details>
 <details>
 <summary><h2>Bab 12: Arsitektur Lanjutan Berbasis PID: Cascade, Feedforward, dan Gain Scheduling</h2></summary>
-<p><strong>Catatan:</strong> Bab 12 memfokuskan pembahasan pada arsitektur lanjutan berbasis pid: cascade, feedforward, dan gain scheduling sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 12 mencakup 5 subbab (A s.d. E) dengan fokus pada Arsitektur Lanjutan Berbasis PID: Cascade, Feedforward, dan Gain Scheduling: mempercepat penolakan gangguan lokal dengan memasang lup dalam (cepat) di dalam lup luar (lambat) hingga mengambil keputusan rekayasa rasional berdasarkan kompleksitas interaksi multi-variabel dan batasan sistem.</p>
 <details>
-<summary><h3>12.A Kontrol kaskade (cascade control) dua lup bersarang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Kontrol kaskade (cascade control) dua lup bersarang</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 12.A: Mempercepat penolakan gangguan lokal dengan memasang lup dalam (cepat) di dalam lup luar (lambat). Batas: Tidak membahas arsitektur MPC multi-variabel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mempercepat penolakan gangguan lokal dengan memasang lup dalam (cepat) di dalam lup luar (lambat).</p>
@@ -1539,8 +1541,8 @@
   <p>Menjadikan kedua lup memiliki kecepatan serupa sehingga keduanya saling berosilasi (hunting).</p>
 </details>
 <details>
-<summary><h3>12.B Kombinasi PID dengan feedforward untuk gangguan terukur</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Kombinasi PID dengan feedforward untuk gangguan terukur</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 12.B: Memperbaiki respons terhadap perubahan beban yang dapat diukur sebelum error sempat membesar. Batas: Tidak membahas model adaptif real-time.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memperbaiki respons terhadap perubahan beban yang dapat diukur sebelum error sempat membesar.</p>
@@ -1565,8 +1567,8 @@
   <p>Memasang penguatan feedforward terlalu besar sehingga sistem selalu melewati target (overshoot).</p>
 </details>
 <details>
-<summary><h3>12.C Gain scheduling untuk plant nonlinier lintas titik operasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Gain scheduling untuk plant nonlinier lintas titik operasi</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 12.C: Menyesuaikan parameter $(K_p, T_i, T_d)$ secara halus ketika dinamika proses berubah menurut suhu, kecepatan, atau bukaan katup. Batas: Tidak membahas teori stabilitas LPV (Linear Parameter-Varying) formal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyesuaikan parameter $(K_p, T_i, T_d)$ secara halus ketika dinamika proses berubah menurut suhu, kecepatan, atau bukaan katup.</p>
@@ -1591,8 +1593,8 @@
   <p>Memakai variabel yang cepat berubah dan berisik sebagai variabel penjadwal tanpa memfilternya dulu.</p>
 </details>
 <details>
-<summary><h3>12.D Kontrol rasio dan override/selector control di industri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Kontrol rasio dan override/selector control di industri</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 12.D: Memilih sinyal kendali teraman secara otomatis ketika dua sasaran operasi harus dipenuhi bersamaan. Batas: Tidak membahas koordinasi plantwide penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memilih sinyal kendali teraman secara otomatis ketika dua sasaran operasi harus dipenuhi bersamaan.</p>
@@ -1617,8 +1619,8 @@
   <p>Melupakan umpan balik status <code>u_terpilih</code> ke kontroler yang sedang tidak aktif.</p>
 </details>
 <details>
-<summary><h3>12.E Kapan PID cukup dan kapan harus beralih ke LQR atau MPC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 12.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Kapan PID cukup dan kapan harus beralih ke LQR atau MPC</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 12.E: Mengambil keputusan rekayasa rasional berdasarkan kompleksitas interaksi multi-variabel dan batasan sistem. Batas: Tidak mengajarkan penurunan matematis persamaan Riccati LQR atau optimasi QP pada MPC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengambil keputusan rekayasa rasional berdasarkan kompleksitas interaksi multi-variabel dan batasan sistem.</p>
@@ -1645,10 +1647,10 @@
 </details>
 <details>
 <summary><h2>Bab 13: Diagnostik Gangguan Lapangan dan Daftar Periksa Komisioning</h2></summary>
-<p><strong>Catatan:</strong> Bab 13 memfokuskan pembahasan pada diagnostik gangguan lapangan dan daftar periksa komisioning sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 13 mencakup 5 subbab (A s.d. E) dengan fokus pada Diagnostik Gangguan Lapangan dan Daftar Periksa Komisioning: membedakan penyebab osilasi akibat salah tala, noise sensor, gesekan katup, atau gangguan periodik eksternal hingga menyusun catatan parameter, batas aman, dan hasil uji agar mudah dipelihara oleh teknisi berikutnya.</p>
 <details>
-<summary><h3>13.A Pohon keputusan diagnosis gejala osilasi pada lup PID</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Pohon keputusan diagnosis gejala osilasi pada lup PID</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 13.A: Membedakan penyebab osilasi akibat salah tala, noise sensor, gesekan katup, atau gangguan periodik eksternal. Batas: Tidak membahas teknik analisis spektral FFT lintas pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membedakan penyebab osilasi akibat salah tala, noise sensor, gesekan katup, atau gangguan periodik eksternal.</p>
@@ -1673,8 +1675,8 @@
   <p>Langsung mengecilkan $K_p$ tanpa membedakan apakah osilasi berasal dari gangguan beban atau stiction.</p>
 </details>
 <details>
-<summary><h3>13.B Mengatasi respons terlalu lambat atau offset yang tidak kunjung hilang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Mengatasi respons terlalu lambat atau offset yang tidak kunjung hilang</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 13.B: Memeriksa akar masalah respons lamban maupun offset permanen secara sistematis. Batas: Tidak membahas perhitungan daya elemen pemanas termodinamika secara rinci.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memeriksa akar masalah respons lamban maupun offset permanen secara sistematis.</p>
@@ -1699,8 +1701,8 @@
   <p>Menaikkan $K_i$ drastis saat aktuator sudah mentok di $100\%$, yang hanya memperparah windup.</p>
 </details>
 <details>
-<summary><h3>13.C Mengatasi lonjakan tajam saat perubahan setpoint atau gangguan mendadak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Mengatasi lonjakan tajam saat perubahan setpoint atau gangguan mendadak</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 13.C: Memilih kombinasi penyesuaian paling tepat untuk memotong overshoot dan hentakan awal. Batas: Tidak membahas perancangan profil gerak S-curve penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memilih kombinasi penyesuaian paling tepat untuk memotong overshoot dan hentakan awal.</p>
@@ -1725,8 +1727,8 @@
   <p>Mengaktifkan filter $PV$ terlalu berat sehingga memperkenalkan lag fasa besar dan justru memicu overshoot.</p>
 </details>
 <details>
-<summary><h3>13.D Indeks kinerja kuantitatif: IAE, ISE, ITAE, dan metrik transien</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Indeks kinerja kuantitatif: IAE, ISE, ITAE, dan metrik transien</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 13.D: Menilai apakah suatu setelan PID benar-benar lebih baik secara objektif daripada setelan sebelumnya. Batas: Tidak membahas optimasi numerik multi-objektif otomatis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menilai apakah suatu setelan PID benar-benar lebih baik secara objektif daripada setelan sebelumnya.</p>
@@ -1751,8 +1753,8 @@
   <p>Hanya mengejar waktu naik tercepat sambil mengabaikan nilai TV dan batas saturasi aktuator.</p>
 </details>
 <details>
-<summary><h3>13.E Daftar periksa komisioning dan dokumentasi akhir serah terima</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 13.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Daftar periksa komisioning dan dokumentasi akhir serah terima</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 13.E: Menyusun catatan parameter, batas aman, dan hasil uji agar mudah dipelihara oleh teknisi berikutnya. Batas: Tidak membahas manajemen revisi PLC enterprise.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyusun catatan parameter, batas aman, dan hasil uji agar mudah dipelihara oleh teknisi berikutnya.</p>
@@ -1779,10 +1781,10 @@
 </details>
 <details>
 <summary><h2>Bab 14: Studi Kasus 1: Pengendali Suhu Pemanas (Thermal Plant)</h2></summary>
-<p><strong>Catatan:</strong> Bab 14 memfokuskan pembahasan pada studi kasus 1: pengendali suhu pemanas (thermal plant) sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 14 mencakup 5 subbab (A s.d. E) dengan fokus pada Studi Kasus 1: Pengendali Suhu Pemanas (Thermal Plant): memodelkan sistem termal laboratorium lengkap dengan batas daya, sensor, dan jeda transportasi hingga menguji ketangguhan loop suhu ketika terjadi gangguan kehilangan panas mendadak.</p>
 <details>
-<summary><h3>14.A Deskripsi fisik sistem pemanas, sensor termokopel, dan SSR</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Deskripsi fisik sistem pemanas, sensor termokopel, dan SSR</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 14.A: Memodelkan sistem termal laboratorium lengkap dengan batas daya, sensor, dan jeda transportasi. Batas: Tidak membahas perancangan mekanik tungku industri besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memodelkan sistem termal laboratorium lengkap dengan batas daya, sensor, dan jeda transportasi.</p>
@@ -1807,8 +1809,8 @@
   <p>Menggunakan relai mekanik biasa dengan siklus pensaklaran cepat yang membuatnya aus dalam beberapa hari.</p>
 </details>
 <details>
-<summary><h3>14.B Ekstraksi model FOPDT dari uji langkah terbuka pemanas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Ekstraksi model FOPDT dari uji langkah terbuka pemanas</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 14.B: Menurunkan nilai $K, \tau,$ dan $L$ dari data eksperimen step test pemanas secara langsung. Batas: Tidak membahas koreksi nonlinier radiasi Stefan-Boltzmann di atas 500 C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menurunkan nilai $K, \tau,$ dan $L$ dari data eksperimen step test pemanas secara langsung.</p>
@@ -1833,8 +1835,8 @@
   <p>Mengabaikan waktu tunda $L = 8$ s sehingga menala $K_p$ terlalu agresif dan memicu overshoot termal.</p>
 </details>
 <details>
-<summary><h3>14.C Perhitungan parameter PID awal (SIMC vs Ziegler-Nichols)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Perhitungan parameter PID awal (SIMC vs Ziegler-Nichols)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 14.C: Membandingkan hasil penalaan lembut (SIMC) dengan agresif (Ziegler-Nichols) untuk pemanas yang sama. Batas: Tidak membahas optimasi otomatis auto-tuning di mikrokontroler.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membandingkan hasil penalaan lembut (SIMC) dengan agresif (Ziegler-Nichols) untuk pemanas yang sama.</p>
@@ -1859,8 +1861,8 @@
   <p>Memakai hasil ZN langsung pada pemanas produk sensitif panas tanpa mengecilkan $K_p$ terlebih dahulu.</p>
 </details>
 <details>
-<summary><h3>14.D Implementasi anti-windup, setpoint weighting, dan proteksi sensor</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Implementasi anti-windup, setpoint weighting, dan proteksi sensor</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 14.D: Melengkapi loop suhu dengan perlindungan praktis saat pemanasan awal (startup) dari suhu ruang. Batas: Tidak membahas kontrol PID pemanas-pendingin simultan (lihat Bab 9.E).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melengkapi loop suhu dengan perlindungan praktis saat pemanasan awal (startup) dari suhu ruang.</p>
@@ -1885,8 +1887,8 @@
   <p>Tidak memasang batas deteksi kabel termokopel putus saat pengujian tanpa pengawasan.</p>
 </details>
 <details>
-<summary><h3>14.E Evaluasi respons gangguan pintu terbuka dan ringkasan metrik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 14.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Evaluasi respons gangguan pintu terbuka dan ringkasan metrik</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 14.E: Menguji ketangguhan loop suhu ketika terjadi gangguan kehilangan panas mendadak. Batas: Tidak membahas analisis energi kWh jangka panjang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menguji ketangguhan loop suhu ketika terjadi gangguan kehilangan panas mendadak.</p>
@@ -1913,10 +1915,10 @@
 </details>
 <details>
 <summary><h2>Bab 15: Studi Kasus 2: Pengendali Kecepatan Motor DC dengan Encoder</h2></summary>
-<p><strong>Catatan:</strong> Bab 15 memfokuskan pembahasan pada studi kasus 2: pengendali kecepatan motor dc dengan encoder sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 15 mencakup 5 subbab (A s.d. E) dengan fokus pada Studi Kasus 2: Pengendali Kecepatan Motor DC dengan Encoder: memetakan sistem elektromekanik berdinamika cepat yang dikendalikan dengan pwm beresolusi tinggi hingga menguji ketahanan kecepatan motor saat poros diberi beban gesekan atau torsi mendadak.</p>
 <details>
-<summary><h3>15.A Deskripsi plant motor DC, driver H-bridge, dan quadrature encoder</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Deskripsi plant motor DC, driver H-bridge, dan quadrature encoder</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 15.A: Memetakan sistem elektromekanik berdinamika cepat yang dikendalikan dengan PWM beresolusi tinggi. Batas: Tidak membahas kontrol medan FOC untuk motor BLDC tiga fasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memetakan sistem elektromekanik berdinamika cepat yang dikendalikan dengan PWM beresolusi tinggi.</p>
@@ -1941,8 +1943,8 @@
   <p>Mengambil nilai turunan posisi mentah pada $T_s = 1$ ms sehingga 1 pulsa memicu lonjakan noise raksasa.</p>
 </details>
 <details>
-<summary><h3>15.B Identifikasi konstanta motor ($K, \tau, L$) dan filter kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Identifikasi konstanta motor ($K, \tau, L$) dan filter kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 15.B: Mengukur penguatan kecepatan, konstanta waktu mekanik, serta merancang filter lolos-rendah untuk sinyal RPM. Batas: Tidak membahas estimasi kecepatan berbasis observer Luenberger.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengukur penguatan kecepatan, konstanta waktu mekanik, serta merancang filter lolos-rendah untuk sinyal RPM.</p>
@@ -1967,8 +1969,8 @@
   <p>Mengabaikan deadzone gesekan awal sehingga integral harus menumpuk lama sebelum poros mulai berputar.</p>
 </details>
 <details>
-<summary><h3>15.C Penalaan PI + Feedforward untuk kecepatan motor DC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Penalaan PI + Feedforward untuk kecepatan motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 15.C: Menggabungkan kompensasi feedforward linier dengan kontroler PI yang responsif dan mulus. Batas: Tidak membahas lup arus kaskade dengan sensor shunt.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menggabungkan kompensasi feedforward linier dengan kontroler PI yang responsif dan mulus.</p>
@@ -1993,8 +1995,8 @@
   <p>Memaksa suku derivatif besar pada sinyal encoder beresolusi rendah sehingga motor bergetar kasar.</p>
 </details>
 <details>
-<summary><h3>15.D Implementasi loop 100 Hz berbasis timer interrupt dan anti-windup</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Implementasi loop 100 Hz berbasis timer interrupt dan anti-windup</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 15.D: Menyusun struktur eksekusi waktu nyata yang deterministik pada mikrokontroler. Batas: Tidak membahas kode driver HAL spesifik vendor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyusun struktur eksekusi waktu nyata yang deterministik pada mikrokontroler.</p>
@@ -2019,8 +2021,8 @@
   <p>Menerapkan perubahan tanda <code>DIR</code> tanpa menurunkan PWM atau ramping saat motor berputar cepat.</p>
 </details>
 <details>
-<summary><h3>15.E Uji gangguan beban mendadak dan validasi akurasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 15.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Uji gangguan beban mendadak dan validasi akurasi</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 15.E: Menguji ketahanan kecepatan motor saat poros diberi beban gesekan atau torsi mendadak. Batas: Tidak membahas pengujian termal jangka panjang lilitan motor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menguji ketahanan kecepatan motor saat poros diberi beban gesekan atau torsi mendadak.</p>
@@ -2047,10 +2049,10 @@
 </details>
 <details>
 <summary><h2>Bab 16: Ringkasan Lintas Metode dan Panduan Memilih Strategi Penalaan</h2></summary>
-<p><strong>Catatan:</strong> Bab 16 memfokuskan pembahasan pada ringkasan lintas metode dan panduan memilih strategi penalaan sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 16 mencakup 5 subbab (A s.d. E) dengan fokus pada Ringkasan Lintas Metode dan Panduan Memilih Strategi Penalaan: membandingkan ziegler-nichols, cohen-coon, simc, dan relay autotuning pada satu tabel keputusan hingga menunjukkan bagaimana pemahaman pid praktis mempersiapkan pembaca menuju metode kendali modern.</p>
 <details>
-<summary><h3>16.A Matriks pemilihan metode penalaan berdasarkan sifat proses</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Matriks pemilihan metode penalaan berdasarkan sifat proses</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 16.A: Membandingkan Ziegler-Nichols, Cohen-Coon, SIMC, dan Relay Autotuning pada satu tabel keputusan. Batas: Tidak membahas algoritma optimasi genetika atau machine learning.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membandingkan Ziegler-Nichols, Cohen-Coon, SIMC, dan Relay Autotuning pada satu tabel keputusan.</p>
@@ -2075,8 +2077,8 @@
   <p>Menerapkan satu rumus penalaan klasik secara membabi buta pada proses berwaktu tunda dominan.</p>
 </details>
 <details>
-<summary><h3>16.B Aturan praktis fine-tuning 3 langkah di lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Aturan praktis fine-tuning 3 langkah di lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 16.B: Menyesuaikan parameter PID secara aman ketika respons awal belum memenuhi target. Batas: Tidak membahas metode autotuning adaptif terus-menerus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyesuaikan parameter PID secara aman ketika respons awal belum memenuhi target.</p>
@@ -2101,8 +2103,8 @@
   <p>Mengubah parameter PID secara drastis (misal $10\times$) dalam satu langkah percobaan.</p>
 </details>
 <details>
-<summary><h3>16.C Mengenali batas fisik sebelum menyalahkan algoritma PID</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Mengenali batas fisik sebelum menyalahkan algoritma PID</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 16.C: Membedakan keterbatasan perangkat keras dari kesalahan matematis kontroler. Batas: Tidak membahas hukum Bode integral secara matematis penuh (lihat Buku 73).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membedakan keterbatasan perangkat keras dari kesalahan matematis kontroler.</p>
@@ -2127,8 +2129,8 @@
   <p>Menghabiskan waktu berjam-jam menala PID pada instalasi mekanik yang sensor atau katupnya bermasalah.</p>
 </details>
 <details>
-<summary><h3>16.D Tabel konversi cepat bentuk PID dan satuan lintas perangkat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Tabel konversi cepat bentuk PID dan satuan lintas perangkat</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 16.D: Memudahkan perpindahan parameter antara buku teks, PLC industri, dan kode C/Python. Batas: Tidak mencantumkan daftar register Modbus spesifik merek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memudahkan perpindahan parameter antara buku teks, PLC industri, dan kode C/Python.</p>
@@ -2153,8 +2155,8 @@
   <p>Memasukkan angka $T_i$ dalam satuan menit langsung ke dalam kode C yang menggunakan $T_s$ dalam detik.</p>
 </details>
 <details>
-<summary><h3>16.E Peta jembatan ke materi kendali lanjutan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 16.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Peta jembatan ke materi kendali lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 16.E: Menunjukkan bagaimana pemahaman PID praktis mempersiapkan pembaca menuju metode kendali modern. Batas: Tidak membahas kurikulum pascasarjana kontrol adaptif/robust.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menunjukkan bagaimana pemahaman PID praktis mempersiapkan pembaca menuju metode kendali modern.</p>
@@ -2181,10 +2183,10 @@
 </details>
 <details>
 <summary><h2>Bab 17: Bank Soal dan Latihan Terpadu PID</h2></summary>
-<p><strong>Catatan:</strong> Bab 17 memfokuskan pembahasan pada bank soal dan latihan terpadu pid sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 17 mencakup 5 subbab (A s.d. E) dengan fokus pada Bank Soal dan Latihan Terpadu PID: melatih ketelitian aritmetika konversi antar format kontroler tanpa salah skala hingga melatih pengambilan keputusan cepat saat menghadapi masalah lup pid nyata.</p>
 <details>
-<summary><h3>17.A Latihan konversi bentuk PID, PB%, dan satuan waktu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Latihan konversi bentuk PID, PB%, dan satuan waktu</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 17.A: Melatih ketelitian aritmetika konversi antar format kontroler tanpa salah skala. Batas: Tidak mencakup bentuk seri interacting pada soal tingkat dasar ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melatih ketelitian aritmetika konversi antar format kontroler tanpa salah skala.</p>
@@ -2209,8 +2211,8 @@
   <p>Mencampur satuan menit dan detik dalam satu perhitungan $K_i$.</p>
 </details>
 <details>
-<summary><h3>17.B Latihan ekstraksi FOPDT dan perhitungan penalaan lengkap</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Latihan ekstraksi FOPDT dan perhitungan penalaan lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 17.B: Melatih alur penuh dari data kurva reaksi hingga memperoleh parameter PID awal. Batas: Tidak menyertakan derau pengukuran besar pada data sintetis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melatih alur penuh dari data kurva reaksi hingga memperoleh parameter PID awal.</p>
@@ -2235,8 +2237,8 @@
   <p>Menggunakan $t_1$ dan $t_2$ dari suhu mutlak ($^\circ$C) bukan dari kenaikan $\Delta y$.</p>
 </details>
 <details>
-<summary><h3>17.C Latihan diskretisasi Tustin dan perhitungan manual 3 siklus</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Latihan diskretisasi Tustin dan perhitungan manual 3 siklus</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 17.C: Memastikan pembaca benar-benar memahami pembaruan state di dalam kode PID digital. Batas: Tidak mencakup implementasi assembly fixed-point.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memastikan pembaca benar-benar memahami pembaruan state di dalam kode PID digital.</p>
@@ -2261,8 +2263,8 @@
   <p>Lupa memperbarui <code>prev_y</code> dan <code>prev_e</code> di akhir setiap siklus perhitungan.</p>
 </details>
 <details>
-<summary><h3>17.D Latihan perhitungan back-calculation anti-windup dan bumpless transfer</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Latihan perhitungan back-calculation anti-windup dan bumpless transfer</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 17.D: Melatih perhitungan stabilisasi akumulator integral pada kondisi batas. Batas: Tidak membahas anti-windup untuk struktur multi-variabel MIMO.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melatih perhitungan stabilisasi akumulator integral pada kondisi batas.</p>
@@ -2287,8 +2289,8 @@
   <p>Salah tanda pada <code>(u - u_unsat)</code> menjadi <code>(u_unsat - u)</code> sehingga integral justru makin membengkak.</p>
 </details>
 <details>
-<summary><h3>17.E Latihan diagnosis studi kasus gangguan dari tabel gejala</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 17.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Latihan diagnosis studi kasus gangguan dari tabel gejala</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 17.E: Melatih pengambilan keputusan cepat saat menghadapi masalah lup PID nyata. Batas: Tidak membahas diagnosis kerusakan perangkat keras tingkat komponen elektronika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Melatih pengambilan keputusan cepat saat menghadapi masalah lup PID nyata.</p>
@@ -2315,10 +2317,10 @@
 </details>
 <details>
 <summary><h2>Bab 18: Checklist Akhir Penguasaan dan Glosarium Ringkas PID</h2></summary>
-<p><strong>Catatan:</strong> Bab 18 memfokuskan pembahasan pada checklist akhir penguasaan dan glosarium ringkas pid sebagai bagian terpadu dari Buku 74.</p>
+<p><strong>Catatan:</strong> Bab 18 mencakup 5 subbab (A s.d. E) dengan fokus pada Checklist Akhir Penguasaan dan Glosarium Ringkas PID: memastikan seluruh konsep inti telah dikuasai secara menyeluruh sebelum produksi perangkat nyata hingga mengarahkan pembaca pada proyek praktik mandiri setelah menamatkan seluruh bab buku 74.</p>
 <details>
-<summary><h3>18.A Daftar periksa kesiapan pembaca sebelum memprogram PID mandiri</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.A menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>A. Daftar periksa kesiapan pembaca sebelum memprogram PID mandiri</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.A: Memastikan seluruh konsep inti telah dikuasai secara menyeluruh sebelum produksi perangkat nyata. Batas: Tidak menggantikan sertifikasi keselamatan listrik resmi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Memastikan seluruh konsep inti telah dikuasai secara menyeluruh sebelum produksi perangkat nyata.</p>
@@ -2343,8 +2345,8 @@
   <p>Melompat langsung ke komisioning alat fisik tanpa menyelesaikan uji unit dasar.</p>
 </details>
 <details>
-<summary><h3>18.B Daftar periksa kode PID bebas bug untuk mikrokontroler dan PLC</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.B menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>B. Daftar periksa kode PID bebas bug untuk mikrokontroler dan PLC</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.B: Menyediakan acuan tinjauan kode (code review) ringkas sebelum deployment. Batas: Tidak mencakup panduan MISRA-C lengkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyediakan acuan tinjauan kode (code review) ringkas sebelum deployment.</p>
@@ -2369,8 +2371,8 @@
   <p>Mengabaikan inisialisasi nilai <code>prev_meas = PV</code> pada pemanggilan pertama sehingga siklus <code>k=0</code> memicu lonjakan D.</p>
 </details>
 <details>
-<summary><h3>18.C Glosarium istilah utama kontroler PID (Indonesia-Inggris)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.C menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>C. Glosarium istilah utama kontroler PID (Indonesia-Inggris)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.C: Menyelaraskan istilah teknis lapangan berbahasa Inggris dengan padanan Bahasa Indonesia yang konsisten. Batas: Tidak menjadi kamus teknik kendali ensiklopedis lengkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyelaraskan istilah teknis lapangan berbahasa Inggris dengan padanan Bahasa Indonesia yang konsisten.</p>
@@ -2395,8 +2397,8 @@
   <p>Mencampur makna <code>reset time</code> (detik) dengan <code>reset rate</code> (1/detik).</p>
 </details>
 <details>
-<summary><h3>18.D Tabel ringkas rumus penting Buku 74 untuk referensi cepat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.D menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>D. Tabel ringkas rumus penting Buku 74 untuk referensi cepat</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.D: Mengumpulkan seluruh rumus kerja utama dalam satu halaman acuan ringkas. Batas: Tidak memuat penurunan transformasi Laplace atau pembuktian teorema.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengumpulkan seluruh rumus kerja utama dalam satu halaman acuan ringkas.</p>
@@ -2421,8 +2423,8 @@
   <p>Menyalin rumus tanpa memeriksa apakah bentuk PID yang digunakan paralel atau ISA.</p>
 </details>
 <details>
-<summary><h3>18.E Rencana eksperimen lanjutan dan penutup seri kendali dasar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 18.E menekankan penerapan praktis terhitung dan bebas duplikasi dengan bab lain.</p>
+<summary><h3>E. Rencana eksperimen lanjutan dan penutup seri kendali dasar</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 18.E: Mengarahkan pembaca pada proyek praktik mandiri setelah menamatkan seluruh bab Buku 74. Batas: Tidak mencakup panduan pengadaan komponen elektronik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mengarahkan pembaca pada proyek praktik mandiri setelah menamatkan seluruh bab Buku 74.</p>
