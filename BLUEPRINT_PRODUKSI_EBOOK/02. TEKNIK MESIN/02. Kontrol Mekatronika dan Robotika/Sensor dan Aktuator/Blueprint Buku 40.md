@@ -10,6 +10,9 @@
 <li>ISO 5167-2:2022. <em>Part 2: Orifice plates</em>. Geneva: ISO.</li>
 <li>ISO 5167-3:2022. <em>Part 3: Nozzles and Venturi nozzles</em>. Geneva: ISO.</li>
 <li>ISO 5167-4:2022. <em>Part 4: Venturi tubes</em>. Geneva: ISO.</li>
+<li>ISO 5167-5:2022. <em>Part 5: Cone meters</em>. Geneva: ISO.</li>
+<li>ISO 5167-6:2022. <em>Part 6: Wedge meters</em>. Geneva: ISO.</li>
+<li>JCGM 100:2008. <em>Evaluation of measurement data — Guide to the expression of uncertainty in measurement (GUM)</em>. Sèvres: BIPM.</li>
 <li>Miller, R. W. (1996). <em>Flow Measurement Engineering Handbook</em> (Ed. 3). New York: McGraw-Hill.</li>
 <li>Lipták, B. G. (2003). <em>Instrument Engineers' Handbook, Vol. 1: Process Measurement and Analysis</em> (Ed. 4). Boca Raton: CRC Press.</li>
 <li>Spitzer, D. W. (2001). <em>Flow Measurement: Practical Guides for Measurement and Control</em> (Ed. 2). Research Triangle Park: ISA.</li>
@@ -208,7 +211,7 @@
   <h4>Poin bahasan</h4><p>Tabung Venturi menambahkan bagian kerucut pelebaran bertahap (<em>diffuser</em>) di belakang leher penyempitan. Pelebaran mulus ini mengembalikan sekitar 85%–90% tekanan statis sehingga rugi tekan permanen hanya 10%–15% dari ΔP terukur.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 5167-4:2022 merinci tiga tipe Venturi klasik (as-cast, machined, fabricated) dengan syarat panjang lurus hulu lebih pendek daripada orifice (Miller, 1996).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rugi tekan permanen kira-kira: Orifice ~50–70% ΔP; Nozzle ~35–55% ΔP; Venturi ~10–15% ΔP.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada pipa air pendingin besar DN600, menghemat rugi tekan 30 kPa lewat Venturi mengembalikan selisih harga beli awal dalam waktu kurang dari 2 tahun dari penghematan listrik pompa. Latihan: sebutkan kelemahan fisik pemasangan tabung Venturi di ruang pipa sempit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pipa air pendingin DN600 (debit Q = 0,5 m³/s, efisiensi pompa η = 0,75), penghematan rugi tekan ΔP = 30 kPa lewat Venturi menghemat daya ΔP × Q / η = 30.000 × 0,5 / 0,75 = 20 kW (160.000 kWh/tahun pada 8.000 jam operasi). Latihan: sebutkan kelemahan fisik pemasangan tabung Venturi di ruang pipa sempit.</p>
   <h4>Batas Cakupan</h4><p>Pengenalan Venturi ISO 5167-4:2022.</p>
   <h4>Keterkaitan</h4><p>Menerapkan analisis biaya energi Bab 1.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan tabung Venturi tanpa mempertimbangkan panjang fisiknya yang mencapai beberapa kali diameter pipa.</p>
@@ -392,7 +395,7 @@
   <h4>Poin bahasan</h4><p>Dua transduser dipasang bersilang pada sudut θ terhadap sumbu pipa. Pulsa suara yang bergerak searah aliran melaju lebih cepat (c + v·cos θ), sedangkan yang melawan arah aliran melambat (c − v·cos θ). Selisih waktu tempuhnya proporsional terhadap kecepatan v.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk lintasan suara L dan sudut θ terhadap sumbu pipa, v = (L / (2·cos θ)) · ((t_up − t_down) / (t_up · t_down)) (Fraden, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>Waktu tempuh: t_down = L / (c + v·cos θ); t_up = L / (c − v·cos θ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan L = 0,20 m, θ = 45°, dan c = 1.480 m/s pada air, kecepatan 2,0 m/s menghasilkan selisih waktu Δt ≈ 129 ns — menuntut elektronik pencacah waktu beresolusi pikodetik. Latihan: mengapa rumus rasio selisih waktu kebal terhadap perubahan lambat kecepatan suara c akibat suhu?</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan L = 0,20 m, θ = 45° (cos 45° ≈ 0,7071), dan c = 1.480 m/s pada air, kecepatan 2,0 m/s menghasilkan Δt ≈ 2 × 0,20 × 2,0 × 0,7071 / 1.480² ≈ 258,3 ns — menuntut elektronik pencacah waktu beresolusi pikodetik. Latihan: mengapa rumus rasio selisih waktu kebal terhadap perubahan lambat kecepatan suara c akibat suhu?</p>
   <h4>Batas Cakupan</h4><p>Prinsip dasar transit-time; pemrosesan DSP elektronik berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Dibandingkan dengan ultrasonik Doppler pada Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Memakai sensor transit-time pada fluida penuh gelembung gas yang mematahkan berkas suara antar transduser.</p>
@@ -601,7 +604,7 @@
   <h4>Tujuan</h4><p>Menjelaskan timbulnya pergeseran fasa puntiran pada tabung berbentuk U/lurus ketika fluida mengalir sambil tabung digetarkan.</p>
   <h4>Poin bahasan</h4><p>Tabung sensor Coriolis digetarkan pada frekuensi resonansi alaminya oleh sebuah koil penggerak. Saat fluida bermassa mengalir melalui tabung bergetar tersebut, gaya Coriolis menyebabkan sisi masuk dan sisi keluar tabung berayun sedikit tidak sefasa (puntiran).</p>
   <h4>Definisi &amp; notasi</h4><p>Selisih waktu/fasa Δt antara sensor gerak masuk dan keluar berbanding lurus secara linear dengan laju aliran massa ṁ (Fraden, 2016).</p>
-  <h4>Rumus &amp; prosedur</h4><p>ṁ = K_kalibrasi · Δt (langsung satuan kg/s tanpa rumus koreksi densitas).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Ukur beda fase Δt (µs) di antara kedua kaki tabung U. 2. Kalikan dengan konstanta kekakuan K_kalibrasi (misal 0,25 kg/s per µs). 3. Hasilkan laju massa langsung: ṁ = K_kalibrasi × Δt; contoh Δt = 8,4 µs → ṁ = 2,1 kg/s (7.560 kg/jam).</p>
   <h4>Contoh &amp; latihan</h4><p>Akurasi Coriolis cairan umumnya ±0,1% of reading atau lebih baik, jauh melampaui meter volumetrik biasa sehingga sering dipakai untuk takaran bahan mahal. Latihan: mengapa Coriolis tidak memerlukan tambahan sensor suhu dan tekanan eksternal untuk mendapatkan kg/h?</p>
   <h4>Batas Cakupan</h4><p>Pengantar konsep kerja; analisis mekanika getaran tabung lanjutan berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Berlanjut ke fitur pengukuran densitas serentak di subbab berikut.</p>
@@ -838,7 +841,7 @@
   <h4>Poin bahasan</h4><p>Skala tercetak di tabung rotameter hanya berlaku tepat bagi fluida acuan (air 20 °C atau udara standar). Bila digunakan untuk fluida berdensitas berbeda, pembacaan skala harus dikoreksi terhadap akar rasio densitas efektif.</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor koreksi kerapatan rotameter melibatkan densitas pelampung ρ_f serta densitas fluida aktual dan kalibrasi (Miller, 1996).</p>
   <h4>Rumus &amp; prosedur</h4><p>Indikasi cepat: semakin berat jenis fluida di luar kalibrasi, semakin tinggi pelampung terangkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada industri kimia, memakai rotameter udara untuk membaca gas argon menimbulkan kesalahan sekitar 17% akibat perbedaan densitas kedua gas. Latihan: sebutkan mengapa rotameter logam bertipe magnetik dipilih untuk saluran uap atau tekanan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada gas standar (udara ρ_kal = 1,205 kg/m³; argon ρ_aktual = 1,661 kg/m³), koreksi Q_aktual = Q_terbaca × √(ρ_kal / ρ_aktual) memberi faktor √(1,205 / 1,661) ≈ 0,852; tanpa koreksi pembacaan meleset √(1,661 / 1,205) ≈ 1,174 (+17,4%). Latihan: sebutkan mengapa rotameter logam bertipe magnetik dipilih untuk saluran uap atau tekanan tinggi.</p>
   <h4>Batas Cakupan</h4><p>Penerapan praktis indikator variable area.</p>
   <h4>Keterkaitan</h4><p>Terkait konversi fluida Bab 1.</p>
   <h4>Kesalahan umum</h4><p>Membaca angka rotameter udara langsung untuk mengukur gas nitrogen atau karbon dioksida.</p>
@@ -1048,7 +1051,7 @@
   <h4>Poin bahasan</h4><p>Orifice plate tampak paling murah di faktur pembelian, tetapi jika dihitung bersama harga DP transmitter, manifold, impulse line, jasa las, kalibrasi rutin, dan biaya listrik pompa akibat rugi tekan permanen, magmeter atau ultrasonik sering kali jauh lebih murah.</p>
   <h4>Definisi &amp; notasi</h4><p>TCO = Biaya Beli + Biaya Instalasi + Biaya Energi (ΔP) + Biaya Perawatan/Kalibrasi sepanjang umur pakai (Miller, 1996).</p>
   <h4>Rumus &amp; prosedur</h4><p>Faktor tersembunyi DP: biaya pemasangan impulse tubing, kebocoran valve manifold, dan pemakaian listrik pompa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada pipa air DN200 yang beroperasi 8.000 jam/tahun, rugi tekan ekstra 25 kPa pada orifice menyedot biaya listrik lebih mahal daripada selisih harga magmeter dalam 18 bulan. Latihan: sebutkan dua biaya perawatan yang muncul pada meter turbin tetapi tidak ada pada ultrasonik clamp-on.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perbandingan TCO 5 tahun pada pipa utilitas DN150 (Q = 0,1 m³/s, η = 0,75, 8.000 jam/tahun): perawatan <em>impulse line</em> dan kalibrasi tahunan DP ditambah daya rugi tekan ΔP = 18 kPa (2,4 kW = 19.200 kWh/tahun) sering melampaui biaya awal meter ultrasonik <em>clamp-on</em> bebas rugi tekan. Latihan: sebutkan dua biaya perawatan yang muncul pada meter turbin tetapi tidak ada pada ultrasonik clamp-on.</p>
   <h4>Batas Cakupan</h4><p>Perspektif ekonomi rekayasa instrumentasi.</p>
   <h4>Keterkaitan</h4><p>Menerapkan rumus rugi daya Bab 1.</p>
   <h4>Kesalahan umum</h4><p>Memutuskan pembelian proyek hanya berdasarkan harga unit flowmeter terendah di penawaran.</p>
@@ -1073,7 +1076,7 @@
   <h4>Tujuan</h4><p>Menyusun informasi wajib saat meminta penawaran teknis kepada vendor agar bebas salah ukuran.</p>
   <h4>Poin bahasan</h4><p>Datasheet minimal memuat: nama dan fasa fluida, densitas, viskositas, temperatur (min/norm/max), tekanan (min/norm/max), debit (min/norm/max), ukuran dan material pipa, panjang lurus tersedia, serta jenis sinyal keluaran.</p>
   <h4>Definisi &amp; notasi</h4><p>Kelengkapan datasheet memastikan vendor dapat menghitung bilangan Reynolds, kecepatan aliran, serta rugi tekan secara tepat (Spitzer, 2001).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Wajib cantumkan rentang *<em>min, normal, max</em>* untuk debit, tekanan, dan temperatur — bukan hanya satu angka rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Wajib cantumkan rentang <strong>min, normal, max</strong> untuk debit, tekanan, dan temperatur — bukan hanya satu angka rata-rata.</p>
   <h4>Contoh &amp; latihan</h4><p>Menyertakan angka aliran minimum 12 m³/h dan maksimum 120 m³/h langsung memberi tahu vendor bahwa rasio turndown dibutuhkan minimal 10:1. Latihan: sebutkan dampak fatal jika hanya mencantumkan angka debit normal 60 m³/h di lembar permintaan penawaran.</p>
   <h4>Batas Cakupan</h4><p>Administrasi rekayasa pengadaan instrumen.</p>
   <h4>Keterkaitan</h4><p>Menunjang akurasi pemilihan Bab 18.</p>
