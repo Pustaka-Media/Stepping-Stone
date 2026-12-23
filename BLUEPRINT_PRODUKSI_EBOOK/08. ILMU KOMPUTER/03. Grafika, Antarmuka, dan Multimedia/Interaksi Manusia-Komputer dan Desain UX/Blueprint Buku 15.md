@@ -17,7 +17,7 @@
 <p><strong>Target Pembaca:</strong> Desainer UI/UX, peneliti UX, manajer produk, insinyur front-end/mobile, analis produk, serta tim startup dan pengelola layanan digital Indonesia yang ingin memastikan setiap keputusan iterasi antarmuka didukung bukti perilaku dan metrik yang dapat dipertanggungjawabkan.</p>
 
 <h2>Daftar Bab Buku 15</h2>
-<p><strong>Catatan:</strong> Blueprint ini tersusun dalam 18 bab dan 94 subbab yang bergerak terstruktur dari fondasi ISO 9241-11, metode pengujian, metrik performa dan persepsi, eksperimen A/B, hingga tata kelola kematangan UX dan jembatan ke design system. Setiap bab dan subbab dilengkapi rincian 8 butir <em>Brief</em> sebagai cetak biru penulisan naskah penuh.</p>
+<p><strong>Catatan:</strong> Blueprint ini tersusun dalam 18 bab dan 93 subbab yang bergerak terstruktur dari fondasi ISO 9241-11, metode pengujian, metrik performa dan persepsi, eksperimen A/B, hingga tata kelola kematangan UX dan jembatan ke design system. Setiap bab dan subbab dilengkapi rincian 8 butir <em>Brief</em> sebagai cetak biru penulisan naskah penuh.</p>
 
 <details>
 <summary><h2>Bab 1: Fondasi Usability dan Kerangka Evaluasi ISO 9241-11</h2></summary>
@@ -553,11 +553,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjalankan cognitive walkthrough memakai 4 pertanyaan klasik pada setiap langkah tugas utama.</p>
   <h4>Poin bahasan</h4>
-  <p>Fokus pada kemudahan dipelajari (learnability) pengguna baru; 4 pertanyaan evaluasi per langkah aksi; perbedaan fokus dengan heuristic evaluation; pencatatan cerita keberhasilan atau kegagalan per klik (ISO 9241-11, 2018; Nielsen, 1994).</p>
+  <p>Fokus pada kemudahan dipelajari (learnability) pengguna baru; 4 pertanyaan evaluasi per langkah aksi; perbedaan fokus dengan heuristic evaluation; pencatatan cerita keberhasilan atau kegagalan per klik (Wharton et al., 1994; Nielsen, 1994).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Cognitive walkthrough</em> = inspeksi berorientasi tugas di mana evaluator menelusuri apakah pengguna baru akan mencoba aksi yang benar dan memahami umpan baliknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Empat pertanyaan per langkah: (1) apakah pengguna berniat mencapai hasil yang tepat?; (2) apakah mereka melihat bahwa kontrol yang tepat tersedia?; (3) apakah mereka mengaitkan kontrol itu dengan hasil yang diinginkan?; (4) jika sudah ditekan, apakah umpan baliknya jelas bahwa mereka maju ke arah yang benar? (ISO 9241-11, 2018).</p>
+  <p>Empat pertanyaan per langkah: (1) apakah pengguna berniat mencapai hasil yang tepat?; (2) apakah mereka melihat bahwa kontrol yang tepat tersedia?; (3) apakah mereka mengaitkan kontrol itu dengan hasil yang diinginkan?; (4) jika sudah ditekan, apakah umpan baliknya jelas bahwa mereka maju ke arah yang benar? (Wharton et al., 1994; Nielsen, 1994).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada aplikasi akuntansi UMKM, langkah pertama 'mencatat piutang' mungkin gagal di pertanyaan ke-3 apabila tombol diberi label teknis 'Jurnal Debit' alih-alih 'Catat Tagihan Pelanggan'. Latihan: jalankan 4 pertanyaan untuk alur mengaktifkan autentikasi dua faktor.</p>
   <h4>Batas Cakupan</h4>
@@ -625,7 +625,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Geometric mean</em> = akar ke-n dari hasil kali n angka waktu (setara exp(rata-rata dari ln(t))), digunakan untuk memperkecil pengaruh nilai waktu ekstrem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah hitung: (1) ambil hanya waktu peserta yang berhasil menyelesaikan tugas; (2) ubah tiap waktu t ke ln(t); (3) hitung rata-rata dari ln(t); (4) eksponensialkan kembali exp(rata-rata). Contoh data (detik): 20, 25, 30, 35, 120. Mean biasa = 46,0 detik; median = 30,0 detik; geometric mean = exp((ln20+ln25+ln30+ln35+ln120)/5) = 36,6 detik (Sauro &amp; Lewis, 2016).</p>
+  <p>Langkah hitung: (1) ambil hanya waktu peserta yang berhasil menyelesaikan tugas; (2) ubah tiap waktu t ke ln(t); (3) hitung rata-rata dari ln(t); (4) eksponensialkan kembali exp(rata-rata). Contoh data (detik): 20, 25, 30, 35, 120. Mean biasa = 46,0 detik; median = 30,0 detik; geometric mean = exp((ln20+ln25+ln30+ln35+ln120)/5) = 36,3 detik (Sauro &amp; Lewis, 2016).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Satu peserta yang terganggu panggilan telepon selama 1 menit dapat menggandakan rata-rata waktu biasa pada sampel kecil, sementara median dan geometric mean tetap memberi gambaran realistis. Latihan: hitung mean biasa, median, dan geometric mean untuk waktu (detik): 18, 22, 24, 28, 95.</p>
   <h4>Batas Cakupan</h4>
@@ -2075,5 +2075,6 @@
 <li>Nielsen, J. (2000). <em>Why You Only Need to Test with 5 Users</em>. Nielsen Norman Group (https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/).</li>
 <li>Sauro, J., &amp; Lewis, J. R. (2016). <em>Quantifying the User Experience: Practical Statistics for User Research</em> (Edisi ke-2). Morgan Kaufmann. ISBN 978-0-12-802308-2.</li>
 <li>Sharfina, Z., &amp; Santoso, H. B. (2016). <em>An Indonesian Adaptation of the System Usability Scale (SUS)</em>. International Conference on Advanced Computer Science and Information Systems (ICACSIS 2016), hlm. 145–148.</li>
+<li>Wharton, C., Rieman, J., Lewis, C., &amp; Polson, P. (1994). <em>The Cognitive Walkthrough Method: A Practitioner's Guide</em>. Dalam J. Nielsen &amp; R. L. Mack (Ed.), <em>Usability Inspection Methods</em> (hlm. 105–140). John Wiley &amp; Sons.</li>
 </ul>
 </details>
