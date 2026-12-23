@@ -125,7 +125,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa apakah mesin lama memiliki port komunikasi terbuka. 2. Jika tertutup/tua, pasang sensor paralel (CT arus, sensor foto) ke data hub eksternal. 3. Pastikan modifikasi tidak mengubah logika keselamatan mesin asli. (IEC 62264:2013 (ISA-95)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin cetak tahun 2005 tanpa port Ethernet tetap bisa dipantau OEE-nya melalui 1 sensor foto output dan 1 clamp CT arus ke modul data hub mini. Latihan: keuntungan utama retrofit non-invasif pada mesin lama? Jawab: tidak mengubah program PLC asli maupun mengganggu garansi/keselamatan.</p>
+  <p>Matriks penilaian pada 10 mesin pabrik menunjukkan 6 unit greenfield (siap koneksi native) dan 4 unit brownfield tanpa port Ethernet (diarahkan ke jalur retrofit eksternal yang dibahas rinci di subbab 11D). Latihan: kriteria utama memisahkan mesin ke jalur native atau retrofit? Jawab: ketersediaan port/protokol komunikasi terbuka dan status dukungan firmware PLC.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus 1E tidak melampaui strategi kesiapan fisik penghubungan mesin lama dan baru.</p>
   <h4>Keterkaitan</h4>
@@ -146,7 +146,7 @@
     <li>Pastikan formula OEE yang dipakai di Excel dan dashboard sama persis (ISO, 2014 (ISO 22400-2:2014))</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>OEE, PBT, APT, AET, downtime terencana/tak terencana, EnPI, tag, dan historian.</p>
+  <p>OEE, PBT, APT, downtime terencana/tak terencana, EnPI, tag, historian, dan DMZ (Demilitarized Zone).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Definisikan tiap singkatan standar ISO 22400-2 dan ISO 50001 dalam satu lembar. 2. Pastikan formula OEE yang dipakai di Excel dan dashboard sama persis. 3. Gunakan nama metrik yang sama di rapat harian shift. (ISO, 2014 (ISO 22400-2:2014)).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -256,7 +256,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Simpan data mentah beresolusi detik selama 30–90 hari untuk diagnosis rinci. 2. Lakukan agregasi otomatis menjadi ringkasan jam/shift/hari untuk perbandingan tahunan. 3. Jadwalkan pencadangan rutin basis data historian. (ISO, 2014 (ISO 22400-2:2014)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan 100 tag yang disimpan tiap 10 detik (sekitar 864.000 titik/hari), kebijakan rollup menjaga ukuran disk tetap terkendali meski sudah berjalan 3 tahun. Latihan: mengapa ringkasan data per shift tetap layak disimpan bertahun-tahun? Jawab: ukurannya sangat kecil dan penting untuk analisis tren musiman maupun audit energi.</p>
+  <p>Ringkasan rollup per shift (3 baris/hari × 1.095 hari = 3.285 baris untuk 3 tahun) hanya memakai <1% ruang dibanding data mentah beresolusi detik 30 hari. Latihan: berapa kali lipat penghematan jumlah baris jika 60 catatan per menit diringkas menjadi 1 catatan per shift 8 jam? Jawab: 480 : 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas bahasan 2D: konsep historian ringan tingkat pengantar tanpa administrasi basis data lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -321,7 +321,7 @@
   <p>Kekeliruan umum di 3A adalah memasukkan hari libur pabrik ke dalam pembagi ketersediaan sehingga OEE anjlok semu.</p>
   </details>
   <details>
-  <summary><h3>B. Waktu Sibuk Aktual (ABT) versus Waktu Henti Tak Terencana</h3></summary>
+  <summary><h3>B. Waktu Produksi Aktual (APT) versus Waktu Henti Tak Terencana</h3></summary>
   <p><strong>Catatan:</strong> Subbab 3B menguraikan pemisahan jelas antara mesin mati karena jadwal resmi melawan gangguan mendadak (rujukan ISO, 2014 (ISO 22400-2:2014)).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -2391,5 +2391,5 @@
 <ul>
   <li>ISO. (2014). <em>ISO 22400-2:2014 — Automation systems and integration: Key performance indicators (KPIs) for manufacturing operations management — Part 2: Definitions and descriptions</em>. International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/54497/10e33d2a34c144558b5e3024ee5e1cb0/ISO-22400-2-2014.pdf">https://cdn.standards.iteh.ai/samples/54497/10e33d2a34c144558b5e3024ee5e1cb0/ISO-22400-2-2014.pdf</a></li>
   <li>ISO. (2018). <em>ISO 50001:2018 — Energy management systems: Requirements with guidance for use</em>. International Organization for Standardization. <a href="https://policy.iso.org/home/examples-by-sector/environmental-management/MAIN%20highlight%20related/standards/standard-reference-2@/69426.html">https://policy.iso.org/home/examples-by-sector/environmental-management/MAIN%20highlight%20related/standards/standard-reference-2@/69426.html</a></li>
-  <li>IEC / ISA. (2013). <em>IEC 62264 (ANSI/ISA-95) — Enterprise-control system integration</em>. International Electrotechnical Commission &amp; International Society of Automation. <a href="https://cdn.standards.iteh.ai/samples/54497/10e33d2a34c144558b5e3024ee5e1cb0/ISO-22400-2-2014.pdf">https://cdn.standards.iteh.ai/samples/54497/10e33d2a34c144558b5e3024ee5e1cb0/ISO-22400-2-2014.pdf</a></li>
+  <li>IEC / ISA. (2016). <em>IEC 62264 (ANSI/ISA-95) — Enterprise-control system integration</em> (Part 1–6). International Electrotechnical Commission &amp; International Society of Automation. <a href="https://webstore.iec.ch/en/publication/25465">https://webstore.iec.ch/en/publication/25465</a></li>
 </ul>
