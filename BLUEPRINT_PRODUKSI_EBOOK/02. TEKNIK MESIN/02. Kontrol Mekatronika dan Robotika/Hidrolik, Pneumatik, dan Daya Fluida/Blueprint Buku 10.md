@@ -23,7 +23,7 @@
 <summary><h2>Bab 1: Karakteristik Udara Terkompresi sebagai Media Daya</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memetakan sifat fisis udara bertekanan, batas tekanan kerja industri, dan alasan pemilihan pneumatik untuk gerak linier cepat.</p>
   <details>
-  <summary><h3>1.1 Kompresibilitas Udara dan Hukum Gas Ideal</h3></summary>
+  <summary><h3>A. Kompresibilitas Udara dan Hukum Gas Ideal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis hubungan tekanan, volume, dan temperatur udara terkompresi selama proses kompresi dan ekspansi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis hubungan tekanan, volume, dan temperatur udara terkompresi selama proses kompresi dan ekspansi.</p>
@@ -36,7 +36,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan tekanan gauge langsung dalam rumus hukum Boyle atau hukum Charles.</p>
   </details>
   <details>
-  <summary><h3>1.2 Tekanan Kerja Standar dan Fluktuasi Jaringan</h3></summary>
+  <summary><h3>B. Tekanan Kerja Standar dan Fluktuasi Jaringan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan rentang tekanan operasi lazim sistem pneumatik industri dan dampak jatuh tekan di titik pakai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan rentang tekanan operasi lazim sistem pneumatik industri dan dampak jatuh tekan di titik pakai.</p>
@@ -49,7 +49,7 @@
   <h4>Kesalahan umum</h4><p>Menaikkan setelan regulator sumber melebihi 8 bar untuk menutupi kebocoran kecil.</p>
   </details>
   <details>
-  <summary><h3>1.3 Kelembapan Relatif dan Titik Embun</h3></summary>
+  <summary><h3>C. Kelembapan Relatif dan Titik Embun</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi kandungan uap air dalam udara terkompresi dan risiko kondensasi di dalam katup serta silinder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi kandungan uap air dalam udara terkompresi dan risiko kondensasi di dalam katup serta silinder.</p>
@@ -62,7 +62,7 @@
   <h4>Kesalahan umum</h4><p>Memasang silinder tanpa drainase otomatis di lingkungan lembap.</p>
   </details>
   <details>
-  <summary><h3>1.4 Viskositas Dinamik dan Kecepatan Aliran Udara</h3></summary>
+  <summary><h3>D. Viskositas Dinamik dan Kecepatan Aliran Udara</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan pengaruh viskositas rendah udara terhadap kecepatan respons katup dan potensi kebisingan buang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pengaruh viskositas rendah udara terhadap kecepatan respons katup dan potensi kebisingan buang.</p>
@@ -75,7 +75,7 @@
   <h4>Kesalahan umum</h4><p>Memilih tubing berdiameter terlalu kecil demi menghemat biaya pemasangan.</p>
   </details>
   <details>
-  <summary><h3>1.5 Perbandingan Operasional Pneumatik vs Hidrolik</h3></summary>
+  <summary><h3>E. Perbandingan Operasional Pneumatik vs Hidrolik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi kriteria aplikasi tempat rangkaian pneumatik lebih unggul dibandingkan daya fluida hidrolik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kriteria aplikasi tempat rangkaian pneumatik lebih unggul dibandingkan daya fluida hidrolik.</p>
@@ -93,7 +93,7 @@
 <summary><h2>Bab 2: Simbol Grafis ISO 1219-1 dan Tata Letak Diagram Pneumatik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengajarkan standar pembacaan simbol katup, silinder, dan alur sinyal berdasarkan konvensi ISO 1219-1.</p>
   <details>
-  <summary><h3>2.1 Konvensi Kotak, Panah, dan Port Katup</h3></summary>
+  <summary><h3>A. Konvensi Kotak, Panah, dan Port Katup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membaca jumlah posisi dan jumlah jalur aliran dari simbol skematik katup kontrol arah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca jumlah posisi dan jumlah jalur aliran dari simbol skematik katup kontrol arah.</p>
@@ -106,7 +106,7 @@
   <h4>Kesalahan umum</h4><p>Menghitung jumlah port dari kedua kotak secara kumulatif alih-alih satu kotak aktif.</p>
   </details>
   <details>
-  <summary><h3>2.2 Klasifikasi Simbol Aktuator dan Penggerak Katup</h3></summary>
+  <summary><h3>B. Klasifikasi Simbol Aktuator dan Penggerak Katup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan simbol penggerak manual, mekanik, pneumatik, dan solenoid pada diagram standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan simbol penggerak manual, mekanik, pneumatik, dan solenoid pada diagram standar.</p>
@@ -119,7 +119,7 @@
   <h4>Kesalahan umum</h4><p>Menggambar garis suplai udara bertekanan menyilang tanpa penanda sambungan titik.</p>
   </details>
   <details>
-  <summary><h3>2.3 Simbol Aktuator Linier dan Pengondisi Udara</h3></summary>
+  <summary><h3>C. Simbol Aktuator Linier dan Pengondisi Udara</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali perbedaan simbol silinder kerja tunggal, kerja ganda, serta bantalan ujung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali perbedaan simbol silinder kerja tunggal, kerja ganda, serta bantalan ujung.</p>
@@ -132,7 +132,7 @@
   <h4>Kesalahan umum</h4><p>Melupakan panah arah aliran cek pada simbol one-way flow control valve.</p>
   </details>
   <details>
-  <summary><h3>2.4 Penomoran Referensi dan Pengkodean Komponen</h3></summary>
+  <summary><h3>D. Penomoran Referensi dan Pengkodean Komponen</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan sistem penomoran hierarkis ISO 1219-2 agar pelacakan gangguan di panel lebih cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan sistem penomoran hierarkis ISO 1219-2 agar pelacakan gangguan di panel lebih cepat.</p>
@@ -145,7 +145,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan penomoran acak yang berubah saat revisi diagram dilakukan.</p>
   </details>
   <details>
-  <summary><h3>2.5 Membaca Diagram Ruang-Langkah (Displacement-Step)</h3></summary>
+  <summary><h3>E. Membaca Diagram Ruang-Langkah (Displacement-Step)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerjemahkan urutan gerak silinder ke dalam grafik posisi terhadap langkah diskrit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan urutan gerak silinder ke dalam grafik posisi terhadap langkah diskrit.</p>
@@ -163,7 +163,7 @@
 <summary><h2>Bab 3: Silinder Pneumatik Kerja Tunggal dan Kerja Ganda</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan konstruksi internal, varian kerja tunggal dan ganda, serta perhitungan gaya tekan dan tarik.</p>
   <details>
-  <summary><h3>3.1 Konstruksi Internal Silinder dan Komponen Perapat</h3></summary>
+  <summary><h3>A. Konstruksi Internal Silinder dan Komponen Perapat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi peran barel, piston, batang piston, bearing guide, dan seal pada umur pakai silinder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi peran barel, piston, batang piston, bearing guide, dan seal pada umur pakai silinder.</p>
@@ -176,20 +176,20 @@
   <h4>Kesalahan umum</h4><p>Menggunakan efisiensi 100% tanpa memperhitungkan rugi gesek seal saat memilih diameter.</p>
   </details>
   <details>
-  <summary><h3>3.2 Silinder Kerja Tunggal dan Gaya Pegas Kembali</h3></summary>
+  <summary><h3>B. Silinder Kerja Tunggal dan Gaya Pegas Kembali</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung gaya dorong bersih silinder kerja tunggal setelah dikurangi tahanan pegas internal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung gaya dorong bersih silinder kerja tunggal setelah dikurangi tahanan pegas internal.</p>
   <h4>Poin bahasan</h4><p>Silinder kerja tunggal hanya menerima tekanan udara pada satu sisi langkah dan kembali dengan pegas internal atau beban luar. Langkahnya dibatasi panjang pegas agar tetap kompak.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya bersih keluar adalah selisih gaya tekanan udara efektif dengan gaya tekan pegas F_s (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>F_net = (p · pi · D^2 / 4) - F_s(x), dengan F_s maksimum pada akhir langkah maju.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder bore 32 mm pada 6 bar (482 N teoritis) melawan pegas 45 N menghasilkan dorongan bersih 380 N pada eta 0,88. Latihan: hitung dorongan bersih jika pegas diperkuat menjadi 65 N.</p>
+  <h4>Rumus &amp; prosedur</h4><p>F_net = eta · (p · pi · D^2 / 4) - F_s(x), dengan F_s maksimum pada akhir langkah maju.</p>
+  <h4>Contoh &amp; latihan</h4><p>Silinder bore 32 mm pada 6 bar (482,5 N teoritis) melawan pegas 45 N menghasilkan dorongan bersih 379,6 N pada eta 0,88. Latihan: hitung dorongan bersih jika pegas diperkuat menjadi 65 N.</p>
   <h4>Batas Cakupan</h4><p>Membahas silinder kerja tunggal langkah pendek; tidak mencakup aktuator diafragma khusus.</p>
   <h4>Keterkaitan</h4><p>Dipasangkan dengan katup 3/2 pada Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Memakai katup 5/2 untuk silinder kerja tunggal tanpa menutup port kerja kedua.</p>
   </details>
   <details>
-  <summary><h3>3.3 Silinder Kerja Ganda dan Rasio Gaya Maju-Mundur</h3></summary>
+  <summary><h3>C. Silinder Kerja Ganda dan Rasio Gaya Maju-Mundur</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan perbedaan luas penampang efektif saat langkah dorong (keluar) dan langkah tarik (masuk).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan perbedaan luas penampang efektif saat langkah dorong (keluar) dan langkah tarik (masuk).</p>
@@ -202,7 +202,7 @@
   <h4>Kesalahan umum</h4><p>Menganggap gaya tarik sama besar dengan gaya dorong pada silinder batang tunggal.</p>
   </details>
   <details>
-  <summary><h3>3.4 Faktor Beban Dinamis dan Margin Keamanan</h3></summary>
+  <summary><h3>D. Faktor Beban Dinamis dan Margin Keamanan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan faktor cadangan gaya agar silinder mampu mempercepat beban tanpa macet saat tekanan turun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan faktor cadangan gaya agar silinder mampu mempercepat beban tanpa macet saat tekanan turun.</p>
@@ -215,7 +215,7 @@
   <h4>Kesalahan umum</h4><p>Memilih ukuran bore tepat sama dengan beban statis nominal.</p>
   </details>
   <details>
-  <summary><h3>3.5 Sistem Bantalan Ujung (End-Stroke Cushioning)</h3></summary>
+  <summary><h3>E. Sistem Bantalan Ujung (End-Stroke Cushioning)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan mekanisme peredaman pneumatik di akhir langkah untuk mencegah benturan mekanis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme peredaman pneumatik di akhir langkah untuk mencegah benturan mekanis.</p>
@@ -233,7 +233,7 @@
 <summary><h2>Bab 4: Ukuran Silinder, Konsumsi Udara, dan Varian Tie-Rod vs Compact</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membandingkan konstruksi tie-rod dan compact serta menyajikan prosedur hitung konsumsi udara dan tekuk batang.</p>
   <details>
-  <summary><h3>4.1 Karakteristik Konstruksi Silinder Tie-Rod ISO 15552</h3></summary>
+  <summary><h3>A. Karakteristik Konstruksi Silinder Tie-Rod ISO 15552</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi keunggulan rangka batang pengikat untuk aplikasi industri berat dan langkah panjang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi keunggulan rangka batang pengikat untuk aplikasi industri berat dan langkah panjang.</p>
@@ -246,7 +246,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan silinder tie-rod di ruang sempit yang tidak memungkinkan pemasangan baut luar.</p>
   </details>
   <details>
-  <summary><h3>4.2 Karakteristik Silinder Compact ISO 21287</h3></summary>
+  <summary><h3>B. Karakteristik Silinder Compact ISO 21287</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih silinder compact untuk operasi penjepitan di ruang terbatas dengan langkah pendek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih silinder compact untuk operasi penjepitan di ruang terbatas dengan langkah pendek.</p>
@@ -259,20 +259,20 @@
   <h4>Kesalahan umum</h4><p>Membebani silinder compact dengan momen lentur samping tinggi tanpa guide rod.</p>
   </details>
   <details>
-  <summary><h3>4.3 Perhitungan Konsumsi Udara Gratis (FAD)</h3></summary>
+  <summary><h3>C. Perhitungan Konsumsi Udara Gratis (FAD)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung volume udara atmosfer bebas yang dibutuhkan per menit untuk menopang laju siklus mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung volume udara atmosfer bebas yang dibutuhkan per menit untuk menopang laju siklus mesin.</p>
   <h4>Poin bahasan</h4><p>Konsumsi udara dihitung dari volume langkah maju dan mundur dikalikan rasio kompresi absolut. Nilai ini menentukan kapasitas kompresor dan ukuran pipa suplai.</p>
   <h4>Definisi &amp; notasi</h4><p>Konsumsi udara bebas (ANR) dinyatakan dalam liter normal per menit (NL/min) pada tekanan referensi atmosfer (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Q = (A_1 + A_2) · s · n · ((p_gauge + p_atm) / p_atm) · 10^-3 dalam NL/min (A dalam cm^2, s cm, n siklus/min).</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder bore 50 mm, rod 20 mm, langkah 20 cm, 30 siklus/min pada 6 bar membutuhkan 287,6 NL/min. Latihan: hitung konsumsi bila tekanan turun ke 5 bar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Q = (A_1 + A_2) · s · n · ((p_gauge + p_atm) / p_atm) · 10^-3 dalam NL/min (A dalam cm^2, s cm, n siklus/min; p_atm ≈ 1 bar).</p>
+  <h4>Contoh &amp; latihan</h4><p>Silinder bore 50 mm, rod 20 mm, langkah 20 cm, 30 siklus/min pada 6 bar (rasio absolut 7) membutuhkan 151,7 NL/min. Latihan: hitung konsumsi bila tekanan turun ke 5 bar.</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan volume mati tubing panjang pada perhitungan awal.</p>
   <h4>Keterkaitan</h4><p>Digunakan untuk memilih kapasitas unit FRL dan katup di Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Melupakan faktor pengali rasio kompresi absolut saat menjumlahkan volume silinder.</p>
   </details>
   <details>
-  <summary><h3>4.4 Evaluasi Tekuk Euler pada Batang Piston Panjang</h3></summary>
+  <summary><h3>D. Evaluasi Tekuk Euler pada Batang Piston Panjang</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memeriksa kelangsingan batang piston guna mencegah deformasi tekuk saat mendorong beban aksial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa kelangsingan batang piston guna mencegah deformasi tekuk saat mendorong beban aksial.</p>
@@ -285,7 +285,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan penambahan panjang efektif K = 2 pada pemasangan ujung bebas.</p>
   </details>
   <details>
-  <summary><h3>4.5 Jenis Mounting dan Pencegahan Beban Samping</h3></summary>
+  <summary><h3>E. Jenis Mounting dan Pencegahan Beban Samping</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan pola dudukan silinder agar gaya tetap sejajar sumbu batang piston.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan pola dudukan silinder agar gaya tetap sejajar sumbu batang piston.</p>
@@ -298,7 +298,7 @@
   <h4>Kesalahan umum</h4><p>Mengunci ujung batang silinder kaki-tetap ke mekanisme yang bergerak melengkung.</p>
   </details>
   <details>
-  <summary><h3>4.6 Pengaruh Volume Mati pada Waktu Pengisian</h3></summary>
+  <summary><h3>F. Pengaruh Volume Mati pada Waktu Pengisian</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis dampak panjang selang berlebih terhadap efisiensi udara dan kelambatan respons.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis dampak panjang selang berlebih terhadap efisiensi udara dan kelambatan respons.</p>
@@ -316,7 +316,7 @@
 <summary><h2>Bab 5: Magnet Piston, Sensor Posisi, dan Pengantar Silinder Rodless</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas deteksi posisi non-kontak memakai magnet piston serta prinsip penggerak tanpa batang.</p>
   <details>
-  <summary><h3>5.1 Prinsip Magnet Piston Terintegrasi</h3></summary>
+  <summary><h3>A. Prinsip Magnet Piston Terintegrasi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan fungsi cincin magnet permanen di dalam piston untuk memicu sensor di luar barel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fungsi cincin magnet permanen di dalam piston untuk memicu sensor di luar barel.</p>
@@ -329,7 +329,7 @@
   <h4>Kesalahan umum</h4><p>Memasang silinder magnet berdekatan dengan sumber medan elektromagnetik kuat tanpa sekat.</p>
   </details>
   <details>
-  <summary><h3>5.2 Sensor Reed Switch vs Solid-State (Hall/MR)</h3></summary>
+  <summary><h3>B. Sensor Reed Switch vs Solid-State (Hall/MR)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan karakteristik kontak mekanis reed switch dengan sensor elektronik solid-state.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan karakteristik kontak mekanis reed switch dengan sensor elektronik solid-state.</p>
@@ -342,7 +342,7 @@
   <h4>Kesalahan umum</h4><p>Menyambung beban induktif solenoid langsung ke reed switch tanpa perlindungan lonjakan.</p>
   </details>
   <details>
-  <summary><h3>5.3 Pengantar Silinder Rodless Tipe Magnetik dan Pita</h3></summary>
+  <summary><h3>C. Pengantar Silinder Rodless Tipe Magnetik dan Pita</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menguraikan mekanisme pemindahan gaya dari piston ke carriage luar tanpa batang piston menonjol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan mekanisme pemindahan gaya dari piston ke carriage luar tanpa batang piston menonjol.</p>
@@ -355,7 +355,7 @@
   <h4>Kesalahan umum</h4><p>Melampaui batas gaya kopling magnetik saat beban menabrak penghenti.</p>
   </details>
   <details>
-  <summary><h3>5.4 Pemasangan dan Penyetelan Titik Deteksi Sensor</h3></summary>
+  <summary><h3>D. Pemasangan dan Penyetelan Titik Deteksi Sensor</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan langkah penyetelan posisi sensor di alur T-slot barel untuk menghindari sinyal palsu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan langkah penyetelan posisi sensor di alur T-slot barel untuk menghindari sinyal palsu.</p>
@@ -368,7 +368,7 @@
   <h4>Kesalahan umum</h4><p>Mengencangkan baut klem sensor berlebihan hingga meretakkan rumah plastik.</p>
   </details>
   <details>
-  <summary><h3>5.5 Penghenti Mekanis dan Shock Absorber Eksternal</h3></summary>
+  <summary><h3>E. Penghenti Mekanis dan Shock Absorber Eksternal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan kebutuhan peredam kejut hidrolik eksternal ketika energi beban melampaui kapasitas bantalan internal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan kebutuhan peredam kejut hidrolik eksternal ketika energi beban melampaui kapasitas bantalan internal.</p>
@@ -386,7 +386,7 @@
 <summary><h2>Bab 6: Katup Kontrol Arah: Konsep Port, Posisi, dan Nilai Aliran</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mendalami arsitektur spool dan poppet serta parameter laju aliran katup pneumatik.</p>
   <details>
-  <summary><h3>6.1 Perbedaan Konstruksi Spool vs Poppet</h3></summary>
+  <summary><h3>A. Perbedaan Konstruksi Spool vs Poppet</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan keandalan, gaya geser, dan sensitivitas kotoran antara katup spool dan poppet.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keandalan, gaya geser, dan sensitivitas kotoran antara katup spool dan poppet.</p>
@@ -399,7 +399,7 @@
   <h4>Kesalahan umum</h4><p>Memasang katup spool presisi tinggi tanpa filtrasi memadai.</p>
   </details>
   <details>
-  <summary><h3>6.2 Nilai Konduktansi Sonik C dan Rasio Tekanan Kritis b</h3></summary>
+  <summary><h3>B. Nilai Konduktansi Sonik C dan Rasio Tekanan Kritis b</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan standar ISO 6358 untuk mengukur kapasitas aliran katup secara akurat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan standar ISO 6358 untuk mengukur kapasitas aliran katup secara akurat.</p>
@@ -412,7 +412,7 @@
   <h4>Kesalahan umum</h4><p>Memakai konstanta tunggal C_v cairan tanpa koreksi rasio tekanan kritis b.</p>
   </details>
   <details>
-  <summary><h3>6.3 Konversi Praktis Nilai C_v ke Q_n Nominal</h3></summary>
+  <summary><h3>C. Konversi Praktis Nilai C_v ke Q_n Nominal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerjemahkan data katalog aliran nominal Q_n dan C_v untuk memudahkan perbandingan lintas merek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan data katalog aliran nominal Q_n dan C_v untuk memudahkan perbandingan lintas merek.</p>
@@ -425,7 +425,7 @@
   <h4>Kesalahan umum</h4><p>Menyamakan angka Q_n katalog langsung dengan kebutuhan aliran puncak tanpa margin.</p>
   </details>
   <details>
-  <summary><h3>6.4 Kebocoran Internal dan Pengaruh Pelumasan</h3></summary>
+  <summary><h3>D. Kebocoran Internal dan Pengaruh Pelumasan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi pengaruh seal kering dan partikel aus terhadap kebocoran port buang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pengaruh seal kering dan partikel aus terhadap kebocoran port buang.</p>
@@ -438,7 +438,7 @@
   <h4>Kesalahan umum</h4><p>Mengaktifkan oil lubricator secara tidak sengaja pada katup pre-lubricated.</p>
   </details>
   <details>
-  <summary><h3>6.5 Waktu Respons Switching dan Tekanan Pilot Minimum</h3></summary>
+  <summary><h3>E. Waktu Respons Switching dan Tekanan Pilot Minimum</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menilai keterlambatan buka-tutup katup serta ambang tekanan pilot agar spool berpindah penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai keterlambatan buka-tutup katup serta ambang tekanan pilot agar spool berpindah penuh.</p>
@@ -456,7 +456,7 @@
 <summary><h2>Bab 7: Katup 2/2 dan 3/2: Isolasi dan Penggerak Kerja Tunggal</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas fungsi katup penutup 2/2 dan katup buang 3/2 sebagai penggerak dasar dan pembuat sinyal.</p>
   <details>
-  <summary><h3>7.1 Katup 2/2 Normally Closed (NC) dan Normally Open (NO)</h3></summary>
+  <summary><h3>A. Katup 2/2 Normally Closed (NC) dan Normally Open (NO)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan penerapan katup dua port untuk mematikan atau meneruskan suplai udara tanpa saluran buang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan penerapan katup dua port untuk mematikan atau meneruskan suplai udara tanpa saluran buang.</p>
@@ -469,7 +469,7 @@
   <h4>Kesalahan umum</h4><p>Memakai katup 2/2 untuk silinder kerja tunggal sehingga piston tidak bisa kembali.</p>
   </details>
   <details>
-  <summary><h3>7.2 Prinsip Kerja Katup 3/2 NC dan Fungsi Pembuangan</h3></summary>
+  <summary><h3>B. Prinsip Kerja Katup 3/2 NC dan Fungsi Pembuangan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis jalur perpindahan antara pengisian tekanan dan pembuangan atmosfer pada katup 3/2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis jalur perpindahan antara pengisian tekanan dan pembuangan atmosfer pada katup 3/2.</p>
@@ -482,7 +482,7 @@
   <h4>Kesalahan umum</h4><p>Menukar port 1 dan port 3 sehingga udara terus menyembur dari lubang buang.</p>
   </details>
   <details>
-  <summary><h3>7.3 Katup Rol Mekanik dan Idle Return Lever</h3></summary>
+  <summary><h3>C. Katup Rol Mekanik dan Idle Return Lever</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih penggerak rol satu arah untuk menghindari sinyal mekanis menetap yang mengunci katup utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih penggerak rol satu arah untuk menghindari sinyal mekanis menetap yang mengunci katup utama.</p>
@@ -495,7 +495,7 @@
   <h4>Kesalahan umum</h4><p>Memasang rol mekanik terlalu kaku hingga batang cam membengkokkan tuas katup.</p>
   </details>
   <details>
-  <summary><h3>7.4 Katup 3/2 Manual Tombol Tekan dan Selektor</h3></summary>
+  <summary><h3>D. Katup 3/2 Manual Tombol Tekan dan Selektor</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan penggerak operator seperti push button, mushroom stop, dan tuas pengunci.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan penggerak operator seperti push button, mushroom stop, dan tuas pengunci.</p>
@@ -508,7 +508,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan tombol pengunci untuk fungsi start yang membutuhkan pelepas otomatis.</p>
   </details>
   <details>
-  <summary><h3>7.5 Pemasangan Exhaust Filter dan Pencegahan Kontaminasi</h3></summary>
+  <summary><h3>E. Pemasangan Exhaust Filter dan Pencegahan Kontaminasi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Melindungi lubang buang katup 3/2 dari masuknya debu dan percikan cairan saat fase pengosongan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melindungi lubang buang katup 3/2 dari masuknya debu dan percikan cairan saat fase pengosongan.</p>
@@ -526,7 +526,7 @@
 <summary><h2>Bab 8: Katup 5/2 dan 5/3 untuk Silinder Kerja Ganda</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengupas katup 5/2 monostabil dan bistabil serta fungsi posisi tengah pada katup 5/3.</p>
   <details>
-  <summary><h3>8.1 Katup 5/2 Single-Pilot (Monostabil) Kembali Pegas</h3></summary>
+  <summary><h3>A. Katup 5/2 Single-Pilot (Monostabil) Kembali Pegas</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis perilaku fail-safe kembali ke posisi awal ketika sinyal pilot terputus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis perilaku fail-safe kembali ke posisi awal ketika sinyal pilot terputus.</p>
@@ -539,7 +539,7 @@
   <h4>Kesalahan umum</h4><p>Memakai monostabil tanpa self-holding ketika tombol start hanya ditekan sebentar.</p>
   </details>
   <details>
-  <summary><h3>8.2 Katup 5/2 Double-Pilot (Bistabil) dengan Memori</h3></summary>
+  <summary><h3>B. Katup 5/2 Double-Pilot (Bistabil) dengan Memori</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memanfaatkan sifat penyimpanan status katup bistabil terhadap pulsa sinyal sesaat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan sifat penyimpanan status katup bistabil terhadap pulsa sinyal sesaat.</p>
@@ -552,7 +552,7 @@
   <h4>Kesalahan umum</h4><p>Membiarkan sinyal pilot port 14 aktif terus saat mencoba memicu port 12.</p>
   </details>
   <details>
-  <summary><h3>8.3 Katup 5/3 Closed Center (Semua Port Tertutup)</h3></summary>
+  <summary><h3>C. Katup 5/3 Closed Center (Semua Port Tertutup)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan penghentian darurat sementara silinder kerja ganda menggunakan posisi tengah tertutup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penghentian darurat sementara silinder kerja ganda menggunakan posisi tengah tertutup.</p>
@@ -565,7 +565,7 @@
   <h4>Kesalahan umum</h4><p>Mengandalkan closed center sebagai pengaman tunggal untuk menahan beban di atas pekerja.</p>
   </details>
   <details>
-  <summary><h3>8.4 Katup 5/3 Exhaust Center (Port Kerja Terbuang)</h3></summary>
+  <summary><h3>D. Katup 5/3 Exhaust Center (Port Kerja Terbuang)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih posisi tengah terbuang saat batang silinder perlu digerakkan bebas dengan tangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih posisi tengah terbuang saat batang silinder perlu digerakkan bebas dengan tangan.</p>
@@ -578,7 +578,7 @@
   <h4>Kesalahan umum</h4><p>Memakai exhaust center untuk silinder angkat vertikal tanpa rem mekanis.</p>
   </details>
   <details>
-  <summary><h3>8.5 Katup 5/3 Pressure Center (Kedua Port Bertekanan)</h3></summary>
+  <summary><h3>E. Katup 5/3 Pressure Center (Kedua Port Bertekanan)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis keseimbangan tekanan pada silinder kerja ganda saat posisi tengah diberi suplai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis keseimbangan tekanan pada silinder kerja ganda saat posisi tengah diberi suplai.</p>
@@ -596,7 +596,7 @@
 <summary><h2>Bab 9: Katup Logika Pneumatik: Shuttle (OR) dan Dual-Pressure (AND)</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menjelaskan elemen logika murni berbasis udara tanpa listrik untuk penggabungan dan syarat ganda sinyal.</p>
   <details>
-  <summary><h3>9.1 Prinsip Kerja Shuttle Valve (Fungsi Logika OR)</h3></summary>
+  <summary><h3>A. Prinsip Kerja Shuttle Valve (Fungsi Logika OR)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan mekanisme bola/poppet penggeser dalam meneruskan tekanan tertinggi dari dua sumber input.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme bola/poppet penggeser dalam meneruskan tekanan tertinggi dari dua sumber input.</p>
@@ -609,7 +609,7 @@
   <h4>Kesalahan umum</h4><p>Mengganti shuttle valve dengan sambungan T biasa yang membuang udara lewat tombol tidak aktif.</p>
   </details>
   <details>
-  <summary><h3>9.2 Prinsip Kerja Dual-Pressure Valve (Fungsi Logika AND)</h3></summary>
+  <summary><h3>B. Prinsip Kerja Dual-Pressure Valve (Fungsi Logika AND)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis syarat tekanan simultan pada kedua port masukan agar output aktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis syarat tekanan simultan pada kedua port masukan agar output aktif.</p>
@@ -622,7 +622,7 @@
   <h4>Kesalahan umum</h4><p>Mengharapkan output tekanan lebih tinggi apabila input X = 6 bar dan Y = 3 bar.</p>
   </details>
   <details>
-  <summary><h3>9.3 Susunan Bertingkat untuk Multi-Input Logika</h3></summary>
+  <summary><h3>C. Susunan Bertingkat untuk Multi-Input Logika</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang kombinasi seri dan paralel katup OR serta AND untuk tiga atau lebih syarat sinyal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang kombinasi seri dan paralel katup OR serta AND untuk tiga atau lebih syarat sinyal.</p>
@@ -635,7 +635,7 @@
   <h4>Kesalahan umum</h4><p>Memasang terlalu banyak katup seri tanpa memperhitungkan jatuh tekan kumulatif.</p>
   </details>
   <details>
-  <summary><h3>9.4 Fungsi Logika NOT Menggunakan Katup 3/2 NO</h3></summary>
+  <summary><h3>D. Fungsi Logika NOT Menggunakan Katup 3/2 NO</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan katup normally open untuk membalik status sinyal pneumatik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan katup normally open untuk membalik status sinyal pneumatik.</p>
@@ -648,7 +648,7 @@
   <h4>Kesalahan umum</h4><p>Lupa menghubungkan suplai port 1 pada katup 3/2 NO yang berfungsi sebagai inverter.</p>
   </details>
   <details>
-  <summary><h3>9.5 Efek Jatuh Tekan dan Waktu Tunda pada Rantai Logika</h3></summary>
+  <summary><h3>E. Efek Jatuh Tekan dan Waktu Tunda pada Rantai Logika</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung keterlambatan transmisi sinyal pneumatik akibat rantai katup dan panjang selang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung keterlambatan transmisi sinyal pneumatik akibat rantai katup dan panjang selang.</p>
@@ -666,7 +666,7 @@
 <summary><h2>Bab 10: Katup Waktu (Timer) dan Kontrol Penundaan Pneumatik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menjelaskan cara menciptakan jeda gerak tanpa komponen elektronik memakai kombinasi check valve, restriktor, dan reservoir.</p>
   <details>
-  <summary><h3>10.1 Arsitektur Pneumatik Time Delay Valve</h3></summary>
+  <summary><h3>A. Arsitektur Pneumatik Time Delay Valve</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menguraikan tiga elemen pembentuk tunda waktu: jarum pengatur, reservoir udara, dan katup 3/2 pilot.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan tiga elemen pembentuk tunda waktu: jarum pengatur, reservoir udara, dan katup 3/2 pilot.</p>
@@ -679,7 +679,7 @@
   <h4>Kesalahan umum</h4><p>Membiarkan suplai udara lembap menyumbat lubang jarum timer sehingga waktu melenceng.</p>
   </details>
   <details>
-  <summary><h3>10.2 Timer ON-Delay (Normal Tertutup)</h3></summary>
+  <summary><h3>B. Timer ON-Delay (Normal Tertutup)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan penundaan hidup agar sinyal aktif hanya setelah tombol atau sensor ditahan selama waktu t.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan penundaan hidup agar sinyal aktif hanya setelah tombol atau sensor ditahan selama waktu t.</p>
@@ -692,7 +692,7 @@
   <h4>Kesalahan umum</h4><p>Memasang check valve terbalik sehingga penundaan justru terjadi saat pembuangan.</p>
   </details>
   <details>
-  <summary><h3>10.3 Timer OFF-Delay (Penundaan Mati)</h3></summary>
+  <summary><h3>C. Timer OFF-Delay (Penundaan Mati)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menahan sinyal keluar tetap aktif beberapa detik setelah sinyal masukan berhenti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menahan sinyal keluar tetap aktif beberapa detik setelah sinyal masukan berhenti.</p>
@@ -705,7 +705,7 @@
   <h4>Kesalahan umum</h4><p>Mengandalkan OFF-delay pneumatik untuk waktu tunda lebih dari 60 detik yang tidak stabil.</p>
   </details>
   <details>
-  <summary><h3>10.4 Akurasi Pengulangan dan Sensitivitas Tekanan</h3></summary>
+  <summary><h3>D. Akurasi Pengulangan dan Sensitivitas Tekanan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengukur penyimpangan durasi timer saat tekanan suplai pabrik berubah-ubah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur penyimpangan durasi timer saat tekanan suplai pabrik berubah-ubah.</p>
@@ -718,7 +718,7 @@
   <h4>Kesalahan umum</h4><p>Memakai timer pneumatik untuk proses takaran presisi tinggi.</p>
   </details>
   <details>
-  <summary><h3>10.5 Menghasilkan Pulsa Pendek (One-Shot Pneumatik)</h3></summary>
+  <summary><h3>E. Menghasilkan Pulsa Pendek (One-Shot Pneumatik)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merancang rangkaian kombinasi katup 3/2 NO dan timer untuk mengubah sinyal menetap menjadi pulsa tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang rangkaian kombinasi katup 3/2 NO dan timer untuk mengubah sinyal menetap menjadi pulsa tunggal.</p>
@@ -736,7 +736,7 @@
 <summary><h2>Bab 11: Kontrol Dua Tangan (Two-Hand Control) dan Anti-Tie-Down</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan rangkaian pengaman dua tangan pneumatik untuk menjaga tangan operator di luar zona bahaya saat langkah kerja.</p>
   <details>
-  <summary><h3>11.1 Prinsip Keselamatan Kontrol Dua Tangan</h3></summary>
+  <summary><h3>A. Prinsip Keselamatan Kontrol Dua Tangan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan syarat dasar dua tombol serentak dan pelepasan otomatis dalam rangka melindungi operator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan syarat dasar dua tombol serentak dan pelepasan otomatis dalam rangka melindungi operator.</p>
@@ -749,7 +749,7 @@
   <h4>Kesalahan umum</h4><p>Memasang dua tombol terlalu rapat sehingga operator bisa menekannya dengan satu tangan.</p>
   </details>
   <details>
-  <summary><h3>11.2 Mengapa Katup AND Sederhana Tidak Cukup</h3></summary>
+  <summary><h3>B. Mengapa Katup AND Sederhana Tidak Cukup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis celah manipulasi pengikatan satu tombol apabila hanya memakai dual-pressure valve tunggal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis celah manipulasi pengikatan satu tombol apabila hanya memakai dual-pressure valve tunggal.</p>
@@ -762,7 +762,7 @@
   <h4>Kesalahan umum</h4><p>Menganggap penggunaan dua tombol 3/2 NC yang dihubungkan ke katup AND sudah berstatus anti-tie-down.</p>
   </details>
   <details>
-  <summary><h3>11.3 Blok Anti-Tie-Down Pneumatik Terintegrasi</h3></summary>
+  <summary><h3>C. Blok Anti-Tie-Down Pneumatik Terintegrasi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menguraikan cara kerja reservoir pemutus dan katup spool khusus dalam modul kontrol dua tangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan cara kerja reservoir pemutus dan katup spool khusus dalam modul kontrol dua tangan.</p>
@@ -775,7 +775,7 @@
   <h4>Kesalahan umum</h4><p>Menyetel panjang selang tombol kiri jauh lebih panjang daripada tombol kanan sehingga timbul beda fasa.</p>
   </details>
   <details>
-  <summary><h3>11.4 Release-to-Stop dan Pencegahan Restart Otomatis</h3></summary>
+  <summary><h3>D. Release-to-Stop dan Pencegahan Restart Otomatis</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan silinder berhenti atau kembali aman seketika ketika salah satu tombol dilepas di tengah langkah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan silinder berhenti atau kembali aman seketika ketika salah satu tombol dilepas di tengah langkah.</p>
@@ -788,7 +788,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan katup 5/2 bistabil untuk fungsi press tangan tanpa jalur reset otomatis.</p>
   </details>
   <details>
-  <summary><h3>11.5 Interlock Pelindung Pintu Mekanis Tingkat Rangkaian</h3></summary>
+  <summary><h3>E. Interlock Pelindung Pintu Mekanis Tingkat Rangkaian</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyambungkan katup batas mekanis pada pintu pelindung sebagai syarat seri suplai sinyal kontrol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyambungkan katup batas mekanis pada pintu pelindung sebagai syarat seri suplai sinyal kontrol.</p>
@@ -806,7 +806,7 @@
 <summary><h2>Bab 12: Rangkaian Dasar: Cylinder Clamping dan Kontrol Tekanan Ganda</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyusun rangkaian penjepitan benda kerja yang aman, stabil, dan hemat energi menggunakan katup dasar.</p>
   <details>
-  <summary><h3>12.1 Rangkaian Clamping Langsung vs Tak Langsung</h3></summary>
+  <summary><h3>A. Rangkaian Clamping Langsung vs Tak Langsung</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih antara pengendalian langsung oleh tombol 3/2 atau tak langsung lewat katup utama 5/2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih antara pengendalian langsung oleh tombol 3/2 atau tak langsung lewat katup utama 5/2.</p>
@@ -819,7 +819,7 @@
   <h4>Kesalahan umum</h4><p>Memasang katup tombol panel kecil untuk menyuplai langsung dua silinder bore 100 mm.</p>
   </details>
   <details>
-  <summary><h3>12.2 Pengaturan Gaya Penjepitan melalui Regulator Sekunder</h3></summary>
+  <summary><h3>B. Pengaturan Gaya Penjepitan melalui Regulator Sekunder</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membatasi gaya jepit benda kerja rapuh agar tidak retak sambil tetap mempertahankan tekanan penuh di bagian lain.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membatasi gaya jepit benda kerja rapuh agar tidak retak sambil tetap mempertahankan tekanan penuh di bagian lain.</p>
@@ -832,7 +832,7 @@
   <h4>Kesalahan umum</h4><p>Menurunkan tekanan regulator utama seluruh mesin hanya demi mengurangi gaya satu penjepit.</p>
   </details>
   <details>
-  <summary><h3>12.3 Penjepitan Berurutan dengan Pengunci Tekanan (Sequence Valve)</h3></summary>
+  <summary><h3>C. Penjepitan Berurutan dengan Pengunci Tekanan (Sequence Valve)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memastikan benda kerja benar-benar terjepit pada tekanan target sebelum aktuator pemrosesan mulai bekerja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan benda kerja benar-benar terjepit pada tekanan target sebelum aktuator pemrosesan mulai bekerja.</p>
@@ -845,7 +845,7 @@
   <h4>Kesalahan umum</h4><p>Menyetel p_set sama dengan tekanan puncak suplai sehingga katup sekuens gagal membuka saat tekanan jaringan turun tipis.</p>
   </details>
   <details>
-  <summary><h3>12.4 Rangkaian Pengaman Retensi Tekanan untuk Benda Kerja</h3></summary>
+  <summary><h3>D. Rangkaian Pengaman Retensi Tekanan untuk Benda Kerja</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan pilot-operated check valve agar tekanan jepit tidak langsung hilang saat suplai terputus mendadak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan pilot-operated check valve agar tekanan jepit tidak langsung hilang saat suplai terputus mendadak.</p>
@@ -858,7 +858,7 @@
   <h4>Kesalahan umum</h4><p>Memasang check valve biasa pada port kerja tanpa jalur pelepas sehingga piston terkunci permanen.</p>
   </details>
   <details>
-  <summary><h3>12.5 Penghematan Udara pada Langkah Mundur (Dual-Pressure)</h3></summary>
+  <summary><h3>E. Penghematan Udara pada Langkah Mundur (Dual-Pressure)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menurunkan tekanan balik silinder yang tidak membawa beban untuk menekan konsumsi udara pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan tekanan balik silinder yang tidak membawa beban untuk menekan konsumsi udara pabrik.</p>
@@ -871,7 +871,7 @@
   <h4>Kesalahan umum</h4><p>Memakai tekanan balik terlalu rendah hingga silinder gagal kembali cepat saat beban gesek meningkat.</p>
   </details>
   <details>
-  <summary><h3>12.6 Pengujian Kebocoran Statis pada Rangkaian Clamping</h3></summary>
+  <summary><h3>F. Pengujian Kebocoran Statis pada Rangkaian Clamping</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Melakukan uji penurunan tekanan guna memastikan penjepit mampu bertahan sepanjang durasi pemesinan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melakukan uji penurunan tekanan guna memastikan penjepit mampu bertahan sepanjang durasi pemesinan.</p>
@@ -889,7 +889,7 @@
 <summary><h2>Bab 13: Kontrol Kecepatan: Meter-In, Meter-Out, dan Flow Control</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengajarkan pengendalian kecepatan gerak silinder agar halus, konsisten, dan bebas lonjakan awal (stick-slip).</p>
   <details>
-  <summary><h3>13.1 Anatomi One-Way Flow Control Valve</h3></summary>
+  <summary><h3>A. Anatomi One-Way Flow Control Valve</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjelaskan kombinasi katup jarum (throttle) paralel dengan check valve satu arah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kombinasi katup jarum (throttle) paralel dengan check valve satu arah.</p>
@@ -902,7 +902,7 @@
   <h4>Kesalahan umum</h4><p>Memasang flow control terbalik sehingga laju langkah maju justru ikut tercekik.</p>
   </details>
   <details>
-  <summary><h3>13.2 Metode Meter-Out (Throttling Udara Buang)</h3></summary>
+  <summary><h3>B. Metode Meter-Out (Throttling Udara Buang)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan pencekikan pada sisi buang sebagai metode standar paling stabil bagi silinder kerja ganda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan pencekikan pada sisi buang sebagai metode standar paling stabil bagi silinder kerja ganda.</p>
@@ -915,7 +915,7 @@
   <h4>Kesalahan umum</h4><p>Memutar baut jarum meter-out hingga tertutup rapat sehingga tekanan di sisi depan melonjak.</p>
   </details>
   <details>
-  <summary><h3>13.3 Metode Meter-In (Throttling Udara Masuk) dan Risikonya</h3></summary>
+  <summary><h3>C. Metode Meter-In (Throttling Udara Masuk) dan Risikonya</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi kondisi terbatas pemakaian meter-in dan bahaya fenomena lonjakan stick-slip.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kondisi terbatas pemakaian meter-in dan bahaya fenomena lonjakan stick-slip.</p>
@@ -928,7 +928,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan meter-in untuk mengendalikan silinder kerja ganda berkecepatan lambat pada posisi vertikal.</p>
   </details>
   <details>
-  <summary><h3>13.4 Kontrol Kecepatan Silinder Kerja Tunggal</h3></summary>
+  <summary><h3>D. Kontrol Kecepatan Silinder Kerja Tunggal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menetapkan pemasangan flow control untuk silinder kerja tunggal yang tidak memiliki sisi buang terpisah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan pemasangan flow control untuk silinder kerja tunggal yang tidak memiliki sisi buang terpisah.</p>
@@ -941,14 +941,14 @@
   <h4>Kesalahan umum</h4><p>Memasang hanya satu throttle tanpa memperhatikan pengaruhnya terhadap kecepatan balik.</p>
   </details>
   <details>
-  <summary><h3>13.5 Fenomena Intensifikasi Tekanan pada Meter-Out</h3></summary>
+  <summary><h3>E. Fenomena Intensifikasi Tekanan pada Meter-Out</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung lonjakan tekanan di sisi batang saat pencekikan meter-out ekstrem menahan langkah keluar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung lonjakan tekanan di sisi batang saat pencekikan meter-out ekstrem menahan langkah keluar.</p>
   <h4>Poin bahasan</h4><p>Ketika port buang di sisi batang dicekik hampir tertutup pada silinder kerja ganda, tekanan suplai pada luas piston penuh memampatkan udara di luas anulus yang lebih kecil. Tekanan balik dapat melampaui tekanan suplai.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio intensifikasi tekanan sama dengan rasio luas piston terhadap luas anulus phi = A_1 / A_2 (Esposito, 2014).</p>
   <h4>Rumus &amp; prosedur</h4><p>p_2_max = p_1 · (A_1 / A_2) pada kondisi tanpa beban luar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Silinder bore 50 mm dan rod 25 mm memiliki rasio luas 1,33 sehingga suplai 6 bar dapat menaikkan tekanan balik hingga 8 bar absolut lebih tinggi. Latihan: hitung tekanan balik teoritis untuk bore 63 mm dan rod 32 mm pada 6 bar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Silinder bore 50 mm dan rod 25 mm memiliki rasio luas 1,333 sehingga suplai 6 bar gauge (7 bar absolut) dapat menaikkan tekanan balik teoritis hingga 8,0 bar gauge (9,3 bar absolut). Latihan: hitung tekanan balik teoritis untuk bore 63 mm dan rod 32 mm pada 6 bar.</p>
   <h4>Batas Cakupan</h4><p>Membahas batas keamanan tekanan pada silinder standar; tekanan tinggi khusus dibahas di buku hidrolik.</p>
   <h4>Keterkaitan</h4><p>Berpengaruh pada pilihan rating tekanan selang dan seal.</p>
   <h4>Kesalahan umum</h4><p>Memakai flow control terlalu jauh dari silinder sehingga selang panjang memperburuk kelenturan tekanan balik.</p>
@@ -959,7 +959,7 @@
 <summary><h2>Bab 14: Quick Exhaust Valve dan Akselerasi Langkah Silinder</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menjelaskan cara meningkatkan kecepatan langkah buang dengan membuang udara langsung di dekat port silinder.</p>
   <details>
-  <summary><h3>14.1 Prinsip Kerja Quick Exhaust Valve</h3></summary>
+  <summary><h3>A. Prinsip Kerja Quick Exhaust Valve</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menganalisis mekanisme diafragma atau poppet yang membuang udara silinder langsung ke atmosfer.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis mekanisme diafragma atau poppet yang membuang udara silinder langsung ke atmosfer.</p>
@@ -972,7 +972,7 @@
   <h4>Kesalahan umum</h4><p>Memasang quick exhaust di panel katup alih-alih menempel langsung di port silinder.</p>
   </details>
   <details>
-  <summary><h3>14.2 Percepatan Langkah Mundur vs Langkah Maju</h3></summary>
+  <summary><h3>B. Percepatan Langkah Mundur vs Langkah Maju</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan lokasi pemasangan quick exhaust sesuai arah langkah yang paling membutuhkan waktu singkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan lokasi pemasangan quick exhaust sesuai arah langkah yang paling membutuhkan waktu singkat.</p>
@@ -985,7 +985,7 @@
   <h4>Kesalahan umum</h4><p>Memasang QE tanpa menyesuaikan penyetelan bantalan ujung sehingga piston menghantam tutup.</p>
   </details>
   <details>
-  <summary><h3>14.3 Interaksi Quick Exhaust dengan Flow Control</h3></summary>
+  <summary><h3>C. Interaksi Quick Exhaust dengan Flow Control</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengatur kehalusan kecepatan akhir saat memadukan katup buang cepat dan pembatas aliran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur kehalusan kecepatan akhir saat memadukan katup buang cepat dan pembatas aliran.</p>
@@ -998,7 +998,7 @@
   <h4>Kesalahan umum</h4><p>Mencoba menyetel throttle di panel katup untuk memperlambat langkah yang sudah diberi quick exhaust.</p>
   </details>
   <details>
-  <summary><h3>14.4 Beban Kejut dan Umur Pakai Bantalan Ujung</h3></summary>
+  <summary><h3>D. Beban Kejut dan Umur Pakai Bantalan Ujung</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengevaluasi peningkatan energi kinetik akibat kecepatan piston yang melonjak drastis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi peningkatan energi kinetik akibat kecepatan piston yang melonjak drastis.</p>
@@ -1011,7 +1011,7 @@
   <h4>Kesalahan umum</h4><p>Menambahkan quick exhaust tanpa memeriksa rating kecepatan maksimum silinder di katalog.</p>
   </details>
   <details>
-  <summary><h3>14.5 Redaman Kebisingan pada Port Buang Cepat</h3></summary>
+  <summary><h3>E. Redaman Kebisingan pada Port Buang Cepat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih ukuran muffler berkapasitas besar agar aliran buang cepat tidak tercekik dan tetap tenang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih ukuran muffler berkapasitas besar agar aliran buang cepat tidak tercekik dan tetap tenang.</p>
@@ -1029,7 +1029,7 @@
 <summary><h2>Bab 15: Rangkaian Berurutan Dua Silinder: A+ B+ A− B−</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas perancangan rangkaian sekuensial murni dua silinder tanpa tumpang tindih sinyal.</p>
   <details>
-  <summary><h3>15.1 Pembacaan Diagram Urutan A+ B+ A− B−</h3></summary>
+  <summary><h3>A. Pembacaan Diagram Urutan A+ B+ A− B−</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun daftar sinyal batas dan langkah transisi untuk siklus empat tahap standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun daftar sinyal batas dan langkah transisi untuk siklus empat tahap standar.</p>
@@ -1042,7 +1042,7 @@
   <h4>Kesalahan umum</h4><p>Menempatkan sensor batas di tengah langkah alih-alih di ujung gerak mekanis.</p>
   </details>
   <details>
-  <summary><h3>15.2 Identifikasi Konflik Sinyal (Overlapping Signal)</h3></summary>
+  <summary><h3>B. Identifikasi Konflik Sinyal (Overlapping Signal)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memeriksa apakah ada dua port pilot berlawanan pada katup 5/2 bistabil yang menerima tekanan bersamaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa apakah ada dua port pilot berlawanan pada katup 5/2 bistabil yang menerima tekanan bersamaan.</p>
@@ -1055,7 +1055,7 @@
   <h4>Kesalahan umum</h4><p>Langsung merakit urutan A+ B+ B- A- tanpa analisis konflik sinyal.</p>
   </details>
   <details>
-  <summary><h3>15.3 Perakitan Jalur Sinyal Siklus Tunggal dan Kontinu</h3></summary>
+  <summary><h3>C. Perakitan Jalur Sinyal Siklus Tunggal dan Kontinu</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menambahkan katup selektor mode untuk memilih satu kali siklus atau pengulangan otomatis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menambahkan katup selektor mode untuk memilih satu kali siklus atau pengulangan otomatis.</p>
@@ -1068,7 +1068,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan tombol mode auto langsung ke port 14 silinder A dengan melompati sensor 2S1.</p>
   </details>
   <details>
-  <summary><h3>15.4 Penempatan Katup Utama dan Pengkabelan Selang Berwarna</h3></summary>
+  <summary><h3>D. Penempatan Katup Utama dan Pengkabelan Selang Berwarna</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan kode warna tubing agar pelacakan jalur daya dan jalur sinyal di mesin lebih rapi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan kode warna tubing agar pelacakan jalur daya dan jalur sinyal di mesin lebih rapi.</p>
@@ -1081,7 +1081,7 @@
   <h4>Kesalahan umum</h4><p>Memakai satu warna selang seragam untuk seluruh mesin tanpa label kode ujung.</p>
   </details>
   <details>
-  <summary><h3>15.5 Uji Urutan Awal dengan Tekanan Rendah</h3></summary>
+  <summary><h3>E. Uji Urutan Awal dengan Tekanan Rendah</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Melakukan pengujian langkah demi langkah memakai regulator yang diturunkan sebelum operasi penuh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melakukan pengujian langkah demi langkah memakai regulator yang diturunkan sebelum operasi penuh.</p>
@@ -1094,7 +1094,7 @@
   <h4>Kesalahan umum</h4><p>Langsung membuka penuh katup sumber 6,5 bar pada saat uji coba rangkaian baru.</p>
   </details>
   <details>
-  <summary><h3>15.6 Menghitung Waktu Siklus Total (T_cycle)</h3></summary>
+  <summary><h3>F. Menghitung Waktu Siklus Total (T_cycle)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjumlahkan durasi langkah kerja tiap silinder dan tunda switching untuk mengetahui throughput mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjumlahkan durasi langkah kerja tiap silinder dan tunda switching untuk mengetahui throughput mesin.</p>
@@ -1112,7 +1112,7 @@
 <summary><h2>Bab 16: Metode Kaskade untuk Menghilangkan Konflik Sinyal</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyajikan metode sistematis pembagian grup jalur udara untuk mengatasi sinyal tumpang tindih pada siklus kompleks.</p>
   <details>
-  <summary><h3>16.1 Pembagian Urutan ke dalam Grup Bebas Konflik</h3></summary>
+  <summary><h3>A. Pembagian Urutan ke dalam Grup Bebas Konflik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memotong deretan langkah sehingga tidak ada huruf silinder yang muncul dua kali dalam satu grup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memotong deretan langkah sehingga tidak ada huruf silinder yang muncul dua kali dalam satu grup.</p>
@@ -1125,7 +1125,7 @@
   <h4>Kesalahan umum</h4><p>Menggabungkan A+ dan A- dalam grup yang sama sehingga sinyal tetap saling bertabrakan.</p>
   </details>
   <details>
-  <summary><h3>16.2 Arsitektur Rangkaian Kaskade 2 Grup</h3></summary>
+  <summary><h3>B. Arsitektur Rangkaian Kaskade 2 Grup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyusun suplai dua rel udara (Line I dan Line II) menggunakan satu katup 5/2 bistabil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun suplai dua rel udara (Line I dan Line II) menggunakan satu katup 5/2 bistabil.</p>
@@ -1138,7 +1138,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan sensor batas langsung ke suplai udara utama alih-alih ke rel grupnya.</p>
   </details>
   <details>
-  <summary><h3>16.3 Arsitektur Rangkaian Kaskade 3 Grup Berjenjang</h3></summary>
+  <summary><h3>C. Arsitektur Rangkaian Kaskade 3 Grup Berjenjang</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Merangkai dua katup 5/2 bistabil secara seri untuk melayani tiga jalur udara berurutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkai dua katup 5/2 bistabil secara seri untuk melayani tiga jalur udara berurutan.</p>
@@ -1151,7 +1151,7 @@
   <h4>Kesalahan umum</h4><p>Salah menyambungkan port buang sehingga kedua jalur udara aktif sejenak saat transisi.</p>
   </details>
   <details>
-  <summary><h3>16.4 Membedakan Pemicu Internal Grup vs Pemicu Ganti Grup</h3></summary>
+  <summary><h3>D. Membedakan Pemicu Internal Grup vs Pemicu Ganti Grup</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memetakan sensor mana yang langsung memicu katup silinder dan mana yang memicu pergantian grup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan sensor mana yang langsung memicu katup silinder dan mana yang memicu pergantian grup.</p>
@@ -1164,7 +1164,7 @@
   <h4>Kesalahan umum</h4><p>Menghubungkan sensor akhir grup langsung ke silinder pertama grup berikutnya tanpa melewati katup kaskade.</p>
   </details>
   <details>
-  <summary><h3>16.5 Pengantar Alternatif Metode Stepper (Shift Register)</h3></summary>
+  <summary><h3>E. Pengantar Alternatif Metode Stepper (Shift Register)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenali modul rantai langkah (stepper) yang memperkecil jatuh tekan dibanding kaskade panjang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali modul rantai langkah (stepper) yang memperkecil jatuh tekan dibanding kaskade panjang.</p>
@@ -1177,7 +1177,7 @@
   <h4>Kesalahan umum</h4><p>Memilih metode kaskade 6 grup yang menyebabkan sinyal terlalu lambat dan jatuh tekan besar.</p>
   </details>
   <details>
-  <summary><h3>16.6 Penanganan Sinyal Start dan Reset Darurat pada Kaskade</h3></summary>
+  <summary><h3>F. Penanganan Sinyal Start dan Reset Darurat pada Kaskade</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menambahkan jalur reset manual agar seluruh rel kembali ke kondisi awal saat mesin dihentikan mendadak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menambahkan jalur reset manual agar seluruh rel kembali ke kondisi awal saat mesin dihentikan mendadak.</p>
@@ -1195,7 +1195,7 @@
 <summary><h2>Bab 17: Aksesori Aliran: Soft-Start Valve, Relief, dan Exhaust Silencer</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengulas komponen pelindung tambahan yang menaikkan kelancaran pengisian tekanan awal dan menurunkan kebisingan.</p>
   <details>
-  <summary><h3>17.1 Soft-Start Valve untuk Pengisian Tekanan Bertahap</h3></summary>
+  <summary><h3>A. Soft-Start Valve untuk Pengisian Tekanan Bertahap</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mencegah hentakan silinder liar saat suplai udara utama dibuka pada awal shift kerja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah hentakan silinder liar saat suplai udara utama dibuka pada awal shift kerja.</p>
@@ -1208,7 +1208,7 @@
   <h4>Kesalahan umum</h4><p>Menutup sekrup pengisian bertahap hingga habis sehingga jaringan tak pernah mencapai tekanan penuh.</p>
   </details>
   <details>
-  <summary><h3>17.2 Dump Valve (3/2 Buang Otomatis) Saat Listrik/Udara Hilang</h3></summary>
+  <summary><h3>B. Dump Valve (3/2 Buang Otomatis) Saat Listrik/Udara Hilang</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membuang sisa tekanan terperangkap di seluruh jaringan mesin saat tombol stop darurat ditekan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuang sisa tekanan terperangkap di seluruh jaringan mesin saat tombol stop darurat ditekan.</p>
@@ -1221,7 +1221,7 @@
   <h4>Kesalahan umum</h4><p>Mengandalkan dump valve saja untuk membuang tekanan dari silinder yang tertutup oleh katup 5/3 closed center.</p>
   </details>
   <details>
-  <summary><h3>17.3 Relief Valve Pengaman Tekanan Lebih Lokal</h3></summary>
+  <summary><h3>C. Relief Valve Pengaman Tekanan Lebih Lokal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Melindungi komponen bertekanan rendah atau tabung udara lokal terhadap kegagalan regulator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melindungi komponen bertekanan rendah atau tabung udara lokal terhadap kegagalan regulator.</p>
@@ -1234,7 +1234,7 @@
   <h4>Kesalahan umum</h4><p>Menyetel relief valve terlalu dekat dengan tekanan kerja sehingga sering mendesis bocor.</p>
   </details>
   <details>
-  <summary><h3>17.4 Pressure Gauge dan Indikator Visual Tekanan</h3></summary>
+  <summary><h3>D. Pressure Gauge dan Indikator Visual Tekanan</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih rentang ukur manometer agar pembacaan tekanan kerja paling akurat dan awet.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih rentang ukur manometer agar pembacaan tekanan kerja paling akurat dan awet.</p>
@@ -1247,7 +1247,7 @@
   <h4>Kesalahan umum</h4><p>Memasang manometer bergetar tanpa peredam gliserin di sebelah pompa atau kompresor.</p>
   </details>
   <details>
-  <summary><h3>17.5 Pemilihan Silencer dan Manifold Pembuangan Terpusat</h3></summary>
+  <summary><h3>E. Pemilihan Silencer dan Manifold Pembuangan Terpusat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengurangi kebisingan dan mencegah kabut oli menyebar di area ruang bersih dengan mengumpulkan pipa buang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengurangi kebisingan dan mencegah kabut oli menyebar di area ruang bersih dengan mengumpulkan pipa buang.</p>
@@ -1265,7 +1265,7 @@
 <summary><h2>Bab 18: Pengenalan Silinder Rodless, Twin-Rod, dan Pengunci Batang</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memperkenalkan varian aktuator khusus pneumatik yang memecahkan batas ruang, rotasi, dan retensi posisi.</p>
   <details>
-  <summary><h3>18.1 Aplikasi Silinder Twin-Rod dan Guided Cylinder</h3></summary>
+  <summary><h3>A. Aplikasi Silinder Twin-Rod dan Guided Cylinder</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih silinder batang ganda untuk mencegah putaran sudut dan menahan beban samping moderat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih silinder batang ganda untuk mencegah putaran sudut dan menahan beban samping moderat.</p>
@@ -1278,7 +1278,7 @@
   <h4>Kesalahan umum</h4><p>Menggunakan silinder standar tunggal untuk menekan cap persegi yang menuntut arah sudut tetap.</p>
   </details>
   <details>
-  <summary><h3>18.2 Keunggulan Tata Letak Silinder Rodless Langkah Panjang</h3></summary>
+  <summary><h3>B. Keunggulan Tata Letak Silinder Rodless Langkah Panjang</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membandingkan kebutuhan panjang mesin antara silinder tie-rod dan rodless pada langkah 1.000 mm ke atas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kebutuhan panjang mesin antara silinder tie-rod dan rodless pada langkah 1.000 mm ke atas.</p>
@@ -1291,7 +1291,7 @@
   <h4>Kesalahan umum</h4><p>Mengabaikan batas beban samping carriage sehingga pita penyegel cepat bocor.</p>
   </details>
   <details>
-  <summary><h3>18.3 Batasan Rodless Tipe Pita vs Magnetik</h3></summary>
+  <summary><h3>C. Batasan Rodless Tipe Pita vs Magnetik</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menentukan varian rodless sesuai lingkungan debu dan tuntutan ketepatan kecepatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan varian rodless sesuai lingkungan debu dan tuntutan ketepatan kecepatan.</p>
@@ -1304,7 +1304,7 @@
   <h4>Kesalahan umum</h4><p>Memasang rodless tipe pita tanpa penutup debu di lingkungan pengamplasan.</p>
   </details>
   <details>
-  <summary><h3>18.4 Silinder Pengunci Batang (Rod-Locking Cylinder)</h3></summary>
+  <summary><h3>D. Silinder Pengunci Batang (Rod-Locking Cylinder)</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menggunakan rem mekanis pegas yang menjepit batang piston saat sinyal udara pelepas diputus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan rem mekanis pegas yang menjepit batang piston saat sinyal udara pelepas diputus.</p>
@@ -1317,7 +1317,7 @@
   <h4>Kesalahan umum</h4><p>Mengandalkan pengunci batang dinamis sebagai pengganti peredam benturan kecepatan tinggi.</p>
   </details>
   <details>
-  <summary><h3>18.5 Aktuator Putar Pneumatik (Rotary Actuator) Pengantar</h3></summary>
+  <summary><h3>E. Aktuator Putar Pneumatik (Rotary Actuator) Pengantar</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengenal konversi tekanan udara menjadi sudut putar terbatas untuk pembalik benda kerja.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal konversi tekanan udara menjadi sudut putar terbatas untuk pembalik benda kerja.</p>
@@ -1335,7 +1335,7 @@
 <summary><h2>Bab 19: Tata Letak Manifold, Pemipaan, dan Efisiensi Jaringan Cabang</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas perancangan jalur distribusi lokal di mesin agar jatuh tekan minimal dan biaya energi udara terkendali.</p>
   <details>
-  <summary><h3>19.1 Pemilihan Manifold Terpusat vs Katup Terdistribusi</h3></summary>
+  <summary><h3>A. Pemilihan Manifold Terpusat vs Katup Terdistribusi</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mempertimbangkan kemudahan kabel dan pengurangan volume mati saat memilih penempatan katup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mempertimbangkan kemudahan kabel dan pengurangan volume mati saat memilih penempatan katup.</p>
@@ -1348,7 +1348,7 @@
   <h4>Kesalahan umum</h4><p>Menempatkan seluruh katup besar di satu sudut panel demi estetika sementara selang menjalar 5 m.</p>
   </details>
   <details>
-  <summary><h3>19.2 Diameter Dalam Tubing dan Jenis Material Selang</h3></summary>
+  <summary><h3>B. Diameter Dalam Tubing dan Jenis Material Selang</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Memilih tubing poliuretan (PU), nilon (PA), atau polietilen sesuai kelenturan dan radius tekuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih tubing poliuretan (PU), nilon (PA), atau polietilen sesuai kelenturan dan radius tekuk.</p>
@@ -1361,7 +1361,7 @@
   <h4>Kesalahan umum</h4><p>Membeli selang PU berdasarkan angka OD saja tanpa memeriksa ketebalan dinding dan ID.</p>
   </details>
   <details>
-  <summary><h3>19.3 Fitting Push-In, Radius Tekuk, dan Pencegahan Bocor</h3></summary>
+  <summary><h3>C. Fitting Push-In, Radius Tekuk, dan Pencegahan Bocor</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menerapkan teknik pemotongan tegak lurus dan batas radius tekuk agar sambungan bebas bocor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan teknik pemotongan tegak lurus dan batas radius tekuk agar sambungan bebas bocor.</p>
@@ -1374,7 +1374,7 @@
   <h4>Kesalahan umum</h4><p>Membiarkan selang ditarik tegang lurus tanpa kelonggaran gerak pada silinder berengsel.</p>
   </details>
   <details>
-  <summary><h3>19.4 Identifikasi dan Audit Titik Bocor Udara Sederhana</h3></summary>
+  <summary><h3>D. Identifikasi dan Audit Titik Bocor Udara Sederhana</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menghitung kerugian daya listrik kompresor akibat kebocoran kecil pada fitting dan seal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kerugian daya listrik kompresor akibat kebocoran kecil pada fitting dan seal.</p>
@@ -1387,7 +1387,7 @@
   <h4>Kesalahan umum</h4><p>Menaikkan setelan tekanan kompresor untuk menutupi kebocoran jaringan.</p>
   </details>
   <details>
-  <summary><h3>19.5 Labelisasi Komponen dan Dokumentasi As-Built</h3></summary>
+  <summary><h3>E. Labelisasi Komponen dan Dokumentasi As-Built</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Menjaga kecocokan antara diagram skematik cetak dan label fisik pada tiap katup dan silinder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjaga kecocokan antara diagram skematik cetak dan label fisik pada tiap katup dan silinder.</p>
@@ -1405,7 +1405,7 @@
 <summary><h2>Bab 20: Diagnostik Gangguan Rangkaian Pneumatik Murni</h2></summary>
 <p><strong>Catatan:</strong> Bab ini merangkum pola pemecahan masalah sistematis untuk gejala lambat, gagal gerak, macet, dan bunyi bising.</p>
   <details>
-  <summary><h3>20.1 Metodologi Isolasi Masalah: Tekanan, Aliran, dan Sinyal</h3></summary>
+  <summary><h3>A. Metodologi Isolasi Masalah: Tekanan, Aliran, dan Sinyal</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengurutkan pemeriksaan gangguan mulai dari suplai energi, elemen kendali, hingga aktuator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengurutkan pemeriksaan gangguan mulai dari suplai energi, elemen kendali, hingga aktuator.</p>
@@ -1418,7 +1418,7 @@
   <h4>Kesalahan umum</h4><p>Langsung membongkar silinder utama sebelum mengecek tekanan kerja di unit FRL.</p>
   </details>
   <details>
-  <summary><h3>20.2 Diagnosis Silinder Bergerak Lambat atau Tersendat</h3></summary>
+  <summary><h3>B. Diagnosis Silinder Bergerak Lambat atau Tersendat</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan penyebab kecepatan turun antara hambatan aliran, kebocoran internal, dan gesekan beban.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan penyebab kecepatan turun antara hambatan aliran, kebocoran internal, dan gesekan beban.</p>
@@ -1431,7 +1431,7 @@
   <h4>Kesalahan umum</h4><p>Membuka lebar baut flow control untuk mengompensasi muffler yang kotor.</p>
   </details>
   <details>
-  <summary><h3>20.3 Diagnosis Kegagalan Pindah Posisi Katup 5/2</h3></summary>
+  <summary><h3>C. Diagnosis Kegagalan Pindah Posisi Katup 5/2</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengidentifikasi penyebab spool katup macet di tengah akibat tekanan pilot rendah atau konflik sinyal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi penyebab spool katup macet di tengah akibat tekanan pilot rendah atau konflik sinyal.</p>
@@ -1444,7 +1444,7 @@
   <h4>Kesalahan umum</h4><p>Mengganti katup 5/2 baru berulang kali tanpa menyelesaikan akar konflik sinyal.</p>
   </details>
   <details>
-  <summary><h3>20.4 Diagnosis Gangguan Katup Logika dan Timer</h3></summary>
+  <summary><h3>D. Diagnosis Gangguan Katup Logika dan Timer</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Mengecek kebocoran balik shuttle valve dan penyumbatan jarum pada time delay valve.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengecek kebocoran balik shuttle valve dan penyumbatan jarum pada time delay valve.</p>
@@ -1457,7 +1457,7 @@
   <h4>Kesalahan umum</h4><p>Menyetel ulang jarum timer setiap hari tanpa membersihkan filter pemisah air.</p>
   </details>
   <details>
-  <summary><h3>20.5 Menyusun Daftar Periksa Pemeliharaan Harian Ringkas</h3></summary>
+  <summary><h3>E. Menyusun Daftar Periksa Pemeliharaan Harian Ringkas</h3></summary>
   <p><strong>Catatan:</strong> Fokus pemeriksaan: Membuat rutinitas pemeriksaan 5 menit guna mencegah henti mesin tak terduga di lantai produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuat rutinitas pemeriksaan 5 menit guna mencegah henti mesin tak terduga di lantai produksi.</p>
