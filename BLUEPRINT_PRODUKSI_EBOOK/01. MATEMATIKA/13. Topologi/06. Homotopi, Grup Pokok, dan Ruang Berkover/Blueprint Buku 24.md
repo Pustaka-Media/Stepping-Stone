@@ -357,7 +357,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi tulang punggung pembuktian kesetaraan tipe homotopi di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengklaim $g_0\circ f_0\simeq g_1\circ f_1$ dengan langsung menulis $G(F(x,t),t)$ tanpa memverifikasi itu adalah bukti valid .</p>
+  <p>Mengira syarat $\text{rel } A$ otomatis berlaku pada komposisi $G(F(x,t),t)$ tanpa mengecek apakah $F(A\times I)$ dipetakan ke himpunan tempat $g_0$ dan $g_1$ sepakat.</p>
   </details>
 
   <details>
@@ -1063,7 +1063,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa <em>comb space</em> dengan titik gigi puncak $A=\{(0,1)\}$ gagal memenuhi HEP.</p>
   <h4>Poin bahasan</h4>
-  <p>Menelaah kegagalan HEP pada pasangan $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$, Contoh pasangan gagal HEP standar adalah $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$ (Hatcher hlm. 15). Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
+  <p>Menelaah kegagalan HEP pada pasangan standar $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$ (Hatcher hlm. 15) akibat tiadanya retraksi silinder. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Contoh Hatcher [S1] hlm. 15: pada ruang $X=[0,1]$ dan $A=\{0\}\cup\{1/n:n\in\mathbb{N}\}$, pasangan $(X,A)$ gagal memenuhi HEP.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1293,7 +1293,7 @@
   <p><strong>Catatan:</strong> Mewajibkan setiap baris mencantumkan <em>mekanisme</em> pembuktian atau invarian pemisahnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengisi kolom: *Status $\cong$<em>, </em>Status $\simeq$<em>, </em>Deformasi-retrak<em>, dan </em>Alat Bukti / Invarian*.</p>
+  <p>Pembaca mampu mengisi kolom: <em>Status $\cong$</em>, <em>Status $\simeq$</em>, <em>Deformasi-retrak</em>, dan <em>Alat Bukti / Invarian</em>.</p>
   <h4>Poin bahasan</h4>
   <p>Menjamin tidak ada entri "Ya" atau "Tidak" tanpa rujukan konstruksi atau invarian yang tepat. Sintesis tabel pasangan ruang merangkum contoh di [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1455,7 +1455,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengoreksi empat jenis cacat: penyebut nol, kegagalan *rel $A$*, komposisi terbalik, dan salah kuantor.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan format *identifikasi cacat $\to$ contoh gagal $\to$ perbaikan sah<em>. Koreksi miskonsepsi ruang kontraktif dan </em>comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
+  <p>Menerapkan format <em>identifikasi cacat $\to$ contoh gagal $\to$ perbaikan sah</em>. Koreksi miskonsepsi ruang kontraktif dan <em>comb space</em> merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap rumus homotopi harus lulus <em>uji 4 titik</em>: $t=0$, $t=1$, $t=1/2$, dan batas $a\in A$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2011,7 +2011,7 @@
   <p><strong>Catatan:</strong> Memperlihatkan mengapa topologi aljabar mengubah masalah geometri menjadi masalah grup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan skema umum *ruang $\to$ invarian aljabar<em> dan </em>peta kontinu $\to$ homomorfisma*.</p>
+  <p>Pembaca mampu menjelaskan skema umum <em>ruang $\to$ invarian aljabar</em> dan <em>peta kontinu $\to$ homomorfisma</em>.</p>
   <h4>Poin bahasan</h4>
   <p>Menunjukkan bagaimana sifat komposisi (Bab 3.D) memastikan pemetaan homotopik menghasilkan homomorfisma yang sama. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -2105,7 +2105,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Keberhasilan mempelajari Grup Pokok bergantung pada kelancaran <em>Pasting Lemma</em> dan penguncian titik pangkal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan mampu menulis $H$ balik dan gabungan (Bab 3.A–B); 2) Pastikan mampu memeriksa *rel $\{0,1\}$<em> (Bab 2.C); 3) Pastikan mampu menghitung deformasi-retraksi ke </em>skeleton* (Bab 7); 4) Lanjutkan ke studi kasus cincin Bab 18.</p>
+  <p>1) Pastikan mampu menulis $H$ balik dan gabungan (Bab 3.A–B); 2) Pastikan mampu memeriksa <em>rel $\{0,1\}$</em> (Bab 2.C); 3) Pastikan mampu menghitung deformasi-retraksi ke <em>skeleton</em> (Bab 7); 4) Lanjutkan ke studi kasus cincin Bab 18.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh uji cepat: tulis homotopi eksplisit dari lintasan $\gamma(s)=e^{i\pi s}$ ke $\gamma_2(s)=e^{i\pi s^2}$ rel $\{0,1\}$ (cukup $H(s,t)=e^{i\pi((1-t)s+ts^2)}$!); Latihan: tunjukkan mengapa lintasan $e^{2\pi i s}$ tidak dapat dihubungkan ke $c_1$ di $S^1$ rel $\{0,1\}$.</p>
   <h4>Batas Cakupan</h4>
