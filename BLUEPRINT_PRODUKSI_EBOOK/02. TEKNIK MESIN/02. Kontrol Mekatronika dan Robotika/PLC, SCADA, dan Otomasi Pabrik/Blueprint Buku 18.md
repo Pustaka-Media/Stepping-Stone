@@ -253,10 +253,10 @@
   <p><strong>Catatan:</strong> Memisahkan alamat terminal perangkat keras (%IX/%QX) dari logika kontrol inti.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mempercepat perbaikan ketika kanal modul I/O lapangan rusak.</p>
-  <h4>Poin bahasan</h4><p>PRG_IO_Map menyalin %IX ke struct stDI dan struct stDO ke %QX.</p>
+  <h4>Poin bahasan</h4><p>PRG_IO_Mapping menyalin %IX ke struct stDI dan struct stDO ke %QX.</p>
   <h4>Definisi &amp; notasi</h4><p>I/O buffering = lapisan abstraksi antara terminal listrik dan tag logika.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hanya PRG_IO_Map yang diizinkan menyentuh alamat perangkat keras mentah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika kanal %IX0.2 rusak, cukup ganti satu baris di PRG_IO_Map ke %IX0.5. Latihan: manfaat lain I/O buffering saat simulasi offline? (kunci: mudah menyuntikkan nilai uji ke stDI).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hanya PRG_IO_Mapping yang diizinkan menyentuh alamat perangkat keras mentah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika kanal %IX0.2 rusak, cukup ganti satu baris di PRG_IO_Mapping ke %IX0.5. Latihan: manfaat lain I/O buffering saat simulasi offline? (kunci: mudah menyuntikkan nilai uji ke stDI).</p>
   <h4>Batas Cakupan</h4><p>Praktik standar otomasi pabrik.</p>
   <h4>Keterkaitan</h4><p>Memudahkan pengujian unit Bab 11. Sumber: Petruzella (2023), ed. ke-6, Bab 13.</p>
   </details>
@@ -707,7 +707,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Model delay sederhana: t_fb = t_cmd + t_delay; jika i_bFaultInject = TRUE maka o_bFeedback = FALSE. Uji respons timeout dalam rentang 1x hingga 2x t_delay.</p>
   <h4>Contoh &amp; latihan</h4><p>FB_MockValve mengubah o_bClosed = FALSE dan o_bOpen = TRUE setelah 2 detik perintah buka. Latihan: rancang mock tangki dengan laju isi 5 L/s dan sensor level atas.</p>
   <h4>Batas Cakupan</h4><p>Bukan simulasi CFD atau digital twin fisika penuh.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung oleh test harness di subbab 11C. Sumber: Petruzella (2023), ed. ke-6, Bab 5; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung oleh test harness di subbab 11C. Sumber: Petruzella (2023), ed. ke-6, Bab 13; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7.</p>
   </details>
   <details>
   <summary><h3>C. Membangun Test Harness untuk Function Block</h3></summary>
@@ -742,7 +742,7 @@
   <h4>Poin bahasan</h4><p>Format ID kasus uji (TC-POU-001); pemetaan ke Functional Design Specification (FDS); kriteria lulus/gagal rilis; arsip log uji sebelum commit.</p>
   <h4>Definisi &amp; notasi</h4><p>Traceability Matrix: tabel pemetaan dua arah antara ID kebutuhan FDS, nama POU, ID test case, dan hasil eksekusi aktual.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cakupan kebutuhan (%) = (jumlah kebutuhan dengan minimal 1 test PASS / total kebutuhan fungsional) x 100%. Target rilis produksi minimal 100% kebutuhan kritis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Persyaratan FDS-012 (motor berhenti jika feedback hilang &amp;gt; 1,5 s) dipetakan ke TC-MTR-004 (PASS pada simulasi v1.2). Latihan: buat matriks untuk 5 kebutuhan stasiun pengisian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Persyaratan FDS-012 (motor berhenti jika feedback hilang &gt; 1,5 s) dipetakan ke TC-MTR-004 (PASS pada simulasi v1.2). Latihan: buat matriks untuk 5 kebutuhan stasiun pengisian.</p>
   <h4>Batas Cakupan</h4><p>Bukan sistem manajemen siklus hidup aplikasi (ALM) perusahaan penuh.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11 sebelum integrasi kontrol versi di Bab 12. Sumber: IEC 61131-3:2025; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7.</p>
   </details>
@@ -806,7 +806,7 @@
   <h4>Tujuan</h4><p>Membundel kode sumber, hasil uji, dan daftar perubahan dalam satu paket rilis terstruktur.</p>
   <h4>Poin bahasan</h4><p>Isi paket rilis (source, archive IDE, release notes, hasil FAT/SAT, daftar parameter); penamaan arsip seragam; tanda tangan persetujuan teknik.</p>
   <h4>Definisi &amp; notasi</h4><p>Release Notes: ringkasan tertulis perubahan fitur, perbaikan bug, dampak antarmuka, dan instruksi migrasi parameter dari versi sebelumnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Format nama arsip rilis: &amp;lt;KodeMesin&amp;gt;_&amp;lt;Versi&amp;gt;_&amp;lt;YYYYMMDD&amp;gt;.zip disertai berkas manifest SHA256SUMS.txt.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Format nama arsip rilis: &lt;KodeMesin&gt;_&lt;Versi&gt;_&lt;YYYYMMDD&gt;.zip disertai berkas manifest SHA256SUMS.txt.</p>
   <h4>Contoh &amp; latihan</h4><p>Paket `FILL01_v2.0.0_20261223.zip` memuat arsip proyek, ekspor PLCopen XML, matriks uji TC-FILL, dan catatan rilis migrasi UDT. Latihan: buat kerangka release notes untuk upgrade pustaka motor.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen perubahan dokumen desain (rumpun Metodologi Perancangan Produk).</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan menuju tata kelola pustaka standar di Bab 13. Sumber: IEC 61131-3:2025; PLCopen Coding Guidelines v1.0.</p>
@@ -834,7 +834,7 @@
   <h4>Tujuan</h4><p>Mengorganisasi POU pustaka ke dalam namespace agar tidak berbenturan dengan kode proyek lokal.</p>
   <h4>Poin bahasan</h4><p>Prefiks pustaka/namespace (mis. LibAct.FB_Valve); pemisahan konstanta publik vs internal; pengaturan visibilitas akses (PUBLIC/INTERNAL/PRIVATE bila didukung).</p>
   <h4>Definisi &amp; notasi</h4><p>Namespace: ruang nama logis yang mengelompokkan tipe data dan POU untuk mencegah tabrakan nama saat beberapa pustaka diimpor sekaligus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pola referensi eksplisit: &amp;lt;NamaPustaka&amp;gt;.&amp;lt;NamaPOU&amp;gt;; hindari nama generik tanpa prefiks seperti `Scale` atau `Timer` di cakupan global.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pola referensi eksplisit: &lt;NamaPustaka&gt;.&lt;NamaPOU&gt;; hindari nama generik tanpa prefiks seperti `Scale` atau `Timer` di cakupan global.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengimpor `LibUtil.FC_Scale` dan `VendorX.FC_Scale` dalam satu proyek tetap aman bila dipanggil dengan prefiks namespace eksplisit. Latihan: rancang struktur namespace untuk pustaka aktuator, sensor, dan alarm.</p>
   <h4>Batas Cakupan</h4><p>Detail sintaks namespace berbeda tipis antar IDE (CODESYS/TIA/Studio 5000).</p>
   <h4>Keterkaitan</h4><p>Memperluas konvensi penamaan variabel di Bab 6 ke tingkat pustaka. Sumber: IEC 61131-3:2025, Klausa 6.6; PLCopen Coding Guidelines v1.0.</p>
@@ -860,7 +860,7 @@
   <h4>Poin bahasan</h4><p>Deskripsi fungsi, diagram blok port I/O, tabel parameter beserta rentang dan nilai default, contoh pemanggilan ST/LD, serta catatan keterbatasan.</p>
   <h4>Definisi &amp; notasi</h4><p>API Reference POU: dokumen teknis terstandar yang menjelaskan kontrak input, output, state internal penting, dan kode kesalahan (error ID) dari suatu FB/FC.</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap baris tabel parameter wajib memuat: Nama, Arah (IN/OUT/IN_OUT), Tipe Data, Default, Satuan, dan Keterangan Singkat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dokumentasi `FB_PIDCompact` menyertakan rentang `i_rKp` (&amp;gt;= 0.0), kode error `16#0001` (waktu siklus nol), dan cuplikan pemanggilan di ST. Latihan: tulis kartu API lengkap untuk `FB_Valve2Way`.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dokumentasi `FB_PIDCompact` menyertakan rentang `i_rKp` (&gt;= 0.0), kode error `16#0001` (waktu siklus nol), dan cuplikan pemanggilan di ST. Latihan: tulis kartu API lengkap untuk `FB_Valve2Way`.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan manual hardware kartu I/O vendor.</p>
   <h4>Keterkaitan</h4><p>Menstandarkan dokumentasi kode dari Bab 9 untuk konsumen pustaka. Sumber: PLCopen Coding Guidelines v1.0; Bolton (2015), ed. ke-6, Bab 5.</p>
   </details>
@@ -899,7 +899,7 @@
   <h4>Tujuan</h4><p>Mengenkapsulasi aksi dan akses data internal FB menggunakan Method dan Property.</p>
   <h4>Poin bahasan</h4><p>Perbedaan pemanggilan FB() siklik vs pemanggilan FB.Method(); akses terkendali Get/Set pada Property; validasi nilai input di dalam Set.</p>
   <h4>Definisi &amp; notasi</h4><p>METHOD: fungsi/prosedur anggota FB yang memiliki akses ke variabel internal FB dan dapat dipanggil sesuai kebutuhan. PROPERTY: pasangan getter/setter yang tampak seperti variabel.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada setter Property `Speed := rVal`, terapkan clamp: jika rVal &amp;lt; 0.0 maka _rSpeed := 0.0; elsif rVal &amp;gt; 100.0 maka _rSpeed := 100.0; else _rSpeed := rVal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada setter Property `Speed := rVal`, terapkan clamp: jika rVal &lt; 0.0 maka _rSpeed := 0.0; elsif rVal &gt; 100.0 maka _rSpeed := 100.0; else _rSpeed := rVal.</p>
   <h4>Contoh &amp; latihan</h4><p>FB_Drive menyediakan Property `TargetSpeed` dengan validasi batas 0..50 Hz dan Method `ResetFault()` yang hanya aktif saat drive berhenti. Latihan: tulis getter/setter Property `Setpoint` dengan proteksi rentang.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas overload operator atau generics kompleks.</p>
   <h4>Keterkaitan</h4><p>Memperluas konsep enkapsulasi Bab 3 dan validasi batas Bab 11. Sumber: IEC 61131-3:2025, Klausa 6.6.4; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 3.</p>
@@ -937,7 +937,7 @@
   <h4>Tujuan</h4><p>Menyeimbangkan manfaat abstraksi OOP dengan kemudahan debugging oleh teknisi lapangan.</p>
   <h4>Poin bahasan</h4><p>Pemantauan nilai online saat debug; larangan pemanggilan pointer/dynamic memory tak terkontrol; dokumentasi diagram kelas ringkas; kesiapan tim.</p>
   <h4>Definisi &amp; notasi</h4><p>Readability trade-off: peningkatan abstraksi mengurangi duplikasi kode tetapi dapat menyulitkan pelacakan nilai aktual bila debugger tidak menampilkan jalur instansi secara jelas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan emas: setiap pemakaian OOP wajib lulus uji keterbacaan tim pemeliharaan dan melarang alokasi memori dinamis (__NEW/__DELETE) dalam loop kontrol siklik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan emas: setiap pemakaian OOP wajib lulus uji keterbacaan tim pemeliharaan dan melarang alokasi memori dinamis (__NEW/__DELETE, ekstensi vendor seperti CODESYS) dalam loop kontrol siklik.</p>
   <h4>Contoh &amp; latihan</h4><p>Proyek lini pengisian memakai FB klasik untuk interlock keselamatan dan OOP ringan (`INTERFACE` + 1 lapis `EXTENDS`) hanya pada modul manajemen perangkat. Latihan: buat matriks keputusan FB klasik vs OOP untuk tim Anda.</p>
   <h4>Batas Cakupan</h4><p>Bukan standar wajib untuk seluruh aplikasi PLC industri.</p>
   <h4>Keterkaitan</h4><p>Menutup fondasi teori sebelum studi kasus terpadu di Bab 15. Sumber: PLCopen Coding Guidelines v1.0; IEC 61131-3:2025.</p>
@@ -1004,7 +1004,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Indikator lulus FAT virtual: 0 error kompilasi, 100% skenario gangguan menghasilkan safe-state dalam kurang dari 1 siklus scan koordinator, dan tidak ada latch alarm nyangkut pasca reset.</p>
   <h4>Contoh &amp; latihan</h4><p>Simulasi katup macet terbuka memicu `FaultID := 16#0201` dalam 500 ms dan menutup katup pengaman utama secara otomatis. Latihan: susun tabel hasil uji untuk 6 skenario gangguan.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan uji keselamatan fungsional (SIL/PL) fisik.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan teknik unit test Bab 11 pada level sistem. Sumber: Petruzella (2023), ed. ke-6, Bab 5; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan teknik unit test Bab 11 pada level sistem. Sumber: Petruzella (2023), ed. ke-6, Bab 13; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7.</p>
   </details>
 </details>
 <details>
@@ -1053,8 +1053,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memantau beban CPU dan waktu eksekusi POU secara berkala guna mencegah overrun siklik.</p>
   <h4>Poin bahasan</h4><p>Pembacaan durasi scan aktual, minimum, dan maksimum; penghitung task overrun; flag peringatan saat utilisasi melewati ambang 80%.</p>
-  <h4>Definisi &amp; notasi</h4><p>Task Overrun: kondisi saat eksekusi program dalam satu task belum selesai ketika pemicu siklus berikutnya sudah tiba.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Margin waktu (%) = ((T_period - t_exec_max) / T_period) x 100%. Jika margin kurang dari 20% aktifkan Warning diagnostik CPU.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagnostik runtime task (merujuk definisi Task Overrun di Bab 7C): pembacaan blok/API sistem di dalam program untuk memantau durasi eksekusi aktual terhadap batas periode.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Margin waktu (%) = ((T_period - t_exec_max) / T_period) x 100%. Batas desain statis aman utilisasi &lt;= 70% (margin &gt;= 30%, lihat Bab 7E dan 15C), sedangkan peringatan operasional runtime aktif saat margin &lt; 20% (utilisasi &gt; 80%).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika `Tsk_Fast_10ms` mencatat `t_exec_max = 8,4 ms`, margin tinggal 16% sehingga sistem memicu warning optimasi kode. Latihan: identifikasi loop mana yang paling mungkin memperpanjang scan maksimum.</p>
   <h4>Batas Cakupan</h4><p>API pembacaan diagnostik task berbeda nama antar vendor PLC.</p>
   <h4>Keterkaitan</h4><p>Melengkapi perhitungan utilisasi statis Bab 7 dan Bab 15C dengan pemantauan runtime. Sumber: IEC 61131-3:2025, Klausa 6.7; John &amp; Tiegelkamp (2010), ed. ke-2, Bab 4.</p>
@@ -1130,7 +1130,7 @@
   <h4>Tujuan</h4><p>Memastikan kode hasil refaktor lulus pengujian fungsional, waktu siklus, dan persetujuan operator.</p>
   <h4>Poin bahasan</h4><p>Perbandingan waktu siklus scan sebelum vs sesudah; uji kering (dry run); uji produksi awal terkawal; penyimpanan snapshot rilis baru di Git.</p>
   <h4>Definisi &amp; notasi</h4><p>Golden Run: pengujian produksi singkat terpantau menggunakan produk uji standar untuk memastikan performa mesin tidak menurun pasca refaktor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kriteria selesai refaktor: waktu scan maksimal &amp;lt;= 1,05x baseline lama (atau lebih cepat), 0 regression bug pada suite uji, dan arsip rilis tersimpan aman.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria selesai refaktor: waktu scan maksimal &lt;= 1,05x baseline lama (atau lebih cepat), 0 regression bug pada suite uji, dan arsip rilis tersimpan aman.</p>
   <h4>Contoh &amp; latihan</h4><p>Setelah refaktor, waktu scan rata-rata turun dari 24 ms ke 18 ms dan teknisi menemukan gangguan sensor 3x lebih cepat berkat struktur alarm seragam. Latihan: susun lembar checklist persetujuan dry run.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pelatihan manajemen mutu ISO 9001.</p>
   <h4>Keterkaitan</h4><p>Menutup siklus transformasi sebelum penutup Buku 18 di Bab 18. Sumber: John &amp; Tiegelkamp (2010), ed. ke-2, Bab 7 &amp; 8.</p>
