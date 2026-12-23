@@ -58,7 +58,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{e}_3$; untuk presesi tunak ortogonal berlaku $\mathbf{M} = \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sumbu spin rotor menunjuk ke arah $+\mathbf{i}$ (timur) dan kopel eksternal diterapkan sepanjang $+\mathbf{j}$ (utara), tentukan arah sumbu presesi $\boldsymbol{\Omega}_p$ menggunakan kaidah tangan kanan.</p>
+  <p>Jika sumbu spin rotor menunjuk ke arah $+\mathbf{i}$ (timur) dan kopel eksternal diterapkan sepanjang $+\mathbf{j}$ (utara), tentukan arah sumbu presesi $\boldsymbol{\Omega}_p$ menggunakan kaidah tangan kanan → Contoh terhitung: $I_s=0{,}01\,\text{kg}\cdot\text{m}^2$, $\boldsymbol{\omega}_s=200\mathbf{i}\,\text{rad/s}$, $\mathbf{M}=0{,}5\mathbf{j}\,\text{N}\cdot\text{m}$ → hasil: $\boldsymbol{\Omega}_p = -0{,}25\mathbf{k}\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada konfigurasi ortogonal ideal di titik awal analisis; kasus sudut miring $\theta \neq 90^\circ$ dibahas di Bab 3.</p>
   <h4>Keterkaitan</h4>
@@ -80,7 +80,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cakram pejal tipis: $I_s = \frac{1}{2}mR^2$, $I_t = \frac{1}{4}mR^2$. Silinder pejal berketebalan $h$: $I_t = \frac{1}{12}m(3R^2 + h^2)$ dan terhadap pivot sejauh $\ell$: $I_{t,O} = I_t + m\ell^2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan nilai $I_s$ dan $I_t$ dari roda gila baja ($\rho = 7850\,\text{kg/m}^3$) berjari-jari $R=0,12\,\text{m}$, tebal $h=0,04\,\text{m}$, terhadap cakram pejal aluminium bermassa sama tetapi jari-jari dua kali lebih besar.</p>
+  <p>Bandingkan nilai $I_s$ dan $I_t$ dari roda gila baja ($\rho = 7850\,\text{kg/m}^3$) berjari-jari $R=0,12\,\text{m}$, tebal $h=0,04\,\text{m}$, terhadap cakram pejal aluminium bermassa sama tetapi jari-jari dua kali lebih besar → hasil (baja $R=0{,}12\,\text{m}, h=0{,}04\,\text{m}$): $m=14{,}21\,\text{kg}$, $I_s=0{,}1023\,\text{kg}\cdot\text{m}^2$, $I_t=0{,}0530\,\text{kg}\cdot\text{m}^2$; aluminium berjari-jari $2R$ bermassa sama memiliki $I_s$ empat kali lebih besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan material homogen isotropik dan bentuk simetri aksial sempurna tanpa produk inersia ($I_{xy}=I_{xz}=I_{yz}=0$).</p>
   <h4>Keterkaitan</h4>
@@ -124,7 +124,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Klasifikasi mobilitas rotasi: giroskop bebas memiliki $3$ DOF rotasi (dua gimbal); giroskop laju satu gimbal memiliki $1$ DOF rotasi keluaran tertahan pegas (sudut kecil $\cos\theta \approx 1$; bentuk eksak dan sizing dibahas di Bab 9.C).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan jumlah derajat kebebasan (DOF) rotasi dari (a) giroskop bebas dua gimbal ($M=3$), (b) rate gyro satu gimbal ($M=2$ termasuk spin, $1$ sumbu ukur), dan (c) rotor tanpa gimbal pada bantalan tetap ($M=1$ hanya spin). Soal desain konstanta pegas $k_t$ dikerjakan di Bab 9.C.</p>
+  <p>Bandingkan jumlah derajat kebebasan (DOF) rotasi dari (a) giroskop bebas dua gimbal ($M=3$), (b) rate gyro satu gimbal ($M=2$ termasuk spin, $1$ sumbu ukur), dan (c) rotor tanpa gimbal pada bantalan tetap ($M=1$ hanya spin). Soal desain konstanta pegas $k_t$ dikerjakan di Bab 9.C → Contoh angka: giroskop laju satu gimbal ber-spin $H_s=0{,}15\,\text{N}\cdot\text{m}\cdot\text{s}$ pada $\Omega=0{,}5\,\text{rad/s}$ mengalami torsi pegas $M=0{,}075\,\text{N}\cdot\text{m}$ → hasil: (a) $M=3$ DOF, (b) $M=2$ DOF ($1$ sumbu ukur), (c) $M=1$ DOF.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas mekanika pengantar rate gyro satu gimbal; tidak masuk ke sistem kontrol elektronik tertutup atau navigasi inersia penuh.</p>
   <h4>Keterkaitan</h4>
@@ -146,7 +146,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\omega = \frac{2\pi N}{60}$; pemeriksaan dimensi: $[I_s \omega_s \Omega_p] = (\text{M}\text{L}^2)(\text{T}^{-1})(\text{T}^{-1}) = \text{M}\text{L}^2\text{T}^{-2} = [M]$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Turbin kecil berputar $12.000\,\text{rpm}$ pada dudukan yang berbelok dengan laju $4,5^\circ/\text{s}$. Ubah keduanya ke rad/s dan verifikasi satuan hasil $I_s \omega_s \Omega_p$ jika $I_s = 0,08\,\text{kg}\cdot\text{m}^2$.</p>
+  <p>Turbin kecil berputar $12.000\,\text{rpm}$ pada dudukan yang berbelok dengan laju $4,5^\circ/\text{s}$. Ubah keduanya ke rad/s dan verifikasi satuan hasil $I_s \omega_s \Omega_p$ jika $I_s = 0,08\,\text{kg}\cdot\text{m}^2$ → hasil: $\omega_s=1256{,}6\,\text{rad/s}$, $\Omega_p=0{,}0785\,\text{rad/s}$, $M_g=7{,}90\,\text{N}\cdot\text{m}$ (dimensi cocok).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menggunakan sistem SI; tabel konversi imperial (slug·ft², lbf·ft) dirujuk secara ringkas bila membaca literatur Amerika.</p>
   <h4>Keterkaitan</h4>
@@ -174,7 +174,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{H}_O = \int_V \mathbf{r} \times (\boldsymbol{\omega} \times \mathbf{r})\,\rho\,dV = I_{xx}\omega_x\mathbf{i} + I_{yy}\omega_y\mathbf{j} + I_{zz}\omega_z\mathbf{k}$ pada sumbu utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung besar dan arah $\mathbf{H}_G$ cakram rotor bermassa $2,5\,\text{kg}$, jari-jari $0,15\,\text{m}$, berputar $1800\,\text{rpm}$ searah jarum jam jika dilihat dari sisi $+x$.</p>
+  <p>Hitung besar dan arah $\mathbf{H}_G$ cakram rotor bermassa $2,5\,\text{kg}$, jari-jari $0,15\,\text{m}$, berputar $1800\,\text{rpm}$ searah jarum jam jika dilihat dari sisi $+x$ → hasil: $I_z=0{,}02812\,\text{kg}\cdot\text{m}^2$, $\omega=188{,}50\,\text{rad/s}$, $|\mathbf{H}_G|=5{,}301\,\text{N}\cdot\text{m}\cdot\text{s}$ arah $-\mathbf{i}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada sumbu utama simetri aksial; pembahasan tensor inersia umum tak-simetris berada di luar cakupan buku pengantar.</p>
   <h4>Keterkaitan</h4>
@@ -196,7 +196,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{H} = I_s \omega_s \mathbf{e}_s + I_t \Omega_p \mathbf{e}_p \implies \tan\alpha = \frac{I_t \Omega_p}{I_s \omega_s} = \frac{\kappa}{\lambda}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rotor memiliki $I_s = 0,04\,\text{kg}\cdot\text{m}^2$, $I_t = 0,025\,\text{kg}\cdot\text{m}^2$, $\omega_s = 250\,\text{rad/s}$, dan $\Omega_p = 5\,\text{rad/s}$. Hitung sudut deviasi $\alpha$ antara $\mathbf{H}$ dan sumbu spin.</p>
+  <p>Sebuah rotor memiliki $I_s = 0,04\,\text{kg}\cdot\text{m}^2$, $I_t = 0,025\,\text{kg}\cdot\text{m}^2$, $\omega_s = 250\,\text{rad/s}$, dan $\Omega_p = 5\,\text{rad/s}$. Hitung sudut deviasi $\alpha$ antara $\mathbf{H}$ dan sumbu spin → hasil: $\tan\alpha=0{,}0125 \implies \alpha=0{,}72^\circ$ (aproksimasi giroskop cepat valid).</p>
   <h4>Batas Cakupan</h4>
   <p>Menandai batas keabsahan aproksimasi giroskop elementer; koreksi eksak presesi tunak dibahas pada Bab 3.D.</p>
   <h4>Keterkaitan</h4>
@@ -218,7 +218,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{M}_O = \left(\frac{d\mathbf{H}_O}{dt}\right)_{XYZ} = \left(\frac{d\mathbf{H}_O}{dt}\right)_{xyz} + \boldsymbol{\Omega} \times \mathbf{H}_O$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika besar $H_O = 12\,\text{N}\cdot\text{m}\cdot\text{s}$ konstan dan sumbu gimbal berputar dengan $\boldsymbol{\Omega} = 2\mathbf{k}\,\text{rad/s}$ saat $\mathbf{H}_O = 12\mathbf{i}$, hitung $\mathbf{M}_O$ yang wajib bekerja pada rotor.</p>
+  <p>Jika besar $H_O = 12\,\text{N}\cdot\text{m}\cdot\text{s}$ konstan dan sumbu gimbal berputar dengan $\boldsymbol{\Omega} = 2\mathbf{k}\,\text{rad/s}$ saat $\mathbf{H}_O = 12\mathbf{i}$, hitung $\mathbf{M}_O$ yang wajib bekerja pada rotor → hasil: $\mathbf{M}_O = (2\mathbf{k})\times(12\mathbf{i}) = 24\mathbf{j}\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan persamaan Lagrange secara formal; fokus pada pendekatan vektor Newtonian-Eulerian.</p>
   <h4>Keterkaitan</h4>
@@ -240,7 +240,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Delta\mathbf{H} = \mathbf{M}\,\Delta t$; besar perubahan sudut arah vektor $\Delta\psi = \frac{|\Delta\mathbf{H}|}{|\mathbf{H}|} = \frac{M\,\Delta t}{H}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lukis diagram segitiga vektor untuk roda sepeda berputar dengan $H = 4,0\,\text{N}\cdot\text{m}\cdot\text{s}$ yang diberi torsi gravitasi $M = 2,0\,\text{N}\cdot\text{m}$ selama $\Delta t = 0,05\,\text{s}$, lalu tentukan pergeseran sudut $\Delta\psi$.</p>
+  <p>Lukis diagram segitiga vektor untuk roda sepeda berputar dengan $H = 4,0\,\text{N}\cdot\text{m}\cdot\text{s}$ yang diberi torsi gravitasi $M = 2,0\,\text{N}\cdot\text{m}$ selama $\Delta t = 0,05\,\text{s}$, lalu tentukan pergeseran sudut $\Delta\psi$ → hasil: $|\Delta\mathbf{H}| = 2{,}0\times 0{,}05 = 0{,}10\,\text{N}\cdot\text{m}\cdot\text{s}$, $\Delta\psi = 0{,}025\,\text{rad}$ ($1{,}43^\circ$).</p>
   <h4>Batas Cakupan</h4>
   <p>Analogi bersifat kualitatif-kinematis untuk selang $\Delta t$ kecil; gerak awal yang disertai getaran nutasi dianalisis di Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -262,7 +262,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{M}_O = \mathbf{0} \implies \mathbf{H}_O(t) = \mathbf{H}_O(0)$; bila ada torsi gangguan kecil $M_d$, laju hanyut sebesar $\Omega_d = \frac{M_d}{H_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung laju hanyut sudut (dalam derajat/jam) suatu giroskop bebas dengan $H_s = 1,8\,\text{N}\cdot\text{m}\cdot\text{s}$ yang mengalami torsi gesek residual $M_d = 5\times 10^{-5}\,\text{N}\cdot\text{m}$.</p>
+  <p>Hitung laju hanyut sudut (dalam derajat/jam) suatu giroskop bebas dengan $H_s = 1,8\,\text{N}\cdot\text{m}\cdot\text{s}$ yang mengalami torsi gesek residual $M_d = 5\times 10^{-5}\,\text{N}\cdot\text{m}$ → hasil: $\Omega_d = 2{,}78\times 10^{-5}\,\text{rad/s} \approx 5{,}73^\circ/\text{jam}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas koreksi hanyut berbasis giroskop laser/serat optik atau filter Kalman navigasi inersia.</p>
   <h4>Keterkaitan</h4>
@@ -290,7 +290,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M = I_s \omega_s \Omega_p \implies \Omega_p = \frac{M}{I_s \omega_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Giroskop meja bermassa $m = 1,2\,\text{kg}$, jarak pusat massa ke pivot $\ell = 0,09\,\text{m}$, $I_s = 3,5\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, berputar $3000\,\text{rpm}$. Tentukan laju presesi horizontal $\Omega_p$ dalam rad/s dan rpm.</p>
+  <p>Giroskop meja bermassa $m = 1,2\,\text{kg}$, jarak pusat massa ke pivot $\ell = 0,09\,\text{m}$, $I_s = 3,5\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, berputar $3000\,\text{rpm}$. Tentukan laju presesi horizontal $\Omega_p$ dalam rad/s dan rpm → hasil: $M=1{,}059\,\text{N}\cdot\text{m}$, $\omega_s=314{,}16\,\text{rad/s}$, $\Omega_p=0{,}964\,\text{rad/s}$ ($9{,}20\,\text{rpm}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk sudut kemiringan $\theta = 90^\circ$ (poros horizontal) dan kondisi $\omega_s \gg \Omega_p$.</p>
   <h4>Keterkaitan</h4>
@@ -312,7 +312,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$mg\ell = \left(I_s \omega_s - I_t \Omega_p \cos\theta\right)\Omega_p$, dengan $\omega_s = \dot{\phi} + \Omega_p \cos\theta$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Turunkan kembali rumus presesi ortogonal dari persamaan lengkap dengan mensubstitusikan $\theta = 90^\circ$, lalu cek apakah faktor $\sin\theta$ saling meniadakan untuk $\theta \in (0, \pi)$.</p>
+  <p>Turunkan kembali rumus presesi ortogonal dari persamaan lengkap dengan mensubstitusikan $\theta = 90^\circ$, lalu cek apakah faktor $\sin\theta$ saling meniadakan untuk $\theta \in (0, \pi)$ → Contoh angka: $I_s\omega_s=1{,}0\,\text{N}\cdot\text{m}\cdot\text{s}$, $mg\ell=0{,}5\,\text{N}\cdot\text{m}$ pada $\theta=90^\circ$ → hasil: $\Omega_p=0{,}5\,\text{rad/s}$; faktor $\sin\theta$ saling meniadakan selama $0^\circ \lt \theta \lt 180^\circ$.</p>
   <h4>Batas Cakupan</h4>
   <p>Diasumsikan tidak ada gesekan di ujung pivot dan sudut $\theta$ konstan ($\dot{\theta}=\ddot{\theta}=0$).</p>
   <h4>Keterkaitan</h4>
@@ -334,7 +334,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\frac{d\mathbf{H}}{dt} = \mathbf{M} \implies$ arah gerak ujung $\mathbf{H}$ searah dengan $\mathbf{M}$ lokal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rotor di ujung kiri poros horizontal berputar berlawanan arah jarum jam bila dilihat dari sisi kanan. Tentukan apakah ujung poros berpresesi mendekati atau menjauhi pengamat akibat gaya berat.</p>
+  <p>Sebuah rotor di ujung kiri poros horizontal berputar berlawanan arah jarum jam bila dilihat dari sisi kanan. Tentukan apakah ujung poros berpresesi mendekati atau menjauhi pengamat akibat gaya berat → Contoh angka: $H_s=1{,}5\,\text{N}\cdot\text{m}\cdot\text{s}$ arah $+\mathbf{i}$, torsi berat $M=0{,}6\,\text{N}\cdot\text{m}$ arah $+\mathbf{j}$ → hasil: $\Omega_p = 0{,}4\,\text{rad/s}$ (ujung poros berpresesi menuju arah $\mathbf{M}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada kondisi presesi tunak murni; bila poros dipaksa berputar berlawanan arah presesi alami, gaya reaksi muncul di bantalan (lihat Bab 5).</p>
   <h4>Keterkaitan</h4>
@@ -354,9 +354,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Diskriminan $\Delta = (I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta$, laju presesi lambat $\Omega_{p1}$ dan cepat $\Omega_{p2}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$; syarat nyata: $\omega_s \ge \frac{2}{I_s}\sqrt{I_t mg\ell \cos\theta}$.</p>
+  <p>Berlaku untuk $0^\circ \le \theta \lt 90^\circ$ ($\cos\theta \gt 0$): $\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$; syarat nyata: $\omega_s \ge \frac{2}{I_s}\sqrt{I_t mg\ell \cos\theta}$. Untuk $\theta \gt 90^\circ$ ($\cos\theta \lt 0$), diskriminan selalu positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gasing simetris dengan $I_s = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $I_t = 3\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,2\,\text{kg}$, $\ell=0,04\,\text{m}$, $\theta=30^\circ$, $\omega_s=200\,\text{rad/s}$. Hitung $\Omega_{p1}$ dan $\Omega_{p2}$, lalu bandingkan $\Omega_{p1}$ dengan rumus aproksimasi $mg\ell/(I_s\omega_s)$.</p>
+  <p>Gasing simetris dengan $I_s = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $I_t = 3\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,2\,\text{kg}$, $\ell=0,04\,\text{m}$, $\theta=30^\circ$, $\omega_s=200\,\text{rad/s}$. Hitung $\Omega_{p1}$ dan $\Omega_{p2}$, lalu bandingkan $\Omega_{p1}$ dengan rumus aproksimasi $mg\ell/(I_s\omega_s)$ → hasil: $\Delta=0{,}00632$, $\Omega_{p1} \approx 0{,}986\,\text{rad/s}$ vs aproksimasi $0{,}981\,\text{rad/s}$, $\Omega_{p2} \approx 152{,}97\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Presesi cepat biasanya membutuhkan impuls awal besar dan sulit muncul secara spontan pada pelepasan dari diam.</p>
   <h4>Keterkaitan</h4>
@@ -378,7 +378,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bila gesekan menahan presesi ($\Omega_p \lt  \Omega_{p,\text{ideal}}$), selisih torsi $I_s\omega_s(\Omega_{p,\text{ideal}}-\Omega_p)$ menarik sumbu spin ke bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan secara kuantitatif mengapa ujung gasing mainan semakin merunduk ($\theta$ membesar) saat laju spin berkurang karena gesekan udara dan tumpuan.</p>
+  <p>Jelaskan secara kuantitatif mengapa ujung gasing mainan semakin merunduk ($\theta$ membesar) saat laju spin berkurang karena gesekan udara dan tumpuan → Contoh angka: $H_s=0{,}8\,\text{N}\cdot\text{m}\cdot\text{s}$, $\Omega_{p,\text{ideal}}=1{,}0\,\text{rad/s}$, gesekan menurunkan ke $0{,}7\,\text{rad/s}$ → hasil: selisih torsi $0{,}24\,\text{N}\cdot\text{m}$ menarik sumbu spin turun.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis disipasi dibatasi pada pendekatan kuasi-tunak tanpa integrasi numerik jangka panjang.</p>
   <h4>Keterkaitan</h4>
@@ -406,7 +406,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$E = \frac{1}{2}I_t(\dot{\theta}^2 + \dot{\psi}^2\sin^2\theta) + \frac{1}{2}I_s\omega_s^2 + mg\ell\cos\theta = \text{konstan}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk pelepasan dari diam ($\dot{\theta}=0, \dot{\psi}=0$) pada $\theta_0=90^\circ$, tunjukkan mengapa poros wajib turun ke $\theta \gt  90^\circ$ agar $\Delta V = mg\ell\cos\theta \lt  0$ berubah menjadi energi kinetik $\frac{1}{2}I_t\dot{\psi}^2$.</p>
+  <p>Untuk pelepasan dari diam ($\dot{\theta}=0, \dot{\psi}=0$) pada $\theta_0=90^\circ$, tunjukkan mengapa poros wajib turun ke $\theta \gt  90^\circ$ agar $\Delta V = mg\ell\cos\theta \lt  0$ berubah menjadi energi kinetik $\frac{1}{2}I_t\dot{\psi}^2$ → Contoh angka: $m=0{,}5\,\text{kg}, \ell=0{,}06\,\text{m}$, pada $\theta=95^\circ$ → hasil: $\Delta V = -0{,}0256\,\text{J}$ berubah menjadi energi kinetik rotasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan pendekatan hukum kekekalan energi mekanik untuk sistem bebas gesekan; tidak memecahkan fungsi eliptik Jacobi.</p>
   <h4>Keterkaitan</h4>
@@ -428,7 +428,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\omega_n \approx \frac{I_s \omega_s}{I_t}$; periode $T_n \approx \frac{2\pi I_t}{I_s \omega_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah giroskop memiliki $I_s = 0,012\,\text{kg}\cdot\text{m}^2$, $I_t = 0,008\,\text{kg}\cdot\text{m}^2$, dan berputar $3600\,\text{rpm}$. Hitung frekuensi nutasi dalam Hz dan bandingkan dengan laju presesi bila $M = 1,5\,\text{N}\cdot\text{m}$.</p>
+  <p>Sebuah giroskop memiliki $I_s = 0,012\,\text{kg}\cdot\text{m}^2$, $I_t = 0,008\,\text{kg}\cdot\text{m}^2$, dan berputar $3600\,\text{rpm}$. Hitung frekuensi nutasi dalam Hz dan bandingkan dengan laju presesi bila $M = 1,5\,\text{N}\cdot\text{m}$ → hasil: $\omega_n \approx 565{,}5\,\text{rad/s}$ ($90{,}0\,\text{Hz}$), $\Omega_p = 0{,}332\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus $\omega_n \approx I_s\omega_s/I_t$ valid untuk giroskop cepat; pada spin rendah berlaku koreksi akar dari persamaan karakteristik terkopel.</p>
   <h4>Keterkaitan</h4>
@@ -450,7 +450,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dari $p_\psi = \text{konstan}$, diperoleh $\dot{\psi}(\theta) = \frac{p_\psi - I_s\omega_s\cos\theta}{I_t\sin^2\theta}$; perubahan tanda $\dot{\psi}$ menentukan terbentuknya simpul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sketsa tiga pola lintasan $(\psi, \theta)$ pada bola satuan untuk kasus $\dot{\psi}_0 = 0$, $\dot{\psi}_0 = +0,5\,\Omega_p$, dan $\dot{\psi}_0 = -0,5\,\Omega_p$, serta tandai titik balik $\dot{\theta}=0$.</p>
+  <p>Sketsa tiga pola lintasan $(\psi, \theta)$ pada bola satuan untuk kasus $\dot{\psi}_0 = 0$, $\dot{\psi}_0 = +0,5\,\Omega_p$, dan $\dot{\psi}_0 = -0,5\,\Omega_p$, serta tandai titik balik $\dot{\theta}=0$ → Contoh angka: $H_s=0{,}5\,\text{N}\cdot\text{m}\cdot\text{s}$, $\Omega_p=1{,}0\,\text{rad/s}$ → hasil: $\dot{\psi}_0=0$ (kuspa), $\dot{\psi}_0=+0{,}5$ (sinusoid), $\dot{\psi}_0=-0{,}5$ (simpul/loop).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interpretasi fisis dan kinematis kurva; pembuktian eksak polinomial kubik $f(u)$ merujuk ke Goldstein tanpa diturunkan penuh.</p>
   <h4>Keterkaitan</h4>
@@ -472,7 +472,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk pelepasan dari diam pada $\theta_0 = 90^\circ$: $\Delta\theta \approx \frac{2 I_t mg\ell}{(I_s\omega_s)^2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung $\Delta\theta$ (dalam derajat) jika rotor bermassa $1\,\text{kg}$, $\ell = 0,08\,\text{m}$, $I_s = 3\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, $I_t = 2\times 10^{-3}\,\text{kg}\cdot\text{m}^2$ dilepas dari diam pada $\omega_s = 100\,\text{rad/s}$ lalu ulangi pada $\omega_s = 400\,\text{rad/s}$.</p>
+  <p>Hitung $\Delta\theta$ (dalam derajat) jika rotor bermassa $1\,\text{kg}$, $\ell = 0,08\,\text{m}$, $I_s = 3\times 10^{-3}\,\text{kg}\cdot\text{m}^2$, $I_t = 2\times 10^{-3}\,\text{kg}\cdot\text{m}^2$ dilepas dari diam pada $\omega_s = 100\,\text{rad/s}$ lalu ulangi pada $\omega_s = 400\,\text{rad/s}$ → hasil: $\omega_s=100 \implies \Delta\theta \approx 2{,}00^\circ$; $\omega_s=400 \implies \Delta\theta \approx 0{,}12^\circ$ (turun $1/16\times$).</p>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan pendekatan amplitudo kecil $\sin\Delta\theta \approx \Delta\theta$ tanpa memodelkan gesekan Coulomb non-linier.</p>
   <h4>Keterkaitan</h4>
@@ -494,7 +494,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Nutasi kaku: $\omega_n \propto \omega_s$ (tumbuh linier terhadap spin); getaran lentur statis tidak bergantung pada $\omega_s$ kecuali terkoreksi efek giroskopik (lihat Bab 12).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rotor diuji pada dua kecepatan $1500\,\text{rpm}$ dan $3000\,\text{rpm}$. Jika frekuensi puncak spektrum berubah dari $38\,\text{Hz}$ ke $76\,\text{Hz}$, identifikasikan apakah puncak tersebut berasal dari nutasi kaku atau resonansi struktur.</p>
+  <p>Sebuah rotor diuji pada dua kecepatan $1500\,\text{rpm}$ dan $3000\,\text{rpm}$. Jika frekuensi puncak spektrum berubah dari $38\,\text{Hz}$ ke $76\,\text{Hz}$, identifikasikan apakah puncak tersebut berasal dari nutasi kaku atau resonansi struktur → hasil: frekuensi naik $2\times$ saat putaran naik $2\times$ ($38\to 76\,\text{Hz}$), ciri khas **nutasi benda kaku** ($\omega_n \propto \omega_s$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pengantar konseptual; analisis diagram Campbell untuk rotor lentur dibatasi pada pengantar di Bab 12 dan Bab 18.</p>
   <h4>Keterkaitan</h4>
@@ -522,7 +522,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{M}_a = \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s), \qquad \mathbf{M}_r = -\boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Poros motor listrik berputar $1800\,\text{rpm}$ pada meja putar yang dipaksa berbelok $0,4\,\text{rad/s}$ dengan $I_s = 0,6\,\text{kg}\cdot\text{m}^2$. Gambarkan arah $\mathbf{M}_a$ pada poros dan $\mathbf{M}_r$ pada baut dudukan motor.</p>
+  <p>Poros motor listrik berputar $1800\,\text{rpm}$ pada meja putar yang dipaksa berbelok $0,4\,\text{rad/s}$ dengan $I_s = 0,6\,\text{kg}\cdot\text{m}^2$. Gambarkan arah $\mathbf{M}_a$ pada poros dan $\mathbf{M}_r$ pada baut dudukan motor → hasil: $M_a = M_r = 45{,}24\,\text{N}\cdot\text{m}$ ($\mathbf{M}_r = -\mathbf{M}_a$).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan poros kaku sempurna sehingga seluruh kopel diteruskan utuh ke kedua bantalan.</p>
   <h4>Keterkaitan</h4>
@@ -536,15 +536,15 @@
   <p><strong>Catatan:</strong> Menghitung gaya radial tambahan akibat presesi paksa pada sepasang bantalan berjarak L.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung tambahan gaya radial $F_g = M_g / L$ dan menjumlahkannya secara vektor dengan beban statis berat rotor.</p>
+  <p>Pembaca dapat menghitung tambahan gaya radial $F_g = M_g / L$ sebagai gaya kopel murni sebelum digabung dengan berat statis di Bab 10.A.</p>
   <h4>Poin bahasan</h4>
   <p>Pasangan gaya kopel pada bantalan A dan B terpisah jarak bentang $L$, distribusi momen lentur tambahan di sepanjang poros, dan perbedaan beban antara bantalan sisi luar dan dalam. Rujukan inti: [S1] (Sec. 7/11, gyroscopic couple), [S4] (Bab 14), [S6] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jarak antar-bantalan $L$ (m), gaya giroskopik bantalan $F_g$ (N), beban berat rotor $W = mg$ (N).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$F_g = \frac{M_g}{L} = \frac{I_s \omega_s \Omega_p}{L}$; reaksi total: $R_A = \frac{W}{2} + F_g$ dan $R_B = \frac{W}{2} - F_g$ (bila sebidang).</p>
+  <p>$F_g = \frac{M_g}{L} = \frac{I_s \omega_s \Omega_p}{L}$ (murni gaya kopel giroskopik; superposisi dengan beban berat $W/2$ dibahas di Bab 10.A).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rotor generator portabel bermassa $40\,\text{kg}$ ($I_s = 1,2\,\text{kg}\cdot\text{m}^2$) ditopang dua bantalan berjarak $L = 0,50\,\text{m}$ dan berputar $3000\,\text{rpm}$. Hitung gaya total tiap bantalan jika rangka berbelok $0,8\,\text{rad/s}$ pada bidang horizontal.</p>
+  <p>Rotor generator portabel bermassa $40\,\text{kg}$ ($I_s = 1,2\,\text{kg}\cdot\text{m}^2$) ditopang dua bantalan berjarak $L = 0,50\,\text{m}$ dan berputar $3000\,\text{rpm}$. Hitung gaya total tiap bantalan jika rangka berbelok $0,8\,\text{rad/s}$ pada bidang horizontal → hasil: $M_g=301{,}6\,\text{N}\cdot\text{m}$, $F_g = M_g/0{,}50 = 603{,}2\,\text{N}$ (gaya kopel murni).</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada dua tumpuan sederhana (simply supported); poros multi-bantalan statis tak tentu berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -566,7 +566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{M}_r = - \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ \Omega_{px} & \Omega_{py} & \Omega_{pz} \\ H_{sx} & H_{sy} & H_{sz} \end{vmatrix}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Selesaikan contoh rotor yang berputar miring $30^\circ$ di bidang $xz$ sementara seluruh dudukan diputar mengelilingi sumbu $+z$ dengan laju $\Omega_p = 2\,\text{rad/s}$ menggunakan determinan $3\times 3$.</p>
+  <p>Selesaikan contoh rotor yang berputar miring $30^\circ$ di bidang $xz$ sementara seluruh dudukan diputar mengelilingi sumbu $+z$ dengan laju $\Omega_p = 2\,\text{rad/s}$ menggunakan determinan $3\times 3$ → Contoh angka: $H_s=10\,\text{N}\cdot\text{m}\cdot\text{s}$ miring $30^\circ$, $\boldsymbol{\Omega}_p=(0,0,2)\,\text{rad/s}$ → hasil: $\mathbf{M}_r = -17{,}32\mathbf{j}\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup kasus presesi berubah terhadap waktu ($\dot{\boldsymbol{\Omega}}_p \neq 0$) kecuali dibahas di subbab 5.D.</p>
   <h4>Keterkaitan</h4>
@@ -588,7 +588,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\mathbf{M}_a = I_t \dot{\boldsymbol{\Omega}}_p + \boldsymbol{\Omega}_p \times (I_s \boldsymbol{\omega}_s)$ (bila $\dot{\omega}_s = 0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung kedua komponen momen pada gergaji potong berputar ($I_s=0,02\,\text{kg}\cdot\text{m}^2$, $I_t=0,01\,\text{kg}\cdot\text{m}^2$, $\omega_s=300\,\text{rad/s}$) ketika diayunkan cepat dengan $\Omega_p=3\,\text{rad/s}$ dan $\dot{\Omega}_p=15\,\text{rad/s}^2$.</p>
+  <p>Hitung kedua komponen momen pada gergaji potong berputar ($I_s=0,02\,\text{kg}\cdot\text{m}^2$, $I_t=0,01\,\text{kg}\cdot\text{m}^2$, $\omega_s=300\,\text{rad/s}$) ketika diayunkan cepat dengan $\Omega_p=3\,\text{rad/s}$ dan $\dot{\Omega}_p=15\,\text{rad/s}^2$ → hasil: suku giroskopik $= 18{,}0\,\text{N}\cdot\text{m}$, suku percepatan sudut $= 0{,}15\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada komponen planar sederhana; tidak membahas integrasi numerik Euler-Runge-Kutta.</p>
   <h4>Keterkaitan</h4>
@@ -610,7 +610,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$P_{\text{giro}} = (\boldsymbol{\Omega}_p \times \mathbf{H}_s) \cdot \boldsymbol{\Omega}_p = 0$; namun daya gesek bantalan naik sebesar $\Delta P_f = \mu F_g r_b \omega_s$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rotor berpresesi menghasilkan gaya reaksi tambahan $F_g = 300\,\text{N}$ pada bantalan berjari-jari $r_b = 0,025\,\text{m}$ dengan koefisien gesek $\mu = 0,002$ dan $\omega_s = 400\,\text{rad/s}$. Hitung rugi daya panas tambahan akibat gesekan tersebut.</p>
+  <p>Sebuah rotor berpresesi menghasilkan gaya reaksi tambahan $F_g = 300\,\text{N}$ pada bantalan berjari-jari $r_b = 0,025\,\text{m}$ dengan koefisien gesek $\mu = 0,002$ dan $\omega_s = 400\,\text{rad/s}$. Hitung rugi daya panas tambahan akibat gesekan tersebut → hasil: $\Delta P_f = 0{,}002\cdot 300\cdot 0{,}025\cdot 400 = 6{,}0\,\text{W}$ (rugi panas gesek bantalan).</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi presesi tunak ortogonal tanpa deformasi elastis poros.</p>
   <h4>Keterkaitan</h4>
@@ -632,7 +632,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\sigma_b = \frac{32 M_g}{\pi d^3}$ (poros pejal berdiameter $d$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan diameter minimum poros baja untuk menahan tegangan lentur giroskopik izin $\sigma_{\text{izin}} = 80\,\text{MPa}$ bila $M_g = 250\,\text{N}\cdot\text{m}$ akibat manuver belok mendadak.</p>
+  <p>Tentukan diameter minimum poros baja untuk menahan tegangan lentur giroskopik izin $\sigma_{\text{izin}} = 80\,\text{MPa}$ bila $M_g = 250\,\text{N}\cdot\text{m}$ akibat manuver belok mendadak → hasil: $d_{\min} = 31{,}7\,\text{mm}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memeriksa tegangan lentur nominal pengantar; analisis fatigue S-N/Goodman lengkap berada di buku elemen mesin.</p>
   <h4>Keterkaitan</h4>
@@ -660,7 +660,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_{g,\text{roda}} = 4 I_w \left(\frac{v}{r_w}\right)\left(\frac{v}{R}\right) = \frac{4 I_w v^2}{r_w R}$; transfer gaya normal $\Delta N = \frac{M_{g,\text{roda}}}{b}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mobil bermassa $1400\,\text{kg}$, lebar jejak $b = 1,5\,\text{m}$, $4$ roda ($I_w = 1,1\,\text{kg}\cdot\text{m}^2, r_w = 0,32\,\text{m}$) menikung ke kiri dengan $R = 40\,\text{m}$ pada $v = 18\,\text{m/s}$. Hitung $\Delta N$ murni dari efek giroskopik roda dan bandingkan persentasenya terhadap gaya sentrifugal.</p>
+  <p>Mobil bermassa $1400\,\text{kg}$, lebar jejak $b = 1,5\,\text{m}$, $4$ roda ($I_w = 1,1\,\text{kg}\cdot\text{m}^2, r_w = 0,32\,\text{m}$) menikung ke kiri dengan $R = 40\,\text{m}$ pada $v = 18\,\text{m/s}$. Hitung $\Delta N$ murni dari efek giroskopik roda dan bandingkan persentasenya terhadap gaya sentrifugal → hasil: $M_{g,\text{roda}} = 111{,}38\,\text{N}\cdot\text{m}$, $\Delta N_g = 74{,}2\,\text{N}$ ($\approx 1{,}8\%$ dari sentrifugal).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas model ban Pacejka atau kinematika suspensi multi-link; fokus pada dinamika benda tegar dasar.</p>
   <h4>Keterkaitan</h4>
@@ -682,7 +682,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_{g,\text{mesin}} = I_e (G \omega_w) \frac{v}{R}$; kopel pitching dibagi jarak sumbu roda $L$ memberi $\Delta N_{\text{depan/belakang}} = \frac{M_{g,\text{mesin}}}{L}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah mobil berpenggerak belakang memiliki mesin longitudinal berputar searah jarum jam (dilihat dari depan) dengan $I_e = 0,25\,\text{kg}\cdot\text{m}^2$ pada $4000\,\text{rpm}$. Hitung $\Delta N$ pada as depan-belakang ($L=2,6\,\text{m}$) saat berbelok ke kanan dengan $\Omega_p = 0,4\,\text{rad/s}$.</p>
+  <p>Sebuah mobil berpenggerak belakang memiliki mesin longitudinal berputar searah jarum jam (dilihat dari depan) dengan $I_e = 0,25\,\text{kg}\cdot\text{m}^2$ pada $4000\,\text{rpm}$. Hitung $\Delta N$ pada as depan-belakang ($L=2,6\,\text{m}$) saat berbelok ke kanan dengan $\Omega_p = 0,4\,\text{rad/s}$ → hasil: $M_g=41{,}89\,\text{N}\cdot\text{m}$, $\Delta N = 16{,}1\,\text{N}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada jalan datar tanpa kemiringan (banking) dan kecepatan konstan.</p>
   <h4>Keterkaitan</h4>
@@ -704,7 +704,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$mgh\sin\theta = \frac{mv^2}{R}h\cos\theta + \frac{v^2}{R r_w}\left(2 I_w + G I_e\right)\cos\theta$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sepeda motor bermassa total $220\,\text{kg}$ ($h = 0,58\,\text{m}$, $2 I_w = 1,2\,\text{kg}\cdot\text{m}^2$, $r_w = 0,30\,\text{m}$) menikung di $R = 35\,\text{m}$ dengan $v = 20\,\text{m/s}$. Hitung sudut miring $\theta$ tanpa dan dengan efek giroskopik roda.</p>
+  <p>Sepeda motor bermassa total $220\,\text{kg}$ ($h = 0,58\,\text{m}$, $2 I_w = 1,2\,\text{kg}\cdot\text{m}^2$, $r_w = 0,30\,\text{m}$) menikung di $R = 35\,\text{m}$ dengan $v = 20\,\text{m/s}$. Hitung sudut miring $\theta$ tanpa dan dengan efek giroskopik roda → hasil: tanpa giroskop $\theta = 49{,}36^\circ$; dengan giroskop roda $\theta = 50{,}23^\circ$.</p>
   <h4>Batas Cakupan</h4>
   <p>Model mengasumsikan ketebalan ban nol (kontak garis) dan kondisi belok tunak; analisis jejak garpu depan (trail) hanya disinggung kualitatif.</p>
   <h4>Keterkaitan</h4>
@@ -726,7 +726,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada kecepatan tinggi, torsi rebah awal giroskopik $M_{\text{roll}} = I_{wf} \left(\frac{v}{r_w}\right) \Omega_{\text{steer}}$ bereaksi seketika saat stang diputar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung besar torsi rebah sesaat pada roda depan ($I_{wf} = 0,48\,\text{kg}\cdot\text{m}^2$, $r_w = 0,30\,\text{m}$) pada $v = 28\,\text{m/s}$ bila stang diputar dengan laju $0,5\,\text{rad/s}$ selama $0,1\,\text{s}$.</p>
+  <p>Hitung besar torsi rebah sesaat pada roda depan ($I_{wf} = 0,48\,\text{kg}\cdot\text{m}^2$, $r_w = 0,30\,\text{m}$) pada $v = 28\,\text{m/s}$ bila stang diputar dengan laju $0,5\,\text{rad/s}$ selama $0,1\,\text{s}$ → hasil: $M_{\text{roll}} = 22{,}4\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas model kontrol dinamis penuh Whipple empat derajat kebebasan.</p>
   <h4>Keterkaitan</h4>
@@ -748,7 +748,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Karena $\frac{M_{g,\text{roda}}}{M_c} = \frac{2 I_w}{m r_w h}$, proporsi murni roda tidak bergantung pada $v$ maupun $R$ pada kendaraan beroda dua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung rasio $\eta$ untuk motor saat berjalan di gigi 1 ($G=12$) dibandingkan gigi 6 ($G=4,5$) dengan $I_e = 0,04\,\text{kg}\cdot\text{m}^2$, $m=220\,\text{kg}$, $r_w=0,30\,\text{m}$, $h=0,58\,\text{m}$.</p>
+  <p>Hitung rasio $\eta$ untuk motor saat berjalan di gigi 1 ($G=12$) dibandingkan gigi 6 ($G=4,5$) dengan $I_e = 0,04\,\text{kg}\cdot\text{m}^2$, $m=220\,\text{kg}$, $r_w=0,30\,\text{m}$, $h=0,58\,\text{m}$ → hasil: gigi 1 ($G=12$) memberi $\eta = 1{,}25\%$; gigi 6 ($G=4{,}5$) memberi $\eta = 0{,}47\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan mengabaikan fleksibilitas ban, aerodinamika sayap, dan pergeseran massa pengendara.</p>
   <h4>Keterkaitan</h4>
@@ -776,7 +776,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\boldsymbol{\Omega}_{\text{roll}} \parallel \boldsymbol{\omega}_s \implies \boldsymbol{\Omega}_{\text{roll}} \times \mathbf{H}_s = \mathbf{0}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan mengapa kapal dengan poros turbin memanjang tidak mengalami kopel giroskopik murni saat hanya oleng ke kiri-kanan, tetapi langsung mengalaminya saat haluan naik-turun atau berbelok.</p>
+  <p>Jelaskan mengapa kapal dengan poros turbin memanjang tidak mengalami kopel giroskopik murni saat hanya oleng ke kiri-kanan, tetapi langsung mengalaminya saat haluan naik-turun atau berbelok → Contoh angka: rotor horizontal $H_s=4{,}5\times 10^5\,\text{N}\cdot\text{m}\cdot\text{s}$ saat rolling $\Omega_{\text{roll}}=0{,}15\,\text{rad/s}$ → hasil: $M_{g,\text{roll}} = 0\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tingkat pengantar untuk mesin dengan poros memanjang; stabilisasi aktif kapal menggunakan giroskop penuh berada di luar cakupan (teknik perkapalan).</p>
   <h4>Keterkaitan</h4>
@@ -798,7 +798,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_{g,\text{steer}} = I_s \omega_s \Omega_{\text{steer}}$, dengan $\Omega_{\text{steer}} = v/R$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rotor turbin kapal ($I_s = 1800\,\text{kg}\cdot\text{m}^2$) berputar $2400\,\text{rpm}$ searah jarum jam dilihat dari buritan. Jika kapal berbelok ke kanan di lintasan $R = 300\,\text{m}$ dengan $v = 12\,\text{m/s}$, hitung $M_{g,\text{steer}}$ dan tentukan apakah haluan terangkat atau menukik.</p>
+  <p>Rotor turbin kapal ($I_s = 1800\,\text{kg}\cdot\text{m}^2$) berputar $2400\,\text{rpm}$ searah jarum jam dilihat dari buritan. Jika kapal berbelok ke kanan di lintasan $R = 300\,\text{m}$ dengan $v = 12\,\text{m/s}$, hitung $M_{g,\text{steer}}$ dan tentukan apakah haluan terangkat atau menukik → hasil: $M_g=18{,}10\,\text{kN}\cdot\text{m}$ (haluan terangkat).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan momen pemulih hidrostatis lambung kapal (metacentric height $GM_L$) yang membatasi sudut trim aktual.</p>
   <h4>Keterkaitan</h4>
@@ -820,7 +820,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Omega_{\text{pitch}}(t) = \phi_0 \omega_{\text{gel}} \cos(\omega_{\text{gel}} t) \implies M_{g,\max} = I_s \omega_s \phi_0 \frac{2\pi}{T}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Turbin dengan $I_s = 2200\,\text{kg}\cdot\text{m}^2$ berputar $1800\,\text{rpm}$ pada kapal yang mengangguk dengan amplitudo $\phi_0 = 6^\circ$ dan periode $T = 8\,\text{s}$. Hitung $M_{g,\max}$ dan arah dorongan haluan saat haluan sedang bergerak naik.</p>
+  <p>Turbin dengan $I_s = 2200\,\text{kg}\cdot\text{m}^2$ berputar $1800\,\text{rpm}$ pada kapal yang mengangguk dengan amplitudo $\phi_0 = 6^\circ$ dan periode $T = 8\,\text{s}$. Hitung $M_{g,\max}$ dan arah dorongan haluan saat haluan sedang bergerak naik → hasil: $M_{g,\max}=34{,}11\,\text{kN}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan dinamika gelombang acak spektrum Pierson-Moskowitz atau hidrodinamika kemudi kapal.</p>
   <h4>Keterkaitan</h4>
@@ -842,7 +842,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rotor vertikal: $M_{\text{steer}} = 0$, $M_{\text{pitch}} = I_s \omega_s \Omega_{\text{pitch}}$ (memicu roll), $M_{\text{roll}} = I_s \omega_s \Omega_{\text{roll}}$ (memicu pitch).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan besar kopel maksimum saat rolling ($\phi_{\text{roll}} = 12^\circ$, $T_{\text{roll}} = 10\,\text{s}$) antara turbin horizontal dan generator vertikal dengan $H_s = 5\times 10^4\,\text{N}\cdot\text{m}\cdot\text{s}$.</p>
+  <p>Bandingkan besar kopel maksimum saat rolling ($\phi_{\text{roll}} = 12^\circ$, $T_{\text{roll}} = 10\,\text{s}$) antara turbin horizontal dan generator vertikal dengan $H_s = 5\times 10^4\,\text{N}\cdot\text{m}\cdot\text{s}$ → hasil: horizontal $M_{g,\text{roll}}=0$, vertikal $M_{g,\text{roll}}=6{,}58\,\text{kN}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya analisis dasar orientasi poros; rincian bantalan aksial-radial turbin vertikal dilanjutkan di Bab 18.</p>
   <h4>Keterkaitan</h4>
@@ -864,7 +864,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Batas kelayakan: meskipun sudut trim total kapal kecil, beban tambahan $F_g = M_g/L$ pada bantalan turbin tetap wajib dihitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Evaluasi rasio $M_g / (\Delta \cdot GM_L \cdot \sin 1^\circ)$ jika $M_g = 45\,\text{kN}\cdot\text{m}$, bobot kapal $\Delta = 80\,\text{MN}$, dan tinggi metasentris $GM_L = 120\,\text{m}$.</p>
+  <p>Evaluasi rasio $M_g / (\Delta \cdot GM_L \cdot \sin 1^\circ)$ jika $M_g = 45\,\text{kN}\cdot\text{m}$, bobot kapal $\Delta = 80\,\text{MN}$, dan tinggi metasentris $GM_L = 120\,\text{m}$ → hasil: $M_{\text{hidrostatis}} = 167{,}5\,\text{MN}\cdot\text{m}$, rasio $M_g/M_{\text{hidrostatis}} \approx 0{,}0269\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan rujukan stabilisasi aktif gyrostabilizer kapal penuh (di luar 12 bidang).</p>
   <h4>Keterkaitan</h4>
@@ -892,7 +892,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_g = I_s \omega_s \frac{v}{R}$, di mana $v$ adalah kecepatan udara sejati (m/s) dan $R$ jari-jari lintasan belok horizontal (m).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pesawat latih memiliki baling-baling ($I_s = 12\,\text{kg}\cdot\text{m}^2$) berputar $2200\,\text{rpm}$ searah jarum jam dilihat dari ekor. Hitung $M_g$ saat berbelok ke kiri dengan $v = 75\,\text{m/s}$ dan $R = 400\,\text{m}$, lalu tentukan arah dorongan hidung.</p>
+  <p>Pesawat latih memiliki baling-baling ($I_s = 12\,\text{kg}\cdot\text{m}^2$) berputar $2200\,\text{rpm}$ searah jarum jam dilihat dari ekor. Hitung $M_g$ saat berbelok ke kiri dengan $v = 75\,\text{m/s}$ dan $R = 400\,\text{m}$, lalu tentukan arah dorongan hidung → hasil: $\Omega_p=0{,}1875\,\text{rad/s}$, $M_g=518{,}4\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tingkat pengantar; tidak membahas aerodinamika baling-baling (P-factor, slipstream) atau dinamika terbang 6 DOF penuh.</p>
   <h4>Keterkaitan</h4>
@@ -914,7 +914,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_g = \left(I_{LP}\omega_{LP} + I_{HP}\omega_{HP}\right)\Omega_p$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah mesin jet dual-spool memiliki $I_{LP} = 2,5\,\text{kg}\cdot\text{m}^2$ ($8000\,\text{rpm}$) dan $I_{HP} = 1,0\,\text{kg}\cdot\text{m}^2$ ($15000\,\text{rpm}$) searah. Hitung kopel giroskopik pada dudukan pylon saat pesawat melakukan pull-up $\Omega_p = 0,6\,\text{rad/s}$.</p>
+  <p>Sebuah mesin jet dual-spool memiliki $I_{LP} = 2,5\,\text{kg}\cdot\text{m}^2$ ($8000\,\text{rpm}$) dan $I_{HP} = 1,0\,\text{kg}\cdot\text{m}^2$ ($15000\,\text{rpm}$) searah. Hitung kopel giroskopik pada dudukan pylon saat pesawat melakukan pull-up $\Omega_p = 0,6\,\text{rad/s}$ → hasil: $H_{\text{tot}}=3665{,}2\,\text{N}\cdot\text{m}\cdot\text{s}$, $M_g=2199{,}1\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas getaran bilah turbin atau aeroelastisitas kipas (fan blade-out).</p>
   <h4>Keterkaitan</h4>
@@ -936,7 +936,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_{g,\text{net}} = |I_1\omega_1 - I_2\omega_2|\,\Omega_p$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika rotor depan dan belakang pada pesawat memiliki $I_1 = 8,0\,\text{kg}\cdot\text{m}^2$ ($2000\,\text{rpm}$) dan $I_2 = 7,6\,\text{kg}\cdot\text{m}^2$ ($2000\,\text{rpm}$) berlawanan arah, hitung pengurangan persentase kopel dibandingkan dua rotor searah.</p>
+  <p>Jika rotor depan dan belakang pada pesawat memiliki $I_1 = 8,0\,\text{kg}\cdot\text{m}^2$ ($2000\,\text{rpm}$) dan $I_2 = 7,6\,\text{kg}\cdot\text{m}^2$ ($2000\,\text{rpm}$) berlawanan arah, hitung pengurangan persentase kopel dibandingkan dua rotor searah → hasil: pengurangan kopel $= 97{,}4\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kompleksitas gearbox koaksial maupun kebisingan akustik counter-rotating.</p>
   <h4>Keterkaitan</h4>
@@ -958,7 +958,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$F_g = \frac{I_s \omega_s \Omega_{\text{pitch}}}{L}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin turbofan memiliki $H_s = 1200\,\text{N}\cdot\text{m}\cdot\text{s}$ dengan jarak titik pasang depan-belakang $L = 1,4\,\text{m}$. Hitung gaya geser samping pada baut pylon saat pesawat menarik naik dengan laju $0,5\,\text{rad/s}$.</p>
+  <p>Mesin turbofan memiliki $H_s = 1200\,\text{N}\cdot\text{m}\cdot\text{s}$ dengan jarak titik pasang depan-belakang $L = 1,4\,\text{m}$. Hitung gaya geser samping pada baut pylon saat pesawat menarik naik dengan laju $0,5\,\text{rad/s}$ → hasil: $M_g = 600\,\text{N}\cdot\text{m}$, $F_g = 428{,}6\,\text{N}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya beban giroskopik statis-ekivalen; tidak membahas faktor beban aerodinamis $n_z g$.</p>
   <h4>Keterkaitan</h4>
@@ -980,7 +980,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Input torsi aerodinamis di sudut azimuth $\psi$ menghasilkan defleksi puncak bilah di sekitar $\psi + 90^\circ$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan kekakuan poros rotor turbin jet dengan engsel flapping pada rotor utama helikopter secara kualitatif (1 kalimat tiap aspek); pemetaan posisi azimuth $\psi$ dan diagram fasa $90^\circ$ dibahas tuntas di Bab 13.B.</p>
+  <p>Bandingkan kekakuan poros rotor turbin jet dengan engsel flapping pada rotor utama helikopter secara kualitatif (1 kalimat tiap aspek); pemetaan posisi azimuth $\psi$ dan diagram fasa $90^\circ$ dibahas tuntas di Bab 13.B → Contoh angka: rotor jet $12.000\,\text{rpm}$ vs rotor helikopter $300\,\text{rpm}$ → hasil: rasio kecepatan sudut $40\times$ serta engsel flapping memisahkan keduanya.</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas konseptual sebagai jembatan menuju studi penutup Bab 13; analisis blade-element momentum tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1008,7 +1008,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Laju hanyut tampak terhadap utara lokal: $\Omega_{\text{apparent}} = \Omega_{\text{bumi}} \sin\lambda$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung besar hanyut arah semu per jam dari indikator arah ideal tanpa koreksi pada lintang Jakarta ($\lambda = -6,2^\circ$) dibandingkan Tokyo ($\lambda = 35,7^\circ$).</p>
+  <p>Hitung besar hanyut arah semu per jam dari indikator arah ideal tanpa koreksi pada lintang Jakarta ($\lambda = -6,2^\circ$) dibandingkan Tokyo ($\lambda = 35,7^\circ$) → hasil: Jakarta $1{,}62^\circ/\text{jam}$; Tokyo $8{,}78^\circ/\text{jam}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menjelaskan prinsip mekanis dasar dan koreksi manual berkala ke kompas magnetik; tidak membahas flux valve atau AHRS digital.</p>
   <h4>Keterkaitan</h4>
@@ -1030,7 +1030,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selama sumbu spin vertikal sejajar $\mathbf{g}$, simpangan relatif rangka terhadap gimbal luar langsung menunjukkan $\phi$ dan $\theta$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan mengapa mekanisme erector pendulum/udara bertekanan tetap diperlukan pada cakrawala buatan agar sumbu vertikalnya tidak miring akibat kelengkungan Bumi saat pesawat terbang jauh.</p>
+  <p>Jelaskan mengapa mekanisme erector pendulum/udara bertekanan tetap diperlukan pada cakrawala buatan agar sumbu vertikalnya tidak miring akibat kelengkungan Bumi saat pesawat terbang jauh → Contoh angka: perjalanan $1000\,\text{km}$ ke utara pada $R_{\text{bumi}}=6371\,\text{km}$ → hasil: kemiringan lokal berubah $\approx 9{,}0^\circ$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem strapdown IMU atau pemrosesan quaternion.</p>
   <h4>Keterkaitan</h4>
@@ -1052,7 +1052,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$k_t \beta = I_s \omega_s \Omega_{\text{yaw}} \implies \beta = \frac{I_s \omega_s}{k_t} \Omega_{\text{yaw}}$ (untuk sudut $\beta$ kecil).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan kekakuan pegas $k_t$ untuk rate gyro dengan $H_s = 0,08\,\text{N}\cdot\text{m}\cdot\text{s}$ agar laju belok standar $3^\circ/\text{s}$ menghasilkan defleksi jarum sebesar $12^\circ$.</p>
+  <p>Tentukan kekakuan pegas $k_t$ untuk rate gyro dengan $H_s = 0,08\,\text{N}\cdot\text{m}\cdot\text{s}$ agar laju belok standar $3^\circ/\text{s}$ menghasilkan defleksi jarum sebesar $12^\circ$ → hasil: $k_t = 0{,}08\cdot(3/12) = 0{,}020\,\text{N}\cdot\text{m/rad}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada instrumen analog mekanis pengantar; sensor MEMS getar tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1074,7 +1074,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Omega_d = \frac{mg\,\Delta\ell}{I_s \omega_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung batas eksentrisitas pusat massa maksimum $\Delta\ell$ untuk giroskop bermassa $0,4\,\text{kg}$, $H_s = 2,5\,\text{N}\cdot\text{m}\cdot\text{s}$ agar laju hanyut akibat gravitasi tidak melampaui $1^\circ/\text{jam}$.</p>
+  <p>Hitung batas eksentrisitas pusat massa maksimum $\Delta\ell$ untuk giroskop bermassa $0,4\,\text{kg}$, $H_s = 2,5\,\text{N}\cdot\text{m}\cdot\text{s}$ agar laju hanyut akibat gravitasi tidak melampaui $1^\circ/\text{jam}$ → hasil: $\Delta\ell_{\max} = 3{,}09\,\mu\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas model galat acak Allan variance atau navigasi inersia presisi tinggi.</p>
   <h4>Keterkaitan</h4>
@@ -1096,7 +1096,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prinsip batas cakupan: buku ini hanya memodelkan $\mathbf{H}_s = I_s \boldsymbol{\omega}_s$ mekanis kaku; giroskop laser/serat optik dan MEMS adalah kandidat buku terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun tabel perbandingan singkat tiga kelebihan dan tiga keterbatasan giroskop rotor mekanis dibanding sensor elektronik padat untuk aplikasi kendaraan otonom kecil.</p>
+  <p>Susun tabel perbandingan singkat tiga kelebihan dan tiga keterbatasan giroskop rotor mekanis dibanding sensor elektronik padat untuk aplikasi kendaraan otonom kecil → Contoh angka: hanyut $1^\circ/\text{jam}$ selama $10\,\text{jam}$ → hasil: akumulasi galat sudut $10^\circ$ tanpa koreksi.</p>
   <h4>Batas Cakupan</h4>
   <p>Secara eksplisit tidak membahas teori navigasi inersia detail, efek Sagnac, maupun giroskop laser/serat optik.</p>
   <h4>Keterkaitan</h4>
@@ -1124,7 +1124,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$R_A = \sqrt{(W/2 + F_{gv})^2 + F_{gh}^2}$ (jika beban tidak sebidang).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rotor horizontal bermassa $60\,\text{kg}$ ($I_s = 1,8\,\text{kg}\cdot\text{m}^2$, $L=0,6\,\text{m}$) berputar $1800\,\text{rpm}$ saat dudukannya berpresesi $0,5\,\text{rad/s}$ di bidang vertikal (pitching). Hitung resultan gaya pada kedua bantalan.</p>
+  <p>Rotor horizontal bermassa $60\,\text{kg}$ ($I_s = 1,8\,\text{kg}\cdot\text{m}^2$, $L=0,6\,\text{m}$) berputar $1800\,\text{rpm}$ saat dudukannya berpresesi $0,5\,\text{rad/s}$ di bidang vertikal (pitching). Hitung resultan gaya pada kedua bantalan → hasil: $W/2 = 294{,}3\,\text{N}$, $F_g=282{,}7\,\text{N}$, $R_A=577{,}0\,\text{N}$, $R_B=11{,}6\,\text{N}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi bantalan gelinding ideal kaku tanpa kelonggaran radial internal (radial clearance).</p>
   <h4>Keterkaitan</h4>
@@ -1146,7 +1146,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$F_{r,\text{atas}} = F_{r,\text{bawah}} = \frac{I_s \omega_s \Omega_p}{L}, \qquad F_a = mg$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pompa sentrifugal vertikal di atas kapal ($m=80\,\text{kg}$, $I_s=0,9\,\text{kg}\cdot\text{m}^2$, $L=0,45\,\text{m}$, $3000\,\text{rpm}$) mengalami rolling $\Omega_p = 0,25\,\text{rad/s}$. Hitung gaya radial tambahan pada bantalan atas dan bawah serta beban aksial total.</p>
+  <p>Pompa sentrifugal vertikal di atas kapal ($m=80\,\text{kg}$, $I_s=0,9\,\text{kg}\cdot\text{m}^2$, $L=0,45\,\text{m}$, $3000\,\text{rpm}$) mengalami rolling $\Omega_p = 0,25\,\text{rad/s}$. Hitung gaya radial tambahan pada bantalan atas dan bawah serta beban aksial total → hasil: $F_a = 784{,}8\,\text{N}$, $F_r = 157{,}1\,\text{N}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk rotor simetris yang seimbang secara dinamis tanpa gaya hidraulik impulsif.</p>
   <h4>Keterkaitan</h4>
@@ -1168,7 +1168,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kantilever: $R_A = \frac{W(L+a) \pm M_g}{L}$ dan $R_B = \frac{-Wa \mp M_g}{L}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan gaya bantalan akibat $M_g = 300\,\text{N}\cdot\text{m}$ untuk dua konfigurasi: bentang lebar $L=0,8\,\text{m}$ vs bentang sempit $L=0,25\,\text{m}$.</p>
+  <p>Bandingkan gaya bantalan akibat $M_g = 300\,\text{N}\cdot\text{m}$ untuk dua konfigurasi: bentang lebar $L=0,8\,\text{m}$ vs bentang sempit $L=0,25\,\text{m}$ → hasil: $L=0{,}8\,\text{m} \implies F_g=375\,\text{N}$; $L=0{,}25\,\text{m} \implies F_g=1200\,\text{N}$ ($3{,}2\times$).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan defleksi lentur poros akibat jarak overhang yang terlalu panjang.</p>
   <h4>Keterkaitan</h4>
@@ -1190,7 +1190,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$L_{10} = \left(\frac{C}{P}\right)^p$ (dalam juta putaran); rasio umur: $\frac{L_{10,\text{baru}}}{L_{10,\text{awal}}} = \left(\frac{P_{\text{awal}}}{P_{\text{baru}}}\right)^p$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika bantalan bola mengalami kenaikan beban ekivalen dari $P_1 = 2000\,\text{N}$ menjadi $P_2 = 2600\,\text{N}$ selama presesi kontinu, hitung persentase sisa umur lelahnya.</p>
+  <p>Jika bantalan bola mengalami kenaikan beban ekivalen dari $P_1 = 2000\,\text{N}$ menjadi $P_2 = 2600\,\text{N}$ selama presesi kontinu, hitung persentase sisa umur lelahnya → hasil: sisa umur $= 45{,}5\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi beban kontinu untuk estimasi batas konservatif; siklus beban berubah-ubah memakai aturan Miner di buku elemen mesin.</p>
   <h4>Keterkaitan</h4>
@@ -1212,7 +1212,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pemasangan back-to-back memperbesar bentang efektif $L_{\text{eff}} \gt  L_{\text{geometris}}$, sehingga menurunkan $F_g = M_g/L_{\text{eff}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan mengapa dua bantalan bola kontak sudut yang dipasang berpasangan back-to-back (DB) jauh lebih tahan terhadap kopel giroskopik dibandingkan pemasangan face-to-face (DF).</p>
+  <p>Jelaskan mengapa dua bantalan bola kontak sudut yang dipasang berpasangan back-to-back (DB) jauh lebih tahan terhadap kopel giroskopik dibandingkan pemasangan face-to-face (DF) → Contoh angka: $M_g=180\,\text{N}\cdot\text{m}$, $L=0{,}10\to 0{,}18\,\text{m}$ (DB) → hasil: $F_g$ turun dari $1800\,\text{N}$ ke $1000\,\text{N}$ ($-44{,}4\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan pemilihan tingkat pengantar; rincian pelumasan hidrodinamik tidak dibahas.</p>
   <h4>Keterkaitan</h4>
@@ -1234,7 +1234,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$F_{\text{baut}} = \frac{n_s M_g}{n_t \, d_{\text{baut}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun perhitungan lengkap gaya baut jangkar untuk dudukan turbin portabel dengan $M_g = 600\,\text{N}\cdot\text{m}$, $d_{\text{baut}} = 0,40\,\text{m}$, $n_t = 2$, dan $n_s = 2,0$.</p>
+  <p>Susun perhitungan lengkap gaya baut jangkar untuk dudukan turbin portabel dengan $M_g = 600\,\text{N}\cdot\text{m}$, $d_{\text{baut}} = 0,40\,\text{m}$, $n_t = 2$, dan $n_s = 2,0$ → hasil: $F_{\text{baut}} = 1500\,\text{N}$ per baut tarik.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis elemen hingga (FEA) pada pelat dasar.</p>
   <h4>Keterkaitan</h4>
@@ -1262,7 +1262,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\boldsymbol{\Omega}_p = \mathbf{0} \implies \mathbf{M}_g = \mathbf{0} \times \mathbf{H}_s = \mathbf{0}$ (hanya muncul gaya reaksi linear $F = ma_G$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah motor listrik berputar $3600\,\text{rpm}$ diangkat lurus ke atas oleh lift yang dipercepat $2\,\text{m/s}^2$. Tentukan besar gaya vertikal tambahan dan besar kopel giroskopik pada baut dudukannya.</p>
+  <p>Sebuah motor listrik berputar $3600\,\text{rpm}$ diangkat lurus ke atas oleh lift yang dipercepat $2\,\text{m/s}^2$. Tentukan besar gaya vertikal tambahan dan besar kopel giroskopik pada baut dudukannya → hasil: tambahan gaya vertikal $2m\,\text{N}$, kopel giroskopik $= 0\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku bila pusat massa tepat di sumbu putar dan dudukan tidak mengalami lenturan angular.</p>
   <h4>Keterkaitan</h4>
@@ -1284,7 +1284,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$|\mathbf{M}_g| = I_s \omega_s \Omega_p \sin\gamma = 0$ ketika $\gamma \in \{0^\circ, 180^\circ\}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Cakram gerinda yang berputar $10.000\,\text{rpm}$ berada di mesin yang diputar sejajar porosnya dengan laju $2\,\text{rad/s}$. Hitung komponen kopel giroskopik dan bedakan dari torsi inersia spin jika $\dot{\omega}_s = 0$.</p>
+  <p>Cakram gerinda yang berputar $10.000\,\text{rpm}$ berada di mesin yang diputar sejajar porosnya dengan laju $2\,\text{rad/s}$. Hitung komponen kopel giroskopik dan bedakan dari torsi inersia spin jika $\dot{\omega}_s = 0$ → hasil: kopel giroskopik $= 0\,\text{N}\cdot\text{m}$; torsi inersia spin $= 0\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Jika rotor memiliki ketidakseimbangan massa, gaya sentrifugal tetap muncul namun bukan kopel giroskopik.</p>
   <h4>Keterkaitan</h4>
@@ -1306,7 +1306,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\dot{\mathbf{H}}_s = I_s \dot{\omega}_s \mathbf{e}_s$ (arah sejajar poros, murni puntir, bukan lentur giroskopik).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Roda gila ($I_s = 4,0\,\text{kg}\cdot\text{m}^2$) dipercepat dari diam ke $1200\,\text{rpm}$ dalam $5\,\text{s}$ di lantai laboratorium tetap. Hitung torsi aksial motor dan jelaskan mengapa kopel giroskopiknya nol.</p>
+  <p>Roda gila ($I_s = 4,0\,\text{kg}\cdot\text{m}^2$) dipercepat dari diam ke $1200\,\text{rpm}$ dalam $5\,\text{s}$ di lantai laboratorium tetap. Hitung torsi aksial motor dan jelaskan mengapa kopel giroskopiknya nol → hasil: $\alpha_s = 25{,}13\,\text{rad/s}^2$, $T = 100{,}53\,\text{N}\cdot\text{m}$, kopel giroskopik $= 0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan dudukan kaku tanpa getaran torsi.</p>
   <h4>Keterkaitan</h4>
@@ -1328,7 +1328,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kopel giroskopik non-nol $\iff I_s \omega_s \Omega_p \sin\gamma \neq 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Klasifikasikan enam skenario mesin rumah tangga dan industri berikut ke dalam 'muncul kopel giroskopik' atau 'nol kopel giroskopik' beserta penjelasan satu kalimat untuk tiap item.</p>
+  <p>Klasifikasikan enam skenario mesin rumah tangga dan industri berikut ke dalam 'muncul kopel giroskopik' atau 'nol kopel giroskopik' beserta penjelasan satu kalimat untuk tiap item → Contoh angka: kipas angin meja ($I_s=0{,}01, \omega_s=120, \Omega_p=0{,}3, \gamma=90^\circ$) → hasil: $M_g=0{,}36\,\text{N}\cdot\text{m}$ (muncul); blender diam dan kereta lurus $= 0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Checklist berlaku untuk model benda kaku simetris aksial.</p>
   <h4>Keterkaitan</h4>
@@ -1350,7 +1350,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ketidakseimbangan: $F_u = m e \omega_s^2$ (sebanding $\omega_s^2$, muncul saat $\Omega_p = 0$). Giroskopik: $M_g = I_s \omega_s \Omega_p$ (sebanding $\omega_s^1$, nol saat $\Omega_p = 0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah rotor diuji di atas pondasi beton tetap dan bergetar kuat pada frekuensi putarnya. Tentukan apakah penyetimbangan dinamis atau pengurangan laju presesi yang menyelesaikan masalah tersebut.</p>
+  <p>Sebuah rotor diuji di atas pondasi beton tetap dan bergetar kuat pada frekuensi putarnya. Tentukan apakah penyetimbangan dinamis atau pengurangan laju presesi yang menyelesaikan masalah tersebut → Contoh angka: $m=10\,\text{kg}, e=0{,}05\,\text{mm}, \omega_s=314\,\text{rad/s}$ → hasil: $F_u \approx 49{,}3\,\text{N}$ (solusi: penyetimbangan dinamis).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas prosedur penyeimbangan dua bidang (two-plane balancing).</p>
   <h4>Keterkaitan</h4>
@@ -1378,7 +1378,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Matriks giroskopik bersifat miring-simetris (skew-symmetric): $I_t \ddot{\theta}_x + I_s \omega_s \dot{\theta}_y + k_\theta \theta_x = 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tunjukkan secara fisis mengapa cakram yang berada tepat di tengah simetri poros (nodal slope $\theta = 0$) hampir tidak merasakan efek giroskopik dibandingkan cakram di dekat tumpuan atau kantilever.</p>
+  <p>Tunjukkan secara fisis mengapa cakram yang berada tepat di tengah simetri poros (nodal slope $\theta = 0$) hampir tidak merasakan efek giroskopik dibandingkan cakram di dekat tumpuan atau kantilever → Contoh angka: $I_s=0{,}1, \omega_s=300, \dot{\theta}=0{,}5\,\text{rad/s}$ → hasil: kopel $15\,\text{N}\cdot\text{m}$ di kantilever ($0$ di nodal simetri).</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas tingkat pengantar; penurunan matriks elemen hingga balok Timoshenko-rotor berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
@@ -1400,7 +1400,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk cakram tipis ($I_s \gt  I_t$): pada forward whirl $\omega_w$ naik seiring $\omega_s$; pada backward whirl $\omega_w$ turun seiring $\omega_s$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sketsa diagram Campbell kualitatif dengan satu garis eksitasi sinkron $1\times$ ($\omega = \omega_s$) dan tunjukkan titik potong kecepatan kritis forward dan backward.</p>
+  <p>Sketsa diagram Campbell kualitatif dengan satu garis eksitasi sinkron $1\times$ ($\omega = \omega_s$) dan tunjukkan titik potong kecepatan kritis forward dan backward → Contoh angka: $f_0=50\,\text{Hz}$ pada $3000\,\text{rpm}$ → hasil: cabang forward $54\,\text{Hz}$ ($+8\%$), backward $46\,\text{Hz}$ ($-8\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membaca kurva pengantar untuk satu cakram rotor kaku pada poros lentur.</p>
   <h4>Keterkaitan</h4>
@@ -1422,7 +1422,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk silinder pejal seragam: $\frac{I_s}{I_t} = \frac{6 R^2}{3 R^2 + h^2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung rasio $I_s / I_t$ untuk roda gila ($R=0,25\,\text{m}, h=0,04\,\text{m}$) dibandingkan rotor motor panjang ($R=0,08\,\text{m}, h=0,50\,\text{m}$).</p>
+  <p>Hitung rasio $I_s / I_t$ untuk roda gila ($R=0,25\,\text{m}, h=0,04\,\text{m}$) dibandingkan rotor motor panjang ($R=0,08\,\text{m}, h=0,50\,\text{m}$) → hasil: roda gila $I_s/I_t = 1{,}983$; rotor motor panjang $I_s/I_t = 0{,}143$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kopling giroskopik antar-bilah fleksibel.</p>
   <h4>Keterkaitan</h4>
@@ -1444,7 +1444,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$[\mathbf{M}]\ddot{\mathbf{q}} + ([\mathbf{C}] + \omega_s[\mathbf{G}])\dot{\mathbf{q}} + [\mathbf{K}]\mathbf{q} = \mathbf{F}(t)$, dengan $[\mathbf{G}]^T = -[\mathbf{G}]$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi secara aljabar untuk vektor 2D $\dot{\mathbf{q}} = [u, v]^T$ bahwa $\dot{\mathbf{q}}^T \begin{bmatrix}0 & g \\ -g & 0\end{bmatrix} \dot{\mathbf{q}} = 0$.</p>
+  <p>Verifikasi secara aljabar untuk vektor 2D $\dot{\mathbf{q}} = [u, v]^T$ bahwa $\dot{\mathbf{q}}^T \begin{bmatrix}0 & g \\ -g & 0\end{bmatrix} \dot{\mathbf{q}} = 0$ → hasil: $guv - guv = 0$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengantar aljabar matriks ringkas; tidak membahas penyelesaian nilai eigen kompleks.</p>
   <h4>Keterkaitan</h4>
@@ -1462,11 +1462,11 @@
   <h4>Poin bahasan</h4>
   <p>Ringkasan batas bahasan: tidak menurunkan model Jeffcott fleksibel lengkap, ketidakstabilan oil-whirl bantalan luncur, maupun respon tak-linier rotor retak. Rujukan inti: [S7] (Bab 3–4, diagram Campbell), [S9] (Bab 8).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Standar referensi industri terkait rotor: ISO 21940-11 (penyeimbangan rotor kaku) dan literatur Genta (2005/2007).</p>
+  <p>Rujukan lanjut dinamika rotor lentur: Genta (2005/2007), Bab 3–5 (model Jeffcott dan ketidakstabilan <em>oil-whirl</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Model pengantar berlaku bila $\omega_s \ll \omega_{cr,1}$ (wilayah sub-kritis kaku).</p>
+  <p>Batas numerik kelayakan rotor kaku ($r = \omega_s/\omega_{cr,1} \le 0,7$ dan ISO 21940-11) dibahas khusus di Bab 18.B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Identifikasi tiga gejala lapangan (misalnya oil-whirl, resonansi sinkron $1\times$, presesi bantalan) yang termasuk versus berada di luar cakupan buku ini.</p>
+  <p>Identifikasi tiga gejala lapangan (misalnya oil-whirl, resonansi sinkron $1\times$, presesi bantalan) yang termasuk versus berada di luar cakupan buku ini → Contoh klasifikasi: *oil-whirl* dan resonansi sinkron $1\times$ masuk *rotordynamics* lanjutan (Genta); presesi bantalan kaku masuk Buku 57.</p>
   <h4>Batas Cakupan</h4>
   <p>Rujukan lintas buku tanpa mengulang penurunan persamaan getaran lentur kontinu.</p>
   <h4>Keterkaitan</h4>
@@ -1494,7 +1494,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Omega_p \approx \frac{mg\ell}{(m_{\text{pelek}} R^2)\omega_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Roda sepeda bermassa total $1,6\,\text{kg}$ (pelek+ban $1,2\,\text{kg}$ di $R=0,33\,\text{m}$) digantung sejauh $\ell=0,08\,\text{m}$ dan diputar tangan $300\,\text{rpm}$. Hitung laju presesi $\Omega_p$ dalam rad/s dan waktu satu putaran penuh.</p>
+  <p>Roda sepeda bermassa total $1,6\,\text{kg}$ (pelek+ban $1,2\,\text{kg}$ di $R=0,33\,\text{m}$) digantung sejauh $\ell=0,08\,\text{m}$ dan diputar tangan $300\,\text{rpm}$. Hitung laju presesi $\Omega_p$ dalam rad/s dan waktu satu putaran penuh → hasil: $I_s \approx 0{,}1307\,\text{kg}\cdot\text{m}^2$, $\Omega_p=0{,}306\,\text{rad/s}$ ($T_p \approx 20{,}54\,\text{s}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan gesekan puntir tali dan hambatan udara pada jari-jari roda.</p>
   <h4>Keterkaitan</h4>
@@ -1516,7 +1516,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk rotor berlawanan arah jarum jam (dilihat dari atas): torsi pitching ke depan memerlukan gaya angkat lebih besar di posisi kanan ($\psi = 90^\circ$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buat diagram lingkaran tampak atas rotor helikopter dan tandai posisi pitch maksimum, kecepatan flapping puncak, dan defleksi bidang ujung bilah tertinggi.</p>
+  <p>Buat diagram lingkaran tampak atas rotor helikopter dan tandai posisi pitch maksimum, kecepatan flapping puncak, dan defleksi bidang ujung bilah tertinggi → Contoh angka: rotor $360\,\text{rpm}$, input pitch maksimum di $\psi=90^\circ$ (kanan) menghasilkan puncak ayunan di $\psi=180^\circ$ (depan) → hasil: jeda $90^\circ$ setara $0{,}042\,\text{s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas konseptual saja; dinamika elastis bilah dan aerodinamika helikopter berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -1538,7 +1538,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$I_{s,\text{eksperimen}} = \frac{m_b g \ell_b}{\bar{\omega}_s \Omega_p}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada percobaan dengan beban $m_b = 0,20\,\text{kg}$ di $\ell_b = 0,15\,\text{m}$, putaran awal $2400\,\text{rpm}$ dan akhir $2200\,\text{rpm}$ selama waktu satu putaran presesi penuh $T_p = 12,5\,\text{s}$, hitung nilai eksperimen $I_s$.</p>
+  <p>Pada percobaan dengan beban $m_b = 0,20\,\text{kg}$ di $\ell_b = 0,15\,\text{m}$, putaran awal $2400\,\text{rpm}$ dan akhir $2200\,\text{rpm}$ selama waktu satu putaran presesi penuh $T_p = 12,5\,\text{s}$, hitung nilai eksperimen $I_s$ → hasil: $I_{s,\text{eks}} = 0{,}00243\,\text{kg}\cdot\text{m}^2$.</p>
   <h4>Batas Cakupan</h4>
   <p>Memerlukan koreksi ketidakpastian pengukuran jika gesekan bantalan cukup besar.</p>
   <h4>Keterkaitan</h4>
@@ -1560,7 +1560,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\frac{\Delta I_s}{I_s} \approx \sqrt{\left(\frac{\Delta M}{M}\right)^2 + \left(\frac{\Delta \omega_s}{\omega_s}\right)^2 + \left(\frac{\Delta T_p}{T_p}\right)^2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung ketidakpastian gabungan jika $\Delta M/M = 1\%$, $\Delta \omega_s/\omega_s = 2\%$, dan $\Delta T_p/T_p = 3\%$, lalu bandingkan dengan galat sistematis akibat gesekan.</p>
+  <p>Hitung ketidakpastian gabungan jika $\Delta M/M = 1\%$, $\Delta \omega_s/\omega_s = 2\%$, dan $\Delta T_p/T_p = 3\%$, lalu bandingkan dengan galat sistematis akibat gesekan → hasil: $\Delta I_s/I_s = \sqrt{14} \approx 3{,}74\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pendekatan ketidakpastian kuadrat terkecil sederhana tanpa analisis regresi penuh.</p>
   <h4>Keterkaitan</h4>
@@ -1582,7 +1582,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Seluruh sistem memenuhi prinsip tunggal $\mathbf{M} = \boldsymbol{\Omega}_p \times \mathbf{H}_s$ selama kondisi spin tinggi terpenuhi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lengkapi tabel pembanding orde besar $I_s$, $\omega_s$, $H_s$, dan $\Omega_p$ untuk ketiga objek peraga serta tentukan objek mana yang paling peka terhadap redaman udara.</p>
+  <p>Lengkapi tabel pembanding orde besar $I_s$, $\omega_s$, $H_s$, dan $\Omega_p$ untuk ketiga objek peraga serta tentukan objek mana yang paling peka terhadap redaman udara → hasil: roda sepeda ($\sim 4$), giroskop meja ($\sim 0{,}8$), rotor helikopter ($\sim 5\times 10^4\,\text{N}\cdot\text{m}\cdot\text{s}$); roda sepeda paling peka terhadap redaman udara.</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan lintas kasus sebelum masuk ke bank latihan hitung terstruktur di Bab 14.</p>
   <h4>Keterkaitan</h4>
@@ -1604,7 +1604,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$T = \frac{1}{2} I_s \omega_s^2$; batasi kecepatan tepi rotor rakitan mahasiswa agar tetap jauh di bawah batas kekuatan lelah material.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung energi kinetik rotasi roda sepeda berputar $600\,\text{rpm}$ ($I_s = 0,13\,\text{kg}\cdot\text{m}^2$) dan evaluasi risiko kontak langsung.</p>
+  <p>Hitung energi kinetik rotasi roda sepeda berputar $600\,\text{rpm}$ ($I_s = 0,13\,\text{kg}\cdot\text{m}^2$) dan evaluasi risiko kontak langsung → hasil: $T = 256{,}6\,\text{J}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan keselamatan peraga pendidikan dasar, bukan standar uji ledak rotor industri (burst test).</p>
   <h4>Keterkaitan</h4>
@@ -1632,7 +1632,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Omega_p = \frac{mg\ell}{I_s (2\pi N/60)}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung waktu untuk satu putaran presesi penuh $T_p = 2\pi/\Omega_p$ dari cakram pejal baja ($m=3,0\,\text{kg}, R=0,10\,\text{m}, \ell=0,07\,\text{m}$) yang berputar $4500\,\text{rpm}$.</p>
+  <p>Hitung waktu untuk satu putaran presesi penuh $T_p = 2\pi/\Omega_p$ dari cakram pejal baja ($m=3,0\,\text{kg}, R=0,10\,\text{m}, \ell=0,07\,\text{m}$) yang berputar $4500\,\text{rpm}$ → hasil: $\Omega_p = 0{,}2914\,\text{rad/s}$, $T_p = 21{,}56\,\text{s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Seluruh soal berada pada sudut kemiringan $\theta = 90^\circ$ dan bebas gesekan.</p>
   <h4>Keterkaitan</h4>
@@ -1654,7 +1654,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$I_{s,\min} = \frac{M}{\omega_s \Omega_{p,\max}}$; untuk cakram pejal $R_{\min} = \left(\frac{2 I_{s,\min}}{\pi \rho h}\right)^{1/4}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Desain rotor cakram pejal aluminium ($\rho = 2700\,\text{kg/m}^3$, tebal $h=0,02\,\text{m}$) yang berputar $3000\,\text{rpm}$ agar di bawah torsi $0,8\,\text{N}\cdot\text{m}$ laju presesinya tidak melampaui $0,4\,\text{rad/s}$.</p>
+  <p>Desain rotor cakram pejal aluminium ($\rho = 2700\,\text{kg/m}^3$, tebal $h=0,02\,\text{m}$) yang berputar $3000\,\text{rpm}$ agar di bawah torsi $0,8\,\text{N}\cdot\text{m}$ laju presesinya tidak melampaui $0,4\,\text{rad/s}$ → hasil: $I_{s,\min} = 0{,}00637\,\text{kg}\cdot\text{m}^2$, $R_{\min} = 9{,}31\,\text{cm}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemeriksaan kekuatan tegangan sentrifugal material rotor belum dimasukkan.</p>
   <h4>Keterkaitan</h4>
@@ -1676,7 +1676,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Berlaku untuk $0^\circ \lt \theta \lt 90^\circ$ ($\cos\theta \gt 0$): $\Omega_{p1,2} = \frac{I_s\omega_s \pm \sqrt{(I_s\omega_s)^2 - 4 I_t mg\ell \cos\theta}}{2 I_t \cos\theta}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $I_s = 6\times 10^{-4}$, $I_t = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,3\,\text{kg}$, $\ell=0,05\,\text{m}$, dan $\theta=45^\circ$, hitung $\omega_{s,\min}$ dan cari kedua akar ketika $\omega_s = 2\omega_{s,\min}$.</p>
+  <p>Untuk $I_s = 6\times 10^{-4}$, $I_t = 4\times 10^{-4}\,\text{kg}\cdot\text{m}^2$, $m=0,3\,\text{kg}$, $\ell=0,05\,\text{m}$, dan $\theta=45^\circ$, hitung $\omega_{s,\min}$ dan cari kedua akar ketika $\omega_s = 2\omega_{s,\min}$ → hasil: $\omega_{s,\min} = 21{,}5\,\text{rad/s}$; pada $2\omega_{s,\min}$, $\Omega_{p1} \approx 11{,}8\,\text{rad/s}$, $\Omega_{p2} \approx 164{,}6\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi kontak titik sempurna tanpa gesekan slip ujung gasing.</p>
   <h4>Keterkaitan</h4>
@@ -1698,7 +1698,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan prosedur tiga langkah Bab 5.C untuk setiap kendaraan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kapal memiliki turbin $H_s = 3,6\times 10^5\,\text{N}\cdot\text{m}\cdot\text{s}$ berputar searah jarum jam dari buritan. Hitung $M_{g,\max}$ dan arah belok haluan saat bagian haluan sedang turun tercepat dengan $\phi_0 = 5^\circ$ dan $T = 10\,\text{s}$.</p>
+  <p>Sebuah kapal memiliki turbin $H_s = 3,6\times 10^5\,\text{N}\cdot\text{m}\cdot\text{s}$ berputar searah jarum jam dari buritan. Hitung $M_{g,\max}$ dan arah belok haluan saat bagian haluan sedang turun tercepat dengan $\phi_0 = 5^\circ$ dan $T = 10\,\text{s}$ → hasil: $M_{g,\max} = 19{,}74\,\text{kN}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan idealisasi kaku pengantar dari Bab 6–8.</p>
   <h4>Keterkaitan</h4>
@@ -1720,7 +1720,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek batas asimtotik: jika $\omega_s$ digandakan, pastikan $\Omega_p$ turun menjadi separuh dan $M_g$ (presesi paksa) naik dua kali lipat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Periksa hasil seorang mahasiswa yang melaporkan laju presesi gasing meja sebesar $450\,\text{rad/s}$ ketika $\omega_s = 100\,\text{rad/s}$. Jelaskan mengapa angka tersebut langsung mencurigakan.</p>
+  <p>Periksa hasil seorang mahasiswa yang melaporkan laju presesi gasing meja sebesar $450\,\text{rad/s}$ ketika $\omega_s = 100\,\text{rad/s}$. Jelaskan mengapa angka tersebut langsung mencurigakan → hasil: $\Omega_p = 450 \gt \omega_s = 100\,\text{rad/s}$ ($4{,}5\times$), melanggar asumsi giroskop cepat.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan simulasi numerik untuk sistem non-linier.</p>
   <h4>Keterkaitan</h4>
@@ -1748,7 +1748,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada $\theta = \pi/2$, variasi $d\psi$ dan $d\phi$ hanya menggerakkan sumbu yang sama ($\psi + \phi$ atau $\psi - \phi$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rakit urutan rotasi $(0^\circ, 90^\circ, 30^\circ)$ dan $(20^\circ, 90^\circ, 10^\circ)$ pada sketsa tiga sumbu dan buktikan kedua konfigurasi menghasilkan orientasi akhir yang sama.</p>
+  <p>Rakit urutan rotasi $(0^\circ, 90^\circ, 30^\circ)$ dan $(20^\circ, 90^\circ, 10^\circ)$ pada sketsa tiga sumbu dan buktikan kedua konfigurasi menghasilkan orientasi akhir yang sama → hasil: kedua urutan menghasilkan sudut total roll-yaw identik ($30^\circ$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan mekanisme gimbal keempat (redundant gimbal) secara terperinci.</p>
   <h4>Keterkaitan</h4>
@@ -1770,7 +1770,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\det\begin{bmatrix} -\sin\theta & 0 & 1 \\ \cos\theta\sin\phi & \cos\phi & 0 \\ \cos\theta\cos\phi & -\sin\phi & 0 \end{bmatrix} = \cos\theta$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung kecepatan sudut putar gimbal luar $\dot{\psi}$ yang dibutuhkan untuk mengikuti laju yaw kecil $0,1\,\text{rad/s}$ ketika sudut pitch $\theta = 85^\circ$ lalu bandingkan saat $\theta = 89,9^\circ$.</p>
+  <p>Hitung kecepatan sudut putar gimbal luar $\dot{\psi}$ yang dibutuhkan untuk mengikuti laju yaw kecil $0,1\,\text{rad/s}$ ketika sudut pitch $\theta = 85^\circ$ lalu bandingkan saat $\theta = 89,9^\circ$ → hasil: $\theta=85^\circ \implies \dot{\psi} \approx 1{,}15\,\text{rad/s}$; $\theta=89{,}9^\circ \implies \dot{\psi} \approx 57{,}3\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan urutan rotasi 3-2-1 standar penerbangan; urutan lain seperti 3-1-3 mengalami singularitas di $\theta = 0^\circ, 180^\circ$.</p>
   <h4>Keterkaitan</h4>
@@ -1792,7 +1792,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika torsi inersia gimbal $I_g \ddot{\psi} \gt  M_{\text{izin}}$, orientasi rotor melenceng secara mendadak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan mengapa pesawat aerobatik memasang sakelar pengunci (caging mechanism) pada giroskop mekanis sebelum melakukan manuver looping vertikal.</p>
+  <p>Jelaskan mengapa pesawat aerobatik memasang sakelar pengunci (caging mechanism) pada giroskop mekanis sebelum melakukan manuver looping vertikal → Contoh angka: $I_g\ddot{\psi}=5{,}0\,\text{N}\cdot\text{m} \gt M_{\text{izin}}=2{,}0\,\text{N}\cdot\text{m}$ → hasil: memicu *tumbling* tanpa *caging mechanism*.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya aspek mekanis instrumen; tidak masuk ke sistem AHRS/INS digital.</p>
   <h4>Keterkaitan</h4>
@@ -1814,7 +1814,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Representasi quaternion memiliki 4 parameter dengan 1 kendala satuan, bebas dari singularitas koordinat di seluruh ruang rotasi $SO(3)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebutkan satu alasan mekanis mengapa pesawat luar angkasa lama (seperti modul Apollo) tetap menambahkan cincin gimbal keempat meskipun komputer pemandu menggunakan aljabar bebas singularitas.</p>
+  <p>Sebutkan satu alasan mekanis mengapa pesawat luar angkasa lama (seperti modul Apollo) tetap menambahkan cincin gimbal keempat meskipun komputer pemandu menggunakan aljabar bebas singularitas → Contoh angka: Euler ($3$ parameter, singular di $\pm 90^\circ$) vs quaternion ($4$ parameter, $|q|=1$) → hasil: bebas singularitas perangkat lunak.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya memperkenalkan konsep quaternion tanpa menurunkan perkalian quaternion penuh.</p>
   <h4>Keterkaitan</h4>
@@ -1836,7 +1836,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan rancangan praktis: batasi sudut pitch operasional minimal $10^\circ\text{–}15^\circ$ dari titik singular.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu dudukan antena kapal 2-sumbu (azimuth-elevation) melacak satelit tepat di atas kepala (elevasi $90^\circ$). Jelaskan mengapa motor azimuth kewalahan ketika kapal bergeser sedikit melintasi zenit.</p>
+  <p>Suatu dudukan antena kapal 2-sumbu (azimuth-elevation) melacak satelit tepat di atas kepala (elevasi $90^\circ$). Jelaskan mengapa motor azimuth kewalahan ketika kapal bergeser sedikit melintasi zenit → Contoh angka: elevasi $89^\circ$ dengan laju lintas $0{,}05\,\text{rad/s}$ menuntut azimuth $2{,}86\,\text{rad/s}$ → hasil: jaga margin $10^\circ\text{–}15^\circ$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada pencegahan kinematis tingkat pengantar.</p>
   <h4>Keterkaitan</h4>
@@ -1864,7 +1864,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Omega_b = \frac{I_s - I_t}{I_t} \omega_3$; solusi: $\omega_1 = \omega_{12}\cos(\Omega_b t)$, $\omega_2 = \omega_{12}\sin(\Omega_b t)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah cakram dilempar ke udara bebas ($I_s = 2 I_t$) dengan $\omega_3 = 10\,\text{rad/s}$ dan sedikit goyang awal $\omega_{12} = 1\,\text{rad/s}$. Hitung laju presesi vektor $\boldsymbol{\omega}$ relatif terhadap cakram.</p>
+  <p>Sebuah cakram dilempar ke udara bebas ($I_s = 2 I_t$) dengan $\omega_3 = 10\,\text{rad/s}$ dan sedikit goyang awal $\omega_{12} = 1\,\text{rad/s}$. Hitung laju presesi vektor $\boldsymbol{\omega}$ relatif terhadap cakram → hasil: $\Omega_b = 10\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tingkat pengantar bebas gesekan udara; tidak membahas redaman aerodinamis maupun efek dissipasi internal.</p>
   <h4>Keterkaitan</h4>
@@ -1886,7 +1886,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\frac{d\mathbf{H}}{dt} = \mathbf{0} \implies$ laju presesi inersial $\dot{\psi} = \frac{H_O}{I_t} = \frac{I_s \omega_3}{I_t \cos\theta}$ (berlaku untuk $\theta \neq 90^\circ$, yakni $\cos\theta \neq 0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan sifat goyang sebuah piringan frisbee ($I_s/I_t \approx 1,9$) dengan bola rugby ($I_s/I_t \approx 0,4$) jika keduanya berputar dengan $\omega_3$ yang sama.</p>
+  <p>Bandingkan sifat goyang sebuah piringan frisbee ($I_s/I_t \approx 1,9$) dengan bola rugby ($I_s/I_t \approx 0,4$) jika keduanya berputar dengan $\omega_3$ yang sama → hasil: frisbee (*oblate*, *retrograde*); bola rugby (*prolate*, *direct*).</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas konseptual dan aljabar sederhana; mengabaikan gaya angkat udara pada frisbee.</p>
   <h4>Keterkaitan</h4>
@@ -1908,7 +1908,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\tan\beta = \frac{\omega_{12}}{\omega_3}, \qquad \tan\theta = \frac{I_t \omega_{12}}{I_s \omega_3} = \frac{I_t}{I_s}\tan\beta$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk bola rugby dengan $I_s/I_t = 0,4$ dan $\beta = 20^\circ$, hitung sudut $\theta$ antara sumbu panjang bola dan vektor momentum sudut tetap $\mathbf{H}$.</p>
+  <p>Untuk bola rugby dengan $I_s/I_t = 0,4$ dan $\beta = 20^\circ$, hitung sudut $\theta$ antara sumbu panjang bola dan vektor momentum sudut tetap $\mathbf{H}$ → hasil: $\theta = 42{,}30^\circ$.</p>
   <h4>Batas Cakupan</h4>
   <p>Visualisasi geometris pengantar; animasi digital tidak disertakan.</p>
   <h4>Keterkaitan</h4>
@@ -1930,7 +1930,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada $H = \text{konstan}$, energi minimum dicapai saat seluruh $H$ berada pada sumbu dengan $I = I_{\max}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah balok tipis memiliki $I_1 \lt  I_2 \lt  I_3$. Jelaskan mengapa putaran murni pada sumbu $I_1$ dan $I_3$ stabil tanpa disipasi, tetapi bila ada gesekan internal hanya sumbu $I_3$ yang bertahan.</p>
+  <p>Sebuah balok tipis memiliki $I_1 \lt  I_2 \lt  I_3$. Jelaskan mengapa putaran murni pada sumbu $I_1$ dan $I_3$ stabil tanpa disipasi, tetapi bila ada gesekan internal hanya sumbu $I_3$ yang bertahan → Contoh angka: $H=10, I_1=1, I_2=2, I_3=4$ → hasil: $T_1=50, T_2=25, T_3=12{,}5\,\text{J}$ (sumbu $I_3$ paling stabil).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya ringkasan kualitatif aturan sumbu utama (teorema raket tenis disebut sekilas tanpa pembuktian panjang).</p>
   <h4>Keterkaitan</h4>
@@ -1952,7 +1952,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$T_E = \frac{I_t}{I_s - I_t} T_{\text{spin}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung periode presesi bebas Euler sebuah cakram bumi-model jika $T_{\text{spin}} = 1\,\text{hari}$ dan $(I_s - I_t)/I_t = 0,00328$, lalu jelaskan secara singkat mengapa periode pengamatan lebih panjang.</p>
+  <p>Hitung periode presesi bebas Euler sebuah cakram bumi-model jika $T_{\text{spin}} = 1\,\text{hari}$ dan $(I_s - I_t)/I_t = 0,00328$, lalu jelaskan secara singkat mengapa periode pengamatan lebih panjang → hasil: $T_E = 304{,}9\,\text{hari}$ (elastisitas memperpanjangnya ke $\approx 433\,\text{hari}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas geofisika atmosfer atau hidrodinamika samudra secara mendalam.</p>
   <h4>Keterkaitan</h4>
@@ -1980,7 +1980,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$I_{\text{bodi}}\ddot{\theta} - mgh\theta = -H_s \dot{\alpha}\cos\alpha$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu bodi tegak bermassa $15\,\text{kg}$ ($h=0,40\,\text{m}$) miring $5^\circ$ dari vertikal. Hitung laju putar gimbal $\dot{\alpha}$ sesaat yang diperlukan agar CMG dengan $H_s = 12\,\text{N}\cdot\text{m}\cdot\text{s}$ tepat menyeimbangkan torsi gravitasi.</p>
+  <p>Suatu bodi tegak bermassa $15\,\text{kg}$ ($h=0,40\,\text{m}$) miring $5^\circ$ dari vertikal. Hitung laju putar gimbal $\dot{\alpha}$ sesaat yang diperlukan agar CMG dengan $H_s = 12\,\text{N}\cdot\text{m}\cdot\text{s}$ tepat menyeimbangkan torsi gravitasi → hasil: $\dot{\alpha} = 0{,}427\,\text{rad/s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan pengantar satu sumbu; desain kontroler PID/LQR penuh berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
@@ -2002,7 +2002,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rasio penguatan torsi: $\frac{T_{cmg}}{T_{rw}} = \frac{\omega_s \dot{\alpha}}{\dot{\omega}_s}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan torsi yang dihasilkan rotor $I_s = 0,05\,\text{kg}\cdot\text{m}^2$ apabila (a) dipercepat $\dot{\omega}_s = 20\,\text{rad/s}^2$ (reaction wheel) vs (b) berputar $3000\,\text{rpm}$ dan gimbal diputar $\dot{\alpha} = 1,5\,\text{rad/s}$ (CMG).</p>
+  <p>Bandingkan torsi yang dihasilkan rotor $I_s = 0,05\,\text{kg}\cdot\text{m}^2$ apabila (a) dipercepat $\dot{\omega}_s = 20\,\text{rad/s}^2$ (reaction wheel) vs (b) berputar $3000\,\text{rpm}$ dan gimbal diputar $\dot{\alpha} = 1,5\,\text{rad/s}$ (CMG) → hasil: (a) $T_{rw} = 1{,}0\,\text{N}\cdot\text{m}$; (b) $T_{cmg} = 23{,}56\,\text{N}\cdot\text{m}$ (penguatan $23{,}6\times$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kejenuhan momentum (momentum desaturation) satelit ruang angkasa.</p>
   <h4>Keterkaitan</h4>
@@ -2024,7 +2024,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$T_{\text{roll}} = 2 H_s \dot{\alpha}\cos\alpha, \qquad T_{\text{yaw}} = H_s\dot{\alpha}\sin\alpha - H_s\dot{\alpha}\sin\alpha = 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung torsi guling maksimum dan rentang sudut $\alpha$ efektif untuk pasangan CMG ganda ($H_s = 8\,\text{N}\cdot\text{m}\cdot\text{s}$ tiap unit, $\dot{\alpha}=2\,\text{rad/s}$) bila efisiensi torsi minimal harus $70\%$.</p>
+  <p>Hitung torsi guling maksimum dan rentang sudut $\alpha$ efektif untuk pasangan CMG ganda ($H_s = 8\,\text{N}\cdot\text{m}\cdot\text{s}$ tiap unit, $\dot{\alpha}=2\,\text{rad/s}$) bila efisiensi torsi minimal harus $70\%$ → hasil: $T_{\text{roll},\max} = 32\,\text{N}\cdot\text{m}$; efisiensi $\ge 70\%$ untuk $|\alpha| \le 45{,}6^\circ$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya analisis kinematika momen statis-sesaat tanpa merancang rangkaian roda gigi sinkronisasinya.</p>
   <h4>Keterkaitan</h4>
@@ -2046,7 +2046,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$t_{\text{sat}} \approx \frac{H_s \sin\alpha_{\max}}{M_{\text{dist}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kendaraan uji dengan satu CMG ($H_s = 25\,\text{N}\cdot\text{m}\cdot\text{s}$, batas $\alpha_{\max}=60^\circ$) dihantam angin samping konstan yang menghasilkan momen guling $M_{\text{dist}} = 10\,\text{N}\cdot\text{m}$. Estimasi waktu sebelum gimbal jenuh.</p>
+  <p>Sebuah kendaraan uji dengan satu CMG ($H_s = 25\,\text{N}\cdot\text{m}\cdot\text{s}$, batas $\alpha_{\max}=60^\circ$) dihantam angin samping konstan yang menghasilkan momen guling $M_{\text{dist}} = 10\,\text{N}\cdot\text{m}$. Estimasi waktu sebelum gimbal jenuh → hasil: $t_{\text{sat}} = 2{,}17\,\text{s}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis sederhana untuk beban langkah konstan (step disturbance).</p>
   <h4>Keterkaitan</h4>
@@ -2068,7 +2068,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kelayakan praktis menuntut energi kinetik dan beban bantalan $F_g$ tetap wajar terhadap bobot kendaraan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun tiga alasan teknik mengapa sepeda konvensional lebih efisien menggunakan geometri kemudi/trail dibandingkan membawa CMG internal.</p>
+  <p>Susun tiga alasan teknik mengapa sepeda konvensional lebih efisien menggunakan geometri kemudi/trail dibandingkan membawa CMG internal → Contoh angka: CMG $m_r=25\,\text{kg}$ pada motor $125\,\text{kg}$ → hasil: rasio bobot $20\%$.</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas penutup aplikasi; tidak membahas pemrograman mikrokontroler maupun sistem kontrol adaptif.</p>
   <h4>Keterkaitan</h4>
@@ -2096,7 +2096,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$M_{g,\text{flywheel}} = I_s \omega_s \sqrt{\Omega_{\text{pitch}}^2 + \Omega_{\text{roll}}^2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah flywheel penyimpan energi poros vertikal ($I_s = 2,0\,\text{kg}\cdot\text{m}^2$, $15.000\,\text{rpm}$) dipasang di bus yang mengalami pitching $0,2\,\text{rad/s}$. Hitung kopel giroskopik yang wajib dipikul rangka gimbalnya.</p>
+  <p>Sebuah flywheel penyimpan energi poros vertikal ($I_s = 2,0\,\text{kg}\cdot\text{m}^2$, $15.000\,\text{rpm}$) dipasang di bus yang mengalami pitching $0,2\,\text{rad/s}$. Hitung kopel giroskopik yang wajib dipikul rangka gimbalnya → hasil: $M_g = 628{,}3\,\text{N}\cdot\text{m}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Sekilas terapan sebagai jembatan ke perancangan bantalan di Bab 10.B.</p>
   <h4>Keterkaitan</h4>
@@ -2118,7 +2118,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Asumsi rotor kaku memadai bila $r = \frac{\omega_s}{\omega_{cr,1}} \le 0,7$ (sesuai klasifikasi praktis ISO 21940-11 untuk rotor kaku).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah poros turbin memiliki frekuensi pribadi lentur pertama $f_{cr,1} = 110\,\text{Hz}$. Tentukan batas kecepatan putar maksimum (rpm) agar model giroskop kaku masih aman dipakai.</p>
+  <p>Sebuah poros turbin memiliki frekuensi pribadi lentur pertama $f_{cr,1} = 110\,\text{Hz}$. Tentukan batas kecepatan putar maksimum (rpm) agar model giroskop kaku masih aman dipakai → hasil: $N_{\max} = 4620\,\text{rpm}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya indikator batas keabsahan model; tidak menghitung modus getar ke-2 atau ke-3.</p>
   <h4>Keterkaitan</h4>
@@ -2140,7 +2140,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk rotor kaku ideal $\Delta R / R \approx 0$ sehingga $I_s$ dianggap konstan di sepanjang rentang putaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Identifikasi tiga jenis mesin berputar nyata (misalnya pompa air rumah tangga, roda gila baja tebal, turbin gas pesawat) yang masing-masing paling cocok memakai model kaku atau model lentur.</p>
+  <p>Identifikasi tiga jenis mesin berputar nyata (misalnya pompa air rumah tangga, roda gila baja tebal, turbin gas pesawat) yang masing-masing paling cocok memakai model kaku atau model lentur → Contoh angka: $\Delta R/R = 0{,}1\% \implies I_s$ berubah $0{,}2\%$ → hasil: pompa dan roda gila tebal cocok model kaku, turbin gas superkritis wajib model lentur.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengantar kualitatif sebagai penanda batas disiplin buku pengantar.</p>
   <h4>Keterkaitan</h4>
@@ -2162,7 +2162,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\Delta\theta_{\max} = \frac{M_g}{k_{\text{mount}}} \le \frac{\delta_{\text{tip}}}{R_{\text{tip}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung kekakuan sudut minimum dudukan $k_{\text{mount}}$ agar kopel $M_g = 400\,\text{N}\cdot\text{m}$ tidak menimbulkan simpangan sudut lebih dari $0,002\,\text{rad}$.</p>
+  <p>Hitung kekakuan sudut minimum dudukan $k_{\text{mount}}$ agar kopel $M_g = 400\,\text{N}\cdot\text{m}$ tidak menimbulkan simpangan sudut lebih dari $0,002\,\text{rad}$ → hasil: $k_{\text{mount}} \ge 2{,}0\times 10^5\,\text{N}\cdot\text{m/rad}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi peredam squeeze-film damper.</p>
   <h4>Keterkaitan</h4>
@@ -2184,7 +2184,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi kesiapan akhir: pembaca tuntas bila menguasai $\mathbf{M} = \boldsymbol{\Omega}_p \times \mathbf{H}_s$, aturan arah tangan kanan, perhitungan $F_g = M_g/L$, serta kesadaran batas $\omega_s \lt  0,7\,\omega_{cr,1}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pilih satu jalur lanjutan sesuai kebutuhan proyek Anda dan susun daftar tiga bab dari buku ini yang menjadi prasyarat terpenting bagi jalur tersebut.</p>
+  <p>Pilih satu jalur lanjutan sesuai kebutuhan proyek Anda dan susun daftar tiga bab dari buku ini yang menjadi prasyarat terpenting bagi jalur tersebut → Contoh verifikasi: pada $r = 0{,}5\,\omega_{cr,1}$ → hasil: jalur Rotordynamics memerlukan Bab 5, 10, dan 12.</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup buku; tidak menambahkan materi teknis baru di luar batas cakupan.</p>
   <h4>Keterkaitan</h4>
