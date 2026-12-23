@@ -1,5793 +1,3190 @@
 <h1>Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas</h1>
 
+<h2>Identitas Buku 74</h2>
+<ul>
+  <li><strong>Bidang:</strong> 02. Teknik Mesin</li>
+  <li><strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal</li>
+  <li><strong>Rumpun:</strong> Tribologi dan Pelumasan</li>
+  <li><strong>Struktur:</strong> 20 bab, 102 subbab</li>
+  <li><strong>Pembaca sasaran:</strong> Mahasiswa teknik mesin, teknisi perawatan, dan insinyur keandalan pemula.</li>
+</ul>
+
 <h2>Daftar Bab Buku 74</h2>
-
-<p><strong>Batas Cakupan:</strong> Sifat minyak pelumas: viskositas kinematik dan dinamik, indeks viskositas (VI), flash point, pour point, densitas; bilangan asam (TAN) dan bilangan basa (TBN); minyak mineral vs sintetik (pengantar); aditif (anti-wear, extreme pressure/EP, deterjen, dispersant, antioksidan, inhibitor korosi, VI improver, anti-foam); klasifikasi ISO VG, SAE, API. Uji minyak bekas dan interpretasi tren logam aus ada di Buku 78 (Konstruksi dan Perancangan Mekanikal); diagnosis lapangan dan pemilihan pelumas ada di Buku 81 (Konstruksi dan Perancangan Mekanikal). TIDAK membahas analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini).</p>
+<p><strong>Batas Cakupan:</strong> Sifat fisik dan kimia pelumas cair (viskositas kinematik dan dinamik, indeks viskositas/VI, flash point, pour point, densitas, TAN, TBN), pengantar base oil mineral vs sintetik (API Group I–V), fungsi aditif (AW/ZDDP, EP, deterjen, dispersan, antioksidan, inhibitor korosi, VII, anti-foam, PPD), serta klasifikasi resmi (ISO 3448/ISO VG, SAE J300, API/ACEA/JASO/DIN). Kurva Stribeck dibahas di Buku 73; gemuk (grease), thickener, dan NLGI di Buku 75; hidrodinamik/EHD di Buku 76; uji minyak bekas di Buku 78; serta diagnosis lapangan di Buku 81.</p>
 
 <details>
-<summary><h2>Bab 1: Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas; Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas; Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas; Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil viskositas Kinematik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: margin terhadap beban puncak, syarat diterima atau ditolak, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas diambil kasus yang memuat viskositas Kinematik, lalu viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data viskositas Kinematik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Ke depan, hasilnya diteruskan ke "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 1: Viskositas Kinematik dan Dinamik pada Lembar Data Pelumas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun fondasi besaran tahanan alir pelumas cair—viskositas dinamik dan kinematik—beserta konversi satuan SI, CGS, dan suhu uji standar tanpa mengulang penurunan persamaan Reynolds di Buku 76.</p>
 
   <details>
-  <summary><h3>B. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Definisi Tegangan Geser dan Viskositas Dinamik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan rasio tegangan geser terhadap laju geser fluida Newtonian serta satuannya (Pa·s, mPa·s, cP) — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai viskositas Kinematik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menerapkan konsep definisi tegangan geser dan viskositas dinamik ketika meninjau spesifikasi teknis sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: keausan berlebih, panas berlebih, keausan berlebih</li>
+    <li>Identifikasi parameter definisi tegangan geser dan viskositas dinamik sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Terminologi inti: Menjelaskan rasio tegangan geser terhadap laju geser fluida Newtonian serta satuannya (Pa·s, mPa·s, cP). Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi definisi tegangan geser dan viskositas dinamik.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (0,04002 Pa·s (40,02 mPa·s atau 40,02 cP)).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas diambil kasus yang memuat viskositas Kinematik, lalu viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data viskositas Kinematik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> ISO VG 46 memiliki ρ = 870 kg/m³ dan ν = 46 mm²/s pada 40 °C; hitung η = ρ·ν·10⁻⁶. Hasil: 0,04002 Pa·s (40,02 mPa·s atau 40,02 cP) (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Hitung η untuk oli dengan ρ = 885 kg/m³ dan ν = 68 mm²/s pada 40 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perilaku fluida non-Newtonian polimer kompleks yang diulas sekilas di Bab 8. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Pada akhir subbab, pembaca sanggup membedakan viskositas Kinematik dari dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, kode seri katalog, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas yang memuat viskositas Kinematik: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada viskositas Kinematik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil viskositas Kinematik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: sumber selisih utama, nama pemeriksa dan tanggal, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus viskositas Kinematik dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data viskositas Kinematik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan uraian Bab 1 (Viskositas Kinematik dan Dinamik pada Lembar Data Pelumas) menuju Dasar bagi Bab 2 (VI) dan Bab 9 (ISO VG).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk definisi tegangan geser dan viskositas dinamik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Viskositas Kinematik dan Hubungannya dengan Densitas</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan ν = η/ρ yang diukur dengan viskometer kapiler dari η yang relevan untuk gaya geser langsung — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok viskositas Kinematik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Dapat mengaudit data lapangan terkait viskositas kinematik dan hubungannya dengan densitas berlandaskan pedoman Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, daftar periksa satu halaman, jejak kesalahan pada angka lain</li>
+    <li>Pembacaan indikator viskositas kinematik dan hubungannya dengan densitas pada TDS.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batasan makna: Membedakan ν = η/ρ yang diukur dengan viskometer kapiler dari η yang relevan untuk gaya geser langsung. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk viskositas kinematik dan hubungannya dengan densitas.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Bhushan (2013).</li>
+    <li>(3) Catat implikasi langsung (67,05 mm²/s (cSt)).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus viskositas Kinematik dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data viskositas Kinematik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Jika η = 0,058 Pa·s dan ρ = 865 kg/m³, hitung ν dalam mm²/s (cSt). Hasil: 67,05 mm²/s (cSt) (Bhushan (2013)). <strong>Latihan:</strong> Sebuah sampel pelumas menunjukkan ν = 100 cSt dan ρ = 890 kg/m³; tentukan η dalam mPa·s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penurunan rumus Poiseuille penuh berada di luar cakupan cetak biru sifat pelumas ini. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Menyambung alur Bab 1 (Viskositas Kinematik dan Dinamik pada Lembar Data Pelumas) serta berkaitan dengan Mendasari prosedur ASTM D445 pada subbab C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah mencampur satuan lama dan SI saat menghitung viskositas kinematik dan hubungannya dengan densitas.</p>
   </details>
 
   <details>
-  <summary><h3>F. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Pengukuran Laboratorium dengan ASTM D445 dan ISO 3104</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan prinsip waktu alir gravitasi pada tabung kapiler kaca terkalibrasi pada 40 °C dan 100 °C — acuan ASTM D445 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil viskositas Kinematik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menerapkan konsep pengukuran laboratorium dengan astm d445 dan iso 3104 ketika meninjau spesifikasi teknis sesuai ASTM D445 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, kemudahan pasang dan ganti, margin keamanan terpilih</li>
+    <li>Identifikasi parameter pengukuran laboratorium dengan astm d445 dan iso 3104 sesuai ASTM D445 (2024).</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rujukan istilah: Menguraikan prinsip waktu alir gravitasi pada tabung kapiler kaca terkalibrasi pada 40 °C dan 100 °C. Hindari pencampuran satuan lama dan SI menurut ASTM D445 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di pengukuran laboratorium dengan astm d445 dan iso 3104.</li>
+    <li>(2) Terapkan kriteria klasifikasi ASTM D445 (2024).</li>
+    <li>(3) Periksa margin keamanan terhadap target (46,1 mm²/s (masuk rentang ISO VG 46: 41,4–50,6 mm²/s)).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas diambil kasus yang memuat viskositas Kinematik, lalu viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data viskositas Kinematik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Waktu alir t = 230,5 s dengan konstanta kapiler C = 0,200 mm²/s² menghasilkan ν = C·t. Hasil: 46,1 mm²/s (masuk rentang ISO VG 46: 41,4–50,6 mm²/s) (ASTM D445 (2024)). <strong>Latihan:</strong> Hitung ν bila konstanta kapiler 0,150 mm²/s² dan waktu alir tercatat 452,0 s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup viskometer CCS/MRV suhu dingin yang dikhususkan pada Bab 10. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaitkan uraian Bab 1 (Viskositas Kinematik dan Dinamik pada Lembar Data Pelumas) menuju Terhubung ke klasifikasi ISO 3448 di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai pengukuran laboratorium dengan astm d445 dan iso 3104 tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>G. Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Konversi Satuan SI, CGS, dan SUS pada Lembar Data Lama</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kesalahan fatal akibat pencampuran centiStokes (cSt), centiPoise (cP), dan Saybolt Universal Seconds (SUS) — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Pada akhir subbab, pembaca sanggup membedakan viskositas Kinematik dari dinamik serta Satuannya pada Lembar Data Pelumas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas.</p>
-
+  <p>Dapat mengaudit data lapangan terkait konversi satuan si, cgs, dan sus pada lembar data lama berlandaskan pedoman Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk viskositas Kinematik</li>
-    <li>Pokok dinamik serta Satuannya pada Lembar Data Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: gaya tangensial (N), putaran poros (rpm), kekasaran permukaan Ra (µm)</li>
+    <li>Pembacaan indikator konversi satuan si, cgs, dan sus pada lembar data lama pada TDS.</li>
+    <li>Standar acuan dan syarat kondisi Hutchings &amp; Shipway (2017).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — viskositas Kinematik; dinamik serta Satuannya pada Lembar Data Pelumas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Terminologi inti: Menghindari kesalahan fatal akibat pencampuran centiStokes (cSt), centiPoise (cP), dan Saybolt Universal Seconds (SUS). Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi konversi satuan si, cgs, dan sus pada lembar data lama.</li>
+    <li>(2) Terapkan prosedur verifikasi Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Uji logika hasil (Selisih faktor densitas 0,87 menghasilkan 40,02 cP, bukan 46 cP).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus viskositas Kinematik dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data viskositas Kinematik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Konversi 1 cSt = 1 mm²/s dan 1 cP = 1 mPa·s; oli 46 cSt pada 40 °C tidak sama dengan 46 cP. Hasil: Selisih faktor densitas 0,87 menghasilkan 40,02 cP, bukan 46 cP (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Konversikan 220 cSt (ρ = 895 kg/m³) ke satuan Pa·s dan cP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tabel SUS historis hanya dipakai sebagai referensi bacaan katalog lama. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas untuk dipakai pada bab berikutnya, "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil viskositas Kinematik dan Dinamik serta Satuannya pada Lembar Data Pelumas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <p>Menyambung alur Bab 1 (Viskositas Kinematik dan Dinamik pada Lembar Data Pelumas) serta berkaitan dengan Prasyarat membaca lembar data tiga merek di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk konversi satuan si, cgs, dan sus pada lembar data lama.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Pengaruh Tekanan terhadap Viskositas (Pengantar Barus)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan kenaikan eksponensial viskositas akibat tekanan kontak tinggi pada roda gigi dan bantalan gelinding — acuan Hamrock, Schmid, &amp; Jacobson (2004).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan konsep pengaruh tekanan terhadap viskositas (pengantar barus) ketika meninjau spesifikasi teknis sesuai Hamrock, Schmid, &amp; Jacobson (2004).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi parameter pengaruh tekanan terhadap viskositas (pengantar barus) sesuai Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batasan makna: Memperkenalkan kenaikan eksponensial viskositas akibat tekanan kontak tinggi pada roda gigi dan bantalan gelinding. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Hamrock, Schmid, &amp; Jacobson (2004).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk pengaruh tekanan terhadap viskositas (pengantar barus).</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>(3) Catat implikasi langsung (η ≈ η₀·exp(α·p) = 0,04·exp(2,0) ≈ 0,296 Pa·s (naik 7,4 kali)).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Dengan η₀ = 0,04 Pa·s dan koefisien tekanan-viskositas α = 2,0×10⁻⁸ Pa⁻¹, pada p = 0,1 GPa. Hasil: η ≈ η₀·exp(α·p) = 0,04·exp(2,0) ≈ 0,296 Pa·s (naik 7,4 kali) (Hamrock, Schmid, &amp; Jacobson (2004)). <strong>Latihan:</strong> Hitung kenaikan rasio η/η₀ pada p = 0,2 GPa dengan α = 1,8×10⁻⁸ Pa⁻¹.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan tebal film elasto-hidrodinamik (EHD) penuh merupakan ranah Buku 76. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan uraian Bab 1 (Viskositas Kinematik dan Dinamik pada Lembar Data Pelumas) menuju Menghubungkan sifat cairan dengan beban kontak tinggi di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung pengaruh tekanan terhadap viskositas (pengantar barus).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja; Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja; Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja; Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 2: Indeks Viskositas (VI) dan Perubahan terhadap Temperatur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan ketergantungan kuat viskositas minyak terhadap suhu dan bagaimana Indeks Viskositas (VI) kuantitatif membantu memilih pelumas untuk rentang temperatur kerja lebar.</p>
 
   <details>
-  <summary><h3>A. Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Konsep Penurunan Viskositas Saat Minyak Memanas</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pelemahan gaya antarmolekul cairan seiring kenaikan energi termal pada sistem sirkulasi — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indeks Viskositas (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguasai verifikasi parameter konsep penurunan viskositas saat minyak memanas dan membedakan kondisi berlaku menurut Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk indeks Viskositas (VI)</li>
-    <li>Pokok perubahan Viskositas terhadap Temperatur Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, rumus perkiraan kasar, toleransi selisih persen</li>
+    <li>Relevansi praktis konsep penurunan viskositas saat minyak memanas di sistem industri.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — indeks Viskositas (VI); perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Definisi operasional: Menjelaskan pelemahan gaya antarmolekul cairan seiring kenaikan energi termal pada sistem sirkulasi. Konteks uji selalu mengikuti Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi konsep penurunan viskositas saat minyak memanas.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Rasio penurunan sekitar 6,8 kali lipat dalam rentang 60 °C.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja yang memuat indeks Viskositas (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indeks Viskositas (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli hidrolik ISO VG 46 turun dari 46 cSt (40 °C) menjadi sekitar 6,8 cSt pada 100 °C. Hasil: Rasio penurunan sekitar 6,8 kali lipat dalam rentang 60 °C (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Bandingkan risiko film tipis jika suhu tangki hidrolik melonjak dari 50 °C ke 80 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model distribusi panas tangki dibahas pada buku sistem hidrolik terpisah. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Ke depan, hasilnya diteruskan ke "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 2 (Indeks Viskositas (VI) dan Perubahan terhadap Temperatur); terhubung ke Melanjutkan besaran ν dari Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (bilangan Sommerfeld menandai titik kerja bantalan luncur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan konsep penurunan viskositas saat minyak memanas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Prosedur Perhitungan Indeks Viskositas ASTM D2270</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan metode perbandingan U (viskositas oli uji 40 °C) terhadap oli referensi L (VI=0) dan H (VI=100) yang sama-sama diukur di 100 °C — acuan ASTM D2270 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Pada akhir subbab, pembaca sanggup membedakan indeks Viskositas (VI) dari perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja.</p>
-
+  <p>Mampu mengintegrasikan prosedur perhitungan indeks viskositas astm d2270 ke dalam keputusan pemilihan minyak merujuk ASTM D2270 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk indeks Viskositas (VI)</li>
-    <li>Pokok perubahan Viskositas terhadap Temperatur Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, pembacaan alat ukur, koreksi setempat yang sah</li>
+    <li>Evaluasi mutu awal terkait prosedur perhitungan indeks viskositas astm d2270.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — indeks Viskositas (VI); perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Acuan istilah: Mengenalkan metode perbandingan U (viskositas oli uji 40 °C) terhadap oli referensi L (VI=0) dan H (VI=100) yang sama-sama diukur di 100 °C. Pengelompokan besaran mengikuti konvensi ASTM D2270 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk prosedur perhitungan indeks viskositas astm d2270.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar ASTM D2270 (2024).</li>
+    <li>(3) Simpulkan kelayakan operasi: VI = (45/50)×100 = 90.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja yang memuat indeks Viskositas (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indeks Viskositas (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Untuk L = 120 cSt, H = 70 cSt, dan U = 75 cSt (VI ≤ 100): VI = ((L−U)/(L−H))×100. Hasil: VI = (45/50)×100 = 90 (ASTM D2270 (2024)). <strong>Latihan:</strong> Hitung VI bila L = 140 cSt, H = 78 cSt, dan oli uji memiliki U = 84 cSt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode logaritmik khusus untuk VI di atas 100 dijelaskan secara konseptual di subbab C. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: konteks Bab 2 (Indeks Viskositas (VI) dan Perubahan terhadap Temperatur). Lanjutan: Dasar evaluasi stabilitas suhu pada Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva Stribeck memetakan gesekan terhadap eta U per W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengandalkan angka tunggal prosedur perhitungan indeks viskositas astm d2270 tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>C. Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Oli VI Tinggi (&gt;100) dan Rentang Aplikasi Ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan makna VI 95 (mineral konvensional), VI 120–140 (hydrocracked/PAO), dan VI 150+ (multigrade/ester) — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok indeks Viskositas (VI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai verifikasi parameter oli vi tinggi (&gt;100) dan rentang aplikasi ekstrem dan membedakan kondisi berlaku menurut Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk indeks Viskositas (VI)</li>
-    <li>Pokok perubahan Viskositas terhadap Temperatur Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, biaya dan ketersediaan, perbandingan antar-kandidat</li>
+    <li>Relevansi praktis oli vi tinggi (&gt;100) dan rentang aplikasi ekstrem di sistem industri.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (indeks Viskositas (VI); perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konsep dasar: Membedakan makna VI 95 (mineral konvensional), VI 120–140 (hydrocracked/PAO), dan VI 150+ (multigrade/ester). Pengukuran berpedoman pada definisi resmi Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung oli vi tinggi (&gt;100) dan rentang aplikasi ekstrem.</li>
+    <li>(2) Bandingkan nilai dengan batas Bhushan (2013).</li>
+    <li>(3) Rekam simpulan teknis: Penurunan viskositas start dingin hingga lebih rendah dari oli mineral sekelasnya.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja yang memuat indeks Viskositas (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indeks Viskositas (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli sintetik PAO dengan ν₁₀₀ = 8,2 cSt dan VI = 135 mempertahankan kekentalan start dingin jauh lebih baik. Hasil: Penurunan viskositas start dingin hingga lebih rendah dari oli mineral sekelasnya (Bhushan (2013)). <strong>Latihan:</strong> Tentukan apakah oli VI 95 atau VI 135 lebih cocok untuk mesin luar ruang bersuhu −10 °C hingga 95 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas kimia polimerisasi aditif VI improver secara sintetik. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 2 (Indeks Viskositas (VI) dan Perubahan terhadap Temperatur); terhubung ke Terhubung ke Bab 5 (mineral vs sintetik) dan Bab 8 (VII).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis oli vi tinggi (&gt;100) dan rentang aplikasi ekstrem.</p>
   </details>
 
   <details>
-  <summary><h3>D. Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Persamaan Walther dan Estimasi Viskositas pada Suhu Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan linierisasi log-log pada grafik viskositas-temperatur ASTM D341 untuk interpolasi antara 40 °C dan 100 °C — acuan Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indeks Viskositas (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengintegrasikan persamaan walther dan estimasi viskositas pada suhu kerja ke dalam keputusan pemilihan minyak merujuk Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk indeks Viskositas (VI)</li>
-    <li>Pokok perubahan Viskositas terhadap Temperatur Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), kekasaran permukaan Ra (µm), lebar muka (mm)</li>
+    <li>Evaluasi mutu awal terkait persamaan walther dan estimasi viskositas pada suhu kerja.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — indeks Viskositas (VI); perubahan Viskositas terhadap Temperatur Kerja: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Definisi operasional: Menjelaskan linierisasi log-log pada grafik viskositas-temperatur ASTM D341 untuk interpolasi antara 40 °C dan 100 °C. Konteks uji selalu mengikuti Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi persamaan walther dan estimasi viskositas pada suhu kerja.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>(3) Validasi kewajaran temuan: Estimasi berada di sekitar 19–22 cSt pada 60 °C.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja diambil kasus yang memuat indeks Viskositas (VI), lalu indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data indeks Viskositas (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Interpolasi dua titik (40 °C, 46 cSt) dan (100 °C, 6,8 cSt) untuk memperkirakan ν pada 60 °C. Hasil: Estimasi berada di sekitar 19–22 cSt pada 60 °C (Hamrock, Schmid, &amp; Jacobson (2004)). <strong>Latihan:</strong> Gunakan rasio tren untuk menaksir apakah oli tetap di atas 13 cSt (batas aman pompa) pada 70 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ekstrapolasi di bawah pour point atau di atas flash point tidak sahih. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: konteks Bab 2 (Indeks Viskositas (VI) dan Perubahan terhadap Temperatur). Lanjutan: Mendukung latihan pemilihan ISO VG pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan persamaan walther dan estimasi viskositas pada suhu kerja.</p>
   </details>
 
   <details>
-  <summary><h3>E. Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Pengaruh Penurunan VI terhadap Batas Rezim Pelumasan</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan jatuhnya viskositas panas dengan pergeseran titik operasi ke kiri pada kurva Stribeck (Buku 73) — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil indeks Viskositas (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguasai verifikasi parameter pengaruh penurunan vi terhadap batas rezim pelumasan dan membedakan kondisi berlaku menurut Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk indeks Viskositas (VI)</li>
-    <li>Pokok perubahan Viskositas terhadap Temperatur Kerja pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: beban kerja terukur, koefisien gesek permukaan kontak, pengaruh beban kejut</li>
+    <li>Relevansi praktis pengaruh penurunan vi terhadap batas rezim pelumasan di sistem industri.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — indeks Viskositas (VI); perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Acuan istilah: Mengaitkan jatuhnya viskositas panas dengan pergeseran titik operasi ke kiri pada kurva Stribeck (Buku 73). Pengelompokan besaran mengikuti konvensi Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk pengaruh penurunan vi terhadap batas rezim pelumasan.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Simpulkan kelayakan operasi: Margin hidrodinamik menyempit dan risiko kontak asperiti meningkat.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja yang memuat indeks Viskositas (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada indeks Viskositas (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Jika ν turun setengahnya pada putaran dan beban tetap, parameter Hersey η·N/p ikut turun 50%. Hasil: Margin hidrodinamik menyempit dan risiko kontak asperiti meningkat (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Identifikasi dua gejala awal di bantalan ketika oli mengalami penipisan termal berlebih.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis lengkap koefisien gesek Stribeck merujuk langsung ke Buku 73. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal indeks Viskositas (VI) dan Perubahan Viskositas terhadap Temperatur Kerja untuk dipakai pada bab berikutnya, "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 2 (Indeks Viskositas (VI) dan Perubahan terhadap Temperatur); terhubung ke Prasyarat studi kasus Bab 13 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal pengaruh penurunan vi terhadap batas rezim pelumasan tanpa konteks beban dan putaran mesin.</p>
   </details>
 
+  <details>
+  <summary><h3>F. Kesalahan Interpretasi VI pada Pemilihan Oli Industri</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan anggapan bahwa VI tinggi otomatis berarti kualitas anti-aus atau ketahanan oksidasi lebih baik — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengintegrasikan kesalahan interpretasi vi pada pemilihan oli industri ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi mutu awal terkait kesalahan interpretasi vi pada pemilihan oli industri.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep dasar: Meluruskan anggapan bahwa VI tinggi otomatis berarti kualitas anti-aus atau ketahanan oksidasi lebih baik. Pengukuran berpedoman pada definisi resmi Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung kesalahan interpretasi vi pada pemilihan oli industri.</li>
+    <li>(2) Bandingkan nilai dengan batas Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Rekam simpulan teknis: Kestabilan geser (shear stability) harus diverifikasi bersama angka VI.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Oli VG 46 VI 160 berbasis polimer geser-lemah dapat kehilangan viskositas permanen di pompa tekanan tinggi. Hasil: Kestabilan geser (shear stability) harus diverifikasi bersama angka VI (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Sebutkan dua kasus di mana oli mineral VI 95 justru memadai dan lebih ekonomis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji stabilitas geser KRL terperinci berada di luar pengantar ini. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: konteks Bab 2 (Indeks Viskositas (VI) dan Perubahan terhadap Temperatur). Lanjutan: Menutup Bab 2 sebelum sifat keselamatan dan densitas di Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis kesalahan interpretasi vi pada pemilihan oli industri.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas; Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas; Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas; Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Pada akhir subbab, pembaca sanggup membedakan titik Nyala (Flash Point) dari titik Tuang (Pour Point) dan memilih pendekatan yang tepat untuk masing-masing di dalam titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk titik Nyala (Flash Point)</li>
-    <li>Pokok titik Tuang (Pour Point) pada subbab ini</li>
-    <li>Pokok dan Densitas Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), diameter nominal (mm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — titik Nyala (Flash Point); titik Tuang (Pour Point); dan Densitas Minyak Pelumas: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas diambil kasus yang memuat titik Nyala (Flash Point), lalu titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titik Nyala (Flash Point) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Ke depan, hasilnya diteruskan ke "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 3: Titik Nyala, Titik Tuang, dan Densitas Minyak Pelumas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas tiga parameter fisik utama selain viskositas yang menentukan batas keselamatan termal, kemampuan alir suhu dingin, dan konversi massa-volume pada lembar data.</p>
 
   <details>
-  <summary><h3>B. Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Titik Nyala (Flash Point) Metode Cleveland Open Cup</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan definisi suhu terendah saat uap minyak menyala sesaat oleh api uji sesuai ASTM D92 — acuan ASTM D92 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Pada akhir subbab, pembaca sanggup membedakan titik Nyala (Flash Point) dari titik Tuang (Pour Point) dan memilih pendekatan yang tepat untuk masing-masing di dalam titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari titik nyala (flash point) metode cleveland open cup memakai acuan ASTM D92 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk titik Nyala (Flash Point)</li>
-    <li>Pokok titik Tuang (Pour Point) pada subbab ini</li>
-    <li>Pokok dan Densitas Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: rentang putaran operasi, kondisi tumpuan ujung, distribusi beban tidak merata</li>
+    <li>Faktor pengubah nilai titik nyala (flash point) metode cleveland open cup saat operasi.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (titik Nyala (Flash Point); titik Tuang (Pour Point); dan Densitas Minyak Pelumas: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rujukan istilah: Menguraikan definisi suhu terendah saat uap minyak menyala sesaat oleh api uji sesuai ASTM D92. Hindari pencampuran satuan lama dan SI menurut ASTM D92 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi titik nyala (flash point) metode cleveland open cup.</li>
+    <li>(2) Terapkan prosedur verifikasi ASTM D92 (2024).</li>
+    <li>(3) Uji logika hasil (Batas operasi normal kontinu dijaga jauh di bawah flash point (mis. &lt;80 °C)).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik Nyala (Flash Point) dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik Nyala (Flash Point) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli mineral ISO VG 46 umumnya memiliki flash point sekitar 210–225 °C pada uji cawan terbuka. Hasil: Batas operasi normal kontinu dijaga jauh di bawah flash point (mis. &lt;80 °C) (ASTM D92 (2024)). <strong>Latihan:</strong> Bandingkan margin keselamatan dua oli dengan flash point 185 °C dan 230 °C pada kompresor 110 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>ASTM D92 berlaku untuk produk dengan titik nyala di atas 79 °C. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik Nyala (Flash Point) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk titik Nyala (Flash Point)</li>
-    <li>Pokok titik Tuang (Pour Point) pada subbab ini</li>
-    <li>Pokok dan Densitas Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (titik Nyala (Flash Point); titik Tuang (Pour Point); dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik Nyala (Flash Point) dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik Nyala (Flash Point) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rangkaian Bab 3 (Titik Nyala, Titik Tuang, dan Densitas Minyak Pelumas) sebelum masuk ke Kritis untuk aplikasi kompresor udara pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menilai titik nyala (flash point) metode cleveland open cup tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>D. Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Titik Bakar (Fire Point) dan Risiko Penguapan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan flash point (nyala sesaat) dari fire point (pembakaran bertahan minimal 5 detik) serta kaitan volatilitas — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik Nyala (Flash Point) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca sanggup menafsirkan titik bakar (fire point) dan risiko penguapan serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk titik Nyala (Flash Point)</li>
-    <li>Pokok titik Tuang (Pour Point) pada subbab ini</li>
-    <li>Pokok dan Densitas Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, catatan kaki tabel, catatan kaki tabel</li>
+    <li>Mekanisme kerja titik bakar (fire point) dan risiko penguapan pada pelumas cair.</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (titik Nyala (Flash Point); titik Tuang (Pour Point); dan Densitas Minyak Pelumas: Pembacaan Tabel) diurai lebih dulu, sebab kekeliruan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Terminologi inti: Membedakan flash point (nyala sesaat) dari fire point (pembakaran bertahan minimal 5 detik) serta kaitan volatilitas. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk titik bakar (fire point) dan risiko penguapan.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Catat implikasi langsung (Jika flash point 220 °C, perkiraan fire point berkisar 240–255 °C).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik Nyala (Flash Point) dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik Nyala (Flash Point) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Fire point oli pelumas biasanya 20–35 °C lebih tinggi dibandingkan nilai flash point-nya. Hasil: Jika flash point 220 °C, perkiraan fire point berkisar 240–255 °C (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan dampak penguapan fraksi ringan terhadap kenaikan viskositas oli panas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji volatilitas NOACK khusus oli mesin tidak dihitung rinci di sini. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <p>Membangun dari pokok Bab 3 (Titik Nyala, Titik Tuang, dan Densitas Minyak Pelumas), lalu mengarah ke Terhubung ke stabilitas oksidasi Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk titik bakar (fire point) dan risiko penguapan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Titik Tuang (Pour Point) dan Kemampuan Alir Dingin</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan suhu terendah di mana minyak masih dapat mengalir saat didinginkan bertahap menurut ASTM D97 — acuan ASTM D97 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Pada akhir subbab, pembaca sanggup membedakan titik Nyala (Flash Point) dari titik Tuang (Pour Point) dan memilih pendekatan yang tepat untuk masing-masing di dalam titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari titik tuang (pour point) dan kemampuan alir dingin memakai acuan ASTM D97 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk titik Nyala (Flash Point)</li>
-    <li>Pokok titik Tuang (Pour Point) pada subbab ini</li>
-    <li>Pokok dan Densitas Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, syarat diterima atau ditolak, batas suhu operasi</li>
+    <li>Faktor pengubah nilai titik tuang (pour point) dan kemampuan alir dingin saat operasi.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (titik Nyala (Flash Point); titik Tuang (Pour Point); dan Densitas Minyak Pelumas: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batasan makna: Menjelaskan suhu terendah di mana minyak masih dapat mengalir saat didinginkan bertahap menurut ASTM D97. Notasi suhu dan densitas selalu ditulis eksplisit sesuai ASTM D97 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di titik tuang (pour point) dan kemampuan alir dingin.</li>
+    <li>(2) Terapkan kriteria klasifikasi ASTM D97 (2024).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Margin 10 °C mencegah kavitasi pompa akibat pembentukan kristal lilin).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik Nyala (Flash Point) dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik Nyala (Flash Point) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Jika pour point oli adalah −15 °C, aturan praktis operasi minimum tangki umumnya ≥ −5 °C (+10 °C margin). Hasil: Margin 10 °C mencegah kavitasi pompa akibat pembentukan kristal lilin (ASTM D97 (2024)). <strong>Latihan:</strong> Tentukan suhu lingkungan minimum aman untuk oli roda gigi dengan pour point −9 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pour point tidak menggantikan uji CCS/MRV untuk start dingin mesin otomotif. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rangkaian Bab 3 (Titik Nyala, Titik Tuang, dan Densitas Minyak Pelumas) sebelum masuk ke Prasyarat pemilihan oli cuaca dingin Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung titik tuang (pour point) dan kemampuan alir dingin.</p>
   </details>
 
   <details>
-  <summary><h3>F. Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Densitas, Berat Jenis (Specific Gravity), dan Ekspansi Termal</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan nilai ρ minyak mineral (≈850–900 kg/m³ pada 15 °C) dan koreksi suhu menggunakan koefisien ekspansi volume — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titik Nyala (Flash Point) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca sanggup menafsirkan densitas, berat jenis (specific gravity), dan ekspansi termal serta memeriksa kewajaran angkanya merujuk Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk titik Nyala (Flash Point)</li>
-    <li>Pokok titik Tuang (Pour Point) pada subbab ini</li>
-    <li>Pokok dan Densitas Minyak Pelumas pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, perubahan warna permukaan, deformasi permanen</li>
+    <li>Mekanisme kerja densitas, berat jenis (specific gravity), dan ekspansi termal pada pelumas cair.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (titik Nyala (Flash Point); titik Tuang (Pour Point); dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rujukan istilah: Menguraikan nilai ρ minyak mineral (≈850–900 kg/m³ pada 15 °C) dan koreksi suhu menggunakan koefisien ekspansi volume. Hindari pencampuran satuan lama dan SI menurut Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi densitas, berat jenis (specific gravity), dan ekspansi termal.</li>
+    <li>(2) Terapkan prosedur verifikasi Bhushan (2013).</li>
+    <li>(3) Uji logika hasil (ρ₆₅ ≈ 875 × (1 − 0,0007×50) ≈ 844 kg/m³).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas yang memuat titik Nyala (Flash Point): diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titik Nyala (Flash Point) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Dengan ρ₁₅ = 875 kg/m³ dan β ≈ 0,0007 /°C, densitas pada 65 °C (ΔT = 50 °C) turun sekitar 3,5%. Hasil: ρ₆₅ ≈ 875 × (1 − 0,0007×50) ≈ 844 kg/m³ (Bhushan (2013)). <strong>Latihan:</strong> Hitung massa minyak dalam drum 200 L jika densitas tertera 882 kg/m³ pada 15 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku untuk minyak cair bebas udara terlarut. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik Nyala (Flash Point), Titik Tuang (Pour Point), dan Densitas Minyak Pelumas untuk dipakai pada bab berikutnya, "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membangun dari pokok Bab 3 (Titik Nyala, Titik Tuang, dan Densitas Minyak Pelumas), lalu mengarah ke Digunakan kembali untuk konversi ν–η dari Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai densitas, berat jenis (specific gravity), dan ekspansi termal tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Dampak Kontaminasi Air dan Bahan Bakar pada Tiga Parameter</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana 5% bensin/solar menurunkan flash point drastis sementara air memicu emulsi dan menaikkan densitas semu — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Terampil menilai konsekuensi operasi dari dampak kontaminasi air dan bahan bakar pada tiga parameter memakai acuan Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor pengubah nilai dampak kontaminasi air dan bahan bakar pada tiga parameter saat operasi.</li>
+    <li>Standar acuan dan syarat kondisi Hutchings &amp; Shipway (2017).</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Terminologi inti: Menunjukkan bagaimana 5% bensin/solar menurunkan flash point drastis sementara air memicu emulsi dan menaikkan densitas semu. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk dampak kontaminasi air dan bahan bakar pada tiga parameter.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Catat implikasi langsung (Indikasi bahaya keselamatan dan penurunan kapasitas angkat beban film).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Penurunan flash point oli mesin dari 225 °C menjadi 170 °C memberi sinyal kuat pengenceran bahan bakar. Hasil: Indikasi bahaya keselamatan dan penurunan kapasitas angkat beban film (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Analisis mengapa penurunan pour point disertai turunnya viskositas perlu dicurigai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Investigasi tren laboratorium minyak bekas lengkap berada di Buku 78. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi rangkaian Bab 3 (Titik Nyala, Titik Tuang, dan Densitas Minyak Pelumas) sebelum masuk ke Jembatan ke Bab 12 dan Bab 20 (biodiesel).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk dampak kontaminasi air dan bahan bakar pada tiga parameter.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak; Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak; Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak; Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan Asam (TAN) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, kurva faktor koreksi, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak yang memuat bilangan Asam (TAN): diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan Asam (TAN) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Ke depan, hasilnya diteruskan ke "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 4: Bilangan Asam (TAN) dan Bilangan Basa (TBN)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan indikator kimia paling penting pada minyak baru maupun batas degradasi dasar: Total Acid Number (TAN) dan Total Base Number (TBN).</p>
 
   <details>
-  <summary><h3>B. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Konsep dan Satuan Bilangan Asam (TAN) menurut ASTM D664</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan jumlah miligram KOH yang dibutuhkan untuk menetralkan konstituen asam dalam 1 gram minyak — acuan ASTM D664 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bilangan Asam (TAN) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Dapat mengaudit data lapangan terkait konsep dan satuan bilangan asam (tan) menurut astm d664 berlandaskan pedoman ASTM D664 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: pencatatan angka penentu, tegangan kerja terbesar, margin terhadap beban puncak</li>
+    <li>Pembacaan indikator konsep dan satuan bilangan asam (tan) menurut astm d664 pada TDS.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsep dasar: Menjelaskan jumlah miligram KOH yang dibutuhkan untuk menetralkan konstituen asam dalam 1 gram minyak. Pengukuran berpedoman pada definisi resmi ASTM D664 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi konsep dan satuan bilangan asam (tan) menurut astm d664.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai ASTM D664 (2024).</li>
+    <li>(3) Validasi kewajaran temuan: TAN awal bukan berarti oli rusak, karena sebagian aditif bersifat sedikit asam.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak yang memuat bilangan Asam (TAN): diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan Asam (TAN) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli hidrolik mineral baru bertipe anti-aus biasanya memiliki TAN awal 0,3–0,6 mg KOH/g. Hasil: TAN awal bukan berarti oli rusak, karena sebagian aditif bersifat sedikit asam (ASTM D664 (2024)). <strong>Latihan:</strong> Tafsirkan arti TAN = 0,8 mg KOH/g pada oli baru versus oli yang sudah dipakai 2.000 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Interpretasi laju kenaikan TAN terhadap jam kerja penuh ada di Buku 78. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan Asam (TAN) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: panas berlebih, umur pakai tersisa, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan Asam (TAN) dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan Asam (TAN) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bilangan Asam (TAN) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: kapasitas beban dinamis, ketersediaan suku cadang, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak diambil kasus yang memuat bilangan Asam (TAN), lalu bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bilangan Asam (TAN) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Pada akhir subbab, pembaca sanggup membedakan bilangan Asam (TAN) dari bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: pemeriksaan orde besaran, pemeriksaan orde besaran, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan Asam (TAN) dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan Asam (TAN) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Menyambung alur Bab 4 (Bilangan Asam (TAN) dan Bilangan Basa (TBN)) serta berkaitan dengan Melengkapi parameter fisik Bab 1–3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis konsep dan satuan bilangan asam (tan) menurut astm d664.</p>
   </details>
 
   <details>
-  <summary><h3>F. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Konsep dan Satuan Bilangan Basa (TBN) menurut ASTM D2896</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan cadangan alkalinitas minyak mesin untuk menetralkan asam hasil pembakaran bahan bakar bersulfur — acuan ASTM D2896 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Pada akhir subbab, pembaca sanggup membedakan bilangan Asam (TAN) dari bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak.</p>
-
+  <p>Mampu menerapkan konsep konsep dan satuan bilangan basa (tbn) menurut astm d2896 ketika meninjau spesifikasi teknis sesuai ASTM D2896 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: pembacaan alat ukur, diameter dalam dan luar tertukar, daftar periksa satu halaman</li>
+    <li>Identifikasi parameter konsep dan satuan bilangan basa (tbn) menurut astm d2896 sesuai ASTM D2896 (2024).</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Definisi operasional: Menguraikan cadangan alkalinitas minyak mesin untuk menetralkan asam hasil pembakaran bahan bakar bersulfur. Konteks uji selalu mengikuti ASTM D2896 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk konsep dan satuan bilangan basa (tbn) menurut astm d2896.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar ASTM D2896 (2024).</li>
+    <li>(3) Simpulkan kelayakan operasi: Cadangan basa ini menjaga korosi asam tidak menyerang liner dan bantalan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak yang memuat bilangan Asam (TAN): diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan Asam (TAN) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli mesin diesel tugas berat baru memiliki TBN tipikal 8–12 mg KOH/g. Hasil: Cadangan basa ini menjaga korosi asam tidak menyerang liner dan bantalan (ASTM D2896 (2024)). <strong>Latihan:</strong> Hitung sisa persentase TBN jika oli baru 10,4 mg KOH/g turun menjadi 5,2 mg KOH/g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbedaan metode ASTM D2896 (titrat kuat) dan D4739 (titrat lemah) dibahas ringkas. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan uraian Bab 4 (Bilangan Asam (TAN) dan Bilangan Basa (TBN)) menuju Terhubung ke aditif deterjen pada Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rezim batas, campuran, hidrodinamik berurutan pada Stribeck); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan konsep dan satuan bilangan basa (tbn) menurut astm d2896.</p>
   </details>
 
   <details>
-  <summary><h3>G. Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Perhitungan Margin Deplesi TBN dan Kenaikan TAN</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan aturan praktis awal untuk membaca batas kesehatan kimia sebelum memanggil analisis lanjut — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bilangan Asam (TAN) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Dapat mengaudit data lapangan terkait perhitungan margin deplesi tbn dan kenaikan tan berlandaskan pedoman Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk bilangan Asam (TAN)</li>
-    <li>Pokok bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, rekaman alasan teknis, tanggal serta pemberi persetujuan</li>
+    <li>Pembacaan indikator perhitungan margin deplesi tbn dan kenaikan tan pada TDS.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (bilangan Asam (TAN); bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Acuan istilah: Memberikan aturan praktis awal untuk membaca batas kesehatan kimia sebelum memanggil analisis lanjut. Pengelompokan besaran mengikuti konvensi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung perhitungan margin deplesi tbn dan kenaikan tan.</li>
+    <li>(2) Bandingkan nilai dengan batas Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Rekam simpulan teknis: Titik silang TAN–TBN menandakan cadangan penetral asam habis.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan Asam (TAN) dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan Asam (TAN) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli mesin dengan TBN awal 10 mg KOH/g umumnya dievaluasi ulang ketika TBN mendekati 50% (5 mg KOH/g) atau bersilangan dengan TAN. Hasil: Titik silang TAN–TBN menandakan cadangan penetral asam habis (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jika TAN awal 1,2 dan naik 0,15 mg KOH/g per 250 jam, estimasi jam mencapai +1,5 mg KOH/g.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas penolakan definitif bergantung rekomendasi pabrikan mesin (OEM). Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak untuk dipakai pada bab berikutnya, "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan Asam (TAN) dan Bilangan Basa (TBN) sebagai Penanda Kondisi Kimia Minyak: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <p>Menyambung alur Bab 4 (Bilangan Asam (TAN) dan Bilangan Basa (TBN)) serta berkaitan dengan Menyiapkan jembatan konseptual ke Buku 78.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal perhitungan margin deplesi tbn dan kenaikan tan tanpa konteks beban dan putaran mesin.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Peran Aditif dalam Nilai TAN Awal Oli Baru</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa oli roda gigi EP dan oli hidrolik ber-ZDDP memiliki TAN dasar lebih tinggi daripada oli turbin murni — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan konsep peran aditif dalam nilai tan awal oli baru ketika meninjau spesifikasi teknis sesuai Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi parameter peran aditif dalam nilai tan awal oli baru sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep dasar: Menjelaskan mengapa oli roda gigi EP dan oli hidrolik ber-ZDDP memiliki TAN dasar lebih tinggi daripada oli turbin murni. Pengukuran berpedoman pada definisi resmi Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Pilah data uji relevan bagi peran aditif dalam nilai tan awal oli baru.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Validasi kewajaran temuan: Baseline wajib dicatat per merek dan tipe, bukan satu angka umum.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Oli turbin R&amp;O murni memiliki TAN ≈ 0,05–0,15 mg KOH/g, sedangkan oli AW ZDDP ≈ 0,4–0,8 mg KOH/g. Hasil: Baseline wajib dicatat per merek dan tipe, bukan satu angka umum (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Jelaskan kesalahan bila operator membandingkan oli ZDDP terhadap batas oli turbin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas struktur molekul kompleks titrasi potensiometrik. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan uraian Bab 4 (Bilangan Asam (TAN) dan Bilangan Basa (TBN)) menuju Mendasari studi perbandingan merek di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis peran aditif dalam nilai tan awal oli baru.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Risiko Korosi Logam Non-Besi Akibat Asam Organik</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan serangan asam lemah hasil oksidasi terhadap tembaga, kuningan, perunggu, dan timbal bantalan — acuan Bhushan (2013).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Dapat mengaudit data lapangan terkait risiko korosi logam non-besi akibat asam organik berlandaskan pedoman Bhushan (2013).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan indikator risiko korosi logam non-besi akibat asam organik pada TDS.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi operasional: Menguraikan serangan asam lemah hasil oksidasi terhadap tembaga, kuningan, perunggu, dan timbal bantalan. Konteks uji selalu mengikuti Bhushan (2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk risiko korosi logam non-besi akibat asam organik.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Bhushan (2013).</li>
+    <li>(3) Simpulkan kelayakan operasi: Meningkatkan keausan korosif serta pembentukan lumpur/varnish.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kenaikan TAN sebesar 2,0 mg KOH/g di atas baseline pada suhu tinggi mempercepat pelarutan kuningan pendingin. Hasil: Meningkatkan keausan korosif serta pembentukan lumpur/varnish (Bhushan (2013)). <strong>Latihan:</strong> Sebutkan dua komponen berbahan paduan tembaga yang paling sensitif dalam sistem hidrolik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis logam aus Cu/Pb dalam ppm diulas di Buku 78. Angka contoh berlaku bagi konteks uji terstandar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung alur Bab 4 (Bilangan Asam (TAN) dan Bilangan Basa (TBN)) serta berkaitan dengan Terhubung ke inhibitor korosi pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan risiko korosi logam non-besi akibat asam organik.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan; Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan; Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan; Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, alternatif merek setara, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan diambil kasus yang memuat minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan, lalu minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Ke depan, hasilnya diteruskan ke "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 5: Minyak Mineral versus Minyak Sintetik Tingkat Pengantar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membandingkan kelompok base oil API Group I–V secara praktis agar pembaca memahami perbedaan kinerja, kestabilan termal, dan kompatibilitas seal tanpa masuk ke rekayasa kilang.</p>
 
   <details>
-  <summary><h3>B. Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Klasifikasi Base Oil API Group I hingga Group III</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan minyak mineral hasil distilasi/pelarut (I), hydrotreated (II), dan hydrocracked (III) berdasarkan sulfur, saturates, dan VI — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengintegrasikan klasifikasi base oil api group i hingga group iii ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: toleransi selisih persen, nama pemeriksa dan tanggal, rumus perkiraan kasar</li>
+    <li>Evaluasi mutu awal terkait klasifikasi base oil api group i hingga group iii.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Batasan makna: Membedakan minyak mineral hasil distilasi/pelarut (I), hydrotreated (II), dan hydrocracked (III) berdasarkan sulfur, saturates, dan VI. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi klasifikasi base oil api group i hingga group iii.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Semakin tinggi kandungan saturates, semakin tahan minyak terhadap oksidasi).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan yang memuat minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Group I memiliki VI 80–120 dan saturates &lt;90%; Group III memiliki VI ≥120 dan saturates ≥90%. Hasil: Semakin tinggi kandungan saturates, semakin tahan minyak terhadap oksidasi (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Tentukan kelompok base oil mana yang paling tepat untuk interval ganti panjang dengan biaya sedang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas neraca massa proses hydrocracking di kilang. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: konteks Bab 5 (Minyak Mineral versus Minyak Sintetik Tingkat Pengantar). Lanjutan: Dasar pemilihan paket aditif di Bab 6–8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah mencampur satuan lama dan SI saat menghitung klasifikasi base oil api group i hingga group iii.</p>
   </details>
 
   <details>
-  <summary><h3>C. Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Minyak Sintetik PAO (Group IV) dan Keunggulannya</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan struktur molekul seragam polyalphaolefin yang menghasilkan pour point sangat rendah dan stabilitas panas tinggi — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Pada akhir subbab, pembaca sanggup membedakan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan.</p>
-
+  <p>Menguasai verifikasi parameter minyak sintetik pao (group iv) dan keunggulannya dan membedakan kondisi berlaku menurut Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, diameter dalam dan luar tertukar, pembacaan alat ukur</li>
+    <li>Relevansi praktis minyak sintetik pao (group iv) dan keunggulannya di sistem industri.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rujukan istilah: Menjelaskan struktur molekul seragam polyalphaolefin yang menghasilkan pour point sangat rendah dan stabilitas panas tinggi. Hindari pencampuran satuan lama dan SI menurut Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk minyak sintetik pao (group iv) dan keunggulannya.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Bhushan (2013).</li>
+    <li>(3) Catat implikasi langsung (Kinerja dingin ekstrem dan volatilitas jauh lebih rendah dari Group I).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> PAO murni memiliki pour point di bawah −40 °C dan VI alami sekitar 125–140 tanpa banyak VII. Hasil: Kinerja dingin ekstrem dan volatilitas jauh lebih rendah dari Group I (Bhushan (2013)). <strong>Latihan:</strong> Identifikasi dua aplikasi industri yang paling diuntungkan oleh beralih ke PAO.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Daya larut aditif PAO murni lebih rendah sehingga sering dicampur ester. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 5 (Minyak Mineral versus Minyak Sintetik Tingkat Pengantar); terhubung ke Terhubung ke Bab 11 (pencampuran pelumas).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menilai minyak sintetik pao (group iv) dan keunggulannya tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>D. Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Minyak Ester dan PAG (Group V) beserta Isu Kompatibilitas</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas karakteristik unik ester sintetis (polaritas tinggi) dan polyalkylene glycol (PAG) terhadap air dan seal elastomer — acuan Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengintegrasikan minyak ester dan pag (group v) beserta isu kompatibilitas ke dalam keputusan pemilihan minyak merujuk Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, margin keamanan terpilih, kemudahan pasang dan ganti</li>
+    <li>Evaluasi mutu awal terkait minyak ester dan pag (group v) beserta isu kompatibilitas.</li>
+    <li>Standar acuan dan syarat kondisi Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Terminologi inti: Mengulas karakteristik unik ester sintetis (polaritas tinggi) dan polyalkylene glycol (PAG) terhadap air dan seal elastomer. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di minyak ester dan pag (group v) beserta isu kompatibilitas.</li>
+    <li>(2) Terapkan kriteria klasifikasi Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Pencampuran PAG dan mineral membentuk gel dan merusak fungsi pompa).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan yang memuat minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> PAG tidak dapat dicampur dengan minyak mineral atau PAO karena pemisahan fase cepat. Hasil: Pencampuran PAG dan mineral membentuk gel dan merusak fungsi pompa (Hamrock, Schmid, &amp; Jacobson (2004)). <strong>Latihan:</strong> Sebutkan dua tindakan wajib sebelum mengonversi gearbox dari mineral ke PAG.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pelumas silikon atau perfluoropolyether (PFPE) khusus dirgantara. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: konteks Bab 5 (Minyak Mineral versus Minyak Sintetik Tingkat Pengantar). Lanjutan: Peringatan krusial untuk Bab 11 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk minyak ester dan pag (group v) beserta isu kompatibilitas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Interaksi Base Oil terhadap Seal dan Cat Tangki</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kecenderungan PAO menyusutkan seal tertentu sedangkan ester membengkakkannya, serta pentingnya uji kompatibilitas — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguasai verifikasi parameter interaksi base oil terhadap seal dan cat tangki dan membedakan kondisi berlaku menurut Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), putaran poros (rpm), modul atau diametral pitch</li>
+    <li>Relevansi praktis interaksi base oil terhadap seal dan cat tangki di sistem industri.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batasan makna: Menjelaskan kecenderungan PAO menyusutkan seal tertentu sedangkan ester membengkakkannya, serta pentingnya uji kompatibilitas. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi interaksi base oil terhadap seal dan cat tangki.</li>
+    <li>(2) Terapkan prosedur verifikasi Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Uji logika hasil (Kesalahan pasangan base oil–seal memicu kebocoran mendadak dan pembengkakan).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Elastomer NBR standar umumnya cocok untuk mineral pada suhu &lt;100 °C, sedangkan FKM (Viton) lebih tahan ester panas. Hasil: Kesalahan pasangan base oil–seal memicu kebocoran mendadak dan pembengkakan (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Periksa parameter apa saja pada lembar data seal sebelum mengganti jenis base oil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sifat mekanik karet elastomer secara rinci berada di buku elemen mesin. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan untuk dipakai pada bab berikutnya, "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minyak Mineral versus Minyak Sintetik Tingkat Pengantar Pemilihan: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 5 (Minyak Mineral versus Minyak Sintetik Tingkat Pengantar); terhubung ke Mencegah kegagalan saat migrasi pelumas di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung interaksi base oil terhadap seal dan cat tangki.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Pertimbangan Biaya Siklus Hidup Mineral vs Sintetik</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca menghitung penghematan interval ganti, energi gesekan, dan waktu henti alih-alih sekadar harga per liter — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengintegrasikan pertimbangan biaya siklus hidup mineral vs sintetik ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi mutu awal terkait pertimbangan biaya siklus hidup mineral vs sintetik.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rujukan istilah: Membantu pembaca menghitung penghematan interval ganti, energi gesekan, dan waktu henti alih-alih sekadar harga per liter. Hindari pencampuran satuan lama dan SI menurut Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk pertimbangan biaya siklus hidup mineral vs sintetik.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Catat implikasi langsung (Evaluasi total biaya kepemilikan (TCO) lebih akurat daripada harga beli).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika sintetik berharga 2,5× lipat namun memperpanjang interval ganti 3× lipat dan menghemat 1 kali downtime, biaya total turun. Hasil: Evaluasi total biaya kepemilikan (TCO) lebih akurat daripada harga beli (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Hitung biaya tahunan minyak mineral (Rp50.000/L, ganti 3×/tahun) vs sintetik (Rp120.000/L, ganti 1×/tahun) untuk tangki 100 L.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memodelkan pajak atau depresiasi aset pabrik. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: konteks Bab 5 (Minyak Mineral versus Minyak Sintetik Tingkat Pengantar). Lanjutan: Menyiapkan konteks teknis bagi aditif di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai pertimbangan biaya siklus hidup mineral vs sintetik tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi; Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi; Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi; Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Pada akhir subbab, pembaca sanggup membedakan aditif Anti-Aus dari tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk aditif Anti-Aus</li>
-    <li>Pokok tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: alasan kandidat gugur, perbandingan antar-kandidat, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — aditif Anti-Aus; tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aditif Anti-Aus dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aditif Anti-Aus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Ke depan, hasilnya diteruskan ke "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 6: Aditif Anti-Aus dan Tekanan Ekstrem (EP)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme kerja aditif pelindung permukaan logam ketika film cair menipis ke rezim campuran dan batas pada kontak berbeban tinggi.</p>
 
   <details>
-  <summary><h3>B. Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Mekanisme Aditif Anti-Aus (AW) Berbasis ZDDP</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembentukan lapisan tribofilm fosfat tipis oleh zinc dialkyldithiophosphate di bawah panas dan gesekan moderat — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aditif Anti-Aus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca sanggup menafsirkan mekanisme aditif anti-aus (aw) berbasis zddp serta memeriksa kewajaran angkanya merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk aditif Anti-Aus</li>
-    <li>Pokok tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), lebar muka (mm), gaya tangensial (N)</li>
+    <li>Mekanisme kerja mekanisme aditif anti-aus (aw) berbasis zddp pada pelumas cair.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (aditif Anti-Aus; tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Acuan istilah: Menjelaskan pembentukan lapisan tribofilm fosfat tipis oleh zinc dialkyldithiophosphate di bawah panas dan gesekan moderat. Pengelompokan besaran mengikuti konvensi Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi mekanisme aditif anti-aus (aw) berbasis zddp.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Validasi kewajaran temuan: Melindungi pompa vane dan piston dari keausan abrasif/adhesif ringan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi yang memuat aditif Anti-Aus: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aditif Anti-Aus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli hidrolik AW biasanya mengandung ZDDP pada kisaran 0,04%–0,1% berat fosfor/seng. Hasil: Melindungi pompa vane dan piston dari keausan abrasif/adhesif ringan (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Jelaskan mengapa suhu aktivasi kimia ZDDP penting pada pompa beban berat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Formula kimia sintesis ligan ZDDP berada di luar cakupan buku. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aditif Anti-Aus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk aditif Anti-Aus</li>
-    <li>Pokok tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, kondisi tumpuan ujung, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (aditif Anti-Aus; tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aditif Anti-Aus dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aditif Anti-Aus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aditif Anti-Aus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk aditif Anti-Aus</li>
-    <li>Pokok tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pencatatan hasil antara, pengulangan hitung bila margin tipis, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — aditif Anti-Aus; tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aditif Anti-Aus dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aditif Anti-Aus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Membangun dari pokok Bab 6 (Aditif Anti-Aus dan Tekanan Ekstrem (EP)), lalu mengarah ke Menyambung kebutuhan rezim batas dari Buku 73.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva Stribeck memetakan gesekan terhadap eta U per W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengandalkan angka tunggal mekanisme aditif anti-aus (aw) berbasis zddp tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>E. Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Keterbatasan ZDDP pada Paduan Kuningan dan Katalisator</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan risiko korosi sulfur/fosfor pada logam kuning di pompa hidrolik serta keracunan catalytic converter mesin — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aditif Anti-Aus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari keterbatasan zddp pada paduan kuningan dan katalisator memakai acuan Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk aditif Anti-Aus</li>
-    <li>Pokok tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: skala sumbu grafik, kurva faktor koreksi, satuan kepala kolom</li>
+    <li>Faktor pengubah nilai keterbatasan zddp pada paduan kuningan dan katalisator saat operasi.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — aditif Anti-Aus; tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsep dasar: Menguraikan risiko korosi sulfur/fosfor pada logam kuning di pompa hidrolik serta keracunan catalytic converter mesin. Pengukuran berpedoman pada definisi resmi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk keterbatasan zddp pada paduan kuningan dan katalisator.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Simpulkan kelayakan operasi: Mencegah pengelupasan permukaan logam non-besi pada tekanan tinggi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi diambil kasus yang memuat aditif Anti-Aus, lalu aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aditif Anti-Aus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli hidrolik ashless (bebas seng) dipilih untuk sistem dengan komponen perak atau kuningan sensitif suhu. Hasil: Mencegah pengelupasan permukaan logam non-besi pada tekanan tinggi (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Tentukan pilihan AW ber-seng atau ashless untuk pompa piston bersuhu kerja 85 °C dengan blok kuningan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar emisi gas buang kendaraan dibahas sekilas di Bab 10. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi rangkaian Bab 6 (Aditif Anti-Aus dan Tekanan Ekstrem (EP)) sebelum masuk ke Dasar membaca kode oli hidrolik di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis keterbatasan zddp pada paduan kuningan dan katalisator.</p>
   </details>
 
   <details>
-  <summary><h3>F. Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Mekanisme Aditif Tekanan Ekstrem (EP) Sulfur-Fosfor</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan reaksi kimia termal aditif EP pada kontak logam-logam beban kejut untuk mencegah pengelasan mikro (scuffing) — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi. Pada akhir subbab, pembaca sanggup membedakan aditif Anti-Aus dari tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi.</p>
-
+  <p>Pembaca sanggup menafsirkan mekanisme aditif tekanan ekstrem (ep) sulfur-fosfor serta memeriksa kewajaran angkanya merujuk Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk aditif Anti-Aus</li>
-    <li>Pokok tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, margin terhadap beban puncak</li>
+    <li>Mekanisme kerja mekanisme aditif tekanan ekstrem (ep) sulfur-fosfor pada pelumas cair.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Unsur istilah yang menyusunnya (aditif Anti-Aus; tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Definisi operasional: Menjelaskan reaksi kimia termal aditif EP pada kontak logam-logam beban kejut untuk mencegah pengelasan mikro (scuffing). Konteks uji selalu mengikuti Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung mekanisme aditif tekanan ekstrem (ep) sulfur-fosfor.</li>
+    <li>(2) Bandingkan nilai dengan batas Bhushan (2013).</li>
+    <li>(3) Rekam simpulan teknis: Membentuk lapisan sulfida besi berdaya geser rendah saat suhu lokal melonjak.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi yang memuat aditif Anti-Aus: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aditif Anti-Aus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli roda gigi industri ISO VG 220 bertipe AGMA EP mengandung senyawa sulfur-fosfor aktif. Hasil: Membentuk lapisan sulfida besi berdaya geser rendah saat suhu lokal melonjak (Bhushan (2013)). <strong>Latihan:</strong> Bedakan kapan kontak gigi memerlukan aditif AW saja versus EP penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menghitung suhu kilat (flash temperature) Blok secara analitik. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aditif Anti-Aus dan Tekanan Ekstrem (EP) pada Kontak Berbeban Tinggi untuk dipakai pada bab berikutnya, "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membangun dari pokok Bab 6 (Aditif Anti-Aus dan Tekanan Ekstrem (EP)), lalu mengarah ke Prasyarat pemilihan oli roda gigi pada Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan mekanisme aditif tekanan ekstrem (ep) sulfur-fosfor.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Perbedaan Tingkat Aktivitas EP untuk Roda Gigi Cacing vs Hipoid</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa roda gigi cacing berbahan perunggu rentan terhadap aditif EP sulfur yang terlalu aktif pada suhu tinggi — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Terampil menilai konsekuensi operasi dari perbedaan tingkat aktivitas ep untuk roda gigi cacing vs hipoid memakai acuan Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor pengubah nilai perbedaan tingkat aktivitas ep untuk roda gigi cacing vs hipoid saat operasi.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acuan istilah: Menjelaskan mengapa roda gigi cacing berbahan perunggu rentan terhadap aditif EP sulfur yang terlalu aktif pada suhu tinggi. Pengelompokan besaran mengikuti konvensi Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Pilah data uji relevan bagi perbedaan tingkat aktivitas ep untuk roda gigi cacing vs hipoid.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Pemilihan tingkat EP wajib mencocokkan metalurgi pasangan roda gigi.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Penggunaan oli GL-5 (EP tinggi) pada gearbox perunggu tua berisiko melarutkan permukaan gigi perunggu. Hasil: Pemilihan tingkat EP wajib mencocokkan metalurgi pasangan roda gigi (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Identifikasi tanda visual awal korosi kimia pada gigi cacing yang salah pelumas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Desain geometri gigi cacing dan hipoid diulas pada buku elemen mesin. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi rangkaian Bab 6 (Aditif Anti-Aus dan Tekanan Ekstrem (EP)) sebelum masuk ke Mencegah kesalahan pencampuran/substitusi di Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal perbedaan tingkat aktivitas ep untuk roda gigi cacing vs hipoid tanpa konteks beban dan putaran mesin.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Deplesi Aditif Permukaan dan Pengaruhnya pada Umur Minyak</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa aditif AW dan EP terkonsumsi selama bekerja membentuk lapisan pelindung dan tidak abadi — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menafsirkan deplesi aditif permukaan dan pengaruhnya pada umur minyak serta memeriksa kewajaran angkanya merujuk Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mekanisme kerja deplesi aditif permukaan dan pengaruhnya pada umur minyak pada pelumas cair.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep dasar: Menjelaskan bahwa aditif AW dan EP terkonsumsi selama bekerja membentuk lapisan pelindung dan tidak abadi. Pengukuran berpedoman pada definisi resmi Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk deplesi aditif permukaan dan pengaruhnya pada umur minyak.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Simpulkan kelayakan operasi: Kadar fosfor/seng aktif terus menurun seiring jam kerja beban puncak.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menambahkan oli baru sekadar top-up tidak selalu memulihkan keseimbangan paket aditif minyak tua. Hasil: Kadar fosfor/seng aktif terus menurun seiring jam kerja beban puncak (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Sebutkan dua faktor operasi yang paling cepat menguras cadangan aditif EP.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik pemantauan tren elemen aditif dengan spektrometer ICP dibahas di Buku 78. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membangun dari pokok Bab 6 (Aditif Anti-Aus dan Tekanan Ekstrem (EP)), lalu mengarah ke Menghubungkan Bab 6 ke paket aditif pelindung kimia Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis deplesi aditif permukaan dan pengaruhnya pada umur minyak.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak; Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak; Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak; Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 7: Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah aditif penjaga kebersihan dan stabilitas kimia minyak yang bekerja di dalam badan fluida untuk menunda oksidasi, karat, dan endapan.</p>
 
   <details>
-  <summary><h3>A. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Aditif Deterjen Organologam dan Netralisasi Asam</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan peran kalsium/magnesium sulfonat atau fenat untuk membersihkan permukaan panas mesin serta menyumbang TBN — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aditif Deterjen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menerapkan konsep aditif deterjen organologam dan netralisasi asam ketika meninjau spesifikasi teknis sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: data beban dan putaran, pembulatan ukuran ke standar, pencatatan hasil antara</li>
+    <li>Identifikasi parameter aditif deterjen organologam dan netralisasi asam sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (aditif Deterjen; dispersan; antioksidan) diurai lebih dulu, sebab kekeliruan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Terminologi inti: Menguraikan peran kalsium/magnesium sulfonat atau fenat untuk membersihkan permukaan panas mesin serta menyumbang TBN. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi aditif deterjen organologam dan netralisasi asam.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Mencegah deposit karbon keras pada alur ring piston).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aditif Deterjen dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aditif Deterjen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Deterjen ber-TBN tinggi banyak dipakai pada mesin diesel berbahan bakar sulfur sedang–tinggi. Hasil: Mencegah deposit karbon keras pada alur ring piston (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan hubungan antara kadar abu sulfat (sulfated ash) dengan dosis deterjen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mekanisme sintesis micelle koloid deterjen tidak diulas mendalam. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Ke depan, hasilnya diteruskan ke "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan uraian Bab 7 (Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi) menuju Berhubungan langsung dengan TBN pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem stick-slip muncul pada pelumasan batas kecepatan rendah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk aditif deterjen organologam dan netralisasi asam.</p>
   </details>
 
   <details>
-  <summary><h3>B. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Aditif Dispersan Tanpa Abu (Ashless Dispersant)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara dispersan menjaga jelaga (soot) dan prekursor lumpur tetap tersuspensi halus hingga tersaring atau dibuang — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Pada akhir subbab, pembaca sanggup membedakan aditif Deterjen dari dispersan dan memilih pendekatan yang tepat untuk masing-masing di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak.</p>
-
+  <p>Dapat mengaudit data lapangan terkait aditif dispersan tanpa abu (ashless dispersant) berlandaskan pedoman Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kolom putaran atau ukuran, kurva faktor koreksi, pembulatan ke arah aman</li>
+    <li>Pembacaan indikator aditif dispersan tanpa abu (ashless dispersant) pada TDS.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — aditif Deterjen; dispersan; antioksidan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batasan makna: Menjelaskan cara dispersan menjaga jelaga (soot) dan prekursor lumpur tetap tersuspensi halus hingga tersaring atau dibuang. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk aditif dispersan tanpa abu (ashless dispersant).</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Bhushan (2013).</li>
+    <li>(3) Catat implikasi langsung (Mempertahankan aliran minyak bersih di saluran kecil kepala silinder).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aditif Deterjen dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aditif Deterjen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Dispersan suksinimida mengikat partikel jelaga mikroskopis agar tidak menggumpal menyumbat filter. Hasil: Mempertahankan aliran minyak bersih di saluran kecil kepala silinder (Bhushan (2013)). <strong>Latihan:</strong> Bedakan fungsi deterjen (area panas/logam) dan dispersan (cairan/suhu rendah).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas efisiensi mikron elemen filter mesin secara terperinci. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aditif Deterjen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: tegangan kerja terbesar, batas defleksi fungsional, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — aditif Deterjen; dispersan; antioksidan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak diambil kasus yang memuat aditif Deterjen, lalu aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aditif Deterjen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aditif Deterjen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, umur pakai tersisa, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — aditif Deterjen; dispersan; antioksidan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aditif Deterjen dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aditif Deterjen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aditif Deterjen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kelas toleransi komponen, kode seri katalog, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (aditif Deterjen; dispersan; antioksidan) diurai lebih dulu, sebab kekeliruan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak yang memuat aditif Deterjen: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aditif Deterjen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aditif Deterjen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, nama pemeriksa dan tanggal, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — aditif Deterjen; dispersan; antioksidan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak diambil kasus yang memuat aditif Deterjen, lalu aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aditif Deterjen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung alur Bab 7 (Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi) serta berkaitan dengan Relevan bagi isu kontaminasi biodiesel di Bab 20.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara aditif Deterjen dan dispersan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah mencampur satuan lama dan SI saat menghitung aditif dispersan tanpa abu (ashless dispersant).</p>
   </details>
 
   <details>
-  <summary><h3>G. Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Antioksidan Fenolik dan Aminik dalam Memutus Rantai Oksidasi</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan pembentukan radikal bebas akibat panas, oksigen, dan katalis logam (Cu/Fe) serta peran antioksidan sebagai penangkap radikal — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aditif Deterjen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menerapkan konsep antioksidan fenolik dan aminik dalam memutus rantai oksidasi ketika meninjau spesifikasi teknis sesuai Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk aditif Deterjen</li>
-    <li>Pokok dispersan pada subbab ini</li>
-    <li>Pokok antioksidan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, diameter dalam dan luar tertukar</li>
+    <li>Identifikasi parameter antioksidan fenolik dan aminik dalam memutus rantai oksidasi sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — aditif Deterjen; dispersan; antioksidan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rujukan istilah: Menguraikan pembentukan radikal bebas akibat panas, oksigen, dan katalis logam (Cu/Fe) serta peran antioksidan sebagai penangkap radikal. Hindari pencampuran satuan lama dan SI menurut Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di antioksidan fenolik dan aminik dalam memutus rantai oksidasi.</li>
+    <li>(2) Terapkan kriteria klasifikasi Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Menurunkan suhu tangki dari 80 °C ke 70 °C menggandakan umur kimia oli).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak yang memuat aditif Deterjen: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aditif Deterjen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Sebagai aturan Arrhenius pendekatan, setiap kenaikan suhu minyak ~10 °C di atas 60 °C dapat memotong umur oksidasi sekitar setengahnya. Hasil: Menurunkan suhu tangki dari 80 °C ke 70 °C menggandakan umur kimia oli (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Estimasikan dampak operasi kontinu pada 90 °C terhadap oli yang dirancang tahan 4.000 jam di 70 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kinetika reaksi radikal bertahap penuh berada di luar lingkup buku ini. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak untuk dipakai pada bab berikutnya, "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan uraian Bab 7 (Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi) menuju Mendasari evaluasi batas panas lapangan di Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aditif Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi dalam Satu Paket Minyak: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rezim batas, campuran, hidrodinamik berurutan pada Stribeck); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menilai antioksidan fenolik dan aminik dalam memutus rantai oksidasi tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Inhibitor Korosi dan Pencegahan Karat (Rust Inhibitor)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan zat pelindung logam besi dari karat air (rust) dan pasivator logam kuning dari senyawa sulfur aktif (corrosion) — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Dapat mengaudit data lapangan terkait inhibitor korosi dan pencegahan karat (rust inhibitor) berlandaskan pedoman Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan indikator inhibitor korosi dan pencegahan karat (rust inhibitor) pada TDS.</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Terminologi inti: Membedakan zat pelindung logam besi dari karat air (rust) dan pasivator logam kuning dari senyawa sulfur aktif (corrosion). Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi inhibitor korosi dan pencegahan karat (rust inhibitor).</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Air kondensat tidak langsung memicu oksidasi merah pada dinding tangki baja).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Oli turbin dan hidrolik R&amp;O memakai asam alkenil suksinat atau sulfonat untuk membentuk film polar anti-air. Hasil: Air kondensat tidak langsung memicu oksidasi merah pada dinding tangki baja (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan mengapa zat penghambat karat kadang bersaing dengan ZDDP di permukaan logam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode uji korosi ASTM D665 A/B hanya disebut sebagai indikator. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung alur Bab 7 (Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi) serta berkaitan dengan Menghubungkan sifat proteksi ke Bab 18 (kompresor).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk inhibitor korosi dan pencegahan karat (rust inhibitor).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Keseimbangan Dosis dan Sinergi Antar-Aditif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa total paket aditif berkisar dari &lt;1% (oli turbin) hingga 15%–25% (oli mesin modern) dan saling memengaruhi — acuan Bhushan (2013).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan konsep keseimbangan dosis dan sinergi antar-aditif ketika meninjau spesifikasi teknis sesuai Bhushan (2013).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi parameter keseimbangan dosis dan sinergi antar-aditif sesuai Bhushan (2013).</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batasan makna: Menjelaskan bahwa total paket aditif berkisar dari &lt;1% (oli turbin) hingga 15%–25% (oli mesin modern) dan saling memengaruhi. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Bhushan (2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk keseimbangan dosis dan sinergi antar-aditif.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Bhushan (2013).</li>
+    <li>(3) Catat implikasi langsung (Pabrikan menguji kombinasi aditif sebagai satu kesatuan formula).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menambah aditif aftermarket tanpa uji dapat menggeser keseimbangan polaritas dan menurunkan demulsibilitas. Hasil: Pabrikan menguji kombinasi aditif sebagai satu kesatuan formula (Bhushan (2013)). <strong>Latihan:</strong> Berikan dua alasan mengapa mencampur aditif botol tambahan di luar rekomendasi OEM berisiko.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup formulasi kimia penuh seperti ditegaskan pada Batas Cakupan buku. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan uraian Bab 7 (Deterjen, Dispersan, Antioksidan, dan Penghambat Korosi) menuju Pengantar langsung ke aditif polimer di Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung keseimbangan dosis dan sinergi antar-aditif.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi; Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi; Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi; Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Pada akhir subbab, pembaca sanggup membedakan penambah Indeks Viskositas dari penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penambah Indeks Viskositas</li>
-    <li>Pokok penekan Busa (Anti-Foam) Sekilas Fungsi pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, pola kegagalan tipikal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (penambah Indeks Viskositas; penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambah Indeks Viskositas dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambah Indeks Viskositas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Ke depan, hasilnya diteruskan ke "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 8: Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas dua aditif pengubah perilaku fisik fluida yang paling sensitif terhadap geseran mekanis dan aerasi pompa: Viscosity Index Improver (VII) dan anti-foam.</p>
 
   <details>
-  <summary><h3>B. Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Cara Kerja Polimer Penambah Indeks Viskositas (VII)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kumparan polimer (OCP, PMA) yang mengembang pada suhu tinggi untuk menahan penipisan minyak — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambah Indeks Viskositas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai verifikasi parameter cara kerja polimer penambah indeks viskositas (vii) dan membedakan kondisi berlaku menurut Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penambah Indeks Viskositas</li>
-    <li>Pokok penekan Busa (Anti-Foam) Sekilas Fungsi pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ketersediaan suku cadang, syarat pelumasan awal, syarat pelumasan awal</li>
+    <li>Relevansi praktis cara kerja polimer penambah indeks viskositas (vii) di sistem industri.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — penambah Indeks Viskositas; penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Definisi operasional: Menjelaskan kumparan polimer (OCP, PMA) yang mengembang pada suhu tinggi untuk menahan penipisan minyak. Konteks uji selalu mengikuti Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi cara kerja polimer penambah indeks viskositas (vii).</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Memungkinkan terciptanya oli multigrade seperti SAE 10W-40 atau HVLP.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penambah Indeks Viskositas dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penambah Indeks Viskositas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Polimer mengembang di 100 °C sehingga meningkatkan ketebalan efektif lapisan oli tanpa terlalu mengentalkan saat 0 °C. Hasil: Memungkinkan terciptanya oli multigrade seperti SAE 10W-40 atau HVLP (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan mengapa oli multigrade tidak langsung berubah menjadi oli dasar kental murni.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan hukum elastisitas entropi rantai polimer. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penambah Indeks Viskositas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penambah Indeks Viskositas</li>
-    <li>Pokok penekan Busa (Anti-Foam) Sekilas Fungsi pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: sumber selisih utama, keputusan terima atau hitung ulang, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — penambah Indeks Viskositas; penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi diambil kasus yang memuat penambah Indeks Viskositas, lalu penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penambah Indeks Viskositas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 8 (Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam)); terhubung ke Melanjutkan konsep VI di Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara penambah Indeks Viskositas dan penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan cara kerja polimer penambah indeks viskositas (vii).</p>
   </details>
 
   <details>
-  <summary><h3>D. Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Kehilangan Viskositas Sementara vs Permanen Akibat Geser</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan shear thinning sementara di celah sempit dari pemotongan rantai polimer permanen (permanent shear loss) — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambah Indeks Viskositas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengintegrasikan kehilangan viskositas sementara vs permanen akibat geser ke dalam keputusan pemilihan minyak merujuk Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk penambah Indeks Viskositas</li>
-    <li>Pokok penekan Busa (Anti-Foam) Sekilas Fungsi pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, jejak kesalahan pada angka lain, arah beban terbalik</li>
+    <li>Evaluasi mutu awal terkait kehilangan viskositas sementara vs permanen akibat geser.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (penambah Indeks Viskositas; penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Acuan istilah: Membedakan shear thinning sementara di celah sempit dari pemotongan rantai polimer permanen (permanent shear loss). Pengelompokan besaran mengikuti konvensi Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk kehilangan viskositas sementara vs permanen akibat geser.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Bhushan (2013).</li>
+    <li>(3) Simpulkan kelayakan operasi: Memantau penurunan viskositas pada minyak bekas wajib membedakan geser dari pengenceran bahan bakar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi yang memuat penambah Indeks Viskositas: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambah Indeks Viskositas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli hidrolik VI tinggi yang bekerja pada pompa tekanan tinggi 300 bar dapat turun dari VG 46 menjadi mendekati VG 32 bila indeks kestabilan geser (SSI) rendah. Hasil: Memantau penurunan viskositas pada minyak bekas wajib membedakan geser dari pengenceran bahan bakar (Bhushan (2013)). <strong>Latihan:</strong> Sebutkan dua komponen mekanis yang paling ganas memotong rantai polimer VII.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis spektroskopi degradasi polimer berada di luar lingkup buku. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: konteks Bab 8 (Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam)). Lanjutan: Menyambung peringatan pemilihan VI di Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengandalkan angka tunggal kehilangan viskositas sementara vs permanen akibat geser tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>E. Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Terbentuknya Busa dan Bahaya Udara Terperangkap</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan busa permukaan (foam) dari udara terlarut/terperangkap (entrained air) yang menurunkan modulus bulk dan memicu kavitasi — acuan Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penambah Indeks Viskositas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai verifikasi parameter terbentuknya busa dan bahaya udara terperangkap dan membedakan kondisi berlaku menurut Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk penambah Indeks Viskositas</li>
-    <li>Pokok penekan Busa (Anti-Foam) Sekilas Fungsi pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, margin keamanan terpilih, alasan kandidat gugur</li>
+    <li>Relevansi praktis terbentuknya busa dan bahaya udara terperangkap di sistem industri.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — penambah Indeks Viskositas; penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsep dasar: Membedakan busa permukaan (foam) dari udara terlarut/terperangkap (entrained air) yang menurunkan modulus bulk dan memicu kavitasi. Pengukuran berpedoman pada definisi resmi Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung terbentuknya busa dan bahaya udara terperangkap.</li>
+    <li>(2) Bandingkan nilai dengan batas Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>(3) Rekam simpulan teknis: Penurunan tekanan dan bunyi berisik pompa akibat kavitasi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi yang memuat penambah Indeks Viskositas: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penambah Indeks Viskositas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Gelembung udara yang terkompresi tiba-tiba di pompa meledak menghasilkan panas mikro dan merusak permukaan logam. Hasil: Penurunan tekanan dan bunyi berisik pompa akibat kavitasi (Hamrock, Schmid, &amp; Jacobson (2004)). <strong>Latihan:</strong> Tunjukkan dua perbedaan gejala visual antara kebocoran hisap udara dan busa akibat aditif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain baffle tangki hidrolik dibahas di buku daya fluida. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penambah Indeks Viskositas dan Penekan Busa (Anti-Foam) Sekilas Fungsi untuk dipakai pada bab berikutnya, "Klasifikasi Kekentalan ISO VG untuk Minyak Industri". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 8 (Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam)); terhubung ke Terhubung ke metode uji ASTM D892 di subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis terbentuknya busa dan bahaya udara terperangkap.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Mekanisme Anti-Foam Silikon dan Non-Silikon</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dosis sangat kecil (umumnya 5–50 ppm) polidimetilsiloksan (PDMS) untuk memecah tegangan permukaan gelembung — acuan ASTM D892 (2024).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengintegrasikan mekanisme anti-foam silikon dan non-silikon ke dalam keputusan pemilihan minyak merujuk ASTM D892 (2024).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi mutu awal terkait mekanisme anti-foam silikon dan non-silikon.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi operasional: Menjelaskan dosis sangat kecil (umumnya 5–50 ppm) polidimetilsiloksan (PDMS) untuk memecah tegangan permukaan gelembung. Konteks uji selalu mengikuti ASTM D892 (2024).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Pilah data uji relevan bagi mekanisme anti-foam silikon dan non-silikon.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai ASTM D892 (2024).</li>
+    <li>(3) Validasi kewajaran temuan: Kelebihan anti-foam justru dapat menahan gelembung udara halus di dalam oli.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Uji ASTM D892 mengukur kecenderungan busa (tendency) dan stabilitas setelah 10 menit pada 24 °C dan 93,5 °C. Hasil: Kelebihan anti-foam justru dapat menahan gelembung udara halus di dalam oli (ASTM D892 (2024)). <strong>Latihan:</strong> Jelaskan paradoks mengapa menuang anti-foam ekstra memperburuk pelepasan udara.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menghitung dinamika drainase film gelembung secara matematis. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: konteks Bab 8 (Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam)). Lanjutan: Penting untuk memahami penolakan busa kompresor di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan mekanisme anti-foam silikon dan non-silikon.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Titik Tuang Depresan (PPD) sebagai Pelengkap Alir Dingin</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan secara ringkas fungsi PPD untuk memodifikasi bentuk kristal lilin pada minyak mineral saat dingin — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai verifikasi parameter titik tuang depresan (ppd) sebagai pelengkap alir dingin dan membedakan kondisi berlaku menurut Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Relevansi praktis titik tuang depresan (ppd) sebagai pelengkap alir dingin di sistem industri.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acuan istilah: Mengenalkan secara ringkas fungsi PPD untuk memodifikasi bentuk kristal lilin pada minyak mineral saat dingin. Pengelompokan besaran mengikuti konvensi Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk titik tuang depresan (ppd) sebagai pelengkap alir dingin.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Simpulkan kelayakan operasi: Menurunkan pour point tanpa mengubah base oil secara drastis.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> PPD tidak menghentikan lilin terbentuk, melainkan mencegahnya saling mengait membentuk jaringan kaku. Hasil: Menurunkan pour point tanpa mengubah base oil secara drastis (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Bedakan cara kerja PPD dan penggantian base oil mineral ke PAO.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kimia kopolimer PPD tidak dibahas mendalam. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penopang teknis dalam Bab 8 (Penambah Indeks Viskositas dan Penekan Busa (Anti-Foam)); terhubung ke Menutup kelompok aditif sebelum klasifikasi standar Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal titik tuang depresan (ppd) sebagai pelengkap alir dingin tanpa konteks beban dan putaran mesin.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Klasifikasi Kekentalan ISO VG untuk Minyak Industri</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui klasifikasi Kekentalan ISO VG untuk Minyak Industri; Klasifikasi Kekentalan ISO VG untuk Minyak Industri; Klasifikasi Kekentalan ISO VG untuk Minyak Industri; Klasifikasi Kekentalan ISO VG untuk Minyak Industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah sistem pengelompokan viskositas industri paling luas di dunia, ISO 3448, beserta toleransi ±10% dan pembacaan kode titik tengahnya.</p>
 
   <details>
-  <summary><h3>A. Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Struktur 20 Kelas ISO VG dan Rentang Toleransi ±10%</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa angka di belakang ISO VG adalah viskositas kinematik titik tengah (cSt / mm²/s) pada 40 °C — acuan ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari struktur 20 kelas iso vg dan rentang toleransi ±10% memakai acuan ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: baris tabel bergeser, jejak kesalahan pada angka lain, baris tabel bergeser</li>
+    <li>Faktor pengubah nilai struktur 20 kelas iso vg dan rentang toleransi ±10% saat operasi.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Kekentalan ISO VG untuk Minyak Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rujukan istilah: Menjelaskan bahwa angka di belakang ISO VG adalah viskositas kinematik titik tengah (cSt / mm²/s) pada 40 °C. Hindari pencampuran satuan lama dan SI menurut ISO 3448 (1992).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi struktur 20 kelas iso vg dan rentang toleransi ±10%.</li>
+    <li>(2) Terapkan prosedur verifikasi ISO 3448 (1992).</li>
+    <li>(3) Uji logika hasil (Setiap kelas naik sekitar 50% secara logaritmik (32, 46, 68, 100, 150, 220)).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> ISO VG 46 memiliki batas bawah 41,4 mm²/s dan batas atas 50,6 mm²/s pada 40 °C. Hasil: Setiap kelas naik sekitar 50% secara logaritmik (32, 46, 68, 100, 150, 220) (ISO 3448 (1992)). <strong>Latihan:</strong> Hitung batas bawah dan batas atas resmi untuk kelas ISO VG 68 dan ISO VG 220.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada klasifikasi Kekentalan ISO VG untuk Minyak Industri. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>ISO 3448 tidak mengatur kualitas aditif ataupun sifat kimia lain. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Ke depan, hasilnya diteruskan ke "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rangkaian Bab 9 (Klasifikasi Kekentalan ISO VG untuk Minyak Industri) sebelum masuk ke Menyambung prosedur ASTM D445 dari Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam klasifikasi Kekentalan ISO VG untuk Minyak Industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menilai struktur 20 kelas iso vg dan rentang toleransi ±10% tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>B. Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Mengapa Suhu Acuan Industri Ditetapkan 40 °C</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan alasan standar internasional memakai 40 °C sebagai kompromi antara suhu ruang dan suhu operasi sistem industri — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca sanggup menafsirkan mengapa suhu acuan industri ditetapkan 40 °c serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: alasan kandidat gugur, tanggal serta pemberi persetujuan, biaya dan ketersediaan</li>
+    <li>Mekanisme kerja mengapa suhu acuan industri ditetapkan 40 °c pada pelumas cair.</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Kekentalan ISO VG untuk Minyak Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Terminologi inti: Menguraikan alasan standar internasional memakai 40 °C sebagai kompromi antara suhu ruang dan suhu operasi sistem industri. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk mengapa suhu acuan industri ditetapkan 40 °c.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Catat implikasi langsung (Suhu uji 40 °C memudahkan perbandingan antar-merek secara konsisten).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Minyak hidrolik dan turbin umum bekerja pada kisaran suhu tangki 40–65 °C. Hasil: Suhu uji 40 °C memudahkan perbandingan antar-merek secara konsisten (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan risiko mengabaikan suhu operasi aktual 75 °C saat hanya melihat angka VG 46.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi Kekentalan ISO VG untuk Minyak Industri hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mesin otomotif memakai acuan 100 °C pada SAE J300 (Bab 10). Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Pada akhir subbab, pembaca sanggup membedakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi Kekentalan ISO VG untuk Minyak Industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), gaya tangensial (N), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Kekentalan ISO VG untuk Minyak Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi Kekentalan ISO VG untuk Minyak Industri yang memuat klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva Stribeck memetakan gesekan terhadap eta U per W diterapkan pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi Kekentalan ISO VG untuk Minyak Industri hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi Kekentalan ISO VG untuk Minyak Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada klasifikasi Kekentalan ISO VG untuk Minyak Industri. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan defleksi atau kekakuan, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada klasifikasi Kekentalan ISO VG untuk Minyak Industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi Kekentalan ISO VG untuk Minyak Industri hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Membangun dari pokok Bab 9 (Klasifikasi Kekentalan ISO VG untuk Minyak Industri), lalu mengarah ke Prasyarat latihan pemilihan di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam klasifikasi Kekentalan ISO VG untuk Minyak Industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk mengapa suhu acuan industri ditetapkan 40 °c.</p>
   </details>
 
   <details>
-  <summary><h3>F. Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Membedakan ISO VG dari AGMA dan Klasifikasi Lama</h3></summary>
+  <p><strong>Catatan:</strong> Membantu teknisi membaca padanan perkiraan antara kelas industri ISO VG dan penomoran roda gigi AGMA pada manual mesin lama — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian klasifikasi Kekentalan ISO VG untuk Minyak Industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari membedakan iso vg dari agma dan klasifikasi lama memakai acuan Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kolom putaran atau ukuran, baris beban terdekat, satuan kepala kolom</li>
+    <li>Faktor pengubah nilai membedakan iso vg dari agma dan klasifikasi lama saat operasi.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Istilah penyusunnya — klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi Kekentalan ISO VG untuk Minyak Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batasan makna: Membantu teknisi membaca padanan perkiraan antara kelas industri ISO VG dan penomoran roda gigi AGMA pada manual mesin lama. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di membedakan iso vg dari agma dan klasifikasi lama.</li>
+    <li>(2) Terapkan kriteria klasifikasi Bhushan (2013).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Tabel padanan mencegah salah isi pelumas pada gearbox warisan).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi Kekentalan ISO VG untuk Minyak Industri diambil kasus yang memuat klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel, lalu klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> AGMA 4 EP umumnya setara ISO VG 150, AGMA 5 EP setara ISO VG 220, dan AGMA 6 EP setara ISO VG 320. Hasil: Tabel padanan mencegah salah isi pelumas pada gearbox warisan (Bhushan (2013)). <strong>Latihan:</strong> Tentukan padanan ISO VG terdekat apabila manual mesin meminta AGMA 5 EP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk klasifikasi Kekentalan ISO VG untuk Minyak Industri. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konversi selalu wajib memeriksa viskositas 40 °C aktual di lembar data. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi Kekentalan ISO VG untuk Minyak Industri: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, klasifikasi Kekentalan ISO VG untuk Minyak Industri: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi Kekentalan ISO VG untuk Minyak Industri untuk dipakai pada bab berikutnya, "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi Kekentalan ISO VG untuk Minyak Industri dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi rangkaian Bab 9 (Klasifikasi Kekentalan ISO VG untuk Minyak Industri) sebelum masuk ke Terhubung ke Bab 16 (minyak roda gigi).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung membedakan iso vg dari agma dan klasifikasi lama.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Arti Kode Tambahan di Belakang ISO VG (HL, HM, HV, CLP)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan singkatan DIN 51502/51517/51524 yang sering menemani angka ISO VG untuk menandakan paket aditif — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menafsirkan arti kode tambahan di belakang iso vg (hl, hm, hv, clp) serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mekanisme kerja arti kode tambahan di belakang iso vg (hl, hm, hv, clp) pada pelumas cair.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rujukan istilah: Mengenalkan singkatan DIN 51502/51517/51524 yang sering menemani angka ISO VG untuk menandakan paket aditif. Hindari pencampuran satuan lama dan SI menurut Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi arti kode tambahan di belakang iso vg (hl, hm, hv, clp).</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Dua oli sama-sama VG 68 belum tentu saling menggantikan bila kodenya berbeda).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> HM berarti hidrolik dengan anti-aus, HV berarti anti-aus plus VI tinggi, dan CLP berarti roda gigi ber-EP. Hasil: Dua oli sama-sama VG 68 belum tentu saling menggantikan bila kodenya berbeda (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Identifikasi perbedaan utama antara oli ISO VG 46 HL dan ISO VG 46 HM.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Skema penandaan gemuk DIN 51502 dibahas di Buku 75. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membangun dari pokok Bab 9 (Klasifikasi Kekentalan ISO VG untuk Minyak Industri), lalu mengarah ke Dasar membaca lembar data Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai arti kode tambahan di belakang iso vg (hl, hm, hv, clp) tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Aturan Rentang Pergeseran Viskositas Saat Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana batas toleransi ±10% dipakai sebagai acuan awal untuk menilai pengenceran atau pengentalan sebelum analisis mendalam — acuan ISO 3448 (1992).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Terampil menilai konsekuensi operasi dari aturan rentang pergeseran viskositas saat operasi memakai acuan ISO 3448 (1992).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor pengubah nilai aturan rentang pergeseran viskositas saat operasi saat operasi.</li>
+    <li>Standar acuan dan syarat kondisi ISO 3448 (1992).</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Terminologi inti: Menjelaskan bagaimana batas toleransi ±10% dipakai sebagai acuan awal untuk menilai pengenceran atau pengentalan sebelum analisis mendalam. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk ISO 3448 (1992).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk aturan rentang pergeseran viskositas saat operasi.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan ISO 3448 (1992).</li>
+    <li>(3) Catat implikasi langsung (Sudah melewati batas kelas bawah 41,4 mm²/s dan wajib diselidiki penyebabnya).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Jika sampel oli ISO VG 46 terbaca 37 mm²/s pada 40 °C, nilainya jatuh sekitar 19,6% di bawah titik tengah. Hasil: Sudah melewati batas kelas bawah 41,4 mm²/s dan wajib diselidiki penyebabnya (ISO 3448 (1992)). <strong>Latihan:</strong> Evaluasi apakah hasil uji 108 mm²/s pada oli ISO VG 100 masih berada dalam toleransi minyak baru.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keputusan ganti oli berbasis tren laboratorium lengkap ada di Buku 78. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi rangkaian Bab 9 (Klasifikasi Kekentalan ISO VG untuk Minyak Industri) sebelum masuk ke Jembatan ke Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk aturan rentang pergeseran viskositas saat operasi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode; Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode; Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode; Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi SAE tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: batas tegangan izin, kondisi tumpuan ujung, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode diambil kasus yang memuat klasifikasi SAE, lalu klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi SAE dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Ke depan, hasilnya diteruskan ke "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 10: Klasifikasi SAE dan API untuk Minyak Mesin</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara membaca kode kekentalan otomotif SAE J300 serta tingkat mutu kinerja API untuk mesin bensin dan diesel secara lugas.</p>
 
   <details>
-  <summary><h3>B. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Struktur Kode Musim Dingin ('W') pada SAE J300</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan makna angka sebelum huruf W (0W, 5W, 10W, 15W, 20W, 25W) terkait viskositas start dingin CCS dan pemompaan MRV — acuan SAE J300 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi SAE — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Dapat mengaudit data lapangan terkait struktur kode musim dingin ('w') pada sae j300 berlandaskan pedoman SAE J300 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pemeriksaan tegangan yang terjadi</li>
+    <li>Pembacaan indikator struktur kode musim dingin ('w') pada sae j300 pada TDS.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsep dasar: Menjelaskan makna angka sebelum huruf W (0W, 5W, 10W, 15W, 20W, 25W) terkait viskositas start dingin CCS dan pemompaan MRV. Pengukuran berpedoman pada definisi resmi SAE J300 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi struktur kode musim dingin ('w') pada sae j300.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai SAE J300 (2024).</li>
+    <li>(3) Validasi kewajaran temuan: Angka W lebih kecil menandakan pelumas mengalir lebih cepat saat start dingin.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode diambil kasus yang memuat klasifikasi SAE, lalu klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi SAE dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli 5W harus lulus uji cranking pada −30 °C dan batas pemompaan pada −35 °C sesuai spesifikasi J300. Hasil: Angka W lebih kecil menandakan pelumas mengalir lebih cepat saat start dingin (SAE J300 (2024)). <strong>Latihan:</strong> Jelaskan arti huruf W yang sebenarnya (Winter, bukan Weight).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup metode pengoperasian alat uji CCS/MRV di laboratorium. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung alur Bab 10 (Klasifikasi SAE dan API untuk Minyak Mesin) serta berkaitan dengan Melanjutkan konsep pour point Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis struktur kode musim dingin ('w') pada sae j300.</p>
   </details>
 
   <details>
-  <summary><h3>C. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Kode Kekentalan Panas 100 °C dan Parameter HTHS</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan angka di belakang tanda hubung (8, 12, 16, 20, 30, 40, 50, 60) dan arti High-Temperature High-Shear pada 150 °C — acuan SAE J300 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi SAE — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menerapkan konsep kode kekentalan panas 100 °c dan parameter hths ketika meninjau spesifikasi teknis sesuai SAE J300 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: baris beban terdekat, skala sumbu grafik, kolom putaran atau ukuran</li>
+    <li>Identifikasi parameter kode kekentalan panas 100 °c dan parameter hths sesuai SAE J300 (2024).</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Definisi operasional: Menguraikan angka di belakang tanda hubung (8, 12, 16, 20, 30, 40, 50, 60) dan arti High-Temperature High-Shear pada 150 °C. Konteks uji selalu mengikuti SAE J300 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk kode kekentalan panas 100 °c dan parameter hths.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar SAE J300 (2024).</li>
+    <li>(3) Simpulkan kelayakan operasi: HTHS menjaga lapisan oli bantalan utama saat mesin menerima beban panas ekstrem.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode diambil kasus yang memuat klasifikasi SAE, lalu klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi SAE dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> SAE 30 memiliki rentang viskositas kinematik 100 °C sebesar 9,3 sampai kurang dari 12,5 mm²/s. Hasil: HTHS menjaga lapisan oli bantalan utama saat mesin menerima beban panas ekstrem (SAE J300 (2024)). <strong>Latihan:</strong> Bandingkan oli 5W-30 dan 15W-40 pada kondisi suhu operasi penuh 100 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi oli roda gigi otomotif menggunakan SAE J306, bukan J300. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Pada akhir subbab, pembaca sanggup membedakan klasifikasi SAE dari API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi SAE dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi SAE yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Pada akhir subbab, pembaca sanggup membedakan klasifikasi SAE dari API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, bunyi tidak normal, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode yang memuat klasifikasi SAE: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi SAE diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi SAE — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kode seri katalog, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode diambil kasus yang memuat klasifikasi SAE, lalu klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi SAE dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Pada akhir subbab, pembaca sanggup membedakan klasifikasi SAE dari API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk klasifikasi SAE</li>
-    <li>Pokok API untuk Minyak Mesin Sekilas Pembacaan Kode pada subbab ini</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, nama pemeriksa dan tanggal, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — klasifikasi SAE; API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode diambil kasus yang memuat klasifikasi SAE, lalu klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi SAE dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode untuk dipakai pada bab berikutnya, "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaitkan uraian Bab 10 (Klasifikasi SAE dan API untuk Minyak Mesin) menuju Terhubung ke bahasan aditif VII di Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara klasifikasi SAE dan API untuk Minyak Mesin Sekilas Pembacaan Kode: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan kode kekentalan panas 100 °c dan parameter hths.</p>
   </details>
 
+  <details>
+  <summary><h3>C. Perbedaan Skema API S (Spark) dan API C (Compression)</h3></summary>
+  <p><strong>Catatan:</strong> Membaca kode dua huruf kinerja mesin bensin (mis. SN, SP) dan diesel tugas berat (mis. CI-4, CK-4, FA-4) — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Dapat mengaudit data lapangan terkait perbedaan skema api s (spark) dan api c (compression) berlandaskan pedoman Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan indikator perbedaan skema api s (spark) dan api c (compression) pada TDS.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acuan istilah: Membaca kode dua huruf kinerja mesin bensin (mis. SN, SP) dan diesel tugas berat (mis. CI-4, CK-4, FA-4). Pengelompokan besaran mengikuti konvensi Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung perbedaan skema api s (spark) dan api c (compression).</li>
+    <li>(2) Bandingkan nilai dengan batas Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Rekam simpulan teknis: API SP umumnya dapat menggantikan mundur API SN/SM, namun periksa manual OEM.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Huruf kedua makin akhir di alfabet menandakan kategori lebih mutakhir dan persyaratan oksidasi/deposit lebih ketat. Hasil: API SP umumnya dapat menggantikan mundur API SN/SM, namun periksa manual OEM (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Identifikasi arti huruf pertama dan kedua pada kode API CK-4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persyaratan ACEA Eropa dan JASO motor diulas sekilas di Bab 19. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung alur Bab 10 (Klasifikasi SAE dan API untuk Minyak Mesin) serta berkaitan dengan Menyiapkan pembacaan kemasan di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal perbedaan skema api s (spark) dan api c (compression) tanpa konteks beban dan putaran mesin.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pemisahan SAE J300 Mesin dari SAE J306 Transmisi/Gardan</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kekeliruan fatal menganggap oli gigi 75W-90 lebih kental ekstrem daripada oli mesin 15W-40 hanya dari angkanya — acuan Bhushan (2013).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan konsep pemisahan sae j300 mesin dari sae j306 transmisi/gardan ketika meninjau spesifikasi teknis sesuai Bhushan (2013).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi parameter pemisahan sae j300 mesin dari sae j306 transmisi/gardan sesuai Bhushan (2013).</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep dasar: Menghindari kekeliruan fatal menganggap oli gigi 75W-90 lebih kental ekstrem daripada oli mesin 15W-40 hanya dari angkanya. Pengukuran berpedoman pada definisi resmi Bhushan (2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Pilah data uji relevan bagi pemisahan sae j300 mesin dari sae j306 transmisi/gardan.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Bhushan (2013).</li>
+    <li>(3) Validasi kewajaran temuan: Pada 100 °C, viskositas oli gigi SAE 90 sebenarnya mirip oli mesin SAE 40–50.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Skala angka SAE J306 sengaja digeser tinggi agar teknisi tidak tertukar menuang oli mesin ke gardan atau sebaliknya. Hasil: Pada 100 °C, viskositas oli gigi SAE 90 sebenarnya mirip oli mesin SAE 40–50 (Bhushan (2013)). <strong>Latihan:</strong> Jelaskan mengapa kode 75W-90 dan 10W-40 tidak bisa dibandingkan secara linear.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Geometri beban roda gigi hipoid memerlukan aditif GL-4/GL-5 terpisah. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan uraian Bab 10 (Klasifikasi SAE dan API untuk Minyak Mesin) menuju Menghindari salah aplikasi di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis pemisahan sae j300 mesin dari sae j306 transmisi/gardan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Oli Multigrade versus Monograde pada Iklim Tropis</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi keuntungan oli multigrade untuk menghemat daya start dan mengurangi keausan pagi hari dibandingkan monograde — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Dapat mengaudit data lapangan terkait oli multigrade versus monograde pada iklim tropis berlandaskan pedoman Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan indikator oli multigrade versus monograde pada iklim tropis pada TDS.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi operasional: Mengevaluasi keuntungan oli multigrade untuk menghemat daya start dan mengurangi keausan pagi hari dibandingkan monograde. Konteks uji selalu mengikuti Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk oli multigrade versus monograde pada iklim tropis.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Simpulkan kelayakan operasi: Oli multigrade memberikan film lebih seimbang sepanjang siklus pemanasan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Mesin di wilayah tropis pun mengalami kenaikan suhu oli dari ~28 °C saat start ke 95–105 °C saat operasi. Hasil: Oli multigrade memberikan film lebih seimbang sepanjang siklus pemanasan (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Jelaskan satu situasi alat berat lama atau mesin stasioner di mana monograde SAE 40 masih dijumpai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan efisiensi bahan bakar kendaraan di luar lingkup buku ini. Angka contoh berlaku bagi konteks uji terstandar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung alur Bab 10 (Klasifikasi SAE dan API untuk Minyak Mesin) serta berkaitan dengan Menutup Bab 10 menuju isu pencampuran Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan oli multigrade versus monograde pada iklim tropis.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Kesalahan Membaca Kode Kemasan Multigrade di Bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan mitos bahwa oli 10W-40 adalah campuran 10W di musim dingin lalu berubah ajaib menjadi 40 saat panas — acuan SAE J300 (2024).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan konsep kesalahan membaca kode kemasan multigrade di bengkel ketika meninjau spesifikasi teknis sesuai SAE J300 (2024).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi parameter kesalahan membaca kode kemasan multigrade di bengkel sesuai SAE J300 (2024).</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acuan istilah: Meluruskan mitos bahwa oli 10W-40 adalah campuran 10W di musim dingin lalu berubah ajaib menjadi 40 saat panas. Pengelompokan besaran mengikuti konvensi SAE J300 (2024).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung kesalahan membaca kode kemasan multigrade di bengkel.</li>
+    <li>(2) Bandingkan nilai dengan batas SAE J300 (2024).</li>
+    <li>(3) Rekam simpulan teknis: Fokus selalu pada viskositas 100 °C, HTHS, dan rating API/OEM yang diminta.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Oli 10W-40 adalah satu fluida formulasi tunggal yang tetap mengencer saat panas, namun lebih lambat mengencer daripada oli 10W murni. Hasil: Fokus selalu pada viskositas 100 °C, HTHS, dan rating API/OEM yang diminta (SAE J300 (2024)). <strong>Latihan:</strong> Koreksi pernyataan bengkel: 'pakai oli lebih kental supaya mesin dingin lebih awet'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas klaim pemasaran merek tertentu. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan uraian Bab 10 (Klasifikasi SAE dan API untuk Minyak Mesin) menuju Pengantar kritis ke Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal kesalahan membaca kode kemasan multigrade di bengkel tanpa konteks beban dan putaran mesin.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi; Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi; Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi; Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, margin terhadap beban puncak, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi diambil kasus yang memuat kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman, lalu kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Ke depan, hasilnya diteruskan ke "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 11: Kesalahan Mencampur Minyak Beraditif Berbeda</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan risiko fisiko-kimia nyata ketika dua pelumas berbeda base oil atau paket aditif dicampur dalam satu tangki sirkulasi maupun bak oli.</p>
 
   <details>
-  <summary><h3>B. Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Ketidakcocokan Base Oil: PAG versus Mineral dan PAO</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahaya pemisahan fase, pengendapan gel, dan rusaknya pompa bila PAG tercampur oli hidrokarbon — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengintegrasikan ketidakcocokan base oil: pag versus mineral dan pao ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, deformasi permanen, jadwal pemeriksaan berkala</li>
+    <li>Evaluasi mutu awal terkait ketidakcocokan base oil: pag versus mineral dan pao.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Batasan makna: Menunjukkan bahaya pemisahan fase, pengendapan gel, dan rusaknya pompa bila PAG tercampur oli hidrokarbon. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi ketidakcocokan base oil: pag versus mineral dan pao.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Wajib kuras tuntas dan bilas (flushing) bila mengganti keluarga base oil).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi diambil kasus yang memuat kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah, lalu kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Bahkan kontaminasi 5%–10% oli mineral dalam sistem PAG dapat menimbulkan kabut dan endapan berat. Hasil: Wajib kuras tuntas dan bilas (flushing) bila mengganti keluarga base oil (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Susun tiga langkah pemeriksaan awal sebelum top-up darurat tangki oli asing.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup resep kimia pelarut flushing komersial. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Pada akhir subbab, pembaca sanggup membedakan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, alasan kandidat gugur, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi diambil kasus yang memuat kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan, lalu kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: konteks Bab 11 (Kesalahan Mencampur Minyak Beraditif Berbeda). Lanjutan: Melanjutkan pembahasan Group V di Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah mencampur satuan lama dan SI saat menghitung ketidakcocokan base oil: pag versus mineral dan pao.</p>
   </details>
 
   <details>
-  <summary><h3>E. Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Konflik Aditif: Oli Hidrolik Seng (ZDDP) vs Bebas Seng (Ashless)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan potensi reaksi presipitasi dan turunnya performa anti-aus ketika dua filosofi aditif hidrolik digabung — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguasai verifikasi parameter konflik aditif: oli hidrolik seng (zddp) vs bebas seng (ashless) dan membedakan kondisi berlaku menurut Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: baris tabel bergeser, arah beban terbalik, pembacaan alat ukur</li>
+    <li>Relevansi praktis konflik aditif: oli hidrolik seng (zddp) vs bebas seng (ashless) di sistem industri.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rujukan istilah: Menjelaskan potensi reaksi presipitasi dan turunnya performa anti-aus ketika dua filosofi aditif hidrolik digabung. Hindari pencampuran satuan lama dan SI menurut Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk konflik aditif: oli hidrolik seng (zddp) vs bebas seng (ashless).</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Catat implikasi langsung (Risiko penyumbatan elemen filter halus lebih cepat daripada biasanya).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi diambil kasus yang memuat kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Pencampuran oli seng dengan beberapa jenis oli ashless asam dapat menurunkan kestabilan filterabilitas basah. Hasil: Risiko penyumbatan elemen filter halus lebih cepat daripada biasanya (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Tentukan tindakan darurat yang aman bila stok oli ashless habis sementara hanya tersedia oli ZDDP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji kompatibilitas laboratorium ASTM D7155 hanya disebut sebagai acuan. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi untuk dipakai pada bab berikutnya, "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 11 (Kesalahan Mencampur Minyak Beraditif Berbeda); terhubung ke Menyambung Bab 6 (AW/ZDDP).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Mencampur Minyak Beraditif Berbeda dalam Satu Sistem Sirkulasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menilai konflik aditif: oli hidrolik seng (zddp) vs bebas seng (ashless) tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
+  <details>
+  <summary><h3>C. Estimasi Viskositas Campuran Dua Minyak Kompatibel</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan pendekatan logaritmik kasar untuk memperkirakan kekentalan hasil campuran dua oli mineral sejenis — acuan Bhushan (2013).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengintegrasikan estimasi viskositas campuran dua minyak kompatibel ke dalam keputusan pemilihan minyak merujuk Bhushan (2013).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi mutu awal terkait estimasi viskositas campuran dua minyak kompatibel.</li>
+    <li>Standar acuan dan syarat kondisi Bhushan (2013).</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Terminologi inti: Memberikan pendekatan logaritmik kasar untuk memperkirakan kekentalan hasil campuran dua oli mineral sejenis. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Bhushan (2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Identifikasi variabel penentu di estimasi viskositas campuran dua minyak kompatibel.</li>
+    <li>(2) Terapkan kriteria klasifikasi Bhushan (2013).</li>
+    <li>(3) Periksa margin keamanan terhadap target (νₘ ≈ √(32 × 68) ≈ 46,6 mm²/s (bukan rata-rata aritmetika 50 mm²/s)).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pendekatan konseptual log(νₘ) = w₁·log(ν₁) + w₂·log(ν₂) untuk 50% VG 32 + 50% VG 68. Hasil: νₘ ≈ √(32 × 68) ≈ 46,6 mm²/s (bukan rata-rata aritmetika 50 mm²/s) (Bhushan (2013)). <strong>Latihan:</strong> Hitung taksiran viskositas campuran 30% ISO VG 100 dan 70% ISO VG 46 (sejenis).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus ini tidak berlaku jika oli tidak kompatibel atau bereaksi kimia. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: konteks Bab 11 (Kesalahan Mencampur Minyak Beraditif Berbeda). Lanjutan: Menguji kembali konsep ISO VG dari Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk estimasi viskositas campuran dua minyak kompatibel.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pengenceran Paket Aditif pada Kasus Top-Up Berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan dampak penambahan minyak murni/turbin ke dalam sistem roda gigi EP sehingga konsentrasi sulfur-fosfor turun — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai verifikasi parameter pengenceran paket aditif pada kasus top-up berlebih dan membedakan kondisi berlaku menurut Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Relevansi praktis pengenceran paket aditif pada kasus top-up berlebih di sistem industri.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batasan makna: Menguraikan dampak penambahan minyak murni/turbin ke dalam sistem roda gigi EP sehingga konsentrasi sulfur-fosfor turun. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi pengenceran paket aditif pada kasus top-up berlebih.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Menurunkan ketahanan kejut beban gigi saat torsi puncak).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Menambah 30% oli hidrolik HL ke tangki roda gigi CLP memangkas kadar efektif aditif EP sekitar 30%. Hasil: Menurunkan ketahanan kejut beban gigi saat torsi puncak (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Evaluasi apakah penambalan 20 L oli VG 46 hidrolik ke gearbox VG 220 berisiko mekanis ganda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis kegagalan pitting gigi akibat deplesi EP dibahas lebih jauh di Buku 78/81. Angka contoh berlaku bagi konteks uji terstandar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penopang teknis dalam Bab 11 (Kesalahan Mencampur Minyak Beraditif Berbeda); terhubung ke Terhubung ke Bab 15 (pengendalian gudang).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung pengenceran paket aditif pada kasus top-up berlebih.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Prosedur Flushing Aman Saat Pergantian Jenis Pelumas</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum urutan pengurasan, pembersihan tangki, penggantian filter, dan pembilasan dengan minyak transisi kompatibel — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu mengintegrasikan prosedur flushing aman saat pergantian jenis pelumas ke dalam keputusan pemilihan minyak merujuk Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi mutu awal terkait prosedur flushing aman saat pergantian jenis pelumas.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rujukan istilah: Merangkum urutan pengurasan, pembersihan tangki, penggantian filter, dan pembilasan dengan minyak transisi kompatibel. Hindari pencampuran satuan lama dan SI menurut Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk prosedur flushing aman saat pergantian jenis pelumas.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Catat implikasi langsung (Target sisa minyak lama umumnya di bawah 2%–5% tergantung sensitivitas sistem).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Ganti seluruh elemen filter sebelum dan sesudah proses flushing untuk mencegah pelepasan lumpur lama. Hasil: Target sisa minyak lama umumnya di bawah 2%–5% tergantung sensitivitas sistem (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Susun daftar periksa singkat 4 poin sebelum menyalakan kembali pompa setelah flushing.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail pompa flushing eksternal berada pada buku perawatan mekanikal. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: konteks Bab 11 (Kesalahan Mencampur Minyak Beraditif Berbeda). Lanjutan: Menutup risiko campuran menuju Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai prosedur flushing aman saat pergantian jenis pelumas tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78; Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78; Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78; Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi diri sebagai jembatan: bagaimana data baseline minyak baru dari Buku 74 menjadi titik banding wajib sebelum analisis minyak bekas di Buku 78 dimulai.</p>
 
   <details>
-  <summary><h3>A. Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Pentingnya Sampel Baseline Minyak Baru (New Oil Baseline)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa perubahan viskositas, TAN, TBN, atau warna tidak bisa ditafsirkan tanpa angka referensi batch yang sama — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca sanggup menafsirkan pentingnya sampel baseline minyak baru (new oil baseline) serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, pemeriksaan orde besaran, rumus perkiraan kasar</li>
+    <li>Mekanisme kerja pentingnya sampel baseline minyak baru (new oil baseline) pada pelumas cair.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Acuan istilah: Menjelaskan bahwa perubahan viskositas, TAN, TBN, atau warna tidak bisa ditafsirkan tanpa angka referensi batch yang sama. Pengelompokan besaran mengikuti konvensi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi pentingnya sampel baseline minyak baru (new oil baseline).</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Simpan satu lembar data batch dan bila perlu satu botol baseline 100 mL.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 diambil kasus yang memuat hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan, lalu hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli baru pun dapat bervariasi ±5%–10% dalam toleransi ISO VG dan berbeda antar-lot produksi. Hasil: Simpan satu lembar data batch dan bila perlu satu botol baseline 100 mL (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Sebutkan tiga parameter minimal yang wajib tercatat saat drum pertama dibuka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teknik sampling di lapangan dan evaluasi tren penuh ada di Buku 78. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Ke depan, hasilnya diteruskan ke "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membangun dari pokok Bab 12 (Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas), lalu mengarah ke Menjaga batas cakupan tegas antara Buku 74 dan Buku 78.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengandalkan angka tunggal pentingnya sampel baseline minyak baru (new oil baseline) tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>B. Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Membaca Pergeseran Viskositas dari Nilai Awal</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan secara konseptual arti turunnya viskositas (fuel dilution/shear) versus naiknya viskositas (oksidasi/soot/air) — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari membaca pergeseran viskositas dari nilai awal memakai acuan Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, daftar periksa satu halaman, satuan tertukar</li>
+    <li>Faktor pengubah nilai membaca pergeseran viskositas dari nilai awal saat operasi.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konsep dasar: Mengenalkan secara konseptual arti turunnya viskositas (fuel dilution/shear) versus naiknya viskositas (oksidasi/soot/air). Pengukuran berpedoman pada definisi resmi Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk membaca pergeseran viskositas dari nilai awal.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Bhushan (2013).</li>
+    <li>(3) Simpulkan kelayakan operasi: Viskositas adalah parameter paling cepat mendeteksi kontaminasi besar.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 diambil kasus yang memuat hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Pergeseran ±10% dari baseline biasanya menjadi sinyal peringatan awal, sedangkan ±20% memerlukan investigasi segera. Hasil: Viskositas adalah parameter paling cepat mendeteksi kontaminasi besar (Bhushan (2013)). <strong>Latihan:</strong> Berikan dua kemungkinan penyebab jika oli mesin 15W-40 tiba-tiba terbaca 10W-30.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode kromatografi gas penentu persen bahan bakar berada di Buku 78. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi rangkaian Bab 12 (Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas) sebelum masuk ke Menyambung Bab 1, Bab 8, dan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis membaca pergeseran viskositas dari nilai awal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Pergeseran TAN/TBN sebagai Cermin Umur Kimia</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan data awal TAN/TBN (Bab 4) dengan kurva penuaan oksidatif tanpa menggantikan protokol laboratorium bekas — acuan ASTM D664 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca sanggup menafsirkan pergeseran tan/tbn sebagai cermin umur kimia serta memeriksa kewajaran angkanya merujuk ASTM D664 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: margin keamanan terpilih, margin keamanan terpilih, rekaman alasan teknis</li>
+    <li>Mekanisme kerja pergeseran tan/tbn sebagai cermin umur kimia pada pelumas cair.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Definisi operasional: Menghubungkan data awal TAN/TBN (Bab 4) dengan kurva penuaan oksidatif tanpa menggantikan protokol laboratorium bekas. Konteks uji selalu mengikuti ASTM D664 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung pergeseran tan/tbn sebagai cermin umur kimia.</li>
+    <li>(2) Bandingkan nilai dengan batas ASTM D664 (2024).</li>
+    <li>(3) Rekam simpulan teknis: Memungkinkan penjadwalan ulang ganti oli berbasis kondisi, bukan sekadar kalender.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Kenaikan TAN ≥1,0 mg KOH/g dari baseline pada oli hidrolik menandakan akselerasi oksidasi. Hasil: Memungkinkan penjadwalan ulang ganti oli berbasis kondisi, bukan sekadar kalender (ASTM D664 (2024)). <strong>Latihan:</strong> Jelaskan mengapa perbandingan terhadap baseline batch lebih baik daripada angka generik internet.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Spektroskopi FTIR untuk nitrasi/sulfasi dibahas di Buku 78. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), tegangan izin (MPa), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Pada akhir subbab, pembaca sanggup membedakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, distribusi beban tidak merata, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, ukuran akhir siap gambar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 yang memuat hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78 untuk dipakai pada bab berikutnya, "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membangun dari pokok Bab 12 (Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas), lalu mengarah ke Tautan langsung ke Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas Buku 78: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan pergeseran tan/tbn sebagai cermin umur kimia.</p>
   </details>
 
+  <details>
+  <summary><h3>D. Kaitan Aditif Awal dengan Logam Aus Spesifik</h3></summary>
+  <p><strong>Catatan:</strong> Memperingatkan agar unsur aditif (seng, fosfor, kalsium, molibdenum) tidak disalahartikan sebagai logam keausan mesin — acuan Hutchings &amp; Shipway (2017).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Terampil menilai konsekuensi operasi dari kaitan aditif awal dengan logam aus spesifik memakai acuan Hutchings &amp; Shipway (2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor pengubah nilai kaitan aditif awal dengan logam aus spesifik saat operasi.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acuan istilah: Memperingatkan agar unsur aditif (seng, fosfor, kalsium, molibdenum) tidak disalahartikan sebagai logam keausan mesin. Pengelompokan besaran mengikuti konvensi Hutchings &amp; Shipway (2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Pilah data uji relevan bagi kaitan aditif awal dengan logam aus spesifik.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Validasi kewajaran temuan: Memisahkan profil unsur aditif dari profil unsur keausan (Fe, Cu, Al, Pb).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kehadiran 800 ppm seng dan 700 ppm fosfor pada minyak hidrolik AW berasal dari paket ZDDP, bukan kerusakan logam. Hasil: Memisahkan profil unsur aditif dari profil unsur keausan (Fe, Cu, Al, Pb) (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Sebutkan dua unsur yang biasanya adalah aditif dan dua unsur yang hampir selalu logam aus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Interpretasi batas peringatan logam aus dalam ppm adalah materi Buku 78. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi rangkaian Bab 12 (Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas) sebelum masuk ke Mencegah kepanikan pembacaan laporan laboratorium.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal kaitan aditif awal dengan logam aus spesifik tanpa konteks beban dan putaran mesin.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas Peran Buku 74 dan Rujukan ke Buku 78</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa Buku 74 berhenti pada pemahaman identitas dan batas sifat pelumas baru sebagai modal diagnostik — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menafsirkan batas peran buku 74 dan rujukan ke buku 78 serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mekanisme kerja batas peran buku 74 dan rujukan ke buku 78 pada pelumas cair.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep dasar: Menegaskan bahwa Buku 74 berhenti pada pemahaman identitas dan batas sifat pelumas baru sebagai modal diagnostik. Pengukuran berpedoman pada definisi resmi Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk batas peran buku 74 dan rujukan ke buku 78.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Simpulkan kelayakan operasi: Pemetaan alur belajar dari sifat fluida menuju kondisi mesin.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Setiap pembaca yang akan membaca hasil lab minyak bekas rutin perlu melanjutkan ke Buku 78. Hasil: Pemetaan alur belajar dari sifat fluida menuju kondisi mesin (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Tulis ulang tiga pertanyaan dasar tentang pelumas baru yang harus terjawab sebelum mengirim sampel ke lab.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memuat contoh laporan lab multi-kuartal minyak bekas. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membangun dari pokok Bab 12 (Hubungan Sifat Pelumas Baru dengan Analisis Minyak Bekas), lalu mengarah ke Transisi rapi ke studi kasus lembar data Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis batas peran buku 74 dan rujukan ke buku 78.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek; Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek; Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek; Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 13: Studi Kasus: Membaca Lembar Data Tiga Minyak ISO VG 46</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mempraktikkan seluruh parameter Bab 1–10 secara terpadu melalui perbandingan tiga tipe lembar data minyak hidrolik ISO VG 46 generik (merek A, B, dan C).</p>
 
   <details>
-  <summary><h3>B. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Membedah Profil Merek A (Mineral HM Konvensional)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis contoh lembar data mineral Group I/II: ν₄₀ = 46,0 cSt, ν₁₀₀ = 6,8 cSt, VI = 98, flash point = 216 °C, pour point = −18 °C — acuan ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menerapkan konsep membedah profil merek a (mineral hm konvensional) ketika meninjau spesifikasi teknis sesuai ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: batas tegangan izin, pengaruh beban kejut, kondisi tumpuan ujung</li>
+    <li>Identifikasi parameter membedah profil merek a (mineral hm konvensional) sesuai ISO 3448 (1992).</li>
+    <li>Standar acuan dan syarat kondisi ISO 3448 (1992).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Terminologi inti: Menganalisis contoh lembar data mineral Group I/II: ν₄₀ = 46,0 cSt, ν₁₀₀ = 6,8 cSt, VI = 98, flash point = 216 °C, pour point = −18 °C. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk ISO 3448 (1992).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi membedah profil merek a (mineral hm konvensional).</li>
+    <li>(2) Terapkan prosedur verifikasi ISO 3448 (1992).</li>
+    <li>(3) Uji logika hasil (Profil seimbang berbiaya ekonomis untuk operasi normal).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Densitas 15 °C = 876 kg/m³; cocok untuk pompa industri dalam ruang bersuhu tangki 40–60 °C. Hasil: Profil seimbang berbiaya ekonomis untuk operasi normal (ISO 3448 (1992)). <strong>Latihan:</strong> Verifikasi apakah ν₄₀ = 46,0 cSt berada di tengah toleransi ISO VG 46 (41,4–50,6 cSt).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Data representatif ilustratif generik, bukan promosi produk merek tertentu. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pemeriksaan satuan tiap langkah, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek yang memuat studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan uraian Bab 13 (Studi Kasus: Membaca Lembar Data Tiga Minyak ISO VG 46) menuju Dasar perbandingan terhadap Merek B dan C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk membedah profil merek a (mineral hm konvensional).</p>
   </details>
 
   <details>
-  <summary><h3>D. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Membedah Profil Merek B (Mineral VI Tinggi HVLP)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis profil HVLP: ν₄₀ = 46,2 cSt, ν₁₀₀ = 8,1 cSt, VI = 148, flash point = 212 °C, pour point = −33 °C — acuan ASTM D2270 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek.</p>
-
+  <p>Dapat mengaudit data lapangan terkait membedah profil merek b (mineral vi tinggi hvlp) berlandaskan pedoman ASTM D2270 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kurva faktor koreksi, pembulatan ke arah aman, kolom putaran atau ukuran</li>
+    <li>Pembacaan indikator membedah profil merek b (mineral vi tinggi hvlp) pada TDS.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batasan makna: Menganalisis profil HVLP: ν₄₀ = 46,2 cSt, ν₁₀₀ = 8,1 cSt, VI = 148, flash point = 212 °C, pour point = −33 °C. Notasi suhu dan densitas selalu ditulis eksplisit sesuai ASTM D2270 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk membedah profil merek b (mineral vi tinggi hvlp).</li>
+    <li>(2) Evaluasi deviasi terhadap aturan ASTM D2270 (2024).</li>
+    <li>(3) Catat implikasi langsung (Perlu cek kestabilan geser (shear stability) bila dipakai di tekanan &gt;250 bar).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Keunggulan menonjol pada suhu dingin dan variasi suhu luar ruang yang lebar. Hasil: Perlu cek kestabilan geser (shear stability) bila dipakai di tekanan &gt;250 bar (ASTM D2270 (2024)). <strong>Latihan:</strong> Identifikasi dua perbedaan fisik terbesar antara Merek A dan Merek B.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas merek atau formulasi rahasia pabrikan. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <p>Menyambung alur Bab 13 (Studi Kasus: Membaca Lembar Data Tiga Minyak ISO VG 46) serta berkaitan dengan Menerapkan materi Bab 2 dan Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung membedah profil merek b (mineral vi tinggi hvlp).</p>
   </details>
 
   <details>
-  <summary><h3>E. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Membedah Profil Merek C (Sintetik PAO/Ester Ashless)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis profil sintetik bebas seng: ν₄₀ = 45,5 cSt, ν₁₀₀ = 7,9 cSt, VI = 142, flash point = 246 °C, pour point = −45 °C — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menerapkan konsep membedah profil merek c (sintetik pao/ester ashless) ketika meninjau spesifikasi teknis sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: tegangan kerja terbesar, syarat diterima atau ditolak, syarat diterima atau ditolak</li>
+    <li>Identifikasi parameter membedah profil merek c (sintetik pao/ester ashless) sesuai Bhushan (2013).</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rujukan istilah: Menganalisis profil sintetik bebas seng: ν₄₀ = 45,5 cSt, ν₁₀₀ = 7,9 cSt, VI = 142, flash point = 246 °C, pour point = −45 °C. Hindari pencampuran satuan lama dan SI menurut Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di membedah profil merek c (sintetik pao/ester ashless).</li>
+    <li>(2) Terapkan kriteria klasifikasi Bhushan (2013).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Harga awal lebih tinggi dan kompatibilitas seal harus dicek terlebih dahulu).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Menawarkan batas panas tinggi, perlindungan logam kuning, serta umur oksidasi lebih panjang. Hasil: Harga awal lebih tinggi dan kompatibilitas seal harus dicek terlebih dahulu (Bhushan (2013)). <strong>Latihan:</strong> Jelaskan situasi pabrik yang membenarkan biaya ekstra Merek C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ROI penuh mengikuti kerangka Bab 5. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan uraian Bab 13 (Studi Kasus: Membaca Lembar Data Tiga Minyak ISO VG 46) menuju Menerapkan materi Bab 5 dan Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai membedah profil merek c (sintetik pao/ester ashless) tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>F. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Menyusun Matriks Perbandingan Objektif Lembar Data</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca menimbang tujuh parameter kunci (ν₄₀, ν₁₀₀, VI, flash, pour, aditif, densitas) secara berdampingan — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Dapat mengaudit data lapangan terkait menyusun matriks perbandingan objektif lembar data berlandaskan pedoman Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: bunyi tidak normal, umur pakai tersisa, bunyi tidak normal</li>
+    <li>Pembacaan indikator menyusun matriks perbandingan objektif lembar data pada TDS.</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Terminologi inti: Membantu pembaca menimbang tujuh parameter kunci (ν₄₀, ν₁₀₀, VI, flash, pour, aditif, densitas) secara berdampingan. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi menyusun matriks perbandingan objektif lembar data.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Menghindari pemilihan pelumas berdasarkan satu angka tunggal atau harga termurah).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek diambil kasus yang memuat studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah, lalu studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Menyusun tabel silang dengan catatan merah untuk parameter yang gagal memenuhi kondisi operasi. Hasil: Menghindari pemilihan pelumas berdasarkan satu angka tunggal atau harga termurah (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Tentukan pemenang sementara dari A/B/C untuk ekskavator yang bekerja di suhu −10 °C hingga 40 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Data uji lapangan jangka panjang berada pada Buku 81. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung alur Bab 13 (Studi Kasus: Membaca Lembar Data Tiga Minyak ISO VG 46) serta berkaitan dengan Persiapan latihan pemilihan di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk menyusun matriks perbandingan objektif lembar data.</p>
   </details>
 
   <details>
-  <summary><h3>G. Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Menemukan Parameter yang Hilang pada Lembar Data</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kewaspadaan ketika brosur hanya mencantumkan ISO VG tanpa flash point, TAN awal, demulsibilitas, atau SSI — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek.</p>
-
+  <p>Mampu menerapkan konsep menemukan parameter yang hilang pada lembar data ketika meninjau spesifikasi teknis sesuai Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: alasan kandidat gugur, syarat pelumasan awal, alasan kandidat gugur</li>
+    <li>Identifikasi parameter menemukan parameter yang hilang pada lembar data sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batasan makna: Melatih kewaspadaan ketika brosur hanya mencantumkan ISO VG tanpa flash point, TAN awal, demulsibilitas, atau SSI. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk menemukan parameter yang hilang pada lembar data.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Catat implikasi langsung (Mintalah Technical Data Sheet (TDS) lengkap sebelum menyetujui pembelian).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Brosur ringkas pemasaran sering menyembunyikan hasil uji ASTM D892 (busa) dan ASTM D1401 (pelepasan air). Hasil: Mintalah Technical Data Sheet (TDS) lengkap sebelum menyetujui pembelian (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Sebutkan tiga data teknis yang wajib ditanyakan ulang bila tidak tertulis pada brosur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lembar Keselamatan Bahan (SDS) dibahas dari sisi penyimpanan di Bab 15. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek untuk dipakai pada bab berikutnya, "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Membaca Lembar Data Tiga Minyak ISO VG 46 dari Tiga Merek: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan uraian Bab 13 (Studi Kasus: Membaca Lembar Data Tiga Minyak ISO VG 46) menuju Menutup Bab 13 ke latihan kuantitatif Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung menemukan parameter yang hilang pada lembar data.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan; Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan; Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan; Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 14: Latihan Memilih Kelas ISO VG dari Suhu dan Putaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengasah keterampilan menerjemahkan suhu operasi aktual dan kecepatan putaran bantalan menjadi kandidat kelas ISO VG yang logis menggunakan konsep viskositas kerja.</p>
 
   <details>
-  <summary><h3>A. Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Menentukan Viskositas Kerja Minimum (ν₁) pada Suhu Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kebutuhan viskositas minimum pada suhu kontak aktual (bukan 40 °C) agar film pelumas cukup tebal — acuan Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Memilih Kelas ISO VG dari Temperatur Operasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguasai verifikasi parameter menentukan viskositas kerja minimum (ν₁) pada suhu operasi dan membedakan kondisi berlaku menurut Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi</li>
-    <li>Pokok putaran Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, baris beban terdekat, nomor tabel dan edisi standar</li>
+    <li>Relevansi praktis menentukan viskositas kerja minimum (ν₁) pada suhu operasi di sistem industri.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — latihan Memilih Kelas ISO VG dari Temperatur Operasi; putaran Bantalan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Definisi operasional: Menjelaskan kebutuhan viskositas minimum pada suhu kontak aktual (bukan 40 °C) agar film pelumas cukup tebal. Konteks uji selalu mengikuti Hamrock, Schmid, &amp; Jacobson (2004).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi menentukan viskositas kerja minimum (ν₁) pada suhu operasi.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Hamrock, Schmid, &amp; Jacobson (2004).</li>
+    <li>(3) Validasi kewajaran temuan: Rasio κ = ν/ν₁ ≥ 1 menjadi syarat awal pemisahan permukaan memadai.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan yang memuat latihan Memilih Kelas ISO VG dari Temperatur Operasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Memilih Kelas ISO VG dari Temperatur Operasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Sebagai ilustrasi umum bantalan gelinding berdiameter rata-rata dₘ = 100 mm pada n = 1.500 rpm, diperlukan ν₁ sekitar 13–15 mm²/s pada suhu kerja. Hasil: Rasio κ = ν/ν₁ ≥ 1 menjadi syarat awal pemisahan permukaan memadai (Hamrock, Schmid, &amp; Jacobson (2004)). <strong>Latihan:</strong> Identifikasi mengapa suhu operasi 80 °C memaksa pemilihan ISO VG lebih tinggi daripada 50 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan umur L₁₀ bantalan penuh dibahas di buku elemen mesin. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 14 (Latihan Memilih Kelas ISO VG dari Suhu dan Putaran); terhubung ke Menerapkan Bab 1, Bab 2, dan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan menentukan viskositas kerja minimum (ν₁) pada suhu operasi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Menerjemahkan ν₁ pada Suhu Kerja ke Kelas ISO VG pada 40 °C</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kurva viskositas-temperatur tipikal (VI ~95) untuk memetakan kebutuhan 14 cSt di 70 °C ke kelas VG 46 atau 68 — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Memilih Kelas ISO VG dari Temperatur Operasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu mengintegrasikan menerjemahkan ν₁ pada suhu kerja ke kelas iso vg pada 40 °c ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi</li>
-    <li>Pokok putaran Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, batas defleksi fungsional, batas suhu operasi</li>
+    <li>Evaluasi mutu awal terkait menerjemahkan ν₁ pada suhu kerja ke kelas iso vg pada 40 °c.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (latihan Memilih Kelas ISO VG dari Temperatur Operasi; putaran Bantalan: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Acuan istilah: Menggunakan kurva viskositas-temperatur tipikal (VI ~95) untuk memetakan kebutuhan 14 cSt di 70 °C ke kelas VG 46 atau 68. Pengelompokan besaran mengikuti konvensi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk menerjemahkan ν₁ pada suhu kerja ke kelas iso vg pada 40 °c.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Simpulkan kelayakan operasi: Memilih VG 68 memberi margin keamanan termal jika suhu sesekali naik ke 75 °C.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan diambil kasus yang memuat latihan Memilih Kelas ISO VG dari Temperatur Operasi, lalu latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih Kelas ISO VG dari Temperatur Operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Pada VI 95, oli ISO VG 68 memiliki viskositas sekitar 18–20 cSt di 70 °C, sedangkan VG 46 sekitar 13–14 cSt. Hasil: Memilih VG 68 memberi margin keamanan termal jika suhu sesekali naik ke 75 °C (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Tentukan kandidat kelas ISO VG jika kebutuhan minimum adalah 20 cSt pada 60 °C (VI ~95).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Grafik eksak selalu mengikuti TDS oli merek yang akan dipakai. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: konteks Bab 14 (Latihan Memilih Kelas ISO VG dari Suhu dan Putaran). Lanjutan: Langsung menggunakan persamaan Walther Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara latihan Memilih Kelas ISO VG dari Temperatur Operasi dan putaran Bantalan: Kriteria Batas Aman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengandalkan angka tunggal menerjemahkan ν₁ pada suhu kerja ke kelas iso vg pada 40 °c tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>C. Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Pengaruh Kecepatan Putaran Tinggi terhadap Risiko Panas Geser</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa memilih oli terlalu kental pada poros cepat justru menaikkan rugi gesek dan temperatur operasi — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Pada akhir subbab, pembaca sanggup membedakan latihan Memilih Kelas ISO VG dari Temperatur Operasi dari putaran Bantalan: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan.</p>
-
+  <p>Menguasai verifikasi parameter pengaruh kecepatan putaran tinggi terhadap risiko panas geser dan membedakan kondisi berlaku menurut Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi</li>
-    <li>Pokok putaran Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, retak permukaan, bunyi tidak normal</li>
+    <li>Relevansi praktis pengaruh kecepatan putaran tinggi terhadap risiko panas geser di sistem industri.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (latihan Memilih Kelas ISO VG dari Temperatur Operasi; putaran Bantalan: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konsep dasar: Menjelaskan bahwa memilih oli terlalu kental pada poros cepat justru menaikkan rugi gesek dan temperatur operasi. Pengukuran berpedoman pada definisi resmi Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung pengaruh kecepatan putaran tinggi terhadap risiko panas geser.</li>
+    <li>(2) Bandingkan nilai dengan batas Bhushan (2013).</li>
+    <li>(3) Rekam simpulan teknis: Over-viscosity memicu lingkaran setan pemanasan sendiri (viscous heating).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan diambil kasus yang memuat latihan Memilih Kelas ISO VG dari Temperatur Operasi, lalu latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih Kelas ISO VG dari Temperatur Operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Spindle cepat 10.000 rpm biasanya memakai ISO VG 10–22, bukan VG 68–100. Hasil: Over-viscosity memicu lingkaran setan pemanasan sendiri (viscous heating) (Bhushan (2013)). <strong>Latihan:</strong> Jelaskan mengapa bantalan motor listrik kecepatan tinggi memilih pelumas encer dibanding gearbox torsi besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan termal neraca daya diulas pada Buku 76. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 14 (Latihan Memilih Kelas ISO VG dari Suhu dan Putaran); terhubung ke Menyeimbangkan kriteria beban vs kecepatan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara latihan Memilih Kelas ISO VG dari Temperatur Operasi dan putaran Bantalan: Mode Gagal yang Harus Dicegah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis pengaruh kecepatan putaran tinggi terhadap risiko panas geser.</p>
   </details>
 
   <details>
-  <summary><h3>D. Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Batas Start Dingin Setelah Kelas ISO VG Terpilih</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi apakah kelas VG yang aman saat panas masih mampu dipompa tanpa kavitasi ketika mesin dinyalakan pagi hari — acuan ASTM D97 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Memilih Kelas ISO VG dari Temperatur Operasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengintegrasikan batas start dingin setelah kelas iso vg terpilih ke dalam keputusan pemilihan minyak merujuk ASTM D97 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi</li>
-    <li>Pokok putaran Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kode seri katalog, syarat pelumasan awal, kode seri katalog</li>
+    <li>Evaluasi mutu awal terkait batas start dingin setelah kelas iso vg terpilih.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — latihan Memilih Kelas ISO VG dari Temperatur Operasi; putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Definisi operasional: Memverifikasi apakah kelas VG yang aman saat panas masih mampu dipompa tanpa kavitasi ketika mesin dinyalakan pagi hari. Konteks uji selalu mengikuti ASTM D97 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi batas start dingin setelah kelas iso vg terpilih.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai ASTM D97 (2024).</li>
+    <li>(3) Validasi kewajaran temuan: Jika terlalu kental saat start, pertimbangkan base oil VI tinggi atau pemanas tangki.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan diambil kasus yang memuat latihan Memilih Kelas ISO VG dari Temperatur Operasi, lalu latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Memilih Kelas ISO VG dari Temperatur Operasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli ISO VG 220 mineral bisa melebihi 1.500 cSt saat suhu ruang turun di bawah 15 °C. Hasil: Jika terlalu kental saat start, pertimbangkan base oil VI tinggi atau pemanas tangki (ASTM D97 (2024)). <strong>Latihan:</strong> Periksa dua opsi mitigasi untuk gearbox luar ruang yang memakai VG 320 di daerah dingin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain heater listrik tangki berada di luar cakupan buku ini. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: konteks Bab 14 (Latihan Memilih Kelas ISO VG dari Suhu dan Putaran). Lanjutan: Menyambung Bab 3 dan Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara latihan Memilih Kelas ISO VG dari Temperatur Operasi dan putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan batas start dingin setelah kelas iso vg terpilih.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Lembar Keputusan Pemilihan Awal Kelas ISO VG</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan langkah: data putaran/beban → suhu kerja → target ν₁ → pilih VG → cek start dingin &amp; batas aditif — acuan ISO 3448 (1992).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Memilih Kelas ISO VG dari Temperatur Operasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai verifikasi parameter lembar keputusan pemilihan awal kelas iso vg dan membedakan kondisi berlaku menurut ISO 3448 (1992).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Memilih Kelas ISO VG dari Temperatur Operasi</li>
-    <li>Pokok putaran Bantalan pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, data ukur lapangan</li>
+    <li>Relevansi praktis lembar keputusan pemilihan awal kelas iso vg di sistem industri.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — latihan Memilih Kelas ISO VG dari Temperatur Operasi; putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Acuan istilah: Mengintegrasikan langkah: data putaran/beban → suhu kerja → target ν₁ → pilih VG → cek start dingin &amp; batas aditif. Pengelompokan besaran mengikuti konvensi ISO 3448 (1992).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk lembar keputusan pemilihan awal kelas iso vg.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar ISO 3448 (1992).</li>
+    <li>(3) Simpulkan kelayakan operasi: Dokumentasi teknis memudahkan peninjauan bersama tim perawatan.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Memilih Kelas ISO VG dari Temperatur Operasi dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Memilih Kelas ISO VG dari Temperatur Operasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Alur lima langkah menghasilkan rekomendasi kandidat tunggal beserta satu alternatif cadangan. Hasil: Dokumentasi teknis memudahkan peninjauan bersama tim perawatan (ISO 3448 (1992)). <strong>Latihan:</strong> Terapkan lima langkah tersebut pada pompa sentrifugal 3.000 rpm dengan suhu bantalan 65 °C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Diagnosis kasus gagal lapangan lintas komponen dilanjutkan pada Buku 81. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan untuk dipakai pada bab berikutnya, "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem stick-slip muncul pada pelumasan batas kecepatan rendah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 14 (Latihan Memilih Kelas ISO VG dari Suhu dan Putaran); terhubung ke Menutup bagian pemilihan menuju penyimpanan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Memilih Kelas ISO VG dari Temperatur Operasi dan Putaran Bantalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengandalkan angka tunggal lembar keputusan pemilihan awal kelas iso vg tanpa konteks beban dan putaran mesin.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai; Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai; Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai; Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyimpanan Minyak Baru — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penyimpanan Minyak Baru</li>
-    <li>Pokok pencegahan Kontaminasi sebelum Dipakai pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (penyimpanan Minyak Baru; pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai yang memuat penyimpanan Minyak Baru: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyimpanan Minyak Baru diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Ke depan, hasilnya diteruskan ke "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pelumas memindah panas gesek dari bantalan dan roda gigi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 15: Penyimpanan Minyak Baru dan Pencegahan Kontaminasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan praktik penyimpanan drum, tangki, dan peralatan transfer agar minyak baru tidak tercemar air, debu, atau karat sebelum masuk ke mesin.</p>
 
   <details>
-  <summary><h3>B. Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Fakta Kebersihan Minyak Baru dari Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan anggapan keliru bahwa minyak dalam drum segel baru selalu steril dan bebas partikel keras — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyimpanan Minyak Baru dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari fakta kebersihan minyak baru dari pabrik memakai acuan Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemeriksaan silang hitungan untuk penyimpanan Minyak Baru</li>
-    <li>Pokok pencegahan Kontaminasi sebelum Dipakai pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, catatan pada lembar hitung, nama pemeriksa dan tanggal</li>
+    <li>Faktor pengubah nilai fakta kebersihan minyak baru dari pabrik saat operasi.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — penyimpanan Minyak Baru; pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rujukan istilah: Meluruskan anggapan keliru bahwa minyak dalam drum segel baru selalu steril dan bebas partikel keras. Hindari pencampuran satuan lama dan SI menurut Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi fakta kebersihan minyak baru dari pabrik.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Penyaringan awal (pre-filtering) saat pengisian sangat dianjurkan).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyimpanan Minyak Baru dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyimpanan Minyak Baru yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Minyak drum baru kerap memiliki tingkat partikel di atas target kebersihan sistem hidrolik servo modern. Hasil: Penyaringan awal (pre-filtering) saat pengisian sangat dianjurkan (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan alasan teknis mengapa menuang oli langsung dari drum terbuka ke pompa piston berisiko.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar kode kebersihan ISO 4406 dibahas secara operasional di buku hidrolik/Buku 81. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rangkaian Bab 15 (Penyimpanan Minyak Baru dan Pencegahan Kontaminasi) sebelum masuk ke Menghubungkan mutu fluida ke praktik lapangan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menilai fakta kebersihan minyak baru dari pabrik tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>C. Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Posisi Penyimpanan Drum Horizontal vs Vertikal</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan teknik penumpukan drum horizontal dengan bung pada posisi jam 3 dan jam 9 untuk mencegah masuknya air hujan — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyimpanan Minyak Baru tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca sanggup menafsirkan posisi penyimpanan drum horizontal vs vertikal serta memeriksa kewajaran angkanya merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk penyimpanan Minyak Baru</li>
-    <li>Pokok pencegahan Kontaminasi sebelum Dipakai pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, jejak kesalahan pada angka lain, diameter dalam dan luar tertukar</li>
+    <li>Mekanisme kerja posisi penyimpanan drum horizontal vs vertikal pada pelumas cair.</li>
+    <li>Standar acuan dan syarat kondisi Hutchings &amp; Shipway (2017).</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Pembaca dikenalkan pada kosakata pokoknya — penyimpanan Minyak Baru; pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Terminologi inti: Menguraikan teknik penumpukan drum horizontal dengan bung pada posisi jam 3 dan jam 9 untuk mencegah masuknya air hujan. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk posisi penyimpanan drum horizontal vs vertikal.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Catat implikasi langsung (Seal bung yang terendam minyak tetap kedap terhadap udara lembap).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyimpanan Minyak Baru dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyimpanan Minyak Baru yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Perubahan suhu siang–malam menyebabkan efek pernapasan drum yang menghisap genangan air di atas tutup vertikal. Hasil: Seal bung yang terendam minyak tetap kedap terhadap udara lembap (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Sebutkan dua langkah darurat bila drum terpaksa disimpan di posisi vertikal di luar ruang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Persyaratan izin penyimpanan limbah B3 berada di luar lingkup bab ini. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Membangun dari pokok Bab 15 (Penyimpanan Minyak Baru dan Pencegahan Kontaminasi), lalu mengarah ke Menyambung risiko air di Bab 3 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk posisi penyimpanan drum horizontal vs vertikal.</p>
   </details>
 
   <details>
-  <summary><h3>D. Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Pemisahan Alat Transfer dan Pelabelan Warna</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kontaminasi silang antar-tipe minyak akibat penggunaan satu ember atau pompa manual untuk oli hidrolik dan EP — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyimpanan Minyak Baru tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari pemisahan alat transfer dan pelabelan warna memakai acuan Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk penyimpanan Minyak Baru</li>
-    <li>Pokok pencegahan Kontaminasi sebelum Dipakai pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, syarat pembatal keputusan, perbandingan antar-kandidat</li>
+    <li>Faktor pengubah nilai pemisahan alat transfer dan pelabelan warna saat operasi.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (penyimpanan Minyak Baru; pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batasan makna: Menghindari kontaminasi silang antar-tipe minyak akibat penggunaan satu ember atau pompa manual untuk oli hidrolik dan EP. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di pemisahan alat transfer dan pelabelan warna.</li>
+    <li>(2) Terapkan kriteria klasifikasi Bhushan (2013).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Memangkas kesalahan pencampuran tidak sengaja yang diuraikan di Bab 11).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyimpanan Minyak Baru dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyimpanan Minyak Baru yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Pengkodean warna dan label jelas (ISO VG, tipe aditif, nama mesin) pada setiap wadah transfer dan titik isi. Hasil: Memangkas kesalahan pencampuran tidak sengaja yang diuraikan di Bab 11 (Bhushan (2013)). <strong>Latihan:</strong> Rancang skema label tiga baris untuk membedakan VG 46 HM, VG 220 CLP, dan 15W-40 CK-4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup tata letak bangunan gudang tahan api. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rangkaian Bab 15 (Penyimpanan Minyak Baru dan Pencegahan Kontaminasi) sebelum masuk ke Mencegah kembali skenario Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung pemisahan alat transfer dan pelabelan warna.</p>
   </details>
 
   <details>
-  <summary><h3>E. Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Dampak Kelembapan dan Pernapasan Tangki (Breather)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara uap air mengembun di dinding tangki minyak baru dan merusak stabilitas aditif hidrolik — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyimpanan Minyak Baru dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca sanggup menafsirkan dampak kelembapan dan pernapasan tangki (breather) serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk penyimpanan Minyak Baru</li>
-    <li>Pokok pencegahan Kontaminasi sebelum Dipakai pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: modul atau diametral pitch, tegangan izin (MPa), modul atau diametral pitch</li>
+    <li>Mekanisme kerja dampak kelembapan dan pernapasan tangki (breather) pada pelumas cair.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (penyimpanan Minyak Baru; pencegahan Kontaminasi sebelum Dipakai: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rujukan istilah: Menjelaskan cara uap air mengembun di dinding tangki minyak baru dan merusak stabilitas aditif hidrolik. Hindari pencampuran satuan lama dan SI menurut Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi dampak kelembapan dan pernapasan tangki (breather).</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Menekan pembentukan karat internal dan hidrolisis aditif ester/ZDDP).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai yang memuat penyimpanan Minyak Baru: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyimpanan Minyak Baru diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Penggunaan desiccant breather pada tangki simpan besar membantu menangkap kelembapan dan debu halus. Hasil: Menekan pembentukan karat internal dan hidrolisis aditif ester/ZDDP (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Identifikasi tanda visual sederhana pada silica gel breather yang sudah jenuh air.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perawatan sistem filtrasi berjalan diuraikan terpisah. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membangun dari pokok Bab 15 (Penyimpanan Minyak Baru dan Pencegahan Kontaminasi), lalu mengarah ke Mendasari Bab 18 (air kondensat).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai dampak kelembapan dan pernapasan tangki (breather) tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>F. Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Inspeksi Visual Cepat Sebelum Penanganan Drum</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan pemeriksaan segel, karat permukaan tutup, bau tengik/terbakar, dan kejernihan contoh kecil dalam botol kaca bening — acuan ASTM D92 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyimpanan Minyak Baru tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari inspeksi visual cepat sebelum penanganan drum memakai acuan ASTM D92 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Persamaan kerja dan asumsinya untuk penyimpanan Minyak Baru</li>
-    <li>Pokok pencegahan Kontaminasi sebelum Dipakai pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, koefisien gesek permukaan kontak, rentang putaran operasi</li>
+    <li>Faktor pengubah nilai inspeksi visual cepat sebelum penanganan drum saat operasi.</li>
+    <li>Standar acuan dan syarat kondisi ASTM D92 (2024).</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — penyimpanan Minyak Baru; pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Terminologi inti: Menguraikan pemeriksaan segel, karat permukaan tutup, bau tengik/terbakar, dan kejernihan contoh kecil dalam botol kaca bening. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk ASTM D92 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk inspeksi visual cepat sebelum penanganan drum.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan ASTM D92 (2024).</li>
+    <li>(3) Catat implikasi langsung (Menahan drum bermasalah di area karantina untuk verifikasi laboratorium).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai yang memuat penyimpanan Minyak Baru: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyimpanan Minyak Baru diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Kekeruhan seperti susu mengindikasikan emulsi air bebas sebelum minyak menyentuh mesin. Hasil: Menahan drum bermasalah di area karantina untuk verifikasi laboratorium (ASTM D92 (2024)). <strong>Latihan:</strong> Tentukan tindakan bila segel drum minyak baru ditemukan longgar saat penerimaan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Prosedur pengembalian barang komersial tidak dibahas. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyimpanan Minyak Baru dan Pencegahan Kontaminasi sebelum Dipakai untuk dipakai pada bab berikutnya, "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi rangkaian Bab 15 (Penyimpanan Minyak Baru dan Pencegahan Kontaminasi) sebelum masuk ke Melengkapi panduan manajemen stok Bab 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk inspeksi visual cepat sebelum penanganan drum.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas; Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas; Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas; Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai minyak Hidrolik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: perbandingan antar-kandidat, syarat pembatal keputusan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas diambil kasus yang memuat minyak Hidrolik, lalu minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak Hidrolik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Ke depan, hasilnya diteruskan ke "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas dengan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 16: Minyak Hidrolik, Roda Gigi, dan Turbin sebagai Keluarga Aplikasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan perbedaan filosofi paket aditif dan sifat fisik tiga keluarga minyak industri utama agar tidak tertukar di lapangan.</p>
 
   <details>
-  <summary><h3>B. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Keluarga Minyak Hidrolik (HL, HM, HVLP)</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan prioritas anti-aus, stabilitas oksidasi, pelepasan udara cepat, dan demulsibilitas pada sistem bertekanan tinggi — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minyak Hidrolik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Dapat mengaudit data lapangan terkait keluarga minyak hidrolik (hl, hm, hvlp) berlandaskan pedoman Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: putaran poros (rpm), torsi terpasang (N·m), diameter nominal (mm)</li>
+    <li>Pembacaan indikator keluarga minyak hidrolik (hl, hm, hvlp) pada TDS.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsep dasar: Menekankan prioritas anti-aus, stabilitas oksidasi, pelepasan udara cepat, dan demulsibilitas pada sistem bertekanan tinggi. Pengukuran berpedoman pada definisi resmi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi keluarga minyak hidrolik (hl, hm, hvlp).</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Melindungi celah mikroskopis katup proporsional dan pompa.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas yang memuat minyak Hidrolik: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minyak Hidrolik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Kelas umum berkisar ISO VG 32, 46, hingga 68 dengan kadar air bebas harus minimal. Hasil: Melindungi celah mikroskopis katup proporsional dan pompa (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Sebutkan dua sifat wajib minyak hidrolik yang berbeda dari minyak mesin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain rangkaian katup hidrolik diulas pada rumpun daya fluida. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minyak Hidrolik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: sifat material pada suhu kerja, pengaruh beban kejut, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas diambil kasus yang memuat minyak Hidrolik, lalu minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak Hidrolik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan minyak Hidrolik dari minyak Roda Gigi dan memilih pendekatan yang tepat untuk masing-masing di dalam minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pencatatan hasil antara, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas diambil kasus yang memuat minyak Hidrolik, lalu minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak Hidrolik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung alur Bab 16 (Minyak Hidrolik, Roda Gigi, dan Turbin sebagai Keluarga Aplikasi) serta berkaitan dengan Menerapkan Bab 6 dan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara minyak Hidrolik dan minyak Roda Gigi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis keluarga minyak hidrolik (hl, hm, hvlp).</p>
   </details>
 
   <details>
-  <summary><h3>E. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Keluarga Minyak Roda Gigi Industri (CLP/EP)</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan viskositas lebih tinggi (ISO VG 150–460) serta paket aditif EP untuk menahan beban kejut geser gigi — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok minyak Hidrolik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu menerapkan konsep keluarga minyak roda gigi industri (clp/ep) ketika meninjau spesifikasi teknis sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, kolom putaran atau ukuran</li>
+    <li>Identifikasi parameter keluarga minyak roda gigi industri (clp/ep) sesuai Bhushan (2013).</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel) diurai lebih dulu, sebab kekeliruan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Definisi operasional: Menekankan viskositas lebih tinggi (ISO VG 150–460) serta paket aditif EP untuk menahan beban kejut geser gigi. Konteks uji selalu mengikuti Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk keluarga minyak roda gigi industri (clp/ep).</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Bhushan (2013).</li>
+    <li>(3) Simpulkan kelayakan operasi: Paket EP yang tidak tepat dapat mengganggu kompatibilitas logam kuning.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas diambil kasus yang memuat minyak Hidrolik, lalu minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak Hidrolik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Tingkat perlindungan scuffing yang tinggi menjadi kunci saat terjadi kontak gigi berkecepatan rendah–torsi besar. Hasil: Paket EP yang tidak tepat dapat mengganggu kompatibilitas logam kuning (Bhushan (2013)). <strong>Latihan:</strong> Jelaskan mengapa minyak hidrolik VG 46 dilarang menggantikan minyak gearbox VG 220.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode uji beban FZG disebut hanya sebagai indikator perbandingan TDS. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaitkan uraian Bab 16 (Minyak Hidrolik, Roda Gigi, dan Turbin sebagai Keluarga Aplikasi) menuju Terhubung ke Bab 6 dan Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan keluarga minyak roda gigi industri (clp/ep).</p>
   </details>
 
   <details>
-  <summary><h3>F. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Keluarga Minyak Turbin dan Sirkulasi (R&amp;O)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kebutuhan kemurnian tinggi, kandungan aditif sangat rendah (tanpa deterjen/EP berat), dan daya pisah air ekstrem — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minyak Hidrolik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Dapat mengaudit data lapangan terkait keluarga minyak turbin dan sirkulasi (r&amp;o) berlandaskan pedoman Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, syarat diterima atau ditolak, pencatatan angka penentu</li>
+    <li>Pembacaan indikator keluarga minyak turbin dan sirkulasi (r&amp;o) pada TDS.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Istilah penyusunnya — minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Acuan istilah: Menjelaskan kebutuhan kemurnian tinggi, kandungan aditif sangat rendah (tanpa deterjen/EP berat), dan daya pisah air ekstrem. Pengelompokan besaran mengikuti konvensi Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung keluarga minyak turbin dan sirkulasi (r&amp;o).</li>
+    <li>(2) Bandingkan nilai dengan batas Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Rekam simpulan teknis: Kontaminasi deterjen akan menghancurkan kemampuan pemisahan air di tangki turbin.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas yang memuat minyak Hidrolik: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minyak Hidrolik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli turbin umumnya ISO VG 32 atau VG 46 dengan fokus pada oksidasi jangka panjang dan anti-karat. Hasil: Kontaminasi deterjen akan menghancurkan kemampuan pemisahan air di tangki turbin (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Identifikasi sifat apa yang paling membedakan oli turbin VG 46 dari oli hidrolik VG 46.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji TOST atau RPVOT penuh berada di luar cakupan pengantar ini. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung alur Bab 16 (Minyak Hidrolik, Roda Gigi, dan Turbin sebagai Keluarga Aplikasi) serta berkaitan dengan Mencegah salah substitusi silang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal keluarga minyak turbin dan sirkulasi (r&amp;o) tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>G. Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Mengapa Tidak Ada Satu 'Minyak Universal' untuk Semua Mesin</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan trade-off kimia antara sifat pelarut kotoran (deterjen) dan sifat pemisahan air (demulsibilitas) — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan minyak Hidrolik dari minyak Roda Gigi dan memilih pendekatan yang tepat untuk masing-masing di dalam minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas.</p>
-
+  <p>Mampu menerapkan konsep mengapa tidak ada satu 'minyak universal' untuk semua mesin ketika meninjau spesifikasi teknis sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk minyak Hidrolik</li>
-    <li>Pokok minyak Roda Gigi pada subbab ini</li>
-    <li>Pokok dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, panas berlebih, bunyi tidak normal</li>
+    <li>Identifikasi parameter mengapa tidak ada satu 'minyak universal' untuk semua mesin sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — minyak Hidrolik; minyak Roda Gigi; dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konsep dasar: Menjelaskan trade-off kimia antara sifat pelarut kotoran (deterjen) dan sifat pemisahan air (demulsibilitas). Pengukuran berpedoman pada definisi resmi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi mengapa tidak ada satu 'minyak universal' untuk semua mesin.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Setiap keluarga mengoptimalkan sifat berlawanan sesuai kebutuhan sistem.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas diambil kasus yang memuat minyak Hidrolik, lalu minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak Hidrolik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Minyak mesin yang bagus menahan air dan jelaga dalam suspensi justru buruk bagi tangki turbin yang harus mengendapkan air. Hasil: Setiap keluarga mengoptimalkan sifat berlawanan sesuai kebutuhan sistem (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Berikan contoh dua pasangan sifat yang saling bertentangan dalam satu formula minyak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Oli traktor serbaguna (STOU/UTTO) tidak dibahas terperinci. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas untuk dipakai pada bab berikutnya, "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak Hidrolik, Minyak Roda Gigi, dan Minyak Turbin sebagai Keluarga Aplikasi Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaitkan uraian Bab 16 (Minyak Hidrolik, Roda Gigi, dan Turbin sebagai Keluarga Aplikasi) menuju Menyambung risiko lapangan di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis mengapa tidak ada satu 'minyak universal' untuk semua mesin.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Panduan Singkat Identifikasi Kesesuaian Keluarga di Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan tabel verifikasi cepat aplikasi, kisaran ISO VG tipikal, dan jenis aditif dominan untuk inspeksi harian — acuan ISO 3448 (1992).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Dapat mengaudit data lapangan terkait panduan singkat identifikasi kesesuaian keluarga di lapangan berlandaskan pedoman ISO 3448 (1992).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembacaan indikator panduan singkat identifikasi kesesuaian keluarga di lapangan pada TDS.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi operasional: Menyajikan tabel verifikasi cepat aplikasi, kisaran ISO VG tipikal, dan jenis aditif dominan untuk inspeksi harian. Konteks uji selalu mengikuti ISO 3448 (1992).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk panduan singkat identifikasi kesesuaian keluarga di lapangan.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar ISO 3448 (1992).</li>
+    <li>(3) Simpulkan kelayakan operasi: Mengurangi kesalahan manusia saat rotasi teknisi baru.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Mencocokkan kode DIN/AGMA/ISO pada pelat nama mesin dengan TDS drum sebelum pengisian. Hasil: Mengurangi kesalahan manusia saat rotasi teknisi baru (ISO 3448 (1992)). <strong>Latihan:</strong> Gunakan tabel cepat untuk menolak permintaan mengisi gearbox dengan oli kompresor.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan rekomendasi resmi pabrikan peralatan. Angka contoh berlaku bagi konteks uji terstandar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung alur Bab 16 (Minyak Hidrolik, Roda Gigi, dan Turbin sebagai Keluarga Aplikasi) serta berkaitan dengan Pengantar ke realitas operasi ekstrem Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan panduan singkat identifikasi kesesuaian keluarga di lapangan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu; Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu; Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu; Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 17: Batas Lembar Data Laboratorium terhadap Kinerja Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih cara pandang kritis terhadap angka laboratorium yang ideal ketika dihadapkan pada panas berlebih, debu, getaran, dan beban kejut di lapangan nyata.</p>
 
   <details>
-  <summary><h3>A. Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Kesenjangan Suhu Pengujian 40 °C/100 °C vs Suhu Operasi Nyata</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa oli dengan hasil lab identik dapat berperilaku berbeda jika suhu hotspot lokal mencapai 130 °C — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengintegrasikan kesenjangan suhu pengujian 40 °c/100 °c vs suhu operasi nyata ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pencatatan hasil antara, ukuran akhir siap gambar</li>
+    <li>Evaluasi mutu awal terkait kesenjangan suhu pengujian 40 °c/100 °c vs suhu operasi nyata.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batasan makna: Menunjukkan bahwa oli dengan hasil lab identik dapat berperilaku berbeda jika suhu hotspot lokal mencapai 130 °C. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: kurva Stribeck memetakan gesekan terhadap eta U per W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi kesenjangan suhu pengujian 40 °c/100 °c vs suhu operasi nyata.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Beri margin keamanan lebih lebar untuk lingkungan berdebu dan beriklim panas).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu diambil kasus yang memuat batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah, lalu batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Uji viskositas standar tidak merekam degradasi film di titik panas bantalan. Hasil: Beri margin keamanan lebih lebar untuk lingkungan berdebu dan beriklim panas (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan mengapa dua merek oli VG 46 sama-sama lulus TDS namun berbeda umur pakai di pabrik semen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Simulasi CFD termal ruang bakar/bantalan berada di luar cakupan buku. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Ke depan, hasilnya diteruskan ke "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: konteks Bab 17 (Batas Lembar Data Laboratorium terhadap Kinerja Lapangan). Lanjutan: Melanjutkan prinsip kehati-hatian Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah mencampur satuan lama dan SI saat menghitung kesenjangan suhu pengujian 40 °c/100 °c vs suhu operasi nyata.</p>
   </details>
 
   <details>
-  <summary><h3>B. Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Pengaruh Debu Silika dan Partikel Abrasif Eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa paket aditif AW terbaik sekalipun tidak mampu menghentikan goresan abrasif partikel pasir keras — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Pada akhir subbab, pembaca sanggup membedakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu.</p>
-
+  <p>Menguasai verifikasi parameter pengaruh debu silika dan partikel abrasif eksternal dan membedakan kondisi berlaku menurut Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, satuan kepala kolom, kurva faktor koreksi</li>
+    <li>Relevansi praktis pengaruh debu silika dan partikel abrasif eksternal di sistem industri.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rujukan istilah: Menjelaskan bahwa paket aditif AW terbaik sekalipun tidak mampu menghentikan goresan abrasif partikel pasir keras. Hindari pencampuran satuan lama dan SI menurut Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk pengaruh debu silika dan partikel abrasif eksternal.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Bhushan (2013).</li>
+    <li>(3) Catat implikasi langsung (Pengendalian masuknya debu (seal, breather) sama pentingnya dengan mutu minyak).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu diambil kasus yang memuat batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel, lalu batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Kekerasan silika melampaui kekerasan baja bantalan, sehingga langsung memotong permukaan logam. Hasil: Pengendalian masuknya debu (seal, breather) sama pentingnya dengan mutu minyak (Bhushan (2013)). <strong>Latihan:</strong> Bedakan mekanisme keausan yang dicegah ZDDP versus yang hanya bisa dicegah filter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain seal labirin dibahas terpisah pada elemen mesin. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu dengan pakem stick-slip muncul pada pelumasan batas kecepatan rendah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 17 (Batas Lembar Data Laboratorium terhadap Kinerja Lapangan); terhubung ke Menyambung Bab 6 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai pengaruh debu silika dan partikel abrasif eksternal tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Siklus Start-Stop dan Beban Kejut Tidak Tertangkap di TDS</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana mesin dengan start-stop tinggi sering beroperasi pada rezim batas sebelum tekanan hidrodinamik terbangun — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Pada akhir subbab, pembaca sanggup membedakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu.</p>
-
+  <p>Mampu mengintegrasikan siklus start-stop dan beban kejut tidak tertangkap di tds ke dalam keputusan pemilihan minyak merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, batas suhu operasi, kriteria kekakuan</li>
+    <li>Evaluasi mutu awal terkait siklus start-stop dan beban kejut tidak tertangkap di tds.</li>
+    <li>Standar acuan dan syarat kondisi Hutchings &amp; Shipway (2017).</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — pelumas memindah panas gesek dari bantalan dan roda gigi. Unsur istilah yang menyusunnya (batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Terminologi inti: Menguraikan bagaimana mesin dengan start-stop tinggi sering beroperasi pada rezim batas sebelum tekanan hidrodinamik terbangun. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di siklus start-stop dan beban kejut tidak tertangkap di tds.</li>
+    <li>(2) Terapkan kriteria klasifikasi Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Pemilihan aditif permukaan dan jadwal penggantian wajib menyesuaikan profil tugas).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu diambil kasus yang memuat batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman, lalu batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> TDS hanya mencerminkan kondisi fluida statis atau tunak standar laboratorium. Hasil: Pemilihan aditif permukaan dan jadwal penggantian wajib menyesuaikan profil tugas (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Tentukan dua penyesuaian jadwal perawatan pada derek lapangan dibanding pompa stabil 24 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis lengkap rezim peralihan Stribeck ada di Buku 73. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu dengan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat: konteks Bab 17 (Batas Lembar Data Laboratorium terhadap Kinerja Lapangan). Lanjutan: Pengingat kembali terhadap batas uji lab.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk siklus start-stop dan beban kejut tidak tertangkap di tds.</p>
   </details>
 
   <details>
-  <summary><h3>D. Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Pembentukan Varnish dan Lumpur pada Sistem Beban Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan proses oksidasi lanjutan yang tidak selalu tercermin oleh kenaikan kecil viskositas atau TAN — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai verifikasi parameter pembentukan varnish dan lumpur pada sistem beban tinggi dan membedakan kondisi berlaku menurut Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: pola kegagalan tipikal, pitting atau skor, deformasi permanen</li>
+    <li>Relevansi praktis pembentukan varnish dan lumpur pada sistem beban tinggi di sistem industri.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Batasan makna: Menjelaskan proses oksidasi lanjutan yang tidak selalu tercermin oleh kenaikan kecil viskositas atau TAN. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi pembentukan varnish dan lumpur pada sistem beban tinggi.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Kebersihan tangki dan pemantauan berkala melengkapi data TDS awal).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu yang memuat batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli Group II yang bersih dapat tetap memunculkan endapan varnish bila mengalami hot-spot atau percikan elektrostatik. Hasil: Kebersihan tangki dan pemantauan berkala melengkapi data TDS awal (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Sebutkan dua gejala fisik awal varnish pada katup hidrolik presisi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji MPC (Membrane Patch Colorimetry) untuk varnish dibahas di Buku 78. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 17 (Batas Lembar Data Laboratorium terhadap Kinerja Lapangan); terhubung ke Kritis untuk mesin ber-servo.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung pembentukan varnish dan lumpur pada sistem beban tinggi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Cara Bijak Membaca Klaim Pemasaran pada Brosur</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan pembedaan klaim kualitatif ('tahan panas ekstrem') dari angka uji standar ber-metode jelas (ASTM/ISO/DIN) — acuan ASTM D92 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Pada akhir subbab, pembaca sanggup membedakan batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu.</p>
-
+  <p>Mampu mengintegrasikan cara bijak membaca klaim pemasaran pada brosur ke dalam keputusan pemilihan minyak merujuk ASTM D92 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: alternatif merek setara, syarat pelumasan awal, alternatif merek setara</li>
+    <li>Evaluasi mutu awal terkait cara bijak membaca klaim pemasaran pada brosur.</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rujukan istilah: Mengajarkan pembedaan klaim kualitatif ('tahan panas ekstrem') dari angka uji standar ber-metode jelas (ASTM/ISO/DIN). Hindari pencampuran satuan lama dan SI menurut ASTM D92 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk cara bijak membaca klaim pemasaran pada brosur.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan ASTM D92 (2024).</li>
+    <li>(3) Catat implikasi langsung (Mengurangi risiko pembelian pelumas tidak sesuai spesifikasi).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu yang memuat batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Selalu minta metode uji dan satuan bersama setiap angka kinerja luar biasa. Hasil: Mengurangi risiko pembelian pelumas tidak sesuai spesifikasi (ASTM D92 (2024)). <strong>Latihan:</strong> Identifikasi dua kalimat pemasaran brosur yang tidak dapat diverifikasi tanpa kode ASTM/ISO.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menilai produk dagang spesifik. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Lembar Data Laboratorium terhadap Kinerja Minyak di Lapangan Panas Berdebu untuk dipakai pada bab berikutnya, "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: konteks Bab 17 (Batas Lembar Data Laboratorium terhadap Kinerja Lapangan). Lanjutan: Menutup Bab 17 sebelum aplikasi kompresor Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai cara bijak membaca klaim pemasaran pada brosur tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas; Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas; Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas; Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minyak untuk Kompresor Udara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk minyak untuk Kompresor Udara</li>
-    <li>Pokok penolakan Air Kondensat dalam Tangki Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pola kegagalan tipikal, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — minyak untuk Kompresor Udara; penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minyak untuk Kompresor Udara dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minyak untuk Kompresor Udara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Ke depan, hasilnya diteruskan ke "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 18: Minyak Kompresor Udara dan Penolakan Air Kondensat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas tantangan khusus oli kompresor udara—oksidasi akibat tekanan parsial oksigen tinggi, risiko deposit karbon, dan kondensasi air—secara pengantar.</p>
 
   <details>
-  <summary><h3>B. Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Risiko Oksidasi dan Titik Nyala pada Kompresor Piston/Sekrup</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan lingkungan bersuhu tinggi kaya oksigen yang mempercepat penuaan kimia dan penumpukan karbon katup — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok minyak untuk Kompresor Udara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca sanggup menafsirkan risiko oksidasi dan titik nyala pada kompresor piston/sekrup serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemilihan dari katalog pabrikan untuk minyak untuk Kompresor Udara</li>
-    <li>Pokok penolakan Air Kondensat dalam Tangki Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: alternatif merek setara, kode seri katalog, alasan kandidat gugur</li>
+    <li>Mekanisme kerja risiko oksidasi dan titik nyala pada kompresor piston/sekrup pada pelumas cair.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — minyak untuk Kompresor Udara; penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Acuan istilah: Menjelaskan lingkungan bersuhu tinggi kaya oksigen yang mempercepat penuaan kimia dan penumpukan karbon katup. Pengelompokan besaran mengikuti konvensi Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pelumas memindah panas gesek dari bantalan dan roda gigi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi risiko oksidasi dan titik nyala pada kompresor piston/sekrup.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Deposit karbon panas di saluran keluar menjadi risiko keselamatan serius.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas diambil kasus yang memuat minyak untuk Kompresor Udara, lalu minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak untuk Kompresor Udara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli kompresor membutuhkan flash point memadai (&gt;210 °C untuk mineral/lebih tinggi untuk sintetik) serta kecenderungan deposit rendah. Hasil: Deposit karbon panas di saluran keluar menjadi risiko keselamatan serius (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Bandingkan mengapa oli mesin ber-deterjen tidak ideal untuk kompresor udara industri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain katup tekan kompresor berada di buku mesin fluida. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil minyak untuk Kompresor Udara dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk minyak untuk Kompresor Udara</li>
-    <li>Pokok penolakan Air Kondensat dalam Tangki Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: kondisi batas idealisasi, keputusan terima atau hitung ulang, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Pembaca dikenalkan pada kosakata pokoknya — minyak untuk Kompresor Udara; penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas yang memuat minyak untuk Kompresor Udara: diketahui dan ditanyakan ditulis lebih dulu, pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck diterapkan pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada minyak untuk Kompresor Udara diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membangun dari pokok Bab 18 (Minyak Kompresor Udara dan Penolakan Air Kondensat), lalu mengarah ke Menerapkan Bab 3 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (stick-slip muncul pada pelumasan batas kecepatan rendah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengandalkan angka tunggal risiko oksidasi dan titik nyala pada kompresor piston/sekrup tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>D. Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Terbentuknya Air Kondensat dan Pentingnya Demulsibilitas</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan proses pendinginan udara lembap bertekanan menjadi tetesan air di tangki separator kompresor — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Pada akhir subbab, pembaca sanggup membedakan minyak untuk Kompresor Udara dari penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari terbentuknya air kondensat dan pentingnya demulsibilitas memakai acuan Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk minyak untuk Kompresor Udara</li>
-    <li>Pokok penolakan Air Kondensat dalam Tangki Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, diameter dalam dan luar tertukar, jejak kesalahan pada angka lain</li>
+    <li>Faktor pengubah nilai terbentuknya air kondensat dan pentingnya demulsibilitas saat operasi.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — minyak untuk Kompresor Udara; penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsep dasar: Menguraikan proses pendinginan udara lembap bertekanan menjadi tetesan air di tangki separator kompresor. Pengukuran berpedoman pada definisi resmi Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk terbentuknya air kondensat dan pentingnya demulsibilitas.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Bhushan (2013).</li>
+    <li>(3) Simpulkan kelayakan operasi: Mencegah emulsi putih yang meluruhkan kapasitas pelumasan bantalan sekrup.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minyak untuk Kompresor Udara dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minyak untuk Kompresor Udara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Oli kompresor dirancang agar cepat memisahkan air (good demulsibility) supaya air dapat dibuang lewat drain bawah. Hasil: Mencegah emulsi putih yang meluruhkan kapasitas pelumasan bantalan sekrup (Bhushan (2013)). <strong>Latihan:</strong> Jelaskan langkah harian sederhana membuang kondensat tanpa menguras oli bersih.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengering udara (air dryer) dibahas pada sistem utilitas terpisah. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem kurva Stribeck memetakan gesekan terhadap eta U per W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi rangkaian Bab 18 (Minyak Kompresor Udara dan Penolakan Air Kondensat) sebelum masuk ke Menyambung Bab 7 dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis terbentuknya air kondensat dan pentingnya demulsibilitas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Pelepasan Udara (Air Release) pada Kompresor Sekrup Injeksi</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kompresor sekrup yang mencampur langsung oli dan udara bertekanan sehingga butuh pelepasan gelembung super cepat — acuan ASTM D892 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Pada akhir subbab, pembaca sanggup membedakan minyak untuk Kompresor Udara dari penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas.</p>
-
+  <p>Pembaca sanggup menafsirkan pelepasan udara (air release) pada kompresor sekrup injeksi serta memeriksa kewajaran angkanya merujuk ASTM D892 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk minyak untuk Kompresor Udara</li>
-    <li>Pokok penolakan Air Kondensat dalam Tangki Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, biaya dan ketersediaan, syarat pembatal keputusan</li>
+    <li>Mekanisme kerja pelepasan udara (air release) pada kompresor sekrup injeksi pada pelumas cair.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — minyak untuk Kompresor Udara; penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Definisi operasional: Membedakan kompresor sekrup yang mencampur langsung oli dan udara bertekanan sehingga butuh pelepasan gelembung super cepat. Konteks uji selalu mengikuti ASTM D892 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung pelepasan udara (air release) pada kompresor sekrup injeksi.</li>
+    <li>(2) Bandingkan nilai dengan batas ASTM D892 (2024).</li>
+    <li>(3) Rekam simpulan teknis: Mengurangi konsumsi oli dan melindungi alat pneumatik di hilir.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus minyak untuk Kompresor Udara dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data minyak untuk Kompresor Udara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Kegagalan memisahkan udara memperbesar oil carryover ke jaringan pipa udara tekan. Hasil: Mengurangi konsumsi oli dan melindungi alat pneumatik di hilir (ASTM D892 (2024)). <strong>Latihan:</strong> Sebutkan dua dampak langsung busa berlebih pada elemen oil separator.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efisiensi filter koalesen tidak dibahas mendalam. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <p>Membangun dari pokok Bab 18 (Minyak Kompresor Udara dan Penolakan Air Kondensat), lalu mengarah ke Menerapkan Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan pelepasan udara (air release) pada kompresor sekrup injeksi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Pilihan Mineral vs Sintetik (PAO/Diester) pada Kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perpanjangan interval ganti dari ~2.000 jam (mineral) menuju 4.000–8.000 jam (sintetik) pada beban normal — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok minyak untuk Kompresor Udara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Terampil menilai konsekuensi operasi dari pilihan mineral vs sintetik (pao/diester) pada kompresor memakai acuan Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Notasi dan satuan untuk minyak untuk Kompresor Udara</li>
-    <li>Pokok penolakan Air Kondensat dalam Tangki Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: torsi terpasang (N·m), jari-jari fillet (mm), putaran poros (rpm)</li>
+    <li>Faktor pengubah nilai pilihan mineral vs sintetik (pao/diester) pada kompresor saat operasi.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — minyak untuk Kompresor Udara; penolakan Air Kondensat dalam Tangki Sekilas: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Acuan istilah: Menjelaskan perpanjangan interval ganti dari ~2.000 jam (mineral) menuju 4.000–8.000 jam (sintetik) pada beban normal. Pengelompokan besaran mengikuti konvensi Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi pilihan mineral vs sintetik (pao/diester) pada kompresor.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Validasi kewajaran temuan: Pertimbangkan biaya total dan suhu operasi ruang kompresor.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas diambil kasus yang memuat minyak untuk Kompresor Udara, lalu minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem stick-slip muncul pada pelumasan batas kecepatan rendah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data minyak untuk Kompresor Udara dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Sintetik diester memiliki sifat melarutkan kerak alami namun wajib dicek kecocokannya dengan seal dan cat. Hasil: Pertimbangkan biaya total dan suhu operasi ruang kompresor (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Evaluasi kapan peningkatan ke PAO lebih ekonomis daripada mineral pada pabrik 24 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup kompresor gas alam atau refrigerasi. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas untuk dipakai pada bab berikutnya, "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan minyak untuk Kompresor Udara dan Penolakan Air Kondensat dalam Tangki Sekilas dengan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi rangkaian Bab 18 (Minyak Kompresor Udara dan Penolakan Air Kondensat) sebelum masuk ke Menerapkan kerangka TCO Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal pilihan mineral vs sintetik (pao/diester) pada kompresor tanpa konteks beban dan putaran mesin.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Tanda Awal Penurunan Kualitas Oli Kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum indikator fisik sederhana seperti perubahan bau menyengat, penggelapan cepat, dan kenaikan suhu buang — acuan Stachowiak &amp; Batchelor (2014).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca sanggup menafsirkan tanda awal penurunan kualitas oli kompresor serta memeriksa kewajaran angkanya merujuk Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mekanisme kerja tanda awal penurunan kualitas oli kompresor pada pelumas cair.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsep dasar: Merangkum indikator fisik sederhana seperti perubahan bau menyengat, penggelapan cepat, dan kenaikan suhu buang. Pengukuran berpedoman pada definisi resmi Stachowiak &amp; Batchelor (2014).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk tanda awal penurunan kualitas oli kompresor.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Simpulkan kelayakan operasi: Memicu jadwal uji lab atau penggantian sebelum macet.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Kenaikan suhu operasi bertahap sering menjadi petunjuk awal pengentalan atau deposit pendingin. Hasil: Memicu jadwal uji lab atau penggantian sebelum macet (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Sebutkan tiga indikator fisik saat inspeksi mingguan kaca intip (sight glass).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis lengkap tren logam aus tetap pada Buku 78. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membangun dari pokok Bab 18 (Minyak Kompresor Udara dan Penolakan Air Kondensat), lalu mengarah ke Menutup Bab 18 menuju kode approval Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis tanda awal penurunan kualitas oli kompresor.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 19: Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas; Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas; Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas; Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 19: Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedakan klaim 'rekomendasi untuk', 'memenuhi spesifikasi', dan 'disetujui resmi' (OEM Approval) agar teknisi tidak tertipu label kemasan.</p>
 
   <details>
-  <summary><h3>A. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Perbedaan 'Meets/Suitable For' vs 'Approved By OEM'</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan perbedaan hukum dan pengujian antara klaim sepihak pabrikan oli dan sertifikasi resmi hasil uji pabrikan mesin — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu menerapkan konsep perbedaan 'meets/suitable for' vs 'approved by oem' ketika meninjau spesifikasi teknis sesuai Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan penerapan di bengkel untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, arah beban terbalik, arah beban terbalik</li>
+    <li>Identifikasi parameter perbedaan 'meets/suitable for' vs 'approved by oem' sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>Standar acuan dan syarat kondisi Stachowiak &amp; Batchelor (2014).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Terminologi inti: Menguraikan perbedaan hukum dan pengujian antara klaim sepihak pabrikan oli dan sertifikasi resmi hasil uji pabrikan mesin. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi perbedaan 'meets/suitable for' vs 'approved by oem'.</li>
+    <li>(2) Terapkan prosedur verifikasi Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Uji logika hasil (Kritis untuk menjaga garansi mesin baru bernilai tinggi).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas yang memuat membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Label 'Approved' berarti formula lulus protokol uji bangku dan terdaftar resmi di buku persetujuan OEM. Hasil: Kritis untuk menjaga garansi mesin baru bernilai tinggi (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Tentukan frasa label mana yang paling kuat untuk memenuhi syarat garansi alat berat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sengketa hukum klaim garansi kendaraan. Kaidah khusus merek tertentu tetap wajib diverifikasi ulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Ke depan, hasilnya diteruskan ke "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan uraian Bab 19 (Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan) menuju Melengkapi bacaan kode API di Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teori Reynolds menjelaskan tekanan lapisan tipis pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk perbedaan 'meets/suitable for' vs 'approved by oem'.</p>
   </details>
 
   <details>
-  <summary><h3>B. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Mengenal Skema ACEA, JASO, dan DIN secara Ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan standar Eropa (ACEA A/B, C, E), Jepang (JASO MA/MB), dan industri Jerman (DIN 51524/51517) di samping API — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Dapat mengaudit data lapangan terkait mengenal skema acea, jaso, dan din secara ringkas berlandaskan pedoman Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keputusan desain akhir untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, margin keamanan terpilih, angka terpilih untuk gambar kerja</li>
+    <li>Pembacaan indikator mengenal skema acea, jaso, dan din secara ringkas pada TDS.</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: pelumas memindah panas gesek dari bantalan dan roda gigi. Pembaca dikenalkan pada kosakata pokoknya — membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Batasan makna: Menempatkan standar Eropa (ACEA A/B, C, E), Jepang (JASO MA/MB), dan industri Jerman (DIN 51524/51517) di samping API. Notasi suhu dan densitas selalu ditulis eksplisit sesuai Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk mengenal skema acea, jaso, dan din secara ringkas.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan Bhushan (2013).</li>
+    <li>(3) Catat implikasi langsung (Satu standar wilayah belum tentu cukup bagi desain mesin wilayah lain).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas yang memuat membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Sepeda motor berkopling basah memerlukan JASO MA agar aditif friction modifier tidak membuat kopling selip. Hasil: Satu standar wilayah belum tentu cukup bagi desain mesin wilayah lain (Bhushan (2013)). <strong>Latihan:</strong> Jelaskan risiko menuangkan oli mobil hemat energi ber-API SP ke motor berkopling basah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tabel spesifikasi lengkap setiap kelas ACEA/JASO berada di dokumen asli standar. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem bilangan Sommerfeld menandai titik kerja bantalan luncur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), tegangan izin (MPa), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Pembaca dikenalkan pada kosakata pokoknya — membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: bilangan Sommerfeld menandai titik kerja bantalan luncur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas diambil kasus yang memuat membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, lalu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem kurva Stribeck memetakan gesekan terhadap eta U per W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, distribusi beban tidak merata, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Istilah penyusunnya — membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas yang memuat membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem stick-slip muncul pada pelumasan batas kecepatan rendah diterapkan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, ukuran akhir siap gambar, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem bilangan Sommerfeld menandai titik kerja bantalan luncur pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Menyambung alur Bab 19 (Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan) serta berkaitan dengan Menyambung Bab 10 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah mencampur satuan lama dan SI saat menghitung mengenal skema acea, jaso, dan din secara ringkas.</p>
   </details>
 
   <details>
-  <summary><h3>F. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Cara Memverifikasi Nomor Persetujuan Resmi</h3></summary>
+  <p><strong>Catatan:</strong> Mengajarkan pengecekan daftar resmi di portal pabrikan (mis. daftar API EOLCS) ketimbang sekadar mempercayai simbol buatan sendiri — acuan SAE J300 (2024).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mampu menerapkan konsep cara memverifikasi nomor persetujuan resmi ketika meninjau spesifikasi teknis sesuai SAE J300 (2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: nomor tabel dan edisi standar, skala sumbu grafik, baris beban terdekat</li>
+    <li>Identifikasi parameter cara memverifikasi nomor persetujuan resmi sesuai SAE J300 (2024).</li>
+    <li>Batas toleransi umum yang dapat diterima.</li>
+    <li>Pertimbangan suhu, beban, dan kontaminasi air.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Pembaca dikenalkan pada kosakata pokoknya — membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rujukan istilah: Mengajarkan pengecekan daftar resmi di portal pabrikan (mis. daftar API EOLCS) ketimbang sekadar mempercayai simbol buatan sendiri. Hindari pencampuran satuan lama dan SI menurut SAE J300 (2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Identifikasi variabel penentu di cara memverifikasi nomor persetujuan resmi.</li>
+    <li>(2) Terapkan kriteria klasifikasi SAE J300 (2024).</li>
+    <li>(3) Periksa margin keamanan terhadap target (Melindungi fasilitas dari pelumas tiruan atau pelabelan berlebihan).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem kurva Stribeck memetakan gesekan terhadap eta U per W pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Verifikasi kecocokan nama produk persis, kode viskositas, dan tanggal berlaku lisensi. Hasil: Melindungi fasilitas dari pelumas tiruan atau pelabelan berlebihan (SAE J300 (2024)). <strong>Latihan:</strong> Susun dua langkah cepat verifikasi keaslian kode approval sebelum menerima pengiriman besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji sidik jari kimia pemalsuan oli dilakukan di laboratorium khusus. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan uraian Bab 19 (Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan) menuju Mencegah risiko pembelian di lapangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai cara memverifikasi nomor persetujuan resmi tanpa mengecek suhu acuan atau kondisi awal sistem.</p>
   </details>
 
   <details>
-  <summary><h3>G. Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Memahami Kompatibilitas Mundur (Backward Compatibility)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan spesifikasi baru boleh menggantikan spesifikasi lama dan kapan pengecualian (seperti kadar seng mesin klasik) berlaku — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Dapat mengaudit data lapangan terkait memahami kompatibilitas mundur (backward compatibility) berlandaskan pedoman Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: pencatatan angka penentu, faktor keamanan beban tak pasti, pencatatan angka penentu</li>
+    <li>Pembacaan indikator memahami kompatibilitas mundur (backward compatibility) pada TDS.</li>
+    <li>Standar acuan dan syarat kondisi Hutchings &amp; Shipway (2017).</li>
+    <li>Rangkuman keputusan teknis berbasis bukti.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — stick-slip muncul pada pelumasan batas kecepatan rendah. Istilah penyusunnya — membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Terminologi inti: Menjelaskan kapan spesifikasi baru boleh menggantikan spesifikasi lama dan kapan pengecualian (seperti kadar seng mesin klasik) berlaku. Satuan dipakai konsisten (mm²/s, mPa·s, °C, kg/m³, mg KOH/g) merujuk Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Baca konteks peralatan yang memengaruhi memahami kompatibilitas mundur (backward compatibility).</li>
+    <li>(2) Terapkan prosedur verifikasi Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Uji logika hasil (Selalu rujuk catatan khusus OEM untuk mesin tua atau dimodifikasi).</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas diambil kasus yang memuat membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman, lalu membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Tidak semua kategori API rendah-fosfor aman bagi mesin tua bertappet datar berbeban tinggi. Hasil: Selalu rujuk catatan khusus OEM untuk mesin tua atau dimodifikasi (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Jelaskan satu kasus di mana kode API terbaru perlu dicermati sebelum menggantikan kode lama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Diskusi modifikasi mesin balap berada di luar lingkup buku. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas untuk dipakai pada bab berikutnya, "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan Minyak Sekilas dengan pakem pelumas memindah panas gesek dari bantalan dan roda gigi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung alur Bab 19 (Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan) serta berkaitan dengan Menyambung Bab 6 (ZDDP) dan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan klaim brosur pemasaran dengan hasil uji standar untuk memahami kompatibilitas mundur (backward compatibility).</p>
   </details>
 
+  <details>
+  <summary><h3>E. Daftar Periksa Pembacaan Label Kemasan Sebelum Menuang</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan verifikasi cepat empat titik: viskositas (ISO/SAE), kinerja (API/DIN), approval OEM, dan tanggal/segel lot — acuan ISO 3448 (1992).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mampu menerapkan konsep daftar periksa pembacaan label kemasan sebelum menuang ketika meninjau spesifikasi teknis sesuai ISO 3448 (1992).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi parameter daftar periksa pembacaan label kemasan sebelum menuang sesuai ISO 3448 (1992).</li>
+    <li>Perbandingan nilai antar-tipe base oil.</li>
+    <li>Dokumentasi baseline sebelum pemakaian dimulai.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batasan makna: Menyajikan verifikasi cepat empat titik: viskositas (ISO/SAE), kinerja (API/DIN), approval OEM, dan tanggal/segel lot. Notasi suhu dan densitas selalu ditulis eksplisit sesuai ISO 3448 (1992).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Tentukan titik acuan pada spesifikasi untuk daftar periksa pembacaan label kemasan sebelum menuang.</li>
+    <li>(2) Evaluasi deviasi terhadap aturan ISO 3448 (1992).</li>
+    <li>(3) Catat implikasi langsung (Kebiasaan standar sebelum membuka segel drum atau galon).</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Membaca label 30 detik mencegah kerugian mesin puluhan juta rupiah. Hasil: Kebiasaan standar sebelum membuka segel drum atau galon (ISO 3448 (1992)). <strong>Latihan:</strong> Praktekkan verifikasi empat titik pada satu foto atau contoh deskripsi kemasan oli.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain grafis kemasan. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan uraian Bab 19 (Membaca Kode Persetujuan Pabrikan (Approval) pada Kemasan) menuju Pengantar ke isu kontaminasi modern Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mencampur satuan lama dan SI saat menghitung daftar periksa pembacaan label kemasan sebelum menuang.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 20: Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi; Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi; Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi; Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Ke depan, hasilnya diteruskan ke "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 20: Pengaruh Biodiesel dan Pengelolaan Stok Drum di Gudang</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum dua isu praktis modern: dampak pengenceran biodiesel pada sifat minyak mesin serta manajemen umur simpan dan perputaran stok FIFO drum minyak.</p>
 
   <details>
-  <summary><h3>B. Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Mengapa Biodiesel (FAME) Berbeda dari Solar Fosil di Dalam Oli</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan titik didih tinggi biodiesel (~300–350 °C) sehingga sulit menguap kembali dari bak oli ketika terjadi fuel dilution — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguasai verifikasi parameter mengapa biodiesel (fame) berbeda dari solar fosil di dalam oli dan membedakan kondisi berlaku menurut Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prosedur hitung bertahap untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, margin terhadap batas izin, margin terhadap batas izin</li>
+    <li>Relevansi praktis mengapa biodiesel (fame) berbeda dari solar fosil di dalam oli di sistem industri.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Definisi operasional: Menjelaskan titik didih tinggi biodiesel (~300–350 °C) sehingga sulit menguap kembali dari bak oli ketika terjadi fuel dilution. Konteks uji selalu mengikuti Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi mengapa biodiesel (fame) berbeda dari solar fosil di dalam oli.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Menyebabkan penumpukan kontaminan permanen seiring waktu.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Solar konvensional dapat sebagian menguap pada suhu operasi oli 100 °C, tetapi biodiesel cenderung menumpuk. Hasil: Menyebabkan penumpukan kontaminan permanen seiring waktu (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Jelaskan mengapa perjalanan pendek mesin diesel ber-biodiesel mempercepat pengenceran oli.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis kromatografi persentase FAME dalam oli bekas ada di Buku 78. Angka contoh berlaku bagi konteks uji terstandar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem bilangan Sommerfeld menandai titik kerja bantalan luncur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 20 (Pengaruh Biodiesel dan Pengelolaan Stok Drum di Gudang); terhubung ke Menyambung risiko flash point Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pelumas memindah panas gesek dari bantalan dan roda gigi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan mengapa biodiesel (fame) berbeda dari solar fosil di dalam oli.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Dampak Kontaminasi Biodiesel pada Viskositas dan Lumpur</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan penurunan viskositas awal lalu kecenderungan oksidasi dan polimerisasi biodiesel membentuk lumpur pekat — acuan Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mampu mengintegrasikan dampak kontaminasi biodiesel pada viskositas dan lumpur ke dalam keputusan pemilihan minyak merujuk Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, pembulatan ke arah aman, daerah larangan ekstrapolasi</li>
+    <li>Evaluasi mutu awal terkait dampak kontaminasi biodiesel pada viskositas dan lumpur.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Acuan istilah: Menguraikan penurunan viskositas awal lalu kecenderungan oksidasi dan polimerisasi biodiesel membentuk lumpur pekat. Pengelompokan besaran mengikuti konvensi Bhushan (2013).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: stick-slip muncul pada pelumasan batas kecepatan rendah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk dampak kontaminasi biodiesel pada viskositas dan lumpur.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar Bhushan (2013).</li>
+    <li>(3) Simpulkan kelayakan operasi: Interval ganti oli sering diperpendek saat kadar campuran biodiesel tinggi.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi yang memuat pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem bilangan Sommerfeld menandai titik kerja bantalan luncur diterapkan pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Pencampuran biodiesel mempercepat penurunan TBN dan meningkatkan risiko keausan korosif serta penyumbatan filter. Hasil: Interval ganti oli sering diperpendek saat kadar campuran biodiesel tinggi (Bhushan (2013)). <strong>Latihan:</strong> Sebutkan dua gejala fisik yang perlu diwaspadai pada mesin berbahan bakar biodiesel B30/B35.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proses transesterifikasi pembuatan biodiesel. Tidak dipakai sebagai satu-satunya dasar penolakan aset pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat: konteks Bab 20 (Pengaruh Biodiesel dan Pengelolaan Stok Drum di Gudang). Lanjutan: Terhubung ke Bab 4 (TBN) dan Bab 7 (dispersan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal dampak kontaminasi biodiesel pada viskositas dan lumpur tanpa konteks beban dan putaran mesin.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Umur Simpan (Shelf Life) Minyak Pelumas Tersegel</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan masa simpan tipikal minyak mineral/sintetik (umumnya 3–5 tahun tersegel di suhu stabil) dan faktor pemendeknya — acuan Hutchings &amp; Shipway (2017).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguasai verifikasi parameter umur simpan (shelf life) minyak pelumas tersegel dan membedakan kondisi berlaku menurut Hutchings &amp; Shipway (2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Batas aman dan faktor keamanan untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: syarat diterima atau ditolak, tegangan kerja terbesar, batas suhu operasi</li>
+    <li>Relevansi praktis umur simpan (shelf life) minyak pelumas tersegel di sistem industri.</li>
+    <li>Konsistensi satuan dan metode verifikasi.</li>
+    <li>Pencegahan salah aplikasi lintas keluarga oli.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konsep dasar: Menjelaskan masa simpan tipikal minyak mineral/sintetik (umumnya 3–5 tahun tersegel di suhu stabil) dan faktor pemendeknya. Pengukuran berpedoman pada definisi resmi Hutchings &amp; Shipway (2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: kurva Stribeck memetakan gesekan terhadap eta U per W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Periksa konsistensi satuan sebelum menghitung umur simpan (shelf life) minyak pelumas tersegel.</li>
+    <li>(2) Bandingkan nilai dengan batas Hutchings &amp; Shipway (2017).</li>
+    <li>(3) Rekam simpulan teknis: Catat tanggal produksi/nomor batch, bukan hanya tanggal tiba di gudang.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem stick-slip muncul pada pelumasan batas kecepatan rendah pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Paparan panas ekstrem di gudang seng dan kelembapan tinggi dapat menyebabkan aditif mengendap lebih cepat. Hasil: Catat tanggal produksi/nomor batch, bukan hanya tanggal tiba di gudang (Hutchings &amp; Shipway (2017)). <strong>Latihan:</strong> Evaluasi kelayakan pakai awal drum oli hidrolik berumur 4 tahun yang tersimpan di gudang terbuka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Masa simpan gemuk (grease) akibat pemisahan minyak dibahas di Buku 75. Evaluasi selalu mengacu dokumen resmi terbaru di lingkungan kerja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <p>Menjadi penopang teknis dalam Bab 20 (Pengaruh Biodiesel dan Pengelolaan Stok Drum di Gudang); terhubung ke Melanjutkan standar penyimpanan Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati pemeriksaan kompatibilitas komponen dalam analisis umur simpan (shelf life) minyak pelumas tersegel.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Penerapan Sistem FIFO dan Rotasi Stok Gudang</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip First-In, First-Out beserta pencatatan lot untuk menghindari penimbunan drum kedaluwarsa di sudut gudang — acuan Stachowiak &amp; Batchelor (2014).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mampu mengintegrasikan penerapan sistem fifo dan rotasi stok gudang ke dalam keputusan pemilihan minyak merujuk Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mode gagal yang dicegah untuk pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, bunyi tidak normal, panas berlebih</li>
+    <li>Evaluasi mutu awal terkait penerapan sistem fifo dan rotasi stok gudang.</li>
+    <li>Catatan risiko apabila parameter menyimpang.</li>
+    <li>Penyelarasan kode spesifikasi dengan manual mesin.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Unsur istilah yang menyusunnya (pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Definisi operasional: Menjelaskan prinsip First-In, First-Out beserta pencatatan lot untuk menghindari penimbunan drum kedaluwarsa di sudut gudang. Konteks uji selalu mengikuti Stachowiak &amp; Batchelor (2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: bilangan Sommerfeld menandai titik kerja bantalan luncur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <ol>
+    <li>(1) Pilah data uji relevan bagi penerapan sistem fifo dan rotasi stok gudang.</li>
+    <li>(2) Lakukan konversi atau perbandingan sesuai Stachowiak &amp; Batchelor (2014).</li>
+    <li>(3) Validasi kewajaran temuan: Mengurangi limbah oli terbuang dan menjaga konsistensi paket aditif.</li>
+  </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p><strong>Contoh:</strong> Penataan jalur keluar-masuk drum memudahkan pengambilan lot tertua lebih dulu. Hasil: Mengurangi limbah oli terbuang dan menjaga konsistensi paket aditif (Stachowiak &amp; Batchelor (2014)). <strong>Latihan:</strong> Susun aturan tata letak sederhana untuk 12 drum dari 3 jenis oli berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perangkat lunak ERP pergudangan di luar cakupan buku. Data batas lapangan rinci dirujuk ke publikasi seri lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi untuk dipakai pada bab berikutnya, "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pelumas memindah panas gesek dari bantalan dan roda gigi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Bahan Bakar Biodiesel terhadap Minyak Mesin Sekilas Kontaminasi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat: konteks Bab 20 (Pengaruh Biodiesel dan Pengelolaan Stok Drum di Gudang). Lanjutan: Mencegah pencampuran batch lama dan baru.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan keluarga fluida ketika menafsirkan penerapan sistem fifo dan rotasi stok gudang.</p>
   </details>
 
+  <details>
+  <summary><h3>E. Rangkuman Terpadu: Menutup Dasar Pelumas Cair Menuju Buku Berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan seluruh benang merah sifat fisik, aditif, klasifikasi, aplikasi, dan penyimpanan sebagai modal melanjutkan seri — acuan ISO 3448 (1992).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai verifikasi parameter rangkuman terpadu: menutup dasar pelumas cair menuju buku berikutnya dan membedakan kondisi berlaku menurut ISO 3448 (1992).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Relevansi praktis rangkuman terpadu: menutup dasar pelumas cair menuju buku berikutnya di sistem industri.</li>
+    <li>Dampak langsung terhadap perlindungan komponen.</li>
+    <li>Langkah cek cepat di bengkel atau ruang pompa.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acuan istilah: Menghubungkan seluruh benang merah sifat fisik, aditif, klasifikasi, aplikasi, dan penyimpanan sebagai modal melanjutkan seri. Pengelompokan besaran mengikuti konvensi ISO 3448 (1992).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <ol>
+    <li>(1) Catat angka awal pada lembar data untuk rangkuman terpadu: menutup dasar pelumas cair menuju buku berikutnya.</li>
+    <li>(2) Cocokkan suhu atau kondisi referensi standar ISO 3448 (1992).</li>
+    <li>(3) Simpulkan kelayakan operasi: Pemetaan tuntas batas cakupan seri Tribologi dan Pelumasan.</li>
+  </ol>
+  <h4>Contoh &amp; latihan</h4>
+  <p><strong>Contoh:</strong> Pembaca kini siap membaca lembar data pelumas cair sebelum beralih ke gemuk (Buku 75), film hidrodinamik (Buku 76), uji minyak bekas (Buku 78), dan diagnosis lapangan (Buku 81). Hasil: Pemetaan tuntas batas cakupan seri Tribologi dan Pelumasan (ISO 3448 (1992)). <strong>Latihan:</strong> Sebutkan tiga indikator lembar data utama yang paling relevan untuk mesin utama di tempat kerja pembaca.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 74 secara tuntas tanpa mengulang materi Buku 75/76/78/81. Ilustrasi bersifat edukatif dan tidak menggantikan buku panduan OEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penopang teknis dalam Bab 20 (Pengaruh Biodiesel dan Pengelolaan Stok Drum di Gudang); terhubung ke Menyambung transisi ke Buku 75 (gemuk/grease).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan angka tunggal rangkuman terpadu: menutup dasar pelumas cair menuju buku berikutnya tanpa konteks beban dan putaran mesin.</p>
+  </details>
 </details>
 
-<details>
-<summary><h2>Bab 21: Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Minyak yang Bekerja: Sifat, Aditif, dan Klasifikasi Pelumas" (rumpun Tribologi dan Pelumasan). Isi bab bergerak melalui tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel; Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel; Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel; Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat, aditif, dan klasifikasi pelumas cair sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tanggal Kedaluwarsa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk tanggal Kedaluwarsa</li>
-    <li>Pokok perputaran Stok Drum Minyak di Gudang Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, tegangan luluh material, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (tanggal Kedaluwarsa; perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: stick-slip muncul pada pelumasan batas kecepatan rendah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel diambil kasus yang memuat tanggal Kedaluwarsa, lalu tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem bilangan Sommerfeld menandai titik kerja bantalan luncur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanggal Kedaluwarsa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Ke depan, hasilnya diteruskan ke "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Pada akhir subbab, pembaca sanggup membedakan tanggal Kedaluwarsa dari perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk tanggal Kedaluwarsa</li>
-    <li>Pokok perputaran Stok Drum Minyak di Gudang Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: bunyi tidak normal, deformasi permanen, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Istilah penyusunnya — tanggal Kedaluwarsa; perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel yang memuat tanggal Kedaluwarsa: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tanggal Kedaluwarsa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tanggal Kedaluwarsa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk tanggal Kedaluwarsa</li>
-    <li>Pokok perputaran Stok Drum Minyak di Gudang Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: alternatif merek setara, batas putaran katalog, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Tribologi dan Pelumasan — rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Unsur istilah yang menyusunnya (tanggal Kedaluwarsa; perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel diambil kasus yang memuat tanggal Kedaluwarsa, lalu tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem pelumas memindah panas gesek dari bantalan dan roda gigi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanggal Kedaluwarsa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel dengan pakem kurva Stribeck memetakan gesekan terhadap eta U per W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tanggal Kedaluwarsa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk tanggal Kedaluwarsa</li>
-    <li>Pokok perputaran Stok Drum Minyak di Gudang Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: pembanding dua kriteria, pembanding dua kriteria, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: kurva Stribeck memetakan gesekan terhadap eta U per W. Istilah penyusunnya — tanggal Kedaluwarsa; perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pelumas memindah panas gesek dari bantalan dan roda gigi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel yang memuat tanggal Kedaluwarsa: diketahui dan ditanyakan ditulis lebih dulu, pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas diterapkan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tanggal Kedaluwarsa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem stick-slip muncul pada pelumasan batas kecepatan rendah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pelumas memindah panas gesek dari bantalan dan roda gigi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tanggal Kedaluwarsa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk tanggal Kedaluwarsa</li>
-    <li>Pokok perputaran Stok Drum Minyak di Gudang Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, arah beban terbalik, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Tribologi dan Pelumasan: bilangan Sommerfeld menandai titik kerja bantalan luncur. Unsur istilah yang menyusunnya (tanggal Kedaluwarsa; perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: rezim batas, campuran, hidrodinamik berurutan pada Stribeck. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tanggal Kedaluwarsa dari awal sampai akhir: rumusan soal, penerapan pakem pelumas memindah panas gesek dari bantalan dan roda gigi pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tanggal Kedaluwarsa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem teori Reynolds menjelaskan tekanan lapisan tipis pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rezim batas, campuran, hidrodinamik berurutan pada Stribeck, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tanggal Kedaluwarsa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tanggal Kedaluwarsa</li>
-    <li>Pokok perputaran Stok Drum Minyak di Gudang Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: penentu akhir suku cadang, biaya dan ketersediaan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Tribologi dan Pelumasan: stick-slip muncul pada pelumasan batas kecepatan rendah. Unsur istilah yang menyusunnya (tanggal Kedaluwarsa; perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: teori Reynolds menjelaskan tekanan lapisan tipis pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel yang memuat tanggal Kedaluwarsa: diketahui dan ditanyakan ditulis lebih dulu, pakem pelumas memindah panas gesek dari bantalan dan roda gigi diterapkan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tanggal Kedaluwarsa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke analisis minyak bekas (milik Buku 78 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas formulasi pelumas penuh (di luar cakupan seri ini), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, tanggal Kedaluwarsa dan Perputaran Stok Drum Minyak di Gudang Bengkel: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Tribologi dan Pelumasan. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem kurva Stribeck memetakan gesekan terhadap eta U per W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>ASTM D92 (2024). <em>Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester</em>. ASTM International. Referensi ringkasan metode: <a href="https://www.scilab.co.il/methods/astm-d92/">SciLab ASTM D92</a>.</li>
+  <li>ASTM D97 (2024). <em>Standard Test Method for Pour Point of Petroleum Products</em>. ASTM International. Referensi ringkasan standar: <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
+  <li>ASTM D445 (2024). <em>Standard Test Method for Kinematic Viscosity of Transparent and Opaque Liquids (and Calculation of Dynamic Viscosity)</em>. ASTM International. Referensi ringkasan standar: <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
+  <li>ASTM D664 (2024). <em>Standard Test Method for Acid Number of Petroleum Products by Potentiometric Titration</em>. ASTM International. Referensi ringkasan standar: <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
+  <li>ASTM D892 (2024). <em>Standard Test Method for Foaming Characteristics of Lubricating Oils</em>. ASTM International. Referensi ringkasan standar: <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
+  <li>ASTM D2270 (2024). <em>Standard Practice for Calculating Viscosity Index from Kinematic Viscosity at 40 °C and 100 °C</em>. ASTM International. Referensi ringkasan standar: <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
+  <li>ASTM D2896 (2024). <em>Standard Test Method for Base Number of Petroleum Products by Potentiometric Perchloric Acid Titration</em>. ASTM International. Referensi ringkasan standar: <a href="https://www.ardeca-lubricants.be/en/astm-explained/">Ardeca Lubricants ASTM Explained</a>.</li>
+  <li>Bhushan, B. (2013). <em>Introduction to Tribology</em> (2nd ed.). John Wiley &amp; Sons. ISBN 978-1-119-94453-9.</li>
+  <li>Hamrock, B. J., Schmid, S. R., &amp; Jacobson, B. O. (2004). <em>Fundamentals of Fluid Film Lubrication</em> (2nd ed.). CRC Press. ISBN 978-0-8247-5371-9.</li>
+  <li>Hutchings, I., &amp; Shipway, P. (2017). <em>Tribology: Friction and Wear of Engineering Materials</em> (2nd ed.). Butterworth-Heinemann. ISBN 978-0-08-100910-9.</li>
+  <li>ISO 3448 (1992). <em>Industrial liquid lubricants — ISO viscosity classification</em>. International Organization for Standardization. <a href="https://standards.iteh.ai/catalog/standards/iso/e9caa03f-3efe-43a4-9428-9cde3a6f0722/iso-3448-1992">iTeh Standards ISO 3448:1992</a>.</li>
+  <li>SAE J300 (2024). <em>Engine Oil Viscosity Classification</em> (J300_202405, diterbitkan 8 Mei 2024). SAE International. <a href="https://www.sae.org/standards/j300_202405-engine-oil-viscosity-classification">SAE International J300_202405</a>.</li>
+  <li>Stachowiak, G. W., &amp; Batchelor, A. W. (2014). <em>Engineering Tribology</em> (4th ed.). Elsevier / Butterworth-Heinemann. ISBN 978-0-12-397047-3.</li>
+</ul>
