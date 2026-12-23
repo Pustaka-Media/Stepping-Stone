@@ -82,7 +82,7 @@
   <h4>Poin bahasan</h4><p>AP mati atau berubah kata sandi; IP DHCP habis masa sewa; DNS gagal meresolusi; broker reboot; soket setengah terbuka; reset watchdog saat pemulihan jaringan gagal terus-menerus.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas waktu tunggu $t_{\text{timeout}}$ (s); jeda backoff eksponensial $t_k = \min(t_{\text{max}}, t_0 \cdot 2^k) + J$ dengan jitter acak $J$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Implementasikan mesin status koneksi (INIT, LINK_UP, IP_READY, BROKER_UP, DEGRADED, BACKOFF). Terapkan backoff eksponensial ber-jitter agar ribuan node tidak membanjiri broker serentak saat pemulihan listrik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: backoff $t_0 = 2$ s, $t_{\text{max}} = 60$ s, jitter 0–1 s. Percobaan ke-0 hingga ke-5 menghasilkan rentang 2–3 s, 4–5 s, 8–9 s, 16–17 s, 32–33 s, dan 60–61 s. Latihan: hitung total waktu tunggu minimum sampai percobaan ke-4 selesai (jawaban: $2 + 4 + 8 + 16 = 30$ s).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus: backoff $t_0 = 2$ s, $t_{\text{max}} = 60$ s, jitter 0–1 s. Percobaan ke-0 hingga ke-5 menghasilkan rentang 2–3 s, 4–5 s, 8–9 s, 16–17 s, 32–33 s, dan 60–61 s. Latihan: hitung total waktu tunggu minimum sebelum percobaan ke-4 dimulai (4 jeda pertama: ke-0 s.d. ke-3) (jawaban: $2 + 4 + 8 + 16 = 30$ s).</p>
   <h4>Batas Cakupan</h4><p>Analisis keandalan tingkat armada pabrik (HA broker) berada di luar cakupan sisi perangkat.</p>
   <h4>Keterkaitan</h4><p>Menjadi acuan penanganan error di Bab 7 (MQTT), Bab 10 (HTTP), dan Bab 15 (OTA). Rujukan: (Banks et al., 2019).</p>
   <h4>Kesalahan umum</h4><p>Melakukan retry koneksi tiap 100 ms tanpa backoff sehingga menghabiskan arus baterai dan memicu banjir koneksi ke broker lokal.</p>
@@ -458,7 +458,7 @@
   <h4>Poin bahasan</h4><p>Kelebihan/kekurangan JSON; CBOR (RFC 8949); pengemasan biner endianness eksplisit dengan versi skema.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio efisiensi serialisasi $R_c = S_{\text{bin}} / S_{\text{json}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hindari `malloc` berulang saat membentuk JSON di MCU; gunakan buffer statis terformat (`snprintf`). Sertakan `v` (versi skema) dan `ts` (UTC Epoch).</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus: `{v:1,ts:1766500000,t:28.4,p:3.12}` (42 B JSON) dipadatkan menjadi struct biner 9 B (hemat 78,6%). Latihan: sebutkan dua risiko mengirim struct C mentah antar arsitektur (jawaban: endianness dan padding compiler).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus: `{"v":1,"ts":1766500000,"t":28.4,"p":3.12}` (42 B JSON) dipadatkan menjadi struct biner 9 B (hemat 78,6%). Latihan: sebutkan dua risiko mengirim struct C mentah antar arsitektur (jawaban: endianness dan padding compiler).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas Protobuf penuh dengan generator kode besar.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Bab 1B. Rujukan: (Banks et al., 2019).</p>
   <h4>Kesalahan umum</h4><p>Mengirim float string 12 desimal padahal resolusi sensor hanya 0,1 satuan.</p>
@@ -1242,9 +1242,9 @@
   <summary><h3>A. Spesifikasi kebutuhan, anggaran memori, dan pemilihan media</h3></summary>
   <p><strong>Catatan:</strong> Target fungsional dan non-fungsional node pemantau motor 3 fasa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu menyusun spesifikasi lengkap lengkap dengan anggaran Flash dan RAM.</p>
+  <h4>Tujuan</h4><p>Mampu menyusun spesifikasi lengkap dengan anggaran Flash dan RAM.</p>
   <h4>Poin bahasan</h4><p>Sensor suhu bantalan + akselerometer; kirim 10 s; Wi-Fi WPA2-PSK; Flash 4 MiB A/B; buffer offline 30 menit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Payload: 120 B/10 s (1036,8 KiB/hari); target heap minimum $\ge 40$ KiB.</p>
+  <h4>Definisi &amp; notasi</h4><p>Payload: 120 B/10 s (1.012,5 KiB/hari atau 1.036,8 KB/hari); target heap minimum $\ge 40$ KiB.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi Flash 4 MiB ke `bootloader`, `nvs`, `nvs_keys`, `mfg_nvs`, `otadata`, `ota_0` (1,5 MiB), `ota_1` (1,5 MiB), dan `storage` (~800 KiB).</p>
   <h4>Contoh &amp; latihan</h4><p>Kasus: motor 15 kW RSSI $-58$ dBm; `storage` cukup menampung buffer lebih dari 18 jam. Latihan: total pesan per bulan 30 hari pada 10 s (jawaban: 259.200 pesan).</p>
   <h4>Batas Cakupan</h4><p>Desain mekanik braket sensor dibahas di Buku 58/66.</p>
