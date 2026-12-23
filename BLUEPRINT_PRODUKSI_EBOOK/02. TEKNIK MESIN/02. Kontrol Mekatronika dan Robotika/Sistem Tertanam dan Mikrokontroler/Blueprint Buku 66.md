@@ -30,7 +30,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Impor profil mekanis DXF dari perangkat lunak CAD 3D mekanik sejak awal layout dan kunci posisinya pada layer edge cuts agar tidak bergeser.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kepala baut logam M3 tanpa zona keep-out menggores lapisan solder mask dan menghubung-singkatkan jalur 12 V ke sasis logam saat pengencangan. Latihan: Tentukan zona keep-out untuk 4 lubang sudut pada papan 80×60 mm.</p>
   <h4>Batas Cakupan</h4><p>Analisis kekuatan mekanis struktur kotak plastik injection molding berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat penempatan konektor industri pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat penempatan konektor industri pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan kapasitor elektrolit 12 mm tepat di bawah tutup enclosure yang hanya menyisakan ruang bebas 9 mm.</p>
   </details>
   <details>
@@ -38,12 +38,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah anatomi dasar pcb: fr-4, ketebalan tembaga, dan solder mask dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami parameter fisik material papan cetak yang memengaruhi performa termal, arus, dan kemudahan penyolderan.</p>
-  <h4>Poin bahasan</h4><p>Substrat FR-4 (Tg standar 130-140 °C vs high-Tg 170 °C); tebal papan standar 1,6 mm; berat tembaga 1 oz (~35 µm) vs 2 oz (~70 µm); finis permukaan HASL vs ENIG. (IPC-2221C, 2020; Horowitz &amp; Hill, 2015)</p>
+  <h4>Poin bahasan</h4><p>Substrat FR-4 (Tg standar 130-140 °C vs high-Tg 170 °C); tebal papan standar 1,6 mm; berat tembaga 1 oz (~35 µm) vs 2 oz (~70 µm); finis permukaan HASL vs ENIG. (IPC-2221B, 2012; Horowitz &amp; Hill, 2015)</p>
   <h4>Definisi &amp; notasi</h4><p>Tebal lapisan tembaga 1 oz ≈ 1,37 mil (34,8 µm); 2 oz ≈ 2,74 mil (69,6 µm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih ENIG (emas imersi) untuk papan dengan IC paket pitch halus (QFN 0,4 mm / BGA) dan pad pogo-pin test point karena permukaannya jauh lebih rata daripada HASL.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Paket RP2040 QFN-56 berpitch 0,4 mm sulit tersolder rata pada finis HASL bertonjolan; berpindah ke ENIG menurunkan tingkat jembatan solder secara drastis. Latihan: Bandingkan biaya dan keunggulan HASL bebas timbal versus ENIG untuk papan prototipe industri.</p>
   <h4>Batas Cakupan</h4><p>Substrat frekuensi tinggi Rogers/PTFE untuk radar GHz berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Dasar perhitungan lebar jalur arus IPC pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Dasar perhitungan lebar jalur arus IPC pada Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Memakai finis HASL timbal pada produk ekspor komersial yang wajib memenuhi standar bebas timbal RoHS.</p>
   </details>
   <details>
@@ -56,7 +56,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan 4-lapis ketika desain mencakup buck converter berfrekuensi tinggi, Ethernet/USB, antena RF/ESP32, atau densitas QFN tinggi; biaya tambahan modern sangat kecil dibanding waktu debugging EMI.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memindahkan desain STM32 + buck converter + RS-485 dari 2-lapis ke 4-lapis memberikan satu bidang GND penuh tak terputus dan memangkas radiasi harmonik hingga lebih dari 10 dB. Latihan: Evaluasi kapan PCB 2-lapis masih sepenuhnya memadai.</p>
   <h4>Batas Cakupan</h4><p>Stackup 8-lapis ke atas untuk prosesor DDR4/PCIe dibahas pada cabang elektronika kecepatan tinggi Bidang 04.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk konsep ground plane dan return path pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk konsep ground plane dan return path pada Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Memilih PCB 2-lapis lalu membelah sisi bawah dengan belasan jalur sinyal panjang hingga merusak kontinuitas ground plane.</p>
   </details>
   <details>
@@ -64,7 +64,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah pemisahan batas cakupan disiplin: mesin, elektronika, dan emc dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan batas kompetensi perancangan PCB embedded pada seri ini agar pembaca mengetahui kapan harus merujuk ke spesialis Bidang 04.</p>
-  <h4>Poin bahasan</h4><p>Cakupan buku: kelayakan produksi papan MCU/sensor/aktuator daya rendah-menengah; luar cakupan: catu daya kilowatt, integritas sinyal GHz, sertifikasi penuh ruang anechoic. (Ott, 2009; IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>Cakupan buku: kelayakan produksi papan MCU/sensor/aktuator daya rendah-menengah; luar cakupan: catu daya kilowatt, integritas sinyal GHz, sertifikasi penuh ruang anechoic. (Ott, 2009; IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Batas tegangan kerja aman prototipe industri yang dibahas: sistem DC tegangan rendah ekstra (SELV ≤ 60 VDC).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk produk komersial yang wajib lulus uji emisi dan imunitas resmi (FCC/CE/Postel), jadwalkan konsultasi pra-kepatuhan (pre-compliance) bersama insinyur EMC setelah Rev A selesai.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Papan kendali konveyor 24 VDC berbasis STM32 sepenuhnya berada di cakupan buku ini, sedangkan inverter AC tiga fasa 380 VAC 5 kW merupakan ranah Bidang 04 Kelistrikan. Latihan: Identifikasi 2 fitur pada desain Anda yang mungkin membutuhkan pengujian pra-kepatuhan EMC.</p>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan buck converter untuk menurunkan 24 V menjadi 3,8 V secara efisien, lalu pasang LDO low-noise 3,3 V khusus untuk domain analog sensor atau presisi ADC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika ripple buck 50 mVpp pada 100 kHz melewati LDO dengan PSRR 50 dB, ripple yang tersisa hanya sekitar 0,16 mVpp (jauh di bawah 1 LSB ADC 12-bit 3,3 V ≈ 0,8 mV). Latihan: Hitung sisa ripple jika PSRR turun ke 20 dB pada frekuensi 1 MHz.</p>
   <h4>Batas Cakupan</h4><p>Rancangan referensi tegangan bandgap diskrit berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kualitas catu daya dengan pemisahan analog/digital pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kualitas catu daya dengan pemisahan analog/digital pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira angka PSRR pada 120 Hz tetap berlaku pada frekuensi switching buck converter 1 MHz.</p>
   </details>
   <details>
@@ -147,12 +147,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah penggunaan thermal pad dan via stitching pembuang panas dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memaksimalkan penyaluran panas dari bawah kemasan IC SMD menuju bidang tembaga dalam dan bawah papan.</p>
-  <h4>Poin bahasan</h4><p>Exposed thermal pad (EPAD); susunan thermal via diameter kecil (0,3 mm) ke ground plane; bahaya solder wicking bila via terlalu besar tanpa tenting/plugging. (IPC-2221C, 2020; Horowitz &amp; Hill, 2015)</p>
+  <h4>Poin bahasan</h4><p>Exposed thermal pad (EPAD); susunan thermal via diameter kecil (0,3 mm) ke ground plane; bahaya solder wicking bila via terlalu besar tanpa tenting/plugging. (IPC-2221B, 2012; Horowitz &amp; Hill, 2015)</p>
   <h4>Definisi &amp; notasi</h4><p>Array via 3×3 atau 4×4 dengan jarak pitch 1,0 mm di bawah pad termal dapat menurunkan resistansi termal efektif papan secara signifikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hubungkan thermal pad IC regulator ke area tuangan tembaga (copper pour) di top layer dan teruskan melalui array thermal via ke ground plane internal atau bottom layer.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menambahkan bidang tembaga 20×20 mm dengan 12 thermal via di bawah paket QFN/HTSSOP regulator memangkas R_θJA aktual dari 80 °C/W menjadi ~42 °C/W, menurunkan suhu chip lebih dari 20 °C. Latihan: Tentukan aturan solder mask untuk via di bawah thermal pad.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain heatsink aluminium ekstrusi eksternal.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pertimbangan keandalan termal pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pertimbangan keandalan termal pada Bab 16 dan Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Meletakkan thermal via terbuka berdiameter 0,8 mm langsung di tengah pad IC sehingga pasta solder tersedot turun dan meninggalkan sambungan kosong (void).</p>
   </details>
 </details>
@@ -209,7 +209,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Routelah komponen hot-loop terlebih dahulu sebelum jalur sinyal lain; gunakan bidang tembaga pendek dan lebar untuk node SW (namun jangan terlalu luas agar tidak menjadi antena kapasitif E-field).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memindahkan kapasitor input 10 µF sejauh 15 mm dengan jalur via memanjang meningkatkan paku derau switch dari 80 mV ke 650 mV; menggesernya 1 mm tepat di samping pin VIN/GND IC memangkas noise ke 70 mV. Latihan: Identifikasi komponen yang membentuk hot loop pada topologi boost.</p>
   <h4>Batas Cakupan</h4><p>Simulasi elektromagnetik 3D penuh berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk kepatuhan ground plane pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung untuk kepatuhan ground plane pada Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Meletakkan jalur komunikasi sensitif (SPI, ADC, atau antena WiFi) tepat di bawah node switching SW atau induktor.</p>
   </details>
   <details>
@@ -336,7 +336,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu taruh tepat satu kapasitor 100 nF di samping setiap pasangan pin VDD/VSS MCU, dan satu kapasitor bulk lokal 4,7 µF hingga 10 µF per chip/sisi IC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Meletakkan jalur trace 8 mm di antara pad kapasitor 100 nF dan pin VDD menambah ~6 nH yang menaikkan lonjakan tegangan L×dI/dt secara signifikan dibanding meletakkannya 1 mm tepat di kaki chip. Latihan: Audit gambar tata letak sebuah sudut IC LQFP-48 untuk menemukan penempatan kapasitor terburuk.</p>
   <h4>Batas Cakupan</h4><p>Kapasitor terbenam di dalam substrat (embedded capacitance) tidak dibahas pada skala buku ini.</p>
-  <h4>Keterkaitan</h4><p>Berjalan beriringan dengan aturan ground plane pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Berjalan beriringan dengan aturan ground plane pada Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menaruh seluruh 6 kapasitor decoupling berjajar rapi di pinggir papan agar tampak estetis tetapi jauh dari pin VDD MCU.</p>
   </details>
   <details>
@@ -375,7 +375,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tempatkan ferrite bead hanya pada jalur berarus relatif stabil (misal V_DDA analog atau catu PHY), jangan pada jalur arus lonjakan motor atau langsung sebelum pin daya utama radio WiFi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memasang ferrite bead 120 Ω @ 100 MHz (DCR 0,15 Ω) diikuti kapasitor 10 µF + 100 nF pada input AVDD ADC STM32 memangkas noise digital di atas 20 MHz secara efektif. Latihan: Hitung jatuh tegangan DC pada ferrite bead DCR 0,2 Ω bila arus beban 150 mA.</p>
   <h4>Batas Cakupan</h4><p>Perancangan filter EMI saluran AC mode bersama (common-mode choke mains) tidak dibahas di buku ini.</p>
-  <h4>Keterkaitan</h4><p>Terhubung langsung dengan pemisahan analog/digital pada Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung dengan pemisahan analog/digital pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menaruh ferrite bead kecil berarus 100 mA pada rail utama ESP32 yang menarik puncak 350 mA saat transmisi.</p>
   </details>
 </details>
@@ -388,12 +388,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah perhitungan lebar jalur arus berdasarkan ipc-2221 dan ipc-2152 dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan lebar jalur daya tembaga yang aman untuk arus tertentu pada batas kenaikan suhu ΔT yang diizinkan.</p>
-  <h4>Poin bahasan</h4><p>Persamaan empiris IPC-2221 (k=0,048 luar, k=0,024 dalam); keterbatasan IPC-2221 dibanding grafik koreksi IPC-2152; peran ketebalan tembaga 1 oz vs 2 oz. (IPC-2221C, 2020; IPC-2152, 2009)</p>
+  <h4>Poin bahasan</h4><p>Persamaan empiris IPC-2221 (k=0,048 luar, k=0,024 dalam); keterbatasan IPC-2221 dibanding grafik koreksi IPC-2152; peran ketebalan tembaga 1 oz vs 2 oz. (IPC-2221B, 2012; IPC-2152, 2009)</p>
   <h4>Definisi &amp; notasi</h4><p>IPC-2221: I = k × (ΔT)^0,44 × (A)^0,725 dengan A dalam mil² dan ΔT dalam °C; lebar W = A / ketebalan_tembaga.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan IPC-2221 sebagai estimasi awal cepat untuk kenaikan suhu ΔT = 10 °C hingga 20 °C, lalu verifikasi dengan grafik IPC-2152 dan kapabilitas minimum pabrikan untuk arus tinggi atau ruang sempit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jalur luar 1 oz (tebal 1,37 mil) pembawa 5 A dengan target ΔT = 10 °C memerlukan luas A ≈ 150 mil², sehingga lebar W ≈ 110 mil (≈ 2,8 mm). Menaikkan ke tembaga 2 oz memangkas lebar menjadi setengahnya. Latihan: Gunakan persamaan IPC-2221 untuk menghitung lebar jalur luar 1 oz bagi arus 2 A dengan ΔT = 10 °C.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan jatuh tegangan busbar tembaga ratusan ampere berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar dimensi jalur motor dan rail input pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar dimensi jalur motor dan rail input pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Meroute jalur daya 3 A menggunakan lebar default 0,2 mm (8 mil) hingga jalur menjadi sekering yang memanas dan terkelupas.</p>
   </details>
   <details>
@@ -401,7 +401,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah kapasitas arus via dan aturan via paralel (via stitching) dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jumlah via yang diperlukan saat jalur daya berpindah lapisan agar tidak terjadi titik panas lokal.</p>
-  <h4>Poin bahasan</h4><p>Resistansi dan kapasitas arus satu via standar (diameter bor 0,3 mm, plating 20-25 µm ≈ 1 hingga 1,5 A); pemakaian beberapa via paralel pada perpindahan layer daya. (IPC-2221C, 2020; IPC-2152, 2009)</p>
+  <h4>Poin bahasan</h4><p>Resistansi dan kapasitas arus satu via standar (diameter bor 0,3 mm, plating 20-25 µm ≈ 1 hingga 1,5 A); pemakaian beberapa via paralel pada perpindahan layer daya. (IPC-2221B, 2012; IPC-2152, 2009)</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk arus beban I_load, pasang minimal N_via = ceil(I_load / 1,0 A) ditambah 1 via cadangan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap kali jalur 3,3 V/5 V/12 V atau jalur GND komponen daya besar pindah lapisan, tempatkan klaster 2 hingga 4 via paralel dengan jarak merata.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memindahkan rail 24 V 4 A dari top layer ke bottom layer hanya melalui satu via 0,3 mm menciptakan bottleneck panas dan induktansi tinggi; memasang 4 via paralel membagi arus ke 1 A per via dan menekan jatuh tegangan. Latihan: Berapa via paralel yang aman untuk jalur arus 6 A?</p>
@@ -427,12 +427,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah jarak bebas (clearance) dan creepage untuk pencegahan loncatan dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan jarak aman minimum di antara dua jalur tembaga berbeda tegangan sesuai standar IPC-2221.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan clearance (jarak udara) vs creepage (jarak merambat di permukaan papan); pengaruh debu, kelembapan, dan conformal coating; tabel tegangan IPC-2221B/C. (IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>Perbedaan clearance (jarak udara) vs creepage (jarak merambat di permukaan papan); pengaruh debu, kelembapan, dan conformal coating; tabel tegangan IPC-2221B/C. (IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Contoh referensi umum IPC-2221 untuk lapisan luar tanpa coating: 0-15 V minimal ~0,1 mm; 31-50 V minimal ~0,6 mm; 51-100 V minimal ~0,6 mm (tapi selalu cek tabel standar lengkap &amp; kemampuan pabrik).</p>
   <h4>Rumus &amp; prosedur</h4><p>Berikan jarak ekstra (minimal 1,0 hingga 1,5 mm) di antara jalur motor 24 V/48 V dan jalur sinyal 3,3 V untuk mengantisipasi debu bengkel atau percikan cairan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Di lingkungan pabrik berdebu konduktif, jarak 0,2 mm antara jalur 48 V dan pin ADC 3,3 V rawan mengalami kebocoran arus saat lembap. Melebarkan jarak ke 1,5 mm ditambah lapisan conformal coating meningkatkan ketahanan drastis. Latihan: Tentukan clearance minimum untuk jalur internal 24 V.</p>
   <h4>Batas Cakupan</h4><p>Kepatuhan creepage tegangan AC jala-jala 230/400 VAC wajib mengacu pada standar keselamatan listrik IEC 62368-1 / IEC 60664 di Bidang 04.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi persyaratan keandalan lapangan pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi persyaratan keandalan lapangan pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan aturan default CAD 0,127 mm (5 mil) dipakai seragam untuk seluruh papan termasuk area daya 48 V.</p>
   </details>
   <details>
@@ -440,13 +440,26 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah aturan sudut routing, panjang bersih, dan hindari acid trap dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan praktik geometri routing bersih untuk memudahkan manufaktur, mengurangi pantulan, dan menjaga kerapian estetika.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan belokan 45° atau lengkung dibanding sudut tajam 90°; menghindari percabangan lancip (kurang dari  90°) yang berpotensi menjadi acid trap saat etching; routing ortogonal antar lapisan. (IPC-2221C, 2020; Ott, 2009)</p>
+  <h4>Poin bahasan</h4><p>Penggunaan belokan 45° atau lengkung dibanding sudut tajam 90°; menghindari percabangan lancip (kurang dari  90°) yang berpotensi menjadi acid trap saat etching; routing ortogonal antar lapisan. (IPC-2221B, 2012; Ott, 2009)</p>
   <h4>Definisi &amp; notasi</h4><p>Pada PCB modern dengan etsa alkalin, sudut 45° tetap menjadi konvensi terbaik untuk keterbacaan visual, jarak aman seragam, dan kontrol panjang jalur.</p>
   <h4>Rumus &amp; prosedur</h4><p>Arahkan jalur utama di Top layer secara dominan horizontal dan di Bottom/Sinyal2 secara dominan vertikal agar persilangan tidak saling mengunci.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menggunakan persilangan sudut 45° yang rapi membuka ruang lebih luas di sekitar paket LQFP-64 sehingga setiap jalur keluar tanpa menjepit jalur tetangganya. Latihan: Rapikan 3 titik percabangan lancip pada contoh layout.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup tuning panjang jalur (length matching serpentine) milimeter untuk memori DDR.</p>
   <h4>Keterkaitan</h4><p>Standar praktis sebelum masuk ke desain ground plane dan return path.</p>
   <h4>Kesalahan umum</h4><p>Memakai jalur sudut tajam atau berbelit-belit hanya untuk menyambung dua pad yang berjarak 5 mm.</p>
+  </details>
+  <details>
+  <summary><h3>F. Panduan cepat membaca kurva derating arus di datasheet komponen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah panduan cepat membaca kurva derating arus di datasheet komponen dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memastikan komponen daya (MOSFET, dioda, konektor, induktor) masih aman di atas suhu ambien ruangan.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan suhu kasus (T_C) dengan suhu udara ambien (T_A); derating daya maksimum komponen SMD terhadap kenaikan suhu (power derating curve). (Horowitz &amp; Hill, 2015)</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistor 0603 berating 0,1 W pada 70 °C dapat turun kapasitas dayanya menjadi hanya 0,05 W ketika suhu ambien mencapai 110 °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu baca kondisi kaki catatan tabel datasheet: angka arus maksimum di halaman depan hampir selalu mengasumsikan pendinginan ideal tak terbatas (T_C = 25 °C).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah MOSFET berlabel 20 A ternyata hanya mampu melewatkan sekitar 3 A secara kontinu pada PCB biasa tanpa heatsink sebelum melampaui suhu junction 125 °C. Latihan: Hitung arus kontinu maksimum MOSFET bila R_DS(on)=50 mΩ, R_θJA=62 °C/W, dan target kenaikan suhu ≤ 50 °C.</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan termal transien pulsa tunggal menggunakan kurva Z_θJC hanya disinggung sekilas.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pertimbangan termal Bab 2, Bab 16, dan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memilih MOSFET 10 A untuk beban kontinu 8 A hanya dengan membaca baris pertama judul datasheet.</p>
   </details>
 </details>
 
@@ -463,7 +476,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu sediakan bidang referensi ground utuh tepat di lapisan sebelah jalur sinyal digital utama (clock SPI, USB, UART cepat, PWM).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sinyal PWM 100 kHz dengan tepi naik 5 ns tetap mengandung komponen energi di atas 60 MHz; arus baliknya tidak mengambil garis lurus menuju konektor tetapi mengikuti tepat di bawah jalur PWM. Latihan: Jelaskan perbedaan jalur balik arus 10 Hz vs 10 MHz pada satu ground plane lebar.</p>
   <h4>Batas Cakupan</h4><p>Penurunan persamaan Maxwell penuh berada pada mata kuliah elektromagnetika Bidang 03/04.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prinsip inti yang melandasi pemisahan analog/digital (Bab 9) dan routing cepat (Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prinsip inti yang melandasi pemisahan analog/digital (Bab 8) dan routing cepat (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Mengira sinyal hanya peduli pada sambungan jalur maju (forward trace) dan menganggap jalur GND bisa berputar memutar melalui satu kabel tipis.</p>
   </details>
   <details>
@@ -497,12 +510,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah pengertian copper pour dan thermal relief pada pad solder dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur sambungan pad ke bidang ground plane besar agar solder tetap mudah meleleh tanpa memicu cold joint.</p>
-  <h4>Poin bahasan</h4><p>Jari-jari thermal relief (spokes) pada pad through-hole maupun SMD ground; trade-off antara kemudahan solder dan induktansi sambungan; penggunaan direct connect khusus untuk komponen daya/frekuensi tinggi tertentu. (IPC-2221C, 2020; White, 2024)</p>
+  <h4>Poin bahasan</h4><p>Jari-jari thermal relief (spokes) pada pad through-hole maupun SMD ground; trade-off antara kemudahan solder dan induktansi sambungan; penggunaan direct connect khusus untuk komponen daya/frekuensi tinggi tertentu. (IPC-2221B, 2012; White, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Standar thermal relief: 4 jari selebar 0,25 hingga 0,4 mm sudah memadai untuk pin sinyal maupun IC umum.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aktifkan thermal relief untuk semua pin konektor dan kapasitor kecil agar tidak terjadi efek 'tombstoning' akibat satu sisi pad SMD meleleh jauh lebih lambat dari sisi lain saat reflow.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kapasitor 0603 dengan satu sisi terhubung langsung ke ground plane masif (tanpa thermal relief) selalu berdiri tegak (tombstone) saat proses oven reflow karena sisi VCC panas duluan. Latihan: Tentukan kapan direct connect lebih disukai dibanding thermal relief.</p>
   <h4>Batas Cakupan</h4><p>Profil suhu oven reflow industri berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Mendukung kemudahan manufaktur (DFM) pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Mendukung kemudahan manufaktur (DFM) pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan seluruh pin ground konektor daya besar hanya dengan jari relief tipis sehingga resistansi dan panas meningkat.</p>
   </details>
   <details>
@@ -517,19 +530,6 @@
   <h4>Batas Cakupan</h4><p>Tidak mencakup analisis S-parameter transisi via di atas 5 GHz.</p>
   <h4>Keterkaitan</h4><p>Menjadi penutup disiplin ground plane sebelum membahas domain analog/digital.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ground plane otomatis utuh hanya karena polygon GND berwarna hijau memenuhi sebagian layar.</p>
-  </details>
-  <details>
-  <summary><h3>F. Panduan cepat membaca kurva derating arus di datasheet komponen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah panduan cepat membaca kurva derating arus di datasheet komponen dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan komponen daya (MOSFET, dioda, konektor, induktor) masih aman di atas suhu ambien ruangan.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan suhu kasus (T_C) dengan suhu udara ambien (T_A); derating daya maksimum komponen SMD terhadap kenaikan suhu (power derating curve). (Horowitz &amp; Hill, 2015)</p>
-  <h4>Definisi &amp; notasi</h4><p>Resistor 0603 berating 0,1 W pada 70 °C dapat turun kapasitas dayanya menjadi hanya 0,05 W ketika suhu ambien mencapai 110 °C.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu baca kondisi kaki catatan tabel datasheet: angka arus maksimum di halaman depan hampir selalu mengasumsikan pendinginan ideal tak terbatas (T_C = 25 °C).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah MOSFET berlabel 20 A ternyata hanya mampu melewatkan sekitar 3 A secara kontinu pada PCB biasa tanpa heatsink sebelum melampaui suhu junction 125 °C. Latihan: Hitung arus kontinu maksimum MOSFET bila R_DS(on)=50 mΩ, R_θJA=62 °C/W, dan target kenaikan suhu ≤ 50 °C.</p>
-  <h4>Batas Cakupan</h4><p>Pemodelan termal transien pulsa tunggal menggunakan kurva Z_θJC hanya disinggung sekilas.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pertimbangan termal Bab 2 dan Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Memilih MOSFET 10 A untuk beban kontinu 8 A hanya dengan membaca baris pertama judul datasheet.</p>
   </details>
 </details>
 
@@ -546,7 +546,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hanya gunakan ground split terpisah dengan satu titik jembatan (net tie / star point) bila benar-benar dibutuhkan pada instrumen audio/metrologi ekstrem dan pastikan nol jalur sinyal digital pernah melintasi celah tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memisahkan area ADC 16-bit di sisi atas papan dan driver motor stepper di sisi bawah di atas satu plane GND penuh menurunkan noise pembacaan lebih baik daripada membelah papan lalu menarik kabel SPI melintasi belahan. Latihan: Gambarkan pembagian zona 3 area untuk PCB pengendali suhu industri.</p>
   <h4>Batas Cakupan</h4><p>Tata letak sistem isolasi tegangan tinggi medis berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan konsep arus balik dari Bab 8A.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan konsep arus balik dari Bab 7A.</p>
   <h4>Kesalahan umum</h4><p>Membelah AGND dan DGND secara manual lalu memasang ferrite bead di antara keduanya sambil membiarkan jalur clock SPI melompati belahan tersebut.</p>
   </details>
   <details>
@@ -572,7 +572,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bila jalur sensor harus bersilangan dengan jalur digital di lapisan sebelah, buatlah persilangan tegak lurus 90° untuk meminimalkan kapasitansi mutual.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jalur penguat load cell mV yang awalnya berjalan sejajar 3 cm dengan kabel PWM motor mengalami lonjakan pembacaan 4%. Menggesernya sejauh 5 mm dan menempatkan di balik zona ground memangkas gangguan di bawah 0,1%. Latihan: Tentukan jarak aman bagi dua jalur lebar 0,25 mm menurut aturan 3W.</p>
   <h4>Batas Cakupan</h4><p>Penggunaan driven guard ring aktif untuk arus pikoampere berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan keandalan sinyal sensor sebelum masuk ke konektor industri (Bab 13).</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan keandalan sinyal sensor sebelum masuk ke konektor industri (Bab 12).</p>
   <h4>Kesalahan umum</h4><p>Menjalankan jalur input penguat diferensial terpisah jauh sehingga keduanya menangkap noise yang berbeda (menurunkan CMRR).</p>
   </details>
   <details>
@@ -655,7 +655,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus panjang kritis untuk memfokuskan usaha pencocokan impedansi hanya pada jalur yang benar-benar membutuhkannya, bukan membuang waktu pada sinyal tombol atau LED lambat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk sinyal dengan t_rise = 2 ns pada FR-4 (15 cm/ns), panjang kritisnya sekitar 15 cm. Untuk sinyal ber-rise time cepat 0,5 ns, jalur sepanjang 3,75 cm saja sudah membutuhkan kontrol impedansi atau resistor redaman seri. Latihan: Hitung panjang kritis untuk t_rise = 1 ns.</p>
   <h4>Batas Cakupan</h4><p>Model dispersi dielektrik dan rugi penyisipan frekuensi milimeter gelombang berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Memberikan dasar kuantitatif bagi aturan redaman seri Bab 8 dan Bab 10B.</p>
+  <h4>Keterkaitan</h4><p>Memberikan dasar kuantitatif bagi aturan redaman seri Bab 7 dan Bab 9B.</p>
   <h4>Kesalahan umum</h4><p>Menilai apakah jalur kritis hanya dari frekuensi clock (misal 1 MHz) tanpa memeriksa seberapa curam waktu naik tepinya (t_rise).</p>
   </details>
   <details>
@@ -686,7 +686,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prioritaskan perlindungan ESD pada port yang terhubung ke kabel luar ruangan atau sering dipasang-lepas pengguna; komponen proteksi diletakkan secepat mungkin di pintu masuk port.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah panel mesin pabrik yang selalu mengalami hang saat operator mengenakan jaket sintetis menyentuh port USB kembali stabil setelah ditambahkan array dioda TVS berating ±8 kV contact. Latihan: Identifikasi 4 titik masuk ESD pada kotak kontrol konveyor.</p>
   <h4>Batas Cakupan</h4><p>Pengujian kepatuhan penuh di laboratorium tersertifikasi berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan ketahanan fisik produk pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan ketahanan fisik produk pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan dioda clamp ESD internal pin MCU sebagai satu-satunya proteksi kabel eksternal panjang.</p>
   </details>
   <details>
@@ -725,7 +725,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Letakkan sekering atau PPTC sedekat mungkin dengan terminal masuk positif daya sebelum dioda proteksi polaritas terbalik dan regulator.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Modul 12 V menarik arus nominal 0,6 A di dalam kotak bersuhu 55 °C. Memilih PPTC ber-I_hold 0,75 A di 25 °C akan memicu trip palsu saat panas; menaikkan pilihan ke I_hold 1,1 A (setelah derating) memberikan operasi stabil. Latihan: Tentukan perbedaan skenario di mana sekering kaca/SMD lebih tepat dari PPTC.</p>
   <h4>Batas Cakupan</h4><p>Pemutus sirkuit arus AC gedung berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Bekerja berpasangan langsung dengan proteksi polaritas terbalik pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Bekerja berpasangan langsung dengan proteksi polaritas terbalik pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memasang PPTC sesudah dioda TVS paralel sehingga saat overvoltage TVS hubung singkat tidak memutus suplai daya.</p>
   </details>
   <details>
@@ -741,6 +741,19 @@
   <h4>Keterkaitan</h4><p>Menutup lapisan perlindungan eksternal sebelum proteksi polaritas daya.</p>
   <h4>Kesalahan umum</h4><p>Menyambung pelindung kabel logam jarak jauh ke pojok tengah ground plane sensitif di dekat ADC.</p>
   </details>
+  <details>
+  <summary><h3>F. Ringkasan perbedaan ESD model manusia (HBM) vs sistem (IEC)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ringkasan perbedaan esd model manusia (hbm) vs sistem (iec) dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memahami mengapa label 'ESD protected 2 kV HBM' pada datasheet IC tidak cukup untuk menghadapi dunia nyata.</p>
+  <h4>Poin bahasan</h4><p>HBM (Human Body Model, untuk penanganan komponen di pabrik perakitan) vs IEC 61000-4-2 (untuk kontak langsung ke perangkat jadi); energi pulsa IEC jauh lebih besar daripada HBM. (Ott, 2009)</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus puncak HBM 2 kV ≈ 1,3 A, sedangkan IEC 61000-4-2 8 kV contact mencapai ≈ 30 A puncak!</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan dioda TVS eksternal di setiap port keluar meskipun datasheet IC mengklaim sudah memiliki proteksi ESD HBM bawaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Chip transceiver UART berlabel ±4 kV HBM tetap rusak saat uji IEC ±4 kV contact di lapangan hingga ditambahkan dioda TVS eksternal tepat di samping konektor. Latihan: Jelaskan mengapa HBM tidak menggantikan TVS.</p>
+  <h4>Batas Cakupan</h4><p>Model CDE (Cable Discharge Event) tingkat lanjut berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat dasar pemahaman proteksi ESD pada Bab 10A.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus dioda TVS dari BOM dengan alasan penghematan karena melihat angka ESD HBM di datasheet MCU.</p>
+  </details>
 </details>
 
 <details>
@@ -754,7 +767,7 @@
   <h4>Poin bahasan</h4><p>Dioda silikon standar (V_f ≈ 0,7 V) vs Schottky (V_f ≈ 0,3-0,5 V); disipasi panas P = I × V_f; arus bocor balik Schottky pada suhu tinggi. (Horowitz &amp; Hill, 2015)</p>
   <h4>Definisi &amp; notasi</h4><p>Contoh: Pada arus 1 A, dioda Schottky 0,4 V membuang panas 0,4 W (nyaris tidak panas), sedangkan dioda silikon 0,8 V membuang 0,8 W.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan dioda Schottky seri hanya bila margin tegangan input cukup besar (misal adaptor 12 V atau 24 V menuju buck converter).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Memasang dioda seri 1N4007 pada suplai baterai Li-ion 3,7 V langsung menghabiskan 0,7 V yang membuat sistem cepat mati. Untuk baterai tegangan mepet, gunakan P-MOSFET (Bab 12B). Latihan: Hitung disipasi panas Schottky V_f = 0,45 V pada beban 2,5 A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memasang dioda seri 1N4007 pada suplai baterai Li-ion 3,7 V langsung menghabiskan 0,7 V yang membuat sistem cepat mati. Untuk baterai tegangan mepet, gunakan P-MOSFET (Bab 11B). Latihan: Hitung disipasi panas Schottky V_f = 0,45 V pada beban 2,5 A.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyearah aktif jembatan AC-DC.</p>
   <h4>Keterkaitan</h4><p>Menjadi pembanding awal sebelum solusi ideal-diode MOSFET.</p>
   <h4>Kesalahan umum</h4><p>Melupakan kenaikan arus bocor balik dioda Schottky ketika suhu papan melampaui 70 °C.</p>
@@ -782,7 +795,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan metode ini hanya sebagai alternatif murah ketika tegangan drop nol mutlak dibutuhkan namun Anda tidak dapat memasang MOSFET; untuk desain produk baru, tetap utamakan P-MOSFET.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada instalasi kendaraan 12 V, jika kabel terbalik, dioda crowbar 5 A segera mengalirkan arus balik hingga sekering 3 A putus dalam hitungan milidetik. Latihan: Jelaskan satu kekurangan utama metode crowbar dibanding P-MOSFET.</p>
   <h4>Batas Cakupan</h4><p>Tidak direkomendasikan tanpa sekering terkoordinasi dengan benar.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi spektrum proteksi polaritas pada Bab 12A dan Bab 12B.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi spektrum proteksi polaritas pada Bab 11A dan Bab 11B.</p>
   <h4>Kesalahan umum</h4><p>Memasang dioda crowbar antiparalel tanpa sekering di depannya sehingga adaptor atau jalur PCB terbakar.</p>
   </details>
   <details>
@@ -795,7 +808,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika papan menerima daya dari kabel industri panjang atau baterai kendaraan, selalu pasang TVS SMBJ/SMCJ tepat sesudah sekering dan proteksi polaritas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Papan 12 V memakai regulator buck batas 36 V. Dipilih TVS unidireksional SMBJ15A (VRWM=15 V, V_C=24,4 V) sehingga lonjakan transien 30 V/50 V dipotong aman di bawah batas 36 V regulator. Latihan: Evaluasi kecocokan SMBJ28A untuk sistem 24 V dengan regulator batas 40 V.</p>
   <h4>Batas Cakupan</h4><p>Sertifikasi penuh lonjakan otomotif ISO 7637-2 berada pada ranah khusus Bidang 04.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi proteksi ESD sinyal pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi proteksi ESD sinyal pada Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengira dioda TVS dapat menahan salah pasang adaptor DC 24 V secara terus-menerus (padahal TVS dirancang hanya untuk pulsa milidetik, bukan beban DC kontinyu).</p>
   </details>
   <details>
@@ -810,19 +823,6 @@
   <h4>Batas Cakupan</h4><p>Negosiasi daya USB-C Power Delivery (PD) 20 V berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4><p>Mengatasi isu back-powering yang diperingatkan pada Buku 65 Bab 18D.</p>
   <h4>Kesalahan umum</h4><p>Menyambung pin VBUS USB langsung ke output regulator 5 V onboard tanpa dioda pemisah atau sakelar.</p>
-  </details>
-  <details>
-  <summary><h3>F. Ringkasan perbedaan ESD model manusia (HBM) vs sistem (IEC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah ringkasan perbedaan esd model manusia (hbm) vs sistem (iec) dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami mengapa label 'ESD protected 2 kV HBM' pada datasheet IC tidak cukup untuk menghadapi dunia nyata.</p>
-  <h4>Poin bahasan</h4><p>HBM (Human Body Model, untuk penanganan komponen di pabrik perakitan) vs IEC 61000-4-2 (untuk kontak langsung ke perangkat jadi); energi pulsa IEC jauh lebih besar daripada HBM. (Ott, 2009)</p>
-  <h4>Definisi &amp; notasi</h4><p>Arus puncak HBM 2 kV ≈ 1,3 A, sedangkan IEC 61000-4-2 8 kV contact mencapai ≈ 30 A puncak!</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan dioda TVS eksternal di setiap port keluar meskipun datasheet IC mengklaim sudah memiliki proteksi ESD HBM bawaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Chip transceiver UART berlabel ±4 kV HBM tetap rusak saat uji IEC ±4 kV contact di lapangan hingga ditambahkan dioda TVS eksternal tepat di samping konektor. Latihan: Jelaskan mengapa HBM tidak menggantikan TVS.</p>
-  <h4>Batas Cakupan</h4><p>Model CDE (Cable Discharge Event) tingkat lanjut berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat dasar pemahaman proteksi ESD pada Bab 11A.</p>
-  <h4>Kesalahan umum</h4><p>Menghapus dioda TVS dari BOM dengan alasan penghematan karena melihat angka ESD HBM di datasheet MCU.</p>
   </details>
 </details>
 
@@ -852,7 +852,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk konektor yang sering dicabut-pasang (seperti USB-C atau jack DC), pilih versi hybrid/through-hole shield legs agar kekuatan mekanis jauh lebih tinggi dibanding SMD murni.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Port Micro-USB SMD murni pada rev A lepas beserta pad tembaganya setelah 30 kali cabut-pasang; beralih ke USB-C dengan 4 kaki shield through-hole menaikkan ketahanan hingga ribuan siklus. Latihan: Tentukan posisi lubang zip-tie bagi kabel sensor keluar dari PCB.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain cetakan grommet karet kedap air.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi persyaratan keandalan getaran pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi persyaratan keandalan getaran pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menyolder kabel serabut tebal langsung ke pad SMD datar tanpa lubang penyangga mekanis.</p>
   </details>
   <details>
@@ -865,7 +865,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jangan menaruh teks silkscreen menimpa pad tembaga terbuka atau lubang via; cek tampilan akhir layer silkscreen di Gerber viewer sebelum memesan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memberi label tegas '24V IN +/-' dan 'DO NOT EXCEED 30V' tepat di samping terminal masuk mengurangi kesalahan teknisi pabrik saat instalasi di panel gelap. Latihan: Daftar 5 informasi identitas wajib di sudut belakang PCB produk.</p>
   <h4>Batas Cakupan</h4><p>Penerapan pencetakan laser kode bar produksi massal berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Memudahkan proses bring-up dan pengujian pada Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Memudahkan proses bring-up dan pengujian pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mencetak PCB tanpa nomor revisi sehingga sulit membedakan papan Rev A dan Rev B di meja kerja.</p>
   </details>
   <details>
@@ -873,12 +873,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah penempatan komponen berat dan aturan jarak ke tepi pcb dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah retak solder atau terlepasnya komponen berat (induktor besar, kapasitor elektrolit, relay) akibat getaran atau lenturan papan.</p>
-  <h4>Poin bahasan</h4><p>Jarak komponen SMD (terutama kapasitor keramik MLCC) minimal 3 hingga 5 mm dari tepi potong V-cut/panelisasi; orientasi sumbu panjang MLCC sejajar garis potong untuk mencegah retak lentur; lem penguat opsional (staking/RTV). (IPC-2221C, 2020; White, 2024)</p>
+  <h4>Poin bahasan</h4><p>Jarak komponen SMD (terutama kapasitor keramik MLCC) minimal 3 hingga 5 mm dari tepi potong V-cut/panelisasi; orientasi sumbu panjang MLCC sejajar garis potong untuk mencegah retak lentur; lem penguat opsional (staking/RTV). (IPC-2221B, 2012; White, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Kapasitor keramik MLCC sangat rapuh terhadap gaya tekuk papan (board flex) ketika dekat lubang baut atau garis pemotongan V-score.</p>
   <h4>Rumus &amp; prosedur</h4><p>Letakkan kapasitor keramik berukuran besar (1206 ke atas) menjauh dari sudut lubang mounting M3 dan orientasikan tegak lurus terhadap arah lengkungan paling mungkin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tiga kapasitor MLCC 1206 yang terletak 1 mm di tepi garis patah panelisasi V-cut mengalami retak mikro dan hubung singkat dua bulan kemudian. Memindahnya 4 mm ke dalam mengatasi risiko tersebut. Latihan: Mengapa MLCC yang retak bisa gagal sebagai hubung singkat?</p>
   <h4>Batas Cakupan</h4><p>Analisis elemen hingga (FEA) frekuensi resonansi papan berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Terhubung erat dengan aturan panelisasi DFM pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Terhubung erat dengan aturan panelisasi DFM pada Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menaruh kapasitor MLCC tepat menempel di pinggir lubang baut tempat papan melentur saat dikencangkan.</p>
   </details>
   <details>
@@ -904,7 +904,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah menyesuaikan design rules (drc) dengan kapabilitas pabrikan dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonfigurasi aturan minimum trace/space, diameter via, dan annular ring sesuai batas aman pabrik pilihan.</p>
-  <h4>Poin bahasan</h4><p>Aturan ekonomis standar pabrikan (misal trace/space ≥ 0,15 mm / 6 mil; bor via ≥ 0,3 mm; annular ring ≥ 0,15 mm); menghindari mendorong batas minimum bila tidak perlu agar yield tinggi. (IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>Aturan ekonomis standar pabrikan (misal trace/space ≥ 0,15 mm / 6 mil; bor via ≥ 0,3 mm; annular ring ≥ 0,15 mm); menghindari mendorong batas minimum bila tidak perlu agar yield tinggi. (IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Rumus diameter luar via (pad): D_pad ≥ D_drill + 2 × annular_ring_min (contoh: bor 0,3 mm + 2 × 0,15 mm = 0,6 mm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu unduh profil aturan DRC resmi dari situs pabrikan PCB dan jalankan DRC penuh hingga tercapai 0 error dan 0 unrouted net sebelum mengekspor Gerber.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memakai batas ekonomis 0,2 mm untuk jalur sinyal umum (bukan 0,09 mm) menurunkan biaya cetak dan mencegah cacat putus etsa pada papan industri. Latihan: Hitung diameter pad minimum bila bor via 0,3 mm dan annular ring 0,15 mm.</p>
@@ -917,7 +917,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah fiducial marker, orientasi seragam, dan stensil pasta solder dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyiapkan tanda optik dan konsistensi orientasi komponen guna mempermudah mesin pick-and-place otomatis.</p>
-  <h4>Poin bahasan</h4><p>Tiga fiducial marker global berbentuk lingkaran tembaga 1 mm dengan bukaan solder mask 2 mm di sudut papan; penyeragaman arah pin 1 IC dan polaritas dioda/kapasitor; pengurangan penggunaan paket berbeda untuk fungsi sama. (IPC-2221C, 2020; White, 2024)</p>
+  <h4>Poin bahasan</h4><p>Tiga fiducial marker global berbentuk lingkaran tembaga 1 mm dengan bukaan solder mask 2 mm di sudut papan; penyeragaman arah pin 1 IC dan polaritas dioda/kapasitor; pengurangan penggunaan paket berbeda untuk fungsi sama. (IPC-2221B, 2012; White, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Minimal 3 fiducial global diletakkan asimetris di tepi papan (atau rel panelisasi) agar mesin dapat mengoreksi rotasi dan skala secara akurat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Konsolidasikan nilai resistor/kapasitor BOM (misal cukup pakai 10 kΩ, 4,7 kΩ, 1 kΩ, dan 100 nF) guna menghemat jumlah reel pengumpan (feeder) di lini perakitan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengurangi variasi resistor dari 18 nilai unik menjadi 9 nilai standar mempercepat waktu penyiapan mesin perakitan dan memangkas biaya set-up pabrik. Latihan: Jelaskan fungsi fiducial lokal di samping IC BGA/QFN pitch halus.</p>
@@ -935,7 +935,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika papan terlalu kecil (&lt; 30×30 mm) atau memiliki konektor menjorok keluar tepi, koordinasikan panelisasi bersama pabrik PCB sebelum rilis produksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Papan sensor bundar 25 mm tidak dapat memakai V-cut lurus; menggunakan panel 3×3 dengan mouse-bites dan rel pinggir 5 mm memungkinkan perakitan mesin otomatis berbiaya rendah. Latihan: Tentukan pilihan panelisasi untuk papan berbentuk huruf L.</p>
   <h4>Batas Cakupan</h4><p>Pengujian beban mekanis pemotong depanelizer pabrik di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan jarak komponen tepi dari Bab 13D ke manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan jarak komponen tepi dari Bab 12D ke manufaktur.</p>
   <h4>Kesalahan umum</h4><p>Menaruh komponen SMD 1 mm di tepi papan sehingga rusak saat papan dilepas dari panel.</p>
   </details>
   <details>
@@ -956,12 +956,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah menghindari solder bridging dan tombstoning lewat desain pad dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan penyesuaian sederhana ukuran pad SMD, pembukaan solder mask, dan via-in-pad agar hasil reflow tinggi tanpa cacat.</p>
-  <h4>Poin bahasan</h4><p>Penghindaran via terbuka tepat di dalam pad SMD (soldering wicking); lebar solder mask dam di antara kaki IC pitch halus; keseimbangan area tembaga pada dua pad komponen 2-kaki (0402/0603). (IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>Penghindaran via terbuka tepat di dalam pad SMD (soldering wicking); lebar solder mask dam di antara kaki IC pitch halus; keseimbangan area tembaga pada dua pad komponen 2-kaki (0402/0603). (IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan solder mask web: jaga minimal 0,08 hingga 0,1 mm jembatan solder mask di antara kaki QFN/TSSOP agar timah tidak menyatu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan menaruh via langsung di dalam pad resistor atau kapasitor kecil kecuali pabrik menyediakan layanan via plugged/filled &amp; capped.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Satu via terbuka di bawah pad resistor 0603 menyedot habis timah ke sisi bawah papan meninggalkan sambungan terbuka (open circuit); menggeser via keluar 0,5 mm dengan jalur pendek memperbaiki hasil 100%. Latihan: Identifikasi dua penyebab utama komponen 0402 berdiri tegak saat reflow.</p>
   <h4>Batas Cakupan</h4><p>Analisis metalurgi paduan solder bebas timbal SAC305 berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Meningkatkan hasil rakitan Rev A agar siap diuji pada Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Meningkatkan hasil rakitan Rev A agar siap diuji pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menyambung satu pad resistor ke bidang ground masif tanpa thermal relief sementara pad sebelahnya hanya terhubung ke jalur tipis 0,15 mm.</p>
   </details>
 </details>
@@ -1101,7 +1101,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bila ada metrik yang justru memburuk (misal arus tidur naik atau jangkauan radio turun), lacak perubahan tata letak atau nilai komponen yang menyebabkannya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Ripple 3,3 V turun dari 95 mVpp (prototipe breadboard Buku 65) menjadi 22 mVpp pada PCB 4-lapis Rev A, dan arus tidur stabil di 19 µA. Latihan: Buat tabel perbandingan 5 metrik antara prototipe dan Rev A.</p>
   <h4>Batas Cakupan</h4><p>Uji kepatuhan emisi penuh dilakukan setelah revisi final stabil.</p>
-  <h4>Keterkaitan</h4><p>Menutup validasi fungsional sebelum uji keandalan lingkungan pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menutup validasi fungsional sebelum uji keandalan lingkungan pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Merayakan papan Rev A yang sekadar menyala LED tanpa mengukur ulang performa daya dan sinyal terhadap target desain.</p>
   </details>
   <details>
@@ -1114,7 +1114,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Minta pabrik mengirim foto satu unit papan pertama yang sudah disolder sebelum mereka menyolder sisa seluruh batch.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Inspeksi foto unit pertama langsung menemukan IC regulator terpasang terbalik 180° karena kesalahan konvensi rotasi CPL, sehingga hanya 1 papan yang perlu di-rework alih-alih 50 papan. Latihan: Tambahkan 3 verifikasi pada checklist pesanan SMT pertama Anda.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup prosedur negosiasi MOQ pabrik.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi langkah penyiapan paket manufaktur pada Bab 14 dan Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi langkah penyiapan paket manufaktur pada Bab 13D dan Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui produksi penuh tanpa melihat pratinjau penempatan komponen atau foto sampel pertama.</p>
   </details>
 </details>
@@ -1140,7 +1140,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah conformal coating untuk perlindungan debu, lembap, dan korosi dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih lapisan pelindung tipis (akrilik, silikon, uretana) untuk melindungi papan di lingkungan berkelembapan tinggi atau berdebu konduktif.</p>
-  <h4>Poin bahasan</h4><p>Jenis coating (akrilik mudah diperbaiki, uretana tahan bahan kimia, silikon tahan suhu luas); area wajib di-masking (konektor, tombol, pad pogo, sensor tekanan/kelembapan berlubang). (IPC-2221C, 2020; White, 2024)</p>
+  <h4>Poin bahasan</h4><p>Jenis coating (akrilik mudah diperbaiki, uretana tahan bahan kimia, silikon tahan suhu luas); area wajib di-masking (konektor, tombol, pad pogo, sensor tekanan/kelembapan berlubang). (IPC-2221B, 2012; White, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Ketebalan lapisan umum: 25 hingga 75 µm pada permukaan papan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai secara eksplisit zona keep-out coating pada gambar rakitan pabrik agar sensor suhu/kelembapan (seperti BME280) dan lubang kontak konektor tidak tersumbat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Papan pengendali hidroponik yang mengalami korosi kehijauan di antara kaki MCU setelah 3 bulan di ruang lembap 90% RH bertahan bebas gangguan setelah dilapisi conformal coating akrilik tipis. Latihan: Identifikasi 3 komponen pada PCB Anda yang dilarang terkena lapisan coating.</p>
@@ -1171,7 +1171,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika memasang PCB pada rangka mesin bergetar tinggi, pertimbangkan grommet karet peredam getaran di bawah dudukan papan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kapasitor elektrolit tinggi 15 mm yang bergetar terus-menerus pada pompa air mematahkan kakinya setelah 400 jam operasi; menahannya dengan setitik silikon elektronik neutral-cure ke papan menyelesaikan kelelahan logam. Latihan: Mengapa lem panas (hot glue) biasa kurang cocok untuk kotak bersuhu 65 °C?</p>
   <h4>Batas Cakupan</h4><p>Uji profil spektrum getaran acak (random vibration PSD) di shaker table dilakukan di fasilitas uji khusus.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan pemilihan konektor Bab 13A.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan pemilihan konektor Bab 12A.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan lem silikon kaca kamar mandi (asam) untuk merekatkan komponen elektronik.</p>
   </details>
   <details>
@@ -1202,7 +1202,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Atasi differential-mode dengan memperkecil luas loop dan decoupling dekat IC; atasi common-mode dengan ground plane utuh, common-mode choke, atau inti ferit jepit (ferrite clamp).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengukuran menunjukkan emisi utama keluar lewat kabel sensor 1,5 meter akibat arus common-mode dari node switching buck. Memasang ferrite bead clamp di pangkal kabel langsung meredam emisi sebesar 8 dB. Latihan: Sebutkan 2 cara menekan emisi differential-mode pada konverter buck.</p>
   <h4>Batas Cakupan</h4><p>Perancangan filter kepatuhan resmi untuk uji laboratorium penuh berada pada ranah spesialis Bidang 04.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan prinsip hot-loop (Bab 3D) dan ground plane (Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan prinsip hot-loop (Bab 3D) dan ground plane (Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Menutupi seluruh papan dengan lembaran logam tanpa mengatasi arus common-mode yang mengalir keluar melalui kabel.</p>
   </details>
   <details>
@@ -1285,7 +1285,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi footprint dan karakteristik listrik kunci (seperti V_do LDO atau V_GS(th) MOSFET) sebelum mencantumkan alternatif sebagai second-source resmi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Ketika IC LDO utama habis stok 16 minggu di distributor, daftar second-source yang sudah terverifikasi sebelumnya memungkinkan pabrik langsung melanjutkan produksi memakai alternatif pin-compatible tanpa mendesain ulang PCB. Latihan: Identifikasi 3 komponen pada BOM Anda yang membutuhkan alternatif second-source.</p>
   <h4>Batas Cakupan</h4><p>Strategi negosiasi harga distributor dan logistik bea cukai berada di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Menunjang kelangsungan produksi massal dari Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menunjang kelangsungan produksi massal dari Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mencantumkan alternatif komponen secara asal hanya karena bentuk kemasannya sama tanpa memeriksa urutan pinout.</p>
   </details>
   <details>
@@ -1298,7 +1298,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu cantumkan toleransi dimensi, syarat kualitas standar (misal IPC-A-600/610 Kelas 2), dan penandaan jelas bagi komponen DNP (Do Not Populate).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menyertakan file PDF assembly drawing yang jelas menandai 2 resistor jumper DNP mencegah pabrik memasang keduanya secara keliru yang dapat memicu konflik pin boot. Latihan: Susun isi file README.txt instruksi pabrik untuk papan 4-lapis 1,6 mm ENIG.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup standar dirgantara/medis IPC Kelas 3 penuh.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan checklist ekspor dari Bab 14D.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan checklist ekspor dari Bab 13D.</p>
   <h4>Kesalahan umum</h4><p>Mengirim file ZIP berisi tumpukan 40 berkas mentah tanpa catatan ketebalan papan, finis permukaan, atau daftar DNP.</p>
   </details>
   <details>
@@ -1319,7 +1319,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah daftar periksa audit akhir sebelum menekan tombol produksi dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan tinjauan final menyeluruh atas skematik, layout, daya, proteksi, dan berkas produksi.</p>
-  <h4>Poin bahasan</h4><p>ERC/DRC = 0 error; tinjauan silang firmware pinout; verifikasi seluruh footprint 1:1 di cetakan kertas skala 100%; cek ketersediaan stok BOM; cek instruksi manufaktur. (White, 2024; IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>ERC/DRC = 0 error; tinjauan silang firmware pinout; verifikasi seluruh footprint 1:1 di cetakan kertas skala 100%; cek ketersediaan stok BOM; cek instruksi manufaktur. (White, 2024; IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Trik legendaris: cetak layer top copper skala 1:1 pada kertas biasa dan letakkan langsung komponen fisik termahal (IC, konektor, modul) di atasnya sebelum memesan PCB.</p>
   <h4>Rumus &amp; prosedur</h4><p>Berikan jeda satu malam setelah layout selesai lalu lakukan tinjauan ulang dengan mata segar bersama rekan tim guna menangkap kesalahan sepele yang sebelumnya terlewat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mencetak kertas skala 1:1 menangkap kesalahan pencocokan footprint soket kartu micro-SD yang seharusnya lebih lebar 1,5 mm, menghemat seluruh biaya cetak dan waktu pengiriman PCB. Latihan: Jalankan uji cetak 1:1 pada satu papan contoh Anda.</p>
@@ -1342,7 +1342,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung P_total pada beban maksimum lalu tambahkan ΔT_enc ke suhu lingkungan tertinggi pabrik (misal 40 °C + 15 °C = 55 °C ambien internal) sebelum menghitung suhu junction IC.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kotak plastik tertutup seluas 0,04 m² dengan disipasi total 3 W mengalami kenaikan suhu sekitar ΔT ≈ 3 / (7 × 0,04) ≈ 11 °C di atas suhu ruangan. Latihan: Evaluasi ulang suhu internal jika total daya panas meningkat menjadi 8 W.</p>
   <h4>Batas Cakupan</h4><p>Simulasi dinamika fluida komputasional (CFD) penuh berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi perhitungan T_j regulator dari Bab 2B dan uji burn-in Bab 17E.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perhitungan T_j regulator dari Bab 2B dan uji burn-in Bab 16E.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan suhu ambien luar 25 °C sebagai suhu udara di dalam kotak tertutup kedap air.</p>
   </details>
   <details>
@@ -1350,8 +1350,8 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah penyebaran panas memakai bidang tembaga dan thermal via dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan lapisan tembaga PCB sendiri sebagai heatsink datar yang murah bagi MOSFET dan regulator SMD.</p>
-  <h4>Poin bahasan</h4><p>Area tuangan tembaga 1 oz vs 2 oz; efektivitas berkurang setelah radius tertentu (spreading resistance); array thermal via ke plane bawah. (IPC-2221C, 2020; Horowitz &amp; Hill, 2015)</p>
-  <h4>Definisi &amp; notasi</h4><p>Menambah tuangan tembaga 2 cm × 2 cm pada lapisan atas dan bawah yang dihubungkan 9 via umumnya menurunkan R_θJA efektif sekitar 30 hingga 45%.</p>
+  <h4>Poin bahasan</h4><p>Area tuangan tembaga 1 oz vs 2 oz; efektivitas berkurang setelah radius tertentu (spreading resistance); array thermal via ke plane bawah. (IPC-2221B, 2012; Horowitz &amp; Hill, 2015)</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak aman komponen sensitif suhu dihitung dengan mempertimbangkan spreading resistance antar-lapisan dan gradien suhu papan (rujuk Bab 2E untuk detail array thermal via di bawah IC regulator).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tempatkan komponen pemanas di area yang tidak tertutup kabel pita atau bersebelahan dengan kapasitor elektrolit dan sensor suhu.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menaruh sensor suhu ruangan 5 mm di sebelah regulator buck menyebabkan bacaan meleset +6 °C; memindahkannya 35 mm menjauh dengan celah isolasi termal memulihkan akurasi. Latihan: Hitung pemisahan minimum sensor suhu dari MOSFET 1 W.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup heat pipe atau pendingin cair aktif.</p>
@@ -1368,7 +1368,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan kotak aluminium atau heatsink ekstrusi bila disipasi panas kontinu papan melebihi 5 hingga 8 W pada ruang ringkas.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengendali motor 24 V/5 A ditempatkan pada sasis aluminium dengan thermal pad silikon menghubungkan area bawah MOSFET ke dinding logam agar panas langsung keluar. Latihan: Pilih material kotak terbaik untuk node sensor suhu WiFi outdoor.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ketahanan UV/IP68 segel O-ring kotak berada pada disiplin teknik mesin mekanik.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi aturan keep-out antena dari Bab 10C.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aturan keep-out antena dari Bab 9C.</p>
   <h4>Kesalahan umum</h4><p>Mengurung PCB pengendali daya tinggi di dalam kotak plastik kedap udara tanpa celah maupun penghantar panas ke luar.</p>
   </details>
   <details>
@@ -1381,7 +1381,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi suhu permukaan terpanas papan setelah berjalan 1 jam kontinu di dalam kotak tertutup pada kondisi beban penuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengukuran kamera IR tanpa koreksi emisivitas membaca bodi regulator logam 42 °C padahal suhu aslinya 84 °C; menempelkan lakban hitam matte mengungkap suhu sebenarnya. Latihan: Daftar 3 titik papan paling penting untuk difoto kamera IR saat burn-in.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup uji kejut termal cairan.</p>
-  <h4>Keterkaitan</h4><p>Mendukung protokol pengujian bring-up Rev A pada Bab 16B.</p>
+  <h4>Keterkaitan</h4><p>Mendukung protokol pengujian bring-up Rev A pada Bab 15B.</p>
   <h4>Kesalahan umum</h4><p>Menembakkan termometer IR langsung ke permukaan tembaga mengilap lalu mempercayai pembacaan rendah yang meleset jauh.</p>
   </details>
   <details>
@@ -1425,7 +1425,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Letakkan seluruh komponen proteksi dalam zona khusus 'pintu masuk' selebar 10 mm di samping barisan konektor terminal blok papan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Saat teknisi lapangan tanpa sengaja menukar kabel +24 V dan GND saat instalasi, P-MOSFET langsung memutus arus balik sehingga seluruh papan selamat tanpa sekering putus. Latihan: Periksa nilai V_RWM TVS yang sesuai untuk jalur RS-485 industri.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup sirkuit isolasi galvanik penuh antar kanal.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan Bab 11 dan Bab 12 secara utuh.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 10 dan Bab 11 secara utuh.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan jalur limit switch sepanjang 3 meter masuk langsung ke pin EXTI STM32 tanpa proteksi.</p>
   </details>
   <details>
@@ -1433,12 +1433,12 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah perancangan stackup 4-lapis, partisi zona, dan lebar jalur dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun denah penempatan komponen dan alokasi lapisan tembaga pada papan berukuran 90 × 65 mm.</p>
-  <h4>Poin bahasan</h4><p>Stackup 4-lapis standar 1,6 mm (Top: sinyal+komponen, L2: GND utuh, L3: PWR terpartisi, Bot: sinyal sekunder + label); zona Kiri = Daya &amp; Aktuator, Tengah = MCU &amp; Clock, Kanan = Sensor Analog &amp; Komunikasi. (Ott, 2009; IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>Stackup 4-lapis standar 1,6 mm (Top: sinyal+komponen, L2: GND utuh, L3: PWR terpartisi, Bot: sinyal sekunder + label); zona Kiri = Daya &amp; Aktuator, Tengah = MCU &amp; Clock, Kanan = Sensor Analog &amp; Komunikasi. (Ott, 2009; IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Lebar jalur daya 24 V (2,5 A, ΔT=10 °C, 1 oz luar) ≈ 1,2 mm (diberikan 2,0 mm sebagai margin); 4 via paralel untuk perpindahan layer.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan audit jalur balik L2 sebelum mengekspor Gerber: pastikan tidak ada satu pun celah panjang di bawah jalur SPI, USB, maupun kristal HSE.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menaruh konektor daya 24 V dan MOSFET aktuator bersebelahan di tepi kiri memastikan arus besar tidak pernah melintasi zona MCU dan ADC di tengah/kanan papan. Latihan: Tandai penempatan ideal 4 lubang baut M3 dan zona keep-out-nya.</p>
   <h4>Batas Cakupan</h4><p>Simulasi elektromagnetik berlisensi penuh tidak diwajibkan.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 6, Bab 7, Bab 8, Bab 9, dan Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 1D, Bab 6, Bab 7, Bab 8, dan Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan konektor input daya di kanan sementara driver beban berada di kiri sehingga arus besar memotong papan secara diagonal.</p>
   </details>
   <details>
@@ -1446,7 +1446,7 @@
   <p><strong>Catatan:</strong> Fokus subbab ini adalah fitur dfx, test point, dan rencana bring-up rev a dalam konteks PCB dan Catu Daya Embedded: Dari Prototipe ke Produk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyiapkan titik uji lengkap, jumper isolasi daya, dan prosedur pengujian bertahap untuk 5 papan Rev A pertama.</p>
-  <h4>Poin bahasan</h4><p>3 fiducial global; jumper 0 Ω pada rail 5 V dan 3,3 V; footprint Tag-Connect TC2030 SWD; 12 test point berlabel di sisi bawah; resistor 2-pin ID revisi HW_REV; silkscreen revisi v1.0. (White, 2024; IPC-2221C, 2020)</p>
+  <h4>Poin bahasan</h4><p>3 fiducial global; jumper 0 Ω pada rail 5 V dan 3,3 V; footprint Tag-Connect TC2030 SWD; 12 test point berlabel di sisi bawah; resistor 2-pin ID revisi HW_REV; silkscreen revisi v1.0. (White, 2024; IPC-2221B, 2012)</p>
   <h4>Definisi &amp; notasi</h4><p>Langkah uji berurutan: visual -> resistansi rail -> power up 100 mA (jumper lepas) -> cek 5 V/3,3 V &amp; ripple -> pasang jumper -> flash self-test -> uji beban 48 jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan cetak kertas skala 1:1 untuk memverifikasi kesesuaian jarak lubang mounting dan ukuran terminal blok sebelum pesanan 5 papan Rev A dikirim ke pabrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Berkat jumper 0 Ω dan test point rail yang jelas, tim berhasil melakukan bring-up penuh 5 papan Rev A dalam satu sore tanpa satu pun kerusakan komponen. Latihan: Susun skrip daftar cek 8 poin untuk uji fungsional pabrik unit tersebut.</p>
@@ -1489,7 +1489,7 @@
   <li>Espressif Systems. (2026). <em>ESP32 Technical Reference Manual</em> (Version 5.9). Espressif Systems. https://documentation.espressif.com/esp32_technical_reference_manual_en.pdf</li>
   <li>Horowitz, P., &amp; Hill, W. (2015). <em>The Art of Electronics</em> (3rd ed.). Cambridge University Press. ISBN 978-0-521-80926-9.</li>
   <li>IPC-2152. (2009). <em>Standard for Determining Current Carrying Capacity in Printed Board Design</em>. Association Connecting Electronics Industries (IPC).</li>
-  <li>IPC-2221C. (2020). <em>Generic Standard on Printed Board Design</em>. Association Connecting Electronics Industries (IPC).</li>
+  <li>IPC-2221B. (2012). <em>Generic Standard on Printed Board Design</em>. Association Connecting Electronics Industries (IPC).</li>
   <li>Noviello, C. (2025). <em>Mastering STM32</em> (2nd ed.). Leanpub. https://leanpub.com/mastering-stm32-2nd</li>
   <li>Ott, H. W. (2009). <em>Electromagnetic Compatibility Engineering</em>. John Wiley &amp; Sons. ISBN 978-0-470-50851-0.</li>
   <li>Raspberry Pi Ltd. (2026). <em>RP2040 Datasheet: A Microcontroller by Raspberry Pi</em>. Raspberry Pi Ltd. https://pip.raspberrypi.com/documents/RP-008371-DS-rp2040-datasheet.pdf</li>
