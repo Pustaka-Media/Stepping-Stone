@@ -17,7 +17,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi konversi energi fluida ke gerak linier dan rotari dengan menitikberatkan daya masuk hidrolik vs daya keluar mekanis linier ($F v$) dan rotari ($T \omega$).</p>
   <h4>Poin bahasan</h4><p>Daya masuk hidrolik vs daya keluar mekanis linier ($F v$) dan rotari ($T \omega$).</p>
   <h4>Definisi &amp; notasi</h4><p>$P_{hid} = \Delta p Q$; $P_{lin} = F v$; $P_{rot} = T \omega$; efisiensi total $\eta_t$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Daya masuk motor pada 160 bar dan 60 L/min: $P_{in} = 16.00$ kW; dengan $\eta_t = 82{,}8\%$, $P_{out} = 13.25$ kW [S4][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daya masuk motor pada 160 bar dan 60 L/min: $P_{in} = 16,00$ kW; dengan $\eta_t = 82{,}8\%$, $P_{out} = 13,25$ kW [S4][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: neraca daya unit press vs winch hidrolik; latihan: hitung daya linier saat $F = 80$ kN dan $v = 0,08$ m/s.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan dengan motor listrik/pneumatik diserahkan ke Buku 47.</p>
   <h4>Keterkaitan</h4><p>Prasyarat Buku 02 dan Buku 05; berlanjut ke subbab B.</p>
@@ -40,7 +40,7 @@
   <summary><h3>C. Klasifikasi aktuator rotari: motor putaran tinggi vs LSHT</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Pembagian motor gear, vane, piston aksial, piston radial, dan orbit berdasarkan torsi dan kecepatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi klasifikasi aktuator rotari: motor putaran tinggi vs lsht dengan menitikberatkan pembagian motor gear, vane, piston aksial, piston radial, dan orbit berdasarkan torsi dan kecepatan.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi klasifikasi aktuator rotari: motor putaran tinggi vs LSHT dengan menitikberatkan pembagian motor gear, vane, piston aksial, piston radial, dan orbit berdasarkan torsi dan kecepatan.</p>
   <h4>Poin bahasan</h4><p>Pembagian motor gear, vane, piston aksial, piston radial, dan orbit berdasarkan torsi dan kecepatan.</p>
   <h4>Definisi &amp; notasi</h4><p>Low-speed high-torque (LSHT); high-speed low-torque (HSLT); displacement $D_m$ (cm&sup3;/rev).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: identifikasi kebutuhan rpm dan torsi kontinyu; pilih LSHT (radial/orbit) untuk menggerakkan drum langsung tanpa gearbox, atau gear/vane/aksial untuk kecepatan tinggi [S4][S7].</p>
@@ -66,7 +66,7 @@
   <summary><h3>E. Standar antarmuka dan penandaan dalam seri (ISO 6020-2, 6022, 3019-2)</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Peta standar dimensi pemasangan silinder kompak 160 bar, silinder berat 250 bar, serta flensa motor metrik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi standar antarmuka dan penandaan dalam seri (iso 6020-2, 6022, 3019-2) dengan menitikberatkan peta standar dimensi pemasangan silinder kompak 160 bar, silinder berat 250 bar, serta flensa motor metrik.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi standar antarmuka dan penandaan dalam seri (ISO 6020-2, 6022, 3019-2) dengan menitikberatkan peta standar dimensi pemasangan silinder kompak 160 bar, silinder berat 250 bar, serta flensa motor metrik.</p>
   <h4>Poin bahasan</h4><p>Peta standar dimensi pemasangan silinder kompak 160 bar, silinder berat 250 bar, serta flensa motor metrik.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 6020-2:2015 (16 MPa); ISO 6022:2006 (25 MPa); ISO 3019-2:2001 (flensa metrik); ISO 4413:1998.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit pertukaran merek: periksa kesesuaian kode mounting, diameter bore/rod, ulir ujung batang, dan kode flensa ISO sebelum memesan pengganti [S1][S2][S3][S5].</p>
@@ -122,7 +122,7 @@
   <summary><h3>D. Rasio batang piston standar ISO 3320 dan pilihan ukuran bore</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Penetapan seri diameter piston dan batang standar metrik untuk memudahkan ketersediaan suku cadang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi rasio batang piston standar iso 3320 dan pilihan ukuran bore dengan menitikberatkan penetapan seri diameter piston dan batang standar metrik untuk memudahkan ketersediaan suku cadang.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi rasio batang piston standar ISO 3320 dan pilihan ukuran bore dengan menitikberatkan penetapan seri diameter piston dan batang standar metrik untuk memudahkan ketersediaan suku cadang.</p>
   <h4>Poin bahasan</h4><p>Penetapan seri diameter piston dan batang standar metrik untuk memudahkan ketersediaan suku cadang.</p>
   <h4>Definisi &amp; notasi</h4><p>Bore standar 25, 32, 40, 50, 63, 80, 100, 125, 160, 200 mm; rasio area $1:1,4$ hingga $1:2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada bore $D=100$ mm dan batang $d=56$ mm: $A_p=78,54$ cm&sup2;, $A_a=53,91$ cm&sup2;, rasio $A_p/A_a = 1,46$ [S1][S2].</p>
@@ -155,7 +155,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi gaya dorong (extend) dan gaya tarik (retract) ideal vs aktual dengan menitikberatkan pengaruh luas piston penuh $A_p$ dibanding luas anulus $A_a = A_p - A_r$ dan efisiensi mekanis seal.</p>
   <h4>Poin bahasan</h4><p>Pengaruh luas piston penuh $A_p$ dibanding luas anulus $A_a = A_p - A_r$ dan efisiensi mekanis seal.</p>
   <h4>Definisi &amp; notasi</h4><p>$F_{ext} = p A_p \eta_m$; $F_{ret} = p (A_p - A_r) \eta_m$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $D=100$ mm, $d=56$ mm, $p=160$ bar, $\eta_m=0{,}92$: $F_{ext} = 115.61$ kN dan $F_{ret} = 79.36$ kN [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk $D=100$ mm, $d=56$ mm, $p=160$ bar, $\eta_m=0{,}92$: $F_{ext} = 115,61$ kN dan $F_{ret} = 79,36$ kN [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: silinder press 115 kN dorong tetapi hanya ~79 kN tarik pada tekanan yang sama; latihan: hitung tekanan kerja yang dibutuhkan agar $F_{ext} = 100$ kN.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan gesekan beban eksternal dan percepatan inersia (subbab D).</p>
   <h4>Keterkaitan</h4><p>Prasyarat Bab 2D; berlanjut ke kecepatan subbab B.</p>
@@ -168,7 +168,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi kecepatan maju-mundur dan rasio diferensial kecepatan dengan menitikberatkan hubungan debit pompa $Q$ terhadap kecepatan ekstensi dan retraksi silinder single-rod.</p>
   <h4>Poin bahasan</h4><p>Hubungan debit pompa $Q$ terhadap kecepatan ekstensi dan retraksi silinder single-rod.</p>
   <h4>Definisi &amp; notasi</h4><p>$v_{ext} = Q \eta_v / A_p$; $v_{ret} = Q \eta_v / A_a$; $v_{ret}/v_{ext} = A_p/A_a$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan $Q=30$ L/min, $\eta_v=0{,}98$, $D=100$ mm, $d=56$ mm: $v_{ext} = 62.4$ mm/s dan $v_{ret} = 90.9$ mm/s [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan $Q=30$ L/min, $\eta_v=0{,}98$, $D=100$ mm, $d=56$ mm: $v_{ext} = 62,4$ mm/s dan $v_{ret} = 90,9$ mm/s [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kecepatan mundur 46% lebih cepat daripada kecepatan maju; latihan: hitung waktu siklus total untuk langkah 500 mm.</p>
   <h4>Batas Cakupan</h4><p>Efek kompresibilitas oli dan redaman cushion dibahas di Bab 5.</p>
   <h4>Keterkaitan</h4><p>Dari subbab A; relevan untuk sizing katup Bab 3C.</p>
@@ -180,8 +180,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi amplifikasi aliran balik (return flow) dan intensifikasi tekanan dengan menitikberatkan mengapa aliran keluar port cap saat retraksi lebih besar dari debit pompa dan bahaya tekanan balik tertutup.</p>
   <h4>Poin bahasan</h4><p>Mengapa aliran keluar port cap saat retraksi lebih besar dari debit pompa dan bahaya tekanan balik tertutup.</p>
-  <h4>Definisi &amp; notasi</h4><p>$Q_{ret} = v_{ret} A_p = Q (A_p/A_a)$; $p_{intens} = p (A_p/A_a)$ bila sisi cap tertutup.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada $Q=30$ L/min dan rasio area $1.46$: aliran balik saat mundur melonjak menjadi $Q_{ret} = 42.83$ L/min [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>$Q_{ret} = v_{ret} A_p = Q (A_p/A_a)$; $p_{intens} = p (A_p/A_a)$ bila sisi cap tertutup. (asumsi efisiensi volumetrik $\eta_v = 0{,}98$ pada kondisi beban nominal).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada $Q=30$ L/min dan rasio area $1,46$: aliran balik saat mundur melonjak menjadi $Q_{ret} = 42,83$ L/min [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: katup arah NG6 tercekik saat retraksi meski debit pompa kecil; latihan: hitung lonjakan tekanan sisi cap jika saluran cap tertutup rapat saat sisi rod diberi 160 bar.</p>
   <h4>Batas Cakupan</h4><p>Sizing katup detail telah dibahas di Buku 05.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 06 kembali ke Buku 05.</p>
@@ -224,7 +224,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi fenomena tekuk (column buckling) pada batang piston ramping dengan menitikberatkan mengapa batang yang aman terhadap tegangan tekan luluh tetap dapat melengkung fatal saat langkah panjang.</p>
   <h4>Poin bahasan</h4><p>Mengapa batang yang aman terhadap tegangan tekan luluh tetap dapat melengkung fatal saat langkah panjang.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio kelangsingan; momen inersia penampang $I = \pi d^4/64$; panjang efektif $L_e = K L$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk batang $d=56$ mm ($E=207$ GPa) dengan panjang efektif $L_e = 1{,}0$ m: $F_{cr} = 986.3$ kN; bila $L_e$ naik menjadi 2,0 m, $F_{cr}$ anjlok ke 246.6 kN [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk batang $d=56$ mm ($E=207$ GPa) dengan panjang efektif $L_e = 1{,}0$ m: $F_{cr} = 986,3$ kN; bila $L_e$ naik menjadi 2,0 m, $F_{cr}$ anjlok ke 246,6 kN [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: menggandakan panjang efektif memangkas beban tekuk kritis hingga seperempatnya ($1/L_e^2$); latihan: hitung faktor keamanan terhadap beban tekan 115,6 kN.</p>
   <h4>Batas Cakupan</h4><p>Teori plastisitas kolom non-linier penuh berada di rumpun Kekuatan Material.</p>
   <h4>Keterkaitan</h4><p>Prasyarat Bab 3A; terkait langsung ke metode mounting Bab 8.</p>
@@ -234,7 +234,7 @@
   <summary><h3>B. Faktor panjang efektif ($K$) menurut jenis tumpuan mounting</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Pengaruh konfigurasi pemasangan (clevis-clevis, fixed-guided, fixed-free, trunnion) terhadap $L_e$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi faktor panjang efektif ($k$) menurut jenis tumpuan mounting dengan menitikberatkan pengaruh konfigurasi pemasangan (clevis-clevis, fixed-guided, fixed-free, trunnion) terhadap $L_e$.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi faktor panjang efektif ($K$) menurut jenis tumpuan mounting dengan menitikberatkan pengaruh konfigurasi pemasangan (clevis-clevis, fixed-guided, fixed-free, trunnion) terhadap $L_e$.</p>
   <h4>Poin bahasan</h4><p>Pengaruh konfigurasi pemasangan (clevis-clevis, fixed-guided, fixed-free, trunnion) terhadap $L_e$.</p>
   <h4>Definisi &amp; notasi</h4><p>Fixed-free $K=2,0$; pin-pin $K=1,0$; fixed-pinned $K=0,7$; fixed-fixed $K=0,5$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur konservatif: gunakan nilai praktis $K$ dengan faktor keamanan $SF \ge 3,5$–$5,0$ untuk memperhitungkan eksentrisitas beban dan gesekan pin [S6].</p>
@@ -245,9 +245,9 @@
   </details>
   <details>
   <summary><h3>C. Penggunaan stop tube untuk mencegah tekuk dan beban radial bushing</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Fungsi selongsong spacer internal di dalam silinder guna membatasi langkah dan menjaga jarak antar titik tumpu piston&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Fungsi selongsong spacer internal di dalam silinder guna membatasi langkah dan menjaga jarak antar titik tumpu piston&ndash;gland.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi penggunaan stop tube untuk mencegah tekuk dan beban radial bushing dengan menitikberatkan fungsi selongsong spacer internal di dalam silinder guna membatasi langkah dan menjaga jarak antar titik tumpu piston&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi penggunaan stop tube untuk mencegah tekuk dan beban radial bushing dengan menitikberatkan fungsi selongsong spacer internal di dalam silinder guna membatasi langkah dan menjaga jarak antar titik tumpu piston&ndash;gland.</p>
   <h4>Poin bahasan</h4><p>Fungsi selongsong spacer internal di dalam silinder guna membatasi langkah dan menjaga jarak antar titik tumpu piston&ndash;gland.</p>
   <h4>Definisi &amp; notasi</h4><p>Stop tube; bearing spacing; pengurangan gaya radial pada bushing.</p>
   <h4>Rumus &amp; prosedur</h4><p>Panduan praktis: tambahkan stop tube bila panjang tekuk melampaui ~1000 mm (umumnya +25 mm per tambahan 250 mm panjang efektif di atas ambang) [S6].</p>
@@ -385,7 +385,7 @@
   <summary><h3>B. Pemilihan material seal: NBR, PU (poliuretan), FKM, dan PTFE</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Kesesuaian suhu operasi, ketahanan abrasi, gesekan breakaway, dan kompatibilitas fluida.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pemilihan material seal: nbr, pu (poliuretan), fkm, dan ptfe dengan menitikberatkan kesesuaian suhu operasi, ketahanan abrasi, gesekan breakaway, dan kompatibilitas fluida.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pemilihan material seal: NBR, PU (poliuretan), FKM, dan PTFE dengan menitikberatkan kesesuaian suhu operasi, ketahanan abrasi, gesekan breakaway, dan kompatibilitas fluida.</p>
   <h4>Poin bahasan</h4><p>Kesesuaian suhu operasi, ketahanan abrasi, gesekan breakaway, dan kompatibilitas fluida.</p>
   <h4>Definisi &amp; notasi</h4><p>NBR (-30 s.d. +100 &deg;C); PU (tahan aus tinggi); FKM/Viton (suhu tinggi/HFD); PTFE (gesekan rendah/stick-slip minimal).</p>
   <h4>Rumus &amp; prosedur</h4><p>Panduan ringkas: gunakan PU untuk tekanan tinggi tugas berat, PTFE bermuatan perunggu untuk kecepatan tinggi atau anti stick-slip, dan FKM untuk suhu oli di atas 90 &deg;C [S6][S7].</p>
@@ -508,9 +508,9 @@
 <p><strong>Catatan:</strong> Menerapkan pembacaan kode identifikasi dan kesesuaian dimensi pemasangan silinder seri 16 MPa dan 25 MPa.</p>
   <details>
   <summary><h3>A. Cakupan ISO 6020-2:2015 (seri kompak 16 MPa / 160 bar)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Rentang diameter bore 25&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Rentang diameter bore 25&ndash;200 mm, tipe konstruksi tie-rod ringkas, dan kode gaya pemasangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi cakupan iso 6020-2:2015 (seri kompak 16 mpa / 160 bar) dengan menitikberatkan rentang diameter bore 25&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi cakupan ISO 6020-2:2015 (seri kompak 16 MPa / 160 bar) dengan menitikberatkan rentang diameter bore 25&ndash;200 mm, tipe konstruksi tie-rod ringkas, dan kode gaya pemasangan.</p>
   <h4>Poin bahasan</h4><p>Rentang diameter bore 25&ndash;200 mm, tipe konstruksi tie-rod ringkas, dan kode gaya pemasangan.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 6020-2:2015; nominal pressure 16 MPa (160 bar); bore 25&ndash;200 mm; ME5, ME6, MP1, MP3, MP5, MT4, MS2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pencocokan: verifikasi tekanan kerja kontinu, kode mounting (mis. MP5 clevis spherical), ukuran ulir ujung batang (KK), dan dimensi port cairan sebelum substitusi antar merek [S1].</p>
@@ -521,9 +521,9 @@
   </details>
   <details>
   <summary><h3>B. Cakupan ISO 6022:2006 (seri tugas berat 25 MPa / 250 bar)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Konstruksi mill-type kokoh, bore 50&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Konstruksi mill-type kokoh, bore 50&ndash;200+ mm, rasio batang 1:1,65 atau 1:2, serta standar port.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi cakupan iso 6022:2006 (seri tugas berat 25 mpa / 250 bar) dengan menitikberatkan konstruksi mill-type kokoh, bore 50&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi cakupan ISO 6022:2006 (seri tugas berat 25 MPa / 250 bar) dengan menitikberatkan konstruksi mill-type kokoh, bore 50&ndash;200+ mm, rasio batang 1:1,65 atau 1:2, serta standar port.</p>
   <h4>Poin bahasan</h4><p>Konstruksi mill-type kokoh, bore 50&ndash;200+ mm, rasio batang 1:1,65 atau 1:2, serta standar port.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 6022:2006; nominal pressure 25 MPa (250 bar); rasio 1:1,65 &amp; 1:2; MF3, MF4, MP3, MP5, MT4.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi: pastikan ukuran port dan rating tekanan flensa/drat cocok untuk debit tinggi dan guncangan mekanis seri 250 bar [S2].</p>
@@ -562,7 +562,7 @@
   <summary><h3>E. Batas keselamatan tekanan, suhu, dan inspeksi visual sesuai ISO 4413</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Kesesuaian tekanan puncak sistem dengan rating komponen, perlindungan pipa, dan label peringatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi batas keselamatan tekanan, suhu, dan inspeksi visual sesuai iso 4413 dengan menitikberatkan kesesuaian tekanan puncak sistem dengan rating komponen, perlindungan pipa, dan label peringatan.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi batas keselamatan tekanan, suhu, dan inspeksi visual sesuai ISO 4413 dengan menitikberatkan kesesuaian tekanan puncak sistem dengan rating komponen, perlindungan pipa, dan label peringatan.</p>
   <h4>Poin bahasan</h4><p>Kesesuaian tekanan puncak sistem dengan rating komponen, perlindungan pipa, dan label peringatan.</p>
   <h4>Definisi &amp; notasi</h4><p>MAWP; thermal relief; protective guards; zero-energy LOTO.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ketentuan EN ISO 4413: tekanan maksimum yang dihasilkan pompa/intensifikasi maupun ekspansi termal ruang tertutup tidak boleh melampaui rating silinder [S5].</p>
@@ -575,7 +575,7 @@
   <summary><h3>F. Latihan integrasi seleksi silinder lengkap (berbasis ISO 6020-2/6022)</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Latihan ujung-ke-ujung dari kebutuhan gaya dan kecepatan hingga pemilihan seri ISO dan verifikasi tekuk.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi latihan integrasi seleksi silinder lengkap (berbasis iso 6020-2/6022) dengan menitikberatkan latihan ujung-ke-ujung dari kebutuhan gaya dan kecepatan hingga pemilihan seri ISO dan verifikasi tekuk.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi latihan integrasi seleksi silinder lengkap (berbasis ISO 6020-2/6022) dengan menitikberatkan latihan ujung-ke-ujung dari kebutuhan gaya dan kecepatan hingga pemilihan seri ISO dan verifikasi tekuk.</p>
   <h4>Poin bahasan</h4><p>Latihan ujung-ke-ujung dari kebutuhan gaya dan kecepatan hingga pemilihan seri ISO dan verifikasi tekuk.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya dorong 80 kN; tekanan maks 160 bar; stroke 800 mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hasil hitung: untuk $F_{ext}=80$ kN, $p=160$ bar, $\eta_m=0,92$ &rarr; $A_p \ge 54,35$ cm&sup2; ($D \ge 83,2$ mm) &rarr; pilih bore standar $D=100$ mm (ISO 6020-2) [S1][S6].</p>
@@ -677,7 +677,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi persamaan torsi teoritis, torsi aktual, dan starting torque dengan menitikberatkan hubungan langsung antara beda tekanan $\Delta p$, volume perpindahan $D_m$, dan efisiensi mekanis.</p>
   <h4>Poin bahasan</h4><p>Hubungan langsung antara beda tekanan $\Delta p$, volume perpindahan $D_m$, dan efisiensi mekanis.</p>
   <h4>Definisi &amp; notasi</h4><p>$T_{th} = \Delta p D_m / (2\pi)$; $T_{act} = T_{th} \eta_m$; $T_{start} \le T_{run}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $D_m = 80$ cm&sup3;/rev, $\Delta p = 160$ bar, $\eta_m = 0{,}90$: $T_{th} = 203.7$ N&middot;m dan $T_{act} = 183.3$ N&middot;m [S4][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk $D_m = 80$ cm&sup3;/rev, $\Delta p = 160$ bar, $\eta_m = 0{,}90$: $T_{th} = 203,7$ N&middot;m dan $T_{act} = 183,3$ N&middot;m [S4][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: efisiensi mekanis awal (starting) umumnya 10&ndash;20% lebih rendah akibat gesekan statis; latihan: hitung tekanan yang dibutuhkan untuk menghasilkan torsi 250 N&middot;m.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika inersia beban torsional penuh.</p>
   <h4>Keterkaitan</h4><p>Digunakan pada semua tipe motor Bab 11&ndash;14.</p>
@@ -689,8 +689,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi persamaan kecepatan rotasi, debit aktual, dan kapasitas daya dengan menitikberatkan pengaruh efisiensi volumetrik $\eta_v$ dan keausan terhadap penurunan kecepatan di bawah beban berat.</p>
   <h4>Poin bahasan</h4><p>Pengaruh efisiensi volumetrik $\eta_v$ dan keausan terhadap penurunan kecepatan di bawah beban berat.</p>
-  <h4>Definisi &amp; notasi</h4><p>$n = (Q \eta_v / D_m) \times 60$; $P_{out} = T_{act} \omega = 2\pi n T_{act} / 60$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan $Q = 60$ L/min, $D_m = 80$ cm&sup3;/rev, $\eta_v = 0{,}92$: $n = 690.0$ rpm dan $P_{out} = 13.25$ kW [S4][S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>$n = (Q \eta_v / D_m) \times 60$ dengan $Q$ [m&sup3;/s] dan $D_m$ [m&sup3;/rev]; bentuk praktis: $n\text{ [rpm]} = \frac{1000 \cdot Q\text{ [L/min]} \cdot \eta_v}{D_m\text{ [cm}^3\text{/rev]}}$; $P_{out} = T_{act} \omega = 2\pi n T_{act} / 60$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan $Q = 60$ L/min, $D_m = 80$ cm&sup3;/rev, $\eta_v = 0{,}92$: $n = 690,0$ rpm dan $P_{out} = 13,25$ kW [S4][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kecepatan turun saat beban tekanan naik karena kebocoran internal membesar; latihan: hitung debit yang diperlukan agar putaran mencapai 900 rpm.</p>
   <h4>Batas Cakupan</h4><p>Efek variasi viskositas diulas di Bab 15.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 10B.</p>
@@ -754,9 +754,9 @@
   </details>
   <details>
   <summary><h3>C. Tekanan kerja, kecepatan, dan efisiensi khas motor gear</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Rentang tipikal tekanan (hingga 200&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Rentang tipikal tekanan (hingga 200&ndash;250 bar), kecepatan (500&ndash;3000+ rpm), dan efisiensi total ~75&ndash;85%.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi tekanan kerja, kecepatan, dan efisiensi khas motor gear dengan menitikberatkan rentang tipikal tekanan (hingga 200&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi tekanan kerja, kecepatan, dan efisiensi khas motor gear dengan menitikberatkan rentang tipikal tekanan (hingga 200&ndash;250 bar), kecepatan (500&ndash;3000+ rpm), dan efisiensi total ~75&ndash;85%.</p>
   <h4>Poin bahasan</h4><p>Rentang tipikal tekanan (hingga 200&ndash;250 bar), kecepatan (500&ndash;3000+ rpm), dan efisiensi total ~75&ndash;85%.</p>
   <h4>Definisi &amp; notasi</h4><p>Starting torque ratio (~70&ndash;80% running torque); fixed displacement.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalkulasi: karena $D_m$ tetap, perubahan kecepatan hanya mungkin dilakukan dengan mengubah debit suplai pompa atau memakai flow control [S4][S6].</p>
@@ -787,7 +787,7 @@
   <h4>Definisi &amp; notasi</h4><p>Cavitation scoring; case drain flow trend; contamination wear.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur cek: ukur debit drain casing; kenaikan drastis menandakan keausan ujung gigi atau pelat kompensasi internal sehingga motor perlu diganti [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti motor gear sebagai satu kesatuan rakitan (sering lebih ekonomis dari rekondisi); latihan: petakan 3 keunggulan dan 2 kelemahan motor gear.</p>
-  <h4>Batas Cakupan</h4><p>Membahas diagnostik keausan dan pemilihan aplikasi motor gear berdasarkan batas tekanan, kebocoran drain casing, dan kekentalan fluida. Tidak membahas analisis getaran harmonik lanjut atau desain ulang profil roda gigi involute (di luar cakupan buku ini) [S1][S5].</p>
+  <h4>Batas Cakupan</h4><p>Membahas diagnostik keausan dan pemilihan aplikasi motor gear berdasarkan batas tekanan, kebocoran drain casing, dan kekentalan fluida. Tidak membahas analisis getaran harmonik lanjut atau desain ulang profil roda gigi involute (di luar cakupan buku ini) [S4][S6].</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 11; menuju motor vane Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pengecekan arah putar saat memasang motor pengganti yang tidak simetris.</p>
   </details>
@@ -849,14 +849,14 @@
   </details>
   <details>
   <summary><h3>E. Batasan aplikasi dan kapan beralih ke motor piston atau LSHT</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Perbandingan efisiensi, tekanan tinggi (&gt.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Perbandingan efisiensi, tekanan tinggi (lebih dari 250 bar), dan kemampuan beban kejut berat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi batasan aplikasi dan kapan beralih ke motor piston atau lsht dengan menitikberatkan perbandingan efisiensi, tekanan tinggi (&gt.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan efisiensi, tekanan tinggi (&gt;250 bar), dan kemampuan beban kejut berat.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi batasan aplikasi dan kapan beralih ke motor piston atau LSHT dengan menitikberatkan perbandingan efisiensi, tekanan tinggi (lebih dari 250 bar), dan kemampuan beban kejut berat.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan efisiensi, tekanan tinggi (lebih dari 250 bar), dan kemampuan beban kejut berat.</p>
   <h4>Definisi &amp; notasi</h4><p>Torque ripple; high-pressure limit; cost-benefit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan seleksi: pilih motor vane untuk tekanan menengah, kebisingan rendah, dan putaran mulus; beralih ke motor piston bila membutuhkan tekanan 280&ndash;400 bar atau displacement variabel [S4][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mesin frais CNC hidrolik lama vs ekskavator modern; latihan: petakan matriks pemilihan gear vs vane.</p>
-  <h4>Batas Cakupan</h4><p>Membatasi evaluasi pada perbandingan operasional motor vane terhadap motor piston dan LSHT untuk keputusan seleksi awal. Rincian konstruksi swashplate, bent-axis, dan rangkaian hidrostatik tertutup dibahas di Bab 13 dan Bab 14 [S1][S5].</p>
+  <h4>Batas Cakupan</h4><p>Membatasi evaluasi pada perbandingan operasional motor vane terhadap motor piston dan LSHT untuk keputusan seleksi awal. Rincian konstruksi swashplate, bent-axis, dan rangkaian hidrostatik tertutup dibahas di Bab 13 dan Bab 14 [S4][S6].</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 12; masuk ke motor piston aksial/radial Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memaksakan motor vane pada tugas berat tekanan 350 bar.</p>
   </details>
@@ -907,7 +907,7 @@
   <summary><h3>D. Motor piston radial (multi-piston LSHT berkapasitas raksasa)</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Arsitektur piston tersusun melingkar menekan cam ring luar/poros eksentrik untuk torsi sangat besar pada rpm sangat rendah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi motor piston radial (multi-piston lsht berkapasitas raksasa) dengan menitikberatkan arsitektur piston tersusun melingkar menekan cam ring luar/poros eksentrik untuk torsi sangat besar pada rpm sangat rendah.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi motor piston radial (multi-piston LSHT berkapasitas raksasa) dengan menitikberatkan arsitektur piston tersusun melingkar menekan cam ring luar/poros eksentrik untuk torsi sangat besar pada rpm sangat rendah.</p>
   <h4>Poin bahasan</h4><p>Arsitektur piston tersusun melingkar menekan cam ring luar/poros eksentrik untuk torsi sangat besar pada rpm sangat rendah.</p>
   <h4>Definisi &amp; notasi</h4><p>Multi-lobe cam ring; pintle/commutator valve; torsi hingga puluhan ribu N&middot;m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Keunggulan: mampu berputar mulus pada 1&ndash;5 rpm dengan starting torque &gt;90% running torque, menghilangkan kebutuhan gearbox reduksi besar [S4][S6].</p>
@@ -961,9 +961,9 @@
   </details>
   <details>
   <summary><h3>C. Rentang performa, torsi awal, dan efisiensi motor orbit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Analisis titik kerja khas: 10&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Analisis titik kerja khas: 10&ndash;600 rpm, tekanan 140&ndash;250 bar, dan kebutuhan cekungan torsi awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi rentang performa, torsi awal, dan efisiensi motor orbit dengan menitikberatkan analisis titik kerja khas: 10&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi rentang performa, torsi awal, dan efisiensi motor orbit dengan menitikberatkan analisis titik kerja khas: 10&ndash;600 rpm, tekanan 140&ndash;250 bar, dan kebutuhan cekungan torsi awal.</p>
   <h4>Poin bahasan</h4><p>Analisis titik kerja khas: 10&ndash;600 rpm, tekanan 140&ndash;250 bar, dan kebutuhan cekungan torsi awal.</p>
   <h4>Definisi &amp; notasi</h4><p>Torsi kontinu vs intermiten; efisiensi total ~75&ndash;86%; batas tekanan port balik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: gunakan kurva katalog yang memetakan batas kontinu dan intermiten secara terpisah; hindari operasi berjam-jam di pita tekanan intermiten karena memicu panas berlebih [S4][S6].</p>
@@ -1022,7 +1022,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi panas yang terbuang di casing dan pentingnya flushing/cooling line dengan menitikberatkan mengapa seluruh rugi efisiensi ($1 - \eta_t$) muncul sebagai panas yang keluar lewat port L dan jalur balik.</p>
   <h4>Poin bahasan</h4><p>Mengapa seluruh rugi efisiensi ($1 - \eta_t$) muncul sebagai panas yang keluar lewat port L dan jalur balik.</p>
   <h4>Definisi &amp; notasi</h4><p>$P_{heat} = P_{in}(1 - \eta_t)$; laju aliran flushing casing.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada motor berdaya masuk 16.00 kW dan $\eta_t = 82{,}8\%$: panas yang dibangkitkan adalah $P_{heat} = 2.75$ kW [S4][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada motor berdaya masuk 16,00 kW dan $\eta_t = 82{,}8\%$: panas yang dibangkitkan adalah $P_{heat} = 2,75$ kW [S4][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada sistem tertutup (closed-loop) berkecepatan tinggi, saluran case drain dialirkan melewati oil cooler agar suhu casing tetap aman; latihan: hitung panas yang dihasilkan motor 40 kW pada $\eta_t = 80\%$.</p>
   <h4>Batas Cakupan</h4><p>Sizing pendingin oil cooler lengkap di luar lingkup.</p>
   <h4>Keterkaitan</h4><p>Terhubung ke Bab 13E.</p>
@@ -1056,9 +1056,9 @@
   </details>
   <details>
   <summary><h3>E. Monitoring suhu dan arus balik casing sebagai indikator dini keausan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Penggunaan tren aliran drain (cm&sup3.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Penggunaan tren aliran drain (cm&sup3;/min atau L/min) dan suhu badan sebagai metode predictive maintenance.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi monitoring suhu dan arus balik casing sebagai indikator dini keausan dengan menitikberatkan penggunaan tren aliran drain (cm&sup3.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi monitoring suhu dan arus balik casing sebagai indikator dini keausan dengan menitikberatkan penggunaan tren aliran drain (cm&sup3;/min atau L/min) dan suhu badan sebagai metode predictive maintenance.</p>
   <h4>Poin bahasan</h4><p>Penggunaan tren aliran drain (cm&sup3;/min atau L/min) dan suhu badan sebagai metode predictive maintenance.</p>
   <h4>Definisi &amp; notasi</h4><p>Baseline drain flow; delta-T ($T_{drain} - T_{in}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan diagnosis: bila laju aliran drain naik melampaui 2&ndash;3 kali nilai baseline baru (pada suhu &amp; tekanan sama) atau $T_{drain}$ melonjak &gt;15 &deg;C di atas suplai, jadwalkan inspeksi/penggantian [S5][S6].</p>
@@ -1075,7 +1075,7 @@
   <summary><h3>A. Cakupan ISO 3019-2:2001: seri metrik flensa dan ujung poros</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Pemetaan kode identifikasi 2-baut dan 4-baut, diameter pilot/spigot, dan toleransi konsentrisitas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi cakupan iso 3019-2:2001: seri metrik flensa dan ujung poros dengan menitikberatkan pemetaan kode identifikasi 2-baut dan 4-baut, diameter pilot/spigot, dan toleransi konsentrisitas.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi cakupan ISO 3019-2:2001: seri metrik flensa dan ujung poros dengan menitikberatkan pemetaan kode identifikasi 2-baut dan 4-baut, diameter pilot/spigot, dan toleransi konsentrisitas.</p>
   <h4>Poin bahasan</h4><p>Pemetaan kode identifikasi 2-baut dan 4-baut, diameter pilot/spigot, dan toleransi konsentrisitas.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 3019-2:2001; mounting flange A/B/C/D; spigot diameter; bolt circle.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: cocokkan kode flensa, jumlah lubang baut, diameter pilot, dan tipe poros (silindris berpasak vs spline vs tirus) sebelum mengganti unit di lapangan [S3].</p>
@@ -1088,7 +1088,7 @@
   <summary><h3>B. Pilihan poros: silindris berpasak (keyed), spline (ISO/DIN), dan tirus</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Evaluasi ketahanan torsi bolak-balik, konsentrasi tegangan, dan kemudahan pelepasan masing-masing profil poros.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pilihan poros: silindris berpasak (keyed), spline (iso/din), dan tirus dengan menitikberatkan evaluasi ketahanan torsi bolak-balik, konsentrasi tegangan, dan kemudahan pelepasan masing-masing profil poros.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pilihan poros: silindris berpasak (keyed), spline (ISO/DIN), dan tirus dengan menitikberatkan evaluasi ketahanan torsi bolak-balik, konsentrasi tegangan, dan kemudahan pelepasan masing-masing profil poros.</p>
   <h4>Poin bahasan</h4><p>Evaluasi ketahanan torsi bolak-balik, konsentrasi tegangan, dan kemudahan pelepasan masing-masing profil poros.</p>
   <h4>Definisi &amp; notasi</h4><p>Parallel key (DIN 6885); involute spline; tapered shaft with nut.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan aplikasi: untuk beban kejut bolak-balik (reversing), pilih poros spline karena membagi beban ke banyak gigi dan meniadakan kelonggaran pasak [S3][S6].</p>
@@ -1127,7 +1127,7 @@
   <summary><h3>E. Keselamatan pengoperasian dan perlindungan poros berputar (ISO 4413)</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Pemasangan pelindung mekanis poros/kopling, tanda arah putar, dan perlindungan pecah selang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi keselamatan pengoperasian dan perlindungan poros berputar (iso 4413) dengan menitikberatkan pemasangan pelindung mekanis poros/kopling, tanda arah putar, dan perlindungan pecah selang.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi keselamatan pengoperasian dan perlindungan poros berputar (ISO 4413) dengan menitikberatkan pemasangan pelindung mekanis poros/kopling, tanda arah putar, dan perlindungan pecah selang.</p>
   <h4>Poin bahasan</h4><p>Pemasangan pelindung mekanis poros/kopling, tanda arah putar, dan perlindungan pecah selang.</p>
   <h4>Definisi &amp; notasi</h4><p>Rotating shaft guard; direction arrow; whip arrestor; LOTO.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ketentuan keselamatan: setiap poros dan kopling terbuka wajib ditutup pelindung kaku yang terpasang permanen sebelum mesin diizinkan berputar [S5].</p>
@@ -1181,9 +1181,9 @@
   </details>
   <details>
   <summary><h3>D. Evaluasi biaya siklus hidup (LCC) dan keandalan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Menghitung dampak efisiensi volumetrik/mekanis, kebutuhan filtrasi, dan waktu henti selama 5&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Menghitung dampak efisiensi volumetrik/mekanis, kebutuhan filtrasi, dan waktu henti selama 5&ndash;10 tahun operasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi evaluasi biaya siklus hidup (lcc) dan keandalan dengan menitikberatkan menghitung dampak efisiensi volumetrik/mekanis, kebutuhan filtrasi, dan waktu henti selama 5&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi evaluasi biaya siklus hidup (LCC) dan keandalan dengan menitikberatkan menghitung dampak efisiensi volumetrik/mekanis, kebutuhan filtrasi, dan waktu henti selama 5&ndash;10 tahun operasi.</p>
   <h4>Poin bahasan</h4><p>Menghitung dampak efisiensi volumetrik/mekanis, kebutuhan filtrasi, dan waktu henti selama 5&ndash;10 tahun operasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Life-Cycle Cost (CAPEX + energi + perawatan + downtime).</p>
   <h4>Rumus &amp; prosedur</h4><p>Persamaan sederhana: perbedaan efisiensi 10% pada motor 20 kW (2000 jam/tahun) setara pemborosan listrik &gt;4000 kWh per tahun plus beban pendingin tambahan [S4][S6].</p>
@@ -1201,7 +1201,7 @@
   <h4>Definisi &amp; notasi</h4><p>Datasheet; kode ISO; seal; port; mounting; safety margin; drain; cushion.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist final: (1) gaya/torsi termasuk efisiensi; (2) kecepatan/rpm; (3) tekanan kontinu &amp; puncak; (4) tekuk/beban radial; (5) cushion/rem; (6) seal &amp; fluida; (7) ISO 6020-2/6022/3019-2; (8) port &amp; drain; (9) filtrasi; (10) LOTO/ISO 4413 [S1][S2][S3][S5][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: audit spesifikasi akhir sebelum dikirim ke pemasok; latihan: temukan 2 parameter penting yang hilang dari permintaan pembelian contoh.</p>
-  <h4>Batas Cakupan</h4><p>Mencakup verifikasi kelengkapan 10 parameter kritis datasheet sebelum penerbitan spesifikasi pembelian aktuator. Tidak mencakup prosedur negosiasi kontrak pengadaan, estimasi biaya pabrikasi, maupun pengujian sertifikasi pihak ketiga [S3][S5].</p>
+  <h4>Batas Cakupan</h4><p>Mencakup verifikasi kelengkapan 10 parameter kritis datasheet sebelum penerbitan spesifikasi pembelian aktuator. Tidak mencakup prosedur negosiasi kontrak pengadaan, estimasi biaya pabrikasi, maupun pengujian sertifikasi pihak ketiga [S5][S6].</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 17; menuju studi kasus aplikasi Bab 18&ndash;19.</p>
   <h4>Kesalahan umum</h4><p>Menyerahkan pesanan hanya dengan kode parsial tanpa konfirmasi tipe seal atau orientasi port.</p>
   </details>
@@ -1252,7 +1252,7 @@
   <summary><h3>D. Rekaman data commissioning (baseline record) untuk PM</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Menyimpan data awal tekanan, kecepatan, suhu, getaran, dan aliran drain sebagai pembanding bertahun-tahun ke depan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi rekaman data commissioning (baseline record) untuk pm dengan menitikberatkan menyimpan data awal tekanan, kecepatan, suhu, getaran, dan aliran drain sebagai pembanding bertahun-tahun ke depan.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi rekaman data commissioning (baseline record) untuk PM dengan menitikberatkan menyimpan data awal tekanan, kecepatan, suhu, getaran, dan aliran drain sebagai pembanding bertahun-tahun ke depan.</p>
   <h4>Poin bahasan</h4><p>Menyimpan data awal tekanan, kecepatan, suhu, getaran, dan aliran drain sebagai pembanding bertahun-tahun ke depan.</p>
   <h4>Definisi &amp; notasi</h4><p>Commissioning sheet; baseline trend; serial number.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: arsipkan foto instalasi, posisi port, arah putar, setelan cushion, serta kode filter dan oli bersama dokumen as-built mesin [S5].</p>
@@ -1270,7 +1270,7 @@
   <h4>Definisi &amp; notasi</h4><p>Guard verification; emergency stop test; operator handover.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah penutupan: uji fungsi tombol darurat dan pastikan beban berhenti aman tanpa melorot, cek tidak ada rembesan setelah 1 jam operasi panas, lalu sahkan Berita Acara Serah Terima [S5].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: memverifikasi kinerja counterbalance/rem SAHR saat listrik diputus sengaja; latihan: susun 6 poin tanda tangan serah terima.</p>
-  <h4>Batas Cakupan</h4><p>Berfokus pada daftar periksa serah terima keselamatan operasional aktuator sesuai ISO 4413:1998 dan uji fungsi penghentian darurat. Perancangan sistem penguncian LOTO tingkat pabrik dan audit K3 struktural dirujuk ke prosedur keselamatan fasilitas [S3][S5].</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada daftar periksa serah terima keselamatan operasional aktuator sesuai ISO 4413:1998 dan uji fungsi penghentian darurat. Perancangan sistem penguncian LOTO tingkat pabrik dan audit K3 struktural dirujuk ke prosedur keselamatan fasilitas [S5][S6].</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 18; menuju studi kasus sistem terpadu Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Melewatkan uji pemutusan daya darurat dengan alasan takut mengganggu jadwal.</p>
   </details>
@@ -1285,7 +1285,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi studi kasus 1 (press vertikal 12 ton): spesifikasi dan sizing silinder dengan menitikberatkan menurunkan kebutuhan gaya, tekanan, kecepatan pendekatan/tekan, dan diameter bore/batang standar.</p>
   <h4>Poin bahasan</h4><p>Menurunkan kebutuhan gaya, tekanan, kecepatan pendekatan/tekan, dan diameter bore/batang standar.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya 115,6 kN; $p=160$ bar; stroke 600 mm; ISO 6020-2.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhitungan: $D=100$ mm, $d=56$ mm menghasilkan $F_{ext}=115.61$ kN dan $F_{ret}=79.36$ kN pada $\eta_m=0{,}92$ [S1][S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungan: $D=100$ mm, $d=56$ mm menghasilkan $F_{ext}=115,61$ kN dan $F_{ret}=79,36$ kN pada $\eta_m=0{,}92$ [S1][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: verifikasi waktu siklus dengan debit pompa 30 L/min ($v_{ext}=62,4$ mm/s); latihan: evaluasi pilihan jika tekanan dinaikkan ke 210 bar.</p>
   <h4>Batas Cakupan</h4><p>Rancangan rangka baja press diserahkan ke disiplin struktur.</p>
   <h4>Keterkaitan</h4><p>Integrasi Bab 2&ndash;4 dan Bab 8.</p>
@@ -1298,7 +1298,7 @@
   <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi studi kasus 1: verifikasi tekuk, cushion, dan beban side-load dengan menitikberatkan pengecekan Euler kolom, kebutuhan guide rail eksternal, dan penyerapan energi akhir langkah.</p>
   <h4>Poin bahasan</h4><p>Pengecekan Euler kolom, kebutuhan guide rail eksternal, dan penyerapan energi akhir langkah.</p>
   <h4>Definisi &amp; notasi</h4><p>Clevis-pin ($K=1,0$); Euler $SF$; guide rail; adjustable cushion.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan $L_e = 1{,}0$ m, $F_{cr} = 986.3$ kN ($SF = 8.53$); pemandu eksternal menyerap beban samping cetakan [S6].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan $L_e = 1{,}0$ m, $F_{cr} = 986,3$ kN ($SF = 8,53$); pemandu eksternal menyerap beban samping cetakan [S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: cushion belakang meredam massa meja saat retraksi cepat; latihan: cek perubahan $SF$ bila panjang batang diperpanjang menjadi 1,8 m.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas desain cetakan stamping.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Bab 19A.</p>
@@ -1308,7 +1308,7 @@
   <summary><h3>C. Studi kasus 2 (winch 10 kN): pemilihan motor orbit LSHT vs piston</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Menentukan torsi drum, kecepatan tarik tali, dan membandingkan kandidat motor langsung vs dengan gearbox.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi studi kasus 2 (winch 10 kn): pemilihan motor orbit lsht vs piston dengan menitikberatkan menentukan torsi drum, kecepatan tarik tali, dan membandingkan kandidat motor langsung vs dengan gearbox.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi studi kasus 2 (winch 10 kN): pemilihan motor orbit LSHT vs piston dengan menitikberatkan menentukan torsi drum, kecepatan tarik tali, dan membandingkan kandidat motor langsung vs dengan gearbox.</p>
   <h4>Poin bahasan</h4><p>Menentukan torsi drum, kecepatan tarik tali, dan membandingkan kandidat motor langsung vs dengan gearbox.</p>
   <h4>Definisi &amp; notasi</h4><p>Radius drum $r=0,15$ m; gaya tali $F=10$ kN &rarr; $T = 1500$ N&middot;m; kecepatan tarik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi: motor radial/orbit berkapasitas besar menggerakkan drum langsung dengan rem SAHR terpadu tanpa gearbox besar; verifikasi tekanan kerja kontinu di bawah 200 bar [S4][S6].</p>
@@ -1339,7 +1339,7 @@
   <h4>Definisi &amp; notasi</h4><p>Margin safety factor; filtrasi; thermal management; zero-energy LOTO.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pelajaran inti: baik silinder maupun motor sangat bergantung pada kebersihan oli, ketepatan alignment, dan manajemen panas agar mendekati umur desain teoretis [S5][S6].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: matriks perbandingan cepat risiko kegagalan dominan silinder (side-load/seal) vs motor (kavitasi/dry-run); latihan: tuliskan 3 aturan desain utama.</p>
-  <h4>Batas Cakupan</h4><p>Menyajikan sintesis komparatif pelajaran lintas kasus untuk mengidentifikasi margin keselamatan dan risiko termal pada aktuator linier serta rotari. Analisis kegagalan kelelahan material detail dengan metode elemen hingga berada di luar cakupan bab ini [S1][S5].</p>
+  <h4>Batas Cakupan</h4><p>Menyajikan sintesis komparatif pelajaran lintas kasus untuk mengidentifikasi margin keselamatan dan risiko termal pada aktuator linier serta rotari. Analisis kegagalan kelelahan material detail dengan metode elemen hingga berada di luar cakupan bab ini [S4][S6].</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 19; menuju pemeliharaan dan keselamatan akhir Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Melihat aktuator sebagai komponen terpisah dari ekosistem fluida dan katupnya.</p>
   </details>
@@ -1362,9 +1362,9 @@
   </details>
   <details>
   <summary><h3>B. Pencegahan cedera injeksi cairan bertekanan tinggi (hydraulic injection)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus bahasan: Bahaya fatal semprotan mikro dari pinhole selang atau fitting aktuator bertekanan 100&ndash.</p>
+  <p><strong>Catatan:</strong> Fokus bahasan: Bahaya fatal semprotan mikro dari pinhole selang atau fitting aktuator bertekanan 100&ndash;350 bar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pencegahan cedera injeksi cairan bertekanan tinggi (hydraulic injection) dengan menitikberatkan bahaya fatal semprotan mikro dari pinhole selang atau fitting aktuator bertekanan 100&ndash.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pencegahan cedera injeksi cairan bertekanan tinggi (hydraulic injection) dengan menitikberatkan bahaya fatal semprotan mikro dari pinhole selang atau fitting aktuator bertekanan 100&ndash;350 bar.</p>
   <h4>Poin bahasan</h4><p>Bahaya fatal semprotan mikro dari pinhole selang atau fitting aktuator bertekanan 100&ndash;350 bar.</p>
   <h4>Definisi &amp; notasi</h4><p>Pinhole leak; hose guard; cardboard/paper test.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan mutlak: jangan pernah meraba sambungan bertekanan dengan tangan telanjang; gunakan selembar karton/kertas untuk melacak kebocoran halus, dan segera cari pertolongan medis darurat bila terjadi penetrasi kulit [S5].</p>
@@ -1390,7 +1390,7 @@
   <summary><h3>D. Prosedur Lockout/Tagout (LOTO) lengkap sebelum servis aktuator</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Urutan isolasi listrik, pengosongan akumulator/tekanan terperangkap, pengganjalan mekanis, dan verifikasi nol.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi prosedur lockout/tagout (loto) lengkap sebelum servis aktuator dengan menitikberatkan urutan isolasi listrik, pengosongan akumulator/tekanan terperangkap, pengganjalan mekanis, dan verifikasi nol.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi prosedur Lockout/Tagout (LOTO) lengkap sebelum servis aktuator dengan menitikberatkan urutan isolasi listrik, pengosongan akumulator/tekanan terperangkap, pengganjalan mekanis, dan verifikasi nol.</p>
   <h4>Poin bahasan</h4><p>Urutan isolasi listrik, pengosongan akumulator/tekanan terperangkap, pengganjalan mekanis, dan verifikasi nol.</p>
   <h4>Definisi &amp; notasi</h4><p>LOTO padlock; bleed-down; zero-pressure verification.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah baku: (1) amankan beban secara mekanis; (2) kunci sakelar utama pompa; (3) lepaskan tekanan terperangkap di kedua port aktuator melalui katup aman; (4) verifikasi gauge tepat 0 bar [S5].</p>
@@ -1403,7 +1403,7 @@
   <summary><h3>E. Pengendalian perubahan desain (MOC) dan dokumentasi teknis</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Pencatatan resmi saat mengubah ukuran bore/batang, jenis seal, displacement motor, atau setelan relief.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pengendalian perubahan desain (moc) dan dokumentasi teknis dengan menitikberatkan pencatatan resmi saat mengubah ukuran bore/batang, jenis seal, displacement motor, atau setelan relief.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi pengendalian perubahan desain (MOC) dan dokumentasi teknis dengan menitikberatkan pencatatan resmi saat mengubah ukuran bore/batang, jenis seal, displacement motor, atau setelan relief.</p>
   <h4>Poin bahasan</h4><p>Pencatatan resmi saat mengubah ukuran bore/batang, jenis seal, displacement motor, atau setelan relief.</p>
   <h4>Definisi &amp; notasi</h4><p>Management of Change; as-built drawings; BOM update.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: setiap penggantian spesifikasi aktuator wajib diverifikasi ulang terhadap faktor keamanan tekuk, arus balik katup, batas beban poros, dan rating selang sebelum mesin dijalankan kembali [S1][S2][S3][S5].</p>
@@ -1433,7 +1433,7 @@
   <summary><h3>B. Penyusunan Bill of Materials (BOM) dan spesifikasi pemesanan aktuator</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Mengurai kode pesanan lengkap pabrikan beserta kelengkapan mounting, seal kit, kopling, dan selang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi penyusunan bill of materials (bom) dan spesifikasi pemesanan aktuator dengan menitikberatkan mengurai kode pesanan lengkap pabrikan beserta kelengkapan mounting, seal kit, kopling, dan selang.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi penyusunan Bill of Materials (BOM) dan spesifikasi pemesanan aktuator dengan menitikberatkan mengurai kode pesanan lengkap pabrikan beserta kelengkapan mounting, seal kit, kopling, dan selang.</p>
   <h4>Poin bahasan</h4><p>Mengurai kode pesanan lengkap pabrikan beserta kelengkapan mounting, seal kit, kopling, dan selang.</p>
   <h4>Definisi &amp; notasi</h4><p>Ordering code; mounting bracket; rod eye/clevis; spare seal kit; coupling.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist BOM: cantumkan standar (ISO 6020-2/6022/3019-2), bore/rod/stroke atau displacement, kode mounting, jenis port &amp; orientasi, jenis seal, cushion/rem, dan kode drain casing [S1][S2][S3].</p>
@@ -1446,7 +1446,7 @@
   <summary><h3>C. Integrasi antarmuka menuju Buku 05 (katup) dan Buku 03/04 (unit daya)</h3></summary>
   <p><strong>Catatan:</strong> Fokus bahasan: Menyelaraskan kembali kebutuhan debit, tekanan puncak, dan aliran balik aktuator dengan pompa serta manifold katup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi integrasi antarmuka menuju buku 05 (katup) dan buku 03/04 (unit daya) dengan menitikberatkan menyelaraskan kembali kebutuhan debit, tekanan puncak, dan aliran balik aktuator dengan pompa serta manifold katup.</p>
+  <h4>Tujuan</h4><p>Menjelaskan dan mengevaluasi integrasi antarmuka menuju Buku 05 (katup) dan Buku 03/04 (unit daya) dengan menitikberatkan menyelaraskan kembali kebutuhan debit, tekanan puncak, dan aliran balik aktuator dengan pompa serta manifold katup.</p>
   <h4>Poin bahasan</h4><p>Menyelaraskan kembali kebutuhan debit, tekanan puncak, dan aliran balik aktuator dengan pompa serta manifold katup.</p>
   <h4>Definisi &amp; notasi</h4><p>System boundary; $Q_{ext}/Q_{ret}$; $p_{work}/p_{peak}$; heat load.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit silang: pastikan pompa mampu memasok debit puncak pada suhu kerja, ukuran katup mampu menampung $Q_{ret}$, dan pendingin sanggup membuang panas akumulasi seluruh aktuator [S4][S5][S6].</p>
@@ -1484,11 +1484,11 @@
 </details>
 <h2>Daftar Pustaka dan Standar Rujukan</h2>
 <ul>
-<li>[S1] ISO 6020-2:2015. <em>Hydraulic fluid power &mdash; Mounting dimensions for single rod cylinders, 16 MPa (160 bar) series &mdash; Part 2: Compact series</em>. International Organization for Standardization. <a href="https://www.scribd.com/document/737958193/ISO-6020-2-2015">Referensi ISO 6020-2:2015</a>.</li>
-<li>[S2] ISO 6022:2006. <em>Hydraulic fluid power &mdash; Mounting dimensions for single rod cylinders, 25 MPa (250 bar) series</em>. International Organization for Standardization. <a href="https://www.scribd.com/document/882746517/ISO-6022-2006">Referensi ISO 6022:2006</a>.</li>
-<li>[S3] ISO 4413:1998 (serta padanan EN ISO 4413). <em>Hydraulic fluid power &mdash; General rules and safety requirements for systems and their components</em>. International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/21935/5c15ce3076c746f5b8a252dcbeadfa9b/ISO-4413-1998.pdf">Sampel resmi ISO 4413:1998</a>.</li>
-<li>[S4] ISO 3019-2:2001. <em>Hydraulic fluid power &mdash; Dimensions and identification code for mounting flanges and shaft ends of displacement pumps and motors &mdash; Part 2: Metric series</em>. International Organization for Standardization.</li>
-<li>[S5] Esposito, A. (2009). <em>Fluid Power with Applications</em> (ed. 7). Pearson. ISBN-13: 978-0-13-513690-4. <a href="https://www.pearson.com/en-us/subject-catalog/p/fluid-power-with-applications/P200000001006/9780135136904">Halaman katalog Pearson</a>.</li>
-<li>[S6] ISO 4391:1983. <em>Hydraulic fluid power &mdash; Pumps, motors and integral transmissions &mdash; Parameter definitions and letter symbols</em>. International Organization for Standardization.</li>
-<li>[S7] Merritt, H. E. (1967). <em>Hydraulic Control Systems</em>. John Wiley &amp; Sons.</li>
+<li>[S1] ISO 6020-2:2015. <em>Hydraulic fluid power &mdash; Mounting dimensions for single rod cylinders, 16 MPa (160 bar) series &mdash; Part 2: Compact series</em> (ed. 4). International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/61339/5e4ebe427dc8460998be458808187f40/ISO-6020-2-2015.pdf">Sampel resmi ISO 6020-2:2015</a>.</li>
+<li>[S2] ISO 6022:2006. <em>Hydraulic fluid power &mdash; Mounting dimensions for single rod cylinders, 25 MPa (250 bar) series</em> (ed. 2). International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/36109/8ce3cc469b8745859185975263a9c3a3/ISO-6022-2006.pdf">Sampel resmi ISO 6022:2006</a>.</li>
+<li>[S3] ISO 3019-2:2001. <em>Hydraulic fluid power &mdash; Dimensions and identification code for mounting flanges and shaft ends of displacement pumps and motors &mdash; Part 2: Metric series</em> (ed. 3). International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/29259/8a82b92c5a4a462db332667ffa363ca9/ISO-3019-2-2001.pdf">Sampel resmi ISO 3019-2:2001</a>.</li>
+<li>[S4] ISO 4391:1983. <em>Hydraulic fluid power &mdash; Pumps, motors and integral transmissions &mdash; Parameter definitions and letter symbols</em> (ed. 2). International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/10288/6d972ecf1ab244ec97916e09212b15b9/ISO-4391-1983.pdf">Sampel resmi ISO 4391:1983</a>.</li>
+<li>[S5] ISO 4413:1998 (serta padanan EN ISO 4413). <em>Hydraulic fluid power &mdash; General rules and safety requirements for systems and their components</em>. International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/21935/5c15ce3076c746f5b8a252dcbeadfa9b/ISO-4413-1998.pdf">Sampel resmi ISO 4413:1998</a>.</li>
+<li>[S6] Esposito, A. (2009). <em>Fluid Power with Applications</em> (ed. 7). Pearson. ISBN-13: 978-0-13-513690-4. <a href="https://www.pearson.com/en-us/subject-catalog/p/fluid-power-with-applications/P200000001006/9780135136904">Halaman katalog Pearson</a>.</li>
+<li>[S7] Merritt, H. E. (1967). <em>Hydraulic Control Systems</em>. John Wiley &amp; Sons. ISBN-13: 978-0-471-59617-2.</li>
 </ul>
