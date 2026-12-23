@@ -1,1469 +1,1224 @@
 <h1>Empat Batang, Seribu Gerak: Mekanisme Taut dan Metode Instant Center</h1>
 
-<h2>Identitas Buku</h2>
-
-- **Bidang**: 02. TEKNIK MESIN
-- **Cabang**: 01. Konstruksi dan Perancangan Mekanikal
-- **Rumpun**: Kinematika dan Dinamika Mesin
-- **Nomor Buku**: 48
-- **Judul Buku**: *Empat Batang, Seribu Gerak: Mekanisme Taut dan Metode Instant Center*
-- **Jenis Dokumen**: Blueprint Produksi Buku (bukan naskah jadi)
-- **Target Pembaca**: Mahasiswa Teknik Mesin tingkat dasar-menengah, teknisi perancangan mekanikal, dan praktisi otomasi industri.
-- **Prasyarat**: Pemahaman dasar trigonometri, vektor planar, serta pengenalan posisi, kecepatan, dan percepatan mekanisme (Buku 47).
-- **Satuan & Konvensi**: Satuan SI (`mm`, `m`, `rad/s`, `rad/s²`, `m/s`, `m/s²`, `N`, `N·m`, dan derajat `°` untuk sudut geometri mekanisme).
-- **Struktur**: 20 Bab, 103 Subbab, 103 Brief lengkap (8 label baku berurutan: 7 wajib + 1 opsional).
-- **Variasi Rumpun**: Buku 47 = 18 Bab | Buku 48 = 20 Bab | Buku 49 = 18 Bab.
-
-<h2>Tujuan &amp; Ruang Lingkup Buku</h2>
-
-Buku ini membangun fondasi utuh analisis dan sintesis mekanisme empat batang planar (<em>four-bar linkage</em>) beserta metode pusat sesaat kecepatan (<em>instant center</em> / IC). Pembaca dibimbing mulai dari verifikasi derajat kebebasan (Kutzbach), klasifikasi Hukum Grashof dan inversi rangka, evaluasi sudut transmisi minimum (γ<sub>min</sub>) dan posisi toggle, teorema Kennedy–Aronhold serta peta enam pusat sesaat, sintesis grafis dua hingga tiga kedudukan, hingga studi kasus mekanisme wiper, engsel pintu, suspensi <em>double-wishbone</em>, kemudi Ackermann, dan pengunci <em>toggle</em> industri.
-
-Fokus kendali mutu Teknik Mesin mencakup prinsip rekayasa mekanisme, pemilihan material awal dan toleransi pin/bushing, konsistensi satuan SI, kondisi operasi lingkungan, analisis keselamatan titik jepit (<em>pinch point</em>) beserta pelindung mekanis (<em>guarding</em>), serta penegasan batas antara metode grafis kertas manual dan pemodelan CAD/dinamika mesin lanjutan.
-
 <h2>Daftar Bab Buku 48</h2>
 
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal | <strong>Rumpun:</strong> Kinematika dan Dinamika Mesin | <strong>Buku:</strong> 48</p>
+
+<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas secara penuh mekanisme taut empat batang planar (R-R-R-R) dan perluasan dasarnya: syarat perakitan dan konfigurasi open/crossed, hukum Grashof dan empat inversi utama, sudut transmisi, posisi ekstrem toggle, time ratio, keuntungan mekanis, metode instant center dan teorema tiga pusat Aronhold-Kennedy beserta diagram lingkaran, analisis posisi Freudenstein, poligon kecepatan dan percepatan grafis beserta image segitiga, rumus kecepatan-percepatan analitik tertutup Norton, coupler curves (Watt, Chebyshev, Roberts, cognates), sintesis grafis dua/tiga posisi, aplikasi industri, toleransi dan celah, pengantar 6-batang Watt/Stephenson, implementasi Python/spreadsheet 360 derajat, serta studi kasus desain wiper. Buku ini <strong>tidak</strong> mengulang fondasi vektor/Coriolis/Kutzbach umum (dirujuk ke Buku 47) dan <strong>tidak</strong> membahas mekanisme slider-crank inline/offset atau mesin torak (diserahkan ke Buku 49).</p>
+
+<p><strong>Daftar Rujukan Utama:</strong></p>
+<ul>
+<li>Norton, R. L. (2020). <em>Design of Machinery: An Introduction to the Synthesis and Analysis of Mechanisms and Machines</em> (ed. ke-6). McGraw-Hill Education. (Bab 2-7).</li>
+<li>Uicker, J. J., Pennock, G. R., &amp; Shigley, J. E. (2016). <em>Theory of Machines and Mechanisms</em> (ed. ke-5). Oxford University Press. (Bab 1-4).</li>
+<li>Hrones, J. A., &amp; Nelson, G. L. (1951). <em>Analysis of the Four-Bar Linkage</em>. MIT Press / Wiley.</li>
+<li>Sandor, G. N., &amp; Erdman, A. G. (1984). <em>Advanced Mechanism Design: Analysis and Synthesis</em>. Prentice-Hall.</li>
+</ul>
+
+
 <details>
-<summary><h2>Bab 1: Anatomi Rantai Empat Batang dan Derajat Kebebasan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah struktur dasar mekanisme empat batang planar sebagai rantai kinematik tertutup yang paling fundamental dalam rekayasa mesin. Pembahasan mencakup identifikasi empat tautan, pasangan kinematik putar, kriteria mobilitas Kutzbach-Grübler, konvensi penomoran dan satuan SI, serta syarat perakitan geometris.</p>
+<summary><h2>Bab 1: Anatomi Rantai Empat Batang Planar</h2></summary>
+<p><strong>Catatan:</strong> Memetakan empat batang utama (ground, crank/input, coupler, rocker/output) serta syarat perakitan fisik sebelum analisis gerak.</p>
   <details>
-  <summary><h3>A. Empat tautan dasar: rangka, engkol, penghubung, dan pengayun</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada empat tautan dasar: rangka, engkol, penghubung, dan pengayun.</p>
+  <summary><h3>A. Identifikasi Empat Batang dan Notasi Standar O2-A-B-O4</h3></summary>
+  <p><strong>Catatan:</strong> Penamaan baku setiap batang dan engsel pada mekanisme empat batang planar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi fungsi mekanis dan notasi standar keempat tautan pada mekanisme empat batang planar.</p>
-  <h4>Poin bahasan</h4><p>Rangka tetap (link 1 / ground / frame) sebagai acuan koordinat; tautan masukan/penggerak (link 2 / crank atau input rocker); batang penghubung (link 3 / coupler) yang mengalami gerak planar umum; tautan keluaran (link 4 / rocker atau follower); penamaan panjang L₁, L₂, L₃, L₄ dalam mm atau m.</p>
-  <h4>Definisi &amp; notasi</h4><p>Link 1 (d atau L₁): ground; Link 2 (a atau L₂): input; Link 3 (b atau L₃): coupler; Link 4 (c atau L₄): output; sendi putar (revolute joint) O₂, A, B, O₄.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tandai dua tumpuan tetap pada sasis sebagai O₂ dan O₄ dengan jarak L₁. 2. Identifikasi tautan terhubung ke aktuator sebagai L₂ (O₂A). 3. Tetapkan batang mengambang antara A dan B sebagai L₃ (coupler). 4. Tetapkan tautan keluaran O₄B sebagai L₄. 5. Ukur seluruh panjang antar-pusat sendi (center-to-center) dalam mm (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme kipas kaca (wiper) memiliki jarak tumpuan L₁ = 240 mm, engkol L₂ = 60 mm, penghubung L₃ = 220 mm, dan pengayun L₄ = 120 mm. Latihan: sketsa dan beri label O₂, A, B, O₄ beserta L₁–L₄ pada engsel kap mobil tipe empat batang.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas tautan kaku ideal planar tanpa kelenturan elastis atau kelonggaran bantalan; analisis tegangan dan beban gaya menjadi milik Buku 56.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi notasi untuk seluruh Bab 2–20 dan melanjutkan konsep dasar posisi-kecepatan dari Buku 47 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Mengukur panjang tautan dari ujung terluar pelat logam alih-alih jarak antar-sumbu lubang pin (center-to-center).</p>
+  <h4>Tujuan</h4><p>Menamai seluruh batang dan pin secara konsisten agar persamaan tidak tertukar.</p>
+  <h4>Poin bahasan</h4><p>L1 = d (ground), L2 = a (input), L3 = b (coupler), L4 = c (output); engsel tetap O2, O4.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut theta_2, theta_3, theta_4 diukur CCW dari sumbu +X (O2 ke O4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai selalu dari O2 di kiri (0,0), letakkan O4 di kanan (d,0), lalu beri indeks berurutan searah loop.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme acuan buku ini memiliki d = 0,25 m, a = 0,08 m, b = 0,22 m, c = 0,15 m. Latihan: berapa total derajat kebebasan rantai 4-bar ini menurut Kutzbach? (kunci: 3(4-1) - 2(4) = 1).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan Kutzbach umum (dirujuk ke Buku 47 Bab 11).</p>
+  <h4>Keterkaitan</h4><p>Membuka seluruh analisis Buku 48. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Sendi putar (revolute), pasangan rendah, dan kelonggaran</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sendi putar (revolute), pasangan rendah, dan kelonggaran.</p>
+  <summary><h3>B. Syarat Perakitan Geometris (Closure Inequality)</h3></summary>
+  <p><strong>Catatan:</strong> Uji apakah empat panjang batang yang diberikan dapat dirangkai menjadi loop tertutup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan sifat kinematik sendi putar ideal terhadap sambungan nyata ber-pin atau bantalan rol beserta pengaruh toleransi celah.</p>
-  <h4>Poin bahasan</h4><p>Definisi pasangan rendah (lower pair / kontak permukaan) vs pasangan tinggi (higher pair); sendi putar 1 DOF (j₁ = 1); pengaruh clearance radial pada pin terhadap backlash dan tumbukan; pemilihan material busing perunggu atau bantalan bola untuk meminimalkan keausan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sendi revolute (R): membatasi 2 translasi planar dan mengizinkan 1 rotasi relatif; celah radial c_r = (D_lubang − d_pin)/2 dalam μm atau mm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi setiap sendi pada empat batang merupakan pasangan revolute penuh (1 DOF). 2. Periksa orientasi sumbu pin agar sejajar satu sama lain (menghindari binding). 3. Tetapkan toleransi pasak/lubang (mis. ISO H7/f6 untuk putaran lancar) pada gambar produksi (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sendi O₂ berdiameter nominal 20 mm memakai lubang H7 (20,000–20,021 mm) dan pin f6 (19,967–19,980 mm), menghasilkan celah diametral 0,020–0,054 mm. Latihan: jelaskan dampak kinematik jika salah satu pin mengalami celah 0,5 mm pada putaran 1.200 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan umur fatik bantalan dan tribologi pelumasan rinci dirujuk ke rumpun Elemen Mesin dan Tribologi.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan asumsi sendi ideal sebelum menghitung mobilitas pada Subbab 1.C dan toleransi ketelitian pada Bab 20 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan ketidaksejajaran sumbu keempat pin yang menyebabkan mekanisme terkunci secara fisik meski hitungan planar menunjukkan M = 1.</p>
+  <h4>Tujuan</h4><p>Uji apakah empat panjang batang yang diberikan dapat dirangkai menjadi loop tertutup.</p>
+  <h4>Poin bahasan</h4><p>Memastikan panjang batang terbesar lebih pendek daripada jumlah tiga batang lainnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>L_max < S + P + Q (strict closure); bila sama, rantai kolinear.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan empat panjang menjadi S <= P <= Q <= L lalu uji ketaksamaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (0,08; 0,15; 0,22; 0,25) m memberi L = 0,25 < 0,08 + 0,15 + 0,22 = 0,45 m (dapat dirangkai). Latihan: uji (0,05; 0,08; 0,10; 0,30) m (kunci: tidak bisa dirangkai karena 0,30 > 0,23).</p>
+  <h4>Batas Cakupan</h4><p>Hanya memeriksa geometri nominal tanpa toleransi.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat wajib sebelum uji Grashof Bab 2. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
   <details>
-  <summary><h3>C. Derajat kebebasan (DOF) dengan persamaan Kutzbach-Grübler</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada derajat kebebasan (dof) dengan persamaan kutzbach-grübler.</p>
+  <summary><h3>C. Konfigurasi Terbuka (Open) versus Menyilang (Crossed)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dua cara merangkai empat batang yang sama untuk sudut input theta_2 tertentu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung mobilitas planar mekanisme empat batang dan mendeteksi kasus struktur kaku atau kendala berlebih (overconstrained).</p>
-  <h4>Poin bahasan</h4><p>Rumus mobilitas planar M = 3(n − 1) − 2j₁ − j₂; pembuktian n = 4, j₁ = 4, j₂ = 0 menghasilkan M = 1; perbandingan dengan rangka tiga batang (M = 0, struktur) dan rantai lima batang (M = 2, butuh dua aktuator); kasus pengecualian geometris seperti linkage paralelogram ganda.</p>
-  <h4>Definisi &amp; notasi</h4><p>M: derajat kebebasan; n: jumlah tautan termasuk rangka; j₁: jumlah sendi 1-DOF (penuh); j₂: jumlah sendi 2-DOF (setengah/kontak rol-selip).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung jumlah total tautan kaku n (pastikan ground dihitung satu kali). 2. Cacah semua sendi 1-DOF (j₁) dan sendi 2-DOF (j₂). 3. Substitusi ke M = 3(n − 1) − 2j₁ − j₂. 4. Konfirmasi apakah ada kendala redundan geometris jika M = 0 tetapi gerak tetap terjadi (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: empat batang standar (n = 4, j₁ = 4, j₂ = 0) memberi M = 3(3) − 2(4) = 1 (satu masukan menggerakkan seluruh rantai). Rantai 6 batang Watt (n = 6, j₁ = 7, j₂ = 0) memberi M = 3(5) − 14 = 1. Latihan: hitung M untuk mekanisme lima batang berengsel (jawaban: M = 2).</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk mekanisme planar; mekanisme spasial memakai rumus Kutzbach 3D dengan konstanta 6.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prasyarat sebelum menganalisis inversi pada Bab 3–4 dan rantai enam batang pada Bab 16 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menghitung rangka tetap sebagai dua tautan terpisah karena terdapat dua tumpuan O₂ dan O₄ sehingga keliru mendapat n = 5 dan M = 4.</p>
+  <h4>Tujuan</h4><p>Membedakan cabang perakitan open dari crossed.</p>
+  <h4>Poin bahasan</h4><p>Untuk satu theta_2 terdapat dua solusi sudut (theta_3, theta_4) simetris terhadap diagonal O4-A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sirkuit perakitan tidak berubah kecuali mekanisme dilepas fisiknya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik diagonal dari A ke O4 lalu gambarkan dua lingkaran jari-jari b dan c; dua titik potongnya adalah B_open dan B_crossed.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan theta_2 = 90 derajat, konfigurasi open memberi theta_3 = 17,09 derajat dan theta_4 = 105,35 derajat. Latihan: berapa banyak titik potong lingkaran B yang mungkin? (kunci: 0, 1, atau 2 titik).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme 6-batang.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan tanda plus/minus akar kuadrat di Bab 6. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>D. Konvensi sudut, sistem koordinat, dan satuan SI</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konvensi sudut, sistem koordinat, dan satuan si.</p>
+  <summary><h3>D. Fungsi Gerak Utama: Coupler Curve, Ayun, dan Transfer</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan mengapa rantai empat batang menjadi tulang punggung mesin industri.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan sistem sumbu Kartesius kanan, arah sudut positif berlawanan jarum jam (CCW), dan satuan SI konsisten untuk seluruh analisis mekanisme.</p>
-  <h4>Poin bahasan</h4><p>Sumbu X positif searah garis O₂O₄ (atau horizontal); pengukuran θ₂, θ₃, θ₄ CCW dari sumbu +X; konversi rpm ke rad/s (ω = 2πN/60); satuan panjang m/mm, kecepatan m/s, percepatan m/s², percepatan sudut rad/s².</p>
-  <h4>Definisi &amp; notasi</h4><p>ω (rad/s) = (2π/60) × N (rpm); α = dω/dt (rad/s²); v = ω × r (m/s); 1 rev = 2π rad = 360°.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Letakkan titik asal di sendi masukan O₂. 2. Arahkan sumbu +X ke O₄ (sudut rangka θ₁ = 0°). 3. Ukur seluruh sudut tautan CCW dari +X. 4. Konversikan seluruh kecepatan putar rpm ke rad/s sebelum perhitungan kinematik (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: engkol berputar pada N = 300 rpm CCW memiliki ω₂ = 2π(300)/60 = 10π ≈ 31,42 rad/s. Untuk L₂ = 0,08 m, kecepatan linier pin A adalah v_A = ω₂L₂ = 2,51 m/s. Latihan: konversi putaran 180 rpm searah jarum jam (CW) menjadi ω₂ bertanda dalam rad/s (jawaban: −18,85 rad/s).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas dinamika rotasi dan torsi (N·m) yang dibahas pada Buku 56.</p>
-  <h4>Keterkaitan</h4><p>Standar notasi wajib untuk poligon kecepatan (Bab 8), percepatan (Bab 9), dan verifikasi skala (Bab 12) (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan nilai rpm langsung ke rumus v = ωr tanpa mengonversinya ke rad/s sehingga hasil meleset sebesar faktor 60/(2π) ≈ 9,55.</p>
+  <h4>Tujuan</h4><p>Memilih penggunaan gerak input-output versus lintasan titik coupler.</p>
+  <h4>Poin bahasan</h4><p>Function generation (theta_4 vs theta_2), path generation (lintasan P), motion generation (posisi + sudut coupler).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga kategori klasik sintesis dan aplikasi mekanisme.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan terlebih dahulu apakah target desain berupa sudut ayun output, lintasan titik P, atau orientasi baki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme wiper kaca mobil memakai function generation; lengan pemindah baki memakai motion generation. Latihan: klasifikasikan mekanisme pengait film kamera yang mengikuti lintasan huruf D (kunci: path generation).</p>
+  <h4>Batas Cakupan</h4><p>Belum membahas sintesis analitik Freudenstein lanjut.</p>
+  <h4>Keterkaitan</h4><p>Mengikat konteks industri di seluruh Bab 2-18. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Syarat perakitan tertutup (closure) dan cabang konfigurasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada syarat perakitan tertutup (closure) dan cabang konfigurasi.</p>
+  <summary><h3>E. Perbedaan Rantai Empat Batang dari Mekanisme Slider-Crank</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas cakupan terhadap Buku 49 agar tidak terjadi tumpang tindih.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan keempat panjang tautan mampu dirakit secara geometris serta mengenali dua cabang perakitan (terbuka vs menyilang).</p>
-  <h4>Poin bahasan</h4><p>Ketidaksamaan segitiga tergeneralisasi: tautan terpanjang L_max ≤ jumlah tiga tautan lainnya; kasus batas L_max = jumlah tiga lainnya (rantai kolinear kaku); dua konfigurasi perakitan untuk satu nilai θ₂: open (terbuka) dan crossed (menyilang).</p>
-  <h4>Definisi &amp; notasi</h4><p>Syarat perakitan: l ≤ s + p + q; dengan s = terpendek, l = terpanjang, p dan q = dua tautan menengah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Urutkan panjang keempat tautan: s ≤ p ≤ q ≤ l. 2. Cek syarat l ≤ s + p + q. 3. Jika l lebih besar dari jumlah tiga tautan lainnya, mekanisme mustahil dirakit. 4. Pada konfigurasi terpasang, identifikasi apakah sambungan berada di cabang terbuka atau menyilang (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: panjang (50, 100, 120, 300) mm memiliki l = 300 ≥ 50 + 100 + 120 = 270 mm, sehingga tidak dapat dirakit. Untuk (60, 120, 150, 180) mm, 180 ≤ 330 sehingga dapat dirakit dan memiliki dua cabang. Latihan: tentukan apakah (40, 80, 90, 210) mm mampu dirakit atau terkunci kolinear.</p>
-  <h4>Batas Cakupan</h4><p>Belum mengklasifikasikan apakah tautan mampu berputar penuh (lihat Bab 2 tentang Hukum Grashof).</p>
-  <h4>Keterkaitan</h4><p>Gerbang awal sebelum uji Grashof pada Bab 2 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan cabang perakitan kedua (crossed) saat merancang atau mensimulasikan linkage sehingga sudut keluaran berlawanan dengan pemasangan aktual.</p>
+  <h4>Tujuan</h4><p>Menjelaskan bahwa slider-crank adalah kasus khusus L4 menuju tak hingga.</p>
+  <h4>Poin bahasan</h4><p>4-bar memiliki 4 sendi R; slider-crank memiliki 3 R dan 1 P.</p>
+  <h4>Definisi &amp; notasi</h4><p>Secara kinematik, lintasan lurus slider ekivalen busur berjari-jari tak hingga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Buku 48 untuk semua taut empat sendi putar (R-R-R-R) dan rujuk Buku 49 untuk R-R-R-P.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gunting pemotong berengsel penuh dianalisis di Buku 48, sedangkan pompa torak dianalisis di Buku 49. Latihan: buku mana untuk mekanisme R-R-R-P? (kunci: Buku 49).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga pemisahan seri Kinematika.</p>
+  <h4>Keterkaitan</h4><p>Batas cakupan terhadap Blueprint Buku 49.md. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Hukum Grashof dan Klasifikasi Rotasi Mekanisme</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah Hukum Grashof untuk menentukan apakah minimal satu tautan dalam rantai empat batang dapat berputar penuh 360° relatif terhadap rangka. Pembahasan mencakup ketiga kelas Grashof (Kelas I, II, III), titik perubahan (change-point), dan contoh desain terukur.</p>
+<summary><h2>Bab 2: Hukum Grashof dan Empat Inversi Utama</h2></summary>
+<p><strong>Catatan:</strong> Mengklasifikasikan kemampuan putar penuh rantai empat batang menggunakan kriteria Grashof S + L <= P + Q.</p>
   <details>
-  <summary><h3>A. Pernyataan matematis dan makna fisik Hukum Grashof</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pernyataan matematis dan makna fisik hukum grashof.</p>
+  <summary><h3>A. Kriteria Grashof Kelas I, II, dan III</h3></summary>
+  <p><strong>Catatan:</strong> Aturan sederhana penentu apakah setidaknya satu batang dapat berputar 360 derajat penuh.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan pertidaksamaan S + L ≤ P + Q untuk mengklasifikasikan kemampuan rotasi penuh rantai empat batang.</p>
-  <h4>Poin bahasan</h4><p>Definisi S (terpendek), L (terpanjang), serta P dan Q (dua tautan lainnya); makna fisik bahwa apabila S + L ≤ P + Q, minimal satu tautan mampu melakukan rotasi penuh 360° relatif terhadap tautan tetangganya.</p>
-  <h4>Definisi &amp; notasi</h4><p>S = min(L₁, L₂, L₃, L₄); L = max(L₁, L₂, L₃, L₄); P, Q = dua panjang sisa; syarat Grashof: S + L ≤ P + Q.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Urutkan keempat panjang tautan dari terkecil ke terbesar. 2. Hitung S + L dan P + Q dalam satuan yang sama. 3. Bandingkan S + L terhadap P + Q. 4. Catat posisi tautan terpendek S terhadap rangka tetap (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: L₁ = 200 mm, L₂ = 70 mm, L₃ = 180 mm, L₄ = 140 mm memberi S = 70, L = 200, P = 140, Q = 180. Uji: S + L = 270 ≤ P + Q = 320 (Grashof terpenuhi!). Karena S adalah input L₂, mekanisme ini adalah crank-rocker. Latihan: uji Grashof untuk (50, 90, 120, 170) mm.</p>
-  <h4>Batas Cakupan</h4><p>Hukum Grashof hanya memeriksa kemampuan rotasi geometris, bukan kecukupan sudut transmisi atau bebas tabrakan fisik.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan syarat perakitan dari Subbab 1.E dan menjadi kunci klasifikasi inversi pada Bab 3–4 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan L₁ + L₂ lalu membandingkan dengan L₃ + L₄ alih-alih selalu mengurutkan panjang terpendek dan terpanjang terlebih dahulu.</p>
+  <h4>Tujuan</h4><p>Mengklasifikasikan rantai ke Grashof, non-Grashof, atau change-point.</p>
+  <h4>Poin bahasan</h4><p>S = terpendek, L = terpanjang, P &amp; Q = dua lainnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelas I (Grashof): S + L < P + Q; Kelas II (non-Grashof): S + L > P + Q; Kelas III (change-point): S + L = P + Q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan empat panjang, jumlahkan S + L dan P + Q, lalu bandingkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan (0,08; 0,15; 0,22; 0,25), S + L = 0,33 < P + Q = 0,37 sehingga Grashof Kelas I! Latihan: klasifikasikan (0,10; 0,14; 0,18; 0,26) m (kunci: S+L = 0,36 > P+Q = 0,32, non-Grashof Kelas II).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan tabrakan fisik ketebalan batang.</p>
+  <h4>Keterkaitan</h4><p>Menentukan jenis inversi Subbab 2B-2D. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap batang input pasti berputar penuh padahal bukan link terpendek S.</p>
   </details>
   <details>
-  <summary><h3>B. Mekanisme Grashof (Kelas I) dan tiga konfigurasi inversinya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme grashof (kelas i) dan tiga konfigurasi inversinya.</p>
+  <summary><h3>B. Crank-Rocker: Batang Terpendek S sebagai Input</h3></summary>
+  <p><strong>Catatan:</strong> Menghasilkan gerak ayun berulang dari motor putar kontinu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghubungkan letak tautan terpendek S pada rantai Grashof ketat (S + L ≤ P + Q − toleransi) dengan jenis gerak masukan-keluaran.</p>
-  <h4>Poin bahasan</h4><p>Jika S adalah rangka (ground) → double-crank (drag-link); jika S bersebelahan dengan rangka (input/output) → crank-rocker (atau rocker-crank); jika S berseberangan dengan rangka (coupler) → double-rocker Grashof (coupler dapat berputar penuh 360°).</p>
-  <h4>Definisi &amp; notasi</h4><p>S + L ≤ P + Q dengan ketimpangan ketat (S + L ≠ P + Q): Kelas I Grashof.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan S + L ≠ P + Q dan S + L ≤ P + Q. 2. Identifikasi peran tautan S: rangka, tetangga rangka, atau coupler. 3. Tetapkan nama mekanisme dan pasangan gerak putar-penuh vs ayun (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk (S=70, P=140, Q=180, L=200) mm: jika 70 mm dijadikan rangka → double-crank; jika 70 mm dijadikan masukan → crank-rocker; jika 70 mm dijadikan coupler → double-rocker dengan coupler berputar penuh. Latihan: pilih penempatan tautan terpendek untuk menggerakkan kipas kaca berayun dari motor listrik berputar terus.</p>
-  <h4>Batas Cakupan</h4><p>Uraian rinci profil gerak tiap inversi dibahas tersendiri pada Bab 3 dan Bab 4.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung dari kriteria aljabar ke pilihan topologi desain (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semua mekanisme Grashof harus berupa crank-rocker dan lupa bahwa penempatan S sebagai ground menghasilkan double-crank.</p>
+  <h4>Tujuan</h4><p>Mengenali syarat crank-rocker (S bersebelahan dengan ground).</p>
+  <h4>Poin bahasan</h4><p>Link S berputar 360 derajat; link output berayun bolak-balik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat: Grashof Kelas I dan link ground bersebelahan dengan S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan S terhubung langsung ke salah satu engsel tetap O2 atau O4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kasus acuan (d = 0,25 ground, a = 0,08 = S sebagai input) adalah crank-rocker sejati. Latihan: bila d tetap 0,25 dan S = 0,08 dipindah menjadi coupler, apa nama mekanismenya? (kunci: rocker-rocker Grashof).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas torsi motor penggerak.</p>
+  <h4>Keterkaitan</h4><p>Inversi paling lazim di industri. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
   <details>
-  <summary><h3>C. Mekanisme Non-Grashof (Kelas II) dan triple-rocker</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme non-grashof (kelas ii) dan triple-rocker.</p>
+  <summary><h3>C. Double-Crank (Drag-Link): Batang Terpendek S sebagai Ground</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah putaran konstan menjadi putaran tidak seragam pada poros kedua.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi batas gerak ayun murni pada mekanisme yang gagal memenuhi pertidaksamaan Grashof (S + L ≥ P + Q + selisih positif).</p>
-  <h4>Poin bahasan</h4><p>Pada Kelas II (S + L lebih besar daripada P + Q), tidak satu pun tautan dapat berputar penuh 360° terhadap tautan lain; keempat inversi seluruhnya berupa triple-rocker (double-rocker non-Grashof); batas sudut diperoleh dari segitiga kolinear.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kelas II (Non-Grashof): S + L ≥ P + Q + δ dengan δ lebih besar dari 0 (ketimpangan ketat).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi bahwa S + L melampaui P + Q. 2. Simpulkan tidak ada tautan yang cocok diputar motor kontinu 360° tanpa mekanisme pengayun/aktuator linier. 3. Hitung batas sudut ayun dari hukum kosinus pada kedudukan kolinear (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: (L₁=100, L₂=90, L₃=120, L₄=160) mm memberi S + L = 90 + 160 = 250 ≥ P + Q = 100 + 120 = 220 (selisih +30 mm). Seluruh tautan hanya mampu berayun. Latihan: hitung sudut maksimum θ₂ pada mekanisme ini saat L₃ dan L₄ segaris lurus (L₃ + L₄ = 280 mm? Cek: 100 + 90 = 190, L₄ − L₃ = 40; gunakan kasus segitiga terpanjang L₂+L₃ dan L₃+L₄!).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kendala torsi motor penggerak maupun peredam batas ayun.</p>
-  <h4>Keterkaitan</h4><p>Membedakan mekanisme bertenaga motor putar (Bab 3) dari mekanisme pengayun terbatas seperti suspensi atau pengunci (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Memasang motor berputar kontinu pada mekanisme Kelas II sehingga terjadi macet paksa (jamming) atau patah poros pada titik batas ayun.</p>
+  <h4>Tujuan</h4><p>Mengenali syarat drag-link dan pemakaian utamanya untuk variasi kecepatan.</p>
+  <h4>Poin bahasan</h4><p>S = ground; kedua batang samping berputar 360 derajat penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak pusat O2-O4 merupakan batang paling pendek dalam rantai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji bahwa d = S dan S + L < P + Q.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memutar kasus acuan sehingga d = 0,08 m menjadi ground mengubahnya menjadi double-crank. Latihan: apakah kedua poros double-crank berputar dengan rasio kecepatan sudut konstan? (kunci: tidak, berubah-ubah setiap sudut).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan torsi puncak.</p>
+  <h4>Keterkaitan</h4><p>Dasar mekanisme pembalik cepat drag-link. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>D. Mekanisme khusus (Kelas III / change-point) dan bahaya cabang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme khusus (kelas iii / change-point) dan bahaya cabang.</p>
+  <summary><h3>D. Double-Rocker Grashof dan Triple-Rocker Non-Grashof</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan mekanisme ayun yang memiliki coupler berputar penuh dari yang tidak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis kondisi kritis S + L = P + Q termasuk paralelogram, antiparalelogram, dan deltoid (layang-layang).</p>
-  <h4>Poin bahasan</h4><p>Pada S + L = P + Q, seluruh tautan dapat berada pada satu garis lurus secara bersamaan (change-point); potensi berpindahnya konfigurasi secara tak terkendali dari paralelogram menjadi antiparalelogram; solusi praktis berupa penambahan batang ketiga pengarah atau roda gila.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kelas III (special-case Grashof): S + L = P + Q; contoh paralelogram: L₁ = L₃ dan L₂ = L₄; deltoid: dua pasang sisi berdekatan sama panjang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa kesamaan eksak S + L = P + Q. 2. Identifikasi tipe: paralelogram, antiparalelogram, atau deltoid. 3. Rencanakan pengaman anti-toggle (roda gila berinersia atau tautan bantu offset) bila dipakai untuk transmisi daya kontinu (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: paralelogram (L₁ = L₃ = 300 mm, L₂ = L₄ = 100 mm) memberi S + L = 400 = P + Q = 400. Saat θ₂ = 0° atau 180°, mekanisme dapat terlipat menjadi antiparalelogram jika tidak dijaga kopling roda batang ketiga (seperti batang kopel lokomotif uap). Latihan: rancang offset fase 90° untuk mencegah flip cabang pada paralelogram.</p>
-  <h4>Batas Cakupan</h4><p>Analisis getaran akibat tumbukan saat melewati titik perubahan dirujuk ke rumpun Getaran Mekanik.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan dead center dan toggle pada Bab 5 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Memilih dimensi paralelogram tepat di S + L = P + Q tanpa mekanisme pengaman fase sehingga keluaran berbalik arah secara acak di titik kolinear.</p>
+  <h4>Tujuan</h4><p>Mengenali perbedaan fisik S sebagai coupler vs Kelas II.</p>
+  <h4>Poin bahasan</h4><p>Grashof double-rocker: S berseberangan ground (coupler berputar penuh); non-Grashof: semua batang hanya berayun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji dulu S + L vs P + Q sebelum menguji posisi S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika non-Grashof, pastikan langkah aktuator dibatasi agar tidak menabrak titik mati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme pintu garasi umumnya memakai triple-rocker non-Grashof yang digerakkan silinder linier. Latihan: pada Grashof double-rocker, batang mana yang bisa berputar 360 derajat relatif terhadap tetangganya? (kunci: coupler S).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain pegas pengimbang.</p>
+  <h4>Keterkaitan</h4><p>Menutup klasifikasi dasar Grashof. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>E. Margin Grashof dan toleransi manufaktur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada margin grashof dan toleransi manufaktur.</p>
+  <summary><h3>E. Change-Point Mechanism (Paralelogram dan Antiparalelogram)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kondisi singular saat S + L = P + Q.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan margin keamanan dimensi agar mekanisme Grashof hasil manufaktur tidak berubah menjadi change-point akibat toleransi pemesinan.</p>
-  <h4>Poin bahasan</h4><p>Perhitungan skenario terburuk (worst-case stack-up): S_max + L_max ≤ P_min + Q_min; pemilihan margin minimum (umumnya ≥ 5–10% dari S atau sesuai toleransi jarak lubang ±t); dampak keausan lubang pin terhadap penurunan margin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Margin Grashof nominal: m_G = (P + Q) − (S + L); margin terburuk: m_worst = (P_min + Q_min) − (S_max + L_max).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan toleransi jarak lubang ±t pada tiap tautan (mis. ±0,5 mm pada pemotongan laser atau ±0,05 mm pada CNC). 2. Hitung m_worst = m_G − 4t. 3. Pastikan m_worst bernilai positif dan memadai terhadap defleksi elastis beban (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme nominal S = 50, P = 100, Q = 110, L = 158 mm memiliki m_G = 210 − 208 = +2 mm. Bila toleransi fabrikasi ±0,6 mm per tautan, m_worst = 2 − 4(0,6) = −0,4 mm — gagal Grashof pada kasus terburuk! Perpendek L menjadi 154 mm (m_G = +6 mm, m_worst = +3,6 mm). Latihan: hitung toleransi maksimum ±t agar (40, 80, 90, 128) tetap Grashof.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas analisis toleransi statistik (RSS) tiga sigma secara mendalam; lihat rumpun Gambar Teknik dan Metrologi.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan keterkaitan nyata antara teori kinematika dan batas manufaktur Teknik Mesin (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Merancang mekanisme tepat 1 mm di atas batas Grashof tanpa memperhitungkan toleransi pengeboran empat lubang sendi.</p>
+  <h4>Tujuan</h4><p>Mengenali bahaya perpindahan cabang saat seluruh batang sejajar garis ground.</p>
+  <h4>Poin bahasan</h4><p>Kasus khusus S + L = P + Q termasuk mekanisme paralelogram (L1=L3, L2=L4).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada posisi kolinear, mekanisme dapat berpindah dari paralelogram ke antiparalelogram tanpa pemandu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan pin pengarah atau massa inersia terarah jika memakai paralelogram.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rantai (0,10; 0,25; 0,10; 0,25) m memenuhi S+L = 0,35 = P+Q sehingga merupakan change-point paralelogram. Latihan: sebutkan satu cara mencegah paralelogram berpindah ke silang X (kunci: gunakan roda gigi/link ke-3 pengunci atau offset).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tegangan redundan (dirujuk ke Buku 47 Bab 12).</p>
+  <h4>Keterkaitan</h4><p>Penting untuk keamanan mekanisme angkat sejajar. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
   <details>
-  <summary><h3>F. Tabel klasifikasi Barker sebagai peta lengkap 14 jenis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tabel klasifikasi barker sebagai peta lengkap 14 jenis.</p>
+  <summary><h3>F. Ringkasan Matriks Identifikasi Cepat Grashof (Tabel Keputusan)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel keputusan praktis satu halaman untuk menguji rantai empat batang apa pun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan skema klasifikasi rasio dimensi ternormalisasi untuk memetakan variasi mekanisme empat batang secara cepat.</p>
-  <h4>Poin bahasan</h4><p>Normalisasi seluruh panjang terhadap tautan rangka L₁ (atau L₂): λ₂ = L₂/L₁, λ₃ = L₃/L₁, λ₄ = L₄/L₁; kelompok GCCC (double-crank), GCRR (crank-rocker), GRCR (double-rocker Grashof), serta RRR non-Grashof dan kasus batas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio tanpa dimensi λ_i = L_i / L₁; pengelompokan G (Grashof), R (non-Grashof), S (special/change-point).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Normalisasi panjang keempat tautan terhadap satu tautan acuan. 2. Plot titik kondisi pada peta ruang parameter atau cek tabel urutan S, L, P, Q. 3. Gunakan hasil normalisasi untuk penskalaan ukuran mekanisme tanpa mengubah sudut transmisi (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme (200, 70, 180, 140) mm memiliki rasio (1 : 0,35 : 0,90 : 0,70). Mengalikan seluruh panjang dengan faktor skala 2 menjadi (400, 140, 360, 280) mm mempertahankan kelas GCRR dan sudut transmisi yang identik. Latihan: tentukan apakah rasio (1 : 0,5 : 1,2 : 0,9) termasuk GCCC, GCRR, atau Non-Grashof.</p>
-  <h4>Batas Cakupan</h4><p>Hanya klasifikasi kinematik berbasis rasio; optimasi multi-tujuan bobot/kekuatan tidak termasuk.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh Bab 2 sebelum masuk ke studi mendalam inversi di Bab 3 dan Bab 4 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Mengubah satu panjang tautan saja saat memperbesar ukuran mekanisme tanpa menskalakan keempatnya secara proporsional.</p>
+  <h4>Tujuan</h4><p>Menentukan jenis inversi dalam kurang dari 30 detik.</p>
+  <h4>Poin bahasan</h4><p>Variabel uji: Tanda (S + L - P - Q) dan posisi link S terhadap ground.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua langkah uji: (1) kelas Grashof, (2) peran link S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan kombinasi hasil uji terhadap empat kemungkinan nama mekanisme.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (Kelas I, S = input) = crank-rocker; (Kelas I, S = ground) = double-crank. Latihan: (Kelas I, S = coupler)? (kunci: double-rocker Grashof).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Alat bantu pemilihan awal sebelum Bab 3. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Inversi Engkol-Pengayun (Crank-Rocker) dan Aplikasinya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas profil gerak, batasan sudut ayun, serta contoh rekayasa nyata dari inversi paling populer yaitu crank-rocker (GCRR), di mana putaran kontinu motor listrik diubah menjadi gerak bolak-balik pengayun.</p>
+<summary><h2>Bab 3: Sudut Transmisi, Posisi Ekstrem, dan Time Ratio</h2></summary>
+<p><strong>Catatan:</strong> Mengevaluasi kualitas dorongan mekanisme empat batang menggunakan sudut transmisi gamma serta menghitung rasio waktu langkah maju-balik.</p>
   <details>
-  <summary><h3>A. Prinsip perubahan gerak putar kontinu ke gerak ayun</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada prinsip perubahan gerak putar kontinu ke gerak ayun.</p>
+  <summary><h3>A. Definisi Sudut Transmisi gamma dan Batas Aman Desain</h3></summary>
+  <p><strong>Catatan:</strong> Menilai seberapa efektif coupler mendorong rocker tanpa membuat sendi macet.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan geometri kerja crank-rocker ketika tautan terpendek S berperan sebagai engkol masukan L₂.</p>
-  <h4>Poin bahasan</h4><p>Lingkaran penuh yang ditempuh titik A berpusat di O₂ dengan jari-jari L₂; busur bolak-balik titik B berpusat di O₄ dengan jari-jari L₄; syarat bahwa kedua titik batas ayun terjadi tepat ketika L₂ dan L₃ segaris (extended dan folded).</p>
-  <h4>Definisi &amp; notasi</h4><p>Lintasan A: lingkaran berpusat O₂, R = L₂; lintasan B: busur berpusat O₄, R = L₄, rentang sudut ayun Ψ = θ₄_max − θ₄_min.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi L₂ = S dan S + L ≤ P + Q. 2. Tentukan jarak maksimum O₂B_ext = L₃ + L₂ dan jarak minimum O₂B_fold = L₃ − L₂. 3. Gambar perpotongan kedua busur dengan lingkaran titik B berjari-jari L₄. 4. Ukur sudut ayun total Ψ (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: L₁ = 200 mm, L₂ = 50 mm, L₃ = 180 mm, L₄ = 120 mm. Jarak O₂B_ext = 230 mm dan O₂B_fold = 130 mm. Dengan hukum kosinus, cos(β_ext) = (200² + 120² − 230²)/(2·200·120) = 1.500/48.000 = 0,03125 ⇒ β_ext = 88,21°. cos(β_fold) = (200² + 120² − 130²)/48.000 = 37.500/48.000 = 0,78125 ⇒ β_fold = 38,62°. Rentang ayun Ψ = 88,21° − 38,62° = 49,59°. Latihan: hitung ulang Ψ bila L₂ dinaikkan menjadi 60 mm.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan rinci sudut transmisi minimum pada mekanisme ini berada di Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan klasifikasi GCRR Subbab 2.B dan menyiapkan analisis rasio waktu Bab 18 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menghitung O₂B_fold sebagai L₂ − L₃ tanpa mengambil nilai mutlak, atau lupa bahwa sudut ayun adalah selisih sudut terhadap O₄O₂.</p>
+  <h4>Tujuan</h4><p>Menghitung sudut lancip antara coupler dan rocker serta memeriksa batas 40 derajat.</p>
+  <h4>Poin bahasan</h4><p>gamma = sudut terkecil antara L3 (b) dan L4 (c); batas umum industri 40 derajat <= gamma <= 140 derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>cos(gamma) = (b^2 + c^2 - d^2 - a^2 + 2 a d cos(theta_2)) / (2 b c).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu ambil nilai sudut lancip (mu = min(gamma, 180 - gamma)) sebagai ukuran kualitas transmisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika gamma = 125 derajat, sudut transmisi efektif mu = 55 derajat (aman karena > 40 derajat). Latihan: apakah mu = 28 derajat layak untuk mesin kecepatan tinggi? (kunci: tidak, rawan macet dan gaya bantalan sangat besar).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung gaya tekan bantalan secara penuh.</p>
+  <h4>Keterkaitan</h4><p>Kriteria mutu utama sintesis 4-bar. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap gamma = 155 derajat aman karena angkanya besar, padahal sudut lancipnya hanya 25 derajat.</p>
   </details>
   <details>
-  <summary><h3>B. Konfigurasi crank-rocker offset dan sentris</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konfigurasi crank-rocker offset dan sentris.</p>
+  <summary><h3>B. Menghitung gamma_min dan gamma_max pada Crank-Rocker</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan sudut transmisi terburuk tanpa perlu mengecek seluruh 360 derajat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan crank-rocker sentris (sudut maju = sudut mundur = 180°) dari crank-rocker offset yang menghasilkan efek balik cepat (quick-return).</p>
-  <h4>Poin bahasan</h4><p>Syarat mekanisme sentris: (L₁² + L₄²) = (L₂² + L₃²) atau jarak O₂B_ext dan O₂B_fold membentuk sudut engkol 180°; efek ketidakseimbangan sudut α dan β (α + β = 360°) menghasilkan quick-return ratio Q = α/β.</p>
-  <h4>Definisi &amp; notasi</h4><p>α: sudut putar engkol untuk langkah kerja (maju); β: sudut putar engkol untuk langkah balik; rasio waktu Q = α/β.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar kedua kedudukan batas O₂A₁B₁ (extended) dan O₂A₂B₂ (folded). 2. Ukur sudut α dan β di titik O₂. 3. Hitung Q = α/β untuk arah putar yang dipilih (CCW atau CW). 4. Pastikan langkah yang lambat dipakai sebagai langkah kerja (beban tinggi) (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada data Subbab 3.A (200, 50, 180, 120) mm, perbedaan sudut θ₂ di O₂ menghasilkan ketidakseimbangan sekitar α ≈ 187° dan β ≈ 173°, sehingga Q = 187/173 ≈ 1,08. Latihan: identifikasi bagaimana mengubah arah putar motor menukar langkah cepat dan langkah lambat.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan optimasi sintesis rasio waktu Q tertentu dibahas mendalam pada Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri crank-rocker dengan kinerja produktivitas mesin industri (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semua mekanisme crank-rocker otomatis memiliki waktu maju sama dengan waktu mundur.</p>
+  <h4>Tujuan</h4><p>Menggunakan theta_2 = 0 dan theta_2 = 180 derajat untuk menemukan ekstrem gamma.</p>
+  <h4>Poin bahasan</h4><p>gamma_min terjadi di theta_2 = 0 (folded); gamma_max terjadi di theta_2 = 180 (extended).</p>
+  <h4>Definisi &amp; notasi</h4><p>cos(gamma_min) = (b^2 + c^2 - (d - a)^2)/(2bc); cos(gamma_max) = (b^2 + c^2 - (d + a)^2)/(2bc).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua sudut, lalu periksa deviasi terjauh dari 90 derajat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan (d=0,25; a=0,08; b=0,22; c=0,15), gamma_min = 50,48 derajat dan gamma_max = 125,15 derajat (deviasi maks 39,52 derajat, sangat baik!). Latihan: apakah kasus acuan lolos batas >= 40 derajat? (kunci: ya, 50,48 >= 40 dan 180 - 125,15 = 54,85 >= 40).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku khusus pada crank-rocker Grashof.</p>
+  <h4>Keterkaitan</h4><p>Mempercepat evaluasi desain awal. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
   <details>
-  <summary><h3>C. Aplikasi pada pompa angguk (pumpjack) dan mekanisme pengayun beban</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aplikasi pada pompa angguk (pumpjack) dan mekanisme pengayun beban.</p>
+  <summary><h3>C. Posisi Ekstrem Ayunan Rocker (Dead Center / Toggle Positions)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sudut maksimum dan minimum rocker saat crank dan coupler segaris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis pemetaan empat tautan crank-rocker pada unit pompa angguk minyak serta syarat pembatasan torsi puncak dan keamanan.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi walking beam sebagai pengayun L₄, pitman arm sebagai penghubung L₃, crank + counterweight sebagai L₂, dan sasis menara (Samson post) sebagai rangka L₁; fungsi pemberat penyeimbang untuk mereduksi beban puncak motor; pagar pengaman area jepit (pinch point).</p>
-  <h4>Definisi &amp; notasi</h4><p>Langkah vertikal ujung kepala kuda S_p ≈ r_beam × Ψ (rad) untuk busur kecil-menengah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Petakan komponen fisik ke L₁–L₄ dan ukur jarak antar-pin utama. 2. Hitung sudut ayun Ψ beam dan konversikan ke panjang langkah vertikal pompa. 3. Cek ruang bebas vertikal dan jarak aman pagar pelindung terhadap lintasan counterweight (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika panjang lengan pengayun pompa r_beam = 2,4 m dan sudut ayun Ψ = 45° (0,7854 rad), maka langkah vertikal ujung pompa S_p ≈ 2,4 × 0,7854 ≈ 1,88 m. Latihan: hitung panjang langkah bila sudut ayun diperbesar menjadi 52°.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan tekanan reservoir, kekuatan struktur baja I-beam, dan dinamika counterweight berada di luar cakupan Buku 48.</p>
-  <h4>Keterkaitan</h4><p>Memberi konteks industri nyata untuk inversi crank-rocker (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan bahaya titik jepit (pinch point) antara pitman arm dan rangka saat merancang tata letak keselamatan mesin.</p>
+  <h4>Tujuan</h4><p>Menentukan besar sudut ayun total (rocker swing angle).</p>
+  <h4>Poin bahasan</h4><p>Extended: jarak O2-B = b + a; Folded: jarak O2-B = b - a.</p>
+  <h4>Definisi &amp; notasi</h4><p>cos(phi_ext) = (d^2 + c^2 - (b+a)^2)/(2dc); cos(phi_fld) = (d^2 + c^2 - (b-a)^2)/(2dc).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sudut ayun total delta_phi = phi_ext - phi_fld.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kasus acuan memberi phi_ext = 93,82 derajat, phi_fld = 29,31 derajat, sehingga sudut ayun rocker = 64,51 derajat. Latihan: jika diinginkan ayunan lebih besar, apakah panjang crank a diperbesar atau diperkecil? (kunci: diperbesar).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis beban kejut pada toggle.</p>
+  <h4>Keterkaitan</h4><p>Dasar perhitungan time ratio Subbab 3D. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>D. Aplikasi pada wiper kendaraan dan mesin pengaduk laboratorium</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aplikasi pada wiper kendaraan dan mesin pengaduk laboratorium.</p>
+  <summary><h3>D. Time Ratio (TR) untuk Mekanisme Quick-Return Empat Batang</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan selisih sudut engkol langkah maju dan balik untuk mempercepat siklus kerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan kebutuhan desain sudut ayun besar (90°–120° pada wiper) terhadap sudut ayun kecil (30°–50°) beserta pemilihan material ringan.</p>
-  <h4>Poin bahasan</h4><p>Target sapuan kaca sudut besar; pemilihan baja tahan karat atau paduan aluminium/polimer teknis guna mengurangi beban inersia saat pembalikan arah gerak; kebisingan dan keausan pada titik balik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Frekuensi siklus f = N/60 (Hz); kecepatan sudut rata-rata pengayun ω₄_avg = 2Ψf (rad/s).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan target sudut sapuan Ψ dan frekuensi kerja f (siklus/detik). 2. Pilih proporsi L₁–L₄ yang menghasilkan Ψ dengan sudut transmisi aman (γ_min ≥ 40°). 3. Periksa kecepatan puncak bilah karet dan tegangan kelelahan pin pivot (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: wiper berayun Ψ = 110° (1,92 rad) pada 60 siklus/menit (f = 1 Hz) memiliki kecepatan sudut rata-rata ω₄_avg = 2 × 1,92 × 1 = 3,84 rad/s. Bila panjang lengan 0,45 m, laju ujung bilah rata-rata 1,73 m/s. Latihan: hitung laju rata-rata pada mode cepat 90 siklus/menit.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan aerodinamika kaca dan daya motor listrik tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan trade-off sudut ayun besar terhadap risiko sudut transmisi memburuk di Bab 5 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Memilih engkol L₂ terlalu panjang mendekati batas Grashof demi mengejar sapuan 120° sehingga wiper tersendat di titik ekstrem.</p>
+  <h4>Tujuan</h4><p>Menghitung TR = alpha / beta = (180 + delta) / (180 - delta).</p>
+  <h4>Poin bahasan</h4><p>alpha = sudut engkol langkah kerja (> 180 deg); beta = sudut langkah balik (< 180 deg); alpha + beta = 360 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>TR = alpha / beta; bila TR = 1 berarti langkah maju-balik simetris.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sudut delta antara dua garis posisi ekstrem engkol dari O2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika alpha = 210 derajat dan beta = 150 derajat, maka TR = 210/150 = 1,40 (langkah balik 40% lebih cepat). Latihan: hitung alpha dan beta jika diinginkan TR = 1,25 (kunci: alpha = 200 deg, beta = 160 deg).</p>
+  <h4>Batas Cakupan</h4><p>Detail quick-return berbasis slider-crank ada di Buku 49.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi utama 4-bar pemotong/penyerut. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar cek kelayakan awal crank-rocker untuk desain produk</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daftar cek kelayakan awal crank-rocker untuk desain produk.</p>
+  <summary><h3>E. Keuntungan Mekanis (Mechanical Advantage) pada Batang Empat</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa MA = omega_2 / omega_4 dalam kondisi ideal tanpa gesekan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun checklist rekayasa lima poin sebelum melanjutkan analisis kecepatan dan percepatan crank-rocker.</p>
-  <h4>Poin bahasan</h4><p>1) Mobilitas M = 1; 2) Margin Grashof positif termasuk toleransi; 3) Rentang ayun Ψ sesuai spesifikasi; 4) Ruang bebas rotasi penuh 360° bagi L₂; 5) Tidak ada benturan fisik antar-tautan (offset bidang kerja Z).</p>
-  <h4>Definisi &amp; notasi</h4><p>Checklist kelayakan: M = 1, m_worst positif, Ψ_aktual ≈ Ψ_target, clearance radial ≥ 10 mm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi perhitungan Grashof dan margin toleransi. 2. Gambar amplop sapuan lingkaran penuh L₂ beserta kepala baut dan counterweight. 3. Rencanakan penempatan bidang tautan bertingkat (layering pada sumbu Z) agar L₂, L₃, dan L₄ tidak bertabrakan (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika L₂ = 60 mm dan lebar pelat 30 mm (jari-jari ujung 15 mm), jari-jari ruang bebas minimum sekitar sumbu O₂ adalah 60 + 15 + 10 = 85 mm. Latihan: buat rencana penumpukan bidang Z (ground, crank, coupler, rocker) untuk mencegah tabrakan pin.</p>
-  <h4>Batas Cakupan</h4><p>Belum mencakup pemilihan diameter pin berdasarkan tegangan geser (milik Buku 56).</p>
-  <h4>Keterkaitan</h4><p>Gerbang mutu desain sebelum berpindah ke inversi lain pada Bab 4 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar keempat batang pada satu bidang datar tanpa offset sumbu Z sehingga dalam kenyataan engkol menabrak rangka atau pengayun.</p>
+  <h4>Tujuan</h4><p>Menaksir amplifikasi torsi di dekat posisi titik mati toggle.</p>
+  <h4>Poin bahasan</h4><p>MA = T_out / T_in = |omega_2 / omega_4| (konservasi daya ideal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat omega_4 mendekati nol di dekat toggle, MA melonjak sangat tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan perbandingan kecepatan sudut untuk menaksir torsi output sebelum analisis gaya penuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan theta_2 = 90 deg, omega_2 = 10 dan omega_4 = 5,10 rad/s sehingga MA = 1,96. Latihan: berapa torsi output ideal jika T_in = 15 Nm? (kunci: 29,4 Nm).</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan gesekan pin dan inersia.</p>
+  <h4>Keterkaitan</h4><p>Jembatan intuitif ke dinamika gaya. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Inversi Engkol Ganda dan Pengayun Ganda</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas dua inversi Grashof lainnya yaitu double-crank (drag-link) dan double-rocker Grashof, beserta variasi gerak non-linier kecepatan sudut keluaran terhadap masukan konstan.</p>
+<summary><h2>Bab 4: Instant Center of Velocity (Pusat Kecepatan Sesaat)</h2></summary>
+<p><strong>Catatan:</strong> Menguasai konsep titik diam sesaat antar dua batang dan cara menghitung total jumlah instant center mekanisme.</p>
   <details>
-  <summary><h3>A. Double-crank (drag-link) saat tautan terpendek menjadi rangka</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada double-crank (drag-link) saat tautan terpendek menjadi rangka.</p>
+  <summary><h3>A. Pengertian Instant Center I_ij sebagai Titik Berkecepatan Sama</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa dua batang selalu berbagi satu titik relatif diam sesaat pada bidang planar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis profil putaran kontinu tak seragam (non-uniform rotation) pada mekanisme double-crank (GCCC).</p>
-  <h4>Poin bahasan</h4><p>Syarat L₁ = S dan S + L ≤ P + Q; baik L₂ maupun L₄ mampu berputar penuh 360°, tetapi dengan rasio kecepatan sudut sesaat ω₄/ω₂ yang bervariasi; penggunaan sebagai penggerak awal pemotong putar atau mekanisme quick-return putar.</p>
-  <h4>Definisi &amp; notasi</h4><p>L₁ = S; ω₂ konstan ⇒ ω₄(θ₂) berubah periodik dengan nilai rata-rata ω₄_avg = ω₂.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan tautan rangka L₁ merupakan tautan terpendek. 2. Pastikan kedua engkol L₂ dan L₄ serta coupler L₃ memenuhi S + L ≤ P + Q. 3. Periksa sudut transmisi sepanjang putaran penuh 360° (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme drag-link (L₁=60, L₂=120, L₃=140, L₄=130) mm memberi S = 60 = L₁, L = 140, S + L = 200 ≤ P + Q = 120 + 130 = 250 (margin +50 mm). Kedua engkol berputar penuh 360°. Latihan: jelaskan mengapa saat L₂ = 120 mm melewati posisi sejajar O₄O₂, laju sudut ω₄ mencapai nilai ekstrem.</p>
-  <h4>Batas Cakupan</h4><p>Belum mencakup penurunan rumus kecepatan sudut lewat pusat sesaat (Bab 6 &amp; 17).</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan klasifikasi Kelas I dari Subbab 2.B (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Memilih L₁ terlalu kecil secara ekstrem sehingga bantalan O₂ dan O₄ bertumpuk secara fisik atau sudut transmisi jatuh di bawah 30°.</p>
+  <h4>Tujuan</h4><p>Mendefinisikan I_ij sebagai titik bersama berkecepatan absolut identik pada link i dan link j.</p>
+  <h4>Poin bahasan</h4><p>v_{I_ij} pada link i sama persis besar dan arahnya dengan pada link j; I_ij = I_ji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Terdapat satu pusat kecepatan sesaat untuk setiap pasangan dua batang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila salah satu batang adalah ground (1), maka I_{1j} memiliki kecepatan absolut tepat nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: engsel tetap O2 yang menghubungkan ground (1) dan crank (2) adalah instant center permanen I_12. Latihan: apakah I_23 pada engsel gerak A diam terhadap tanah? (kunci: tidak, hanya kecepatannya sama pada link 2 dan 3).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pusat percepatan sesaat.</p>
+  <h4>Keterkaitan</h4><p>Fondasi teorema Kennedy Bab 5. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Karakteristik rasio kecepatan sudut tidak seragam pada drag-link</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada karakteristik rasio kecepatan sudut tidak seragam pada drag-link.</p>
+  <summary><h3>B. Menghitung Jumlah Total Instant Center N = n(n - 1) / 2</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui tepat berapa banyak pusat yang wajib dicari agar tidak ada yang terlewat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami pemanfaatan variasi laju sudut keluaran drag-link untuk menggerakkan slider-crank seri guna memperoleh langkah kerja lambat.</p>
-  <h4>Poin bahasan</h4><p>Ketika engkol keluaran drag-link dihubungkan seri ke engkol mekanisme sekunder (enam batang), putaran konstan motor berubah menjadi putaran tak seragam sehingga langkah balik menjadi jauh lebih cepat; fluktuasi kecepatan puncak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio ketidakseragaman δ_ω = (ω₄_max − ω₄_min) / ω₄_avg.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Plot atau hitung rasio ω₄/ω₂ untuk θ₂ = 0° hingga 360°. 2. Tentukan lokasi sudut saat ω₄ minimum (cocok untuk langkah pemotongan/pengepresan). 3. Periksa percepatan sudut puncak agar tidak menimbulkan beban kejut berlebih pada gearbox (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila drag-link diputar motor konstan ω₂ = 10 rad/s menghasilkan ω₄_min = 4,5 rad/s dan ω₄_max = 18,5 rad/s, maka rasio ketidakseragaman δ_ω = (18,5 − 4,5)/10 = 1,40. Latihan: identifikasi potensi getaran torsi akibat fluktuasi ω₄ sebesar itu tanpa flywheel.</p>
-  <h4>Batas Cakupan</h4><p>Analisis getaran torsional dan ukuran roda gila dirujuk ke Buku 56 dan rumpun Getaran Mekanik.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengantar konseptual bagi rangkaian mekanisme enam batang pada Bab 16 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap dua engkol pada drag-link berputar serentak dengan ω₄ = ω₂ sepanjang putaran seperti pada paralelogram.</p>
+  <h4>Tujuan</h4><p>Mengetahui tepat berapa banyak pusat yang wajib dicari agar tidak ada yang terlewat.</p>
+  <h4>Poin bahasan</h4><p>Menghitung N kombinasi pasangan link untuk mekanisme n batang.</p>
+  <h4>Definisi &amp; notasi</h4><p>N = n(n - 1) / 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi total jumlah link n termasuk ground.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 4-bar memiliki N = 6; 6-bar memiliki N = 15; 8-bar memiliki N = 28 instant center. Latihan: berapa N untuk mekanisme 5-batang? (kunci: 10 instant center).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk mekanisme planar.</p>
+  <h4>Keterkaitan</h4><p>Langkah pertama setiap soal instant center. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>C. Double-rocker Grashof saat tautan terpendek menjadi coupler</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada double-rocker grashof saat tautan terpendek menjadi coupler.</p>
+  <summary><h3>C. Mengidentifikasi Instant Center Primer dari Jenis Sambungan</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan pusat kecepatan sesaat yang langsung terlihat tanpa konstruksi Kennedy.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis gerak mekanisme GRCR ketika batang penghubung L₃ adalah tautan terpendek dan mampu berputar penuh relatif terhadap kedua pengayun.</p>
-  <h4>Poin bahasan</h4><p>Baik tautan masukan L₂ maupun keluaran L₄ hanya berayun bolak-balik, namun coupler L₃ berputar penuh 360°; contoh praktis pada engsel lipat mekanis, penjepit khusus, dan mekanisme pemindah sudut.</p>
-  <h4>Definisi &amp; notasi</h4><p>L₃ = S; kedua engkol O₂A dan O₄B hanya berayun pada rentang sudut terbatas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi L₃ sebagai tautan terpendek. 2. Pastikan kedua engkol L₂ dan L₄ tidak memiliki tabrakan dengan rangka L₁. 3. Manfaatkan rotasi penuh L₃ relatif terhadap sambungan untuk aplikasi pembalikan orientasi 180° atau gerak ayun terkoordinasi (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: (L₁=200, L₂=140, L₃=60, L₄=160) mm memberi S = 60 = L₃, S + L = 260 ≤ P + Q = 300. Kedua lengan 140 mm dan 160 mm hanya berayun, sementara batang 60 mm berputar penuh relatif terhadap keduanya. Latihan: gambarkan dua posisi ekstrem pengayun masukan pada konfigurasi ini.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas optimasi sintesis tiga posisi secara mendalam (lihat Bab 10).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi tiga inversi Grashof utama (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Memasang motor putar 360° langsung pada poros O₂ mekanisme GRCR sehingga poros mengunci ketika mencapai batas ayun.</p>
+  <h4>Tujuan</h4><p>Memetakan posisi I primer untuk sendi R, sendi P, dan kontak rolling.</p>
+  <h4>Poin bahasan</h4><p>Sendi R: di pusat pin; sendi P: di tak hingga tegak lurus garis luncur; rolling murni: di titik kontak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selesaikan seluruh I primer sebelum membuat diagram lingkaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 4-bar, empat dari enam pusat langsung terlihat di empat engsel (I_12, I_23, I_34, I_14).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus 4-bar, hanya I_13 dan I_24 yang harus dicari dengan teorema Kennedy. Latihan: di mana letak instant center I_14 untuk slider yang bergerak horizontal? (kunci: di tak hingga pada arah vertikal).</p>
+  <h4>Batas Cakupan</h4><p>Kontak rolling-sliding memiliki I di sepanjang garis normal kontak.</p>
+  <h4>Keterkaitan</h4><p>Memangkas waktu pengerjaan secara drastis. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>D. Perbedaan double-rocker Grashof vs non-Grashof (triple-rocker)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perbedaan double-rocker grashof vs non-grashof (triple-rocker).</p>
+  <summary><h3>D. Perbedaan Instant Center Tetap, Permanen, dan Sesaat</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan pusat yang selalu di posisi sama dari pusat yang terus berpindah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan secara tegas sifat gerak dan batas sudut antara double-rocker Kelas I (GRCR) dan double-rocker Kelas II (non-Grashof).</p>
-  <h4>Poin bahasan</h4><p>Pada GRCR, coupler dapat berputar penuh sehingga satu siklus penuh mencakup perputaran 360° L₃; pada Kelas II (triple-rocker), tidak satu pun tautan berputar penuh, termasuk sudut relatif antar-tautan; contoh umum pada sistem kemudi Ackermann dan suspensi.</p>
-  <h4>Definisi &amp; notasi</h4><p>GRCR: L₃ = S dan S + L ≤ P + Q; Triple-rocker: S + L ≥ P + Q + δ (δ positif).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung S + L dan P + Q. 2. Jika S + L ≤ P + Q dan S adalah coupler, klasifikasikan sebagai GRCR. 3. Jika S + L melampaui P + Q, klasifikasikan sebagai triple-rocker non-Grashof. 4. Sesuaikan jenis aktuator (silinder hidrolik/pneumatik atau motor servo terbatas) untuk triple-rocker (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme kemudi Ackermann (L₁=1.500 mm, L₂=L₄=180 mm, L₃=1.350 mm) memiliki S + L = 180 + 1.500 = 1.680 ≥ P + Q = 180 + 1.350 = 1.530 → triple-rocker non-Grashof, cocok digerakkan rack-and-pinion berlangkah terbatas. Latihan: periksa apakah lengan suspensi double-wishbone termasuk GRCR atau non-Grashof.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas kinematika sudut ban tiga dimensi (camber/caster/toe) pada suspensi kendaraan.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembahasan singkat aplikasi suspensi dan kemudi di Bab 19 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mengklasifikasikan setiap mekanisme dengan dua lengan berayun sebagai 'double-rocker biasa' tanpa memeriksa apakah S + L ≤ P + Q.</p>
+  <h4>Tujuan</h4><p>Mengklasifikasikan keenam pusat pada mekanisme empat batang.</p>
+  <h4>Poin bahasan</h4><p>Tetap: I_12 dan I_14; permanen bergerak: I_23 dan I_34; sesaat tak permanen: I_13 dan I_24.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pusat tak permanen hanya berlaku pada satu posisi sudut theta_2 tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu hitung ulang I_13 dan I_24 setiap kali sudut engkol berubah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: I_23 selalu menempel di pin A, sedangkan I_13 berpindah di bidang mengikuti perpotongan garis O2-A dan O4-B. Latihan: apakah I_12 ikut berpindah saat engkol berputar? (kunci: tidak, tetap di O2).</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan polodes (centrode) hanya ringkas.</p>
+  <h4>Keterkaitan</h4><p>Memperjelas sifat sementara I_13 dan I_24. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Matriks perbandingan pemilihan inversi untuk kebutuhan mesin</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada matriks perbandingan pemilihan inversi untuk kebutuhan mesin.</p>
+  <summary><h3>E. Pengertian Centrode (Fixed dan Moving Polode)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami kurva jejak yang dilukis oleh I_13 sepanjang satu siklus gerak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun panduan keputusan pemilihan antara crank-rocker, double-crank, double-rocker Grashof, dan triple-rocker.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan berdasarkan jenis penggerak (motor kontinu vs silinder linier), jenis keluaran (ayun, putar tak seragam, lintasan coupler), kebutuhan pengembalian cepat, dan risiko titik mati.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria matriks: input, output, kelas Grashof, posisi S, catatan risiko dead center.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan jenis aktuator masukan yang tersedia. 2. Tetapkan profil keluaran yang dibutuhkan. 3. Pilih inversi sesuai matriks. 4. Lanjutkan ke evaluasi sudut transmisi Bab 5 (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin pengayak bergetar bertenaga motor AC 1.450 rpm membutuhkan crank-rocker (masukan putar, keluaran ayun), sedangkan penjepit las pneumatik memakai triple-rocker (masukan langkah terbatas, keluaran jepit mengunci). Latihan: tentukan inversi paling tepat untuk meja putar indeks bertahap mekanis.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pemilihan topologi mekanisme tautan murni; perbandingan dengan cam-follower berada di buku terpisah.</p>
-  <h4>Keterkaitan</h4><p>Menutup kelompok klasifikasi mekanisme (Bab 1–4) sebelum masuk ke kualitas transmisi gaya di Bab 5 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Memilih mekanisme linkage rumit saat kebutuhan putar-ke-putar seragam dapat dipenuhi jauh lebih sederhana oleh pasangan roda gigi atau sabuk.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 5: Sudut Transmisi dan Kedudukan Mati (Dead Center)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menganalisis mutu penyaluran gaya murni secara geometris melalui sudut transmisi γ serta mengidentifikasi kedudukan mati (dead center / toggle position) yang menentukan apakah mekanisme berjalan mulus atau macet.</p>
-  <details>
-  <summary><h3>A. Definisi sudut transmisi γ dan sudut tekan μ</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada definisi sudut transmisi γ dan sudut tekan μ.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mendefinisikan sudut transmisi γ antara coupler dan pengayun keluaran serta hubungannya dengan komponen gaya efektif penggerak.</p>
-  <h4>Poin bahasan</h4><p>Sudut lancip/tumpul γ pada sendi B antara batang penghubung L₃ dan tautan keluaran L₄; sudut tekan α_p = |90° − γ|; penguraian gaya coupler F₃ menjadi komponen tangensial F_t = F₃ sin γ (menghasilkan torsi) dan komponen radial F_r = F₃ cos γ (hanya menekan bantalan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Torsi efektif T₄ = F₃ × L₄ × sin γ; gaya beban bantalan O₄: F_r = F₃ × cos γ; sudut deviasi δ_γ = |γ − 90°|.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ukur sudut dalam antara garis L₃ dan garis L₄ di sendi keluaran B. 2. Konversi menjadi sudut lancip efektif γ_eff = min(γ, 180° − γ). 3. Hitung efisiensi komponen torsi sin γ_eff dan gaya tumpuan cos γ_eff (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila gaya coupler F₃ = 500 N dan L₄ = 0,15 m, pada γ = 90° torsi T₄ = 75,0 N·m (gaya radial = 0). Pada γ = 30°, torsi anjlok menjadi 37,5 N·m sedangkan gaya radial melonjak menjadi 433 N (86,6% gaya terbuang menekan bantalan!). Latihan: hitung perbandingan torsi dan gaya bantalan pada γ = 45°.</p>
-  <h4>Batas Cakupan</h4><p>Analisis gesekan kering bantalan dan perhitungan kekuatan pin dibahas di Buku 56 dan rumpun Tribologi.</p>
-  <h4>Keterkaitan</h4><p>Indeks mutu desain terpenting yang wajib diperiksa pada setiap sintesis (Bab 10 &amp; Bab 15) (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan sudut luar yang besar (mis. 150°) secara langsung pada teks laporan alih-alih melaporkan sudut lancip efektif 30°.</p>
+  <h4>Tujuan</h4><p>Menjelaskan hubungan pasangan centrode dengan gerak coupler murni.</p>
+  <h4>Poin bahasan</h4><p>Fixed centrode = jejak I_13 di ground; moving centrode = jejak I_13 di coupler.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gerak coupler dapat direproduksi dengan menggelindingkan moving centrode di atas fixed centrode tanpa selip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat koordinat I_13 tiap 15 derajat untuk menggambar kedua kurva jejak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada roda menggelinding murni, fixed centrode adalah lantai lurus dan moving centrode adalah keliling roda. Latihan: apakah ada selip antara kedua centrode? (kunci: tidak pernah, selalu rolling murni).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan analitik panjang busur centrode.</p>
+  <h4>Keterkaitan</h4><p>Memberi intuisi geometris gerak coupler. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Rumus kosinus sudut transmisi ekstrem γ_min dan γ_max</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada rumus kosinus sudut transmisi ekstrem γ_min dan γ_max.</p>
+  <summary><h3>F. Aplikasi Instant Center untuk Mencari Kecepatan Titik Coupler P</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung v_P seketika dari jarak P ke I_13 tanpa perlu persamaan vektor panjang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung secara analitik nilai minimum dan maksimum sudut transmisi pada mekanisme crank-rocker dalam satu putaran penuh engkol.</p>
-  <h4>Poin bahasan</h4><p>Ekstrem sudut transmisi crank-rocker terjadi tepat ketika engkol L₂ segaris dengan rangka L₁ (θ₂ = 0° memberikan jarak terpendek L₁ − L₂, dan θ₂ = 180° memberikan jarak terjauh L₁ + L₂); rumus hukum kosinus untuk γ₁ dan γ₂.</p>
-  <h4>Definisi &amp; notasi</h4><p>cos γ₁ = [L₃² + L₄² − (L₁ − L₂)²] / (2L₃L₄); cos γ₂ = [L₃² + L₄² − (L₁ + L₂)²] / (2L₃L₄).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung jarak O₂O₄ ± L₂ yaitu d_min = L₁ − L₂ dan d_max = L₁ + L₂. 2. Masukkan d_min dan d_max ke hukum kosinus untuk mendapat γ₁ dan γ₂. 3. Ubah setiap sudut tumpul menjadi sudut lancip (180° − γ) jika melampaui 90°. 4. Ambil nilai terkecil sebagai γ_min (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: L₁ = 200, L₂ = 50, L₃ = 180, L₄ = 120 mm. Pada θ₂ = 0° (d = 150): cos γ₁ = (32.400 + 14.400 − 22.500)/43.200 = 0,5625 ⇒ γ₁ = 55,77°. Pada θ₂ = 180° (d = 250): cos γ₂ = (46.800 − 62.500)/43.200 = −0,3634 ⇒ γ₂ = 111,31° (sudut lancipnya 180° − 111,31° = 68,69°). Jadi γ_min = 55,77° (sangat baik!). Latihan: hitung γ_min bila L₁ diperpendek menjadi 160 mm.</p>
-  <h4>Batas Cakupan</h4><p>Rumus ini berlaku khusus untuk crank-rocker; untuk double-crank tetap perlu cek θ₂ = 0° dan 180° dengan L₁ sebagai S.</p>
-  <h4>Keterkaitan</h4><p>Menjadi rumus utama untuk latihan Bab 15 (Menentukan Sudut Transmisi Terkecil) (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap sudut transmisi minimum selalu terjadi pada θ₂ = 180° dan lupa memeriksa θ₂ = 0°.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kriteria desain praktis γ_min ≥ 40° dan dampak keausan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kriteria desain praktis γ_min ≥ 40° dan dampak keausan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi kelayakan desain mekanisme menggunakan ambang batas industri sudut transmisi minimum.</p>
-  <h4>Poin bahasan</h4><p>Pedoman umum rekayasa mesin: γ_min ≥ 40° (ideal ≥ 45°–50°) untuk mekanisme penggerak umum dan kecepatan tinggi; ambang ≥ 30° hanya dapat ditoleransi pada kecepatan sangat rendah atau dengan pelumasan prima dan beban ringan; risiko self-locking akibat gesekan pada γ terlalu kecil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Indeks mutu: γ_min ≥ 45° (baik sekali), 40° ≤ γ_min ≤ 45° (diterima), γ_min ≤ 35° (rawan macet/keausan tinggi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan γ_min hasil Subbab 5.B dengan batas 40° (atau 45° untuk tugas berat). 2. Jika gagal, perbesar L₄ atau ubah rasio L₁/L₂ sambil menjaga syarat Grashof. 3. Periksa ulang rentang ayun Ψ setelah perubahan panjang (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila mekanisme (200, 80, 180, 100) mm diuji: d_max = 280 mm memberi cos γ₂ = (32.400 + 10.000 − 78.400)/36.000 = −1 (gagal perakitan? Ya! 280 = 180 + 100, tepat kolinear γ₂ = 180° atau sudut lancip 0°!). Mekanisme ini wajib dirancang ulang. Latihan: usulkan perubahan pada L₄ agar γ_min melampaui 40°.</p>
-  <h4>Batas Cakupan</h4><p>Nilai ambang pasti dapat bergantung pada koefisien gesek bantalan spesifik (μ = tan φ_g) dalam analisis gaya dinamik.</p>
-  <h4>Keterkaitan</h4><p>Tolak ukur kelayakan pada seluruh sintesis Bab 10, 15, dan 20 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mempertahankan desain dengan γ_min = 18° hanya karena di layar CAD terlihat masih dapat bergerak tanpa memperhitungkan gesekan sendi nyata.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kedudukan mati (dead center) dan posisi toggle</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kedudukan mati (dead center) dan posisi toggle.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi dua kedudukan mati pada crank-rocker beserta perbedaan fungsinya sebagai titik batas ayun atau pengunci gaya.</p>
-  <h4>Poin bahasan</h4><p>Definisi dead center / toggle saat dua tautan bergerak segaris lurus (0° atau 180°); pada crank-rocker, bila L₂ yang menggerakkan, tidak ada dead center; tetapi bila L₄ yang mendorong balik L₂, mekanisme terkunci pada posisi extended dan folded; pemanfaatan positif posisi toggle pada tang jepit (vise-grip) dan mesin press.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kondisi toggle crank-rocker: θ₃ = θ₄ (extended) atau θ₃ = θ₄ ± 180° (folded); keuntungan mekanis teoretis MA → ∞.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan apakah masukan berada di L₂ (engkol) atau L₄ (pengayun). 2. Jika masukan di L₄, tandai dua posisi L₂ dan L₃ segaris sebagai titik kunci mekanis (dead center). 3. Manfaatkan posisi mendekati toggle hanya jika menginginkan gaya jepit sangat besar dari gaya dorong kecil (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tang jepit (vise-grip) memanfaatkan posisi hampir segaris antara dua tautan (sudut deviasi ~2°–5°) sehingga gaya tangan 100 N dapat menghasilkan gaya jepit lebih dari 1.000 N akibat penguatan rasio geometri. Latihan: bedakan mengapa pedal mesin jahit butuh roda gila untuk melewati dead center.</p>
-  <h4>Batas Cakupan</h4><p>Analisis batas luluh pin akibat lonjakan gaya di dekat toggle dibahas dalam Kekuatan Material dan Buku 56.</p>
-  <h4>Keterkaitan</h4><p>Mengeksplorasi sisi positif dan risiko posisi kolinear pada mekanisme nyata (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap semua posisi kolinear selalu berbahaya dan melupakan manfaat mekanisnya pada alat penjepit dan pengunci pintu.</p>
-  </details>
-  <details>
-  <summary><h3>E. Metode pengamanan dan pemulihan saat mendekati dead center</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada metode pengamanan dan pemulihan saat mendekati dead center.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang mekanisme pengaman agar gerak tetap lancar melewati zona sudut transmisi rendah atau titik mati.</p>
-  <h4>Poin bahasan</h4><p>Pemasangan roda gila (flywheel) berinersia untuk menyimpan energi kinetik melewati dead center; penggunaan pegas balik atau tata letak dua mekanisme bersudut fase 90°; penentuan pembatas mekanis (hard stop) agar mekanisme tidak terlipat ke cabang berlawanan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beda sudut fase dua mekanisme paralel: Δθ₂ = 90° (kuadratur) memastikan salah satu selalu memiliki γ mendekati 90°.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi titik sudut rawan macet (γ rendah atau toggle). 2. Pilih solusi paling ringkas: (a) koreksi dimensi L₁–L₄, (b) tambah hard stop, atau (c) pasang pasangan mekanisme beda fase 90°. 3. Pastikan tidak ada bahaya titik jepit baru di sekitar stopper (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dua batang penghubung lokomotif uap dipasang beda fase 90° antara roda kiri dan kanan sehingga ketika satu sisi berada di dead center (0°/180°), sisi seberangnya berada pada 90° dengan torsi transmisi maksimum. Latihan: jelaskan penempatan bumper karet (hard stop) untuk mencegah tang jepit over-center terlalu jauh.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan ukuran flywheel secara kuantitatif (momen inersia dan koefisien fluktuasi kecepatan).</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 5 sebagai bekal kendali kualitas sebelum masuk ke metode Instant Center di Bab 6 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan motor berdaya lebih besar untuk memaksa mekanisme melewati toggle alih-alih memperbaiki geometri sudut transmisi.</p>
+  <h4>Tujuan</h4><p>Menerapkan |v_P| = |omega_3| * r_{P/I13}.</p>
+  <h4>Poin bahasan</h4><p>Arah v_P selalu tegak lurus garis hubung dari I_13 menuju P.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tentukan omega_3 dari v_A / r_{A/I13}, lalu kalikan omega_3 dengan jarak P ke I_13.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Contoh: bila |v_A| = 0,80 m/s pada jarak 0,40 m dari I_13, maka |omega_3| = 2,0 rad/s; titik P berjarak 0,55 m dari I_13 memiliki |v_P| = 1,10 m/s. Latihan: di titik manakah kecepatan coupler tepat nol sesaat? (kunci: tepat di I_13).</p>
+  <h4>Contoh &amp; latihan</h4><p>Hanya berlaku untuk kecepatan, bukan percepatan.</p>
+  <h4>Batas Cakupan</h4><p>Metode tercepat mencari kecepatan titik bebas. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Mencoba memakai instant center kecepatan I_13 sebagai pusat nol percepatan.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Metode Pusat Sesaat (Instant Center) dan Teorema Kennedy</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan konsep pusat kecepatan sesaat (instantaneous center of velocity / IC) dan Teorema Aronhold-Kennedy sebagai metode analisis kecepatan yang elegan, cepat, dan bebas gambar poligon yang rumit.</p>
+<summary><h2>Bab 5: Teorema Kennedy Tiga Pusat dan Diagram Lingkaran</h2></summary>
+<p><strong>Catatan:</strong> Menentukan seluruh instant center tersembunyi (seperti I_13 dan I_24) menggunakan garis perpotongan dua segitiga pusat.</p>
   <details>
-  <summary><h3>A. Definisi fisik pusat sesaat kecepatan (IC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada definisi fisik pusat sesaat kecepatan (ic).</p>
+  <summary><h3>A. Pernyataan dan Bukti Intuitif Teorema Aronhold-Kennedy</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengapa tiga instant center untuk tiga benda bergerak harus segaris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan makna geometris pusat sesaat I_ij sebagai titik bersama pada dua benda tegar i dan j yang memiliki kecepatan absolut sama pada saat itu.</p>
-  <h4>Poin bahasan</h4><p>Setiap gerak planar benda tegar pada satu instan dapat dipandang sebagai rotasi murni sesaat terhadap satu titik I; sifat bahwa v_{I_ij} pada tautan i sama persis dengan v_{I_ij} pada tautan j; perbedaan pusat sesaat tetap (O₂, O₄) dan bergerak (A, B, serta I₁₃ dan I₂₄).</p>
-  <h4>Definisi &amp; notasi</h4><p>I_ij = I_ji: pusat sesaat antara tautan i dan j; v(I_ij ∈ i) = v(I_ij ∈ j); kecepatan titik P pada tautan i terhadap ground: v_P = ω_i × r_{P/I_{1i}}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pilih dua tautan i dan j yang ingin diketahui gerak relatifnya. 2. Cari titik (nyata atau perpanjangan bidang benda tegar) yang memiliki vektor kecepatan absolut identik di keduanya. 3. Jika satu tautan adalah ground (1), maka titik I_{1j} memiliki kecepatan absolut nol pada instan tersebut (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme empat batang, titik A memiliki kecepatan yang sama baik sebagai bagian dari L₂ maupun L₃, sehingga I₂₃ = A. Titik O₂ diam pada L₁ maupun L₂, sehingga I₁₂ = O₂. Latihan: sebutkan semua pusat sesaat yang langsung terlihat pada engsel tetap dan engsel bergerak empat batang.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk kecepatan sesaat (instan); pusat sesaat kecepatan TIDAK umumnya merupakan pusat percepatan nol!</p>
-  <h4>Keterkaitan</h4><p>Konsep inti Bab 6, Bab 7, dan perbandingan metode pada Bab 17 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap percepatan titik I_{13} selalu bernilai nol hanya karena kecepatannya sesaat sama dengan nol.</p>
+  <h4>Tujuan</h4><p>Menerapkan teorema Kennedy tanpa menghafal buta.</p>
+  <h4>Poin bahasan</h4><p>Untuk tiga link i, j, k, titik I_ij, I_jk, dan I_ik wajib terletak pada satu garis lurus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila tidak segaris, arah kecepatan titik I_jk akan bertentangan antara pengamatan dari link i dan link k.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik garis melalui dua pusat yang sudah diketahui; pusat ketiga pasti terletak di sepanjang garis tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk link 1, 2, dan 3, titik I_12, I_23, dan I_13 selalu segaris (sepanjang batang crank O2-A). Latihan: sebutkan tiga pusat untuk link 1, 3, dan 4 (kunci: I_13, I_34, I_14).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku pada gerak bidang planar 2D.</p>
+  <h4>Keterkaitan</h4><p>Inti Bab 5. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Penghitungan jumlah total pusat sesaat N = n(n−1)/2</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penghitungan jumlah total pusat sesaat n = n(n−1)/2.</p>
+  <summary><h3>B. Konstruksi Diagram Lingkaran untuk Mencari Pusat Tersembunyi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan poligon lingkaran berpenomoran 1..n untuk melacak seluruh pasangan pusat secara rapi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung banyaknya seluruh pasangan pusat sesaat untuk rantai kinematik dengan n tautan agar tidak ada satu pun yang terlewat.</p>
-  <h4>Poin bahasan</h4><p>Rumus kombinasi pasangan unik C(n, 2) = n(n−1)/2; penerapan pada empat batang (N = 6), lima batang (N = 10), enam batang (N = 15); pemilahan antara pusat primer (langsung dari sendi) dan pusat sekunder (dicari dengan Teorema Kennedy).</p>
-  <h4>Definisi &amp; notasi</h4><p>N = n(n − 1) / 2; untuk n = 4: {I₁₂, I₁₃, I₁₄, I₂₃, I₂₄, I₃₄}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Cacah jumlah tautan kaku n termasuk rangka tetap. 2. Hitung N = n(n−1)/2. 3. Daftarkan semua pasangan indeks i dan j unik. 4. Tandai sendi putar nyata sebagai pusat primer; sisanya adalah pusat yang harus dicari (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: empat batang (n = 4) memiliki N = 4×3/2 = 6 pusat sesaat: 4 primer (I₁₂=O₂, I₂₃=A, I₃₄=B, I₁₄=O₄) dan 2 yang harus dicari (I₁₃ dan I₂₄). Untuk enam batang (n = 6), N = 6×5/2 = 15 (7 primer dan 8 sekunder). Latihan: hitung total pusat sesaat untuk mekanisme 8 batang.</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas mekanisme dengan kontak gelinding-selip spasial.</p>
-  <h4>Keterkaitan</h4><p>Langkah pembukuan wajib sebelum menerapkan diagram lingkaran Kennedy (Subbab 6.D) (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mencari pasangan duplikat I₃₁ padahal I₃₁ adalah titik yang sama persis dengan I₁₃.</p>
+  <h4>Tujuan</h4><p>Menghindari kebingungan pada mekanisme 4-bar dan 6-bar.</p>
+  <h4>Poin bahasan</h4><p>Titik pada keliling = link; tali busur penuh = I diketahui; garis putus-putus = I dicari.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pusat yang dicari terletak di perpotongan dua garis diagonal dari dua segitiga yang berbagi tali busur target.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar lingkaran, tandai nomor link berurutan, tarik semua garis I primer, lalu cari diagonal yang memotong dua segitiga lengkap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 4-bar, garis putus-putus I_13 adalah diagonal bersama segitiga (1-2-3) dan (1-4-3). Latihan: pasangan garis mana yang berpotongan untuk I_24? (kunci: garis I_12-I_14 dan garis I_23-I_34).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme spasial 3D.</p>
+  <h4>Keterkaitan</h4><p>Alat kerja standar teknik mesin. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>C. Pernyataan dan pembuktian Teorema Aronhold-Kennedy</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pernyataan dan pembuktian teorema aronhold-kennedy.</p>
+  <summary><h3>C. Menemukan I_13 dan I_24 pada Empat Batang Secara Grafis dan Analitik</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan titik potong garis ekstensi crank/rocker serta ground/coupler.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan secara singkat mengapa tiga pusat sesaat bagi sembarang tiga benda tegar planar harus selalu terletak segaris lurus (kolinear).</p>
-  <h4>Poin bahasan</h4><p>Pembuktian kontradiksi berdasarkan arah vektor kecepatan yang tegak lurus terhadap jari-jari dari masing-masing pusat sesaat; penerapan pada tiga tautan (1, 2, 3) yang menghasilkan garis bantu I₁₂–I₂₃ memuat I₁₃.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk sembarang tiga benda tegar planar i, j, k: titik I_ij, I_jk, dan I_ik selalu kolinear (terletak pada satu garis lurus).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pilih tiga benda i, j, k. 2. Andaikan I_jk tidak berada pada garis I_ij–I_ik; maka kecepatan I_jk sebagai anggota j (tegak lurus I_ij–I_jk) tidak sejajar dengan kecepatannya sebagai anggota k (tegak lurus I_ik–I_jk). 3. Kontradiksi dengan definisi v_j(I_jk) = v_k(I_jk), sehingga ketiga titik wajib segaris (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk menemukan I₁₃ pada empat batang, tinjau tiga tautan (1, 2, 3) → I₁₃ segaris dengan I₁₂–I₂₃ (garis O₂A). Tinjau pula (1, 4, 3) → I₁₃ segaris dengan I₁₄–I₃₄ (garis O₄B). Titik potong kedua garis itulah I₁₃! Latihan: tuliskan dua triplet tautan untuk mencari I₂₄.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk gerak planar sejajar bidang XY; tidak berlaku langsung pada mekanisme spasial 3D.</p>
-  <h4>Keterkaitan</h4><p>Landasan teoretis seluruh prosedur konstruksi grafis Bab 7 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menghubungkan empat titik sekaligus atau memilih dua triplet yang tidak sama-sama mengandung pusat sesaat yang dicari.</p>
+  <h4>Tujuan</h4><p>Menentukan titik potong garis ekstensi crank/rocker serta ground/coupler.</p>
+  <h4>Poin bahasan</h4><p>Menghitung koordinat tepat (x, y) dari I_13 dan I_24.</p>
+  <h4>Definisi &amp; notasi</h4><p>I_13 = perpotongan garis (O2-A) dan (O4-B); I_24 = perpotongan (O2-O4) dan (A-B).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun dua persamaan garis lurus y = m x + b lalu cari titik potongnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika garis (O2-A) vertikal x = 0 dan garis (O4-B) punya kemiringan m = -3,64 melalui (0,25; 0), maka I_13 berada di (0; 0,91) m. Latihan: ke mana posisi I_13 jika crank dan rocker tepat sejajar? (kunci: di tak hingga, omega_3 = 0 sesaat).</p>
+  <h4>Batas Cakupan</h4><p>Periksa kasus garis sejajar agar tidak membagi nol.</p>
+  <h4>Keterkaitan</h4><p>Dasar rasio kecepatan sudut Subbab 5D. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>D. Diagram lingkaran (circle diagram) sebagai alat pembukuan IC</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada diagram lingkaran (circle diagram) sebagai alat pembukuan ic.</p>
+  <summary><h3>D. Teorema Rasio Kecepatan Sudut Menggunakan I_24</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung omega_4 langsung dari perbandingan jarak I_24 ke O2 dan O4 tanpa mencari omega_3.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menggunakan diagram lingkaran berlabel angka tautan 1..n untuk melacak pusat yang sudah ditemukan dan merencanakan garis potong Kennedy secara sistematis.</p>
-  <h4>Poin bahasan</h4><p>Pembuatan lingkaran berjari-jari bebas dengan n titik bernomor merata di kelilingnya; menarik garis utuh untuk pusat yang sudah diketahui; menggambar garis putus-putus untuk pusat yang dicari; mengenali diagonal yang membagi dua segitiga utuh sebagai pasangan triplet Kennedy.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simpul = tautan (1, 2, ..., n); rusuk utuh = IC diketahui; rusuk putus-putus = IC target yang ditutup dua segitiga.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar lingkaran dan beri nomor 1 sampai n di sekelilingnya. 2. Hubungkan rusuk utuh untuk seluruh pusat primer (sendi). 3. Pilih rusuk target yang menjadi sisi bersama dari DUA segitiga dengan sisi-sisi lainnya sudah utuh. 4. Tarik garis bantu sesuai kedua segitiga tersebut pada gambar mekanisme, lalu jadikan rusuk target utuh (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada empat batang (segiempat 1-2-3-4 dengan 4 sisi keliling utuh), diagonal 1–3 membelah segitiga (1-2-3) dan (1-4-3). Jadi I₁₃ berada di perpotongan garis I₁₂–I₂₃ dan I₁₄–I₃₄. Diagonal 2–4 membelah segitiga (1-2-4) dan (2-3-4). Latihan: gambarkan diagram lingkaran 6 batang Watt dan tandai pasangan pertama yang dapat ditemukan.</p>
-  <h4>Batas Cakupan</h4><p>Alat bantu grafis/pencatatan; ketelitian letak tetap bergantung pada skala gambar mekanisme.</p>
-  <h4>Keterkaitan</h4><p>Prosedur praktis yang menghilangkan tebakan pada Bab 7 dan Bab 16 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar rusuk di diagram lingkaran dengan mengira itu adalah posisi fisik tautan pada mekanisme.</p>
+  <h4>Tujuan</h4><p>Menghitung omega_4 langsung dari perbandingan jarak I_24 ke O2 dan O4 tanpa mencari omega_3.</p>
+  <h4>Poin bahasan</h4><p>Menerapkan omega_4 / omega_2 = (O2 - I_24) / (O4 - I_24).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika I_24 berada di antara O2 dan O4, arah putar omega_4 berlawanan omega_2; jika di luar, searah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak berarah I_24 dari kedua tumpuan tetap I_12 dan I_14.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila I_24 terletak di kanan O4 sejauh 0,24 m (dan O2-O4 = 0,25 m), maka omega_4 / omega_2 = 0,49 / 0,24 = 2,04 searah. Latihan: bila I_24 tepat di tengah O2-O4, berapa omega_4 / omega_2? (kunci: -1,0 berlawanan arah).</p>
+  <h4>Batas Cakupan</h4><p>Sangat akurat bila I_24 dekat, namun rawan galat grafis jika I_24 sangat jauh.</p>
+  <h4>Keterkaitan</h4><p>Jalan pintas tercepat analisis kecepatan 4-bar. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Teorema rasio kecepatan sudut ω_j / ω_i dari pusat sesaat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada teorema rasio kecepatan sudut ω_j / ω_i dari pusat sesaat.</p>
+  <summary><h3>E. Instant Center pada Mekanisme Enam Batang Watt dan Stephenson</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas penggunaan diagram lingkaran untuk 15 instant center.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung besar dan arah kecepatan sudut keluaran ω₄ secara langsung menggunakan jarak dari pusat sesaat bersama I₂₄ ke titik tetap O₂ dan O₄.</p>
-  <h4>Poin bahasan</h4><p>Rumus rasio ω₄ / ω₂ = |O₂I₂₄| / |O₄I₂₄|; aturan tanda arah putar: jika I₂₄ berada DI LUAR segmen O₂O₄, maka L₂ dan L₄ berputar searah; jika I₂₄ berada DI ANTARA O₂ dan O₄, maka keduanya berputar berlawanan arah.</p>
-  <h4>Definisi &amp; notasi</h4><p>ω₄ / ω₂ = + (O₂I₂₄ / O₄I₂₄) bila I₂₄ di luar O₂O₄; negatif bila I₂₄ di antara O₂ dan O₄.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Temukan lokasi eksak titik I₂₄ pada perpotongan garis O₂O₄ dan garis AB (coupler). 2. Ukur jarak O₂I₂₄ dan O₄I₂₄ dengan satuan yang sama (mm atau m). 3. Hitung besar |ω₄| = |ω₂| × (O₂I₂₄ / O₄I₂₄). 4. Tentukan arah putar (CCW/CW) dari posisi I₂₄ terhadap segmen O₂O₄ (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika O₂O₄ = 200 mm, ω₂ = 10 rad/s CCW, dan I₂₄ terletak 100 mm di sebelah kiri O₂ (di luar segmen O₂O₄), maka O₂I₂₄ = 100 mm dan O₄I₂₄ = 300 mm. Sehingga ω₄ = 10 × (100/300) = 3,33 rad/s CCW (searah dengan ω₂). Latihan: hitung ω₄ bila I₂₄ berada tepat 80 mm di kanan O₂ (di dalam O₂O₄).</p>
-  <h4>Batas Cakupan</h4><p>Hanya memberi kecepatan sudut sesaat pada satu posisi; percepatan sudut α₄ membutuhkan analisis Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menjadi inti perbandingan cepat Bab 17 (Pusat Sesaat vs Poligon Kecepatan) (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Membalik pecahan menjadi O₄I₂₄ / O₂I₂₄ — selalu ingat bahwa tautan dengan jarak LEBIH DEKAT ke I₂₄ berputar LEBIH CEPAT.</p>
-  </details>
-  <details>
-  <summary><h3>F. Pusat sesaat di tak hingga pada gerak translasi atau batang sejajar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pusat sesaat di tak hingga pada gerak translasi atau batang sejajar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menangani kasus khusus saat dua garis bantu Kennedy saling sejajar sehingga titik potong I_ij berada di tak hingga.</p>
-  <h4>Poin bahasan</h4><p>Bila tautan L₂ dan L₄ sejajar (mis. paralelogram), maka I₁₃ berada di tak hingga ke arah garis L₂ dan L₄; makna fisik bahwa coupler L₃ mengalami translasi murni sesaat (ω₃ = 0) sehingga semua titik pada L₃ berkecepatan sama; arah kecepatan tegak lurus terhadap arah menuju I₁₃.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika garis a ∥ b, maka I_ij → ∞ sepanjang arah garis a; ω₃ = 0 ⇒ v_P = v_A = v_B.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Deteksi apakah dua garis Kennedy sejajar sempurna. 2. Nyatakan pusat sesaat berada di tak hingga pada arah kemiringan garis tersebut. 3. Simpulkan gerak relatif murni translasi dengan vektor kecepatan tegak lurus terhadap garis sejajar itu (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada paralelogram (L₁ = L₃ = 300 mm, L₂ = L₄ = 100 mm), garis O₂A selalu sejajar O₄B sehingga I₁₃ berada di tak hingga. Akibatnya ω₃ = 0 pada setiap instan dan kecepatan setiap titik coupler sama persis dengan v_A. Latihan: tentukan posisi I₂₄ pada paralelogram tersebut (jawaban: I₂₄ berada di tak hingga searah garis O₂O₄ sehingga ω₄ = ω₂).</p>
-  <h4>Batas Cakupan</h4><p>Kasus hampir sejajar (sudut perpotongan ≤ 5°) yang rentan galat dibahas khusus di Bab 23 (atau Bab 20 versi buku ini).</p>
-  <h4>Keterkaitan</h4><p>Menutup teori Bab 6 dan mempersiapkan konstruksi penuh di Bab 7 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Berhenti mengerjakan atau mengira terjadi kesalahan gambar ketika dua garis konstruksi Kennedy tampak sejajar.</p>
+  <h4>Tujuan</h4><p>Memperluas penggunaan diagram lingkaran untuk 15 instant center.</p>
+  <h4>Poin bahasan</h4><p>Menemukan urutan segitiga Kennedy yang tidak buntu pada linkage 6-batang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total 15 pusat; 7 primer dari engsel dan 8 dicari bertahap lewat lingkaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari dahulu pusat yang memiliki dua segitiga lengkap sebelum beralih ke pusat bertingkat kedua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada 6-bar Watt, mulailah mencari I_13 dan I_24 dari loop kiri terlebih dahulu sebelum menyeberang ke loop kanan. Latihan: berapa garis tali busur yang harus tergambar pada akhir diagram 6-bar? (kunci: tepat 15 garis).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis gaya 6-batang.</p>
+  <h4>Keterkaitan</h4><p>Penerapan lanjut teorema Kennedy. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Menemukan Pusat Sesaat dengan Garis Bantu Sendi dan Perpanjangannya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berisi panduan langkah demi langkah konstruksi grafis penemuan seluruh pusat sesaat sekunder pada mekanisme empat batang maupun mekanisme bertaut lainnya menggunakan perpanjangan garis sendi dan garis gerak.</p>
+<summary><h2>Bab 6: Analisis Posisi Analitik Empat Batang (Freudenstein)</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan dan menyelesaikan persamaan sudut theta_3 dan theta_4 secara tertutup untuk setiap nilai theta_2.</p>
   <details>
-  <summary><h3>A. Konstruksi eksak I₁₃ dari perpotongan garis O₂A dan O₄B</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konstruksi eksak i₁₃ dari perpotongan garis o₂a dan o₄b.</p>
+  <summary><h3>A. Persamaan Loop Vektor Tertutup Empat Batang</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan komponen X dan Y dari R2 + R3 - R4 - R1 = 0.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan posisi titik pusat sesaat coupler I₁₃ pada gambar skala mekanisme empat batang secara teliti.</p>
-  <h4>Poin bahasan</h4><p>Dua triplet penentu I₁₃: (1-2-3) memberi garis melalui I₁₂ (O₂) dan I₂₃ (A); (1-4-3) memberi garis melalui I₁₄ (O₄) dan I₃₄ (B); perpanjangan kedua tautan L₂ dan L₄ hingga berpotongan.</p>
-  <h4>Definisi &amp; notasi</h4><p>I₁₃ = garis(O₂, A) ∩ garis(O₄, B).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tarik garis lurus tipis melalui pusat O₂ dan pusat A, perpanjang melampaui kedua ujung. 2. Tarik garis lurus tipis melalui pusat O₄ dan pusat B. 3. Tandai titik potongnya sebagai I₁₃. 4. Hitung besar ω₃ = v_A / |A–I₁₃| (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila v_A = 2,0 m/s dan jarak terukur |A–I₁₃| = 0,40 m, maka laju sudut coupler ω₃ = 2,0 / 0,40 = 5,0 rad/s. Arah putar ω₃ ditentukan agar garis putar dari I₁₃ ke A menghasilkan arah v_A yang sama. Latihan: tentukan posisi I₁₃ dan ω₃ untuk posisi O₂=(0,0), A=(60,80), B=(200,100), O₄=(240,0) mm dengan ω₂ = 10 rad/s CCW.</p>
-  <h4>Batas Cakupan</h4><p>Hanya posisi sesaat tertentu; saat θ₂ berubah, lokasi I₁₃ berpindah membentuk kurva centrode.</p>
-  <h4>Keterkaitan</h4><p>Prosedur grafis langsung dari Teorema Kennedy Bab 6 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak dari O₂ ke I₁₃ alih-alih dari A ke I₁₃ saat menghitung ω₃ = v_A / r.</p>
+  <h4>Tujuan</h4><p>Menuliskan komponen X dan Y dari R2 + R3 - R4 - R1 = 0.</p>
+  <h4>Poin bahasan</h4><p>Menyiapkan dua persamaan trigonometri dasar bagi substitusi setengah sudut.</p>
+  <h4>Definisi &amp; notasi</h4><p>a cos th2 + b cos th3 - c cos th4 - d = 0; a sin th2 + b sin th3 - c sin th4 = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kelompokkan suku yang memuat sudut target ke satu sisi sebelum mengkuadratkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gunakan d=0,25; a=0,08; b=0,22; c=0,15 untuk seluruh latihan Bab 6 agar konsisten. Latihan: berapa jumlah persamaan skalar dari 1 loop tertutup planar? (kunci: 2 persamaan).</p>
+  <h4>Batas Cakupan</h4><p>Lanjutan langsung dari Buku 47 Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Dasar persamaan Freudenstein Subbab 6B. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>B. Konstruksi eksak I₂₄ dari perpotongan garis O₂O₄ dan AB</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konstruksi eksak i₂₄ dari perpotongan garis o₂o₄ dan ab.</p>
+  <summary><h3>B. Konstanta K1-K5 dan Persamaan Kuadrat Freudenstein</h3></summary>
+  <p><strong>Catatan:</strong> Mengeliminasi theta_3 untuk memperoleh persamaan kuadrat dalam tan(theta_4 / 2).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan pusat sesaat relatif antara tautan masukan L₂ dan tautan keluaran L₄ secara cepat pada gambar mekanisme.</p>
-  <h4>Poin bahasan</h4><p>Triplet (1-2-4) memberi garis O₂O₄ (garis rangka); triplet (2-3-4) memberi garis AB (perpanjangan coupler); identifikasi apakah I₂₄ berada di sisi kiri, di tengah, atau di sisi kanan segmen O₂O₄.</p>
-  <h4>Definisi &amp; notasi</h4><p>I₂₄ = garis(O₂, O₄) ∩ garis(A, B).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Perpanjang garis penghubung sumbu tetap O₂O₄ ke kiri dan kanan. 2. Perpanjang garis coupler AB hingga memotong garis O₂O₄. 3. Tandai titik potong sebagai I₂₄. 4. Gunakan jarak O₂I₂₄ dan O₄I₂₄ untuk menghitung ω₄/ω₂ (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada O₂=(0,0), O₄=(240,0), A=(60,80), B=(200,100) mm, persamaan garis AB memiliki gradien (100−80)/(200−60) = 20/140 = 1/7. Garis memotong y = 0 saat x = 60 − 80×7 = −500 mm (di luar kiri O₂). Jadi O₂I₂₄ = 500 mm, O₄I₂₄ = 740 mm, ω₄/ω₂ = +500/740 ≈ +0,676 (searah). Latihan: uji hasil tersebut menggunakan koordinat saat θ₂ = 90°.</p>
-  <h4>Batas Cakupan</h4><p>Hanya analisis kecepatan sudut rasio; bukan lokasi gaya reaksi sendi.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Subbab 7.A dan dipakai langsung pada verifikasi Bab 17 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Memakai jarak dari A ke I₂₄ alih-alih dari O₂ dan O₄ ke I₂₄ pada rumus rasio kecepatan sudut.</p>
+  <h4>Tujuan</h4><p>Mengeliminasi theta_3 untuk memperoleh persamaan kuadrat dalam tan(theta_4 / 2).</p>
+  <h4>Poin bahasan</h4><p>Menghitung kelima rasio panjang K1, K2, K3, K4, K5 secara tepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>K1 = d/a, K2 = d/c, K3 = (a^2 - b^2 + c^2 + d^2)/(2ac), K4 = d/b, K5 = (c^2 - d^2 - a^2 - b^2)/(2ab).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi setengah sudut tan(theta/2) = t menghasilkan A t^2 + B t + C = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kasus acuan, K1 = 3,125; K2 = 1,667; K3 = 1,667. Latihan: hitung K4 untuk kasus acuan d = 0,25 dan b = 0,22 (kunci: K4 = 1,136).</p>
+  <h4>Batas Cakupan</h4><p>Pastikan tanda plus/minus sesuai definisi sudut.</p>
+  <h4>Keterkaitan</h4><p>Persamaan analitik paling terkenal di kinematika. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>C. Menghitung kecepatan sembarang titik coupler P dari I₁₃</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada menghitung kecepatan sembarang titik coupler p dari i₁₃.</p>
+  <summary><h3>C. Solusi Akar Open dan Crossed untuk theta_4 dan theta_3</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung nilai eksak sudut output dan coupler untuk kedua cabang perakitan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan besar dan arah kecepatan absolut titik penggarap P pada batang penghubung langsung melalui jarak ke pusat sesaat I₁₃.</p>
-  <h4>Poin bahasan</h4><p>Karena seluruh titik pada L₃ berotasi sesaat terhadap I₁₃, besar v_P berbanding lurus dengan jarak |P–I₁₃| dan arahnya tegak lurus terhadap garis P–I₁₃ searah ω₃.</p>
-  <h4>Definisi &amp; notasi</h4><p>v_P / v_A = |P–I₁₃| / |A–I₁₃|; v_P ⊥ (P–I₁₃).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan lokasi I₁₃ (Subbab 7.A). 2. Ukur jarak |A–I₁₃| dan |P–I₁₃| pada gambar berskala. 3. Hitung v_P = v_A × (|P–I₁₃| / |A–I₁₃|). 4. Gambar vektor v_P tegak lurus terhadap garis P–I₁₃ mengikuti arah putar ω₃ (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila ω₃ = 5 rad/s CW dan titik coupler P berada pada jarak |P–I₁₃| = 0,28 m dari I₁₃, maka v_P = 5 × 0,28 = 1,40 m/s. Bila sudut garis P–I₁₃ adalah 60° dari horizontal, maka arah v_P adalah 60° − 90° = −30° (CW). Latihan: verifikasi bahwa kecepatan titik B dari metode I₁₃ cocok dengan ω₄L₄.</p>
-  <h4>Batas Cakupan</h4><p>Hanya memberi kecepatan titik P; percepatan titik P dibahas pada poligon percepatan Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan intuisi kinematik untuk kurva titik penghubung (Bab 11) (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar vektor v_P tegak lurus terhadap batang AB alih-alih tegak lurus terhadap garis yang menghubungkan P dengan I₁₃.</p>
+  <h4>Tujuan</h4><p>Menghitung nilai eksak sudut output dan coupler untuk kedua cabang perakitan.</p>
+  <h4>Poin bahasan</h4><p>Memilih tanda akar negatif (open) atau positif (crossed) secara konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>theta_4 = 2 * arctan((-B +- sqrt(B^2 - 4AC)) / (2A)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan selalu fungsi arctan dengan tanda tepat, lalu uji balik error X dan Y ke nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan theta_2 = 90 derajat (open), diperoleh theta_3 = 17,09 derajat dan theta_4 = 105,35 derajat dengan galat penutupan 0,000000 m. Latihan: berapa batas toleransi error penutupan numerik yang dianggap sah? (kunci: < 1e-6 m).</p>
+  <h4>Batas Cakupan</h4><p>Jangan berpindah cabang akar di tengah siklus 360 derajat.</p>
+  <h4>Keterkaitan</h4><p>Verifikasi wajib sebelum analisis kecepatan Bab 8. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>D. Menangani titik I₁₃ yang jatuh di luar lembar gambar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada menangani titik i₁₃ yang jatuh di luar lembar gambar.</p>
+  <summary><h3>D. Menentukan Posisi Titik Coupler P(x_P, y_P)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lintasan titik sembarang P yang menempel pada segitiga coupler.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengatasi kendala praktis ketika sudut perpotongan garis O₂A dan O₄B kecil sehingga titik I₁₃ melampaui batas kertas A3/A4.</p>
-  <h4>Poin bahasan</h4><p>Dua strategi profesional: (1) penskalaan ulang gambar mekanisme (mis. dari 1:1 menjadi 1:2 atau 1:5); (2) beralih ke metode perhitungan analitik koordinat perpotongan dua garis y = m₁x + c₁ dan y = m₂x + c₂ untuk akurasi eksak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perpotongan dua garis: x_I = (c₂ − c₁) / (m₁ − m₂); hindari pembagian nol saat salah satu garis vertikal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi saat perpotongan dua garis keluar dari bingkai kertas. 2. Gunakan bentuk persamaan garis parametrik atau gradien untuk menghitung koordinat (x_I, y_I) secara numerik. 3. Jika hanya butuh v_P atau ω₄, periksa apakah I₂₄ masih jatuh dekat atau gunakan poligon kecepatan Bab 8 (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: garis O₂A vertikal (x = 0) dan garis O₄B memiliki persamaan y = 0,25x − 60. Perpotongannya langsung terhitung x = 0, y = −60 mm tanpa memerlukan kertas besar. Latihan: hitung koordinat I₁₃ secara analitik untuk garis y = 2x dan y = 1,9x + 15.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan perangkat lunak CAD penuh (milik Buku 58).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 7 dengan analisis batas ketelitian grafis pada Bab 12 dan Bab 20 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Memperkirakan letak I₁₃ di luar kertas 'dengan kira-kira memakai mata' sehingga galat ω₃ melampaui 30%.</p>
+  <h4>Tujuan</h4><p>Menghitung lintasan titik sembarang P yang menempel pada segitiga coupler.</p>
+  <h4>Poin bahasan</h4><p>Memakai jarak p dan sudut tetap alpha_3 terhadap garis AB.</p>
+  <h4>Definisi &amp; notasi</h4><p>x_P = a cos(th2) + p cos(th3 + alpha_3); y_P = a sin(th2) + p sin(th3 + alpha_3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan terlebih dahulu posisi A dan sudut th3, lalu tambahkan vektor lokal AP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila p = 0,11 m dan alpha_3 = 0 (titik tengah AB), pada th2 = 90 deg diperoleh x_P = 0,105 m dan y_P = 0,112 m. Latihan: bila alpha_3 = 90 deg ke atas dari AB, arah vektor AP tegak lurus terhadap batang apa? (kunci: tegak lurus coupler AB).</p>
+  <h4>Batas Cakupan</h4><p>Titik P dianggap kaku menyatu dengan coupler.</p>
+  <h4>Keterkaitan</h4><p>Menghasilkan data grafik coupler curve Bab 13. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>E. Ringkasan centrode tetap dan centrode bergerak secara kualitatif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada ringkasan centrode tetap dan centrode bergerak secara kualitatif.</p>
+  <summary><h3>E. Arti Fisik Diskriminan Negatif (B^2 - 4AC < 0)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kondisi saat input non-Grashof dipaksa melewati batas ayunannya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperkenalkan konsep lintasan pusat sesaat I₁₃ pada bidang tetap (fixed centrode) dan pada bidang coupler (moving centrode).</p>
-  <h4>Poin bahasan</h4><p>Definisi fixed centrode (kumpulan posisi I₁₃ terhadap rangka selama satu siklus) dan moving centrode (kumpulan posisi I₁₃ terhadap coupler); sifat bahwa gerak coupler ekuivalen dengan moving centrode yang menggelinding tanpa selip di atas fixed centrode.</p>
-  <h4>Definisi &amp; notasi</h4><p>Centrode tetap Γ₁ (di ruang rangka); centrode bergerak Γ₃ (terikat pada coupler).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Plot posisi I₁₃ minimal pada 6–8 sudut engkol θ₂ berurutan. 2. Hubungkan titik-titik tersebut menjadi kurva halus untuk membentuk centrode tetap. 3. Pahami kegunaannya dalam merancang roda gigi non-sirkular atau profil rolling (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme antiparalelogram simetris, kedua centrode membentuk sepasang elips kongruen yang menggelinding tanpa selip satu sama lain — dasar prinsip roda gigi eliptik! Latihan: jelaskan bentuk centrode pada paralelogram biasa.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pengantar kualitatif; persamaan analitik kurva centrode tidak diperluas di buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menutup kelompok Instant Center (Bab 6–7) sebelum masuk ke poligon kecepatan grafis Bab 8 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menyamakan lintasan titik coupler P (coupler curve) dengan centrode tetap I₁₃.</p>
-  </details>
-</details>
-
-<details>
-<summary><h2>Bab 8: Diagram Poligon Kecepatan Grafis untuk Mekanisme Taut</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas konstruksi poligon kecepatan (velocity polygon) sebagai metode vektor grafis standar untuk mencari kecepatan linier dan sudut seluruh tautan mekanisme empat batang sekaligus menggunakan konsep kecepatan relatif.</p>
-  <details>
-  <summary><h3>A. Persamaan kecepatan relatif v_B = v_A + v_{B/A}</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada persamaan kecepatan relatif v_b = v_a + v_{b/a}.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan persamaan vektor kecepatan relatif antara dua titik pada batang penghubung yang sama untuk menyusun segitiga kecepatan.</p>
-  <h4>Poin bahasan</h4><p>Sifat bahwa karena AB kaku, jarak AB konstan sehingga v_{B/A} selalu tegak lurus terhadap batang AB; arah v_A tegak lurus terhadap O₂A; arah v_B tegak lurus terhadap O₄B; titik kutub O_v mewakili semua titik diam di rangka.</p>
-  <h4>Definisi &amp; notasi</h4><p>v_B = v_A + v_{B/A}; |v_A| = ω₂L₂; |v_{B/A}| = ω₃L₃; |v_B| = ω₄L₄.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pilih kutub kecepatan O_v (berarti kecepatan nol). 2. Tetapkan skala kecepatan k_v (mis. 1 mm = 0,05 m/s). 3. Lukis vektor v_A dari O_v tegak lurus O₂A searah ω₂ hingga titik a. 4. Dari a, tarik garis aksi v_{B/A} ⊥ AB; dari O_v, tarik garis aksi v_B ⊥ O₄B. 5. Perpotongan kedua garis memberi titik b (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: L₂ = 0,08 m, ω₂ = 10 rad/s CCW ⇒ v_A = 0,80 m/s. Dengan skala 1 cm = 0,2 m/s, panjang O_v–a adalah 4,0 cm. Bila setelah perpotongan diperoleh panjang a–b = 2,5 cm dan O_v–b = 3,2 cm, maka v_{B/A} = 0,50 m/s dan v_B = 0,64 m/s. Latihan: gambar segitiga kecepatan saat O₂A berada pada θ₂ = 90°.</p>
-  <h4>Batas Cakupan</h4><p>Hanya analisis kecepatan pada satu kedudukan mekanisme; analisis percepatan berada di Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Alternatif sistematis yang selalu bekerja bahkan saat I₁₃ jatuh di luar kertas (Bab 7.D) (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar vektor v_{B/A} sejajar batang AB alih-alih tegak lurus terhadap batang AB.</p>
+  <h4>Tujuan</h4><p>Menjelaskan kondisi saat input non-Grashof dipaksa melewati batas ayunannya.</p>
+  <h4>Poin bahasan</h4><p>Menangani posisi tidak mungkin dirangkai secara otomatis dalam kode komputer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diskriminan < 0 berarti kedua lingkaran b dan c tidak saling berpotongan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu uji D >= 0 sebelum memanggil fungsi sqrt(D) di spreadsheet atau Python.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme non-Grashof, memutar theta_2 ke area terlarang memicu error #NUM! di Excel. Latihan: apa makna fisis jika D tepat sama dengan 0? (kunci: posisi titik mati/limit saat engkol dan coupler segaris).</p>
+  <h4>Batas Cakupan</h4><p>Penting untuk stabilitas skrip simulasi.</p>
+  <h4>Keterkaitan</h4><p>Menghindari crash pada komputasi Bab 17. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>B. Membaca laju dan arah sudut ω₃ dan ω₄ dari poligon</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada membaca laju dan arah sudut ω₃ dan ω₄ dari poligon.</p>
+  <summary><h3>F. Uji Konsistensi Loop Closure pada 360 Derajat Penuh</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi keakuratan tabel sudut 0 hingga 360 derajat menggunakan residu posisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengekstrak besar dan arah putar (CCW atau CW) dari coupler dan pengayun langsung dari arah panah vektor di poligon kecepatan.</p>
-  <h4>Poin bahasan</h4><p>Rumus ω₃ = |v_{B/A}| / L₃ dan ω₄ = |v_B| / L₄; aturan pemindahan vektor v_{B/A} (ujung panah di b) ke titik B pada gambar mekanisme untuk melihat arah rotasi mengelilingi A; hal sama untuk v_B mengelilingi O₄.</p>
-  <h4>Definisi &amp; notasi</h4><p>ω₃ = v_{B/A} / L₃ (rad/s); ω₄ = v_B / L₄ (rad/s); arah sesuai momen putar vektor di titik ujung relatif terhadap titik porosnya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ukur panjang segmen a–b dan O_v–b dalam mm, lalu kalikan skala k_v. 2. Bagi v_{B/A} dengan L₃ (m) untuk ω₃, dan v_B dengan L₄ (m) untuk ω₄. 3. Pindahkan secara sejajar arah vektor a→b ke titik B pada tautan AB; amati apakah B terdorong CCW atau CW mengelilingi A (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika v_{B/A} = 0,50 m/s dan L₃ = 0,25 m, maka ω₃ = 2,0 rad/s. Bila panah a→b menunjuk ke bawah-kiri sementara B berada di kanan-atas A, maka vektor itu memutar B searah CCW mengelilingi A. Latihan: jelaskan mengapa kesalahan arah panah (membaca b→a bukan a→b) membalik tanda ω₃.</p>
-  <h4>Batas Cakupan</h4><p>Pastikan seluruh panjang L₃ dan L₄ diubah ke meter (m) jika kecepatan dalam m/s.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan konstruksi Subbab 8.A menjadi besaran sudut siap pakai bagi Bab 9 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Membagi kecepatan dalam m/s dengan panjang tautan dalam mm sehingga ω₃ meleset sebesar faktor 1.000.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konsep bayangan kecepatan (velocity image) untuk titik coupler P</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konsep bayangan kecepatan (velocity image) untuk titik coupler p.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan vektor kecepatan titik penggarap P pada coupler segitiga ABP dengan membentuk segitiga sebangun pada poligon kecepatan.</p>
-  <h4>Poin bahasan</h4><p>Karena segitiga APB kaku pada mekanisme, maka bayangan titik-titik a-p-b pada poligon kecepatan merupakan segitiga sebangun yang diputar 90° searah ω₃ terhadap segitiga APB; cara konstruksi tanpa perlu mengukur ulang panjang garis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Δapb ~ ΔAPB; |v_{P/A}| / |v_{B/A}| = |AP| / |AB|; |v_{P/B}| / |v_{B/A}| = |BP| / |AB|.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ukur rasio panjang AP/AB dan BP/AB pada mekanisme. 2. Dari titik a, tarik busur berjari-jari (AP/AB)×|ab|. 3. Dari titik b, tarik busur berjari-jari (BP/AB)×|ab|. 4. Pastikan urutan huruf a→p→b berorientasi sama (CCW atau CW) dengan A→P→B pada mekanisme. 5. Tarik O_v→p untuk membaca v_P (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila |ab| = 50 mm, |AB| = 200 mm, |AP| = 120 mm, dan |BP| = 160 mm (segitiga siku-siku), maka |ap| = 30 mm dan |bp| = 40 mm. Bila panjang O_v–p terukur 36 mm pada skala 1 mm = 0,02 m/s, maka v_P = 0,72 m/s. Latihan: identifikasi bagaimana kesalahan memilih sisi perpotongan busur (bayangan cermin) merusak arah v_P.</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk titik yang kaku melekat pada tautan yang sama (rigidly attached to link 3).</p>
-  <h4>Keterkaitan</h4><p>Akan dibandingkan langsung dengan metode jarak I₁₃ pada Bab 17 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Memilih perpotongan kedua busur di sisi yang terbalik sehingga menghasilkan segitiga bayangan cermin yang salah orientasi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Verifikasi orientasi vektor dan kasus kecepatan nol</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada verifikasi orientasi vektor dan kasus kecepatan nol.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguji kebenaran poligon kecepatan saat salah satu tautan melewati posisi ekstrem (dead center) di mana v_B = 0 atau v_{B/A} = 0.</p>
-  <h4>Poin bahasan</h4><p>Pada dead center crank-rocker, L₂ dan L₃ segaris sehingga vektor v_A sejajar dengan garis aksi v_{B/A}; titik b berimpit dengan kutub O_v (v_B = 0, ω₄ = 0) dan seluruh kecepatan titik A menjadi kecepatan relatif terhadap B yang diam sesaat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Di dead center: v_B = 0 ⇒ b ≡ O_v ⇒ v_{B/A} = −v_A ⇒ ω₃ = −v_A / L₃.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa apakah θ₂ berada pada posisi extended/folded (A, B, O₂ segaris). 2. Konfirmasi secara geometris bahwa garis aksi v_A dan v_{B/A} berimpit. 3. Pastikan b jatuh tepat pada O_v (kecepatan pengayun nol sesaat sebelum berbalik arah).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada dead center ketika O₂, A, B segaris dengan L₂ = 0,05 m, L₃ = 0,15 m, ω₂ = 20 rad/s CCW, maka v_A = 1,0 m/s, v_B = 0, dan ω₃ = 1,0 / 0,15 = 6,67 rad/s CW (posisi extended). Latihan: uji apa yang terjadi pada titik p coupler saat v_B = 0.</p>
-  <h4>Batas Cakupan</h4><p>Pada posisi v_B = 0, percepatan B umumnya TIDAK nol (lihat Bab 9).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan posisi ekstrem Bab 5.D dengan poligon kecepatan (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Berpikir poligon kecepatan rusak karena segitiga menyusut menjadi satu garis lurus pada titik dead center.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pemilihan skala poligon kecepatan agar galat grafis minimal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemilihan skala poligon kecepatan agar galat grafis minimal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan faktor skala k_v dan tata letak kertas gambar sehingga sudut perpotongan vektor mudah dibaca dengan ketelitian tinggi.</p>
-  <h4>Poin bahasan</h4><p>Rekomendasi ukuran gambar poligon minimal 100–150 mm pada sisi terpanjang; menghindari skala terlalu kecil (memperbesar galat penggaris ±0,5 mm); penggunaan tabel catatan panjang dan konversi sebelum digambar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat relatif ≈ Δs_ukur / s_vektor; misal Δs = 0,5 mm pada vektor 100 mm memberi galat 0,5%, tetapi pada vektor 10 mm memberi galat 5%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Taksir besar v_A = ω₂L₂ dan pilih skala k_v bulat (1, 2, 5, 10 × 10^n) agar |O_v–a| berada di kisaran 40–80 mm. 2. Sisakan ruang luas di sekeliling kutub O_v sebelum menarik garis aksi. 3. Tulis jelas legenda skala dan satuan di sudut lembar gambar (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika v_A = 1,2 m/s, memilih skala 1 mm = 0,02 m/s memberi panjang O_v–a = 60 mm (nyaman dan teliti). Bila memakai 1 mm = 0,1 m/s, panjangnya hanya 12 mm sehingga galat baca ±0,5 mm memicu galat 4,2%. Latihan: tentukan skala paling ideal untuk v_A = 3,5 m/s pada kertas A4.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan galat skala mendalam dan perbandingannya dengan analitik dirinci di Bab 12.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat mutu untuk gambar poligon percepatan yang lebih padat di Bab 9 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Memakai skala acak (mis. 1 mm = 0,037 m/s) yang menyulitkan pembacaan dan rawan salah hitung saat mengonversi balik.</p>
+  <h4>Tujuan</h4><p>Memverifikasi keakuratan tabel sudut 0 hingga 360 derajat menggunakan residu posisi.</p>
+  <h4>Poin bahasan</h4><p>Memastikan seluruh titik pada siklus benar-benar menutup loop.</p>
+  <h4>Definisi &amp; notasi</h4><p>res_x = a cos th2 + b cos th3 - c cos th4 - d; res_y = a sin th2 + b sin th3 - c sin th4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung |res| = hypot(res_x, res_y) di setiap baris; wajib < 1e-6 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan th2 = 90 deg, res_x = 0,000000 dan res_y = 0,000000. Latihan: bila residu mencapai 5 mm, apa penyebab terseringnya? (kunci: mencampur cabang akar open theta_3 dengan crossed theta_4).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Jaminan mutu posisi sebelum kecepatan Bab 7-8. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Diagram Poligon Percepatan Grafis dan Komponen Normal-Tangensial</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas poligon vektor ke analisis percepatan absolut dan relatif benda tegar planar. Fokus utamanya ialah pemecahan vektor percepatan menjadi komponen normal (sentripetal) dan tangensial serta penentuan percepatan sudut α₃ dan α₄.</p>
+<summary><h2>Bab 7: Diagram Kecepatan Grafis (Velocity Polygon)</h2></summary>
+<p><strong>Catatan:</strong> Mengonstruksi poligon kecepatan vektor untuk menentukan kecepatan setiap titik dan kecepatan sudut empat batang secara visual.</p>
   <details>
-  <summary><h3>A. Komponen percepatan normal (a^n) dan tangensial (a^t)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada komponen percepatan normal (a^n) dan tangensial (a^t).</p>
+  <summary><h3>A. Aturan Skala Gambar dan Kutub Nol Kecepatan (Pole O_v)</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan bidang gambar kecepatan terpisah dengan titik asal nol O_v.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung besar dan arah komponen normal serta tangensial untuk titik pada tautan berotasi tetap maupun bergerak umum.</p>
-  <h4>Poin bahasan</h4><p>Percepatan normal a^n = ω²r = v²/r selalu mengarah dari titik yang bergerak menuju pusat rotasinya (sepanjang tautan); percepatan tangensial a^t = αr tegak lurus terhadap tautan searah percepatan sudut α; kebutuhan hasil kecepatan dari Bab 8 sebelum memulai poligon percepatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>a^n = ω²r = v²/r (m/s², arah menuju pusat); a^t = αr (m/s², arah ⊥ tautan); a_total = sqrt((a^n)² + (a^t)²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan ω₂, ω₃, dan ω₄ sudah dihitung dari Bab 8. 2. Hitung seluruh komponen normal yang diketahui: a_A^n = ω₂²L₂, a_{B/A}^n = ω₃²L₃, dan a_B^n = ω₄²L₄. 3. Hitung a_A^t = α₂L₂ (0 jika ω₂ konstan). 4. Catat arah tiap komponen dengan panah kecil pada skema (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk L₂ = 0,08 m, ω₂ = 10 rad/s konstan (α₂ = 0), maka a_A^n = 10² × 0,08 = 8,0 m/s² (arah dari A menuju O₂) dan a_A^t = 0. Bila v_{B/A} = 0,50 m/s dan L₃ = 0,25 m, maka a_{B/A}^n = 0,50² / 0,25 = 1,0 m/s² (arah dari B menuju A). Latihan: hitung a_B^n jika v_B = 0,64 m/s dan L₄ = 0,16 m (jawaban: 2,56 m/s²).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas percepatan Coriolis (muncul bila ada sendi geser pada tautan berputar, dibahas pada Buku 49).</p>
-  <h4>Keterkaitan</h4><p>Memakai langsung keluaran kecepatan dari Bab 8 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Mengarahkan percepatan normal menjauhi pusat rotasi (sentrifugal) atau melupakan bahwa α₂ = 0 tetap menghasilkan a_A^n ≠ 0.</p>
+  <h4>Tujuan</h4><p>Menyiapkan bidang gambar kecepatan terpisah dengan titik asal nol O_v.</p>
+  <h4>Poin bahasan</h4><p>Memilih skala gambar kecepatan agar poligon mudah dibaca dan akurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala s_v (m/s per mm); seluruh vektor absolut selalu berawal dari O_v.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur panjang v_A = a * omega_2, lalu pilih skala sehingga panjang panah v_A sekitar 40-60 mm di kertas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk v_A = 0,80 m/s, skala 1 mm = 0,02 m/s menghasilkan panjang vektor 40 mm. Latihan: berapa panjang garis v_B = 0,765 m/s pada skala yang sama? (kunci: 38,25 mm).</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan poligon 4-bar; bukan mengulang aturan segitiga umum Buku 47.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat konstruksi poligon Bab 7B-7E. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Persamaan percepatan relatif dan konstruksi poligon percepatan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada persamaan percepatan relatif dan konstruksi poligon percepatan.</p>
+  <summary><h3>B. Konstruksi Vektor v_B dari Persamaan v_B = v_A + v_B/A</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan titik b di poligon melalui perpotongan dua garis arah tegak lurus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun poligon percepatan tertutup dari persamaan vektor empat komponen untuk menemukan titik percepatan b'.</p>
-  <h4>Poin bahasan</h4><p>Persamaan vektor: a_B^n + a_B^t = a_A^n + a_A^t + a_{B/A}^n + a_{B/A}^t; pemetaan dari kutub nol O_a; dua jalur vektor bertemu di satu titik b' (empat besaran diketahui, dua magnitudo tangensial dicari).</p>
-  <h4>Definisi &amp; notasi</h4><p>O_a → a' (a_A) → x (a_{B/A}^n) → b' (a_{B/A}^t); O_a → y (a_B^n) → b' (a_B^t).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pilih kutub O_a dan skala k_a (mis. 1 mm = 0,2 m/s²). 2. Lukis a_A^n dan a_A^t dari O_a menuju a'. 3. Dari a', lukis vektor a_{B/A}^n searah B→A, lalu tarik garis aksi a_{B/A}^t ⊥ AB. 4. Dari O_a, lukis vektor a_B^n searah B→O₄, lalu tarik garis aksi a_B^t ⊥ O₄B. 5. Perpotongan kedua garis tangensial memberi titik b' (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila vektor O_a–b' terukur sepanjang 45 mm dengan skala 1 mm = 0,2 m/s², maka besar percepatan total pin B adalah a_B = 9,0 m/s². Komponen tangensial terbaca dari segmen y–b'. Latihan: gambar urutan penjumlahan vektor apabila ω₂ mengalami perlambatan α₂ = −5 rad/s².</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk mekanisme empat batang murni dengan sendi putar (tanpa slider).</p>
-  <h4>Keterkaitan</h4><p>Menjadi prosedur puncak analisis kinematika grafis (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mencampurkan vektor kecepatan ke dalam skala poligon percepatan atau lupa menambahkan vektor a_{B/A}^n sebelum menarik garis aksi tangensial.</p>
+  <h4>Tujuan</h4><p>Menemukan titik b di poligon melalui perpotongan dua garis arah tegak lurus.</p>
+  <h4>Poin bahasan</h4><p>Menentukan besar |v_B| dan |v_B/A| secara grafis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Arah v_B tegak lurus O4-B; arah v_B/A tegak lurus A-B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik garis melalui ujung a sejajar arah v_B/A, tarik garis melalui O_v sejajar arah v_B; titik potongnya adalah b.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan th2 = 90 deg, panjang O_v-b memberi |v_B| = 0,765 m/s. Latihan: ke arah mana vektor v_B/A menunjuk pada poligon? (kunci: dari titik a menuju titik b).</p>
+  <h4>Batas Cakupan</h4><p>Presisi grafis tipikal 1-2% dibanding hitungan analitik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metode instant center Bab 5. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>C. Menghitung percepatan sudut α₃ dan α₄ serta arahnya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada menghitung percepatan sudut α₃ dan α₄ serta arahnya.</p>
+  <summary><h3>C. Menentukan Kecepatan Sudut omega_3 dan omega_4 dari Poligon</h3></summary>
+  <p><strong>Catatan:</strong> Mengekstrak besar dan arah putar coupler serta rocker langsung dari panah poligon.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan besar dan arah percepatan sudut coupler α₃ serta pengayun α₄ dari komponen tangensial hasil poligon.</p>
-  <h4>Poin bahasan</h4><p>Rumus α₃ = |a_{B/A}^t| / L₃ dan α₄ = |a_B^t| / L₄; pemindahan arah panah vektor x→b' ke titik B relatif terhadap A untuk membaca arah α₃; pemindahan y→b' ke titik B relatif terhadap O₄ untuk α₄.</p>
-  <h4>Definisi &amp; notasi</h4><p>α₃ = a_{B/A}^t / L₃ (rad/s²); α₄ = a_B^t / L₄ (rad/s²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ukur panjang segmen a_{B/A}^t (x–b') dan a_B^t (y–b') lalu kalikan skala k_a. 2. Bagi dengan panjang L₃ dan L₄ dalam meter. 3. Amati arah putar vektor tangensial relatif terhadap pusat rotasinya untuk memberi tanda CCW (+) atau CW (−) (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika terukur a_B^t = 3,2 m/s² (arah ke bawah-kanan di B) dan L₄ = 0,16 m, maka α₄ = 3,2 / 0,16 = 20 rad/s². Bandingkan arah α₄ dengan arah ω₄ untuk mengetahui apakah pengayun sedang dipercepat atau diperlambat. Latihan: hitung α₃ bila a_{B/A}^t = 1,5 m/s² dan L₃ = 0,25 m.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan gaya inersia dan torsi penggerak (T = Iα) dilanjutkan di Buku 56.</p>
-  <h4>Keterkaitan</h4><p>Input langsung untuk analisis beban dinamik dan pemilihan motor penggerak (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Membagi percepatan total |O_a–b'| dengan L₄ alih-alih hanya komponen tangensialnya |y–b'|.</p>
+  <h4>Tujuan</h4><p>Mengekstrak besar dan arah putar coupler serta rocker langsung dari panah poligon.</p>
+  <h4>Poin bahasan</h4><p>Menghitung omega_3 = |v_B/A| / b dan omega_4 = |v_B| / c.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda putar ditentukan dengan membayangkan panah v_B/A dipasang di titik B mengelilingi A.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu konversi kembali panjang garis milimeter ke m/s dengan skala s_v sebelum membagi panjang batang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: |v_B| = 0,765 m/s dan c = 0,15 m memberi omega_4 = 5,10 rad/s CCW. Latihan: bila arah panah v_B ke kiri bawah pada O4-B miring kuadran II, ke arah mana rocker berputar? (kunci: CCW).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku pada satu konfigurasi sudut.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan silang visual terhadap hasil analitik Bab 8. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>D. Bayangan percepatan (acceleration image) untuk titik coupler P</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada bayangan percepatan (acceleration image) untuk titik coupler p.</p>
+  <summary><h3>D. Velocity Image (Bayangan Segitiga Kecepatan Coupler)</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan kecepatan titik coupler P dengan menggambar segitiga sebangun a-b-p.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menentukan percepatan absolut titik penggarap P pada coupler segitiga ABP melalui segitiga sebangun a'-p'-b' pada poligon percepatan.</p>
-  <h4>Poin bahasan</h4><p>Sifat kesebangunan Δa'p'b' ~ ΔAPB (diputar sebesar sudut tan⁻¹(α₃/ω₃²) dari orientasi fisik) sehingga vektor O_a→p' langsung mewakili percepatan total titik P.</p>
-  <h4>Definisi &amp; notasi</h4><p>|a_{P/A}| / |a_{B/A}| = |AP| / |AB|; orientasi siklik a'→p'→b' sama dengan A→P→B.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hubungkan titik a' dan b' langsung dengan satu garis lurus (mengabaikan titik antara x). 2. Bangun segitiga Δa'p'b' yang sebangun dan berorientasi sama dengan ΔAPB menggunakan rasio sisi AP/AB dan BP/AB. 3. Tarik vektor dari O_a ke p' dan kalikan panjangnya dengan skala k_a (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila |a'b'| = 40 mm dan titik P adalah titik tengah batang AB (AP = BP = AB/2), maka p' berada tepat di titik tengah segmen garis lurus a'b'. Panjang O_a–p' × k_a memberi percepatan total titik tengah P. Latihan: jelaskan mengapa segitiga bayangan percepatan tidak boleh dibangun dari titik x (hanya ujung a' dan b').</p>
-  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk titik kaku pada tautan yang sama.</p>
-  <h4>Keterkaitan</h4><p>Pasangan langsung dari velocity image Subbab 8.C (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Membangun bayangan percepatan pada titik x–b' alih-alih pada garis total percepatan relatif a'–b'.</p>
+  <h4>Tujuan</h4><p>Menemukan kecepatan titik coupler P dengan menggambar segitiga sebangun a-b-p.</p>
+  <h4>Poin bahasan</h4><p>Menghemat waktu konstruksi vektor ganda untuk titik di luar garis AB.</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga a-b-p pada poligon sebangun dan searah orientasi huruf dengan segitiga A-B-P pada gambar mekanisme.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik dua busur proporsional dari titik a dan b untuk mendapatkan p; kecepatan absolut adalah garis O_v-p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika titik P berada tepat di tengah AB, maka p tepat di tengah ruas garis a-b pada poligon. Latihan: apakah rasio panjang ap/ab selalu sama dengan AP/AB? (kunci: ya, selalu sebangun).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk titik yang kaku menempel pada coupler yang sama.</p>
+  <h4>Keterkaitan</h4><p>Teknik grafis klasik yang sangat cepat. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Cek percepatan besar di sekitar dead center dan risiko beban kejut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada cek percepatan besar di sekitar dead center dan risiko beban kejut.</p>
+  <summary><h3>E. Verifikasi Silang Poligon terhadap Instant Center</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan hasil |v_B| dan |omega_4| dari poligon melawan metode I_24 Bab 5.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali mengapa percepatan ekstrem sering muncul saat kecepatan mendekati nol serta dampaknya terhadap desain kekuatan mekanisme.</p>
-  <h4>Poin bahasan</h4><p>Meskipun v_B = 0 di titik mati, komponen a_{B/A}^n tidak nol sehingga menghasilkan percepatan balik tinggi a_B^t; pengaruhnya pada gaya inersia F = m·a saat putaran tinggi (ω² membesar kuadratis); prinsip pengurangan massa coupler.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena a^n ∝ ω², menggandakan rpm motor melipatgandakan percepatan dan beban inersia sebesar 4 kali.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Buat poligon percepatan khusus pada kedua posisi ekstrem (dead center) dan pada posisi γ_min. 2. Identifikasi nilai percepatan sudut maksimum |α₄|_max. 3. Kurangi massa ujung coupler atau gunakan paduan aluminium/komposit pada mesin berkecepatan tinggi (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan kecepatan motor dari 300 rpm ke 600 rpm menaikkan a_A^n dari 79 m/s² menjadi 316 m/s² (4 kali lipat) untuk L₂ = 0,08 m. Latihan: hitung kenaikan gaya inersia bila massa coupler 0,5 kg dan percepatan naik dari 40 m/s² menjadi 160 m/s².</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan fatik baut dan rangka mesin berada di Buku 56.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan hasil kinematika dengan batas operasional nyata Teknik Mesin (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan pemeriksaan percepatan pada kecepatan tinggi karena mengira percepatan nol saat pengayun berhenti sesaat di ujung ayunan.</p>
+  <h4>Tujuan</h4><p>Membandingkan hasil |v_B| dan |omega_4| dari poligon melawan metode I_24 Bab 5.</p>
+  <h4>Poin bahasan</h4><p>Menjamin bebas galat arah atau skala pada gambar manual.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih maksimum yang diterima antara grafis dan instant center ~2%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika selisih > 5%, periksa ulang arah tegak lurus garis O4-B dan AB.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kedua metode pada kasus acuan wajib menghasilkan |v_B| sekitar 0,765 m/s. Latihan: sebutkan satu keunggulan poligon dibanding I_24 ketika I_24 sangat jauh keluar kertas (kunci: poligon tetap kompak di atas kertas).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Transisi menuju solusi kecepatan analitik Bab 8. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Sintesis Tiga Titik Presisi Tingkat Pengantar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengulas sintesis kinematik grafis tingkat pengantar untuk merancang mekanisme empat batang agar suatu titik coupler atau batang penghubung melewati tiga posisi presisi yang ditentukan (motion generation &amp; path generation).</p>
+<summary><h2>Bab 8: Analisis Kecepatan Analitik Empat Batang</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan rumus tertutup omega_3 dan omega_4 langsung dari turunan persamaan loop Freudenstein.</p>
   <details>
-  <summary><h3>A. Pengantar tiga jenis sintesis: fungsi, lintasan, dan gerak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengantar tiga jenis sintesis: fungsi, lintasan, dan gerak.</p>
+  <summary><h3>A. Rumus Tertutup Kecepatan Sudut omega_3 dan omega_4</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung omega_3 dan omega_4 tepat tanpa konstruksi gambar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan tujuan desain function generation, path generation, dan motion generation pada mekanisme empat batang.</p>
-  <h4>Poin bahasan</h4><p>Function generation (korelasi sudut θ₄ = f(θ₂)); path generation (titik coupler P melewati lintasan C₁→C₂→C₃ tanpa peduli orientasi batang); motion generation (batang coupler lengkap melewati posisi dan orientasi P₁, P₂, P₃).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga kelas sintesis: FG (θ₂→θ₄), PG (P_i), MG (P_i + orientasi θ₃_i).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kebutuhan fungsional dari spesifikasi mesin (hanya sudut, hanya lintasan titik, atau lintasan + sudut benda). 2. Tetapkan jumlah posisi presisi (2 atau 3 titik untuk tingkat pengantar). 3. Pilih prosedur grafis yang sesuai (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme pemindah kotak yang harus mengambil kotak mendatar di P₁, mengangkat di P₂, dan meletakkan miring 45° di P₃ adalah masalah motion generation. Latihan: klasifikasikan mekanisme pengayun kipas angin dan mekanisme pencetak stempel ke dalam FG/PG/MG.</p>
-  <h4>Batas Cakupan</h4><p>Optimasi sintesis 4–5 titik presisi (teori Burmester penuh) berada di luar cakupan pengantar ini.</p>
-  <h4>Keterkaitan</h4><p>Memberi kerangka kerja sebelum konstruksi lingkaran tiga titik pada Subbab 10.B–10.D (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mencoba merancang motion generation menggunakan metode path generation sehingga benda yang dipindahkan terbalik orientasinya.</p>
+  <h4>Tujuan</h4><p>Menghitung omega_3 dan omega_4 tepat tanpa konstruksi gambar.</p>
+  <h4>Poin bahasan</h4><p>Menerapkan rumus Norton untuk kecepatan sudut coupler dan rocker.</p>
+  <h4>Definisi &amp; notasi</h4><p>omega_3 = (a omega_2 / b) sin(th4 - th2) / sin(th3 - th4); omega_4 = (a omega_2 / c) sin(th2 - th3) / sin(th4 - th3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan th3 dan th4 sudah dihitung dari cabang yang sama (open atau crossed) di Bab 6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan th2=90, th3=17,09, th4=105,35 deg dan omega_2=10 rad/s memberi omega_3 = -0,963 rad/s (CW) dan omega_4 = +5,100 rad/s (CCW). Latihan: berapa omega_3 jika omega_2 dibalik menjadi -10 rad/s? (kunci: +0,963 rad/s CCW).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk input theta_2.</p>
+  <h4>Keterkaitan</h4><p>Dasar penurunan percepatan Bab 9. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>B. Konstruksi pusat lingkaran tetap dari tiga posisi titik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada konstruksi pusat lingkaran tetap dari tiga posisi titik.</p>
+  <summary><h3>B. Menghitung Komponen Vektor Kecepatan v_A, v_B, dan v_P</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi omega_2, omega_3, dan omega_4 ke komponen (v_x, v_y) absolut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menemukan pusat tumpuan tetap O₂ (atau O₄) menggunakan perpotongan garis sumbu tegak lurus (perpendicular bisector) dari tiga posisi sendi.</p>
-  <h4>Poin bahasan</h4><p>Geometri dasar lingkaran melalui tiga titik tidak kolinear A₁, A₂, A₃: pusat O₂ adalah perpotongan bisektor tegak lurus segmen A₁A₂ dan A₂A₃; pengecekan jari-jari O₂A₁ = O₂A₂ = O₂A₃.</p>
-  <h4>Definisi &amp; notasi</h4><p>O₂ = bisector(A₁A₂) ∩ bisector(A₂A₃); panjang engkol L₂ = |O₂A₁|.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Plot ketiga posisi presisi titik sendi A₁, A₂, A₃. 2. Gambar garis hubung A₁A₂ lalu buat garis sumbu tegak lurus di titik tengahnya. 3. Ulangi untuk A₂A₃. 4. Perpotongan kedua bisektor adalah pusat tetap O₂; verifikasi jarak ke A₁, A₂, dan A₃ sama panjang (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga titik A₁=(0, 100), A₂=(100, 100), A₃=(100, 0) mm memiliki bisektor A₁A₂ di garis x = 50 dan bisektor A₂A₃ di garis y = 50, sehingga pusat tetap O₂ = (50, 50) mm dan jari-jari L₂ = √(50² + 50²) = 70,71 mm. Latihan: temukan O₂ untuk A₁=(0,0), A₂=(80,40), A₃=(120,0) mm.</p>
-  <h4>Batas Cakupan</h4><p>Jika ketiga titik kolinear (segaris lurus), kedua bisektor sejajar dan pusat tetap jatuh di tak hingga (butuh slider, bukan engsel).</p>
-  <h4>Keterkaitan</h4><p>Inti geometris sintesis tiga posisi pada Subbab 10.C (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar garis bisektor miring atau tidak melewati titik tengah segmen sehingga panjang tautan berubah di tiap posisi.</p>
+  <h4>Tujuan</h4><p>Mengonversi omega_2, omega_3, dan omega_4 ke komponen (v_x, v_y) absolut.</p>
+  <h4>Poin bahasan</h4><p>Mendapatkan kecepatan linear titik-titik engsel dan titik coupler.</p>
+  <h4>Definisi &amp; notasi</h4><p>v_A = a omega_2 (-sin th2 i + cos th2 j); v_B = c omega_4 (-sin th4 i + cos th4 j).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung v_P = v_A + p omega_3 (-sin(th3+alpha3) i + cos(th3+alpha3) j).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan, |v_A| = 0,800 m/s dan |v_B| = 0,765 m/s. Latihan: bila alpha_2 = 0 dan crank di th2 = 90 deg berputar CCW, ke arah mana vektor v_A menunjuk? (kunci: tepat ke kiri -X).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis gaya dinamis.</p>
+  <h4>Keterkaitan</h4><p>Siap diteruskan ke tabel komputasi Bab 17. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>C. Sintesis motion generation tiga posisi (dua pasang sendi)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis motion generation tiga posisi (dua pasang sendi).</p>
+  <summary><h3>C. Deteksi Posisi Nol Kecepatan Rocker (omega_4 = 0)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa omega_4 = 0 terjadi tepat saat sin(th2 - th3) = 0.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang mekanisme empat batang lengkap (L₁, L₂, L₃, L₄) agar batang coupler bergerak tepat melalui tiga posisi dan orientasi benda C₁D₁, C₂D₂, C₃D₃.</p>
-  <h4>Poin bahasan</h4><p>Memilih dua titik tetap A dan B pada benda (coupler) sehingga membentuk A₁A₂A₃ dan B₁B₂B₃; mencari O₂ dari bisektor A₁–A₂–A₃ dan O₄ dari bisektor B₁–B₂–B₃; merakit empat batang O₂–A₁–B₁–O₄.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga posisi segmen CD pada coupler ⇒ dua pusat tetap O₂, O₄ dan empat panjang tautan |O₂O₄|, |O₂A₁|, |A₁B₁|, |O₄B₁|.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar benda tegar pada posisi 1, 2, dan 3 dengan dua titik acuan A dan B yang konsisten di tiap posisi. 2. Gunakan konstruksi Subbab 10.B pada A₁, A₂, A₃ untuk mendapat O₂. 3. Ulangi pada B₁, B₂, B₃ untuk mendapat O₄. 4. Ukur panjang L₁ = O₂O₄, L₂ = O₂A₁, L₃ = A₁B₁, dan L₄ = O₄B₁ (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah diperoleh O₂, O₄, A₁, B₁, ukur keempat sisi; pastikan tidak ada benturan ruang bebas pada tata letak mesin. Latihan: sketsa tiga posisi tutup kotak berukuran 100 mm yang diangkat dari posisi mendatar (0°), miring (45°), hingga tegak (90°).</p>
-  <h4>Batas Cakupan</h4><p>Solusi ini tidak otomatis menjamin urutan lintasan (order defect) maupun bebas cabang flip (branch defect).</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan Subbab 10.B dengan verifikasi kelayakan Subbab 10.E (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Melupakan pengecekan apakah ketiga posisi tercapai pada cabang perakitan yang sama (open vs crossed).</p>
+  <h4>Tujuan</h4><p>Membuktikan bahwa omega_4 = 0 terjadi tepat saat sin(th2 - th3) = 0.</p>
+  <h4>Poin bahasan</h4><p>Menghubungkan syarat analitik dengan posisi ekstrem Bab 3C.</p>
+  <h4>Definisi &amp; notasi</h4><p>th2 - th3 = 0 atau 180 derajat (crank dan coupler segaris).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa tanda omega_4 sebelum dan sesudah melewati titik mati; tandanya selalu berbalik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada titik balik ayunan rocker, kecepatan sesaat B tepat nol sehingga energi kinetik rocker nol. Latihan: apakah percepatan B juga nol saat omega_4 = 0? (kunci: tidak, justru mendekati puncak!).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas torsi kejut.</p>
+  <h4>Keterkaitan</h4><p>Konfirmasi analitik dari Bab 3. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>D. Sintesis dua kedudukan pengayun (metode grafis sederhana)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis dua kedudukan pengayun (metode grafis sederhana).</p>
+  <summary><h3>D. Deteksi Posisi Singularitas Penyebut sin(th3 - th4) = 0</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari pembagian nol saat coupler dan rocker segaris (toggle).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang mekanisme crank-rocker untuk menggerakkan pengayun L₄ tepat di antara dua sudut ekstrem B₁ dan B₂ yang diminta.</p>
-  <h4>Poin bahasan</h4><p>Memilih panjang pengayun L₄ dan sudut ayun Ψ untuk menentukan B₁ dan B₂; memilih titik O₂ pada perpanjangan garis B₁B₂ (untuk rasio waktu Q = 1 / sentris) atau di luar garis B₁B₂ (untuk Q ≠ 1); rumus L₂ = (O₂B₁ − O₂B₂)/2 dan L₃ = (O₂B₁ + O₂B₂)/2.</p>
-  <h4>Definisi &amp; notasi</h4><p>L₂ = |O₂B₁ − O₂B₂| / 2; L₃ = (O₂B₁ + O₂B₂) / 2; syarat Q = 1 saat O₂ kolinear dengan B₁ dan B₂.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan O₄, panjang L₄, dan sudut ayun Ψ untuk memplot B₁ dan B₂. 2. Pilih titik O₂ di garis B₁B₂ untuk Q = 1 (sentris). 3. Ukur jarak d₁ = |O₂B₁| dan d₂ = |O₂B₂| (dengan d₁ lebih dari d₂). 4. Hitung L₂ = (d₁ − d₂)/2 dan L₃ = (d₁ + d₂)/2. 5. Periksa Grashof dan γ_min (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: diketahui d₁ = 260 mm dan d₂ = 140 mm pada garis B₁B₂. Maka engkol L₂ = (260 − 140)/2 = 60 mm dan penghubung L₃ = (260 + 140)/2 = 200 mm. Cek: d₁ = 200 + 60 = 260 (extended) dan d₂ = 200 − 60 = 140 (folded). Latihan: uji Grashof dan γ_min bila L₁ = 200 mm dan L₄ = 100 mm.</p>
-  <h4>Batas Cakupan</h4><p>Untuk quick-return Q ≠ 1, penempatan O₂ di luar garis B₁B₂ diulas di Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menjadi prosedur paling cepat dalam merancang penggerak pengayun produksi (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menukar rumus L₂ dan L₃ sehingga engkol menjadi jauh lebih panjang daripada coupler.</p>
+  <h4>Tujuan</h4><p>Menghindari pembagian nol saat coupler dan rocker segaris (toggle).</p>
+  <h4>Poin bahasan</h4><p>Memahami bahaya mekanis sudut transmisi gamma = 0 atau 180 derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyebut kedua rumus kecepatan adalah +-sin(th3 - th4) = +-sin(gamma).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Semakin kecil sin(gamma), semakin besar lonjakan omega_3 dan omega_4 serta risiko macet.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada gamma = 50,48 derajat, sin(gamma) = 0,771 (sangat stabil dan jauh dari nol). Latihan: berapa nilai sin(gamma) jika gamma turun ke 10 derajat? (kunci: 0,174, lonjakan hampir 6x).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi kinematik.</p>
+  <h4>Keterkaitan</h4><p>Mengikat erat Bab 3 dan Bab 8. Sumber: Norton (2020), ed. ke-6, Bab 6.</p>
   </details>
   <details>
-  <summary><h3>E. Pemeriksaan cacat hasil sintesis: branch, order, dan γ_min</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemeriksaan cacat hasil sintesis: branch, order, dan γ_min.</p>
+  <summary><h3>E. Ringkasan Perbandingan Instant Center, Poligon, dan Analitik</h3></summary>
+  <p><strong>Catatan:</strong> Panduan memilih metode tercepat dan paling akurat sesuai situasi kerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi mekanisme hasil sintesis tiga posisi terhadap tiga cacat klasik sebelum berlanjut ke pembuatan prototipe.</p>
-  <h4>Poin bahasan</h4><p>Branch defect (posisi 1–3 berada di cabang open/crossed yang berbeda sehingga tidak bisa dijangkau kontinu); order defect (urutan tercapai 1→3→2 alih-alih 1→2→3); Grashof defect &amp; sudut transmisi rendah (γ_min ≤ 35°).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiga cek wajib pasca-sintesis: (1) satu cabang, (2) urutan 1–2–3 benar, (3) γ_min ≥ 40°.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Uji pergerakan mekanisme hasil sintesis melewati posisi 1, 2, dan 3 secara berurutan (kertas/model karton atau simulasi CAD). 2. Periksa tanda sudut transmisi pada ketiga posisi. 3. Jika terjadi cacat cabang/urutan, geser lokasi pemilihan titik A atau B pada benda lalu ulangi konstruksi (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: hasil sintesis tutup kotak yang melewati posisi 1 dan 3 dengan lancar tetapi macet di posisi 2 menandakan branch defect; menggeser titik pasang B sejauh 20 mm sering kali menyelesaikannya tanpa mengubah syarat lintasan. Latihan: buat daftar perubahan sederhana jika γ_min pada posisi 3 hanya 22°.</p>
-  <h4>Batas Cakupan</h4><p>Algoritma optimasi numerik untuk menghindari ketiga cacat berada pada domain perangkat lunak Buku 58.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 sebagai standar verifikasi desain (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Langsung memproduksi pelat baja hasil konstruksi bisektor tanpa mengecek apakah mekanisme benar-benar mampu bergerak kontinu dari posisi 1 ke 3.</p>
+  <h4>Tujuan</h4><p>Panduan memilih metode tercepat dan paling akurat sesuai situasi kerja.</p>
+  <h4>Poin bahasan</h4><p>Mengambil keputusan metodologi analisis yang tepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Instant center (titik tunggal cepat); poligon (intuisi visual); analitik (360 derajat di komputer).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan analitik untuk desain akhir dan poligon/IC untuk cek cepat di lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memeriksa satu posisi wiper di bengkel cukup memakai instant center, sedangkan profil torsi mesin 360 derajat wajib memakai analitik. Latihan: metode mana yang paling kebal galat skala gambar? (kunci: metode analitik).</p>
+  <h4>Batas Cakupan</h4><p>Menutup seluruh topik kecepatan.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke percepatan Bab 9. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Kurva Titik Penghubung (Coupler Curve) dan Bentuk Khasnya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengeksplorasi ragam lintasan unik yang dapat digambar oleh titik P pada batang penghubung (coupler) tanpa perlu sistem kontrol elektronik kompleks, termasuk kurva lurus pendekatan, kurva D, dan lintasan berbentuk angka delapan.</p>
+<summary><h2>Bab 9: Analisis Percepatan Analitik Empat Batang</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan percepatan sudut alpha_3 dan alpha_4 dari turunan waktu kedua persamaan loop serta menyelesaikan sistem 2x2.</p>
   <details>
-  <summary><h3>A. Karakteristik geometris coupler curve derajat enam</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada karakteristik geometris coupler curve derajat enam.</p>
+  <summary><h3>A. Menurunkan Sistem Linear 2x2 untuk alpha_3 dan alpha_4</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa percepatan sudut tetap linear setelah omega diketahui.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami sifat dasar kurva titik penghubung sebagai kurva aljabar tertutup berderajat enam pada mekanisme empat batang Grashof.</p>
-  <h4>Poin bahasan</h4><p>Setiap titik P yang melekat kaku pada coupler L₃ membentuk lintasan unik bergantung pada lokasi (r_P, δ) relatif terhadap AB; variasi bentuk meliputi oval, ginjal, bulan sabit, huruf D, angka delapan, dan garis lurus mendekati rata; simetri kurva saat L₃ = L₄ dan BP = L₃.</p>
-  <h4>Definisi &amp; notasi</h4><p>Parameter titik coupler: jarak AP = r_P (mm) dan sudut orientasi tetap δ terhadap garis AB (°).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan satu pasangan dimensi L₁–L₄ yang lolos uji Grashof dan γ_min. 2. Plot titik P untuk minimal 12 posisi sudut engkol θ₂ (tiap 30°). 3. Hubungkan berurutan dengan kurva halus untuk memeriksa kelengkungan dan kecepatan sepanjang lintasan (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memindahkan titik P menjauhi sendi A menuju perpanjangan batang AB mengubah lintasan dari lingkaran (di A) menjadi kurva oval memanjang lalu melengkung seperti ginjal. Latihan: sketsa perbandingan lintasan saat P berada di titik A, titik tengah AB, dan titik B.</p>
-  <h4>Batas Cakupan</h4><p>Persamaan aljabar implisit derajat enam (polinomial orde 6) tidak diturunkan secara penuh di buku pengantar ini.</p>
-  <h4>Keterkaitan</h4><p>Memperluas pemahaman gerak coupler dari Bab 7.C dan Bab 8.C (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kurva coupler hanya berbentuk lingkaran atau elips sederhana seperti pada titik A dan B.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa percepatan sudut tetap linear setelah omega diketahui.</p>
+  <h4>Poin bahasan</h4><p>Menyusun koefisien matriks A, B, C, D, E, F pada persamaan Norton.</p>
+  <h4>Definisi &amp; notasi</h4><p>A alpha_3 + B alpha_4 = C_x dan D alpha_3 + E alpha_4 = F_y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Semua suku omega_2^2, omega_3^2, omega_4^2, dan alpha_2 masuk ke ruas kanan (diketahui).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: persamaan percepatan tetap berbentuk linear 2x2 yang bisa diselesaikan langsung dengan aturan Cramer dari Buku 47 Bab 16E. Latihan: variabel mana yang sudah harus diketahui sebelum menghitung alpha_3 dan alpha_4? (kunci: th3, th4, w3, w4).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk rantai 4-bar kaku.</p>
+  <h4>Keterkaitan</h4><p>Lanjutan langsung Bab 8. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
   <details>
-  <summary><h3>B. Mekanisme mendekati garis lurus: Watt, Roberts, dan Chebyshev</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme mendekati garis lurus: watt, roberts, dan chebyshev.</p>
+  <summary><h3>B. Koefisien Tertutup Norton (A sampai F) untuk Percepatan 4-Bar</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan ekspresi lengkap A = c sin th4, B = b sin th3, dan suku sentripetal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi tiga proporsi klasik mekanisme empat batang yang menghasilkan segmen lintasan coupler hampir lurus untuk gerak linier hemat biaya.</p>
-  <h4>Poin bahasan</h4><p>Mekanisme Watt (titik tengah coupler antara dua pengayun sama panjang); Roberts (L₁:L₂:L₃:L₄ dengan titik P di puncak segitiga sama kaki); Chebyshev (rasio klasik 2 : 2,5 : 1 : 2,5 untuk lintasan datar panjang); penyimpangan kelurusan (straightness error).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio Chebyshev standar: L₁ = 2,0; L₂ = L₄ = 2,5; L₃ = 1,0 (titik P di tengah L₃).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pilih jenis mekanisme sesuai kebutuhan rasio panjang langkah lurus terhadap ukuran rangka. 2. Terapkan rasio standar (mis. Chebyshev). 3. Ukur deviasi maksimum Δy dari garis lurus ideal sepanjang rentang kerja yang diinginkan (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Chebyshev dengan skala 100 mm (L₁=200, L₂=L₄=250, L₃=100 mm), titik tengah P coupler bergerak hampir lurus sejauh ~200 mm dengan deviasi vertikal kurang dari beberapa milimeter. Latihan: bandingkan keunggulan ruang pasang antara mekanisme Watt dan Chebyshev pada rangka kompak.</p>
-  <h4>Batas Cakupan</h4><p>Mekanisme garis lurus eksak seperti Peaucellier-Lipkin (8 batang) hanya disebut sebagai perbandingan.</p>
-  <h4>Keterkaitan</h4><p>Mendukung topik aplikasi mesin penggiling dan pemindah linier pada Bab 19 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Mengharapkan seluruh putaran 360° membentuk garis lurus sempurna padahal kelurusan hanya berlaku pada satu segmen kerja tertentu.</p>
+  <h4>Tujuan</h4><p>Menuliskan ekspresi lengkap A = c sin th4, B = b sin th3, dan suku sentripetal.</p>
+  <h4>Poin bahasan</h4><p>Menghitung alpha_3 dan alpha_4 menggunakan rumus tertutup.</p>
+  <h4>Definisi &amp; notasi</h4><p>alpha_3 = (C D - A F)/(A E - B D); alpha_4 = (C E - B F)/(A E - B D).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh sudut dalam radian saat dievaluasi di komputer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: saat input berputar konstan (alpha_2 = 0), suku percepatan tangensial crank hilang namun suku -a omega_2^2 tetap ada. Latihan: apakah alpha_3 dan alpha_4 otomatis nol bila alpha_2 = 0? (kunci: tidak pernah, karena omega_2^2 memicu percepatan sentripetal).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas poligon percepatan grafis (dibahas pada Bab 10).</p>
+  <h4>Keterkaitan</h4><p>Inti komputasi percepatan 4-bar. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
   <details>
-  <summary><h3>C. Kurva berbentuk huruf D dan mekanisme dwell sementara</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kurva berbentuk huruf d dan mekanisme dwell sementara.</p>
+  <summary><h3>C. Menghitung Percepatan Linear Titik A, B, dan Pusat Massa G</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi alpha_3 dan alpha_4 ke percepatan absolut (a_x, a_y).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memanfaatkan segmen busur lingkaran hampir sempurna pada coupler curve untuk menghasilkan jeda diam sesaat (dwell) pada pengayun sekunder.</p>
-  <h4>Poin bahasan</h4><p>Konsep coupler curve tipe D yang memiliki satu sisi hampir lurus atau hampir berbentuk busur lingkaran dengan pusat O_d; bila batang penyambung kelima sepanjang jari-jari busur tersebut dipasang, keluaran akan diam hampir sempurna selama segmen itu dilalui.</p>
-  <h4>Definisi &amp; notasi</h4><p>Deviasi dwell Δθ_out ≤ 0,5°–1° sepanjang sudut putar engkol dwell Δθ₂.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Cari segmen busur lingkaran atau garis lurus pada kurva coupler (contoh: dari atlas Hrones-Nelson). 2. Tentukan pusat kelengkungan busur tersebut. 3. Hubungkan tautan keluaran tambahan yang berpusat di titik kelengkungan itu untuk menghasilkan mekanisme 6 batang dengan dwell (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin pengemas atau pengisi botol memakai kurva D untuk menghentikan lengan pengisi selama ~60° putaran engkol saat cairan dituangkan, lalu bergerak cepat kembali. Latihan: identifikasi perbedaan mekanisme dwell linkage terhadap mekanisme cam.</p>
-  <h4>Batas Cakupan</h4><p>Perancangan penuh rantai 6 batang dwell berada di pengantar Bab 16; optimasi cam berada di buku terpisah.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri coupler curve dengan fungsi otomasi mekanis (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap linkage dwell mampu menghasilkan diam eksak 0,000 mm seperti dwell pada cam — pada kenyataannya selalu ada riak sangat kecil.</p>
+  <h4>Tujuan</h4><p>Mengonversi alpha_3 dan alpha_4 ke percepatan absolut (a_x, a_y).</p>
+  <h4>Poin bahasan</h4><p>Menyediakan data masukan wajib bagi analisis gaya inersia dinamis.</p>
+  <h4>Definisi &amp; notasi</h4><p>a_A = -a w2^2 e_th2 + j_im a alpha2 e_th2; a_B = -c w4^2 e_th4 + j_im c alpha4 e_th4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung a_G = a_A + a_G/A untuk pusat massa coupler G.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan r = 0,08 m dan omega_2 = 10 rad/s (alpha_2 = 0), percepatan sentripetal pin A adalah 8,0 m/s^2 menuju O2. Latihan: jika omega_2 digandakan ke 20 rad/s, berapa percepatan pin A? (kunci: 32,0 m/s^2).</p>
+  <h4>Batas Cakupan</h4><p>Belum memasukkan gaya m*a dan torsi I*alpha.</p>
+  <h4>Keterkaitan</h4><p>Masukan utama bagi buku dinamika gaya lanjut. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
   <details>
-  <summary><h3>D. Titik cusp (ujung tajam) dan crunode (simpul silang)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada titik cusp (ujung tajam) dan crunode (simpul silang).</p>
+  <summary><h3>D. Validasi Silang alpha_3 dan alpha_4 dengan Beda Hingga omega</h3></summary>
+  <p><strong>Catatan:</strong> Mengecek rumus analitik Bab 9B terhadap turunan numerik omega Bab 8A.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali dua fitur geometris khas pada coupler curve: cusp (kecepatan nol sesaat) dan crunode (lintasan memotong dirinya sendiri).</p>
-  <h4>Poin bahasan</h4><p>Pada titik cusp, lintasan titik P berbalik tajam karena pada saat itu titik P berimpit tepat dengan pusat sesaat I₁₃ (sehingga v_P = 0 namun a_P ≠ 0); pada crunode, kurva angka delapan memotong satu titik dua kali dengan arah kecepatan berbeda.</p>
-  <h4>Definisi &amp; notasi</h4><p>Syarat cusp: P ≡ I₁₃ ⇒ v_P = 0; syarat crunode: dua nilai θ₂ berbeda menghasilkan koordinat (x_P, y_P) yang sama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa apakah lintasan titik P melewati titik posisi centrode tetap (I₁₃). 2. Manfaatkan titik cusp bila aplikasi menuntut ujung langkah berhenti sesaat untuk menusuk atau menjepit. 3. Waspadai lonjakan percepatan balik di dekat titik cusp (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme penggerak film proyektor klasik memakai kurva berbentuk D dengan sudut tajam di dekat posisi kait masuk agar gigi penarik masuk tegak lurus ke lubang film. Latihan: jelaskan mengapa v_P tepat nol di titik cusp menggunakan rumus v_P = ω₃ × |P–I₁₃|.</p>
-  <h4>Batas Cakupan</h4><p>Penurunan rumus kelengkungan Euler-Savary dan lingkaran Bresse tidak dibahas pada buku pengantar ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan centrode tetap (Bab 7.E) dengan bentuk kurva titik coupler (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan percepatan di titik cusp ikut bernilai nol hanya karena titik P berkecepatan sesaat nol.</p>
+  <h4>Tujuan</h4><p>Mengecek rumus analitik Bab 9B terhadap turunan numerik omega Bab 8A.</p>
+  <h4>Poin bahasan</h4><p>Menghilangkan risiko salah tanda pada suku sentripetal.</p>
+  <h4>Definisi &amp; notasi</h4><p>alpha_num = (w(t + dt) - w(t - dt)) / (2 dt) dengan dt = 1e-5 s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji minimal pada tiga sudut engkol acak (misal 45, 90, 210 derajat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila selisih relatif antara alpha_analitik dan alpha_num < 1e-4, kode percepatan lolos uji mutu. Latihan: mengapa dt terlalu kecil seperti 1e-12 s berbahaya pada komputer? (kunci: galat pembulatan floating-point).</p>
+  <h4>Batas Cakupan</h4><p>Alat verifikasi numerik.</p>
+  <h4>Keterkaitan</h4><p>Mencegah bug diam pada simulasi. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
   <details>
-  <summary><h3>E. Penggunaan atlas coupler curve (Hrones-Nelson) dalam desain awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penggunaan atlas coupler curve (hrones-nelson) dalam desain awal.</p>
+  <summary><h3>E. Evaluasi Lonjakan Percepatan pada Sudut Transmisi Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa gamma kecil tidak hanya menaikkan gaya, tetapi juga percepatan puncak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memanfaatkan katalog pola lintasan coupler yang telah dipetakan sebagai titik awal pemilihan proporsi empat batang.</p>
-  <h4>Poin bahasan</h4><p>Konsep katalog Hrones-Nelson yang memetakan kurva coupler berbagai rasio crank-rocker beserta titik-titik waktu (dash-line tiap 5° putaran engkol untuk membaca kecepatan relatif dari kerapatan tanda); penskalaan dan rotasi pola.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kerapatan titik-titik per Δθ₂ = 5° menunjukkan kecepatan: titik rapat = lambat, titik renggang = cepat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan bentuk lintasan yang diinginkan dan posisi segmen lambat/cepat. 2. Cari rasio dimensi paling mendekati pada katalog kurva. 3. Skalakan ukuran rangka L₁ agar langkah aktual sesuai kebutuhan (mm). 4. Lakukan pengecekan akhir γ_min dan ruang bebas fisik (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika kurva katalog memiliki panjang langkah horizontal 1,5 × L₂ dan kita membutuhkan langkah 120 mm, maka panjang engkol yang dipilih adalah L₂ = 120/1,5 = 80 mm. Latihan: jelaskan arti deretan garis putus-putus yang sangat rapat pada salah satu sisi kurva D.</p>
-  <h4>Batas Cakupan</h4><p>Katalog cetak klasik kini dilengkapi perangkat lunak optimasi di Buku 58.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 11 sebelum evaluasi galat metode grafis pada Bab 12 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menyalin rasio katalog tanpa memeriksa ulang apakah jarak antar-titik pada segmen kerja menghasilkan kecepatan sesuai batas aktuator.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa gamma kecil tidak hanya menaikkan gaya, tetapi juga percepatan puncak.</p>
+  <h4>Poin bahasan</h4><p>Mengevaluasi kurva |alpha_4| terhadap sudut engkol 360 derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyebut alpha_3 dan alpha_4 memuat sin(th3 - th4) = sin(gamma).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa nilai puncak absolut |alpha_4| sebagai indikator getaran rangka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menjaga gamma_min >= 50 derajat seperti pada kasus acuan menghasilkan kurva percepatan halus tanpa lonjakan tajam. Latihan: apa dampak langsung lonjakan percepatan rocker pada umur bantalan O4? (kunci: beban kejut tinggi mempercepat kelelahan bantalan).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke poligon percepatan Bab 10. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 4.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan Skala Gambar dan Ketelitian Metode Grafis</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaudit secara kuantitatif sumber-sumber galat pada metode grafis manual (skala gambar, ketebalan garis, sudut perpotongan tumpul/lancip) dan menetapkan ambang kapan perancang wajib beralih ke perhitungan analitik atau CAD.</p>
+<summary><h2>Bab 10: Diagram Percepatan Grafis (Acceleration Polygon)</h2></summary>
+<p><strong>Catatan:</strong> Mengonstruksi poligon percepatan dengan suku normal dan tangensial untuk memeriksa hasil analitik secara visual.</p>
   <details>
-  <summary><h3>A. Sumber galat geometris: ketebalan garis, pin, dan penggaris</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sumber galat geometris: ketebalan garis, pin, dan penggaris.</p>
+  <summary><h3>A. Aturan Kutub O_a dan Skala Poligon Percepatan</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan ruang gambar percepatan terpisah dari poligon kecepatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengkuantifikasi ketidakpastian pembacaan posisi, kecepatan, dan percepatan akibat keterbatasan instrumen gambar manual.</p>
-  <h4>Poin bahasan</h4><p>Ketebalan mata pensil standar (0,3–0,5 mm); paralaks pembacaan busur derajat (±0,5°); galat titik tengah lubang jangka; akumulasi galat berantai dari gambar posisi → poligon kecepatan → poligon percepatan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Δs_posisi ≈ ±0,5 mm; Δθ_baca ≈ ±0,5°; galat relatif = |nilai_grafis − nilai_eksak| / |nilai_eksak| × 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan pensil mekanik 0,3 mm runcing dan kertas stabil. 2. Hitung ketidakpastian posisi dalam satuan fisis (mm × faktor skala). 3. Perkirakan rambatan galat dari kecepatan ke percepatan (karena a^n = ω²r menggandakan galat relatif ω sebesar 2×!) (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila galat pembacaan poligon kecepatan memberi ω₃ meleset 3%, maka galat pada percepatan normal a_{B/A}^n = ω₃²L₃ menjadi sekitar 2 × 3% = 6%. Latihan: hitung galat posisi fisik (mm) jika gambar berskala 1:10 memiliki ketidakpastian tarik garis ±0,5 mm.</p>
-  <h4>Batas Cakupan</h4><p>Analisis statistik metrologi laboratorium tidak dibahas mendalam.</p>
-  <h4>Keterkaitan</h4><p>Memberikan kesadaran ketelitian sebelum membandingkan grafis vs CAD pada Bab 13 dan Bab 20 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Melaporkan hasil pembacaan penggaris manual hingga 4 angka di belakang koma (mis. 3,1428 m/s) yang melampaui ketelitian instrumen.</p>
+  <h4>Tujuan</h4><p>Menyiapkan ruang gambar percepatan terpisah dari poligon kecepatan.</p>
+  <h4>Poin bahasan</h4><p>Memilih skala gambar s_a agar seluruh vektor muat rapi di kertas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pole O_a = percepatan nol; seluruh vektor absolut berawal dari O_a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Skala s_a (m/s^2 per mm); hitung seluruh suku normal terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila |a_A| = 8,0 m/s^2, skala 1 mm = 0,2 m/s^2 memberi panah sepanjang 40 mm. Latihan: berapa panjang garis untuk percepatan 14,0 m/s^2 pada skala sama? (kunci: 70 mm).</p>
+  <h4>Batas Cakupan</h4><p>Bukan mengulang teori percepatan relatif Buku 47.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat konstruksi Subbab 10B-10E. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>B. Efek sudut perpotongan garis hampir sejajar terhadap galat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada efek sudut perpotongan garis hampir sejajar terhadap galat.</p>
+  <summary><h3>B. Konstruksi Suku Normal dan Tangensial pada a_B = a_A + a_B/A</h3></summary>
+  <p><strong>Catatan:</strong> Menggambar garis a_n(B/A) menuju A dan a_n(B) menuju O4 sebelum menarik garis tegak lurus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membuktikan secara trigonometris mengapa perpotongan garis berpotongan sudut sangat kecil (≤ 10°–15°) memperbesar galat lokasi secara drastis.</p>
-  <h4>Poin bahasan</h4><p>Hubungan pergeseran titik potong Δx terhadap kesalahan jarak sejajar ε dan sudut potong α: Δx = ε / sin α; perbandingan nilai 1/sin 90° = 1, 1/sin 30° = 2, 1/sin 10° = 5,76, dan 1/sin 2° = 28,65.</p>
-  <h4>Definisi &amp; notasi</h4><p>Δx = ε / sin α; faktor penguat galat F_amp = 1 / sin α (minimum tepat saat α = 90°).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ukur sudut lancip perpotongan dua garis bantu Kennedy atau dua garis aksi poligon kecepatan. 2. Jika α ≥ 30°, ketelitian umumnya baik (penguatan ≤ 2×). 3. Jika α ≤ 15° (penguatan ≥ 3,86×), wajib perbaiki metode atau beralih ke solusi analitik (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pergeseran garis sebesar ε = 0,5 mm pada sudut potong α = 5° menghasilkan pergeseran titik potong Δx = 0,5 / sin 5° = 5,74 mm (lebih dari 11 kali lipat!). Pada α = 60°, Δx hanya 0,58 mm. Latihan: hitung faktor penguatan galat pada sudut potong α = 3°.</p>
-  <h4>Batas Cakupan</h4><p>Kasus khusus perpotongan I₁₃ saat dua batang hampir sejajar diulas lebih lanjut di Bab 20.</p>
-  <h4>Keterkaitan</h4><p>Menjadi tolok ukur kuantitatif untuk memutuskan kapan gambar manual tidak lagi sah (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai titik potong garis hampir sejajar sebagai angka desain final hanya karena kedua garis tampak bersentuhan di kertas.</p>
+  <h4>Tujuan</h4><p>Menemukan titik b pada poligon percepatan empat batang.</p>
+  <h4>Poin bahasan</h4><p>a_n(B/A) = w3^2 * b (menuju A); a_n(B) = w4^2 * c (menuju O4).</p>
+  <h4>Definisi &amp; notasi</h4><p>Empat segmen vektor: O_a -> a -> x_n -> b <- y_n <- O_a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar vektor normal dari kedua titik pangkal, lalu tarik garis tegak lurusnya hingga berpotongan di b.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus acuan w3 = -0,963 rad/s dan b = 0,22 m memberi a_n(B/A) = 0,204 m/s^2 menuju A. Latihan: hitung a_n(B) untuk w4 = 5,10 rad/s dan c = 0,15 m (kunci: 3,90 m/s^2 menuju O4).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup mekanisme pin-slot Coriolis (Buku 49).</p>
+  <h4>Keterkaitan</h4><p>Konfirmasi visual bagi Bab 9. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>C. Kesalahan skala tidak seragam pada sumbu dan proyeksi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kesalahan skala tidak seragam pada sumbu dan proyeksi.</p>
+  <summary><h3>C. Mengekstrak alpha_3 dan alpha_4 dari Segmen Tangensial</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan besar dan tanda percepatan sudut dari panjang segmen tangensial poligon.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mencegah kesalahan fatal penggunaan skala berbeda antara panjang tautan, vektor kecepatan, dan vektor percepatan.</p>
-  <h4>Poin bahasan</h4><p>Kebolehan memakai skala berbeda antar-diagram (mis. k_L pada posisi, k_v pada kecepatan, k_a pada percepatan), tetapi kewajiban skala seragam secara isotropik (sumbu X = sumbu Y) di dalam satu diagram yang sama; bahaya mencetak PDF dengan opsi 'fit to page'.</p>
-  <h4>Definisi &amp; notasi</h4><p>k_L (m/mm) ≠ k_v (m/s per mm) diperbolehkan; tetapi k_x = k_y wajib pada setiap lembar diagram.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Cantumkan skala batang (scale bar 50 mm) secara grafis pada tiap lembar gambar agar cetak ulang tetap terukur. 2. Pastikan opsi cetak selalu 'Actual Size / 100%', bukan 'Fit to Page'. 3. Periksa rasio aspek sumbu X dan Y bila memakai plot komputer (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika gambar posisi dicetak 'Fit to Page' pada skala 93%, maka semua panjang terukur meleset 7% tanpa disadari kecuali ada garis referensi scale bar di kertas. Latihan: jelaskan mengapa sudut siku-siku pada poligon kecepatan terlihat miring bila skala sumbu X dan Y pada plot tidak sama.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas toleransi plotter dan pencetak format besar.</p>
-  <h4>Keterkaitan</h4><p>Pengaman praktis bagi latihan gambar manual pada Bab 7–10 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mengukur jarak pada gambar dari layar monitor atau hasil cetak ter-skala menggunakan penggaris fisik tanpa mengecek scale bar.</p>
+  <h4>Tujuan</h4><p>Menentukan besar dan tanda percepatan sudut dari panjang segmen tangensial poligon.</p>
+  <h4>Poin bahasan</h4><p>Menghitung alpha_3 = |a_t(B/A)| / b dan alpha_4 = |a_t(B)| / c.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda putar ditentukan dengan menempelkan panah tangensial pada titik B terhadap pusat putarnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan yang dibagi panjang batang adalah komponen tangensial saja, bukan total |a_B|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika a_t(B) = 6,0 m/s^2 searah CCW pada c = 0,15 m, maka alpha_4 = +40,0 rad/s^2 (CCW). Latihan: mengapa salah besar bila membagi |a_B| total dengan c? (kunci: mencampur suku normal w4^2 c ke dalam alpha).</p>
+  <h4>Batas Cakupan</h4><p>Presisi grafis 1-3%.</p>
+  <h4>Keterkaitan</h4><p>Alat cek cepat di ruang kuliah/bengkel. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
   <details>
-  <summary><h3>D. Validasi silang hasil grafis dengan persamaan analitik ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada validasi silang hasil grafis dengan persamaan analitik ringkas.</p>
+  <summary><h3>D. Acceleration Image (Bayangan Segitiga Percepatan Coupler)</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan percepatan titik coupler P dengan segitiga sebangun a-b-p.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan pemeriksaan cepat menggunakan hukum kosinus atau metode Instant Center untuk memvalidasi kebenaran poligon grafis.</p>
-  <h4>Poin bahasan</h4><p>Pembandingan angka ω₄ dari metode I₂₄ (Bab 6.E) terhadap poligon kecepatan (Bab 8.B); toleransi selisih wajar untuk pekerjaan grafis manual (≤ 2–3%); pengecekan panjang batang pada tiap posisi gambar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih relatif = |ω₄_IC − ω₄_poligon| / |ω₄_poligon| × 100% ≤ 3% (target grafis manual).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Selesaikan posisi dan kecepatan dengan satu metode utama (mis. poligon). 2. Lakukan uji silang cepat memakai metode kedua (mis. I₂₄). 3. Bila selisih melampaui 3–5%, periksa kembali arah garis tegak lurus, skala, dan sudut potong (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: metode poligon kecepatan memberi ω₄ = 3,42 rad/s sedangkan metode I₂₄ memberi ω₄ = 3,36 rad/s. Selisih relatifnya |3,36 − 3,42|/3,42 = 1,75% (diterima untuk grafis manual). Latihan: diagnosis kemungkinan penyebab jika hasil dua metode berbeda 25%.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan rinci perbandingan dua metode berada pada Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Menanamkan budaya verifikasi rekayasa dua metode sebelum angka dipakai merancang komponen (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan uji silang sehingga kesalahan gambar tunggal terbawa hingga ke perhitungan gaya dan ukuran poros.</p>
+  <h4>Tujuan</h4><p>Menemukan percepatan titik coupler P dengan segitiga sebangun a-b-p.</p>
+  <h4>Poin bahasan</h4><p>Menghemat waktu tanpa menghitung ulang suku normal-tangensial P terhadap A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga a-b-p sebangun dan searah huruf dengan segitiga A-B-P.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Posisi p proporsional sama seperti velocity image di Bab 7D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: titik tengah coupler G selalu menempati titik tengah garis a-b pada poligon percepatan. Latihan: apakah acceleration image juga sebangun untuk titik di luar garis AB? (kunci: ya, selama kaku pada link 3).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk satu benda kaku.</p>
+  <h4>Keterkaitan</h4><p>Teknik grafis klasik yang hemat waktu. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar periksa sebelum mempercayai hasil grafis manual</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daftar periksa sebelum mempercayai hasil grafis manual.</p>
+  <summary><h3>E. Daftar Periksa Menghindari Galat Skala Poligon</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah lima kesalahan umum gambar percepatan empat batang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun checklist ringkas untuk memverifikasi keabsahan dan konsistensi sebuah lembar kerja kinematika grafis.</p>
-  <h4>Poin bahasan</h4><p>Kelengkapan scale bar dan legenda satuan SI; kesesuaian rasio panjang tautan L₁–L₄; sudut potong garis penting ≥ 20°; uji tutup poligon; uji silang minimal satu besaran kunci.</p>
-  <h4>Definisi &amp; notasi</h4><p>Lima syarat sah grafis: skala isotropik, panjang konsisten, sudut potong memadai, panah relatif berurutan, uji silang lulus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Cek seluruh label titik dan arah panah vektor. 2. Ukur ulang panjang L₁–L₄ pada gambar posisi. 3. Tandai setiap perpotongan dengan sudut ≤ 15° sebagai titik rawan galat untuk dihitung ulang secara analitik (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lembar kerja tugas akhir untuk wiper kendaraan mencantumkan scale bar 50 mm, skala k_v = 0,02 m/s/mm, sudut potong ≥ 38°, dan uji silang ω₄ berselisih 1,2% — dinyatakan sah untuk estimasi awal. Latihan: audit gambar poligon tanpa scale bar dan temukan tiga kekurangan utamanya.</p>
-  <h4>Batas Cakupan</h4><p>Batas akhir penggunaan grafis kertas terhadap desain produksi dirangkum di Bab 20.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 12 dan menjadi transisi ke simulasi digital pada Bab 13 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan gambar kertas kasar dari sketsa bebas untuk menentukan toleransi lubang pin CNC.</p>
+  <h4>Tujuan</h4><p>Mencegah lima kesalahan umum gambar percepatan empat batang.</p>
+  <h4>Poin bahasan</h4><p>Memastikan arah normal selalu menuju engsel pangkal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek w3 dan w4 dulu; cek arah masuk a_n; cek urutan huruf a-b-p.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan mistar siku presisi dan skala besar minimal kertas A4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membalik arah panah a_n(B) menjauhi O4 langsung merusak seluruh hasil alpha_4. Latihan: apakah a_n(B/A) bergantung pada tanda positif/negatif w3? (kunci: tidak, karena w3 dikuadratkan).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke topik sintesis Bab 11-12. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Jembatan Metode Grafis menuju Simulasi Multibody (Buku 58)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan bagaimana konsep klasik empat batang dan pusat sesaat diterjemahkan ke pemodelan analitik vektor loop-closure dan perangkat lunak simulasi multibody (MBS) sebagai pengantar menuju Buku 58 tanpa mengulang isi perangkat lunak tersebut.</p>
+<summary><h2>Bab 11: Coupler Curves dan Atlas Hrones-Nelson</h2></summary>
+<p><strong>Catatan:</strong> Memanfaatkan kekayaan lintasan titik pada batang coupler (garis lurus, huruf D, oval, simpul angka 8) untuk otomatisasi.</p>
   <details>
-  <summary><h3>A. Persamaan penutup loop vektor (loop-closure) sebagai bentuk analitik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada persamaan penutup loop vektor (loop-closure) sebagai bentuk analitik.</p>
+  <summary><h3>A. Anatomi Persamaan Kurva Coupler (Derajat Enam)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa lintasan titik coupler berbentuk jauh lebih kaya daripada lingkaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan segiempat fisik empat batang O₂–A–B–O₄ menjadi persamaan vektor tertutup dua komponen skalar.</p>
-  <h4>Poin bahasan</h4><p>Representasi vektor r₂ + r₃ − r₄ − r₁ = 0; proyeksi ke sumbu X dan Y menggunakan cos θ dan sin θ; persamaan posisi non-linier yang menjadi dasar perangkat lunak kinematika.</p>
-  <h4>Definisi &amp; notasi</h4><p>L₂ cos θ₂ + L₃ cos θ₃ − L₄ cos θ₄ − L₁ = 0; L₂ sin θ₂ + L₃ sin θ₃ − L₄ sin θ₄ = 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pilih arah keliling vektor tertutup dari O₂→A→B lalu kembali O₂→O₄→B. 2. Uraikan masing-masing vektor ke komponen sumbu X dan Y. 3. Tetapkan θ₂ sebagai variabel bebas dan θ₃, θ₄ sebagai variabel yang dicari (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk θ₂ = 0°, L₂ = 50, L₃ = 180, L₄ = 120, L₁ = 200 mm, persamaan menjadi 50 + 180 cos θ₃ − 120 cos θ₄ − 200 = 0 dan 180 sin θ₃ − 120 sin θ₄ = 0, yang diselesaikan secara analitik oleh hukum kosinus. Latihan: tuliskan kedua persamaan skalar untuk posisi θ₂ = 90°.</p>
-  <h4>Batas Cakupan</h4><p>Solusi numerik Newton-Raphson dan implementasi kode penuh multibody menjadi milik Buku 58.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri grafis Bab 1–12 dengan metode komputasi modern (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mencampur tanda positif dan negatif saat menutup loop vektor sehingga persamaan X dan Y tidak seimbang.</p>
+  <h4>Tujuan</h4><p>Memahami hubungan posisi lokal (p, alpha_3) dengan bentuk lintasan.</p>
+  <h4>Poin bahasan</h4><p>Kurva coupler mekanisme empat batang adalah kurva aljabar orde 6 (tricircular sextic).</p>
+  <h4>Definisi &amp; notasi</h4><p>Variasi jarak p dan sudut alpha_3 mengubah bentuk oval menjadi lintasan D atau lurus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Plot (x_P, y_P) dari Bab 6D selama theta_2 = 0 sampai 360 derajat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: titik P pada engsel A melukis lingkaran murni, sedangkan P di tengah coupler melukis kurva lonjong halus. Latihan: berapa banyak titik potong maksimum sebuah garis lurus dengan kurva coupler 4-bar? (kunci: hingga 6 titik).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pembuktian geometri aljabar orde 6.</p>
+  <h4>Keterkaitan</h4><p>Dasar pemilihan kurva Bab 11B-11E. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Mengapa pemahaman grafis tetap wajib di era simulasi CAD</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mengapa pemahaman grafis tetap wajib di era simulasi cad.</p>
+  <summary><h3>B. Mekanisme Garis Lurus Pendekatan: Watt, Chebyshev, dan Roberts</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal tiga linkage klasik penghasil gerak hampir lurus tanpa rel geser.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan peran intuisi grafis dan pusat sesaat dalam memverifikasi serta mendiagnosis keluaran perangkat lunak CAD/MBS.</p>
-  <h4>Poin bahasan</h4><p>Bahaya garbage-in garbage-out pada simulasi (salah definisi joint, salah cabang perakitan, lonjakan numerik di dead center); kegunaan hitungan tangan cepat (Instant Center / Grashof) sebagai sanity check keluaran grafik komputer.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sanity check = membandingkan output MBS (θ₄, ω₄, γ_min) dengan 1–2 titik hitung tangan (IC dan hukum kosinus).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Jalankan model CAD/MBS pada rentang 0°–360°. 2. Ambil 2 titik sampel (mis. θ₂ = 90° dan 180°). 3. Verifikasi manual nilai ω₄ dengan I₂₄ dan nilai γ_min dengan rumus kosinus. 4. Bila cocok dalam ±1%, model simulasi dapat dipercaya (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: simulasi melaporkan torsi puncak melonjak 100× pada θ₂ = 180°. Uji cepat Grashof mengungkap bahwa mekanisme ternyata gagal syarat dengan selisih 0,2 mm dan tersangkut di dead center numerik. Latihan: sebutkan tiga hal yang tidak terlihat hanya dari animasi 3D tanpa plot sudut transmisi γ(θ₂).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas tutorial klik-menu CAD komersial tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan hubungan saling melengkapi antara Buku 48 dan Buku 58 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Langsung mempercayai angka gaya dan percepatan dari simulasi komputer tanpa pernah memverifikasi satuan atau kendala sendi.</p>
+  <h4>Tujuan</h4><p>Mengenal tiga linkage klasik penghasil gerak hampir lurus tanpa rel geser.</p>
+  <h4>Poin bahasan</h4><p>Memilih mekanisme garis lurus bebas pelumasan rel untuk ruang terbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Watt (simetris), Chebyshev (rasio 2:2,5:1), Roberts (segitiga sama kaki).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan perbandingan panjang katalog lalu verifikasi simpangan kelurusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme Chebyshev mendekati garis lurus horizontal pada sebagian siklus dengan biaya hanya 4 pin R. Latihan: keuntungan utama linkage garis lurus dibanding rel slider? (kunci: gesekan lebih rendah dan tahan debu).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme eksak Peaucellier 8-batang.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi klasik industri. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>C. Pemetaan parameter mekanisme empat batang ke model MBS</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemetaan parameter mekanisme empat batang ke model mbs.</p>
+  <summary><h3>C. Mekanisme Dwell Pendekatan dari Kurva Berjari-Jari Lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menghasilkan jeda diam singkat pada output 6-batang memakai busur lingkaran coupler curve.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun tabel input wajib saat memindahkan rancangan empat batang dari kertas ke lingkungan simulasi multibody.</p>
-  <h4>Poin bahasan</h4><p>Daftar data minimum kinematik: koordinat sendi tetap (O₂, O₄), panjang tautan L₁–L₄, sudut awal θ₂(0), konfigurasi cabang (open/crossed), profil penggerak ω₂(t); tambahan bila lanjut ke dinamika: massa, pusat massa, momen inersia.</p>
-  <h4>Definisi &amp; notasi</h4><p>Input MBS kinematik: {r_O2, r_O4, L₂, L₃, L₄, cabang, θ₂(t)}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Konversikan seluruh dimensi dan sudut ke satu sistem satuan konsisten (SI atau mm-kg-s). 2. Tetapkan mate/joint tipe revolute tanpa mengunci ganda (cegah overconstraint). 3. Pilih resolusi langkah sudut (mis. Δθ₂ = 1° atau 2° per langkah) (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menetapkan 4 revolute joint pada pelat datar 3D di CAD tanpa mengizinkan pergeseran sumbu Z sering memicu peringatan redundant constraint. Solusi: gunakan 3 revolute + 1 cylindrical/spherical atau nyatakan model 2D planar. Latihan: buat daftar parameter input untuk mekanisme pompa angguk Subbab 3.C.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan matriks massa dan solver diferensial-aljabar (DAE) dibahas pada Buku 58.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan peralihan rapi bagi pembaca yang melanjutkan ke simulasi komputer (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan panjang L₂ dengan satuan cm sementara L₃ dalam mm di dalam tabel parameter simulasi.</p>
+  <h4>Tujuan</h4><p>Menghasilkan jeda diam singkat pada output 6-batang memakai busur lingkaran coupler curve.</p>
+  <h4>Poin bahasan</h4><p>Memahami ide dasar coupling dwell 6-bar tanpa memakai cam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika busur coupler curve mendekati lingkaran jari-jari R, dyad link tambahan akan diam sesaat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur deviasi radial maksimum titik P terhadap pusat busur selama sudut dwell.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme penutup botol memakai dwell 6-bar untuk menahan botol selama pengisian. Latihan: kapan cam lebih baik daripada dwell linkage? (kunci: saat menuntut diam eksak 0,000 mm).</p>
+  <h4>Batas Cakupan</h4><p>Detail sintesis 6-bar lanjutan di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Memperluas wawasan aplikasi 4-bar. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>D. Deteksi branch flip numerik dan singularitas pada solver</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada deteksi branch flip numerik dan singularitas pada solver.</p>
+  <summary><h3>D. Cognates Roberts-Chebyshev: Tiga Empat Batang untuk Kurva Identik</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan fakta bahwa setiap coupler curve dapat dihasilkan oleh tiga mekanisme berbeda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengenali gejala melompatnya konfigurasi open↔crossed secara tiba-tiba pada simulasi di dekat titik kolinear atau change-point.</p>
-  <h4>Poin bahasan</h4><p>Tanda khas pada plot output: lonjakan diskontinuitas vertikal pada kurva θ₄(θ₂), ω₄(θ₂), dan percepatan tak hingga pada sudut tertentu; cara menghindari dengan margin Grashof dan langkah sudut lebih halus.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diskontinuitas Δθ₄ besar dalam satu langkah kecil Δθ₂ = 1° menandakan branch flip atau singularitas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa kurva posisi θ₄(θ₂) dan kecepatan ω₄(θ₂) untuk seluruh 360°. 2. Pastikan kurva mulus dan kontinu tanpa patahan tajam. 3. Jika terjadi lompatan, periksa margin Grashof dan perkecil langkah waktu di sekitar sudut kritis (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah paralelogram disimulasikan tanpa guide link tiba-tiba terlipat menjadi antiparalelogram tepat di θ₂ = 180°, menyebabkan plot ω₄ melompat dari +10 rad/s ke −10 rad/s dalam satu frame. Latihan: jelaskan bagaimana margin Grashof positif mencegah singularitas solver.</p>
-  <h4>Batas Cakupan</h4><p>Hanya interpretasi diagnostik output simulasi.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan change-point (Bab 2.D) dengan perilaku solver numerik modern (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Memperbesar ukuran langkah simulasi (mis. 30° per frame) agar grafik terlihat 'halus' sehingga melompati titik macet aktual.</p>
+  <h4>Tujuan</h4><p>Menunjukkan fakta bahwa setiap coupler curve dapat dihasilkan oleh tiga mekanisme berbeda.</p>
+  <h4>Poin bahasan</h4><p>Menghargai fleksibilitas tata letak ruang saat menghindari tabrakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Roberts-Chebyshev menjamin 3 linkage cognate memiliki lintasan P persis sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Berguna ketika posisi tumpuan O2-O4 menabrak komponen mesin lain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila satu 4-bar memiliki sudut transmisi buruk, periksa kedua cognate-nya untuk solusi yang lebih lapang. Latihan: berapa banyak mekanisme 4-bar berbeda yang berbagi satu coupler curve sama? (kunci: 3 mekanisme).</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi grafis Cayley hanya diperkenalkan ringkas.</p>
+  <h4>Keterkaitan</h4><p>Wawasan penting perancangan tata letak. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>E. Alur kerja hibrida: sketsa grafis → analitik → CAD/MBS</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada alur kerja hibrida: sketsa grafis → analitik → cad/mbs.</p>
+  <summary><h3>E. Pencarian Cepat Coupler Curve Menggunakan Atlas dan Skrip Sweep</h3></summary>
+  <p><strong>Catatan:</strong> Mengganti pencarian manual di buku tebal Hrones-Nelson dengan sapuan parameter Python.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun alur kerja desain mekanisme modern yang mengombinasikan kecepatan sketsa awal dengan ketelitian komputasi.</p>
-  <h4>Poin bahasan</h4><p>Tahap 1: Konseptual &amp; sintesis grafis cepat (menentukan topologi &amp; proporsi); Tahap 2: Audit cepat (Grashof, γ_min, IC); Tahap 3: Pemodelan CAD/MBS (swept envelope, interferensi, dinamika); Tahap 4: Pembuatan prototipe dan pengujian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pipeline 4 tahap: Grafis → Audit Kinematik → MBS/CAD → Prototipe &amp; Uji.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Mulai dari sketsa tangan dan sintesis 2–3 posisi untuk menyaring ide dalam menit. 2. Lakukan cek analitik Grashof dan γ_min sebelum membuka CAD 3D. 3. Gunakan CAD/MBS untuk optimasi halus, pengecekan tabrakan, dan gambar kerja (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam proyek desain penjepit otomatis, sketsa grafis menyaring 5 konsep menjadi 1 dalam 2 jam; analisis Grashof dan γ_min mengoreksi panjang L₄ dalam 15 menit; baru setelah itu model 3D penuh dibangun untuk analisis tegangan. Latihan: terapkan alur 4 tahap ini pada desain penutup tong sampah pedal.</p>
-  <h4>Batas Cakupan</h4><p>Manajemen proyek produk menyeluruh dirujuk ke rumpun Metodologi Perancangan Produk.</p>
-  <h4>Keterkaitan</h4><p>Menutup kelompok inti teori &amp; metode analisis (Bab 1–13) sebelum studi kasus dan latihan terapan (Bab 14–20) (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Langsung menghabiskan berjam-jam menggambar detail baut 3D sebelum memverifikasi apakah panjang tautan dasar lolos Hukum Grashof.</p>
+  <h4>Tujuan</h4><p>Mengganti pencarian manual di buku tebal Hrones-Nelson dengan sapuan parameter Python.</p>
+  <h4>Poin bahasan</h4><p>Melakukan grid sweep atas (p, alpha_3) untuk menemukan lintasan sasaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpan metrik: panjang datar, tinggi kurva, dan kelengkungan sudut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan batas ruang kerja lalu saring kurva yang memuat segmen hampir lurus atau bentuk huruf D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menyapu p dari 0,05 hingga 0,30 m dan alpha_3 tiap 30 deg menghasilkan puluhan kandidat lintasan dalam 1 detik. Latihan: mengapa equal aspect ratio wajib saat meninjau hasil plot? (kunci: agar bentuk lengkung tidak terdistorsi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi genetika lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori klasik dengan komputasi modern. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Studi Kasus Terpadu: Mekanisme Wiper dan Mekanisme Pintu</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan dua studi kasus lengkap dari satu rantai empat batang: mekanisme penghapus kaca kendaraan (wiper) dan mekanisme pengatur pintu/kap, mulai dari spesifikasi gerak hingga pemeriksaan ruang bebas dan keamanan.</p>
+<summary><h2>Bab 12: Sintesis Grafis Dasar Empat Batang</h2></summary>
+<p><strong>Catatan:</strong> Merancang panjang empat batang dari posisi sasaran yang diinginkan menggunakan konstruksi garis bagi tegak lurus.</p>
   <details>
-  <summary><h3>A. Spesifikasi gerak dan pemetaan dimensi mekanisme wiper</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada spesifikasi gerak dan pemetaan dimensi mekanisme wiper.</p>
+  <summary><h3>A. Sintesis Dua Posisi Output (Motion Generation)</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan engsel tetap O2 dan O4 dari dua posisi awal-akhir benda kerja P1-Q1 dan P2-Q2.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerjemahkan kebutuhan sapuan kaca kendaraan menjadi spesifikasi tautan crank-rocker lengkap.</p>
-  <h4>Poin bahasan</h4><p>Target sudut sapuan Ψ = 100°–115°, kecepatan motor 45–60 rpm (mode normal/cepat), jarak antar-tumpuan L₁ sesuai ruang balik dashboard; pemetaan L₁–L₄ dan penentuan panjang bilah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ψ_target = 105°; N_motor = 45 rpm (normal) dan 65 rpm (cepat); L₁ = 180 mm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan L₁ dari geometri sasis. 2. Pilih L₄ (mis. 90 mm) dan cari L₂, L₃ memakai metode dua kedudukan (Subbab 10.D) untuk Ψ ≈ 105°. 3. Uji Grashof dan γ_min (target ≥ 40°). 4. Pastikan seluruh ruang gerak tertutup pelindung dari jari pengguna (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan L₁ = 180, L₄ = 90, L₂ = 60, L₃ = 165 mm, cek Grashof: S = 60, L = 180, S + L = 240 ≤ P + Q = 90 + 165 = 255 (margin +15 mm). Sudut ekstrem: O₂B_ext = 225, O₂B_fold = 105 mm → β_ext = 108,2°, β_fold = 24,5° (sudut ayun Ψ = 83,7°). Latihan: naikkan L₂ menjadi 68 mm dan periksa kenaikan Ψ serta dampak pada γ_min.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sistem paralel dua lengan (tandem wiper) atau kendali motor parkir otomatis.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 2, 3, 5, dan 10.D secara terpadu (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Merancang L₁–L₄ tanpa mengecek apakah motor wiper dan braket menabrak batang penghubung saat melewati posisi folded.</p>
+  <h4>Tujuan</h4><p>Merancang mekanisme pemindah pintu atau kap mesin secara grafis.</p>
+  <h4>Poin bahasan</h4><p>Sumbu bagi tegak lurus (perpendicular bisector) dari segmen P1-P2 dan Q1-Q2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik engsel tetap dapat dipilih di mana saja sepanjang garis bagi tegak lurus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar posisi 1 dan 2, tarik garis bagi tegak lurus kedua titik acuan, lalu pilih O2 dan O4 yang rapi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme engsel bagasi mobil dapat dirancang cepat hanya dengan dua posisi buka dan tutup penuh. Latihan: apakah solusi sintesis dua posisi bersifat tunggal? (kunci: tidak, tak hingga pilihan di sepanjang garis bagi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi sudut transmisi otomatis.</p>
+  <h4>Keterkaitan</h4><p>Pengenalan praktis sintesis mekanisme. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Evaluasi kecepatan puncak dan γ_min pada mekanisme wiper</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada evaluasi kecepatan puncak dan γ_min pada mekanisme wiper.</p>
+  <summary><h3>B. Sintesis Tiga Posisi Menggunakan Roto-Pole</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan lokasi unik engsel tetap O2 dan O4 dari tiga posisi benda kerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis kecepatan bilah wiper dan mutu transmisi gaya pada posisi paling kritis dalam satu siklus penuh.</p>
-  <h4>Poin bahasan</h4><p>Perhitungan γ₁ dan γ₂ menggunakan rumus kosinus Subbab 5.B; estimasi laju sudut puncak ω₄ menggunakan I₂₄ saat engkol tegak lurus; identifikasi risiko beban tinggi saat kaca kering atau berdebu.</p>
-  <h4>Definisi &amp; notasi</h4><p>cos γ₁ = [L₃² + L₄² − (L₁ − L₂)²]/(2L₃L₄); cos γ₂ = [L₃² + L₄² − (L₁ + L₂)²]/(2L₃L₄).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung γ₁ dan γ₂ untuk ukuran wiper Subbab 14.A. 2. Ambil sudut lancip terkecil sebagai γ_min. 3. Periksa batas ≥ 40° (bila kurang, revisi L₄ atau L₃). 4. Hitung laju ujung bilah maksimum untuk beban air hujan deras (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada (180, 60, 165, 90) mm: d_min = 120 ⇒ cos γ₁ = (27.225 + 8.100 − 14.400)/29.700 = 0,7045 ⇒ γ₁ = 45,2°. d_max = 240 ⇒ cos γ₂ = (35.325 − 57.600)/29.700 = −0,7500 ⇒ γ₂ = 138,6° (lancip 41,4°). Jadi γ_min = 41,4° (lulus batas praktis!). Latihan: evaluasi beban bantalan relatif saat sudut transmisi berada di 41,4° dibanding 90°.</p>
-  <h4>Batas Cakupan</h4><p>Analisis gesekan karet-kaca dan daya watt motor listrik berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan rancangan Subbab 14.A dengan audit mutu Bab 5 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan wiper sudah layak hanya dari sudut ayun Ψ tanpa mengecek nilai γ_min pada kedua posisi ekstrem.</p>
+  <h4>Tujuan</h4><p>Menentukan lokasi unik engsel tetap O2 dan O4 dari tiga posisi benda kerja.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan perpotongan dua garis bagi tegak lurus P1-P2 dan P2-P3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua pasang segmen menghasilkan tepat satu titik pusat lingkaran O2 dan satu O4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika O2 atau O4 jatuh terlalu jauh di luar rangka, geser lokasi titik P dan Q pada benda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga posisi panduan baki konveyor menghasilkan satu desain 4-bar eksak yang menyentuh ketiga titik. Latihan: berapa titik posisi presisi maksimum yang selalu memberi engsel tetap tunggal pada satu titik P? (kunci: 3 posisi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teori Burmester empat-lima posisi.</p>
+  <h4>Keterkaitan</h4><p>Lanjutan langsung Subbab 12A. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>C. Mekanisme engsel pintu dan kap (multi-bar hinge) non-Grashof</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme engsel pintu dan kap (multi-bar hinge) non-grashof.</p>
+  <summary><h3>C. Menambahkan Dyad Penggerak Motor (Driver Dyad)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan motor putar kontinu ke mekanisme dua posisi yang sudah dirancang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang mekanisme empat batang triple-rocker agar panel pintu/kap terbuka dengan lintasan bebas tabrakan terhadap bodi.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan engsel empat batang dibanding engsel pin tunggal (sumbu putar semu bergerak ke luar sehingga tepi panel tidak menggesek bingkai); pemilihan sudut buka maksimum 80°–95° dan titik henti mekanis (hard stop).</p>
-  <h4>Definisi &amp; notasi</h4><p>Triple-rocker non-Grashof: S + L ≥ P + Q + δ; sudut buka panel Δθ₃.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan posisi tertutup (1) dan terbuka penuh (3) panel pintu dengan posisi antara (2) bebas tabrakan. 2. Gunakan metode motion generation tiga posisi (Subbab 10.C) untuk mencari O₂ dan O₄ di dalam ruang bingkai. 3. Pastikan semua tautan tersembunyi rapi saat pintu ditutup (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: engsel kap mobil empat batang memindahkan tepi belakang kap maju dan ke atas secara serentak sejauh ~25 mm saat dibuka, mencegah benturan dengan kaca depan. Latihan: sketsa perbedaan lintasan tepi belakang panel antara engsel pin tunggal vs engsel empat batang.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan gas-spring penahan beban kap berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Subbab 4.D dan 10.C pada produk sehari-hari (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Memakai engsel pin tunggal pada panel tebal berbibir rata sehingga tepi belakang panel langsung menabrak kusen saat dibuka.</p>
+  <h4>Tujuan</h4><p>Mengubah rocker-rocker hasil sintesis menjadi crank-rocker Grashof.</p>
+  <h4>Poin bahasan</h4><p>Tambahkan engkol a dan penghubung b sehingga jarak posisi 1 ke 2 sama dengan 2 a.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang crank driver a = 0,5 * |B2 - B1| (setengah jarak lurus posisi ekstrem).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih titik pusat motor O2 di perpanjangan garis B1-B2 agar bebas toggle buruk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila jarak ekstrem B1-B2 = 0,16 m, maka panjang engkol motor adalah 0,08 m. Latihan: uji apa yang wajib dilakukan setelah dyad terpasang? (kunci: uji Grashof dan sudut transmisi minimum).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemilihan daya motor.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi alur sintesis sampai siap digerakkan motor. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>D. Aspek keselamatan: titik jepit (pinch point) dan pelindung mekanisme</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aspek keselamatan: titik jepit (pinch point) dan pelindung mekanisme.</p>
+  <summary><h3>D. Spasi Chebyshev untuk Mengurangi Galat Struktural</h3></summary>
+  <p><strong>Catatan:</strong> Memilih titik-titik presisi tidak seragam agar simpangan lintasan di antara titik terkecil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi seluruh zona jepit bahaya pada mekanisme empat batang wiper dan pintu serta merancang mitigasi fisiknya.</p>
-  <h4>Poin bahasan</h4><p>Lokasi titik jepit utama saat dua tautan menutup menyerupai gunting (sudut antar-batang mengecil di bawah 30°); jarak aman minimum jari (standar ergonomis/keselamatan seperti ISO 13857 sebagai acuan industri); penutup (guarding) dan profil tepi tumpul.</p>
-  <h4>Definisi &amp; notasi</h4><p>Zona bahaya: sudut apit antar-tautan mengecil menuju 0° atau celah ke rangka ≤ 25 mm (risiko jari terjepit).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Amati seluruh siklus 0°–360° untuk menandai semua titik silang atau gunting antar-tautan dan antara tautan dengan rangka. 2. Tambahkan celah aman (mis. jarak offset sumbu Z cukup besar) atau pasang cover pelindung tetap. 3. Beri radius tepi tumpul pada pelat tautan (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme penutup engsel pintu furnitur, tautan digeser dan ditutup selubung pelindung plastik sehingga pengguna tidak dapat memasukkan jari ke celah antar-batang saat pintu menutup. Latihan: tandai 3 titik pinch point utama pada mekanisme pompa angguk atau wiper.</p>
-  <h4>Batas Cakupan</h4><p>Sertifikasi keselamatan mesin lengkap (risk assessment ISO 12100) berada pada rumpun Rekayasa Keselamatan.</p>
-  <h4>Keterkaitan</h4><p>Memenuhi standar disiplin Teknik Mesin mengenai keselamatan pengguna dan operator (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Memasang tautan logam bertepi tajam tanpa cover pengaman pada produk konsumen yang dioperasikan tangan.</p>
+  <h4>Tujuan</h4><p>Memilih titik-titik presisi tidak seragam agar simpangan lintasan di antara titik terkecil.</p>
+  <h4>Poin bahasan</h4><p>Menghitung posisi titik presisi Chebyshev untuk rentang [a, b].</p>
+  <h4>Definisi &amp; notasi</h4><p>x_k = 0,5(a + b) - 0,5(b - a) cos((2k - 1) pi / (2 n)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Spasi Chebyshev lebih rapat di ujung rentang dan lebih renggang di tengah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk n = 3 titik pada rentang [0, 90] derajat diperoleh x_1 = 6,0 deg, x_2 = 45,0 deg, x_3 = 84,0 deg. Latihan: di mana letak titik presisi tengah x_2 untuk rentang simetris [0, 100]? (kunci: 50,0).</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengantar titik presisi.</p>
+  <h4>Keterkaitan</h4><p>Persiapan sintesis fungsi Subbab 12E. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>E. Evaluasi perbandingan desain dan ringkasan gambar kerja awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada evaluasi perbandingan desain dan ringkasan gambar kerja awal.</p>
+  <summary><h3>E. Pengenalan Persamaan Freudenstein untuk Sintesis Tiga Titik</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tiga rasio panjang (d/a, d/c, dan K3) dari tiga pasangan sudut (th2_i, th4_i).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merangkum perbandingan kuantitatif kedua studi kasus ke dalam spesifikasi ringkas siap diteruskan ke tahap perancangan elemen mesin.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan: kelas Grashof, jumlah tautan/sendi, sudut kerja, γ_min, material yang disarankan (baja karbon ringan / paduan aluminium / polimer bertulang serat), dan kebutuhan toleransi pin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tabel ringkas spesifikasi: {Mekanisme, Kelas, L₁–L₄, Gerak/Ψ, γ_min, Material, Pengaman}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi seluruh angka dimensi dan sudut telah melalui uji silang. 2. Cantumkan material awal yang sesuai beban inersia dan lingkungan (mis. tahan korosi untuk area hujan wiper). 3. Serahkan spesifikasi ke perancang elemen mesin untuk hitungan kekuatan pin dan baut (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ringkasan wiper menetapkan kelas GCRR (180/60/165/90 mm), γ_min = 41,4°, baja berlapis seng/bushing perunggu, sedangkan engsel kap menetapkan kelas non-Grashof, baja tahan karat dengan toleransi lubang ±0,2 mm. Latihan: tambahkan kolom perkiraan risiko kegagalan utama untuk kedua mekanisme.</p>
-  <h4>Batas Cakupan</h4><p>Gambar kerja detail manufaktur (GD&amp;T penuh) dirujuk ke rumpun Gambar Teknik dan CAD.</p>
-  <h4>Keterkaitan</h4><p>Menutup studi kasus Bab 14 sebelum masuk ke latihan komputasi γ_min Bab 15 (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menyerahkan sketsa tanpa toleransi jarak lubang maupun keterangan lingkungan operasi (basah/panas/berdebu).</p>
+  <h4>Tujuan</h4><p>Menghitung tiga rasio panjang (d/a, d/c, dan K3) dari tiga pasangan sudut (th2_i, th4_i).</p>
+  <h4>Poin bahasan</h4><p>Memahami cara aljabar menentukan panjang batang dari fungsi sudut target.</p>
+  <h4>Definisi &amp; notasi</h4><p>K1 cos th4 - K2 cos th2 + K3 = cos(th2 - th4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun sistem linear 3x3 untuk tiga pasangan sudut presisi lalu selesaikan K1, K2, K3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah K1, K2, K3 ditemukan dan d ditetapkan, panjang a = d/K1 dan c = d/K2 langsung diperoleh. Latihan: berapa banyak titik presisi yang sesuai dengan 3 konstanta K1-K3? (kunci: 3 pasangan sudut).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi numerik kuadrat terkecil.</p>
+  <h4>Keterkaitan</h4><p>Menutup sintesis dasar. Sumber: Norton (2020), ed. ke-6, Bab 5.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan Analisis Sudut Transmisi Terkecil Satu Putaran Engkol</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memandu pembaca melakukan audit sudut transmisi γ sepanjang satu putaran engkol penuh (0°–360°) secara analitik dan grafis, termasuk pemetaan grafik γ(θ₂), identifikasi γ_min, serta strategi perbaikan dimensi tautan.</p>
+<summary><h2>Bab 13: Mekanisme Empat Batang Khusus dan Aplikasi Industri</h2></summary>
+<p><strong>Catatan:</strong> Memetakan ragam penerapan nyata empat batang di otomotif, manufaktur, dan alat sehari-hari.</p>
   <details>
-  <summary><h3>A. Formulasi fungsi sudut transmisi γ(θ₂) pada satu siklus penuh</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada formulasi fungsi sudut transmisi γ(θ₂) pada satu siklus penuh.</p>
+  <summary><h3>A. Mekanisme Wiper Kaca dan Suspensi Double-Wishbone</h3></summary>
+  <p><strong>Catatan:</strong> Analisis fungsi crank-rocker wiper serta double-rocker suspensi mobil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun persamaan trigonometri sudut transmisi γ sebagai fungsi kontinu dari sudut engkol θ₂ untuk penelusuran siklus penuh 0°–360°.</p>
-  <h4>Poin bahasan</h4><p>Diagonal instan d(θ₂) antara pin A dan pivot O₄; aplikasi Hukum Kosinus pada segitiga O₂AO₄ dan segitiga ABO₄; rentang θ₂ penuh 0°–360° dengan langkah evaluasi 15° atau 30°.</p>
-  <h4>Definisi &amp; notasi</h4><p>d²(θ₂) = L₁² + L₂² − 2L₁L₂ cos θ₂; cos γ(θ₂) = [L₃² + L₄² − d²(θ₂)]/(2L₃L₄); γ_lancip = min(γ, 180° − γ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan L₁–L₄ yang lolos syarat Grashof. 2. Hitung d²(θ₂) untuk setiap titik sampel θ₂. 3. Hitung γ(θ₂) = arccos(...) dan konversi ke sudut lancip γ_lancip ∈ [0°, 90°]. 4. Verifikasi kedua nilai ekstrem di θ₂ = 0° dan θ₂ = 180° (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme crank-rocker L₁ = 150 mm, L₂ = 50 mm, L₃ = 140 mm, L₄ = 100 mm: saat θ₂ = 0°, d_min = 100 mm sehingga cos γ₁ = (19.600 + 10.000 − 10.000)/28.000 = 0,7000 ⇒ γ₁ = 45,6°; saat θ₂ = 180°, d_max = 200 mm sehingga cos γ₂ = (29.600 − 40.000)/28.000 = −0,3714 ⇒ γ₂ = 111,8° (lancip 68,2°). Latihan: hitung γ pada θ₂ = 90° dan bandingkan apakah nilainya berada di antara 45,6° dan 68,2°.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas sudut tekanan pada mekanisme bubungan (cam) maupun roda gigi.</p>
-  <h4>Keterkaitan</h4><p>Memperdalam Bab 5.B dan menjadi fondasi grafik audit pada Subbab 15.B (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap sudut transmisi lancip hanya bisa terjadi pada θ₂ = 180° tanpa memeriksa apakah γ₁ di θ₂ = 0° justru lebih kecil.</p>
+  <h4>Tujuan</h4><p>Analisis fungsi crank-rocker wiper serta double-rocker suspensi mobil.</p>
+  <h4>Poin bahasan</h4><p>Menjelaskan bagaimana rasio panjang batang mengendalikan sudut camber roda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Double-wishbone adalah 4-bar non-paralel untuk menjaga kontak ban saat membelok.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa posisi instant center virtual suspensi (roll center).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme wiper kaca memakai crank-rocker Grashof dengan sudut ayun sekitar 110 derajat. Latihan: mengapa lengan atas suspensi biasanya lebih pendek daripada lengan bawah? (kunci: agar camber sedikit negatif saat roda terkompresi sehingga cengkeraman tikungan baik).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas dinamika pegas-peredam kendaraan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori ke otomotif nyata. Sumber: Norton (2020), ed. ke-6, Bab 2-3.</p>
   </details>
   <details>
-  <summary><h3>B. Menyusun tabel evaluasi dan kurva γ(θ₂) untuk deteksi titik kritis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada menyusun tabel evaluasi dan kurva γ(θ₂) untuk deteksi titik kritis.</p>
+  <summary><h3>B. Mekanisme Klem Toggle dan Gunting Pengunci</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan lonjakan keuntungan mekanis dekat posisi segaris (toggle).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membangun tabel perhitungan sistematis dan membaca profil kurva γ(θ₂) guna memastikan tidak ada zona kemacetan tersembunyi.</p>
-  <h4>Poin bahasan</h4><p>Kolom tabel {θ₂ (°), d (mm), cos γ, γ (°), γ_lancip (°), status aman}; penandaan pita batas kritis 40° dan pita merah 30°; pemeriksaan kelanjutan cabang (open vs crossed).</p>
-  <h4>Definisi &amp; notasi</h4><p>Δθ₂ = 30° menghasilkan 13 baris evaluasi (0°–360°); batas praktis industri γ_min ≥ 40° (atau ≥ 30° untuk beban ringan).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Buat tabel 13 baris (langkah 30°). 2. Isi kolom d dan γ_lancip lalu plot sumbu mendatar θ₂ terhadap sumbu tegak γ_lancip. 3. Tandai garis batas horizontal 40°. 4. Pastikan seluruh titik berada di atas garis batas atau tandai rentang sudut berbahaya (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada data Subbab 15.A (150/50/140/100 mm), saat θ₂ = 90°, d² = 150² + 50² = 25.000 mm² ⇒ d = 158,1 mm, cos γ = (29.600 − 25.000)/28.000 = 0,1643 ⇒ γ = 80,5°; seluruh kurva berada di pita aman 45,6°–90°. Latihan: lengkapi tabel untuk θ₂ = 60° dan θ₂ = 120° serta tandai nilai maksimum γ.</p>
-  <h4>Batas Cakupan</h4><p>Otomasi grafik berbasis skrip pemrograman Python atau spreadsheet lanjutan dibahas di luar cakupan buku teks cetak ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan formulasi Subbab 15.A dengan interpretasi kualitas gaya Subbab 5.C (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mengambil langkah evaluasi terlalu kasar (mis. hanya 0°, 90°, 180°) sehingga gagal memverifikasi titik puncak kurva di dekat 90°.</p>
+  <h4>Tujuan</h4><p>Memanfaatkan lonjakan keuntungan mekanis dekat posisi segaris (toggle).</p>
+  <h4>Poin bahasan</h4><p>Memahami cara kerja penguncian melewati garis tengah (over-center locking).</p>
+  <h4>Definisi &amp; notasi</h4><p>Melewati 180 derajat sekitar 1-3 derajat mengunci klem terhadap gaya balik beban.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa jarak pin terhadap stopper mekanis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: klem toggle bengkel mampu menahan gaya jepit ratusan newton hanya dari tekanan ibu jari. Latihan: apa yang terjadi jika klem tidak didorong melewati garis tengah? (kunci: klem akan memantul terbuka saat beban dipasang).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung tegangan pin engsel (Buku 38-40).</p>
+  <h4>Keterkaitan</h4><p>Aplikasi langsung efek toggle Bab 3. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>C. Hubungan γ_min dengan penggandaan gaya pin dan keausan bushing</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hubungan γ_min dengan penggandaan gaya pin dan keausan bushing.</p>
+  <summary><h3>C. Mekanisme Pemindah Cepat Drag-Link (Double-Crank)</h3></summary>
+  <p><strong>Catatan:</strong> Memakai dua poros sejajar dengan jarak pusat pendek untuk variasi kecepatan putar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung secara kuantitatif bagaimana penurunan γ_min memperbesar komponen gaya radial yang membebani bantalan tanpa menghasilkan torsi berguna.</p>
-  <h4>Poin bahasan</h4><p>Dekomposisi gaya batang penghubung F₃ menjadi komponen tangensial F_t = F₃ sin γ (menghasilkan torsi rocker T₄ = F_t L₄) dan komponen radial F_r = F₃ cos γ (beban tekan/tarik murni pada pin O₄).</p>
-  <h4>Definisi &amp; notasi</h4><p>F₃ = T₄ / (L₄ sin γ); faktor amplifikasi gaya FA = 1 / sin γ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan torsi beban kerja T₄ yang dibutuhkan rocker. 2. Hitung gaya batang F₃ pada γ = 90° sebagai acuan dasar. 3. Hitung ulang F₃ pada γ_min aktual. 4. Evaluasi lonjakan tegangan pin dan keausan bushing menggunakan rasio FA = 1/sin γ_min (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada γ = 90°, FA = 1,00; pada γ = 45,6° (Subbab 15.A), FA = 1,40 (+40% gaya pin); pada γ = 25°, FA = 2,37 (+137% gaya pin!). Latihan: jika T₄ = 40 N·m dan L₄ = 100 mm, hitung gaya batang F₃ pada γ = 40° dan γ = 20°.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan umur fatik bantalan gelinding (L₁₀) dan analisis pelumasan hidrodinamik dirujuk ke rumpun Elemen Mesin.</p>
-  <h4>Keterkaitan</h4><p>Menerjemahkan sudut geometri γ_min ke konsekuensi mekanis nyata bagi perancang komponen (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Memilih motor lebih besar untuk mengatasi mekanisme seret akibat γ_min = 18° padahal perbaikan geometri tautan jauh lebih murah dan aman.</p>
+  <h4>Tujuan</h4><p>Memakai dua poros sejajar dengan jarak pusat pendek untuk variasi kecepatan putar.</p>
+  <h4>Poin bahasan</h4><p>Menilai profil rasio kecepatan sudut tidak seragam pada mesin cetak dan pemotong.</p>
+  <h4>Definisi &amp; notasi</h4><p>S = ground; rasio omega_4/omega_2 berosilasi kuat tiap putaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan kedua link memiliki ruang sapuan bebas 360 derajat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: drag-link mempercepat langkah kembali pisau pemotong tanpa memerlukan motor servo mahal. Latihan: syarat utama Grashof untuk drag-link? (kunci: link terpendek S harus menjadi ground).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas flywheel perata torsi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi studi inversi Bab 2C. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
   <details>
-  <summary><h3>D. Strategi iterasi panjang tautan untuk menaikkan γ_min</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada strategi iterasi panjang tautan untuk menaikkan γ_min.</p>
+  <summary><h3>D. Mekanisme Pantograf untuk Penskalaan Gerak</h3></summary>
+  <p><strong>Catatan:</strong> Memakai jajar genjang bersegmen untuk memperbesar atau memperkecil lintasan secara proporsional.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menerapkan penyesuaian dimensi L₁–L₄ yang terarah agar γ_min naik melewati ambang 40° tanpa merusak syarat sudut ayun Ψ yang diinginkan.</p>
-  <h4>Poin bahasan</h4><p>Sensitivitas perubahan terhadap L₂ (memperkecil L₂ menurunkan rentang d_max − d_min), L₄ (menyesuaikan simetri sudut), dan rasio L₃/L₁; trade-off antara γ_min tinggi dan ruang gerak kompak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rentang variasi diagonal Δd = d_max − d_min = 2L₂; target perbaikan γ_min ≥ 40° sambil menjaga ΔΨ ≤ ±3°.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi posisi penyumbang γ_min (θ₂ = 0° atau 180°). 2. Jika γ₁ terlalu kecil, tingkatkan L₃ atau L₄ secara moderat. 3. Jika γ₂ terlalu kecil, kurangi L₂ atau tingkatkan L₄. 4. Uji ulang Grashof, Ψ, dan γ_min setelah setiap perubahan (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme gagal (180/70/145/90 mm), d_max = 250 mm memberi cos γ₂ = (21.025 + 8.100 − 62.500)/26.100 = −1,279 (bahkan tidak bisa dirakit!). Dengan memperbesar L₄ menjadi 110 mm dan L₃ = 165 mm, d_max = 250 memberi cos γ₂ = (27.225 + 12.100 − 62.500)/36.300 = −0,638 ⇒ γ₂ = 129,7° (lancip 50,3°). Latihan: uji berapa nilai γ₁ pada desain revisi (180/70/165/110 mm).</p>
-  <h4>Batas Cakupan</h4><p>Optimasi multi-objektif non-linier menggunakan algoritma genetika atau pemrograman kuadratik berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan hasil audit Bab 15.B–C dengan sintesis revisi praktis (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mengubah satu panjang tautan secara acak tanpa memeriksa ulang apakah mekanisme masih lolos uji perakitan S + L ≤ P + Q.</p>
+  <h4>Tujuan</h4><p>Memakai jajar genjang bersegmen untuk memperbesar atau memperkecil lintasan secara proporsional.</p>
+  <h4>Poin bahasan</h4><p>Menghitung faktor skala pantograf dari rasio panjang lengan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala pembesaran k = panjang total / panjang segmen penjiplak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan titik engsel tetap O, penjiplak P, dan pena Q selalu segaris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pantograf mesin grafir rasio 1:4 membuat gerakan tangan 40 mm terukir menjadi 10 mm. Latihan: apakah pantograf mengubah bentuk geometri huruf? (kunci: tidak, selalu sebangun sempurna).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar geometri; bukan mesin CNC.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi klasik paralelogram. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 1.</p>
   </details>
   <details>
-  <summary><h3>E. Latihan mandiri audit γ_min dan daftar periksa kelulusan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada latihan mandiri audit γ_min dan daftar periksa kelulusan.</p>
+  <summary><h3>E. Pemanfaatan Mekanisme Pengangkat Gunting (Scissor Lift Dasar)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal gerak vertikal murni dari pasangan paralelogram bersilang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menuntaskan satu kasus audit sudut transmisi lengkap untuk membuktikan penguasaan evaluasi satu putaran engkol.</p>
-  <h4>Poin bahasan</h4><p>Spesifikasi uji mandiri untuk dua set mekanisme berbeda (pompa langkah pendek vs tuas ayun lebar); kriteria kelulusan: Grashof benar, γ₁ dan γ₂ akurat, rekomendasi perbaikan terukur.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kasus uji A: (L₁=200, L₂=65, L₃=185, L₄=115) mm; Kasus uji B: (L₁=160, L₂=60, L₃=140, L₄=95) mm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Klasifikasikan kelas Grashof masing-masing kasus. 2. Hitung d_min, d_max, γ₁, γ₂, dan γ_min. 3. Hitung faktor amplifikasi gaya FA = 1/sin γ_min. 4. Berikan keputusan Lulus (≥ 40°) atau Revisi beserta satu usulan perubahan panjang (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk Kasus A, S + L = 65 + 200 = 265 ≤ 185 + 115 = 300 (Grashof crank-rocker); d_min = 135 mm, d_max = 265 mm; cos γ₁ = (34.225 + 13.225 − 18.225)/42.550 = 0,6868 ⇒ γ₁ = 46,6°; cos γ₂ = (47.450 − 70.225)/42.550 = −0,5353 ⇒ γ₂ = 122,4° (lancip 57,6°). Jadi γ_min = 46,6° (LULUS). Latihan: selesaikan Kasus B secara lengkap dengan format sama.</p>
-  <h4>Batas Cakupan</h4><p>Pengujian dinamika torsi inersia kecepatan tinggi berada pada buku kelanjutan seri Dinamika Mesin.</p>
-  <h4>Keterkaitan</h4><p>Menutup latihan audit empat batang murni sebelum memperluas ke mekanisme enam batang pada Bab 16 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Lupa menuliskan satuan mm dan derajat pada laporan evaluasi atau melewatkan pemeriksaan faktor amplifikasi gaya FA.</p>
+  <h4>Tujuan</h4><p>Mengenal gerak vertikal murni dari pasangan paralelogram bersilang.</p>
+  <h4>Poin bahasan</h4><p>Menjelaskan hubungan sudut batang terhadap tinggi angkat platform.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinggi H = L * sin(theta) per tingkat; semakin datar sudut, semakin besar beban aksial aktuator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan beberapa tingkat berseri untuk langkah tinggi dalam ruang lipat kompak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sudut sangat landai 10 derajat, gaya dorong horizontal aktuator membengkak tajam (sin 10 = 0,174). Latihan: berapa tinggi satu tingkat L = 1,0 m pada sudut 30 derajat? (kunci: 0,50 m).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tegangan tekuk kolom (Buku 41).</p>
+  <h4>Keterkaitan</h4><p>Aplikasi umum di pabrik dan gudang. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Pengantar Mekanisme Enam Batang sebagai Gabungan Dua Rantai Empat Batang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan rantai kinematika enam batang planar berderajat kebebasan satu (M = 1) sebagai perluasan alami dari rantai empat batang, membedakan topologi Watt dan Stephenson, serta merancang peta 15 pusat sesaatnya.</p>
+<summary><h2>Bab 14: Keausan Sendi, Celah, dan Toleransi pada 4-Bar</h2></summary>
+<p><strong>Catatan:</strong> Mengevaluasi dampak toleransi manufaktur panjang batang dan kelonggaran pin terhadap sudut transmisi dan posisi ujung.</p>
   <details>
-  <summary><h3>A. Kriteria Kutzbach dan alasan kebutuhan enam batang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kriteria kutzbach dan alasan kebutuhan enam batang.</p>
+  <summary><h3>A. Sensitivitas Panjang Batang terhadap Sudut Transmisi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung perubahan gamma_min akibat toleransi panjang laser-cut atau CNC.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan kapan empat batang tidak lagi memadai dan memverifikasi bahwa rantai enam batang dengan 7 sendi pin tetap memiliki satu derajat kebebasan (M = 1).</p>
-  <h4>Poin bahasan</h4><p>Keterbatasan mekanisme empat batang (mis. sulit menghasilkan dwell panjang atau dua keluaran gerak terkoordinasi); struktur biner (4 batang) dan terner (2 batang) dalam rantai enam batang; rumus Kutzbach planar.</p>
-  <h4>Definisi &amp; notasi</h4><p>M = 3(n − 1) − 2j₁ − j₂; untuk n = 6, j₁ = 7, j₂ = 0 ⇒ M = 3(5) − 2(7) = 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi jumlah batang biner dan terner (tidak ada batang kuaterner pada rantai enam batang M = 1). 2. Verifikasi Σ batang = 6 dan Σ sendi pin = 7. 3. Pastikan tidak ada sub-rantai terkunci (M_lokal = 0) seperti segitiga kaku tak sengaja (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 4 batang biner (2 sendi masing-masing) + 2 batang terner (3 sendi masing-masing) memberi total ujung sendi = 4(2) + 2(3) = 14 ujung = 7 sendi pin penuh, sehingga M = 15 − 14 = 1. Latihan: uji apakah 3 batang biner + 3 batang terner mungkin membentuk mekanisme enam batang M = 1 (hitung total ujung sendi).</p>
-  <h4>Batas Cakupan</h4><p>Analisis topologi rantai delapan batang atau mekanisme spasial berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Memperluas rumus Mobilitas Bab 2.C menuju topologi mekanisme majemuk (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan dua batang terner beserta satu batang biner membentuk loop segitiga sehingga sistem terkunci (struktur kaku lokal).</p>
+  <h4>Tujuan</h4><p>Menghitung perubahan gamma_min akibat toleransi panjang laser-cut atau CNC.</p>
+  <h4>Poin bahasan</h4><p>Memastikan desain tetap lolos Grashof dan >= 40 deg pada kondisi terburuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji kombinasi terburuk (S + t, L + t) vs (P - t, Q - t).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan margin keamanan minimal 2-5 derajat pada gamma_min nominal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika S + L = 0,330 m dan P + Q = 0,332 m, toleransi +-1 mm pada tiap batang dapat mengubahnya menjadi non-Grashof dan macet! Latihan: berapa batas toleransi per batang agar selisih 0,004 m tidak pernah terlampaui? (kunci: < 0,001 m atau +-1 mm ketat; lebih aman < +-0,5 mm).</p>
+  <h4>Batas Cakupan</h4><p>Analisis skenario terburuk (worst-case).</p>
+  <h4>Keterkaitan</h4><p>Penting untuk DFM 4-bar. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>B. Topologi Watt vs Stephenson berdasarkan susunan batang terner</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada topologi watt vs stephenson berdasarkan susunan batang terner.</p>
+  <summary><h3>B. Efek Backlash Pin terhadap Lompatan Percepatan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan munculnya bunyi ketuk (impact) saat gaya pada sendi berbalik arah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan secara tepat rantai enam batang Watt dan Stephenson serta mengenali inversi utamanya dalam mesin industri.</p>
-  <h4>Poin bahasan</h4><p>Rantai Watt (dua batang terner terhubung langsung oleh satu sendi pin: Watt I, Watt II); rantai Stephenson (dua batang terner terpisah oleh batang-batang biner: Stephenson I, II, III).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jumlah topologi dasar enam batang: 2 (Watt dan Stephenson); total inversi berbeda: 2 inversi Watt + 3 inversi Stephenson = 5 mekanisme enam batang.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tandai kedua batang terner pada diagram kinematika. 2. Jika kedua batang terner berbagi satu sendi pin langsung ⇒ klasifikasikan sebagai Watt. 3. Jika tidak berbagi sendi pin langsung ⇒ klasifikasikan sebagai Stephenson. 4. Tentukan batang mana yang dijadikan rangka tetap (ground) untuk menetapkan nomor inversinya (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme penggerak dua pintu paralel atau tuas kemudi seri sering memakai Watt II (dua loop empat batang disusun seri). Mekanisme dwell berbasis kurva coupler menggunakan Stephenson III. Latihan: gambarkan sketsa kerangka dasar Watt I dan Stephenson III lalu lingkari kedua batang ternernya.</p>
-  <h4>Batas Cakupan</h4><p>Derivasi enumerasi graf kinematika lengkap (metode Crossley/Grübler) diserahkan pada mata kuliah Kinematika Lanjut.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar pembacaan peta gerak enam batang sebelum menghitung pusat sesaat Subbab 16.C (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Salah mengira Watt dan Stephenson dibedakan oleh jumlah batang padahal keduanya sama-sama memiliki 6 batang dan 7 sendi pin.</p>
+  <h4>Tujuan</h4><p>Menjelaskan munculnya bunyi ketuk (impact) saat gaya pada sendi berbalik arah.</p>
+  <h4>Poin bahasan</h4><p>Mendeteksi posisi sudut saat pin berpindah sisi kontak lubang bushing.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dampak celah radial c_r terjadi saat gaya reaksi melewati nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan bantalan gelinding ber-preload atau bushing presisi untuk aplikasi berkecepatan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pin longgar 0,1 mm pada kecepatan 1.000 rpm menimbulkan tumbukan berulang 16,7 kali per detik. Latihan: komponen apa yang efektif mengurangi backlash engsel? (kunci: bantalan bola/jarum presisi atau preload pegas).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan umur L10 bantalan.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani kinematika ideal ke keandalan mesin. Sumber: Norton (2020), ed. ke-6, Bab 7.</p>
   </details>
   <details>
-  <summary><h3>C. Pemetaan 15 pusat sesaat dengan lingkaran Kennedy untuk enam batang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemetaan 15 pusat sesaat dengan lingkaran kennedy untuk enam batang.</p>
+  <summary><h3>C. Desain Offset Bidang untuk Menghindari Tabrakan Batang</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur susunan lapisan batang (layer stacking) agar crank dan rocker bebas berputar 360 derajat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung jumlah pusat sesaat pada mekanisme enam batang dan memetakan urutan pencarian pusat sesaat yang tidak dapat dilihat langsung.</p>
-  <h4>Poin bahasan</h4><p>Jumlah pasangan batang N = n(n − 1)/2 = 6(5)/2 = 15 pusat sesaat; 7 pusat sesaat primer (pada 7 sendi pin); 8 pusat sesaat sekunder yang dicari lewat perpotongan garis Kennedy.</p>
-  <h4>Definisi &amp; notasi</h4><p>N = 15 titik IC; n_primer = 7; n_sekunder = 8; titik sudut pada poligon/lingkaran Kennedy berjumlah 6 titik (1–6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar lingkaran dengan 6 simpul berlabel 1 sampai 6. 2. Tarik 7 tali busur penuh untuk ketujuh sendi pin fisik. 3. Cari tali busur kosong yang membentuk diagonal bersama dua segitiga tertutup. 4. Tarik dua garis kolinear di diagram mekanisme untuk mendapatkan perpotongan IC baru; ulangi hingga 15 titik lengkap (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada konfigurasi Watt II (loop 1-2-3-4 dan loop 1-4-5-6), IC₁₄ langsung ditemukan dari loop pertama, lalu digunakan sebagai jembatan penghubung untuk menemukan kecepatan masukan pada loop kedua (batang 5 dan 6). Latihan: gambar lingkaran Kennedy untuk Watt I dan identifikasi 3 IC sekunder pertama yang dapat dicari.</p>
-  <h4>Batas Cakupan</h4><p>Metode matriks analitik untuk menemukan pusat sesaat mekanisme kompleks tidak dicakup dalam buku pengantar ini.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan secara langsung metode Bab 8–9 pada mekanisme n = 6 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menggambar garis bantu sembarang tanpa memverifikasi bahwa kedua segitiga di dalam lingkaran Kennedy benar-benar berbagi sisi target.</p>
+  <h4>Tujuan</h4><p>Mengatur susunan lapisan batang (layer stacking) agar crank dan rocker bebas berputar 360 derajat.</p>
+  <h4>Poin bahasan</h4><p>Mencegah benturan fisik antar batang yang berada pada satu bidang 2D.</p>
+  <h4>Definisi &amp; notasi</h4><p>Susun ground di lapisan 1, crank di lapisan 2, coupler di lapisan 3, rocker di lapisan 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhitungkan momen lentur kecil akibat jarak offset sumbu terhadap lebar pin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: crank-rocker Grashof hanya dapat berputar penuh jika coupler berada pada bidang sejajar di depan/belakang crank. Latihan: apa kerugian utama jarak offset antar bidang yang terlalu besar? (kunci: timbul momen puntir dan lentur tambahan pada pin).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung tegangan lentur pin.</p>
+  <h4>Keterkaitan</h4><p>Keputusan tata letak mekanis praktis. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>D. Strategi dekomposisi menjadi dua loop empat batang berurutan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada strategi dekomposisi menjadi dua loop empat batang berurutan.</p>
+  <summary><h3>D. Menjaga Pusat Massa Coupler Ringan untuk Beban Getaran Rendah</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan pengaruh massa dan posisi G coupler terhadap gaya goyang rangka.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis posisi dan kecepatan mekanisme enam batang dengan memecahnya menjadi dua sub-masalah empat batang yang diselesaikan secara berurutan.</p>
-  <h4>Poin bahasan</h4><p>Urutan solusi seri (Watt II, Stephenson III): keluaran sudut/kecepatan loop pertama (mis. rocker batang 4 atau titik coupler C) menjadi masukan langsung bagi loop kedua (batang 5 dan 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Loop 1: (O₂–A–B–O₄) → output θ₄, ω₄ atau v_C; Loop 2: input dari Loop 1 → output θ₆, ω₆.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi sub-rantai empat batang pertama yang memuat engkol penggerak dan rangka tetap. 2. Selesaikan posisi dan kecepatan Loop 1 memakai metode Bab 3 &amp; 9. 3. Gunakan hasil titik sambung atau sudut output Loop 1 sebagai input Loop 2. 4. Periksa konsistensi skala gambar pada kedua loop (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mesin pemotong karton tipe Stephenson III, titik coupler C dari empat batang bawah menggerakkan link penghubung 5 menuju pisau ayun 6; gerak dwell pendek terjadi ketika titik C melewati busur lingkaran yang berpusat di titik engsel pisau saat berhenti. Latihan: uraikan mekanisme engsel bagasi mobil enam batang menjadi Loop 1 dan Loop 2.</p>
-  <h4>Batas Cakupan</h4><p>Mekanisme enam batang non-serial (loop terkopel serentak seperti Stephenson II) membutuhkan penyelesaian persamaan simultan yang berada di luar cakupan bab pengantar ini.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan kemampuan analisis empat batang Bab 3–13 sebagai blok bangunan sistem lebih besar (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menyelesaikan Loop 2 terlebih dahulu padahal kecepatan titik penghubung belum diketahui dari Loop 1.</p>
+  <h4>Tujuan</h4><p>Menunjukkan pengaruh massa dan posisi G coupler terhadap gaya goyang rangka.</p>
+  <h4>Poin bahasan</h4><p>Mengoptimalkan geometri rangka batang (I-beam atau truss) dari sudut pandang kinematik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya inersia berbanding lurus dengan massa dan percepatan a_G.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pangkas massa di ujung jauh dari tumpuan engsel tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memangkas massa coupler sebesar 30% langsung memangkas gaya inersia sekitar 30% pada percepatan yang sama. Latihan: mengapa aluminium sering dipilih untuk coupler kecepatan tinggi? (kunci: rasio kekakuan terhadap berat yang baik).</p>
+  <h4>Batas Cakupan</h4><p>Detail penyeimbangan gaya penuh berada di buku dinamika lanjut.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan bentuk fisik dengan percepatan. Sumber: Norton (2020), ed. ke-6, Bab 12.</p>
   </details>
   <details>
-  <summary><h3>E. Contoh aplikasi enam batang: mekanisme dwell dan pengangkat industri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada contoh aplikasi enam batang: mekanisme dwell dan pengangkat industri.</p>
+  <summary><h3>E. Daftar Periksa Kesiapan Manufaktur Empat Batang</h3></summary>
+  <p><strong>Catatan:</strong> Checklist lima butir sebelum gambar kerja dikirim ke bengkel permesinan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengidentifikasi keunggulan fungsional mekanisme enam batang dibanding empat batang pada kasus nyata otomasi industri dan mesin kemasan.</p>
-  <h4>Poin bahasan</h4><p>Single-dwell (berhenti sejenak satu kali per putaran engkol) menggunakan busur coupler hampir melingkar; penguatan gaya mekanis tinggi pada alat penjepit (toggle-compound press) dua tahap.</p>
-  <h4>Definisi &amp; notasi</h4><p>Durasi dwell dinyatakan dalam rentang sudut engkol Δθ₂_dwell (mis. 40°–60°); variasi gerak output selama dwell toleransi ≤ 0,5 mm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Petakan kebutuhan jeda kerja (dwell) atau lintasan bertahap mesin. 2. Pilih coupler curve yang memiliki ruas mendekati busur lingkaran (jari-jari R_c) atau garis lurus (Subbab 11.B). 3. Pasang batang penghubung 5 sepanjang R_c dari titik coupler ke tuas output 6. 4. Uji toleransi simpangan selama rentang dwell (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mesin pengisian botol otomatis, lengan pengisi menggunakan mekanisme dwell enam batang agar nozel berhenti selama ~50° putaran engkol di atas leher botol untuk proses injeksi cairan tanpa menghentikan poros motor utama. Latihan: sebutkan dua keuntungan mekanisme dwell enam batang dibanding sistem motor stepper untuk lini produksi berkecepatan tinggi.</p>
-  <h4>Batas Cakupan</h4><p>Sintesis cam-follower sebagai alternatif penghasil dwell presisi tinggi dirujuk ke buku Mekanisme Bubungan pada rumpun yang sama.</p>
-  <h4>Keterkaitan</h4><p>Menutup perluasan enam batang sebelum membandingkan ketelitian metode pusat sesaat vs poligon kecepatan pada Bab 17 (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Mengharapkan dwell absolut (0,000 mm) dari mekanisme taut murni padahal selalu ada deviasi kecil dari busur lingkaran sejati.</p>
+  <h4>Tujuan</h4><p>Checklist lima butir sebelum gambar kerja dikirim ke bengkel permesinan.</p>
+  <h4>Poin bahasan</h4><p>Menjamin prototipe bergerak mulus pada perakitan pertama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek Grashof terburuk; cek gamma >= 40 deg; cek layer offset; cek celah baut; cek stopper.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji animasi CAD penuh 360 derajat sebelum memotong pelat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menambahkan stopper karet pada batas ayun mencegah kerusakan jika beban mendadak lepas. Latihan: sebutkan dua cek wajib selain Grashof sebelum produksi (kunci: sudut transmisi dan interferensi sapuan batang).</p>
+  <h4>Batas Cakupan</h4><p>Menutup topik praktis manufaktur.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke studi lanjut Bab 15-18. Sumber: Norton (2020), ed. ke-6, Bab 2-3.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Perbandingan Metode Pusat Sesaat vs Poligon Kecepatan untuk ω₄ dan v_P</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan secara langsung dua metode grafis-analitik utama—metode pusat sesaat (IC) dan metode poligon kecepatan relatif—dari segi jumlah langkah, informasi yang dihasilkan, potensi kesalahan, dan kriteria pemilihan di lapangan.</p>
+<summary><h2>Bab 15: Pengantar Mekanisme Enam Batang (Watt dan Stephenson)</h2></summary>
+<p><strong>Catatan:</strong> Mengenal perluasan rantai empat batang menjadi enam batang untuk lintasan dan waktu diam (dwell) lebih kompleks.</p>
   <details>
-  <summary><h3>A. Studi komparatif perhitungan ω₄ pada satu konfigurasi yang sama</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada studi komparatif perhitungan ω₄ pada satu konfigurasi yang sama.</p>
+  <summary><h3>A. Topologi Watt-I/II versus Stephenson-I/II/III</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan cara menempatkan dua link terner pada rantai enam batang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung kecepatan sudut rocker ω₄ pada satu mekanisme empat batang yang sama menggunakan metode pusat sesaat dan metode poligon kecepatan, lalu memverifikasi kesamaan hasilnya.</p>
-  <h4>Poin bahasan</h4><p>Data tunggal crank-rocker (L₁–L₄, θ₂, ω₂); solusi jalur 1 via rasio jarak ke I₂₄; solusi jalur 2 via poligon kecepatan vektor (v_A, v_B/A, v_B); pemeriksaan deviasi relatif.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jalur IC: ω₄ = ω₂ · (I₁₂I₂₄)/(I₁₄I₂₄); Jalur Poligon: ω₄ = v_B / L₄; Δ% = |ω₄,IC − ω₄,pol|/ω₄,pol × 100%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar konfigurasi mekanisme berskala tepat satu kali. 2. Kerjakan Jalur IC untuk mendapatkan ω₄ beserta arah putar. 3. Kerjakan Jalur Poligon pada kertas terpisah untuk memperoleh v_A, v_B/A, dan v_B lalu hitung ω₄. 4. Bandingkan kedua nilai; target selisih ≤ 2% pada gambar manual teliti (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada L₁ = 160, L₂ = 50, L₃ = 140, L₄ = 110 mm dengan θ₂ = 60° dan ω₂ = 10 rad/s CCW, misalkan hasil analitik referensi memberi ω₄ ≈ 3,12 rad/s CCW; pengukuran gambar teliti via IC memberi ~3,10 rad/s dan poligon memberi ~3,15 rad/s (selisih ≈ 1,6%). Latihan: terapkan kedua metode pada θ₂ = 120° dan periksa tanda arah putar ω₄ (apakah berbalik arah).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode aljabar bilangan kompleks yang dijelaskan pada buku lanjutan dinamika mekanisme.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan metode Bab 9 (IC) dan pengingat vektor Bab 47 untuk audit silang mandiri (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menyalin hasil metode pertama ke metode kedua sehingga fungsi pemeriksaan silang (cross-check) menjadi tidak bermakna.</p>
+  <h4>Tujuan</h4><p>Mengenali perbedaan posisi relatif link terner terhadap ground.</p>
+  <h4>Poin bahasan</h4><p>Watt: kedua link terner bertetangga langsung; Stephenson: kedua link terner dipisah link biner.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lima inversi klasik berasal dari dua topologi induk Watt dan Stephenson.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi dulu link terner (3 node) lalu cek apakah keduanya berbagi satu engsel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Watt-II sering dipakai sebagai gabungan seri dua 4-bar berurutan. Latihan: berapa total sendi pin ekuivalen pada kedua topologi 6-batang? (kunci: 7 sendi R).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas mekanisme 8-batang.</p>
+  <h4>Keterkaitan</h4><p>Perluasan alami dari 4-bar. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
   <details>
-  <summary><h3>B. Menentukan kecepatan titik coupler P: efektivitas I₁₃ vs metode bayangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada menentukan kecepatan titik coupler p: efektivitas i₁₃ vs metode bayangan.</p>
+  <summary><h3>B. Analisis Bertahap Mekanisme Seri Watt-II</h3></summary>
+  <p><strong>Catatan:</strong> Memecah 6-batang Watt-II menjadi dua loop 4-bar yang diselesaikan berurutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan efisiensi dan ketelitian pencarian vektor kecepatan v_P pada titik coupler sembarang memakai I₁₃ terhadap metode bayangan kecepatan (velocity image).</p>
-  <h4>Poin bahasan</h4><p>Jalur IC memakai jari-jari putar P–I₁₃ dan ω₃ = v_A / (A–I₁₃); jalur poligon memakai segitiga kecepatan mirip a–b–p terhadap segitiga fisik A–B–P (teorema bayangan kecepatan).</p>
-  <h4>Definisi &amp; notasi</h4><p>v_P = ω₃ · (P–I₁₃) ⊥ (P–I₁₃); kesebangunan segitiga poligon: Δabp ∼ ΔABP (orientasi sudut yang sama).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Untuk mencari kecepatan 1 titik coupler saja pada satu posisi, ukur jarak P–I₁₃ dari gambar dan hitung v_P langsung. 2. Jika harus mencari kecepatan 3–5 titik sekaligus pada batang penghubung yang sama, gunakan poligon dengan bayangan segitiga Δabp. 3. Pastikan arah rotasi puncak p terhadap garis a–b identik dengan orientasi P terhadap A–B (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada batang penghubung dengan pin A, B dan titik lengan pemotong P membentuk segitiga 30°, metode IC langsung menemukan arah dan besar v_P tanpa menggambar segitiga poligon tambahan; namun ketika mengevaluasi 4 titik semprot berbeda sekaligus, bayangan poligon jauh lebih ringkas dan tidak mengotori sketsa mekanisme. Latihan: gambar bayangan kecepatan titik P dan verifikasi arahnya tegak lurus terhadap garis P–I₁₃.</p>
-  <h4>Batas Cakupan</h4><p>Analisis percepatan Coriolis untuk sendi geser pada coupler berada di luar lingkup perbandingan ini.</p>
-  <h4>Keterkaitan</h4><p>Menegaskan sinergi antara Bab 9.C (kecepatan coupler via IC) dan analisis kinematika grafis klasik (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Membalik orientasi segitiga bayangan p ke sisi berlawanan dari garis a–b sehingga arah vektor kecepatan v_P meleset jauh.</p>
+  <h4>Tujuan</h4><p>Memecah 6-batang Watt-II menjadi dua loop 4-bar yang diselesaikan berurutan.</p>
+  <h4>Poin bahasan</h4><p>Menerapkan seluruh rumus Bab 6-9 dua kali berturut-turut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Output theta_4 dari loop pertama menjadi input theta_2' bagi loop kedua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa sudut transmisi pada kedua loop secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila loop 1 memberi ayunan 65 derajat, loop 2 dapat melipatgandakannya atau membalik arahnya. Latihan: keuntungan utama menganalisis Watt-II dibanding Stephenson-III? (kunci: dapat diselesaikan berurutan tanpa matriks 4x4 simultan).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada topologi seri.</p>
+  <h4>Keterkaitan</h4><p>Menghindari perhitungan rumit tak perlu. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>C. Kelebihan dan keterbatasan metode pusat sesaat (IC)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kelebihan dan keterbatasan metode pusat sesaat (ic).</p>
+  <summary><h3>C. Dwell Linkage Enam Batang Menggunakan Coupler Curve</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas konsep pemasangan dyad output pada titik busur lingkaran coupler.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menilai secara objektif kondisi di mana metode pusat sesaat unggul mutlak maupun saat ia kehilangan kepraktisan.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan: sangat cepat untuk satu variabel skalar (ω₄ atau v_P tunggal), tidak memerlukan skala poligon vektor terpisah, memberi intuisi visual titik diam sesaat. Keterbatasan: tidak langsung menghasilkan percepatan (a ≠ α × r karena pusat sesaat terus berpindah!), serta sensitif saat dua batang hampir sejajar sehingga I₁₃ atau I₂₄ jauh di luar kertas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kondisi rawan singularitas grafis: sudut perpotongan dua garis proyeksi φ kurang dari 15° (titik IC melayang jauh).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa dulu sudut perpotongan kedua garis pembentuk I₁₃ dan I₂₄. 2. Jika sudut ≥ 20° dan titik jatuh di dalam area gambar, pilih metode IC. 3. Jika target meliputi analisis percepatan linear/sudut, segera alihkan ke metode vektor poligon atau analitik (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada posisi crank-rocker saat engkol O₂A sejajar dengan batang rocker O₄B, I₁₃ tidak dapat ditemukan secara grafis di kertas A4 karena terletak di tak hingga (∞). Saat itu, ω₃ = 0 dan batang 3 mengalami gerak translasi murni (v_A = v_B). Latihan: sebutkan mengapa rumus a_P = α₃ × r_{P/I₁₃} secara umum SALAH jika diterapkan pada pusat sesaat kecepatan.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan lengkap pusat sesaat percepatan (inflection circle/Bresse circle) berada di luar lingkup buku dasar ini.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembaca menghadapi analisis batas ketelitian pusat sesaat pada Bab 20.A (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Memakai titik I₁₃ untuk menghitung percepatan titik P seolah-olah I₁₃ merupakan engsel tetap yang tidak bergerak terhadap rangka.</p>
+  <h4>Tujuan</h4><p>Mengulas konsep pemasangan dyad output pada titik busur lingkaran coupler.</p>
+  <h4>Poin bahasan</h4><p>Memahami mekanisme jeda diam mekanis tanpa cam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat dwell: jarak P ke engsel ayun konstan selama rentang sudut kerja.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi simpangan sudut output selama segmen dwell (biasanya < 1 derajat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin penempel label otomatis memanfaatkan dwell 6-bar untuk menahan kemasan. Latihan: apakah dwell 6-bar membutuhkan pegas penekan seperti cam force-closed? (kunci: tidak, seluruh sendinya form-closed).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi numerik dwell.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 11C. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>D. Kelebihan dan keterbatasan metode poligon kecepatan relatif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kelebihan dan keterbatasan metode poligon kecepatan relatif.</p>
+  <summary><h3>D. Menghitung 15 Instant Center pada Watt-I</h3></summary>
+  <p><strong>Catatan:</strong> Penerapan sistematis diagram lingkaran 6 titik tanpa melompati urutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi ruang lingkup penggunaan metode poligon kecepatan ketika dibutuhkan data lengkap vektor relatif maupun persiapan menuju analisis percepatan.</p>
-  <h4>Poin bahasan</h4><p>Keunggulan: selalu menghasilkan seluruh kecepatan relatif (v_B/A, v_C/B), mudah dilanjutkan langsung ke poligon percepatan (karena komponen normal a_n = v_rel² / L memakai hasil poligon kecepatan), bebas masalah titik IC di tak hingga. Keterbatasan: butuh ruang kertas dua kali lipat dan rentan akumulasi galat skala bila banyak tautan.</p>
-  <h4>Definisi &amp; notasi</h4><p>a_{B/A}^n = (v_{B/A})² / L₃; ketelitian grafis tipikal poligon manual ±1%–3%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan poligon kecepatan setiap kali tugas menuntut analisis percepatan setelahnya. 2. Pilih skala kecepatan yang mengisi minimal 60% lebar area gambar guna menekan galat baca penggaris. 3. Tandai asal kutub O_v secara tegas dan gunakan garis tebal khusus untuk vektor absolut (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada desain lengan pemukul cepat yang memerlukan gaya inersia dinamis (m·a_G), perancang harus memiliki vektor a_G sehingga lebih efisien membangun poligon kecepatan sejak awal dibanding mencari IC. Latihan: identifikasi tiga situasi kerja di mana poligon kecepatan lebih menguntungkan dibanding IC.</p>
-  <h4>Batas Cakupan</h4><p>Analisis dinamika gaya inersia lanjutan (metode D'Alembert / matriks) dirujuk ke buku Dinamika Mesin.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi panduan pemilihan metode Bab 17.C dengan tabel keputusan praktis Subbab 17.E (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Memakai skala poligon terlalu kecil sehingga panjang vektor v_B/A hanya 8 mm dan galat pembacaan ±0,5 mm menimbulkan kesalahan lebih dari 6%.</p>
+  <h4>Tujuan</h4><p>Penerapan sistematis diagram lingkaran 6 titik tanpa melompati urutan.</p>
+  <h4>Poin bahasan</h4><p>Menyelesaikan 8 pusat tersembunyi dari 7 pusat primer.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan tabel pelacakan pasangan (i, j) hingga semua 15 kotak terisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai pusat primer dulu, lalu cari pusat yang diapit dua segitiga lengkap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pusat terhubung dengan ground (I_13, I_15, I_16) dicari paling dulu untuk kecepatan absolut. Latihan: berapa total instant center pada mekanisme 6-batang? (kunci: 15).</p>
+  <h4>Batas Cakupan</h4><p>Menutup perluasan instant center.</p>
+  <h4>Keterkaitan</h4><p>Lanjutan langsung Bab 5E. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Matriks keputusan pemilihan metode untuk praktik rekayasa</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada matriks keputusan pemilihan metode untuk praktik rekayasa.</p>
+  <summary><h3>E. Kriteria Pemilihan: Empat Batang vs Enam Batang</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kapan kompleksitas dua batang tambahan benar-benar sepadan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun panduan keputusan cepat bagi teknisi dan mahasiswa untuk memilih metode IC, poligon kecepatan, atau perhitungan analitik sesuai kondisi masalah.</p>
-  <h4>Poin bahasan</h4><p>Kriteria pemilihan: target output (ω₄ tunggal vs profil percepatan penuh), posisi tautan (normal vs hampir sejajar), jumlah iterasi sudut (1 posisi vs 360° penuh), dan ketersediaan perangkat lunak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Aturan praktis: 1 posisi cepat → IC; lanjut percepatan → Poligon; evaluasi 360° penuh → Analitik/CAD.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tanyakan apakah hanya 1–2 kecepatan yang dicari pada 1 posisi (pilih IC). 2. Tanyakan apakah titik IC jatuh di luar lembar kerja (alihkan ke Poligon). 3. Tanyakan apakah perlu puluhan posisi untuk grafik atau optimasi (alihkan ke rumus analitik). 4. Lakukan audit silang kedua metode minimal pada 1 posisi kritis (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: saat mengaudit cepat prototipe penjepit manual di bengkel hanya untuk memastikan kecepatan rahang pada posisi mengunci, metode IC selesai dalam 3 menit dengan penggaris. Namun saat mengoptimasi mesin pengemas berkecepatan 300 siklus/menit, model analitik/CAD wajib digunakan. Latihan: pilih metode paling tepat untuk 4 skenario tugas desain mekanisme yang berbeda dan jelaskan alasannya.</p>
-  <h4>Batas Cakupan</h4><p>Pemilihan perangkat lunak MBS komersial spesifik tidak dievaluasi dalam buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menutup perbandingan metodologis Bab 17 sebelum masuk ke rasio waktu maju-mundur Bab 18 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Memaksakan satu metode favorit untuk semua jenis masalah tanpa menimbang risiko singularitas dan kebutuhan data lanjutan.</p>
+  <h4>Tujuan</h4><p>Menentukan kapan kompleksitas dua batang tambahan benar-benar sepadan.</p>
+  <h4>Poin bahasan</h4><p>Menjaga desain tetap sesederhana mungkin (parsimony).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tambahan 2 batang menambah 3 engsel, gesekan, celah backlash, dan biaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih 6-bar hanya jika 4-bar tidak mampu memenuhi syarat dwell atau ayunan ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sudut ayun > 120 derajat tidak tercapai oleh satu crank-rocker dengan gamma >= 40 deg, tambahkan 2 batang Watt-II. Latihan: risiko utama menambah jumlah sendi engsel? (kunci: akumulasi backlash dan kerugian gesek naik).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Membuka jalan ke komputasi Bab 16-17. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Rasio Waktu Maju-Mundur (Quick-Return Ratio) dan Sintesis Offset Crank-Rocker</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme balik cepat (quick-return) pada crank-rocker tak simetris (offset), merumuskan hubungan sudut ketidakseimbangan δ dan rasio waktu Q, serta menyajikan prosedur sintesis geometris dan analitis lengkap.</p>
+<summary><h2>Bab 16: Implementasi Python dan Spreadsheet untuk 4-Bar</h2></summary>
+<p><strong>Catatan:</strong> Membangun lembar kerja atau skrip simulasi 360 derajat penuh yang memvalidasi posisi, kecepatan, percepatan, dan sudut transmisi.</p>
   <details>
-  <summary><h3>A. Asal fisik ketidakseimbangan waktu pada crank-rocker offset</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada asal fisik ketidakseimbangan waktu pada crank-rocker offset.</p>
+  <summary><h3>A. Struktur Skrip Python Simulasi Empat Batang 360 Derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun fungsi modular solve_fourbar(d, a, b, c, th2, w2, alpha2).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan secara geometris mengapa sudut sapuan maju (cutting/advance stroke) membutuhkan putaran engkol lebih besar daripada langkah balik (return stroke).</p>
-  <h4>Poin bahasan</h4><p>Perbandingan posisi ekstrem inner/outer dead center yang tidak berjarak 180° pada putaran engkol ketika garis perpanjangan engkol dan batang penghubung tidak kolinear terhadap sumbu gerak tetap; sudut ketidakseimbangan δ.</p>
-  <h4>Definisi &amp; notasi</h4><p>α + β = 360°; δ = |α − β| = |180° − β| · 2 (atau β = 180° − δ, α = 180° + δ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar lingkaran engkol berpusat di O₂ dengan jari-jari L₂. 2. Tandai dua posisi ekstrem B₁ dan B₂ rocker pada busur berpusat O₄ dengan jari-jari L₄. 3. Tarik garis lurus O₂B₁ dan O₂B₂ hingga memotong lingkaran engkol di A₁ dan A₂. 4. Ukur sudut putaran engkol maju α dan balik β (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika langkah potong maju memerlukan α = 210° putaran engkol dan langkah balik kosong hanya memerlukan β = 150°, maka sudut ketidakseimbangan adalah δ = 30°. Waktu maju 1,40 kali lebih lama dibanding waktu balik tanpa mengubah kecepatan motor! Latihan: periksa apakah crank-rocker segaris dengan O₂B₁ dan O₂B₂ simetris memiliki δ = 0° (Q = 1).</p>
-  <h4>Batas Cakupan</h4><p>Mekanisme quick-return tipe slotting/Whitworth menggunakan sendi geser dibahas dalam buku Slider-Crank dan Inversi (Buku 49).</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan sintesis dua posisi Bab 10.D menuju desain gerak asimetris berproduktivitas tinggi (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Mengira kecepatan motor harus dibalik atau dipercepat secara elektronik untuk mendapatkan gerak balik cepat.</p>
+  <h4>Tujuan</h4><p>Menyusun fungsi modular solve_fourbar(d, a, b, c, th2, w2, alpha2).</p>
+  <h4>Poin bahasan</h4><p>Mengeksekusi seluruh siklus 0-360 derajat dalam milidetik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan fungsi: cek Grashof -> hitung K1-K5 -> th3/th4 -> w3/w4 -> alpha3/alpha4 -> gamma.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan array numpy np.linspace(0, 2*np.pi, 361) untuk resolusi 1 derajat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan 361 titik sudut, seluruh profil posisi, kecepatan, dan percepatan terhitung lengkap sekaligus. Latihan: parameter apa yang wajib dicek sebelum mengambil sqrt(B^2 - 4AC)? (kunci: nilai diskriminan >= 0).</p>
+  <h4>Batas Cakupan</h4><p>Sebatas skrip analitik ringan.</p>
+  <h4>Keterkaitan</h4><p>Otomasi penuh Bab 6, 8, dan 9. Sumber: Norton (2020), ed. ke-6, Bab 4, 6, 7.</p>
   </details>
   <details>
-  <summary><h3>B. Rasio waktu Q dan konversi target sudut α, β</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada rasio waktu q dan konversi target sudut α, β.</p>
+  <summary><h3>B. Menangani Loncatan Branch (Angle Wrapping) di Kurva</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah garis vertikal palsu pada grafik saat sudut melompati +-180 derajat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung nilai rasio waktu maju-mundur Q dari sudut engkol α dan β serta menyelesaikan kebalikannya dari target Q mesin produksi.</p>
-  <h4>Poin bahasan</h4><p>Definisi rasio waktu (Time Ratio / Quick-Return Ratio) Q = t_maju / t_balik = α / β dengan asumsi ω₂ konstan; rentang praktis mesin pemotong/pengumpan Q = 1,2–1,6.</p>
-  <h4>Definisi &amp; notasi</h4><p>Q = α / β = (180° + δ) / (180° − δ); δ = 180° · (Q − 1)/(Q + 1); α = 360° · Q/(Q + 1); β = 360° / (Q + 1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan rasio Q yang diinginkan sesuai rasio kecepatan kerja terhadap kecepatan balik. 2. Hitung sudut ketidakseimbangan δ, sudut maju α, dan sudut balik β. 3. Pastikan ω₂ benar-benar konstan (beban motor/flywheel memadai). 4. Catat batas praktis: Q lebih dari 1,8 sering memicu γ_min turun tajam di bawah 40° (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk target Q = 1,50, δ = 180° × (0,5 / 2,5) = 36°; sehingga α = 216° dan β = 144° (cek: 216 + 144 = 360°, 216/144 = 1,50). Latihan: hitung α, β, dan δ untuk mesin gergaji ayun yang memerlukan Q = 1,35.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas regulasi kecepatan sudut motor menggunakan roda gila (flywheel) yang berada pada buku Dinamika Mesin.</p>
-  <h4>Keterkaitan</h4><p>Menjadi input langsung prosedur konstruksi grafis sintesis offset pada Subbab 18.C (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menukar posisi α dan β sehingga mesin justru melangkah maju cepat (memotong terlalu cepat) dan kembali lambat.</p>
+  <h4>Tujuan</h4><p>Mencegah garis vertikal palsu pada grafik saat sudut melompati +-180 derajat.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan np.unwrap untuk menghasilkan kurva sudut kontinu.</p>
+  <h4>Definisi &amp; notasi</h4><p>arctan2 mengembalikan nilai dalam rentang [-pi, pi].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan np.unwrap(theta_array) sebelum memplot atau menghitung turunan numerik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: loncatan dari +179 deg ke -179 deg diubah menjadi +179 deg ke +181 deg agar grafik mulus. Latihan: apakah loncatan +-180 deg merusak perhitungan cos dan sin? (kunci: tidak, hanya merusak grafik dan beda hingga).</p>
+  <h4>Batas Cakupan</h4><p>Teknik visualisasi numerik penting.</p>
+  <h4>Keterkaitan</h4><p>Menghindari bug plot klasik. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>C. Prosedur sintesis grafis offset crank-rocker (metode busur)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada prosedur sintesis grafis offset crank-rocker (metode busur).</p>
+  <summary><h3>C. Mengotomatiskan Verifikasi Residu Loop Closure</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan assert error < 1e-9 pada setiap titik siklus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membangun dimensi L₁, L₂, L₃, L₄ untuk spesifikasi target sudut ayun Ψ dan rasio waktu Q secara tepat di atas lembar gambar.</p>
-  <h4>Poin bahasan</h4><p>Metode sintesis dua kedudukan ber-rasio waktu (timing synthesis) berdasarkan posisi titik B₁ dan B₂ yang terhubung ke poros O₂ pada sudut pertemuan α − 180° = δ (atau 180° − β).</p>
-  <h4>Definisi &amp; notasi</h4><p>Input: L₄, Ψ, Q → δ = 180°(Q − 1)/(Q + 1). Sudut ΔB₁O₂B₂ = δ; konstruksi lokasi O₂ pada busur/lingkaran konstruksi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar rocker O₄B₁ dan O₄B₂ sepanjang L₄ dengan sudut apit Ψ. 2. Hubungkan B₁–B₂. 3. Pada titik B₁ tarik garis konstruksi membentuk sudut (90° − δ) terhadap B₁B₂ dan buat garis sumbu tegak lurus B₁B₂ untuk menentukan pusat lingkaran konstruksi C (tempat titik O₂ bersemayam). 4. Pilih satu posisi O₂ pada busur tersebut agar jarak L₁ proporsional dan γ_min baik. 5. Ukur L₂ = (O₂B₂ − O₂B₁)/2 dan L₃ = (O₂B₂ + O₂B₁)/2 (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk L₄ = 100 mm, Ψ = 60°, dan Q = 1,25 (δ = 20°), B₁B₂ = 100 mm (segitiga sama sisi); titik O₂ dipilih di bagian kiri bawah busur yang berpotongan pada sudut 20° terhadap tali B₁B₂, menghasilkan sepasang nilai (L₁, L₂, L₃, L₄) unik yang menjamin Ψ = 60° dan Q = 1,25 tepat. Latihan: gambar ulang konstruksi untuk Ψ = 50° dan δ = 15°.</p>
-  <h4>Batas Cakupan</h4><p>Optimasi memilih titik O₂ paling optimum di sepanjang busur lingkaran konstruksi menggunakan komputasi dibahas pada literatur lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Memperluas sintesis dua kedudukan simetris Subbab 10.D ke kasus asimetris berwaktu (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Salah arah saat mengukur sudut δ dari sisi dalam atau luar tali B₁B₂ sehingga mekanisme yang dihasilkan malah menghasilkan Q kurang dari 1 atau tidak bisa dirakit.</p>
+  <h4>Tujuan</h4><p>Menambahkan assert error < 1e-9 pada setiap titik siklus.</p>
+  <h4>Poin bahasan</h4><p>Memastikan seluruh titik pada simulasi benar-benar tertutup rapat.</p>
+  <h4>Definisi &amp; notasi</h4><p>err = np.hypot(a*cos(th2)+b*cos(th3)-c*cos(th4)-d, a*sin(th2)+b*sin(th3)-c*sin(th4)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan max(err) di akhir laporan perhitungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: nilai max(err) sekitar 1e-16 m menandakan ketelitian presisi ganda IEEE-754. Latihan: bila max(err) = 0,1 m, apa kesalahan utamanya? (kunci: cabang akar theta_3 dan theta_4 tidak sepasang).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga integritas numerik.</p>
+  <h4>Keterkaitan</h4><p>Standar mutu simulasi rekayasa. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>D. Verifikasi Grashof, arah putar engkol, dan audit γ_min desain quick-return</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada verifikasi grashof, arah putar engkol, dan audit γ_min desain quick-return.</p>
+  <summary><h3>D. Mengekspor Tabel Ekstrem Kritis untuk Tim Analisis Gaya</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun ringkasan angka puncak gamma_min, |w4|_max, |alpha4|_max, dan |a_G|_max.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan mekanisme offset hasil sintesis benar-benar dapat berputar penuh 360° dengan arah putaran engkol yang benar dan γ_min aman.</p>
-  <h4>Poin bahasan</h4><p>Pentingnya arah putar motor (CW vs CCW) karena menukar arah putar membalik rasio waktu dari Q menjadi 1/Q; pengecekan ulang Grashof serta γ₁ dan γ₂ akibat sifat asimetris offset.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek 1: S + L ≤ P + Q; Cek 2: putaran engkol menempuh busur α saat rocker bergerak dari B₁ → B₂ (kerja); Cek 3: γ_min ≥ 40°.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Uji syarat Grashof hasil ukur/hitung L₁–L₄. 2. Pastikan arah putaran motor CW atau CCW dicantumkan jelas pada gambar kerja (karena kebalikannya membuat langkah maju justru cepat!). 3. Hitung γ₁ dan γ₂ pada d_min dan d_max. 4. Bila γ_min kurang dari 40°, geser titik O₂ sepanjang busur konstruksi dan hitung ulang (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sebuah rancangan quick-return Q = 1,50, memutar motor berlawanan dari tanda panah gambar kerja menghasilkan langkah potong cepat 144° dan balik lambat 216° (Q_efektif = 0,67!). Hal ini sering memicu mata pisau patah saat produksi awal. Latihan: tentukan tanda panah arah putar engkol CW/CCW yang benar pada hasil sketsa Subbab 18.C.</p>
-  <h4>Batas Cakupan</h4><p>Evaluasi torsi lonjakan dinamis pada langkah balik cepat tidak dibahas secara mendalam di bab ini.</p>
-  <h4>Keterkaitan</h4><p>Mengaitkan hasil sintesis Bab 18.C kembali ke audit kendali mutu Bab 5 dan Bab 15 (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencantumkan arah putar motor wajib pada gambar perakitan mekanisme quick-return.</p>
+  <h4>Tujuan</h4><p>Menyusun ringkasan angka puncak gamma_min, |w4|_max, |alpha4|_max, dan |a_G|_max.</p>
+  <h4>Poin bahasan</h4><p>Menyiapkan data masukan langsung untuk perancangan poros dan bantalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format tabel CSV atau ringkasan 5 baris parameter kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertakan sudut theta_2 terjadinya setiap nilai puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: laporan puncak mencakup gamma_min = 50,48 deg pada theta_2 = 0 deg dan gamma_max = 125,15 deg pada 180 deg. Latihan: sudut mana yang biasanya menghasilkan puncak |alpha4|? (kunci: dekat posisi titik mati atau sudut transmisi minimum).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pemodelan FEA.</p>
+  <h4>Keterkaitan</h4><p>Output siap pakai bagi insinyur struktur. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>E. Latihan perancangan quick-return untuk mesin pemotong/pengumpan sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada latihan perancangan quick-return untuk mesin pemotong/pengumpan sederhana.</p>
+  <summary><h3>E. Animasi Sederhana dan Pemeriksaan Visual Gerak</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi secara visual tidak adanya pembalikan lengan atau perpindahan cabang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyelesaikan satu tugas desain offset crank-rocker lengkap mulai dari target produktivitas hingga tabel dimensi terverifikasi.</p>
-  <h4>Poin bahasan</h4><p>Spesifikasi industri ringan: mesin pengumpan pelat tipis (feeder) dengan gerak ayun Ψ = 45°, rasio waktu Q = 1,40, kecepatan poros 60 rpm (1 siklus/detik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Q = 1,40 ⇒ δ = 30°, α = 210°, β = 150°; waktu maju t_maju = 0,583 s, waktu balik t_balik = 0,417 s.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Hitung δ, α, β, t_maju, dan t_balik. 2. Tetapkan panjang lengan pengumpan L₄ = 120 mm. 3. Konstruksi posisi O₂ dan tentukan L₁, L₂, L₃. 4. Laporkan uji Grashof, γ_min, serta arah putar wajib engkol (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan Ψ = 45° dan L₄ = 120 mm, panjang tali B₁B₂ = 2 × 120 × sin(22,5°) = 91,8 mm; waktu balik 0,417 s memberikan kecepatan rata-rata langkah balik 1,40× lebih cepat dari langkah dorong pelat. Latihan: evaluasi dampak jika target Q dinaikkan dari 1,40 ke 1,70 terhadap penurunan ruang gerak dan γ_min.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan kontrol elektronik sensor posisi maupun pengaman listrik mesin feeder.</p>
-  <h4>Keterkaitan</h4><p>Menutup kelompok desain kinematika fungsional sebelum studi kasus kendaraan dan industri Bab 19 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Hanya menghitung durasi langkah maju/balik tanpa memverifikasi apakah ruang gerak O₂–A menabrak meja kerja atau braket pengumpan.</p>
+  <h4>Tujuan</h4><p>Memverifikasi secara visual tidak adanya pembalikan lengan atau perpindahan cabang.</p>
+  <h4>Poin bahasan</h4><p>Menghasilkan plot multi-frame tiap 30 derajat dalam satu gambar (stroboskop).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tumpuk 12 rangka batang dengan warna transparan bertahap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kunci aspect ratio 1:1 dan beri batas sumbu seragam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gambar stroboskop 12 frame langsung memperlihatkan lintasan coupler P dan sapuan ayunan rocker. Latihan: mengapa tampilan stroboskop sering lebih jelas daripada video cepat? (kunci: seluruh posisi kritis dan ruang sapuan tampak serentak).</p>
+  <h4>Batas Cakupan</h4><p>Menutup komputasi.</p>
+  <h4>Keterkaitan</h4><p>Transisi menuju studi kasus Bab 17-18. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 19: Empat Batang pada Suspensi, Kemudi Ackermann, dan Pengunci Pintu Industri</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperlihatkan penerapan langsung mekanisme empat batang pada tiga sistem nyata bertekanan kerja tinggi: suspensi roda independen double-wishbone, geometri kemudi Ackermann, dan pengunci toggle pintu industri.</p>
+<summary><h2>Bab 17: Studi Kasus Terpadu: Desain Mekanisme Wiper Presisi</h2></summary>
+<p><strong>Catatan:</strong> Mengerjakan satu proyek lengkap empat batang dari spesifikasi sudut ayun hingga verifikasi numerik akhir.</p>
   <details>
-  <summary><h3>A. Suspensi roda independen double-wishbone sebagai mekanisme empat batang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada suspensi roda independen double-wishbone sebagai mekanisme empat batang.</p>
+  <summary><h3>A. Spesifikasi Target dan Pemilihan Panjang Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan sudut ayun target ~65 derajat, gamma_min >= 45 deg, dan putaran input 60 rpm.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memodelkan suspensi double-wishbone (SLA) kendaraan sebagai rantai empat batang planar dan membaca pengaruh panjang lengan terhadap sudut camber roda.</p>
-  <h4>Poin bahasan</h4><p>Rangka sasis = L₁, lengan ayun bawah (lower control arm) = L₂, knuckle/spindle roda = L₃, lengan ayun atas (upper control arm) = L₄; mengapa lengan atas dibuat lebih pendek (Short-Long Arm / SLA) agar camber tetap negatif saat roda mengayun naik (jounce).</p>
-  <h4>Definisi &amp; notasi</h4><p>Δθ₃ = perubahan sudut camber roda; pusat sesaat badan roda terhadap sasis I₁₃ = Instant Center suspensi; Roll Center (RC) dari perpotongan garis kontak ban ke I₁₃.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gambar penampang depan satu roda beserta titik engsel lengan atas-bawah. 2. Identifikasi titik I₁₃ (perpotongan perpanjangan kedua lengan wishbone). 3. Tarik garis dari titik pusat tapak ban (contact patch) menuju I₁₃; perpotongannya dengan sumbu tengah kendaraan adalah tinggi Roll Center. 4. Analisis arah perubahan camber saat roda bergerak naik 50 mm (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada suspensi SLA dengan lengan atas 25% lebih pendek dari lengan bawah, saat mobil menikung dan bodi miring, sisi luar suspensi tertekan sehingga ban memperoleh camber negatif ringan (~−0,5° sampai −1,5°), mempertahankan kontak tapak ban lebih rata dengan aspal. Latihan: sketsa apa yang terjadi pada sudut camber jika kedua lengan sama panjang dan sejajar (parallelogram).</p>
-  <h4>Batas Cakupan</h4><p>Analisis pegas koil, peredam kejut (damper), dan dinamika kendali penuh kendaraan dibahas pada rumpun Teknik Otomotif.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan konsep pusat sesaat Bab 8–9 dan inversi empat batang pada otomotif nyata (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Mengira kedua lengan suspensi double-wishbone harus sejajar dan sama panjang pada semua jenis mobil penumpang.</p>
+  <h4>Tujuan</h4><p>Menetapkan sudut ayun target ~65 derajat, gamma_min >= 45 deg, dan putaran input 60 rpm.</p>
+  <h4>Poin bahasan</h4><p>Menyusun kandidat dimensi (d=0,25; a=0,08; b=0,22; c=0,15) m.</p>
+  <h4>Definisi &amp; notasi</h4><p>n_in = 60 rpm (omega_2 = 6,283 rad/s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa syarat perakitan dan Grashof sebelum perhitungan lebih lanjut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: S+L = 0,33 < P+Q = 0,37 (Grashof Kelas I crank-rocker!). Latihan: konversikan putaran input 60 rpm ke rad/s (kunci: 2*pi = 6,283 rad/s).</p>
+  <h4>Batas Cakupan</h4><p>Menyusun data kasus lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 1-2. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>B. Geometri kemudi Ackermann untuk menghindari selip ban saat berbelok</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada geometri kemudi ackermann untuk menghindari selip ban saat berbelok.</p>
+  <summary><h3>B. Verifikasi Sudut Transmisi dan Sudut Ayun Total</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kualitas dorongan dan besar ayunan lengan wiper.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan kondisi kinematika Ackermann menggunakan mekanisme empat batang trapesium kemudi dan mengevaluasi perbedaannya terhadap roda paralel.</p>
-  <h4>Poin bahasan</h4><p>Trapesium kemudi (poros depan = L₁, kedua steering arm = L₂ dan L₄ sama panjang, tie-rod = L₃ lebih pendek dari L₁); syarat semua sumbu roda berpotongan di satu titik pusat belok sesaat (Instant Center kendaraan).</p>
-  <h4>Definisi &amp; notasi</h4><p>cot δ_o − cot δ_i = W / L_wb (dengan δ_i = sudut belok roda dalam, δ_o = sudut belok roda luar, W = lebar jarak kingpin, L_wb = jarak sumbu roda/wheelbase).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan jarak sumbu roda L_wb dan lebar jarak kingpin W kendaraan. 2. Tetapkan target sudut belok roda dalam δ_i (mis. 35°). 3. Hitung sudut ideal roda luar δ_o dengan persamaan Ackermann. 4. Bandingkan hasil trapesium empat batang aktual terhadap nilai ideal tersebut (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mobil kota dengan L_wb = 2.500 mm dan W = 1.400 mm (W/L_wb = 0,56), bila roda dalam berbelok δ_i = 30° (cot 30° = 1,732), maka cot δ_o = 1,732 + 0,560 = 2,292 ⇒ δ_o = 23,6°. Selisih sudut 6,4° ini mencegah ban menyeret aspal saat parkir. Latihan: hitung sudut δ_o ideal jika δ_i = 40°.</p>
-  <h4>Batas Cakupan</h4><p>Efek slip angle ban elastis pada kecepatan tinggi dan mekanisme rack-and-pinion modern berada di luar cakupan buku dasar ini.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan peran pusat sesaat kecepatan pada keselamatan belok dan keausan ban (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan tie-rod tepat sama panjang dengan jarak kingpin sehingga kedua roda selalu berbelok paralel dan ban luar menggerus permukaan jalan saat belok tajam.</p>
+  <h4>Tujuan</h4><p>Menguji kualitas dorongan dan besar ayunan lengan wiper.</p>
+  <h4>Poin bahasan</h4><p>Mengonfirmasi nilai gamma_min = 50,48 deg, gamma_max = 125,15 deg, ayun = 64,51 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Deviasi terjauh dari 90 deg hanya 39,52 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan terhadap batas aman >= 40 derajat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: seluruh siklus memiliki sudut transmisi efektif > 50 derajat sehingga aman dari macet. Latihan: berapa derajat kurangnya ayunan dari target 65 deg? (kunci: 0,49 derajat, dapat diterima).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kekakuan bilah karet wiper.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 3. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>C. Mekanisme pengunci pintu industri dan klem toggle over-center</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mekanisme pengunci pintu industri dan klem toggle over-center.</p>
+  <summary><h3>C. Audit Kecepatan pada Posisi Kritis theta_2 = 90 Derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung omega_3, omega_4, |v_A|, dan |v_B| memakai instant center dan analitik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Merancang mekanisme pengunci pintu ruang uji/lemari listrik berbasis posisi toggle over-center agar pintu tetap terkunci mandiri di bawah tekanan internal.</p>
-  <h4>Poin bahasan</h4><p>Konfigurasi empat batang non-Grashof / triple-rocker saat dua tautan melewati garis lurus (posisi singular/dead center) lalu bertumpu pada pembatas mekanis (over-center stop 3°–5°); prinsip penguncian sendiri (self-locking).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sudut over-center Δθ_lock ≈ 2°–5° melewati posisi kolinear (θ = 180°); rasio gaya jepit teoretis MA = F_jepit / F_tangan → tinggi saat mendekati kolinear.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan gaya dorong balik dari segel karet pintu atau tekanan dalam ruang. 2. Susun batang engkol dan batang penghubung agar hampir segaris saat pintu menutup penuh. 3. Tambahkan sudut henti berlebih 3° terhadap garis lurus sehingga gaya balik pintu justru menekan tuas ke stopper, bukan membuka pintu. 4. Sediakan pegangan ergonomis dan ruang bebas jari (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pintu ruang dingin (cold room) atau klem meja las (toggle clamp), dorongan tangan ~40 N di gagang menghasilkan gaya tekan ratusan newton ke segel karet karena jarak lengan efektif menuju nol di dekat posisi segaris; getaran mesin tidak dapat membukanya tanpa tarikan sengaja ke arah berlawanan. Latihan: hitung keuntungan mekanis ideal bila sudut tautan masih 6° sebelum segaris dibanding 3°.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan kekuatan lentur baut pin dan sertifikasi ruang bertekanan tinggi merujuk ke standar ASME/EN pada rumpun Elemen Mesin dan Bejana Tekan.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan posisi toggle Bab 5.D secara sengaja sebagai fitur keamanan penguncian (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Menempatkan stopper tepat 1° sebelum posisi kolinear sehingga getaran ringan langsung melepaskan kuncian pintu.</p>
+  <h4>Tujuan</h4><p>Menghitung omega_3, omega_4, |v_A|, dan |v_B| memakai instant center dan analitik.</p>
+  <h4>Poin bahasan</h4><p>Memverifikasi kesesuaian dua metode independen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala ulang hasil theta_2 = 90 deg dari w2 = 10 ke w2 = 6,283 rad/s (faktor 0,6283).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kecepatan selalu berbanding lurus dengan omega_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada w2 = 6,283 rad/s diperoleh omega_3 = -0,605 rad/s, omega_4 = +3,204 rad/s, dan |v_B| = 0,481 m/s. Latihan: berapa |v_A| pada 60 rpm? (kunci: 0,08 * 6,283 = 0,503 m/s).</p>
+  <h4>Batas Cakupan</h4><p>Hanya satu sudut evaluasi.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5 dan 8. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>D. Evaluasi toleransi lubang, keausan pin, dan kelonggaran (backlash)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada evaluasi toleransi lubang, keausan pin, dan kelonggaran (backlash).</p>
+  <summary><h3>D. Estimasi Torsi Output dan Pengecekan Keuntungan Mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung perbandingan torsi ideal pada posisi kerja theta_2 = 90 deg.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengevaluasi bagaimana toleransi manufaktur dan keausan pin pada suspensi, kemudi, dan pengunci memengaruhi keakuratan fungsi mekanisme.</p>
-  <h4>Poin bahasan</h4><p>Pengaruh kelonggaran radial (radial clearance c) pada 4 sendi pin terhadap total kelonggaran ujung (play/backlash); pemilihan material tahan aus (bushing perunggu, polimer PTFE/POM, atau baja keras) sesuai kondisi lingkungan kerja (debu, air, garam jalan).</p>
-  <h4>Definisi &amp; notasi</h4><p>Toleransi gerak ujung tipikal ≈ akumulasi kelonggaran 4 sendi pin (skenario terburuk Δ_play ≈ Σ c_i · faktor tuas).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi beban statis/dinamis dan kondisi lingkungan (basah/kering/berdebu). 2. Tetapkan suaian lubang-poros sesuai standar ISO (mis. H7/g6 untuk pin presisi berpelumas, celah lebih longgar untuk pengunci pintu debu). 3. Rencanakan jadwal inspeksi keausan pin pada titik beban tertinggi (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme kemudi Ackermann, kelonggaran 0,25 mm di tiap ujung tie-rod dan sendi kingpin dapat memicu gerak bebas setir yang terasa jelas oleh pengemudi serta memicu keausan ban tidak merata (feathering). Sebaliknya pada engsel pintu pagar gudang, toleransi ±0,5 mm dengan pin baja berlapis seng sudah sangat memadai. Latihan: identifikasi bagian mana dari ketiga kasus Bab 19 yang menuntut toleransi suaian paling ketat.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan rinci rantai dimensi GD&amp;T 3D dirujuk ke rumpun Metrologi dan Gambar Teknik.</p>
-  <h4>Keterkaitan</h4><p>Memenuhi standar disiplin Teknik Mesin mengenai material, toleransi, dan kondisi operasi nyata (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Menetapkan toleransi presisi mahal ±0,01 mm pada klem manual bengkel yang tidak membutuhkannya, atau sebaliknya memakai pin longgar pada sistem kemudi.</p>
+  <h4>Tujuan</h4><p>Menghitung perbandingan torsi ideal pada posisi kerja theta_2 = 90 deg.</p>
+  <h4>Poin bahasan</h4><p>Menghubungkan hasil kinematika dengan estimasi daya motor wiper.</p>
+  <h4>Definisi &amp; notasi</h4><p>MA = |w2 / w4| = 6,283 / 3,204 = 1,96.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan torsi input aktual harus dibagi efisiensi gesekan bantalan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila gesekan kaca menuntut torsi poros wiper 12 Nm, torsi motor ideal minimum 12 / 1,96 = 6,12 Nm. Latihan: jika efisiensi mekanis 85%, berapa torsi motor aktual yang dibutuhkan? (kunci: 7,20 Nm).</p>
+  <h4>Batas Cakupan</h4><p>Estimasi kuasi-statik ideal.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 3E. Sumber: Norton (2020), ed. ke-6, Bab 3.</p>
   </details>
   <details>
-  <summary><h3>E. Ringkasan perbandingan lingkungan operasi dan keselamatan tiga aplikasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada ringkasan perbandingan lingkungan operasi dan keselamatan tiga aplikasi.</p>
+  <summary><h3>E. Evaluasi Toleransi Perakitan dan Celah Offset</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh komponen tahan variasi pemotongan dan tidak saling bertabrakan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan kebutuhan desain, risiko kegagalan, dan protokol keselamatan untuk suspensi, kemudi Ackermann, serta pengunci pintu industri.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan: jenis rantai empat batang, kondisi beban (impak vs statis), suhu/lingkungan (air, lumpur, korosi), potensi titik jepit, dan standar pemeliharaan pencegahan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Matriks perbandingan: {Aplikasi, Kelas/Posisi Kritis, Lingkungan Operasi, Risiko Kegagalan Utama, Mitigasi Keselamatan}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Catat skenario gagal kritis tiap aplikasi (mis. ball joint lepas, tie-rod bengkok, kunci pintu macet). 2. Tetapkan faktor keamanan desain dan elemen pengaman (cotter pin, mur pengunci nilon, pelindung jari). 3. Susun instruksi inspeksi visual periodik bagi teknisi lapangan (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada suspensi &amp; kemudi, mur pengunci dilengkapi cotter pin/pengaman ganda karena kegagalan satu pin menyebabkan hilangnya kendali kendaraan; pada pengunci pintu industri, tuas diberi selubung karet agar tangan pekerja tidak terjepit atau tergelincir saat melepas tegangan toggle. Latihan: tambahkan kolom jenis pelumasan yang tepat untuk masing-masing aplikasi.</p>
-  <h4>Batas Cakupan</h4><p>Dokumen prosedur standar operasi (SOP) perawatan armada lengkap berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani teori mekanisme ke tanggung jawab rekayasa keselamatan sebelum bab audit akhir Bab 20 (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Merancang sambungan mekanis pengunci toggle berenergi tinggi tanpa memikirkan jalur pelepasan yang aman dari jangkauan lenting tuas.</p>
+  <h4>Tujuan</h4><p>Memastikan seluruh komponen tahan variasi pemotongan dan tidak saling bertabrakan.</p>
+  <h4>Poin bahasan</h4><p>Menetapkan toleransi +-0,5 mm dan susunan 3 lapis batang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ground lapis 1; crank &amp; rocker lapis 2; coupler lapis 3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa margin S+L terhadap P+Q pada batas terburuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: margin 0,040 m (0,37 - 0,33) jauh melampaui potensi deviasi +-0,002 m dari 4 batang. Latihan: apakah status Grashof aman terhadap toleransi +-0,5 mm? (kunci: sangat aman).</p>
+  <h4>Batas Cakupan</h4><p>Menutup studi kasus Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 14. Sumber: Norton (2020), ed. ke-6, Bab 2.</p>
   </details>
 </details>
 
 <details>
-<summary><h2>Bab 20: Ketelitian Pusat Sesaat pada Batang Hampir Sejajar, Batas Metode Grafis, dan Audit Akhir</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini mengulas sumber galat numerik-grafis paling sering terjadi ketika dua batang hampir sejajar, menetapkan batas tegas metode kertas manual untuk desain produksi, serta menutup buku dengan daftar cek audit akhir proyek empat batang.</p>
+<summary><h2>Bab 18: Penutup dan Transisi Menuju Buku 49 (Slider-Crank)</h2></summary>
+<p><strong>Catatan:</strong> Merangkum kompetensi utama empat batang dan instant center serta mengarahkan pembaca ke mekanisme torak di Buku 49.</p>
   <details>
-  <summary><h3>A. Fenomena singularitas grafis saat dua tautan hampir sejajar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada fenomena singularitas grafis saat dua tautan hampir sejajar.</p>
+  <summary><h3>A. Peta Kompetensi Lulusan Buku 48</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan daftar periksa penguasaan Grashof, gamma, Kennedy, poligon, dan Freudenstein.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menganalisis secara kuantitatif lonjakan galat letak titik potong pusat sesaat (IC) ketika sudut apit antara dua garis proyeksi mengecil di bawah 15°.</p>
-  <h4>Poin bahasan</h4><p>Sensitivitas posisi titik potong terhadap kesalahan gambar sudut Δφ sebesar ±1°; bagaimana garis sejajar membawa I₁₃ atau I₂₄ menuju jarak tak terhingga (∞) dan mengakibatkan estimasi ω₄ meleset tajam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perkiraan pergeseran titik potong δR ≈ R · (Δφ / sin φ); untuk φ = 5° dan Δφ = 1° = 0,0175 rad ⇒ Δφ/sin 5° ≈ 0,20 (galat ±20%!).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ukur sudut apit φ di antara dua garis proyeksi (mis. perpanjangan L₂ dan L₄) saat mencari I₁₃. 2. Bila φ ≥ 25°, metode grafis manual stabil dan dapat dipercaya. 3. Bila φ kurang dari 15°, tandai hasil sebagai tidak akurat untuk perhitungan manual. 4. Alihkan ke persamaan analitik atau poligon kecepatan (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: apabila dua garis berpotongan pada sudut tajam φ = 5° sejauh 200 mm dari engsel, kesalahan ketebalan pensil/busur 1° menggeser lokasi IC hingga ~40 mm (20%!). Sebaliknya pada sudut φ = 60°, kesalahan sudut 1° hanya menggeser IC ~4 mm (2%). Latihan: hitung rasio pengali galat (1/sin φ) untuk φ = 10°, 30°, dan 90°.</p>
-  <h4>Batas Cakupan</h4><p>Derivasi analisis kondisi matriks Jacobian numerik tingkat lanjut dirujuk ke buku Metode Numerik untuk Kinematika.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi catatan batas IC Bab 17.C dengan bukti kuantitatif sederhana (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Memperpanjang dua garis yang hampir sejajar melintasi tiga lembar kertas sambungan lalu menganggap titik silangnya presisi.</p>
+  <h4>Tujuan</h4><p>Menyajikan daftar periksa penguasaan Grashof, gamma, Kennedy, poligon, dan Freudenstein.</p>
+  <h4>Poin bahasan</h4><p>Menilai kesiapan berpindah ke mekanisme slider-crank.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lima pilar: Grashof, sudut transmisi, Kennedy IC, poligon v/a, analitik loop.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap pilar dapat dikerjakan dengan contoh numerik terverifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mampu memvalidasi hasil kecepatan dari dua metode berbeda (IC vs analitik) dalam selisih < 1%. Latihan: rumus cepat menghitung total instant center 6-batang? (kunci: 6*5/2 = 15).</p>
+  <h4>Batas Cakupan</h4><p>Rangkuman evaluasi mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menutup inti Buku 48. Sumber: Norton (2020), ed. ke-6, Bab 1-7.</p>
   </details>
   <details>
-  <summary><h3>B. Penanganan posisi singular dan titik tak hingga pada translasi sesaat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penanganan posisi singular dan titik tak hingga pada translasi sesaat.</p>
+  <summary><h3>B. Kesalahan Paling Umum dalam Analisis Empat Batang</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum jebakan sudut tumpul gamma, cabang akar silang, dan pusat I_13.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan makna fisis ketika I₁₃ berada di tak hingga dan cara menghitung kecepatan titik tanpa mengalami pembagian dengan nol.</p>
-  <h4>Poin bahasan</h4><p>Kondisi I₁₃ → ∞ terjadi ketika L₂ dan L₄ sejajar sempurna (mis. pada parallelogram atau posisi transisi mekanisme crank-rocker); konsekuensi fisisnya adalah ω₃ = 0 dan seluruh titik pada batang 3 memiliki vektor kecepatan yang sama besar dan arah.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika L₂ ∥ L₄ ⇒ ω₃ = 0, sehingga v_B = v_A dan ω₄ = v_A / L₄ (dengan arah tegak lurus L₄).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi kesejajaran L₂ dan L₄. 2. Hindari memakai rumus rasio jarak ke I₁₃. 3. Tetapkan kecepatan translasi murni v_A = v_B = L₂ω₂. 4. Hitung ω₄ langsung dari v_B / L₄ dan periksa kelanjutannya menggunakan mekanisme referensi (Uicker dkk., 2017).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mekanisme paralelogram (L₁ = L₃ = 200 mm, L₂ = L₄ = 100 mm), setiap saat L₂ sejajar L₄; maka batang penghubung 3 tidak pernah berputar (ω₃ = 0), seluruh titik P pada batang 3 bergerak persis seperti titik A (v_P = v_A), dan ω₄ selalu sama dengan ω₂. Latihan: buktikan mengapa pada titik ini ω₃ = 0 tidak berarti batang 3 berhenti bergerak.</p>
-  <h4>Batas Cakupan</h4><p>Kondisi cabang ganda pada paralelogram yang melintasi garis datar (change point) dibahas di Subbab 3.D dan 4.E.</p>
-  <h4>Keterkaitan</h4><p>Menuntaskan kasus khusus posisi sejajar tanpa mengorbankan konsistensi fisika (Uicker dkk., 2017).</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan kecepatan v_B = 0 hanya karena ω₃ = 0 pada saat L₂ ∥ L₄, padahal batang sedang bertranslasi penuh.</p>
+  <h4>Tujuan</h4><p>Merangkum jebakan sudut tumpul gamma, cabang akar silang, dan pusat I_13.</p>
+  <h4>Poin bahasan</h4><p>Menghindarkan kesalahan mahal pada ujian maupun desain industri.</p>
+  <h4>Definisi &amp; notasi</h4><p>gamma > 90 deg; campur open/crossed; I_13 dianggap nol percepatan; singularitas toggle.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa selalu nilai lancip mu = min(gamma, 180 - gamma).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mencampur theta_3 dari cabang open dan theta_4 dari cabang crossed langsung merusak residu posisi. Latihan: mengapa I_13 tidak boleh dipakai mencari percepatan nol? (kunci: titik diam sesaat tetap memiliki percepatan).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan pencegahan.</p>
+  <h4>Keterkaitan</h4><p>Pelengkap Bab 18A. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 3-4.</p>
   </details>
   <details>
-  <summary><h3>C. Batas tegas metode grafis kertas untuk desain produksi industri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada batas tegas metode grafis kertas untuk desain produksi industri.</p>
+  <summary><h3>C. Dari R-R-R-R ke R-R-R-P: Limit Panjang L4 Tak Hingga</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan hubungan konseptual antara rocker sangat panjang dan slider lurus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menetapkan secara profesional kapan metode grafis kertas harus dihentikan dan digantikan oleh perhitungan analitik presisi, CAD, dan pengujian prototipe.</p>
-  <h4>Poin bahasan</h4><p>Sumber galat manusia di kertas: ketebalan garis pensil (0,3–0,5 mm), kelembapan/penyusutan kertas, pembacaan busur derajat (±0,5°), tidak terakomodasinya defleksi elastis tautan, getaran, serta toleransi tumpukan pin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batas ketelitian manual praktis: ±1%–3% (posisi/kecepatan); kebutuhan toleransi produksi modern sering menuntut ±0,01–0,1 mm.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Gunakan metode grafis kertas hanya untuk: (a) verifikasi cepat konsep awal, (b) intuisi ruang gerak, dan (c) cek silang hasil komputer. 2. Wajib gunakan perhitungan analitik/CAD untuk: (a) gambar kerja produksi, (b) evaluasi 360° sudut transmisi, dan (c) pemeriksaan tabrakan 3D. 3. Lakukan uji fisik prototipe sebelum produksi massal (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: seorang perancang mengonfirmasi konsep engsel empat batang di buku catatan dalam 20 menit, lalu memindahkan koordinat ke perangkat lunak CAD untuk mendapatkan gambar potong laser dengan toleransi ±0,1 mm dan memeriksa titik jepit di seluruh sudut bukaan. Latihan: sebutkan 3 risiko jika gambar grafis kertas berskala 1:1 langsung difotokopi sebagai pola potong produksi mesin industri.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas standar sertifikasi sistem manajemen mutu manufaktur (ISO 9001).</p>
-  <h4>Keterkaitan</h4><p>Menegaskan batas kompetensi buku pengantar agar pembaca bekerja sesuai kaidah rekayasa modern (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Mengandalkan hasil ukur penggaris di kertas cetak yang mengalami pembesaran/penyusutan printer sebagai acuan dimensi perakitan akhir.</p>
+  <h4>Tujuan</h4><p>Menunjukkan hubungan konseptual antara rocker sangat panjang dan slider lurus.</p>
+  <h4>Poin bahasan</h4><p>Memahami slider-crank sebagai keluarga mekanisme yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat c -> tak hingga, busur lingkaran pin B berubah menjadi garis lurus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan loop tetap sama, hanya mengganti sudut konstan dengan jarak geser variabel d(t).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rocker sangat panjang pada ayunan kecil mendekati gerak lurus. Latihan: berapa jumlah sendi R dan P pada slider-crank standar? (kunci: 3 sendi R dan 1 sendi P).</p>
+  <h4>Batas Cakupan</h4><p>Jembatan konseptual murni.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 48 ke Buku 49. Sumber: Norton (2020), ed. ke-6, Bab 4.</p>
   </details>
   <details>
-  <summary><h3>D. Perbedaan hasil kinematika murni vs dinamika beban &amp; defleksi elastis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perbedaan hasil kinematika murni vs dinamika beban &amp; defleksi elastis.</p>
+  <summary><h3>D. Apa yang Baru pada Buku 49 (Slider-Crank dan Inversi)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan topik spesifik yang akan dikaji mendalam di buku berikutnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyadarkan pembaca akan asumsi benda kaku (rigid-body) yang dipakai sepanjang buku dan pengaruh beban aktual pada mesin berkecepatan tinggi.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan analisis kinematika (geometri, kecepatan tanpa mempertimbangkan massa/gaya) dengan kinetika/dinamika (gaya inersia m·a, torsi penggerak, getaran, lenturan batang ramping).</p>
-  <h4>Definisi &amp; notasi</h4><p>Gaya inersia sebanding dengan kuadrat kecepatan sudut: F_inersia ∼ m · L · ω₂².</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Periksa kecepatan putar poros operasi N (rpm). 2. Jika putaran rendah (kurang dari 60 rpm) dan massa ringan, model kinematika murni + beban statis biasanya memadai sebagai tahap awal. 3. Jika kecepatan tinggi (ratusan–ribuan rpm), wajib lanjutkan ke analisis dinamika mesin, keseimbangan massa (balancing), dan analisis elemen hingga (FEA) (Waldron dkk., 2016).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggandakan kecepatan mesin pengemas dari 150 rpm menjadi 300 rpm tidak hanya menggandakan gaya inersia, tetapi melipatgandakannya 4 kali lipat (2² = 4), sehingga batang penghubung yang tampak kaku pada uji tangan bisa melentur dan bergetar hebat saat produksi. Latihan: hitung rasio kenaikan gaya inersia jika kecepatan engkol naik dari 100 rpm ke 250 rpm.</p>
-  <h4>Batas Cakupan</h4><p>Analisis dinamika gaya, getaran, dan keseimbangan poros disiapkan sebagai seri buku tersendiri (Dinamika Mesin).</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan penutup menuju disiplin kelanjutan di cabang Konstruksi dan Perancangan Mekanikal (Waldron dkk., 2016).</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan hasil desain kinematika murni sudah menjamin batang tidak patah atau tidak menimbulkan getaran di mesin berkecepatan tinggi.</p>
+  <h4>Tujuan</h4><p>Menjelaskan topik spesifik yang akan dikaji mendalam di buku berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Mencegah tumpang tindih materi antara Buku 48 dan Buku 49.</p>
+  <h4>Definisi &amp; notasi</h4><p>Offset vs inline; rasio L/r; harmonik ke-2; mesin torak; kompresor; Whitworth quick-return.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buku 49 mengkhususkan diri pada semua variasi slider-crank.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: analisis kecepatan dan percepatan torak sebagai fungsi sudut engkol dikupas tuntas di Buku 49. Latihan: sebutkan dua contoh mesin industri berbasis slider-crank (kunci: mesin bakar torak dan kompresor piston).</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi batas cakupan.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Blueprint Buku 49.md. Sumber: Uicker, Pennock, &amp; Shigley (2016), ed. ke-5, Bab 2-4.</p>
   </details>
   <details>
-  <summary><h3>E. Daftar cek audit akhir proyek mekanisme empat batang (12 butir)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daftar cek audit akhir proyek mekanisme empat batang (12 butir).</p>
+  <summary><h3>E. Rujukan Bacaan Lanjut Sintesis Mekanisme</h3></summary>
+  <p><strong>Catatan:</strong> Memberi panduan buku teks utama bagi pembaca yang ingin mendalami sintesis lanjut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyediakan daftar periksa komprehensif yang dapat langsung dipakai untuk mengaudit rancangan mekanisme empat batang sebelum masuk tahap manufaktur.</p>
-  <h4>Poin bahasan</h4><p>Audit 4 lapis: (1) Mobilitas &amp; Grashof (n, j₁, M, kelas S+L vs P+Q); (2) Mutu Gerak &amp; Ruang (Ψ, Q, arah putar motor, γ_min ≥ 40°, tidak ada tabrakan); (3) Analisis Kecepatan &amp; Audit Silang (IC vs poligon, cek posisi sejajar); (4) Manufaktur &amp; Keselamatan (material, toleransi pin, pelumasan, pelindung titik jepit).</p>
-  <h4>Definisi &amp; notasi</h4><p>Daftar cek 12 butir biner (Lulus / Perlu Revisi) dengan kolom nilai terukur dan bukti verifikasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Isi setiap butir berdasarkan angka terverifikasi, bukan perkiraan. 2. Pastikan tidak ada status gagal pada butir kritis (Grashof, γ_min, tabrakan, titik jepit). 3. Dokumentasikan revisi dan simpan arsip perhitungan. 4. Tanda tangani kesiapan lanjut ke gambar kerja/prototipe (Myszka, 2012).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mekanisme wiper Bab 14 (180/60/165/90 mm) melewati daftar cek dengan catatan: M = 1 (Lulus), GCRR S+L=240 ≤ P+Q=255 (Lulus), γ_min = 41,4° ≥ 40° (Lulus), cek ruang balik dashboard (Perlu CAD 3D), pelindung titik jepit (Wajib cover). Latihan: terapkan 12 butir audit ini pada desain quick-return yang Anda kerjakan di Subbab 18.E.</p>
-  <h4>Batas Cakupan</h4><p>Daftar cek tidak menggantikan persetujuan insinyur berlisensi maupun pengujian kepatuhan hukum setempat untuk mesin berbahaya.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan seluruh materi Bab 1–20 ke dalam satu instrumen kendali mutu siap pakai (Myszka, 2012).</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan butir cek tabrakan ruang gerak atau pelindung titik jepit karena fokus berlebihan hanya pada perhitungan sudut.</p>
-  </details>
-  <details>
-  <summary><h3>F. Peta langkah lanjut menuju slider-crank, dinamika mesin, dan CAD 3D</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada peta langkah lanjut menuju slider-crank, dinamika mesin, dan cad 3d.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memetakan kelanjutan belajar terstruktur bagi pembaca setelah menuntaskan seluruh 20 bab mekanisme taut empat batang dan metode pusat sesaat.</p>
-  <h4>Poin bahasan</h4><p>Transisi ke mekanisme empat batang dengan sendi geser (Slider-Crank &amp; Inversi pada Buku 49), perancangan mekanisme bubungan (Cam), roda gigi, analisis percepatan penuh &amp; dinamika inersia, serta pemodelan simulasi gerak (MBS/CAD 3D).</p>
-  <h4>Definisi &amp; notasi</h4><p>Urutan seri: Buku 47 (Posisi/Kecepatan/Percepatan) → Buku 48 (Empat Batang &amp; IC) → Buku 49 (Slider-Crank &amp; Inversi).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tinjau ulang konsep lemah yang masih terlewat pada daftar cek Bab 20.E. 2. Terapkan langsung mekanisme taut dasar pada satu prototipe kayu/akrilik/karton berskala. 3. Lanjutkan ke Buku 49 untuk memahami transformasi engsel putar menjadi pasangan luncur (prismatic pair) pada mesin torak dan kompresor (Norton, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah memahami cara menentukan I₂₄ pada crank-rocker di buku ini, pembaca akan langsung mudah memahami penempatan I₂₄ di tak hingga (arah tegak lurus lintasan torak) pada mekanisme slider-crank di Buku 49. Latihan: pilih satu mekanisme di sekitar rumah atau bengkel lalu petakan bab kelanjutan mana yang perlu dipelajari untuk menganalisis bebannya.</p>
-  <h4>Batas Cakupan</h4><p>Buku ini tidak menyediakan tutorial tombol per tombol untuk merek perangkat lunak CAD tertentu.</p>
-  <h4>Keterkaitan</h4><p>Menutup Buku 48 dan menyambungkannya secara mulus ke Buku 49 dalam rumpun Kinematika dan Dinamika Mesin (Norton, 2020).</p>
-  <h4>Kesalahan umum</h4><p>Melompat ke simulasi dinamika 3D berbayar sebelum benar-benar menguasai pembacaan derajat kebebasan, Hukum Grashof, dan sudut transmisi.</p>
+  <h4>Tujuan</h4><p>Memberi panduan buku teks utama bagi pembaca yang ingin mendalami sintesis lanjut.</p>
+  <h4>Poin bahasan</h4><p>Mengarahkan pembelajaran mandiri ke literatur akademik terpercaya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Norton (2020); Uicker, Pennock, &amp; Shigley (2016); Sandor &amp; Erdman (1984).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftar literatur rujukan akademik terverifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk teori Burmester empat dan lima posisi lanjut, rujuk bab lanjut di Norton ed. ke-6 atau Sandor &amp; Erdman. Latihan: buku mana yang menjadi rujukan utama atlas coupler curve klasik? (kunci: Hrones &amp; Nelson, 1951).</p>
+  <h4>Batas Cakupan</h4><p>Menutup seluruh isi Buku 48.</p>
+  <h4>Keterkaitan</h4><p>Daftar pustaka akhir Buku 48. Sumber: Norton (2020), ed. ke-6, Bab 3-7.</p>
   </details>
 </details>
-
-<h2>Daftar Pustaka Utama</h2>
-
-- Myszka, D. H. (2012, ©2011). <em>Machines and Mechanisms: Applied Kinematic Analysis</em> (4th ed.). Pearson. ISBN 978-0-13-215780-3. (Bab 1–2 mobilitas dan empat batang; Bab 4–6 posisi, kecepatan, dan metode pusat sesaat; Bab 7 analisis grafis dan batas keakuratan).
-- Norton, R. L. (2020). <em>Design of Machinery: An Introduction to the Synthesis and Analysis of Mechanisms and Machines</em> (6th ed.). McGraw-Hill Higher Education. ISBN 978-1-260-11331-0. (Bab 2 sintesis dan Grashof; Bab 3–4 sintesis grafis dan posisi; Bab 6 kecepatan dan metode instant center; studi kasus dan keselamatan titik jepit).
-- Uicker, J. J., Jr., Pennock, G. R., &amp; Shigley, J. E. (2017). <em>Theory of Machines and Mechanisms</em> (5th ed.). Oxford University Press. ISBN 978-0-19-026450-5 (cetak 978-0-19-026448-2). (Bab 1–3 kinematika, inversi, teorema Kennedy-Aronhold; Bab 17 suspensi/kemudi dan transmisi gaya mekanisme).
-- Waldron, K. J., Kinzel, G. L., &amp; Agrawal, S. K. (2016). <em>Kinematics, Dynamics, and Design of Machinery</em> (3rd ed.). John Wiley &amp; Sons. ISBN 978-1-118-93328-2. (Bab 1–4 topologi tautan, mekanisme enam batang Watt dan Stephenson, sintesis posisi/motion generation, dan evaluasi toleransi praktis).
