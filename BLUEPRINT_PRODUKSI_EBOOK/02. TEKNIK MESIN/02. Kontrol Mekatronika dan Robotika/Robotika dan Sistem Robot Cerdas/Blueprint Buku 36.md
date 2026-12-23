@@ -2,6602 +2,3764 @@
 
 <h2>Daftar Bab Buku 36</h2>
 
-<p><strong>Batas Cakupan:</strong> Efektor akhir (end-effector): gripper mekanik (paralel/angular), vakum, magnetik, welding torch, dispenser, spindel; quick-change; tool center point (TCP) dan kalibrasi; integrasi sel robot: layout, guarding, antarmuka ke PLC/conveyor (ranah PLC milik rumpun PLC, SCADA, dan Otomasi Pabrik); offline programming dan simulasi (RoboDK, simulator vendor); aplikasi: pick-and-place, palletizing, pengelasan (welding), pengecatan, machine tending; cycle time dan throughput. TIDAK membahas pemrograman PLC (milik rumpun PLC, SCADA, dan Otomasi Pabrik), tidak membahas perancangan gripper khusus tingkat lanjut (di luar cakupan seri ini), dan tidak membahas pengelasan detail (milik rumpun Pengelasan dan Penyambungan di Teknik Produksi dan Manufaktur)</p>
+<p><strong>Batas Cakupan:</strong> Efektor akhir (end-effector): gripper mekanik (paralel/angular), vakum, magnetik, welding torch, dispenser, spindel; quick-change; tool center point (TCP) dan kalibrasi; integrasi sel robot: layout, guarding, antarmuka ke PLC/conveyor (ranah PLC milik rumpun PLC, SCADA, dan Otomasi Pabrik); offline programming dan simulasi (RoboDK, simulator vendor); aplikasi: pick-and-place, palletizing, pengelasan (welding), pengecatan, machine tending; cycle time dan throughput. TIDAK membahas pemrograman PLC (milik rumpun PLC, SCADA, dan Otomasi Pabrik), tidak membahas perancangan gripper khusus tingkat lanjut (di luar cakupan seri ini), dan tidak membahas pengelasan detail (milik rumpun Pengelasan dan Penyambungan di Teknik Produksi dan Manufaktur).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</h2></summary>
+<summary><h2>Bab 1: Peta Sistem Robot Industri di Lantai Pabrik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Memetakan posisi efektif efektor akhir, antarmuka mekanik, keselamatan sel, pemrograman luring, serta integrasi aplikasi pada lini produksi modern.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Anatomi sel robot industri dari manipulator hingga benda kerja</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan enam lapisan fungsional sel robot industri beserta batas tanggung jawab mekanik, elektrik, dan sinyal kontrol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Manipulator, pengontrol, dan teach pendant</li>
+    <li>Efektor akhir dan quick-change pada flensa ISO 9409-1</li>
+    <li>Sistem pengaman fisik dan non-fisik</li>
+    <li>Alur material pada konveyor dan jig benda kerja</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada integrasi sistem tingkat sel; tidak membahas kinematika invers internal ataupun perancangan sirkuit kontroler servo.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Inventarisasi setiap subsistem dalam sel robot. 2. Kelompokkan subsistem ke lapisan mekanik, daya, sinyal keselamatan, dan sinyal proses. 3. Tandai titik serah terima antar-subsistem pada diagram blok sel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem singularitas membuat kecepatan sendi melonjak tak terkendali diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Sel palletizing terdiri atas robot 6-sumbu (payload 50 kg), gripper vakum 4-mangkuk, konveyor masuk/keluar, pagar pengaman setinggi 2,0 m, dan tirai cahaya pada pintu akses. Setiap elemen dipetakan ke lapisan daya (400 V AC / 6 bar) dan lapisan sinyal (24 V DC).</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Susun diagram blok lapisan fungsional untuk satu sel machine tending CNC dua mesin, lalu beri tanda batas antara ruang lingkup integrator robot dan ruang lingkup pemrogram PLC.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas kode program ladder maupun desain peredam getaran internal lengan robot.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab pembuka buku ini menyiapkan peta dasar bagi seluruh bab selanjutnya dalam rumpun Robotika dan Sistem Robot Cerdas. Rujukan: [S1] [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Klasifikasi robot industri berdasarkan konfigurasi dan kapasitas beban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi.</p>
+  <p>Membedakan konfigurasi artikulasi, SCARA, delta, dan kartesian berdasarkan amplop kerja, kecepatan siklus, serta payload.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; kerangka kerja terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Artikulasi 6-sumbu untuk orientasi penuh</li>
+    <li>SCARA 4-sumbu untuk perakitan vertikal cepat</li>
+    <li>Robot delta untuk pick-and-place ringan berkecepatan tinggi</li>
+    <li>Kartesian/gantry untuk jangkauan besar dan beban berat</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Perbandingan sebatas kriteria pemilihan lini pabrik; tidak menurunkan persamaan dinamika Newton-Euler tiap konfigurasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Catat massa maksimum benda kerja dan efektor akhir. 2. Tentukan derajat kebebasan (DOF) yang diperlukan untuk orientasi. 3. Cocokkan jangkauan radial dan target waktu siklus terhadap lembar data pabrikan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Lini pengemasan botol 0,5 kg dengan laju 100 unit/menit membutuhkan robot delta beramplop silinder diameter 1.130 mm (siklus 0,6 s/unit), sedangkan pemuatan blok mesin 18 kg ke CNC memerlukan robot artikulasi 6-sumbu berpayload 35 kg.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Pilih konfigurasi robot paling sesuai untuk tiga tugas berbeda: pemasangan baut M6 vertikal, penyortiran biskuit ringan di konveyor bergerak, dan pengecatan rangka sepeda motor.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup robot bergerak otonom (AMR) maupun drone inspeksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Anatomi sel robot industri dari manipulator hingga benda kerja" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S9] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>C. Antarmuka mekanik flensa pergelangan menurut ISO 9409-1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan kecocokan pola baut, pin dowel, dan diameter lingkaran pitch antara flensa robot dan efektor akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kode penamaan ISO 9409-1-D-n-d</li>
+    <li>Peran pin dowel terhadap pengulangan posisi alat</li>
+    <li>Kapasitas torsi dan momen lentur baut pengikat</li>
+    <li>Pelat adaptor untuk pencocokan beda ukuran flensa</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Hanya membahas antarmuka pelat mekanik standar; tidak membahas analisis elemen hingga tegangan baut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: ISO 10218 mengatur keselamatan robot dan sel robotik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Baca kode flensa pada lembar data robot (misalnya ISO 9409-1-50-4-M6). 2. Verifikasi jumlah baut n, diameter ulir d, dan diameter lingkaran pitch D. 3. Pastikan pin dowel terpasang presisi untuk mencegah pergeseran sudut saat tumbukan ringan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem singularitas membuat kecepatan sendi melonjak tak terkendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Sebuah robot berflensa ISO 9409-1-50-4-M6 memiliki 4 baut M6 pada lingkaran pitch 50 mm. Dengan massa efektor 3,2 kg, massa benda kerja 4,5 kg, jarak titik berat 0,18 m dari flensa, dan percepatan 8,0 m/s^2, torsi total mencapai 24,68 Nm (statis 13,60 Nm ditambah dinamis 11,09 Nm).</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung torsi statis dan dinamis pada flensa apabila massa benda kerja meningkat menjadi 6,0 kg pada jarak titik berat yang sama (0,18 m) dengan percepatan 6,5 m/s^2.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan ulir non-standar atau pengelasan permanen braket ke flensa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dengan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Klasifikasi robot industri berdasarkan konfigurasi dan kapasitas beban" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S4] [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>D. Kriteria kinerja robot: akurasi posisi dan keterulangan (ISO 9283)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan keterulangan posisi (RP) dari akurasi posisi (AP) agar pembaca tidak salah memilih spesifikasi untuk aplikasi presisi maupun OLP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi RP dan AP menurut ISO 9283</li>
+    <li>Pengaruh suhu dan beban terhadap drift posisi</li>
+    <li>Kapan keterulangan cukup (teach-in) dan kapan akurasi mutlak wajib (OLP)</li>
+    <li>Metode uji kubus 30 siklus pada 5 titik P1–P5</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menjelaskan konsep pengukuran ISO 9283 di lantai pabrik tanpa membahas algoritma identifikasi parameter Kinematik Denavit-Hartenberg tingkat lanjut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>RP = l_bar + 3·S_l, dengan l_bar adalah rata-rata jarak setiap titik terukur ke pusat klaster dan S_l adalah simpangan baku jarak tersebut. Lakukan 30 kali pendekatan satu arah pada tiap sudut kubus uji sesuai ISO 9283.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Robot dengan spesifikasi RP = ±0,02 mm cocok untuk pengajaran manual (teach-in) di mesin CNC, tetapi penyimpangan akurasi absolut AP dapat mencapai 0,5–1,2 mm tanpa kalibrasi tambahan sehingga wajib dikompensasi saat memakai pemrograman luring (OLP).</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa dua robot identik dengan RP sama (±0,03 mm) dapat menghasilkan error perakitan berbeda ketika program OLP yang sama disalin langsung dari simulator.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kompensasi defleksi elastis sendi secara waktu nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Antarmuka mekanik flensa pergelangan menurut ISO 9409-1" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Alur kerja proyek integrasi dari survei hingga serah terima (FAT/SAT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi.</p>
+  <p>Menyusun urutan milestone proyek integrasi sel robot dari analisis kebutuhan produksi sampai uji terima pabrik dan lokasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Spesifikasi kebutuhan pengguna (URS) dan target takt time</li>
+    <li>Desain konsep, simulasi jangkauan, dan kajian risiko awal</li>
+    <li>Factory Acceptance Test (FAT) sebelum pengiriman</li>
+    <li>Site Acceptance Test (SAT) dan pelatihan operator</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada aspek rekayasa dan verifikasi teknis sel robot; tidak membahas kontrak hukum pengadaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan target keluaran (unit/jam) dan kualitas pada URS. 2. Validasi siklus dan bebas tabrakan lewat simulasi. 3. Jalankan uji daya tahan FAT (misalnya 4–8 jam kontinu). 4. Lakukan SAT di lantai pabrik menggunakan benda kerja produksi aktual.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Pada FAT sel palletizing, tim memverifikasi laju 8,00 palet/jam (768 kotak/jam) selama 2 jam kontinu dengan nol kesalahan penangkapan dan menguji seluruh pintu interlock sebelum unit dibongkar untuk dikirim ke pabrik.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buat daftar periksa ringkas berisi 6 item wajib uji saat SAT sel robot pengelasan yang baru dipasang di lantai produksi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas manajemen biaya konstruksi gedung atau perizinan limbah industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kinematika invers dapat bercabang banyak solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Kriteria kinerja robot: akurasi posisi dan keterulangan (ISO 9283)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</h2></summary>
+<summary><h2>Bab 2: Gripper Mekanik Paralel dan Angular</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor); Penerapan offline programming dan simulasi (RoboDK, simulator vendor) pada kasus nyata; Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas prinsip kerja, perhitungan gaya jepit gesek, pemilihan penggerak pneumatik versus elektrik, serta praktik pemasangan jari gripper.</p>
 
   <details>
-  <summary><h3>A. Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Arsitektur gripper paralel dua-jari dan tiga-jari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan gripper paralel 2-jari dan konsentrik 3-jari untuk penanganan benda kerja prismatik maupun silindris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian offline programming dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mekanisme rak-pinion dan baji pada rahang paralel</li>
+    <li>Pemusatan otomatis pada gripper 3-jari konsentrik</li>
+    <li>Toleransi bukaan rahang terhadap variasi dimensi benda</li>
+    <li>Dampak panjang jari terhadap momen lentur pemandu linier</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (offline programming; simulasi (RoboDK; simulator vendor)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada pemilihan katalog dan pemasangan mekanik; tidak membahas desain permesinan rahang khusus tingkat lanjut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Identifikasi geometri kontak utama (bidang sejajar atau silinder). 2. Pilih stroke bukaan minimal 2 kali toleransi dimensi + jarak bebas pendekatan. 3. Periksa batas momen rahang Mx, My, Mz pada grafik katalog.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Untuk mengangkat poros silinder berdiameter 40 mm dengan toleransi ±0,5 mm, gripper 3-jari konsentrik dengan stroke 6 mm per jari memastikan pusat poros selalu berimpit dengan sumbu TCP meski ukuran batch berubah.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tentukan apakah gripper paralel 2-jari atau konsentrik 3-jari yang lebih tepat untuk memindahkan blok aluminium 60×40×30 mm dan jelaskan alasan geometrisnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perancangan mekanisme lentur (compliant mechanism) skala mikro.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, offline programming dan simulasi (RoboDK, simulator vendor) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ISO 10218 mengatur keselamatan robot dan sel robotik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Alur kerja proyek integrasi dari survei hingga serah terima (FAT/SAT)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>B. Gripper angular untuk ruang terbatas dan benda ringan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Pada akhir subbab, pembaca sanggup membedakan offline programming dari simulasi (RoboDK dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor).</p>
+  <p>Menganalisis gerak ayun rahang angular serta situasi di mana sudut bukaan besar menguntungkan atau justru merugikan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok hubungan dasar offline programming pada subbab ini</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kinematika ayunan rahang 15° hingga 180°</li>
+    <li>Variasi jarak jepit terhadap posisi sudut kontak</li>
+    <li>Keterbatasan paralelisme permukaan penjepitan</li>
+    <li>Aplikasi penyortiran dan pengambilan dari nampan rapat</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah offline programming dan simulasi (RoboDK, simulator vendor), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Pembahasan sebatas analisis fungsional dan aplikasi di lantai pabrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks offline programming dan simulasi (RoboDK, simulator vendor).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung posisi sudut kontak rahang pada diameter benda kerja aktual. 2. Pastikan proyeksi gaya normal sejajar dengan garis pusat benda. 3. Periksa ruang sapuan jari saat terbuka 180° agar tidak menyenggol dinding nampan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) yang memuat offline programming: diketahui dan ditanyakan ditulis lebih dulu, pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda diterapkan pada offline programming dan simulasi (RoboDK, simulator vendor) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Gripper angular 180° memungkinkan rahang mundur sepenuhnya ke belakang bodi gripper saat keluar dari rak sempit selebar 70 mm sehingga menghemat langkah retraksi robot sebesar 45 mm per siklus.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada offline programming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uraikan dua risiko utama jika gripper angular dipakai pada benda kerja dengan variasi tinggi ±4 mm tanpa penyesuaian permukaan jari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan offline programming dan simulasi (RoboDK, simulator vendor) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan persamaan dinamika pegas pengembali internal rahang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan offline programming dan simulasi (RoboDK, simulator vendor) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada offline programming dan simulasi (RoboDK, simulator vendor) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (singularitas membuat kecepatan sendi melonjak tak terkendali); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Arsitektur gripper paralel dua-jari dan tiga-jari" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan offline programming dan simulasi (RoboDK, simulator vendor) pada kasus nyata</h3></summary>
+  <summary><h3>C. Perhitungan gaya jepit gesek dengan faktor keamanan dan percepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Pada akhir subbab, pembaca sanggup membedakan offline programming dari simulasi (RoboDK dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor).</p>
+  <p>Menghitung gaya jepit minimum yang diperlukan untuk mencegah selip benda kerja akibat gravitasi dan percepatan manipulator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan offline programming dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Model gaya gesek Coulomb pada dua permukaan kontak</li>
+    <li>Kombinasi percepatan vertikal dan lateral robot</li>
+    <li>Faktor keamanan S berdasarkan kondisi permukaan kering/berminyak</li>
+    <li>Perbedaan cengkeraman gesek (friction grip) dan cengkeraman bentuk (form-fit)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: offline programming dan simulasi (RoboDK, simulator vendor) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menggunakan model benda tegar satu titik massa; tidak membahas deformasi viskoelastik bantalan elastomer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada offline programming dan simulasi (RoboDK, simulator vendor) bertumpu pada pakem kelompok ini: singularitas membuat kecepatan sendi melonjak tak terkendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal offline programming dan simulasi (RoboDK, simulator vendor) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>F_min = (m · (g + a_max) · S) / (mu · n), dengan m massa benda (kg), g = 9,81 m/s^2, a_max percepatan puncak (m/s^2), S faktor keamanan (lazimnya 2,0–2,5), mu koefisien gesek statis, dan n jumlah jari penjepit.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) diambil kasus yang memuat offline programming, lalu offline programming dan simulasi (RoboDK, simulator vendor) dikerjakan mengikuti pakem kinematika invers dapat bercabang banyak solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Untuk benda kerja m = 2,5 kg, g = 9,81 m/s^2, a_max = 8,0 m/s^2, mu = 0,25 (baja-karet kering), n = 2 jari, dan S = 2,0: F_min = (2,5 × 17,81 × 2,0) / (0,25 × 2) = 178,10 N per jari.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data offline programming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga offline programming dan simulasi (RoboDK, simulator vendor) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung ulang F_min apabila permukaan benda terkena kabut oli sehingga mu turun menjadi 0,15 sementara percepatan diturunkan menjadi 5,0 m/s^2.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup simulasi kontak elemen hingga nonlinear pada rahang bergerigi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) dengan pakem ISO 10218 mengatur keselamatan robot dan sel robotik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada offline programming dan simulasi (RoboDK, simulator vendor), kekeliruan khas pembaca adalah tertukar antara offline programming dan simulasi (RoboDK, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Gripper angular untuk ruang terbatas dan benda ringan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>D. Penggerak gripper pneumatik versus servo-elektrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan teknologi aktuasi gripper berdasarkan kebutuhan kecepatan, kontrol gaya, efisiensi energi, dan kebersihan lingkungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok kegagalan model offline programming pada subbab ini</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Catu udara terkompresi 4–6 bar dan katup 5/2</li>
+    <li>Kontrol posisi dan arus/gaya pada gripper elektrik</li>
+    <li>Deteksi benda kerja melalui sensor reed atau encoder internal</li>
+    <li>Perbandingan kebisingan, biaya awal, dan konsumsi energi siklus</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Unsur istilah yang menyusunnya (offline programming; simulasi (RoboDK; simulator vendor)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak mencakup pemrograman pengendali katup PLC secara rinci.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Nilai apakah produksi menangani banyak varian ukuran benda dalam satu shift. 2. Bandingkan waktu buka-tutup (0,05–0,20 s pneumatik vs 0,15–0,40 s elektrik). 3. Periksa ketersediaan udara bertekanan kering dan kebutuhan ruang bersih.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Sel perakitan baterai memerlukan gripper servo-elektrik karena mampu mengatur gaya jepit tepat 15 N dengan bukaan terprogram 28 mm atau 42 mm dalam satu program tanpa pergantian rahang mekanik.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Susun tabel keputusan singkat (4 kriteria) antara gripper pneumatik dan elektrik untuk sel pengemasan komponen kaca tipis.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Penerapan offline programming dan simulasi (RoboDK, simulator vendor) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain rangkaian penggerak motor brushless internal gripper.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan offline programming dan simulasi (RoboDK, simulator vendor) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Perhitungan gaya jepit gesek dengan faktor keamanan dan percepatan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>E. Desain permukaan jari dan bantalan anti-selip praktis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Pada akhir subbab, pembaca sanggup membedakan offline programming dari simulasi (RoboDK dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor).</p>
+  <p>Memilih material lapisan kontak rahang dan alur V untuk menaikkan keandalan cengkeraman tanpa merusak permukaan benda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait offline programming dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Alur V 90° untuk stabilitas benda silindris</li>
+    <li>Bantalan poliuretan dan elastomer untuk benda mudah tergores</li>
+    <li>Baja dikeraskan bertekstur untuk benda kasar berminyak</li>
+    <li>Panjang efektif jari dan pengaruhnya pada pengurangan gaya aktual</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada pemilihan panduan praktis jari standar; bukan rekayasa gripper kustom tingkat lanjut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur jarak kontak efektif L dari titik tumpu panduan rahang. 2. Cek kurva penurunan gaya terhadap panjang jari pada katalog. 3. Pilih material lapisan kontak sesuai kekasaran dan batas tekan benda kerja.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Menambahkan bantalan poliuretan Shore 80A menaikkan koefisien gesek terhadap permukaan aluminium halus dari 0,20 menjadi 0,45 sehingga gaya jepit yang dibutuhkan turun lebih dari separuh pada beban yang sama.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa memperpanjang jari gripper dari 40 mm menjadi 110 mm dapat mempercepat keausan pemandu linier meskipun massa benda kerja tidak berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sintesis polimer elastomer baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ISO 10218 mengatur keselamatan robot dan sel robotik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan offline programming dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah offline programming dan simulasi (RoboDK, simulator vendor), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks offline programming dan simulasi (RoboDK, simulator vendor).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) yang memuat offline programming: diketahui dan ditanyakan ditulis lebih dulu, pakem singularitas membuat kecepatan sendi melonjak tak terkendali diterapkan pada offline programming dan simulasi (RoboDK, simulator vendor) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada offline programming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Sintesis sementara mengenai offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada offline programming dan simulasi (RoboDK, simulator vendor) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai offline programming dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: trayektori titik-ke-titik lawan linier dan sirkular. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar offline programming dan simulasi (RoboDK, simulator vendor) untuk dipakai pada bab berikutnya, "Studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Penggerak gripper pneumatik versus servo-elektrik" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata</h2></summary>
+<summary><h2>Bab 3: End-Effector Vakum dan Magnetik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini; Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah; Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik; Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Menjelaskan ukuran mangkuk vakum, generator vakum Venturi versus pompa, keselamatan gagal daya, serta gripper magnetik permanen dan elektromagnet.</p>
 
   <details>
-  <summary><h3>A. Pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Jenis mangkuk vakum dan pemilihan material bibir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata.</p>
+  <p>Menyesuaikan geometri mangkuk vakum datar, bellows, dan oval terhadap kekakuan serta kontur permukaan benda kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian efektor akhir (end-effector): gripper mekanik dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Mangkuk datar untuk pelat kaku dan kaca rata</li>
+    <li>Mangkuk bellows untuk kompensasi tinggi dan permukaan melengkung</li>
+    <li>Mangkuk oval untuk profil sempit seperti kardus lipat</li>
+    <li>Pemilihan NBR, silikon, dan poliuretan terhadap suhu dan oli</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efektor akhir (end-effector): gripper mekanik dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (efektor akhir (end-effector): gripper mekanik) diurai lebih dulu, sebab kekeliruan pada studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada aplikasi industri standar; tidak mencakup mangkuk vakum ruang hampa ultratinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efektor akhir (end-effector): gripper mekanik bertumpu pada pakem kelompok ini: trayektori titik-ke-titik lawan linier dan sirkular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efektor akhir (end-effector): gripper mekanik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa porositas dan kekakuan benda kerja. 2. Pilih bentuk datar untuk beban lateral tinggi dan bellows bila dibutuhkan penyerapan kejut vertikal. 3. Verifikasi ketahanan kimia material bibir terhadap lingkungan pabrik.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata diambil kasus yang memuat efektor akhir (end-effector): gripper mekanik, lalu efektor akhir (end-effector): gripper mekanik dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Lembaran baja licin datar 1 mm diangkat dengan mangkuk datar NBR berdiameter 80 mm untuk meminimalkan geseran horizontal, sedangkan kantong plastik fleksibel memakai mangkuk bellows 1,5 lipatan berbibir silikon lunak.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efektor akhir (end-effector): gripper mekanik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efektor akhir (end-effector): gripper mekanik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Pilih jenis mangkuk dan material yang cocok untuk memindahkan panel kaca bertemperatur 90 °C dan kardus bergelombang yang sedikit miring.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Ruang subbab berikutnya ("Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kimia manufaktur karet sintetis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efektor akhir (end-effector): gripper mekanik meletakkan bekal bagi seluruh rangkaian studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata dengan pakem ISO 10218 mengatur keselamatan robot dan sel robotik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Desain permukaan jari dan bantalan anti-selip praktis" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah</h3></summary>
+  <summary><h3>B. Perhitungan gaya angkat vakum dan jumlah mangkuk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efektor akhir (end-effector): gripper mekanik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kapasitas angkat mangkuk vakum pada kondisi angkat horizontal maupun vertikal serta menentukan jumlah mangkuk minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Gaya tekan diferensial atmosfer F = ΔP · A</li>
+    <li>Kriteria gaya angkat vertikal dengan percepatan vertikal</li>
+    <li>Kriteria gesekan lateral saat akselerasi horizontal</li>
+    <li>Faktor keamanan S = 2,0 untuk pelat kedap udara dan 2,5–3,0 untuk benda berpori</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (efektor akhir (end-effector): gripper mekanik) diurai lebih dulu, sebab kekeliruan pada studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Mengabaikan kebocoran mikro dinamis sesaat; diverifikasi dengan sensor tekanan vakum di sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>F_th,vert = m·(g + a_vert)·S dan F_th,horiz = m·(g + a_horiz / mu)·S. Ambil F_th = maks(F_th,vert, F_th,horiz), lalu pastikan n · ΔP · A_cup lebih besar atau sama dengan F_th.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Untuk pelat m = 12,0 kg, a_vert = 3,0 m/s^2, a_horiz = 4,0 m/s^2, mu = 0,5, S = 2,0, ΔP = 60 kPa: F_th,vert = 307,44 N dan F_th,horiz = 427,44 N. Empat mangkuk Ø80 mm (A_cup = 50,27 cm^2 per mangkuk) menghasilkan kapasitas total 1.206,37 N, memberi cadangan aman yang sangat lega.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung jumlah mangkuk Ø60 mm minimal yang diperlukan untuk mengangkat pelat 15,0 kg dengan ΔP = 55 kPa, mu = 0,4, a_horiz = 3,5 m/s^2, dan S = 2,0.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Ruang subbab sebelumnya ("Pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis dinamika aliran kompresibel di dalam nosel ejektor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efektor akhir (end-effector): gripper mekanik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ISO 10218 mengatur keselamatan robot dan sel robotik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Jenis mangkuk vakum dan pemilihan material bibir" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik</h3></summary>
+  <summary><h3>C. Ejektor Venturi versus pompa vakum elektrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efektor akhir (end-effector): gripper mekanik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan efisiensi operasi, waktu bangun vakum (evacuation time), dan dampak biaya energi antara generator Venturi dan pompa listrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Prinsip Venturi multistage dan konsumsi udara tekan</li>
+    <li>Pompa vakum listrik ringkas untuk cobot tanpa jaringan udara</li>
+    <li>Volume mati selang dan pengaruhnya pada waktu bangun vakum</li>
+    <li>Fitur tiup-balik (blow-off) untuk pelepasan cepat benda ringan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efektor akhir (end-effector): gripper mekanik dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas servis internal bantalan pompa vakum industri besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efektor akhir (end-effector): gripper mekanik bertumpu pada pakem kelompok ini: ISO 10218 mengatur keselamatan robot dan sel robotik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efektor akhir (end-effector): gripper mekanik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung volume udara yang harus dievakuasi (mangkuk + selang + manifold). 2. Bandingkan debit puncak ejektor Venturi terhadap pompa elektrik. 3. Periksa waktu pelepasan agar tidak menghambat takt time.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata diambil kasus yang memuat efektor akhir (end-effector): gripper mekanik, lalu efektor akhir (end-effector): gripper mekanik dikerjakan mengikuti pakem singularitas membuat kecepatan sendi melonjak tak terkendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Pada sel palletizing kardus berpori, ejektor Venturi dipasang sedekat mungkin dengan mangkuk agar panjang selang di bawah 0,3 m, memangkas waktu bangun vakum dari 0,42 s menjadi 0,14 s per siklus.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efektor akhir (end-effector): gripper mekanik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efektor akhir (end-effector): gripper mekanik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan kapan pompa vakum elektrik lebih ekonomis dibanding ejektor Venturi meskipun harga beli awalnya lebih tinggi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup simulasi CFD ruang campur Venturi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata dengan pakem kinematika invers dapat bercabang banyak solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Perhitungan gaya angkat vakum dan jumlah mangkuk" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik</h3></summary>
+  <summary><h3>D. Deteksi vakum dan mitigasi risiko jatuh saat hilang daya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata.</p>
+  <p>Menentukan ambang sakelar vakum digital dan mekanisme katup penahan agar benda kerja tidak jatuh mendadak ketika pasokan udara atau listrik terputus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata</li>
-    <li>Pokok kegagalan model efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Batas ambang vacuum switch dengan histeresis</li>
+    <li>Katup satu arah (check valve) dan tangki buffer vakum</li>
+    <li>Interlock izin gerak robot berbasis konfirmasi vakum</li>
+    <li>Pengujian jatuh terkendali pada skenario E-Stop</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada integrasi sensor dan katup ke sistem keselamatan sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan ambang lulus vakum (misalnya -55 kPa pada sistem -70 kPa) untuk konfirmasi pegangan aman. 2. Pasang check valve dekat mangkuk pada beban berat. 3. Uji skenario pemutusan udara saat FAT di dalam zona aman.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan sama dengan jumlah sendi penggerak diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Jika tekanan kerja normal -65 kPa dan ambang alarm disetel pada -45 kPa, sakelar vakum langsung menahan perintah lepas-percepat robot ketika kebocoran bibir mangkuk mulai terjadi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Rancang langkah pengujian FAT untuk memvalidasi katup penahan vakum saat terjadi kehilangan tekanan udara mendadak.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Pertanyaan terbuka terkait efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrograman blok fungsi diagnostik PLC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kinematika invers dapat bercabang banyak solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Ejektor Venturi versus pompa vakum elektrik" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait efektor akhir (end-effector): gripper mekanik</h3></summary>
+  <summary><h3>E. End-effector magnetik: permanen-switchable dan elektromagnet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata.</p>
+  <p>Memilih gripper magnetik untuk pelat baja feromagnetik serta mengendalikan risiko magnetisasi sisa dan pelat menempel ganda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait efektor akhir (end-effector): gripper mekanik dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Gaya tahan magnetik terhadap ketebalan pelat dan celah udara (air gap)</li>
+    <li>Magnet permanen dengan aktuator pneumatik (fail-safe saat mati listrik)</li>
+    <li>Elektromagnet untuk pelepasan sangat cepat pada lembaran tipis</li>
+    <li>Pemisahan pelat ganda (destacking) menggunakan fanner magnetik</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada aplikasi penanganan baja industri; tidak membahas desain kumparan elektromagnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan material benda bersifat feromagnetik. 2. Ukur celah udara akibat cat, karat, atau minyak (celah 0,5 mm dapat memangkas gaya tahan drastis). 3. Verifikasi pemisahan pelat ganda sebelum robot mengangkat tumpukan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Gripper magnet permanen-switchable mampu menahan pelat baja 8 mm secara aman meski daya listrik terputus saat E-Stop, tetapi pada pelat tipis 0,8 mm diperlukan pisau udara atau fanner magnet untuk mencegah dua lembar terangkat bersamaan.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan risiko keselamatan antara elektromagnet dan magnet permanen-switchable ketika sel kehilangan daya listrik total saat membawa pelat 20 kg.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis domain magnetik material langka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: efektor akhir (end-effector): gripper mekanik pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: integrasi sel robot: layout, guarding, antarmuka ke". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Deteksi vakum dan mitigasi risiko jatuh saat hilang daya" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: integrasi sel robot: layout, guarding, antarmuka ke</h2></summary>
+<summary><h2>Bab 4: End-Effector Proses — Torch, Dispenser, dan Spindel</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke; Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke; Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: integrasi sel robot: layout, guarding, antarmuka ke sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Menjelaskan pertimbangan integrasi alat proses seperti obor las, kepala dispenser perekat, dan spindel pemesinan ringan pada pergelangan robot.</p>
 
   <details>
-  <summary><h3>A. Pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Integrasi welding torch dan bracket tahan tumbukan (collision clutch)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi sel robot: layout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menempatkan obor las pada robot dengan aman melalui kopling anti-tumbukan, manajemen kabel, dan proteksi percikan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian integrasi sel robot: layout dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Sudut gooseneck torch 22°–45° terhadap akses celah las</li>
+    <li>Kopling pelepas tumbukan dengan sinyal stop instan</li>
+    <li>Dress pack terpandu agar kabel tidak melilit sendi 6</li>
+    <li>Posisi stasiun pembersih nozzle dan pemotong kawat</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada pendalaman: integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Hanya membahas integrasi mekanik torch pada robot; TIDAK membahas metalurgi atau parameter arus/tegangan pengelasan secara detail.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pilih sudut gooseneck yang meminimalkan singularitas pergelangan. 2. Pasang collision clutch terhubung ke input E-Stop/safe stop. 3. Pastikan radius lengkung minimum dress pack terjaga di seluruh rentang gerak sumbu 4–6.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Pemasangan bracket pelepas magnetik berjarak sinyal 1 ms melindungi sumbu 6 dan gooseneck dari pembengkokan permanen ketika posisi jig bergeser 3 mm akibat benda kerja melengkung.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan tiga pengecekan mekanik wajib saat mengarahkan dress pack obor las melewati sendi pergelangan robot 6-sumbu.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemilihan gas pelindung, kawat las, atau inspeksi radiografi lasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi sel robot: layout, guarding, antarmuka ke meletakkan bekal bagi seluruh rangkaian pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kinematika invers dapat bercabang banyak solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "End-effector magnetik: permanen-switchable dan elektromagnet" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>B. Kepala dispenser perekat, sealant, dan pasta termal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi sel robot: layout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengintegrasikan katup dispenser ke robot untuk menghasilkan lintasan manik perekat yang seragam di sepanjang profil 3D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung integrasi sel robot: layout pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; kerangka kerja terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Katup volumetrik versus berbasis waktu-tekanan</li>
+    <li>Sinkronisasi sinyal bukaan katup dengan kecepatan TCP</li>
+    <li>Pengaruh sudut kemiringan nosel terhadap lebar manik</li>
+    <li>Stasiun pembersih (purge) untuk mencegah penyumbatan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada integrasi alat dan sinkronisasi gerak; tidak membahas formulasi kimia perekat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: ISO 10218 mengatur keselamatan robot dan sel robotik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan debit volumetrik konstan Q terhadap kecepatan linier v sehingga luas penampang manik A = Q / v terjaga. 2. Berikan waktu tunda awal (pre-flow) dan potong aliran lebih awal (early-off) pada sudut tajam.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Untuk manik sealant berpenampang 6 mm^2 pada kecepatan TCP 120 mm/s, sistem dispensing volumetrik harus mengalirkan Q = 0,72 cm^3/s; saat robot melambat ke 60 mm/s di tikungan, aliran diturunkan proporsional ke 0,36 cm^3/s.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan penyebab penumpukan gumpalan perekat di sudut lintasan persegi jika katup waktu-tekanan tidak disinkronkan dengan perlambatan kecepatan TCP.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji geser kimiawi kekuatan ikatan lem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pendalaman: integrasi sel robot: layout, guarding, antarmuka ke dengan pakem kinematika invers dapat bercabang banyak solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Integrasi welding torch dan bracket tahan tumbukan (collision clutch)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>C. Spindel deburring, pemolesan, dan pemesinan ringan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi sel robot: layout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai batasan kekakuan robot artikulasi ketika dipakai bersama spindel berkecepatan tinggi untuk penghalusan tepi dan pengeboran ringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait integrasi sel robot: layout dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kekakuan struktural robot dibanding mesin CNC gantry</li>
+    <li>Kompensasi compliance aksial/radial untuk deburring tepi</li>
+    <li>Getaran, chatter, dan batas gaya dorong pada lengan robot</li>
+    <li>Pengelolaan debu/chip dan pendinginan udara spindel</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas pemrograman CAM 5-sumbu tingkat lanjut atau desain bantalan spindel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan gaya potong radial berada di bawah batas kekakuan lengan (biasanya kurang dari 100–250 N pada robot medium). 2. Gunakan holder pegas/pneumatik pada deburring benda cor agar variasi ukuran terserap tanpa mematahkan pahat.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Penghalusan tepi (deburring) aluminium cor dengan unit compliance pneumatik 25 N menyerap variasi garis belah cetakan ±2 mm tanpa meninggalkan gouge pada permukaan benda kerja.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa robot artikulasi 6-sumbu kurang disarankan untuk frais baja keras berpresisi ±0,01 mm dibanding mesin milling CNC?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perancangan geometri pahat karbida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Kepala dispenser perekat, sealant, dan pasta termal" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>D. Integrasi kamera visi dan sensor gaya-torsi di pergelangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi sel robot: layout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan sensor proses pada flensa robot untuk mendukung koreksi posisi, inspeksi cepat, dan kontrol gaya kontak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi sel robot: layout dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pemasangan eye-in-hand versus kamera statis (eye-to-hand)</li>
+    <li>Beban tambahan dan jarak titik berat sensor F/T</li>
+    <li>Proteksi kabel dan konektor M8/M12 dari percikan serta tekukan</li>
+    <li>Kalibrasi offset relatif kamera/sensor terhadap TCP alat</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas algoritma pengolahan citra atau jaringan saraf dalam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tempatkan sensor F/T di antara flensa robot dan quick-change agar semua alat dapat membaca gaya. 2. Lakukan kompensasi beban nol (gravity bias) setiap kali ganti end-effector. 3. Lindungi lensa kamera dengan udara tekan pembersih bila lingkungan berdebu.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Sensor gaya-torsi 6-sumbu di pergelangan menaikkan massa tetap sebesar 0,9 kg sehingga payload tersedia pada robot 10 kg turun menjadi 9,1 kg untuk end-effector ditambah benda kerja.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan kelebihan dan keterbatasan pemasangan kamera eye-in-hand dibandingkan kamera statis di atas meja kerja pada aplikasi pick-and-place acak.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrograman deteksi objek berbasis deep learning.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada integrasi sel robot: layout, guarding, antarmuka ke ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Spindel deburring, pemolesan, dan pemesinan ringan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S9] [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>E. Manajemen daya, udara, dan saluran utilitas menuju end-effector</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian pendalaman: integrasi sel robot: layout, guarding, antarmuka ke. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi sel robot: layout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menata saluran pneumatik, kabel daya, dan sinyal I/O dari basis robot hingga ujung lengan tanpa memicu kelelahan kabel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai integrasi sel robot: layout dalam pendalaman: integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pemisahan rute kabel daya dan kabel sinyal sensor</li>
+    <li>Kabel fleksibilitas tinggi khusus torsi robot</li>
+    <li>Pelepas regangan (strain relief) pada sendi 3 dan sendi 5</li>
+    <li>Perhitungan radius tekuk minimum selama lintasan terburuk</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada pendalaman: integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada penataan mekanik dan proteksi kabel di lengan robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Gunakan kabel khusus kelas torsi robotik (rating siklus tekuk tinggi). 2. Ikat dengan braket putar atau dress pack bergelombang yang tidak menjepit saat sendi mencapai batas sudut. 3. Verifikasi lintasan sumbu 6 ±270° pada kecepatan penuh.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Kabel kontrol standar yang dipakai pada sumbu 6 sering putus akibat kelelahan tembaga dalam hitungan bulan, sedangkan kabel torsi robotik dengan radius tekuk 10 kali diameter luar bertahan jutaan siklus.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buat daftar periksa 5 poin saat memeriksa dress pack pada akhir pengujian FAT.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup kalkulasi impedansi saluran transmisi Ethernet industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: integrasi sel robot: layout, guarding, antarmuka ke untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem singularitas membuat kecepatan sendi melonjak tak terkendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Integrasi kamera visi dan sensor gaya-torsi di pergelangan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</h2></summary>
+<summary><h2>Bab 5: Sistem Quick-Change (Tool Changer)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding); Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi: pick-and-place, palletizing, pengelasan (welding); Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas mekanisme pengunci otomatis, transfer utilitas udara/elektrik/data, interlock anti-lepas, dan penataan rak penyimpanan alat.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>A. Prinsip penguncian mekanik dan desain fail-safe pada tool changer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: pick-and-place dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami bagaimana master dan tool plate terkunci secara presisi tanpa lepas saat kehilangan tekanan udara atau listrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok hubungan dasar aplikasi: pick-and-place pada subbab ini</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mekanisme bola pengunci (ball-lock) dan cam pneumatik</li>
+    <li>Prinsip self-locking saat tekanan udara hilang</li>
+    <li>Sensor posisi terkunci (lock) dan terbuka (unlock)</li>
+    <li>Keterulangan posisi sambungan master-tool</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: pick-and-place, palletizing, pengelasan (welding) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Membahas pemilihan dan integrasi unit komersial; tidak membahas perancangan internal baja pengunci.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: pick-and-place, palletizing, pengelasan (welding) bertumpu pada pakem kelompok ini: derajat kebebasan sama dengan jumlah sendi penggerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa kapasitas payload dan batas momen Mz/Mxy unit quick-change. 2. Pastikan mekanisme pengunci tetap terkunci secara mekanis ketika pasokan udara 6 bar terputus. 3. Konfirmasikan kedua sensor proximity membaca kondisi aman sebelum robot bergerak.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) diambil kasus yang memuat aplikasi: pick-and-place, lalu aplikasi: pick-and-place, palletizing, pengelasan (welding) dikerjakan mengikuti pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Dengan keterulangan sambungan ±0,015 mm, sel robot dapat berganti dari gripper paralel ke penyedot vakum tanpa perlu mengkalibrasi ulang TCP setiap kali pergantian alat.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: pick-and-place dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: pick-and-place, palletizing, pengelasan (welding) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan mengapa sistem quick-change tidak boleh mengandalkan tekanan pegas udara tunggal tanpa penguncian mekanis self-locking.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab berikutnya ("Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji metalurgi keausan bola baja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: pick-and-place, palletizing, pengelasan (welding) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan pakem ISO 10218 mengatur keselamatan robot dan sel robotik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi: pick-and-place, palletizing, pengelasan (welding), kekeliruan khas pembaca adalah tertukar antara aplikasi: pick-and-place dan palletizing, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Manajemen daya, udara, dan saluran utilitas menuju end-effector" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah</h3></summary>
+  <summary><h3>B. Modul utilitas: pneumatik, elektrik, vakum, dan bus komunikasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: pick-and-place — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan kombinasi modul samping untuk menyalurkan udara bertekanan, sinyal 24 V DC, daya las, atau jaringan Ethernet melalui tool changer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi: pick-and-place dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pin kontak pegas (pogo pin) dan rating arus</li>
+    <li>Katup cek anti-bocor pada port udara dan vakum</li>
+    <li>Modul khusus tegangan tinggi untuk welding atau servo</li>
+    <li>Penyelarasan toleransi kontak saat penyambungan otomatis</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: pick-and-place, palletizing, pengelasan (welding) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas protokol komunikasi lapisan aplikasi Ethernet/IP atau PROFINET.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: pick-and-place, palletizing, pengelasan (welding) bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Daftar semua kebutuhan saluran setiap alat (jumlah pin, arus, tekanan, laju alir udara). 2. Gunakan modul standar yang sama pada master dan seluruh tool plate. 3. Sisakan cadangan 15–20% pin untuk pengembangan masa depan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) diambil kasus yang memuat aplikasi: pick-and-place, lalu aplikasi: pick-and-place, palletizing, pengelasan (welding) dikerjakan mengikuti pakem trayektori titik-ke-titik lawan linier dan sirkular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Satu sel fleksibel mengintegrasikan modul 4 port udara 6 bar (G1/8) dan 12 pin sinyal 24 V DC pada sisi kiri serta kanan tool changer sehingga waktu ganti alat penuh turun dari 15 menit manual menjadi 6 detik otomatis.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: pick-and-place dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: pick-and-place, palletizing, pengelasan (welding) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung jumlah minimum port udara dan pin listrik jika satu sel berganti antara gripper pneumatik 2-jari (2 port, 2 sensor) dan gripper vakum (2 port, 1 sakelar vakum, 1 blow-off).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas spesifikasi kabel serat optik kecepatan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan pakem singularitas membuat kecepatan sendi melonjak tak terkendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi: pick-and-place, palletizing, pengelasan (welding), kekeliruan khas pembaca adalah tertukar antara aplikasi: pick-and-place dan palletizing, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Prinsip penguncian mekanik dan desain fail-safe pada tool changer" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>C. Interlock keselamatan anti-lepas (unlatch protection)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: pick-and-place tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencegah pelepasan alat secara tidak sengaja saat robot masih berada di udara atau bergerak melintasi sel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi: pick-and-place pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Logika interlock perangkat keras dan zona ruang rak (docking zone)</li>
+    <li>Sinyal hadir-di-rak (tool present) sebelum perintah unlock</li>
+    <li>Prosedur pemulihan manual jika pelepasan macet</li>
+    <li>Kepatuhan terhadap ISO 10218-2 untuk pegangan beban</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Istilah penyusunnya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada prinsip interlock sel; tidak membahas pemrograman PLC keselamatan secara rinci.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Syaratkan sinyal posisi robot berada di zona rak alat (safe zone). 2. Syaratkan sensor mendeteksi alat sudah duduk di dudukan rak. 3. Gunakan katup bistabil atau pengaman dua langkah untuk perintah unlock.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem kinematika invers dapat bercabang banyak solusi pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Jika terjadi perintah unlock keliru saat robot sedang mengangkat benda kerja seberat 8 kg di luar zona rak, katup pengaman memutus udara unlock selama sinyal zona rak tidak aktif sehingga alat tetap terkunci rapat.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tuliskan tiga kondisi logika DAN (AND) yang wajib terpenuhi sebelum perintah unlock pada tool changer boleh diaktifkan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sertifikasi sirkuit listrik kategori keselamatan tingkat komponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Modul utilitas: pneumatik, elektrik, vakum, dan bus komunikasi" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S7].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata</h3></summary>
+  <summary><h3>D. Desain stasiun dok (tool stand) dan strategi tata letak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: pick-and-place dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merencanakan posisi, penutup pelindung debu, dan kemudahan akses perawatan pada rak penyimpanan end-effector.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi: pick-and-place dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Penutup pelindung pin kontak dari debu dan percikan</li>
+    <li>Jarak bebas vertikal dan horizontal untuk lintasan masuk/keluar</li>
+    <li>Penempatan di luar jalur kerja utama tetapi tetap dalam jangkauan nyaman</li>
+    <li>Identifikasi otomatis ID alat (code pin atau RFID)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada prinsip tata letak stasiun dok dalam sel robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Orientasikan pin dok sejajar dengan lintasan masuk linier robot (pendekatan pelan 50–100 mm/s). 2. Sediakan penutup otomatis untuk melindungi pogo pin pada sel pengelasan atau pemesinan. 3. Gunakan kode identifikasi fisik agar robot tidak mengambil alat yang salah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem kinematika invers dapat bercabang banyak solusi pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Penggunaan penutup berpegas pada tool stand menjaga pin sinyal tetap bersih dari debu aluminium sehingga tingkat kegagalan pembacaan sensor turun mendekati nol selama satu tahun operasi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan dua keuntungan menambahkan kode identifikasi alat (RFID atau biner proximity) pada sel robot yang memiliki empat end-effector berbeda.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas struktur pondasi beton rak alat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Interlock keselamatan anti-lepas (unlatch protection)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>E. Analisis waktu tukar alat terhadap fleksibilitas batch</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: pick-and-place dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung apakah penambahan quick-change ekonomis berdasarkan frekuensi pergantian produk dan pengurangan downtime.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi: pick-and-place dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbandingan waktu tukar manual vs otomatis</li>
+    <li>Pengaruh ukuran batch terhadap kehilangan produksi</li>
+    <li>Biaya tambahan master plate dan tool plate per alat</li>
+    <li>Risiko kesalahan manusia saat pergantian manual</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Evaluasi kelayakan teknis-ekonomis tingkat sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Penghematan waktu per shift = N_ganti × (t_manual − t_otomatis). Bandingkan tambahan keluaran tahunan terhadap biaya investasi unit quick-change dan tool stand.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Apabila lini mengganti produk 6 kali per shift (2 shift/hari, 250 hari/tahun) dan quick-change memangkas waktu ganti dari 12 menit menjadi 0,5 menit, pabrik menghemat 34.500 menit (575 jam) per tahun.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung penghematan jam per tahun jika pergantian alat hanya terjadi 2 kali per minggu selama 50 minggu dengan selisih waktu 10 menit, lalu nilai apakah quick-change otomatis masih mendesak.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis perpajakan depresiasi aset.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trayektori titik-ke-titik lawan linier dan sirkular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: pick-and-place — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: pick-and-place dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: pick-and-place, palletizing, pengelasan (welding) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: pick-and-place, palletizing, pengelasan (welding) bertumpu pada pakem kelompok ini: singularitas membuat kecepatan sendi melonjak tak terkendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) diambil kasus yang memuat aplikasi: pick-and-place, lalu aplikasi: pick-and-place, palletizing, pengelasan (welding) dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: pick-and-place dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: pick-and-place, palletizing, pengelasan (welding) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan pakem kinematika invers dapat bercabang banyak solusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: pick-and-place — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: pick-and-place dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: pick-and-place, palletizing, pengelasan (welding), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Istilah penyusunnya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) yang memuat aplikasi: pick-and-place: diketahui dan ditanyakan ditulis lebih dulu, pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi diterapkan pada aplikasi: pick-and-place, palletizing, pengelasan (welding) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: pick-and-place diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi: pick-and-place, palletizing, pengelasan (welding) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kinematika invers dapat bercabang banyak solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: pick-and-place, palletizing, pengelasan (welding) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ISO 10218 mengatur keselamatan robot dan sel robotik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Desain stasiun dok (tool stand) dan strategi tata letak" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)</h2></summary>
+<summary><h2>Bab 6: Tool Center Point (TCP) dan Kalibrasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor); Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor); Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas konsep bingkai koordinat alat, metode kalibrasi 4-titik dan 6-titik, kalibrasi objek kerja, serta pemeliharaan drift TCP di lantai pabrik.</p>
 
   <details>
-  <summary><h3>A. Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konsep frame basis, flensa, dan Tool Center Point (TCP)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan transformasi bingkai koordinat homogen dari basis robot ke ujung aktif alat sehingga orientasi rotasi berlangsung tepat di ujung alat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian offline programming dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Hubungan T_base_tcp = T_base_flange · T_flange_tcp</li>
+    <li>Kebutuhan definisi translasi (X, Y, Z) dan orientasi (Rx, Ry, Rz)</li>
+    <li>Manfaat TCP untuk gerakan reorientasi di sekitar titik kontak</li>
+    <li>Perbedaan TCP simetris (obor las/gripper) dan TCP majemuk (multi-alat)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: offline programming dan simulasi (RoboDK, simulator vendor) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — singularitas membuat kecepatan sendi melonjak tak terkendali. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada pemahaman praktis bingkai koordinat bagi teknisi/insinyur sel; tidak menurunkan aljabar grup Lie SE(3).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada offline programming dan simulasi (RoboDK, simulator vendor) bertumpu pada pakem kelompok ini: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal offline programming dan simulasi (RoboDK, simulator vendor) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan titik asal TCP di ujung fisik kerja (ujung kawat las, pusat rahang tertutup, atau muka mangkuk vakum). 2. Uji rotasi Rx/Ry/Rz pada teach pendant; bila TCP benar, ujung fisik tetap diam di titik acuan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) diambil kasus yang memuat offline programming, lalu offline programming dan simulasi (RoboDK, simulator vendor) dikerjakan mengikuti pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Dengan nilai offset TCP (X = 0, Y = 0, Z = 185,4 mm), memutar alat sebesar 30° di sekeliling sumbu Y membuat ujung kawat las tetap berada di sambungan pelat tanpa mengayun melebar.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data offline programming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga offline programming dan simulasi (RoboDK, simulator vendor) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa gejala visual yang terlihat di lantai pabrik saat operator memutar orientasi obor las apabila nilai Z pada TCP lebih pendek 25 mm dari panjang fisik aktualnya?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas optimasi numerik kinematika invers redundan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, offline programming dan simulasi (RoboDK, simulator vendor) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) dengan pakem derajat kebebasan sama dengan jumlah sendi penggerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Analisis waktu tukar alat terhadap fleksibilitas batch" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S9] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>B. Metode kalibrasi TCP 4-titik dan evaluasi error residual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melaksanakan prosedur standar menyentuh satu titik acuan tajam dari empat orientasi berbeda untuk menghitung offset translasi TCP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung offline programming pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat pemilihan jarum acuan yang kaku dan stabil</li>
+    <li>Keragaman sudut orientasi antar-4 pendekatan (minimal beda 30°–45°)</li>
+    <li>Pembacaan mean error dan max error hasil perhitungan kontroler</li>
+    <li>Kriteria penerimaan error sesuai toleransi aplikasi</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: trayektori titik-ke-titik lawan linier dan sirkular. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Pembahasan prosedural tanpa menurunkan penurunan matriks least-squares lengkap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pasang jarum kalibrasi kaku di meja kerja. 2. Dekatkan ujung alat dari 4 orientasi berbeda (tekan tombol rekam tiap posisi). 3. Periksa error residual pada layar kontroler (lazimnya di bawah 0,5 mm untuk las/penanganan umum, di bawah 0,2 mm untuk presisi tinggi).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Empat titik perekaman dengan variasi sudut 40° menghasilkan TCP (X = 12,3 mm, Y = −4,8 mm, Z = 210,6 mm) dan error residual maksimum 0,32 mm sehingga memenuhi syarat aplikasi pengelasan MIG/MAG.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa error residual terlihat kecil semu namun TCP sebenarnya tidak akurat jika keempat orientasi pendekatan hanya berbeda kurang dari 5°.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kalibrasi laser tracker 6-DOF internal pabrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Konsep frame basis, flensa, dan Tool Center Point (TCP)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>C. Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melengkapi nilai translasi dengan penentuan arah sumbu X dan Z alat menggunakan metode titik asal dan dua titik arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok kegagalan model offline programming pada subbab ini</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kapan orientasi sumbu alat menjadi kritis (dispenser, pemotong, spindel)</li>
+    <li>Prosedur definisi origin, titik +X, dan titik +Z/bidang XZ</li>
+    <li>Dampak kesalahan orientasi terhadap kompensasi sudut lintasan</li>
+    <li>Validasi dengan menggerakkan jog linier pada sumbu +Z tool</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada aplikasi lantai pabrik dan verifikasi gerakan jog.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tentukan translasi dengan metode 4-titik. 2. Pindahkan ujung alat secara linier sejajar sumbu pemotong/obor ke arah +Z (atau +X) untuk merekam arah sumbu. 3. Uji dengan jog tool +Z; alat harus mundur lurus sepanjang poros fisiknya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Pada spindel pemotong yang dimiringkan 45° terhadap flensa, penetapan orientasi 6-titik memungkinkan program menggeser alat lurus keluar dari lubang tanpa menggores dinding samping benda kerja.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa metode 4-titik saja belum memadai ketika Anda ingin memprogram jarak mundur lurus (retract) untuk kepala dispenser bersudut 30°?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konversi quaternion ke sudut Euler ZYZ secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Metode kalibrasi TCP 4-titik dan evaluasi error residual" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>D. Kalibrasi Work Object / User Frame pada jig dan meja kerja</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan bingkai koordinat lokal di atas meja atau jig agar seluruh program mudah digeser saat posisi meja berubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang offline programming dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Metode 3-titik: origin, arah +X, dan titik bidang XY</li>
+    <li>Keuntungan memisahkan koordinat robot dan koordinat jig</li>
+    <li>Pemulihan cepat saat jig digeser atau dipindah ke sel kembar</li>
+    <li>Pengurangan waktu teach ulang setelah perawatan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: offline programming dan simulasi (RoboDK, simulator vendor) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada kalibrasi User Frame/Work Object standar pabrikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada offline programming dan simulasi (RoboDK, simulator vendor) bertumpu pada pakem kelompok ini: derajat kebebasan sama dengan jumlah sendi penggerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal offline programming dan simulasi (RoboDK, simulator vendor) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Sentuh sudut acuan jig (origin O). 2. Geser sepanjang tepi referensi untuk titik X1 (+X). 3. Sentuh satu titik lain di bidang permukaan meja (Y1) untuk mendefinisikan normal bidang XY.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) diambil kasus yang memuat offline programming, lalu offline programming dan simulasi (RoboDK, simulator vendor) dikerjakan mengikuti pakem singularitas membuat kecepatan sendi melonjak tak terkendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Saat meja jig palet bergeser 4 mm akibat perbaikan baut jangkar, operator cukup mengajarkan ulang 3 titik Work Object dalam 2 menit dan seluruh 96 titik penempatan kotak otomatis ikut tergeser presisi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data offline programming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga offline programming dan simulasi (RoboDK, simulator vendor) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan penghematan waktu pemeliharaan yang diperoleh dari penggunaan User Frame pada sel palletizing dengan empat ukuran palet berbeda.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sistem kalibrasi dinamis berbasis sensor waktu nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Metode 6-titik (elongator) untuk penentuan orientasi sumbu alat" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>E. Pemantauan drift TCP dan verifikasi rutin menggunakan blok ukur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membangun rutinitas pemeriksaan cepat pasca-tumbukan ringan atau pergantian bahan habis pakai seperti tip obor las.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam offline programming dalam batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sensor kalibrasi TCP otomatis (laser beam fork)</li>
+    <li>Pemeriksaan harian dengan blok ukur mekanik</li>
+    <li>Tanda fisik keausan mangkuk vakum dan bantalan rahang</li>
+    <li>Pencatatan riwayat perubahan TCP dalam log perawatan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: offline programming dan simulasi (RoboDK, simulator vendor) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — derajat kebebasan sama dengan jumlah sendi penggerak. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas perbaikan kalibrasi zeroing encoder motor sendi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada offline programming dan simulasi (RoboDK, simulator vendor) bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal offline programming dan simulasi (RoboDK, simulator vendor) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Jalankan rutinitas verifikasi menyentuh pin acuan setiap awal shift atau setelah ganti kontak tip. 2. Bandingkan selisih terhadap batas toleransi (misalnya 0,5 mm). 3. Apabila melebihi batas, hentikan produksi dan periksa kebengkokan bracket.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) diambil kasus yang memuat offline programming, lalu offline programming dan simulasi (RoboDK, simulator vendor) dikerjakan mengikuti pakem kinematika invers dapat bercabang banyak solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Stasiun pengelasan otomatis memeriksa posisi ujung kawat setiap 20 siklus menggunakan gerbang laser ganda; selisih sebesar 0,8 mm langsung memicu peringatan benturan gooseneck sebelum menghasilkan cacat las.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data offline programming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga offline programming dan simulasi (RoboDK, simulator vendor) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Susun prosedur respons singkat (3 langkah) bagi operator bila pemeriksaan TCP awal shift menunjukkan selisih 1,8 mm.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pengelasan ulang atau penggantian gear harmonik sendi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) untuk dipakai pada bab berikutnya, "Studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang offline programming dan simulasi (RoboDK, simulator vendor) dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Kalibrasi Work Object / User Frame pada jig dan meja kerja" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S12].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata</h2></summary>
+<summary><h2>Bab 7: Tata Letak (Layout) Sel Robot dan Ruang Kerja</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor); Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor); Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Merancang tata letak sel robot yang efisien, bebas tabrakan, mudah diakses perawatan, dan mematuhi amplop jangkauan aman.</p>
 
   <details>
-  <summary><h3>A. Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pemetaan amplop kerja (work envelope) dan zona singularitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menempatkan posisi mesin, konveyor, dan palet di dalam zona jangkauan optimal robot tanpa terjebak pada singularitas pergelangan atau bahu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian offline programming dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jangkauan maksimum versus jangkauan efektif 30%–85%</li>
+    <li>Titik singularitas pergelangan (sumbu 5 mendekati 0°)</li>
+    <li>Pembatasan ruang gerak melalui software limit dan mechanical stop</li>
+    <li>Dampak ketinggian pedestal terhadap jangkauan lantai dan palet tinggi</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (offline programming; simulasi (RoboDK; simulator vendor)) diurai lebih dulu, sebab kekeliruan pada studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada tata letak geometris di pabrik tanpa menurunkan matriks Jacobian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gambar potongan samping dan denah atas amplop kerja dari katalog. 2. Tempatkan titik ambil dan letak jauh dari batas ekstensi penuh (maksimal 85% radius). 3. Verifikasi ketinggian pedestal agar tumpukan palet teratas tercapai dengan sudut siku nyaman.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Mengangkat basis robot palletizing dengan pedestal setinggi 600 mm membuat robot dapat menjangkau lapisan ke-8 palet (tinggi 1.850 mm) sambil tetap mengambil kotak dengan lancar dari konveyor setinggi 750 mm.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Identifikasi dua risiko mekanik dan lintasan apabila titik pengambilan benda kerja diletakkan pada 98% jangkauan maksimum robot.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan baut angkur beton pedestal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, offline programming dan simulasi (RoboDK, simulator vendor) meletakkan bekal bagi seluruh rangkaian studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Pemantauan drift TCP dan verifikasi rutin menggunakan blok ukur" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>B. Penempatan periferal: konveyor, jig, rak palet, dan ruang operator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengoptimalkan urutan tata letak perangkat pendukung agar sudut sapuan putar sumbu 1 (base) seminimal mungkin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata</li>
-    <li>Pokok hubungan dasar offline programming pada subbab ini</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sudut putar kecil untuk memangkas waktu siklus</li>
+    <li>Akses ergonomis operator pada area pemuatan manual</li>
+    <li>Posisi lemari kontroler, teach pendant, dan kotak utilitas di luar pagar</li>
+    <li>Jalur forklift dan perlindungan bollard baja</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas perencanaan tata letak pabrik secara makro antar-gedung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Susun aliran material berbentuk U atau L di depan robot dengan sudut sapuan kurang dari 120°. 2. Letakkan lemari kontroler menghadap area kerja agar teknisi dapat melihat sel saat melakukan tuning. 3. Pastikan jalur forklift terpisah dengan bollard pengaman.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Memindahkan posisi palet keluar dari sudut 180° di belakang robot menjadi sudut 90° di samping kanan memangkas waktu transit per siklus sebesar 0,35 s dan menaikkan keluaran harian ribuan unit.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Rancang denah konseptual berbentuk sketsa deskriptif untuk satu sel pick-and-place yang melayani satu konveyor masuk, satu meja inspeksi visi, dan dua palet keluar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Ruang subbab sebelumnya ("Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perencanaan sistem ventilasi HVAC pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada offline programming dan simulasi (RoboDK, simulator vendor) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem singularitas membuat kecepatan sendi melonjak tak terkendali, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Pemetaan amplop kerja (work envelope) dan zona singularitas" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>C. Akses perawatan, jalur evakuasi, dan ruang pembersihan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan teknisi memiliki ruang kerja aman untuk pelumasan, penggantian motor, dan pembersihan lantai sel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai offline programming dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Lebar pintu akses dan jarak bebas lemari kontroler</li>
+    <li>Ruang aman berdiri di dalam sel saat mode T1 (teach)</li>
+    <li>Pencegahan jebakan terjepit (pinch/crush hazard) antara robot dan dinding</li>
+    <li>Pencahayaan dalam sel dan drainase area basah</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada kebutuhan rekayasa keselamatan tata letak sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Berikan jarak minimal 500 mm antara bodi luar robot yang berputar dan pagar tetap untuk mencegah bahaya terjepit tubuh menurut ISO 10218-2. 2. Sediakan bukaan pintu pemeliharaan di belakang robot agar penggantian kabel basis mudah dilakukan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Pagar pengaman yang diperlebar 300 mm di sisi belakang sel menghilangkan titik jepit antara counterweight robot dan kisi baja sekaligus memungkinkan teknisi masuk membawa troli perkakas.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan tiga titik yang wajib diperiksa terhadap bahaya terjepit saat meninjau model CAD 3D tata letak sel robot sebelum produksi pagar dimulai.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan pencahayaan arsitektural ruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada offline programming dan simulasi (RoboDK, simulator vendor) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Penempatan periferal: konveyor, jig, rak palet, dan ruang operator" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>D. Sel robot tunggal versus sel ganda atau kooperatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan apakah produksi membutuhkan satu robot besar, dua robot bekerja bergantian, atau meja putar (index table).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait offline programming dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Meja putar 2-stasiun untuk menghilangkan waktu tunggu operator</li>
+    <li>Dua robot dalam satu ruang kerja dengan zone interlocking</li>
+    <li>Pengurangan footprint lantai dan biaya sistem pengaman bersama</li>
+    <li>Trade-off redundansi saat satu robot berhenti perawatan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Evaluasi konfigurasi sel tanpa membahas kontrol sinkronisasi real-time antar-kontroler.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan waktu siklus robot dengan waktu muat/bongkar manual. 2. Bila waktu tunggu tinggi, tambahkan meja putar atau dual-zone sehingga satu sisi dikerjakan robot sementara sisi lain dimuat operator.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Pada sel las dengan waktu las 45 s dan waktu pasang jig manual 25 s, meja putar 2-stasiun menyembunyikan seluruh waktu pasang jig sehingga efisiensi pemanfaatan robot naik dari 64% menjadi mendekati 95%.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan risiko tabrakan dan kebutuhan zona interlocking ketika dua robot berbagi satu meja benda kerja yang sama.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma perencanaan gerak multi-robot.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Akses perawatan, jalur evakuasi, dan ruang pembersihan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>E. Penempatan stasiun luar sel dan konektivitas utilitas pabrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merencanakan titik suplai listrik 3-fasa, udara terkompresi, jaringan pabrik, serta pembuangan asap atau debu di sekitar sel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan offline programming dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kapasitas daya puncak dan grounding khusus kontroler</li>
+    <li>Filter-regulator-lubricator (FRL) dan tekanan udara stabil</li>
+    <li>Titik drop jaringan Ethernet pabrik</li>
+    <li>Pipa hisap asap las dan penahan kebocoran pelumas</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Unsur istilah yang menyusunnya (offline programming; simulasi (RoboDK; simulator vendor)) diurai lebih dulu, sebab kekeliruan pada studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas desain gardu induk atau kompresor pabrik pusat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Letakkan unit FRL utama di luar pagar agar pembacaan manometer dan penyetelan aman tanpa masuk ke sel. 2. Beri jalur kabel overhead atau parit lantai tertutup agar tidak terlindas forklift.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Memasang unit FRL dengan katup pengunci (lockout/tagout) tepat di samping pintu akses sel memastikan teknisi dapat membuang tekanan udara sisa sebelum membuka pelindung sel.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tuliskan empat data utilitas utama yang wajib diserahkan integrator sel kepada tim fasilitas pabrik sebelum instalasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain sistem pipa kompresor induk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata untuk dipakai pada bab berikutnya, "Model teoretis untuk cycle time dan throughput". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada offline programming dan simulasi (RoboDK, simulator vendor) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: offline programming dan simulasi (RoboDK, simulator vendor) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kinematika invers dapat bercabang banyak solusi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Sel robot tunggal versus sel ganda atau kooperatif" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Model teoretis untuk cycle time dan throughput</h2></summary>
+<summary><h2>Bab 8: Sistem Pengaman Sel (Guarding) dan Jarak Aman ISO 13855</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui bukti, data, dan contoh pendukung cycle time dan throughput; Batas keabsahan dan kegagalan model cycle time dan throughput; Salah tafsir yang lazim mengenai cycle time dan throughput; Sejarah singkat pemahaman tentang cycle time dan throughput. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk cycle time dan throughput sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas analisis risiko sel robot, pagar fisik, tirai cahaya, pemindai laser area, jarak aman minimum, dan tingkat kinerja keselamatan PL.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung cycle time dan throughput</h3></summary>
+  <summary><h3>A. Penilaian risiko sel robot berdasarkan ISO 10218-2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian model teoretis untuk cycle time dan throughput. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cycle time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi bahaya mekanik, elektrik, dan proses di setiap fase hidup sel (instalasi, teach, produksi, perawatan) sebelum memilih pengaman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk cycle time dan throughput</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cycle time pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Langkah identifikasi bahaya, estimasi risiko, dan reduksi risiko</li>
+    <li>Hirarki pengamanan: desain aman inheren, pelindung, dan prosedur</li>
+    <li>Bahaya khusus selama mode teach-in dan pemulihan macet</li>
+    <li>Dokumentasi penilaian risiko sebagai syarat serah terima</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada aplikasi praktis penilaian risiko sel; tidak menggantikan audit legal pihak ketiga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Daftar semua tugas operator di sekitar sel. 2. Nilai tingkat keparahan (S), frekuensi paparan (F), dan kemungkinan menghindar (P). 3. Terapkan pengurangan risiko hingga seluruh bahaya kritis berada pada level dapat diterima.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Tugas pengosongan kardus tersangkut di dekat konveyor masuk diklasifikasikan sebagai risiko tinggi sehingga wajib dilengkapi pintu interlock berkategori PL d serta sakelar penahan (three-position enabling device) saat mode manual.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Identifikasi dua bahaya yang muncul secara khusus pada saat perawatan ketika operator berada di dalam sel yang masih bertegangan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk cycle time dan throughput dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sertifikasi hukum K3 lintas negara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cycle time dan throughput meletakkan bekal bagi seluruh rangkaian model teoretis untuk cycle time dan throughput. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Penempatan stasiun luar sel dan konektivitas utilitas pabrik" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S7].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model cycle time dan throughput</h3></summary>
+  <summary><h3>B. Pagar fisik, kunci pintu interlock, dan perimeter sel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian model teoretis untuk cycle time dan throughput. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cycle time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memilih tinggi pagar, ukuran bukaan kisi, dan jenis sakelar interlock pintu agar bagian tubuh tidak mencapai zona bahaya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk cycle time dan throughput</li>
-    <li>Pokok kegagalan model cycle time pada subbab ini</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hubungan jarak pagar dan ukuran celah kisi</li>
+    <li>Sakelar pintu mekanis versus magnetik berkode (RFID)</li>
+    <li>Kunci pengaman dengan penundaan buka (guard locking)</li>
+    <li>Tinggi pagar standar 1,8–2,0 m dan jarak celah bawah</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — cycle time; throughput — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk cycle time dan throughput, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada spesifikasi perimeter fisik sel robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Verifikasi celah kisi pagar tidak memungkinkan tangan menembus ke jarak jangkauan berbahaya. 2. Gunakan guard locking apabila waktu henti robot melebihi 1–2 s atau jika alat masih berputar (spindel).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Pada sel spindel deburring yang masih berputar 4 s setelah listrik diputus, pintu akses dilengkapi guard locking sehingga pintu baru terbuka setelah sensor putaran berhenti mengirim sinyal aman.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan mengapa sakelar pintu RFID berkode lebih sulit dimanipulasi (bypass) dibanding sakelar limit lidah mekanis biasa.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cycle time dan throughput. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cycle time dan throughput") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan beban angin pada pagar luar ruangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Penilaian risiko sel robot berdasarkan ISO 10218-2" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S7].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai cycle time dan throughput</h3></summary>
+  <summary><h3>C. Tirai cahaya (light curtain) dan pemindai laser area</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian model teoretis untuk cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk cycle time dan throughput.</p>
+  <p>Menerapkan pelindung optik non-fisik untuk area bongkar-muat manual agar produksi tetap ergonomis dan aman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cycle time dalam model teoretis untuk cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Resolusi jari (14 mm), tangan (30 mm), dan tubuh</li>
+    <li>Mode muting terkontrol untuk lewatnya palet di konveyor</li>
+    <li>Pemindai laser area untuk zona peringatan dan zona henti</li>
+    <li>Integrasi reset eksternal di luar zona berbahaya</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cycle time dan throughput dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — singularitas membuat kecepatan sendi melonjak tak terkendali. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada aplikasi pelindung optik pada sel robot industri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cycle time dan throughput bertumpu pada pakem kelompok ini: kinematika invers dapat bercabang banyak solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cycle time dan throughput dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pilih resolusi sesuai bagian tubuh yang berpotensi masuk. 2. Pastikan operator tidak bisa berdiri di antara tirai cahaya dan robot tanpa terdeteksi. 3. Pasang tombol reset di luar pagar dengan pandangan penuh ke seluruh isi sel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk cycle time dan throughput diambil kasus yang memuat cycle time, lalu cycle time dan throughput dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Stasiun konveyor palet masuk dilengkapi tirai cahaya berpasangan dengan dua pasang sensor muting bersilangan sehingga hanya palet persegi berkecepatan kon conveyor yang diizinkan melintas tanpa memicu stop sel.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cycle time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cycle time dan throughput harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan dua perbedaan operasional antara zona peringatan (warning zone) dan zona pengaman (protective zone) pada pemindai laser area.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk cycle time dan throughput. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cycle time dan throughput") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain elektronik dioda pemancar inframerah internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk cycle time dan throughput dengan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cycle time dan throughput, kekeliruan khas pembaca adalah tertukar antara cycle time dan throughput, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Pagar fisik, kunci pintu interlock, dan perimeter sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S6] [S7].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cycle time dan throughput</h3></summary>
+  <summary><h3>D. Perhitungan jarak aman minimum menurut ISO 13855</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian model teoretis untuk cycle time dan throughput. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cycle time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung jarak pemasangan minimum tirai cahaya atau scanner agar robot telah berhenti penuh sebelum operator menjangkau titik bahaya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cycle time dalam model teoretis untuk cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Rumus umum S = K · T + C</li>
+    <li>Kecepatan pendekatan tubuh K = 1.600 mm/s atau 2.000 mm/s</li>
+    <li>Waktu henti total T = t_sensor + t_logika + t_henti_robot</li>
+    <li>Jarak intrusi C berdasarkan resolusi tirai cahaya</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: trayektori titik-ke-titik lawan linier dan sirkular. Pembaca dikenalkan pada kosakata pokoknya — cycle time; throughput — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk cycle time dan throughput, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menggunakan pendekatan tegak lurus standar ISO 13855; cek kondisi khusus jika pendekatan paralel atau jangkauan melangkahi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>S = K · T + C. Untuk pendekatan tegak lurus dengan tirai cahaya resolusi 14 mm hingga 40 mm, K = 1.600 mm/s (atau 2.000 mm/s bila S di bawah 500 mm) dan C = 8 · (d − 14) mm.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Dengan waktu respons tirai cahaya 20 ms, relay keselamatan 30 ms, waktu henti penuh robot 190 ms (total T = 0,240 s), dan resolusi tirai d = 30 mm (C = 8 × (30 − 14) = 128 mm): S = 1.600 × 0,240 + 128 = 512,0 mm.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung jarak aman S apabila waktu henti penuh robot meningkat menjadi 280 ms karena beban payload lebih berat, sedangkan resolusi tirai cahaya tetap 30 mm.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk cycle time dan throughput dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cycle time dan throughput") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas tabel jarak melangkahi pagar horizontal pada ISO 13857 secara lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Tirai cahaya (light curtain) dan pemindai laser area" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S6].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan cycle time dan throughput</h3></summary>
+  <summary><h3>E. Performance Level (PL) ISO 13849-1 dan konsep robot kolaboratif (ISO/TS 15066)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian model teoretis untuk cycle time dan throughput. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cycle time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelaraskan target tingkat keandalan fungsi keselamatan (PL d / Cat 3) serta membedakan pengamanan sel berpagar dari operasi kolaboratif tanpa pagar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cycle time dalam model teoretis untuk cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengertian PL a hingga PL e dan arsitektur kanal ganda (Cat 3)</li>
+    <li>Persyaratan E-Stop dan enabling device 3-posisi</li>
+    <li>Empat mode operasi kolaboratif pada ISO/TS 15066</li>
+    <li>Batas gaya dan tekanan kontak pada Power and Force Limiting (PFL)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cycle time dan throughput dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Penjelasan konseptual standar keselamatan tanpa perhitungan MTTFd dan DCavg terperinci.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cycle time dan throughput bertumpu pada pakem kelompok ini: trayektori titik-ke-titik lawan linier dan sirkular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cycle time dan throughput dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan PLr dari penilaian risiko (sel robot industri lazimnya membutuhkan PL d Cat 3 untuk interlock dan E-Stop). 2. Jika memilih mode kolaboratif tanpa pagar, pastikan kecepatan, massa efektif, dan bentuk ujung alat telah diuji sesuai batas gaya/tekanan ISO/TS 15066.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk cycle time dan throughput diambil kasus yang memuat cycle time, lalu cycle time dan throughput dikerjakan mengikuti pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Menempelkan ujung tajam seperti pisau atau obor las ke robot kolaboratif otomatis membatalkan keamanan tanpa pagar sehingga sel tetap memerlukan pagar pengaman atau pengurangan kecepatan berbasis jarak (SSM).</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cycle time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cycle time dan throughput harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan mengapa penggunaan istilah 'cobot' tidak serta-merta membebaskan integrator dari kewajiban melakukan penilaian risiko sel.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk cycle time dan throughput. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cycle time dan throughput") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengkodean keselamatan jaringan PROFIsafe atau CIP Safety.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk cycle time dan throughput dengan pakem derajat kebebasan sama dengan jumlah sendi penggerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cycle time dan throughput, kekeliruan khas pembaca adalah tertukar antara cycle time dan throughput, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam cycle time dan throughput</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian model teoretis untuk cycle time dan throughput. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cycle time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cycle time dalam model teoretis untuk cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: trayektori titik-ke-titik lawan linier dan sirkular. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk cycle time dan throughput. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk cycle time dan throughput untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Perhitungan jarak aman minimum menurut ISO 13855" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S1] [S3] [S7].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)</h2></summary>
+<summary><h2>Bab 9: Antarmuka Sinyal Sel ke PLC dan Konveyor</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding); Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding); Pertanyaan terbuka terkait aplikasi: pick-and-place, palletizing, pengelasan (welding); Perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place, palletizing, pengelasan (welding). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Mendefinisikan peta sinyal digital, handshake otomatis, pengawasan zona tabrakan, serta sinkronisasi konveyor pada batas antarmuka robot dan PLC.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>A. Batas tanggung jawab sinyal antara pengontrol robot dan PLC lini</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Pada akhir subbab, pembaca sanggup membedakan aplikasi: pick-and-place dari palletizing dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
+  <p>Menyusun tabel antarmuka I/O bersih yang memisahkan tugas kendali gerak robot dari kendali logika lini pabrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok hubungan dasar aplikasi: pick-and-place pada subbab ini</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sinyal kendali status (Ready, Running, Fault, Home)</li>
+    <li>Sinyal siklus operasi (Start, Cycle Complete, Part Present)</li>
+    <li>Sinyal keselamatan terpisah dari sinyal proses biasa</li>
+    <li>Prinsip dokumentasi ICD (Interface Control Document)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: pick-and-place, palletizing, pengelasan (welding), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Istilah penyusunnya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Hanya mendefinisikan peta sinyal antarmuka; TIDAK membahas pemrograman ladder/ST pada PLC (ranah rumpun PLC, SCADA, dan Otomasi Pabrik).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Buat dokumen ICD berisi nama sinyal, arah (Robot→PLC atau PLC→Robot), tipe (DO/DI/bit fieldbus), tegangan, dan kondisi fail-safe. 2. Sepakati nilai logika aktif-tinggi atau aktif-rendah sejak awal desain.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding) yang memuat aplikasi: pick-and-place: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada aplikasi: pick-and-place, palletizing, pengelasan (welding) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Dokumen ICD menetapkan 16 bit input dan 16 bit output dari robot ke PLC melalui fieldbus sehingga tim robot dan tim PLC dapat menguji program masing-masing secara paralel dengan simulasi bit sebelum penyatuan di lokasi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: pick-and-place diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Kelompokkan enam sinyal berikut ke dalam arah Robot→PLC atau PLC→Robot: Home_Position, Part_Ready_Conveyor, Gripper_Alarm, Request_Cycle_Start, Safety_Door_Closed, dan EStop_Active_Robot.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penulisan rutin PLC atau konfigurasi HMI/SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: pick-and-place, palletizing, pengelasan (welding) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: pick-and-place, palletizing, pengelasan (welding) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trayektori titik-ke-titik lawan linier dan sirkular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Performance Level (PL) ISO 13849-1 dan konsep robot kolaboratif (ISO/TS 15066)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>B. Protokol handshake digital untuk pengambilan dan peletakan aman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: pick-and-place tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang urutan sinyal jabat tangan (handshake) agar robot tidak masuk ke konveyor atau mesin saat benda kerja belum terkunci stabil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok kegagalan model aplikasi: pick-and-place pada subbab ini</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; kerangka kerja terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Urutan Request → Acknowledge → Complete → Clear</li>
+    <li>Penggunaan bit detak jantung (heartbeat) untuk deteksi putus komunikasi</li>
+    <li>Time-out kesalahan jika konfirmasi tidak diterima tepat waktu</li>
+    <li>Pencegahan pemicuan ganda saat sinyal masih tinggi</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada logika waktu interaksi tingkat sel tanpa membahas kode program PLC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Mesin/konveyor mengirim Part_Ready = 1. 2. Robot masuk, menjepit, lalu mengirim Entry_Clear = 1 setelah keluar. 3. Mesin baru boleh menggeser konveyor atau menutup pintu saat Entry_Clear = 1 aktif kembali.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Dengan bit heartbeat yang berkedip setiap 0,5 s, pengontrol robot segera menghentikan siklus secara terkendali bila kabel jaringan terputus lebih dari 2,0 s sehingga menghindari pengambilan di udara kosong.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Gambar atau tuliskan secara berurutan lima langkah handshake antara robot pemuat dan pintu otomatis mesin CNC.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas topologi switch jaringan EtherNet/IP atau PROFINET.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ISO 10218 mengatur keselamatan robot dan sel robotik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Batas tanggung jawab sinyal antara pengontrol robot dan PLC lini" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>C. Interlocking zona ruang bersama (interference zone)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: pick-and-place dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah dua robot atau robot dan meja gerak saling bertabrakan ketika menggunakan ruang fisik yang saling tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi: pick-and-place dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi kubus zona interferensi di pengontrol robot</li>
+    <li>Prioritas masuk pertama (mutex) melalui sinyal izin</li>
+    <li>Pengawasan posisi aman berbasis perangkat keras vs perangkat lunak</li>
+    <li>Prosedur pelepasan kunci zona saat terjadi alarm di tengah zona</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas algoritma perencanaan lintasan dinamis penghindar rintangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan batas XYZ kubus tumpang tindih dengan margin minimal 50 mm. 2. Sebelum masuk, robot meminta izin (Zone_Req) dan menunggu sinyal aman dari perangkat lain. 3. Segera lepas izin saat keluar penuh dari batas kubus.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Dua robot pengemas yang menjangkau palet tengah bergantian memakai satu sinyal interlock zona: Robot A tidak dapat memasukinya sebelum sinyal Zone_Clear dari Robot B menyala aktif.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan bahaya yang timbul apabila salah satu robot dipindahkan ke mode manual dan digerakkan keluar zona tanpa memperbarui status sinyal interlock.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain PLC keselamatan dual-channel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ISO 10218 mengatur keselamatan robot dan sel robotik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Protokol handshake digital untuk pengambilan dan peletakan aman" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>D. Sinkronisasi konveyor: indexed stop versus conveyor tracking</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: pick-and-place tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan efisiensi dan kompleksitas antara penghentian benda di stopper fisik dan pelacakan benda bergerak dengan encoder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Akurasi stopper mekanik dan waktu tunggu pengindeksan</li>
+    <li>Encoder kuadratur pada poros konveyor untuk conveyor tracking</li>
+    <li>Batas kecepatan sabuk dan jendela tangkap (tracking window)</li>
+    <li>Kalibrasi arah dan skala pulsa/mm encoder</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Hanya mencakup prinsip integrasi antarmuka encoder dan jendela kerja pada robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tentukan apakah waktu siklus mengizinkan stopper berhenti sejenak. 2. Untuk konveyor bergerak kontinu, pasang encoder pada roller bebas selip dan hitung resolusi pulsa per milimeter. 3. Tetapkan garis start, antre, dan abort window.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Untuk produksi 30 unit/menit (2,0 s/unit), stopper pengindeks pneumatik jauh lebih murah dan andal, sedangkan pada penyortiran 110 unit/menit diperlukan conveyor tracking terhubung ke encoder 1.000 PPR.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan tiga faktor mekanik yang dapat menyebabkan error posisi pengambilan saat menggunakan conveyor tracking meskipun nilai kalibrasi encoder sudah benar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengkabelan inverter motor konveyor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Interlocking zona ruang bersama (interference zone)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>E. Penanganan alarm, restart, dan pemulihan produksi (recovery)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi: pick-and-place dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun aturan transisi mode otomatis, jeda siklus, dan urutan kembali ke posisi awal (safe homing) setelah gangguan sel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi: pick-and-place dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perbedaan pause/cycle stop versus E-Stop darurat</li>
+    <li>Syarat pemulihan aman sebelum mode auto dilanjutkan</li>
+    <li>Pemilihan strategi homing berbasis jalur balik terverifikasi</li>
+    <li>Pencatatan kode alarm dan reset tunggal oleh operator</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: pick-and-place, palletizing, pengelasan (welding) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — singularitas membuat kecepatan sendi melonjak tak terkendali. Istilah penyusunnya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada integrasi prosedur recovery pada pengontrol robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: pick-and-place, palletizing, pengelasan (welding) bertumpu pada pakem kelompok ini: trayektori titik-ke-titik lawan linier dan sirkular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Bedakan alarm ringan (tunggu benda kerja) dan alarm kritis (pintu terbuka/tumbukan). 2. Setelah gangguan teratasi, wajibkan konfirmasi visual sel kosong sebelum reset. 3. Pastikan robot kembali ke posisi Home melalui lintasan naik bebas tabrakan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding) diambil kasus yang memuat aplikasi: pick-and-place, lalu aplikasi: pick-and-place, palletizing, pengelasan (welding) dikerjakan mengikuti pakem kinematika invers dapat bercabang banyak solusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Jika terjadi E-Stop di dalam rongga mesin CNC, tombol Auto-Home dinonaktifkan untuk mencegah lengan menghantam rahang chuck; teknisi wajib menarik lengan lurus keluar pada mode manual terlebih dahulu.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: pick-and-place dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: pick-and-place, palletizing, pengelasan (welding) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uraikan mengapa tombol Auto-Reset tidak boleh langsung menjalankan gerakan linier lurus menuju posisi Home dari sembarang titik di dalam sel.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup arsitektur basis data logging SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Sinkronisasi konveyor: indexed stop versus conveyor tracking" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke</h2></summary>
+<summary><h2>Bab 10: Pemrograman Luring (Offline Programming / OLP) dan Simulasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke; Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke; Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke; Sejarah singkat pemahaman tentang integrasi sel robot: layout, guarding, antarmuka ke. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas alur kerja RoboDK dan simulator vendor, pemodelan digital twin sel, deteksi tabrakan, validasi waktu siklus, serta ekspor pasca-prosesor.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>A. Arsitektur alur kerja OLP dari model CAD ke program robot</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi sel robot: layout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan tahapan mengubah model CAD 3D sel dan benda kerja menjadi kode robot siap jalan tanpa menghentikan lini produksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok hubungan dasar integrasi sel robot: layout pada subbab ini</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Impor berkas STEP/IGES sel, jig, dan end-effector</li>
+    <li>Pemilihan model robot akurat dari pustaka simulator</li>
+    <li>Penyusunan target lintasan, kecepatan, dan jenis gerak</li>
+    <li>Ekspor kode spesifik vendor melalui post-processor</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi sel robot: layout, guarding, antarmuka ke sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada prinsip OLP dan RoboDK/simulator vendor; tidak menggantikan panduan tombol antarmuka versi spesifik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi sel robot: layout, guarding, antarmuka ke diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi sel robot: layout, guarding, antarmuka ke pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Impor model CAD dalam satuan milimeter dengan titik asal jelas. 2. Definisikan frame meja, jig, dan TCP tepat sesuai data mekanik. 3. Simulasikan seluruh urutan siklus lalu jalankan post-processor vendor.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi sel robot: layout dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada integrasi sel robot: layout, guarding, antarmuka ke, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Dengan menyiapkan seluruh lintasan pengelasan 120 titik pada RoboDK saat sel masih dirakit secara mekanik, waktu commissioning di lantai pabrik berkurang dari 10 hari menjadi 2,5 hari.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi sel robot: layout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi sel robot: layout, guarding, antarmuka ke dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan tiga jenis berkas CAD/informasi teknis yang wajib tersedia sebelum memulai simulasi OLP sebuah sel baru.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan parametrik CAD mekanik tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi sel robot: layout, guarding, antarmuka ke meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi sel robot: layout, guarding, antarmuka ke sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi sel robot: layout, guarding, antarmuka ke rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ISO 10218 mengatur keselamatan robot dan sel robotik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Penanganan alarm, restart, dan pemulihan produksi (recovery)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>B. Perbandingan RoboDK versus simulator resmi vendor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Menentukan kapan memakai platform netral lintas merek (RoboDK) dan kapan wajib memakai simulator asli pabrikan (RobotStudio, RoboGuide, MotoSim).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi sel robot: layout dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kelebihan multivendor dan kemudahan otomasi Python API di RoboDK</li>
+    <li>Keakuratan emulator pengontrol asli pada simulator vendor</li>
+    <li>Perbedaan perhitungan waktu siklus (perkiraan vs virtual controller)</li>
+    <li>Penggunaan gabungan untuk studi konsep lalu verifikasi akhir</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Perbandingan netral berdasarkan kapabilitas teknis umum industri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Gunakan simulator multivendor untuk studi tata letak awal atau pabrik yang memakai banyak merek robot. 2. Gunakan simulator resmi vendor untuk validasi akhir waktu siklus eksak, konfigurasi keselamatan, dan uji logika I/O pengontrol.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Selisih estimasi waktu siklus pada simulator kinematik murni dapat mencapai ±10–15%, sedangkan emulator virtual controller pabrikan biasanya akurat hingga dalam rentang ±2–3% dari mesin nyata.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan pilihan simulator yang paling tepat untuk dua proyek: pabrik dengan 5 merek robot berbeda yang membuat jalur pemotongan baru, serta proyek optimasi siklus 0,1 s pada satu robot merek tunggal.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas lisensi komersial atau perbandingan harga langganan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi sel robot: layout, guarding, antarmuka ke, kekeliruan khas pembaca adalah tertukar antara integrasi sel robot: layout dan guarding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Arsitektur alur kerja OLP dari model CAD ke program robot" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>C. Deteksi tabrakan, batas sendi, dan pencegahan singularitas di simulasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi sel robot: layout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memakai alat uji simulasi untuk menangkap kesalahan lintasan, jepitan kabel, dan lonjakan kecepatan sendi sebelum program dikirim ke pabrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait integrasi sel robot: layout dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengaturan peta pasangan pemeriksaan tabrakan (collision matrix)</li>
+    <li>Deteksi mendekati batas sudut sendi sumbu 4 dan 6</li>
+    <li>Peringatan singularitas pergelangan saat gerak linier</li>
+    <li>Pengujian lintasan mundur dan ganti alat otomatis</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada metodologi validasi program luring.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Aktifkan deteksi tabrakan antara lengan, alat, benda kerja, jig, dan pagar. 2. Periksa grafik sudut sendi; beri margin minimal 5°–10° dari batas fisik. 3. Ganti gerakan linier melintasi singularitas menjadi gerakan sendi (MoveJ) di ruang bebas.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Simulasi mengungkap bahwa saat mengambil kotak di sudut terjauh palet, sumbu 5 mendekati 0,8° sehingga memicu lonjakan kecepatan putar sumbu 4 dan 6; memutar orientasi gripper 15° melenyapkan masalah singularitas tersebut.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan perbedaan antara kesalahan batas jangkauan (out of reach) dan kesalahan singularitas pergelangan ketika keduanya terjadi di ruang simulasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Sejarah singkat pemahaman tentang integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma pembentuk lintasan optimal RRT*.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Perbandingan RoboDK versus simulator resmi vendor" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S9] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>D. Validasi akurasi OLP terhadap dunia nyata dan kalibrasi stasiun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi sel robot: layout dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjembatani selisih antara model CAD ideal dan posisi fisik sesungguhnya di lantai pabrik menggunakan kalibrasi frame dan TCP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang integrasi sel robot: layout dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sumber utama perbedaan: posisi meja, toleransi jig, dan defleksi robot</li>
+    <li>Penyesuaian Work Object di tempat sebelum menjalankan kecepatan penuh</li>
+    <li>Uji jalan lambat (dry run 10%–25%) sambil siap menekan E-Stop</li>
+    <li>Pembaruan balik koordinat dunia nyata ke berkas simulasi</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Pembaca dikenalkan pada kosakata pokoknya — integrasi sel robot: layout; guarding; antarmuka ke — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas pengukuran penuh menggunakan laser tracker multi-stasiun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pastikan TCP fisik dan CAD bernilai identik. 2. Kalibrasi ulang posisi jig fisik memakai 3-titik di lokasi. 3. Jalankan uji langkah-demi-langkah (step mode) pada kecepatan 10% untuk memverifikasi celah tabrakan nyata.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Pergeseran sudut meja kerja sebesar 1,2° yang tak terlihat mata dapat menyebabkan selisih posisi 16 mm di jarak 800 mm; pembaruan 3-titik User Frame menghilangkan seluruh deviasi tersebut tanpa mengubah ratusan titik target.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Susun prosedur uji aman 4 langkah saat pertama kali memuat program hasil OLP ke dalam pengontrol robot nyata.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kompensasi kesalahan termal sendi robot secara otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke dengan pakem singularitas membuat kecepatan sendi melonjak tak terkendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Deteksi tabrakan, batas sendi, dan pencegahan singularitas di simulasi" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>E. Manajemen versi program dan post-processor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Menjaga agar kode robot hasil ekspor simulator tidak tertimpa secara keliru oleh revisi cepat di lantai pabrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai integrasi sel robot: layout dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Konvensi penamaan program dan tanggal cadangan (backup)</li>
+    <li>Pengecekan unit kecepatan, zona blending (cnt/zone), dan nama tool</li>
+    <li>Risiko penyuntingan langsung di teach pendant tanpa sinkronisasi</li>
+    <li>Pengarsipan cadangan lengkap pengontrol sebelum perubahan besar</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada disiplin pengelolaan berkas program sel robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Simpan salinan cadangan pengontrol sebelum mengunggah revisi baru. 2. Standarkan penamaan berbasis revisi dan nomor komponen. 3. Catat setiap perubahan offset atau kecepatan pada log sel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Penggunaan satu berkas post-processor terstandar memastikan setiap ekspor RoboDK otomatis memasukkan deklarasi nomor TCP, zona blending halus, dan baris pemanggilan interlock yang benar ke dalam program.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa modifikasi langsung satu baris kecepatan di teach pendant wajib dicatat dan disinkronkan kembali ke model simulasi induk?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas alur CI/CD perangkat lunak enterprise.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada integrasi sel robot: layout, guarding, antarmuka ke untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Validasi akurasi OLP terhadap dunia nyata dan kalibrasi stasiun" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S12].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</h2></summary>
+<summary><h2>Bab 11: Optimasi Gerak — PTP, Linier, Sirkular, dan Blending</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding); Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah; Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas pemilihan jenis interpolasi gerak, radius blending sudut, kecepatan dan akselerasi, serta dampaknya pada umur mekanik dan waktu siklus.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>A. Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: pick-and-place — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih jenis interpolasi yang tepat antara perpindahan cepat bebas dan lintasan lurus presisi di dekat benda kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok hubungan dasar aplikasi: pick-and-place pada subbab ini</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Karakteristik kecepatan sendi maksimum pada MoveJ</li>
+    <li>Lintasan lurus terkendali pada MoveL dan batas singularitas</li>
+    <li>Penggunaan MoveJ untuk transit jauh di udara bebas</li>
+    <li>Penggunaan MoveL untuk masuk/keluar jig dan proses garis</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: pick-and-place, palletizing, pengelasan (welding), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Pembahasan praktis pada level perencanaan lintasan sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Gunakan MoveJ pada ruang terbuka antar-stasiun untuk memangkas waktu transit dan menghindari singularitas. 2. Gunakan MoveL hanya saat alat harus bergerak lurus (pendekatan terakhir, mengambil, mengelas, atau melepas).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) yang memuat aplikasi: pick-and-place: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada aplikasi: pick-and-place, palletizing, pengelasan (welding) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Mengganti segmen transit balik sejauh 1,2 m dari MoveL menjadi MoveJ memangkas waktu perjalanan dari 0,95 s menjadi 0,62 s sekaligus menurunkan lonjakan kecepatan sumbu pergelangan.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: pick-and-place diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan jenis gerak (MoveJ atau MoveL) untuk setiap segmen berikut: mendekati lubang pin 50 mm terakhir, melintasi dari konveyor ke meja palet, dan menarik rahang ke atas keluar dari cetakan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas interpolasi spline orde tinggi internal servo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi: pick-and-place, palletizing, pengelasan (welding) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: pick-and-place, palletizing, pengelasan (welding) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Manajemen versi program dan post-processor" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S9].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah</h3></summary>
+  <summary><h3>B. Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi: pick-and-place tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memakai tiga titik pembentuk busur untuk menghasilkan lintasan melingkar halus pada dispenser, pemotongan, atau pengelasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi: pick-and-place dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; dimensi hitung terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Struktur titik awal, titik tengah (via point), dan titik akhir</li>
+    <li>Hindari busur lebih besar dari 180° dalam satu perintah</li>
+    <li>Jarak minimal antar-titik pembentuk agar tidak gagal hitung</li>
+    <li>Konsistensi orientasi TCP sepanjang busur</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas penurunan persamaan geometri lingkaran 3D lengkap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pecah lingkaran penuh 360° menjadi minimal dua perintah MoveC masing-masing 180° (atau empat segmen 90°). 2. Jaga jarak titik antara cukup lebar agar tidak memicu kesalahan numerik kolinear.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Menutup manik sealant pada tutup silinder Ø100 mm dengan dua segmen MoveC 180° menjaga kecepatan TCP tetap konstan 100 mm/s dan mencegah perubahan ketebalan manik di sepanjang keliling.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa memberikan satu perintah MoveC dengan tiga titik yang hampir segaris dapat menghasilkan error atau gerak melompat tak terduga pada pengontrol robot?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kompensasi kecepatan sudut pada sudut sempit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem singularitas membuat kecepatan sendi melonjak tak terkendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trayektori titik-ke-titik lawan linier dan sirkular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Gerak titik-ke-titik (MoveJ / PTP) versus gerak linier (MoveL)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S8] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata</h3></summary>
+  <summary><h3>C. Zone data / blending radius untuk gerak kontinu tanpa berhenti</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Pada akhir subbab, pembaca sanggup membedakan aplikasi: pick-and-place dari palletizing dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
+  <p>Mengatur kelonggaran sudut lintasan (fine vs zone/CNT) agar robot tidak berhenti total di titik perantara yang tidak perlu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi: pick-and-place dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbedaan titik henti akurat (fine) dan sudut halus (zone/CNT)</li>
+    <li>Penghematan waktu siklus di titik transisi udara</li>
+    <li>Kapan wajib memakai fine (saat baca sensor atau buka/tutup gripper)</li>
+    <li>Risiko memotong sudut terlalu besar hingga menyenggol jig</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: pick-and-place, palletizing, pengelasan (welding), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — aplikasi: pick-and-place; palletizing; pengelasan (welding) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Penjelasan konseptual lintas merek tanpa mengikat satu sintaks pabrikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pasang titik fine hanya pada posisi kontak fisik (ambil, letak, titik baca kamera). 2. Terapkan zone/CNT sedang (misalnya 20–50 mm atau CNT50–100) pada titik lewat udara agar akselerasi/deselerasi mulus.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) yang memuat aplikasi: pick-and-place: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada aplikasi: pick-and-place, palletizing, pengelasan (welding) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Mengubah tiga titik transit udara di atas konveyor dari fine menjadi blending radius 50 mm menghilangkan enam fase pengereman-percepatan penuh dan memangkas waktu siklus sebesar 0,48 s.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: pick-and-place diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan risiko yang dapat terjadi jika titik tepat sebelum masuk ke lubang mesin CNC diberi blending radius 100 mm.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teori filter pemulusan jerk orde lima.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: pick-and-place, palletizing, pengelasan (welding) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi: pick-and-place, palletizing, pengelasan (welding) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (trayektori titik-ke-titik lawan linier dan sirkular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Gerak sirkular (MoveC) untuk busur, lubang, dan sudut melengkung" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S9] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>D. Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Pada akhir subbab, pembaca sanggup membedakan aplikasi: pick-and-place dari palletizing dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
+  <p>Menyetel parameter beban aktual (massa, titik berat, inersia) agar kontroler mengoptimalkan torsi tanpa getaran atau alarm kelebihan beban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok kegagalan model aplikasi: pick-and-place pada subbab ini</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Dampak setting payload terlalu rendah (overshoot, getaran)</li>
+    <li>Dampak setting payload terlalu tinggi (robot melambat tidak perlu)</li>
+    <li>Penurunan kecepatan saat membawa benda kerja berat/rapuh</li>
+    <li>Pengawasan suhu motor dan umur gear harmonik</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi: pick-and-place, palletizing, pengelasan (welding) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — singularitas membuat kecepatan sendi melonjak tak terkendali. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada penyetelan parameter kontroler sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi: pick-and-place, palletizing, pengelasan (welding) bertumpu pada pakem kelompok ini: trayektori titik-ke-titik lawan linier dan sirkular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Masukkan massa total aktual (end-effector + benda kerja) ke tabel tool/payload. 2. Gunakan rutin identifikasi beban otomatis pabrikan bila tersedia. 3. Bedakan nilai payload saat membawa benda dan saat kembali kosong.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) diambil kasus yang memuat aplikasi: pick-and-place, lalu aplikasi: pick-and-place, palletizing, pengelasan (welding) dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Robot yang kembali kosong tanpa beban dapat berlari 100% akselerasi karena massa hanya 3,2 kg (alat saja), sedangkan saat membawa kaca 4,5 kg akselerasi dibatasi 60% untuk menghindari retak atau selip mangkuk vakum.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi: pick-and-place dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi: pick-and-place, palletizing, pengelasan (welding) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uraikan dua gejala mekanik yang muncul pada ujung robot bila data titik berat Z pada payload disetel 0 mm padahal alat menjorok 220 mm dari flensa.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penyetelan gain PID arus servo motor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: pick-and-place, palletizing, pengelasan (welding) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Zone data / blending radius untuk gerak kontinu tanpa berhenti" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S5] [S9].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
+  <summary><h3>E. Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi: pick-and-place — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyeimbangkan pencapaian takt time minimum dengan pengurangan stres mekanik serta penghematan daya listrik pabrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi: pick-and-place dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Hubungan kubik antara percepatan tinggi dan beban termal motor</li>
+    <li>Waktu siklus sesuai takt time vs lari tercepat lalu menunggu</li>
+    <li>Pengurangan suara kejut pengereman dengan override tepat</li>
+    <li>Pemanfaatan pengereman regeneratif pada lintas vertikal</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi: pick-and-place, palletizing, pengelasan (welding), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada efisiensi operasi lantai pabrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Jika robot selesai lebih cepat dari takt time lini lalu menganggur menunggu mesin, turunkan override kecepatan (misalnya dari 100% ke 75%). 2. Catat penurunan arus motor dan kenaikan kestabilan siklus.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) yang memuat aplikasi: pick-and-place: diketahui dan ditanyakan ditulis lebih dulu, pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi diterapkan pada aplikasi: pick-and-place, palletizing, pengelasan (welding) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Menurunkan kecepatan robot pemuat CNC dari 100% menjadi 65% memperpanjang waktu gerak dari 9,0 s menjadi 12,0 s tanpa mengubah total siklus sel 132 s, namun memangkas beban puncak motor dan keausan sabuk secara nyata.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi: pick-and-place diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi: pick-and-place, palletizing, pengelasan (welding), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan mengapa menyetel robot selalu pada kecepatan 100% padahal waktu tunggu konveyor 4 detik merupakan praktik pemeliharaan yang buruk.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas audit harmonisa listrik pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: pick-and-place, palletizing, pengelasan (welding)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi: pick-and-place, palletizing, pengelasan (welding)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi: pick-and-place, palletizing, pengelasan (welding) secara tepat dalam rangkaian model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Pada akhir subbab, pembaca sanggup membedakan aplikasi: pick-and-place dari palletizing dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi: pick-and-place dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding)</li>
-    <li>Pokok palletizing pada subbab ini</li>
-    <li>Pokok pengelasan (welding) pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (aplikasi: pick-and-place; palletizing; pengelasan (welding)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi: pick-and-place, palletizing, pengelasan (welding) diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi: pick-and-place, palletizing, pengelasan (welding) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi: pick-and-place dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi: pick-and-place yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi: pick-and-place, palletizing, pengelasan (welding) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: pick-and-place, palletizing, pengelasan (welding)" sebagai bekal masuk; tanpa bekal itu, aplikasi: pick-and-place, palletizing, pengelasan (welding) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding) untuk dipakai pada bab berikutnya, "Cycle time dan throughput". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi: pick-and-place, palletizing, pengelasan (welding) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi: pick-and-place, palletizing, pengelasan (welding) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi: pick-and-place, palletizing, pengelasan (welding). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem singularitas membuat kecepatan sendi melonjak tak terkendali, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Pengaturan kecepatan, percepatan, dan kompensasi beban (payload data)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Cycle time dan throughput</h2></summary>
+<summary><h2>Bab 12: Aplikasi Pick-and-Place</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian cycle time dan throughput dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar cycle time dan throughput; Bukti, data, dan contoh pendukung cycle time dan throughput; Salah tafsir yang lazim mengenai cycle time dan throughput. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cycle time dan throughput sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Merancang solusi pick-and-place berkecepatan tinggi, pemilihan pendekatan, penumpukan rapi, serta penanganan variasi posisi benda.</p>
 
   <details>
-  <summary><h3>A. Pengertian cycle time dan throughput dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Anatomi siklus pick-and-place 8 segmen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam cycle time dan throughput.</p>
+  <p>Memecah satu siklus pemindahan barang menjadi delapan elemen waktu terukur untuk menemukan bottleneck utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian cycle time dalam cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pendekatan, tutup gripper, angkat, transit</li>
+    <li>Pendekatan letak, buka gripper, tarik balik, kembali</li>
+    <li>Waktu tunda sensor (debounce) dan respons katup pneumatik</li>
+    <li>Pemisahan waktu tetap mekanik dari waktu gerak robot</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Unsur istilah yang menyusunnya (cycle time; throughput) diurai lebih dulu, sebab kekeliruan pada cycle time dan throughput umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada analisis operasi standar pick-and-place.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur atau simulasikan tiap segmen waktu. 2. Identifikasi segmen terpanjang untuk dioptimalkan terlebih dahulu (jarak transit, kecepatan katup, atau radius blending).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Dengan 0,35 s pendekatan, 0,18 s tutup gripper, 0,30 s angkat, 0,72 s transit, 0,32 s letak, 0,15 s buka gripper, 0,28 s tarik balik, dan 0,65 s kembali, total siklus T = 2,95 s menghasilkan 1.220,3 pcs/jam ideal atau 1.037,3 pcs/jam pada efisiensi 85%.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung laju keluaran efektif (efisiensi 85%) apabila pengurangan jarak transit dan blending memangkas total waktu siklus dari 2,95 s menjadi 2,40 s.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cycle time dan throughput. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas optimasi dinamika robot delta paralel secara matematis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cycle time dan throughput meletakkan bekal bagi seluruh rangkaian cycle time dan throughput. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Pertimbangan keausan, kebisingan, dan konsumsi energi lintasan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar cycle time dan throughput</h3></summary>
+  <summary><h3>B. Penanganan benda acak dengan bantuan visi 2D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian cycle time dan throughput. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cycle time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengintegrasikan pemandu visi 2D pada pick-and-place konveyor atau meja datar untuk menghapus kebutuhan pemandu mekanik mahal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam cycle time dan throughput</li>
-    <li>Pokok hubungan dasar cycle time pada subbab ini</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kondisi wajib pencahayaan konsisten dan kontras latar</li>
+    <li>Kalibrasi piksel-ke-milimeter dan offset kamera ke robot</li>
+    <li>Penyaringan benda bertumpuk atau posisi terbalik</li>
+    <li>Batas kecepatan akuisisi dan pemrosesan gambar</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada integrasi aplikasi; tidak membahas pemrograman deteksi fitur citra.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Atur pencahayaan LED terisolasi dari lampu pabrik atau sinar matahari jendela. 2. Kunci posisi fokus lensa. 3. Pastikan robot hanya mengambil benda yang memiliki orientasi bebas tabrakan rahang.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Penggunaan lampu latar (backlight) di bawah sabuk transparan menaikkan keandalan deteksi orientasi komponen plastik hitam dari 88% menjadi 99,6% dalam kondisi siklus 1,2 s.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan tiga faktor lingkungan pabrik yang dapat mengacaukan akurasi sistem pick-and-place berbasis kamera visi 2D.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cycle time dan throughput. Ruang subbab sebelumnya ("Pengertian cycle time dan throughput dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup bin-picking 3D berbasis awan titik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian cycle time dan throughput dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cycle time dan throughput rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam cycle time dan throughput. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Anatomi siklus pick-and-place 8 segmen" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung cycle time dan throughput</h3></summary>
+  <summary><h3>C. Desain fixture umpan dan buffer untuk menjaga kelancaran siklus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam cycle time dan throughput.</p>
+  <p>Menyusun mekanisme penyangga sementara (buffer) agar fluktuasi pasokan hulu tidak langsung menghentikan robot.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam cycle time dan throughput</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cycle time pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bowl feeder, tray feeder, dan konveyor akumulasi</li>
+    <li>Sensor deteksi kosong (low-level) dan penuh (high-level)</li>
+    <li>Kelebihan buffer untuk menutup pergantian nampan manual</li>
+    <li>Pencegahan kemacetan orientasi pada saluran gravitasi</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cycle time dan throughput dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — cycle time; throughput — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cycle time dan throughput, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas perancangan getaran pegas internal bowl feeder.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cycle time dan throughput bertumpu pada pakem kelompok ini: kinematika invers dapat bercabang banyak solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cycle time dan throughput dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung kapasitas buffer minimal untuk menutup durasi isi ulang operator (misalnya 3–5 menit). 2. Letakkan sensor pengawas agar sistem peringatan aktif sebelum lini berhenti total.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cycle time dan throughput diambil kasus yang memuat cycle time, lalu cycle time dan throughput dikerjakan mengikuti pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Konveyor akumulasi sepanjang 2,5 m menampung 18 komponen sekaligus sehingga operator dapat mengganti kotak umpan selama 25 s tanpa memutus operasi robot.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cycle time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cycle time dan throughput harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa pemanfaatan buffer hulu sering kali lebih efektif menaikkan throughput dibanding menaikkan kecepatan robot sebesar 10%?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cycle time dan throughput. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cycle time dan throughput") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas simulasi antrean kejadian diskrit kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan cycle time dan throughput dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Penanganan benda acak dengan bantuan visi 2D" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai cycle time dan throughput</h3></summary>
+  <summary><h3>D. Dual-gripper dan multi-pick untuk menggandakan throughput</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam cycle time dan throughput.</p>
+  <p>Memakai dua alat atau mangkuk majemuk dalam satu flensa untuk memindahkan dua benda atau menukar sekaligus dalam satu kunjungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cycle time dalam cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Keuntungan memangkas frekuensi perjalanan transit balik</li>
+    <li>Syarat jarak pitch benda kerja tetap atau adjustable</li>
+    <li>Penambahan massa efektor terhadap kapasitas payload</li>
+    <li>Manajemen kondisi bila hanya satu benda yang terdeteksi</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada konsep aplikasi sel pick-and-place.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung waktu transit relatif terhadap waktu tutup/buka gripper. 2. Apabila transit mendominasi lebih dari 50% siklus, uji kelayakan gripper ganda.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Pada sel perakitan dengan jarak tempuh jauh, gripper ganda memotong setengah perjalanan kembali sehingga laju efektif naik sekitar 35–45% meski massa end-effector bertambah 1,8 kg.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uraikan kendala logika pemrograman yang muncul apabila satu buah benda hilang atau jatuh pada operasi dual-gripper.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini cycle time dan throughput dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cycle time dan throughput") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain pneumatik katup majemuk internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cycle time dan throughput ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (singularitas membuat kecepatan sendi melonjak tak terkendali); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Desain fixture umpan dan buffer untuk menjaga kelancaran siklus" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam cycle time dan throughput</h3></summary>
+  <summary><h3>E. Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian cycle time dan throughput. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cycle time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun strategi pemulihan cepat dan penolakan barang cacat agar satu kali gagal jepit tidak menimbulkan kerusakan beruntun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cycle time dalam cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konfirmasi jepit melalui sensor magnetik atau vakum</li>
+    <li>Kebijakan coba ulang terbatas (maksimal 1–2 kali retry)</li>
+    <li>Jalur buang (reject chute) untuk benda rusak atau miring</li>
+    <li>Pelacakan angka kegagalan per jam sebagai indikator keausan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (cycle time; throughput) diurai lebih dulu, sebab kekeliruan pada cycle time dan throughput umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas statistik SPC mutu pabrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Periksa sinyal konfirmasi segera setelah pengangkatan awal 30 mm. 2. Jika gagal, kembalikan ke posisi tunggu atau tandai sebagai miss-pick lalu coba ambil benda berikutnya. 3. Hentikan sel dan panggil operator setelah 3 kegagalan beruntun.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem singularitas membuat kecepatan sendi melonjak tak terkendali diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Batas 3 kegagalan vakum beruntun langsung menghentikan robot dan menyalakan lampu kuning agar operator membersihkan residu debu pada bibir mangkuk sebelum tingkat kerusakan melonjak.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tuliskan diagram alir keputusan singkat saat sensor vakum membaca gagal tangkap tepat setelah robot mengangkat benda 50 mm dari konveyor.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cycle time dan throughput. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cycle time dan throughput") dan subbab berikutnya ("Sintesis sementara mengenai cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma pembelajaran mesin prediksi kerusakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem derajat kebebasan sama dengan jumlah sendi penggerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai cycle time dan throughput</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian cycle time dan throughput. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cycle time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cycle time dalam cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Unsur istilah yang menyusunnya (cycle time; throughput) diurai lebih dulu, sebab kekeliruan pada cycle time dan throughput umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cycle time dan throughput. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal cycle time dan throughput untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang cycle time dan throughput". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Dual-gripper dan multi-pick untuk menggandakan throughput" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Sejarah perkembangan pemahaman tentang cycle time dan throughput</h2></summary>
+<summary><h2>Bab 13: Aplikasi Palletizing dan Depalletizing</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar cycle time dan throughput; Salah tafsir yang lazim mengenai cycle time dan throughput; Pertanyaan terbuka terkait cycle time dan throughput; Sejarah singkat pemahaman tentang cycle time dan throughput. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang cycle time dan throughput sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas pola susunan lapisan kardus, kalkulasi laju palet/jam, interlayer sheet, tata letak dua palet, dan pemilihan robot palletizer 4-sumbu vs 6-sumbu.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar cycle time dan throughput</h3></summary>
+  <summary><h3>A. Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cycle time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun orientasi kotak antar-lapisan agar tumpukan kuat menahan getaran transportasi dan mudah diangkat robot.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang cycle time dan throughput</li>
-    <li>Pokok hubungan dasar cycle time pada subbab ini</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pola kolom lurus versus pola interlocking (saling mengunci)</li>
+    <li>Orientasi label kode batang selalu menghadap luar</li>
+    <li>Penggunaan lembaran penyekat (slip sheet / interlayer)</li>
+    <li>Ruang bebas antar-kotak untuk rahang atau mangkuk besar</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cycle time dan throughput dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada aplikasi palletizing karton dan karung standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cycle time dan throughput bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cycle time dan throughput dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tentukan dimensi kotak (P×L×T) dan ukuran palet (misalnya 1.200×1.000 mm). 2. Rancang lapisan ganjil dan genap bersilang bila memungkinkan untuk mengunci beban. 3. Pastikan tidak ada kotak yang menjorok keluar batas palet (overhang).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang cycle time dan throughput diambil kasus yang memuat cycle time, lalu cycle time dan throughput dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Susunan 12 kotak per lapisan dalam 8 lapisan menghasilkan total 96 kotak per palet dengan pola selang-seling yang menaikkan ketahanan tumpukan terhadap gaya geser saat pengereman truk.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cycle time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cycle time dan throughput harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan dua alasan praktis mengapa orientasi kotak menghadap luar untuk label barcode sering membatasi kebebasan memilih pola interlocking penuh.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang cycle time dan throughput dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji ketahanan kotak kardus standar ECT/BCT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cycle time dan throughput meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang cycle time dan throughput dengan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cycle time dan throughput, kekeliruan khas pembaca adalah tertukar antara cycle time dan throughput, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Penjaminan mutu dan penanganan kegagalan tangkap (drop/miss pick)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai cycle time dan throughput</h3></summary>
+  <summary><h3>B. Perhitungan waktu siklus, tukar palet, dan kapasitas palletizing</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cycle time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kapasitas aktual per jam dengan memperhitungkan waktu pengisian kotak dan waktu tunggu penggantian palet penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cycle time dalam sejarah perkembangan pemahaman tentang cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perhitungan waktu isi penuh satu palet</li>
+    <li>Dampak waktu tukar palet terhadap throughput efektif</li>
+    <li>Strategi dua stasiun palet untuk tukar palet tanpa berhenti</li>
+    <li>Perbandingan multi-pick kotak per siklus</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Unsur istilah yang menyusunnya (cycle time; throughput) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang cycle time dan throughput umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menggunakan nilai laju siklus rata-rata terukur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>T_palet = N_kotak × t_siklus + t_tukar_palet. Laju palet per jam = 3.600 / T_palet (dalam satuan detik).</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Untuk 96 kotak/palet, waktu rata-rata 4,5 s/kotak, dan waktu tukar palet 18,0 s: T_palet = 96 × 4,5 + 18,0 = 450,0 s, sehingga kapasitas mencapai 8,00 palet/jam (setara 768,0 kotak/jam).</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung kapasitas palet/jam dan kotak/jam apabila penggunaan gripper 2-kotak menurunkan waktu efektif menjadi 2,8 s/kotak sementara waktu tukar palet tetap 18,0 s.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cycle time dan throughput") dan subbab berikutnya ("Pertanyaan terbuka terkait cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penjadwalan armada forklift gudang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cycle time dan throughput ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kinematika invers dapat bercabang banyak solusi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Pemilihan pola lapisan (layer pattern) dan stabilitas tumpukan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait cycle time dan throughput</h3></summary>
+  <summary><h3>C. Robot palletizer khusus 4-sumbu versus robot 6-sumbu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cycle time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan kapasitas jangkauan, kecepatan vertikal, serta fleksibilitas pergerakan kedua jenis manipulator pada lini akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait cycle time dalam sejarah perkembangan pemahaman tentang cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Keunggulan mekanisme paralel 4-sumbu untuk beban berat cepat</li>
+    <li>Kelebihan 6-sumbu bila dibutuhkan orientasi memiringkan kotak atau slip sheet</li>
+    <li>Ketinggian tumpukan maksimum yang diizinkan</li>
+    <li>Biaya perawatan dan luas tapak dasar</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cycle time dan throughput, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Unsur istilah yang menyusunnya (cycle time; throughput) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang cycle time dan throughput umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada pemilihan perangkat di lantai pabrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cycle time dan throughput.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cycle time dan throughput, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bila seluruh operasi hanya angkat-putar vertikal di bidang datar, pertimbangkan palletizer 4-sumbu. 2. Bila produk perlu dibalik, disusun miring, atau menangani banyak jenis barang campur, pilih robot 6-sumbu.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang cycle time dan throughput yang memuat cycle time: diketahui dan ditanyakan ditulis lebih dulu, pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi diterapkan pada cycle time dan throughput baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Palletizer 4-sumbu berpayload 180 kg mampu mencapai 20–28 siklus/menit secara hemat energi, sedangkan robot 6-sumbu dipakai di sel yang juga bertugas mengangkat palet kosong secara miring.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cycle time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cycle time dan throughput, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan satu skenario operasional ketika robot palletizer 4-sumbu tidak dapat menggantikan robot 6-sumbu.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cycle time dan throughput") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis kinematika linkage paralel empat batang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Perhitungan waktu siklus, tukar palet, dan kapasitas palletizing" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cycle time dan throughput</h3></summary>
+  <summary><h3>D. Gripper khusus palletizing: vakum, rahang jepit, dan garpu (fork)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput.</p>
+  <p>Menyesuaikan jenis end-effector terhadap kemasan karton tertutup, karung fleksibel, dan krat terbuka.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cycle time dalam sejarah perkembangan pemahaman tentang cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Vakum area luas (foam gripper) untuk karton beragam ukuran</li>
+    <li>Garpu bawah (bag gripper) untuk karung beras/semen fleksibel</li>
+    <li>Rahang penjepit samping untuk kotak kayu atau karton terbuka</li>
+    <li>Integrasi mekanisme pengangkat palet kosong dan slip sheet</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (cycle time; throughput) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang cycle time dan throughput umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Pembahasan prinsip aplikasi; bukan desain struktur gripper khusus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Periksa kekuatan lem tutup karton atas sebelum memakai vakum. 2. Untuk karung berpori atau lentur, gunakan garpu penopang bawah dengan penekan atas (top presser) agar tidak sobek.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Foam vacuum gripper memungkinkan robot memindahkan kotak kecil, sedang, maupun dua kotak berdampingan sekaligus tanpa perlu mengganti jarak antar-mangkuk secara mekanik.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa mengangkat krat minuman plastik terbuka memakai mangkuk vakum dari atas bukan solusi yang layak?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cycle time dan throughput") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain ejektor pneumatik internal foam gripper.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Robot palletizer khusus 4-sumbu versus robot 6-sumbu" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan cycle time dan throughput</h3></summary>
+  <summary><h3>E. Depalletizing dan tantangan variasi posisi lapisan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput.</p>
+  <p>Mengelola perbedaan tinggi tumpukan, kotak sedikit bergeser, atau palet melengkung saat proses pembongkaran otomatis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cycle time dalam sejarah perkembangan pemahaman tentang cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sensor laser pengukur tinggi sebelum pendekatan</li>
+    <li>Penyesuaian kecepatan turun saat mencari kontak lapisan atas</li>
+    <li>Penanganan lapisan rusak atau plastik pembungkus sisa</li>
+    <li>Posisi penempatan sementara untuk penyelarasan ulang</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — cycle time; throughput — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang cycle time dan throughput, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak mencakup sistem deteksi 3D pembelajaran dalam untuk mixed-SKU kompleks.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pasang sensor jarak pada end-effector untuk mendeteksi permukaan aktual lapisan atas. 2. Kurangi kecepatan pendekatan menjadi di bawah 150 mm/s saat jarak sisa kurang dari 80 mm. 3. Hentikan siklus bila kemiringan tumpukan melampaui toleransi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Sensor jarak optik pada gripper memangkas kesalahan tabrakan vertikal hingga nol saat tinggi palet kayu bervariasi ±20 mm akibat keausan atau kelembapan gudang.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan risiko kerusakan end-effector apabila robot depalletizing hanya mengandalkan tinggi koordinat tetap dari berkas program tanpa sensor permukaan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cycle time dan throughput") dan subbab berikutnya ("Sintesis sementara mengenai cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma visi 3D segmentasi kotak acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cycle time dan throughput", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cycle time dan throughput rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai cycle time dan throughput</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cycle time dan throughput secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang cycle time dan throughput. Pada akhir subbab, pembaca sanggup membedakan cycle time dari throughput dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cycle time dalam sejarah perkembangan pemahaman tentang cycle time dan throughput</li>
-    <li>Pokok throughput pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cycle time dan throughput sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Istilah penyusunnya — cycle time; throughput — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang cycle time dan throughput. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cycle time dan throughput diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cycle time dan throughput pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cycle time dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada cycle time dan throughput, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cycle time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cycle time dan throughput dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang cycle time dan throughput dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cycle time dan throughput") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cycle time dan throughput" sebagai bekal masuk; tanpa bekal itu, cycle time dan throughput kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang cycle time dan throughput untuk dipakai pada bab berikutnya, "Mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem ISO 10218 mengatur keselamatan robot dan sel robotik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cycle time dan throughput sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Gripper khusus palletizing: vakum, rahang jepit, dan garpu (fork)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</h2></summary>
+<summary><h2>Bab 14: Aplikasi Pengelasan (Welding) dan Pengecatan (Painting)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke; Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke; Batas keabsahan dan kegagalan model integrasi sel robot: layout, guarding, antarmuka ke. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas arsitektur sel robot pengelasan dan pengecatan, tata letak jig/booth, manajemen kabut cat/asap, dan keselamatan khusus lingkungan berbahaya.</p>
 
   <details>
-  <summary><h3>A. Pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konfigurasi sel pengelasan robot dan peran positioner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi sel robot: layout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang hubungan antara manipulator las dan sumbu eksternal (meja putar/tilting) agar jalur las selalu berada di posisi ergonomis bagi gravitasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian integrasi sel robot: layout dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Koordinasi gerakan robot dan positioner 1–2 sumbu</li>
+    <li>Keuntungan pengelasan posisi datar (downhand)</li>
+    <li>Konsep sel kembar (dual-bay) untuk pemuatan aman paralel</li>
+    <li>Tirai las tahan radiasi UV di sekeliling pagar</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada tata letak dan integrasi sel; TIDAK membahas metalurgi, pemilihan gas, atau parameter pengelasan detail (ranah rumpun Pengelasan dan Penyambungan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Rancang akses torch pada sudut bebas tabrakan terhadap klem jig. 2. Tempatkan tirai PVC hijau/merah pelindung radiasi busur di seluruh sisi pandang operator. 3. Gunakan meja putar 2-stasiun agar operator memuat di sisi aman sambil robot mengelas di sisi tertutup.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem singularitas membuat kecepatan sendi melonjak tak terkendali diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Penambahan positioner 2-sumbu terkoordinasi memungkinkan benda kerja rangka tabung diputar sehingga obor las terus berada pada posisi vertikal optimal tanpa menyentuh batas putaran kabel dress pack.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan tiga komponen wajib pelindung keselamatan khusus yang membedakan sel pengelasan robot dari sel pick-and-place standar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas parameter arus, tegangan, WPS, atau uji cacat lasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi sel robot: layout, guarding, antarmuka ke meletakkan bekal bagi seluruh rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Depalletizing dan tantangan variasi posisi lapisan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>B. Penanganan toleransi jig dan sistem pelacak kampuh dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi sel robot: layout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengantisipasi pergeseran tipis benda kerja tipis pada jig melalui fitur pencarian sentuh (touch sensing) dan pelacakan sambungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok hubungan dasar integrasi sel robot: layout pada subbab ini</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pencarian referensi mekanik dengan ujung kawat las</li>
+    <li>Stabilitas klem jig terhadap distorsi panas</li>
+    <li>Batas koreksi pergeseran posisi sebelum bagian dianggap gagal</li>
+    <li>Manajemen kebersihan permukaan klem dari percikan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi sel robot: layout, guarding, antarmuka ke sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada prinsip koreksi posisi robot; bukan kimia pengelasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi sel robot: layout, guarding, antarmuka ke diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi sel robot: layout, guarding, antarmuka ke pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Lakukan touch sensing pada 2–3 titik referensi bila toleransi potong pelat lebih besar dari ±0,5 mm. 2. Terapkan offset hasil bacaan ke koordinat blok program berikutnya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi sel robot: layout dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada integrasi sel robot: layout, guarding, antarmuka ke, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Rutin touch sensing menambah 3–4 s per benda kerja tetapi memangkas tingkat cacat las meleset hingga di bawah 0,5% pada komponen rangka yang dipotong menggunakan plasma.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi sel robot: layout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi sel robot: layout, guarding, antarmuka ke dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa toleransi jepit jig yang longgar tidak bisa diselesaikan hanya dengan menaikkan kecepatan robot?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrosesan sinyal sensor laser pelacak kampuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi sel robot: layout, guarding, antarmuka ke dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi sel robot: layout, guarding, antarmuka ke sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi sel robot: layout, guarding, antarmuka ke rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ISO 10218 mengatur keselamatan robot dan sel robotik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Konfigurasi sel pengelasan robot dan peran positioner" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>C. Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi sel robot: layout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan persyaratan khusus robot pengecatan tahan ledakan, tekanan positif internal, dan pemisahan kontroler di luar booth.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung integrasi sel robot: layout pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Klasifikasi atmosfer uap pelarut mudah terbakar (Zona 1)</li>
+    <li>Robot berlengan tertutup dan bertekanan positif (purging)</li>
+    <li>Penempatan kabinet listrik di luar ruang semprot</li>
+    <li>Pelindung sarung antistatik untuk menjaga kebersihan lengan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi sel robot: layout, guarding, antarmuka ke sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada aspek integrasi keselamatan sel pengecatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi sel robot: layout, guarding, antarmuka ke diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi sel robot: layout, guarding, antarmuka ke pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Verifikasi sertifikasi zona ledakan (ATEX/IECEx) seluruh perangkat di dalam booth. 2. Pasang sistem pemantauan tekanan udara buang dan aliran laminar ke bawah (downdraft). 3. Jaga kabel listrik dan selang cat tetap terpisah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi sel robot: layout dari awal sampai akhir: rumusan soal, penerapan pakem kinematika invers dapat bercabang banyak solusi pada integrasi sel robot: layout, guarding, antarmuka ke, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Robot pengecatan bertekanan positif memutus daya seketika apabila tekanan purge di dalam rongga lengan turun di bawah ambang aman sehingga percikan internal tidak pernah mencapai uap pelarut di luar.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi sel robot: layout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi sel robot: layout, guarding, antarmuka ke dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan alasan teknis mengapa robot pick-and-place standar tidak boleh dipasang langsung di dalam booth pengecatan berbasis pelarut tanpa sertifikasi tahan ledakan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kimia formulasi cat atau viskositas pelarut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi sel robot: layout, guarding, antarmuka ke sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Penanganan toleransi jig dan sistem pelacak kampuh dasar" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>D. Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Menjaga keseragaman ketebalan lapisan cat dengan mempertahankan jarak tegak lurus, kecepatan konstan, dan pemicuan pistol cat di luar benda kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok kegagalan model integrasi sel robot: layout pada subbab ini</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Lead-in dan lead-out di luar tepi benda kerja</li>
+    <li>Persentase tumpang tindih (overlap) 50%–66% antar-lintasan</li>
+    <li>Jarak nozel tegak lurus (standoff) konstan</li>
+    <li>Pengaturan lebar kipas dan laju alir</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada geometri lintasan robot tanpa mendalami uji gloss/adhesi kimia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: ISO 10218 mengatur keselamatan robot dan sel robotik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Mulai dan akhiri gerakan di luar tepi panel agar fase akselerasi tidak menimbulkan genangan cat. 2. Gunakan pemicu ON/OFF katup tepat pada garis tepi panel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Dengan jarak semprot konstan 220 mm dan overlap 50% antar-pass sejajar, ketebalan lapisan kering tetap seragam meski kecepatan perpindahan berubah antar-area datar dan sudut.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa dampak visual pada permukaan panel apabila operator memicu pistol semprot tepat saat robot baru mulai bergerak dari keadaan diam di atas tepi benda kerja?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem pemulihan serbuk powder coating.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke dengan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Arsitektur sel pengecatan (painting) dan area berbahaya ATEX/IECEx" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>E. Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi sel robot: layout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjaga keandalan jangka panjang sel pengelasan dan pengecatan melalui pembuangan partikel udara serta perawatan terjadwal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi sel robot: layout dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hood ekstraksi asap lokal di atas stasiun las</li>
+    <li>Pengawasan penurunan tekanan (delta-P) pada filter booth</li>
+    <li>Perlindungan lensa visi dan sensor pintu dari asap/kabut cat</li>
+    <li>Jadwal pembersihan rutin untuk mencegah kebakaran residu</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak mencakup desain cerobong emisi lingkungan makro.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: ISO 10218 mengatur keselamatan robot dan sel robotik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pasang sakelar perbedaan tekanan pada filter booth atau penghisap asap. 2. Jadwalkan pembersihan lapisan residu mudah terbakar di lantai dan dinding booth setiap akhir minggu.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem singularitas membuat kecepatan sendi melonjak tak terkendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Pengawasan perbedaan tekanan filter memungkinkan perawatan terjadwal dilakukan saat akhir pekan sebelum penurunan aliran udara mengakibatkan asap las mengotori sensor optik di dalam sel.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan tiga risiko operasional jika filter ekstraksi asap pada sel pengelasan dibiarkan tersumbat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas regulasi baku mutu udara ambien regional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke dengan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi sel robot: layout, guarding, antarmuka ke, kekeliruan khas pembaca adalah tertukar antara integrasi sel robot: layout dan guarding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi sel robot: layout tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi sel robot: layout dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem singularitas membuat kecepatan sendi melonjak tak terkendali diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik integrasi sel robot: layout, guarding, antarmuka ke untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Perencanaan lintasan pengecatan: overlap, jarak semprot, dan kecepatan konstan" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</h2></summary>
+<summary><h2>Bab 15: Aplikasi Machine Tending (CNC, Injeksi, dan Stamping)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik; Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah; Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik; Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Merancang otomatisasi pemuatan-pembongkaran mesin produksi dengan mempertimbangkan waktu mesin, dual-gripper, peniupan chip, dan utilisasi sel.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik</h3></summary>
+  <summary><h3>A. Karakteristik siklus machine tending dan rasio utilisasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efektor akhir (end-effector): gripper mekanik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung efisiensi mesin produksi dan tingkat kesibukan robot untuk menentukan apakah satu robot perlu melayani beberapa mesin sekaligus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Pokok hubungan dasar efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Waktu siklus mesin (T_mesin) dibanding waktu tukar benda (T_tukar)</li>
+    <li>Rumus utilisasi mesin dan utilisasi robot</li>
+    <li>Ambang kelayakan multi-mesin (2 hingga 4 CNC per robot)</li>
+    <li>Penanganan prioritas bila dua mesin selesai bersamaan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — efektor akhir (end-effector): gripper mekanik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menggunakan model deterministik dasar tingkat sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>T_sel = T_mesin + T_tukar. Utilisasi mesin = T_mesin / T_sel dan utilisasi robot = T_tukar / T_sel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Untuk satu mesin CNC dengan waktu pemesinan 120,0 s dan waktu bongkar-muat robot 12,0 s: T_sel = 132,0 s, utilisasi CNC = 90,9%, dan utilisasi robot hanya 9,1%. Kondisi ini sangat ideal untuk satu robot melayani hingga 2–3 mesin CNC berdekatan.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung utilisasi mesin dan robot apabila satu robot yang sama melayani 3 mesin CNC serupa secara bergantian tanpa tabrakan jadwal (abaikan waktu jalan antar-mesin).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma penjadwalan antrean stokastik pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efektor akhir (end-effector): gripper mekanik meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Ke depan, hasilnya diteruskan ke "Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem singularitas membuat kecepatan sendi melonjak tak terkendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada efektor akhir (end-effector): gripper mekanik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan sama dengan jumlah sendi penggerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Ekstraksi asap, pengelolaan limbah filter, dan perlindungan sensor" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah</h3></summary>
+  <summary><h3>B. Dual-gripper untuk memangkas waktu tunggu pintu mesin CNC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik.</p>
+  <p>Memakai dua rahang bertolak belakang agar robot mengeluarkan benda jadi lalu langsung memasukkan bahan mentah dalam satu kali masuk ke dalam mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Orientasi sudut 90° atau 180° antara rahang kosong dan rahang isi</li>
+    <li>Pengurangan separuh waktu pintu mesin terbuka</li>
+    <li>Penyesuaian ruang bebas di dalam rongga kerja CNC</li>
+    <li>Pengukuran bobot ganda terhadap payload pergelangan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — efektor akhir (end-effector): gripper mekanik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Dibatasi pada integrasi mekanik dual-gripper pada pergelangan robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ambil bahan mentah di meja umpan dengan Rahang A. 2. Masuk ke CNC, ambil benda jadi dengan Rahang B. 3. Putar sumbu 6 sebesar 180° dan masukkan bahan mentah dengan Rahang A.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Pada sel bubut CNC dengan waktu jalan mesin pendek (35 s), dual-gripper memangkas waktu tukar benda dari 16 s menjadi 9 s sehingga keluaran per shift naik sekitar 16%.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan risiko benturan ruang dalam jika dual-gripper dipakai pada mesin CNC kecil tanpa terlebih dahulu menguji orientasi putar 180° dalam simulasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perancangan internal mekanisme putar rahang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efektor akhir (end-effector): gripper mekanik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem trayektori titik-ke-titik lawan linier dan sirkular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Karakteristik siklus machine tending dan rasio utilisasi" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik</h3></summary>
+  <summary><h3>C. Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efektor akhir (end-effector): gripper mekanik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun persyaratan sinyal dan urutan pembersihan geram (chip) agar benda kerja duduk rata pada permukaan datum mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Sinyal aman pintu terbuka penuh sebelum lengan masuk</li>
+    <li>Peniupan udara (air blow) pada rahang chuck sebelum benda dipasang</li>
+    <li>Konfirmasi tekanan cekam hidrolik/pneumatik sebelum robot melepas</li>
+    <li>Penggunaan sensor duduk benda (part seating check)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada syarat urutan antarmuka; tidak membahas penulisan kode PLC/CNC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Konfirmasi spindel berhenti total dan pintu terbuka penuh. 2. Aktifkan semburan udara pembersih geram pada permukaan referensi. 3. Tunggu sinyal cekam tertutup penuh sebelum gripper membuka rahang.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Satu serpihan geram aluminium setebal 0,2 mm yang tertinggal di rahang chuck dapat membuat seluruh dimensi bubut melenceng keluar toleransi; penambahan semburan udara 1,5 s di ujung gripper mencegah cacat tersebut.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Susun urutan 5 langkah aman antara pembukaan pintu mesin CNC, aktivasi air blow, penutupan chuck, dan penarikan mundur robot.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah") dan subbab berikutnya ("Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemrograman G-code mesin CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme efektor akhir (end-effector): gripper mekanik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Dual-gripper untuk memangkas waktu tunggu pintu mesin CNC" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata</h3></summary>
+  <summary><h3>D. Integrasi dengan mesin injeksi plastik dan press stamping</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efektor akhir (end-effector): gripper mekanik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyesuaikan kebutuhan khusus kecepatan keluar cetakan, pelindung panas, dan antarmuka keselamatan standar industri (seperti Euromap).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengambilan runner/sprue dan pendinginan sebelum tumpuk</li>
+    <li>Sinyal aman cetakan terbuka penuh pada mesin injeksi</li>
+    <li>Kecepatan sangat tinggi dan pemisahan sisa pelat pada press stamping</li>
+    <li>Perlindungan lengan terhadap suhu tinggi dan oli semprot</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efektor akhir (end-effector): gripper mekanik dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Penjelasan konseptual batas integrasi robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efektor akhir (end-effector): gripper mekanik bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efektor akhir (end-effector): gripper mekanik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pastikan izin masuk menggunakan interlock langsung cetakan terbuka (tidak hanya timer). 2. Gunakan pelindung suhu pada jari gripper plastik panas atau vakum silikon tahan panas.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik diambil kasus yang memuat efektor akhir (end-effector): gripper mekanik, lalu efektor akhir (end-effector): gripper mekanik dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Pada mesin injeksi 300 ton, penggunaan antarmuka standar cetakan terbuka memastikan lengan robot selalu berada di luar ruang cetak sebelum silinder penutup hidrolik bergerak maju.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efektor akhir (end-effector): gripper mekanik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efektor akhir (end-effector): gripper mekanik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa keterlambatan keluar dari ruang cetakan injeksi atau mesin stamping membawa risiko kerusakan alat jauh lebih parah daripada mesin pick-and-place?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas parameter suhu barel dan tekanan injeksi plastik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik dengan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efektor akhir (end-effector): gripper mekanik, kekeliruan khas pembaca adalah tertukar antara efektor akhir (end-effector): gripper mekanik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Antarmuka pintu otomatis, cekam chuck/ragum, dan air blow" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik</h3></summary>
+  <summary><h3>E. Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efektor akhir (end-effector): gripper mekanik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang sistem penyimpanan benda kerja yang dapat diisi ulang operator tanpa menghentikan mesin produksi (lights-out ready).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Pokok kegagalan model efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Sistem laci tarik ganda dengan interlock zona aman</li>
+    <li>Konveyor palet bertingkat untuk stok 4–8 jam</li>
+    <li>Pengukuran hasil inspeksi (go/no-go gauge) sebelum pemuatan ke kotak jadi</li>
+    <li>Penghentian otomatis aman saat stok bahan baku habis</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — efektor akhir (end-effector): gripper mekanik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas manajemen ERP gudang otomatis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung kapasitas total rak terhadap durasi satu shift malam (misalnya 8 jam). 2. Sediakan slot khusus komponen reject jika terintegrasi pengukur dimensi.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 10218 mengatur keselamatan robot dan sel robotik diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Penambahan menara laci 6 tingkat berkapasitas 360 blok mentah memungkinkan dua mesin CNC terus berjalan otomatis selama 6 jam setelah jam kerja shift siang berakhir.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung jumlah slot bahan mentah minimal yang diperlukan pada rak agar satu mesin CNC dengan siklus sel 132 s dapat beroperasi tanpa awak selama 4 jam penuh.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sistem pengenalan suara atau dasbor SCADA jarak jauh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — efektor akhir (end-effector): gripper mekanik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem singularitas membuat kecepatan sendi melonjak tak terkendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok efektor akhir (end-effector): gripper mekanik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik dalam batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (efektor akhir (end-effector): gripper mekanik) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang efektor akhir (end-effector): gripper mekanik untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem derajat kebebasan sama dengan jumlah sendi penggerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Integrasi dengan mesin injeksi plastik dan press stamping" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke</h2></summary>
+<summary><h2>Bab 16: Analisis Cycle Time, Throughput, dan Bottleneck</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke; Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke; Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke; Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Membahas teknik pengukuran waktu siklus, pemetaan grafik Gantt elemen kerja, identifikasi bottleneck, OEE sel, dan perhitungan biaya per unit.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>A. Metode pemecahan waktu siklus dan diagram Gantt sel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Memisahkan operasi paralel dan serial pada sel robot untuk menemukan waktu tunggu tersembunyi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok hubungan dasar integrasi sel robot: layout pada subbab ini</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemisahan waktu internal (robot di dalam zona kritis) vs eksternal</li>
+    <li>Penggambaran batang paralel antara robot, konveyor, dan mesin</li>
+    <li>Identifikasi slack time dan idle time</li>
+    <li>Pengukuran lapangan menggunakan perekam video atau timer pengontrol</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — integrasi sel robot: layout; guarding; antarmuka ke — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada analisis rekayasa industri di tingkat sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Catat awal dan akhir setiap sub-kegiatan minimal 10 siklus berturut-turut. 2. Plot pada diagram Gantt horizontal. 3. Cari jalur kritis (critical path) yang menentukan total waktu siklus sel.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem derajat kebebasan sama dengan jumlah sendi penggerak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Diagram Gantt menunjukkan bahwa robot menghabiskan 1,2 s menunggu konveyor selesai memindahkan kotak baru; mempercepat kecepatan robot tidak akan menaikkan keluaran sebelum waktu indeks konveyor diperpendek.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan perbedaan antara waktu siklus ideal robot (robot cycle time) dan waktu siklus sel total (cell cycle time).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perangkat lunak simulasi lini pabrik diskrit skala besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi sel robot: layout, guarding, antarmuka ke meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi sel robot: layout, guarding, antarmuka ke, kekeliruan khas pembaca adalah tertukar antara integrasi sel robot: layout dan guarding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Penempatan laci/rak bahan (drawer system) dan operasi tanpa awak" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>B. Menentukan bottleneck dan batas throughput efektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Menghitung kapasitas jam maksimum dari elemen paling lambat serta efek efisiensi ketersediaan, kinerja, dan kualitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi sel robot: layout dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Identifikasi stasiun dengan waktu siklus terlama</li>
+    <li>Hubungan takt time pelanggan dan cycle time sel</li>
+    <li>Pengaruh OEE (Availability × Performance × Quality)</li>
+    <li>Dampak penghentian mikro (micro-stop) pada output shift</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi sel robot: layout, guarding, antarmuka ke dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas peramalan permintaan pasar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi sel robot: layout, guarding, antarmuka ke bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi sel robot: layout, guarding, antarmuka ke dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Throughput_efektif = (3.600 / T_bottleneck) × OEE. Bila T_bottleneck lebih besar dari takt time pelanggan, kapasitas tidak memenuhi target.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke diambil kasus yang memuat integrasi sel robot: layout, lalu integrasi sel robot: layout, guarding, antarmuka ke dikerjakan mengikuti pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Sel dengan bottleneck 2,95 s/unit memiliki kapasitas teoretis 1.220,3 unit/jam. Pada OEE 85%, throughput efektif menjadi 1.037,3 unit/jam. Apabila terjadi micro-stop 5 menit tiap jam akibat benda macet, ketersediaan turun dan hasil melorot di bawah 950 unit/jam.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi sel robot: layout dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi sel robot: layout, guarding, antarmuka ke harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung throughput efektif per shift 7,5 jam kerja apabila T_bottleneck = 3,6 s, Availability = 92%, Performance = 95%, dan Quality = 98%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup kalkulasi beban pajak atau biaya tenaga kerja lintas negara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke dengan pakem singularitas membuat kecepatan sendi melonjak tak terkendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi sel robot: layout, guarding, antarmuka ke, kekeliruan khas pembaca adalah tertukar antara integrasi sel robot: layout dan guarding, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Metode pemecahan waktu siklus dan diagram Gantt sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>C. Strategi sistematis memangkas waktu siklus sebesar 10%–30%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Menyusun urutan perbaikan praktis dari biaya terendah hingga modifikasi mekanik tanpa mengorbankan keselamatan maupun umur mesin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi sel robot: layout dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>1. Hapus titik henti fine yang tidak perlu (blending)</li>
+    <li>2. Ganti MoveL udara menjadi MoveJ</li>
+    <li>3. Tumpang-tindih perintah pra-buka/tutup gripper di udara</li>
+    <li>4. Perpendek langkah angkat/pendekatan dan atur ulang tata letak</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi sel robot: layout, guarding, antarmuka ke sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Pembaca dikenalkan pada kosakata pokoknya — integrasi sel robot: layout; guarding; antarmuka ke — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Hanya menargetkan optimasi yang tidak melampaui batas spesifikasi pabrikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi sel robot: layout, guarding, antarmuka ke diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi sel robot: layout, guarding, antarmuka ke pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan satu perubahan dalam satu waktu, lalu ukur ulang rata-rata 10 siklus berturut-turut dan catat perubahan arus/suhu motor untuk memastikan tidak ada kelebihan beban.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi sel robot: layout dari awal sampai akhir: rumusan soal, penerapan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda pada integrasi sel robot: layout, guarding, antarmuka ke, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Mengaktifkan perintah buka gripper 0,08 s sebelum robot mencapai titik pelepasan final dan menambahkan blending 30 mm di titik transit udara sering kali menghemat 0,25–0,40 s per siklus tanpa biaya perangkat keras baru.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi sel robot: layout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi sel robot: layout, guarding, antarmuka ke dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Urutkan tiga tindakan optimasi dari yang paling aman dan berbiaya terendah untuk sebuah sel pick-and-place yang saat ini kurang 8% dari target output harian.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup modifikasi perangkat keras motor servo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi sel robot: layout, guarding, antarmuka ke sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi sel robot: layout, guarding, antarmuka ke rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ISO 10218 mengatur keselamatan robot dan sel robotik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Menentukan bottleneck dan batas throughput efektif" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>D. Menghitung OEE khusus sel robot industri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi sel robot: layout — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengukur kinerja nyata sel selama operasi produksi normal menggunakan tiga pilar Availability, Performance, dan Quality.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi sel robot: layout dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi downtime terencana versus tidak terencana</li>
+    <li>Kinerja nyata dibanding ideal cycle time</li>
+    <li>Pengurangan produk reject akibat salah jepit atau las cacat</li>
+    <li>Penggunaan papan catatan produksi untuk menemukan akar masalah utama</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi sel robot: layout, guarding, antarmuka ke sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada pengukuran teknis tingkat sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi sel robot: layout, guarding, antarmuka ke diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi sel robot: layout, guarding, antarmuka ke pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>OEE = Availability × Performance × Quality. Availability = Waktu_Jalan / Waktu_Terencana; Performance = (Jumlah_Total × T_ideal) / Waktu_Jalan; Quality = Jumlah_Baik / Jumlah_Total.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi sel robot: layout dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada integrasi sel robot: layout, guarding, antarmuka ke, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Dalam shift 450 menit terencana, sel mengalami 45 menit downtime (Availability = 405/450 = 90,0%), memproduksi 7.800 unit pada siklus ideal 3,0 s (Performance = 23.400/24.300 = 96,3%), dan 7.644 unit lolos mutu (Quality = 98,0%). Hasil OEE = 0,90 × 0,963 × 0,98 = 84,9%.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi sel robot: layout yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi sel robot: layout, guarding, antarmuka ke dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Identifikasi pilar OEE mana yang paling mendesak diperbaiki bila Availability 96%, Performance 95%, tetapi Quality hanya 82% karena banyak kotak penyok.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke") dan subbab berikutnya ("Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas integrasi pelaporan ERP keuangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi sel robot: layout, guarding, antarmuka ke sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Strategi sistematis memangkas waktu siklus sebesar 10%–30%" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai integrasi sel robot: layout, guarding, antarmuka ke</h3></summary>
+  <summary><h3>E. Evaluasi kelayakan tekno-ekonomi (ROI dan Payback Period sederhana)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi sel robot: layout, guarding, antarmuka ke secara tepat dalam rangkaian salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Pada akhir subbab, pembaca sanggup membedakan integrasi sel robot: layout dari guarding dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke.</p>
+  <p>Menyusun perkiraan pengembalian modal sel robot dari penghematan waktu siklus, pengurangan cacat, dan penataan ulang tenaga kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai integrasi sel robot: layout dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke</li>
-    <li>Pokok guarding pada subbab ini</li>
-    <li>Pokok antarmuka ke pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Komponen biaya modal total (robot, efektor, pagar, integrasi, pelatihan)</li>
+    <li>Penghematan tahunan operasional dan pengurangan scrap</li>
+    <li>Perhitungan sederhana Payback Period = CAPEX / Penghematan_Tahunan</li>
+    <li>Kualitas ergonomi dan keselamatan sebagai nilai tambah non-tunai</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi sel robot: layout, guarding, antarmuka ke, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (integrasi sel robot: layout; guarding; antarmuka ke) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Ilustrasi perhitungan rekayasa sederhana tanpa perhitungan NPV/IRR pajak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi sel robot: layout, guarding, antarmuka ke.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Jumlahkan seluruh biaya investasi awal hingga serah terima SAT (jangan hanya harga unit robot). 2. Kurangkan biaya perawatan tahunan dari penghematan kotor tahunan. 3. Hitung titik impas dalam satuan tahun.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke yang memuat integrasi sel robot: layout: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada integrasi sel robot: layout, guarding, antarmuka ke baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Unit robot polos sering kali hanya menyumbang 30%–45% dari total biaya sel jadi; sisa 55%–70% berasal dari end-effector, jig, pagar pengaman, sistem visi, pemasangan, dan pengujian integrasi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi sel robot: layout diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi sel robot: layout, guarding, antarmuka ke, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa hanya membandingkan harga beli manipulator robot tanpa memasukkan biaya end-effector dan sistem pengaman dapat menyebabkan kesalahan anggaran proyek yang besar?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas skema sewa pembiayaan atau insentif pajak korporasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam integrasi sel robot: layout, guarding, antarmuka ke" sebagai bekal masuk; tanpa bekal itu, integrasi sel robot: layout, guarding, antarmuka ke kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang integrasi sel robot: layout, guarding, antarmuka ke untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar quick-change". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem derajat kebebasan sama dengan jumlah sendi penggerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Menghitung OEE khusus sel robot industri" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar quick-change</h2></summary>
+<summary><h2>Bab 17: Commissioning, FAT, SAT, dan Pemecahan Masalah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui mekanisme quick-change langkah demi langkah; Bukti, data, dan contoh pendukung quick-change; Penerapan quick-change pada kasus nyata; Salah tafsir yang lazim mengenai quick-change. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar quick-change sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Menyusun daftar periksa verifikasi sistematis dari pengujian pabrik hingga lantai produksi serta panduan diagnostik cepat gangguan sel robot.</p>
 
   <details>
-  <summary><h3>A. Mekanisme quick-change langkah demi langkah</h3></summary>
+  <summary><h3>A. Pelaksanaan Factory Acceptance Test (FAT) yang ketat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian pertanyaan terbuka seputar quick-change. Pada akhir subbab, pembaca sanggup membedakan quick-change dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar quick-change.</p>
+  <p>Menguji fungsionalitas, keselamatan, dan ketahanan sel di fasilitas integrator sebelum unit dibongkar dan dikirim ke pelanggan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme quick-change langkah demi langkah dalam pertanyaan terbuka seputar quick-change</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Verifikasi semua fungsi E-Stop, pintu interlock, dan tirai cahaya</li>
+    <li>Uji siklus kontinu tanpa henti minimal 4 jam</li>
+    <li>Pemeriksaan kesesuaian dokumentasi manual, skema elektrik, dan cadangan program</li>
+    <li>Pencatatan daftar temuan minor (punch list) sebelum pengiriman</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quick-change sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Berfokus pada prosedur teknis penerimaan sel robot.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quick-change diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quick-change pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Jalankan daftar periksa uji satu per satu bersama wakil pelanggan. 2. Uji setiap kondisi gagal (putus udara, benda hilang, pintu dibuka paksa). 3. Dokumentasikan foto dan video nilai throughput aktual.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quick-change dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada quick-change, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Satu kali simulasi putus udara saat FAT mengungkap bahwa katup penahan vakum tidak terpasang sesuai skema; perbaikan dilakukan di bengkel integrator dalam 2 jam dibanding tertunda berhari-hari di lantai pabrik pelanggan.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quick-change yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quick-change dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tuliskan lima item uji keselamatan yang wajib lolos 100% dan tidak boleh ditunda sebagai catatan minor saat FAT.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar quick-change dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas klausul denda keterlambatan kontrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, quick-change meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar quick-change. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quick-change sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada quick-change rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar quick-change. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Evaluasi kelayakan tekno-ekonomi (ROI dan Payback Period sederhana)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung quick-change</h3></summary>
+  <summary><h3>B. Instalasi lokasi dan Site Acceptance Test (SAT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian pertanyaan terbuka seputar quick-change. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quick-change — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan sel terpasang rata, terhubung kuat ke lantai dan utilitas, serta mencapai target produksi menggunakan bahan baku asli pabrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar quick-change</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung quick-change pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pemeriksaan perataan (leveling) dan torsi baut angkur lantai</li>
+    <li>Verifikasi ulang jarak aman dan pemindaian sensor pasca-instalasi</li>
+    <li>Uji produksi bertahap dengan bahan baku dan fluktuasi asli</li>
+    <li>Penyerahan berkas backup akhir dan pelatihan operator shift</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quick-change dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — derajat kebebasan sama dengan jumlah sendi penggerak. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak mencakup prosedur pengecoran pondasi beton baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quick-change bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quick-change dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Kencangkan baut angkur sesuai torsi spesifikasi dan beri tanda cat garis (witness mark). 2. Lakukan uji ulang jarak aman ISO 13855 karena lantai lokasi dapat memengaruhi waktu henti atau pantulan cahaya. 3. Jalankan uji produksi penuh bersama operator asli.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar quick-change diambil kasus yang memuat quick-change, lalu quick-change dikerjakan mengikuti pakem singularitas membuat kecepatan sendi melonjak tak terkendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Penggunaan benda kerja aktual saat SAT sering kali mengungkap variasi dimensi atau residu oli permukaan yang tidak muncul saat memakai sampel bersih ketika FAT.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quick-change dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quick-change harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan mengapa tanda cat garis (witness mark) pada baut angkur dasar robot berguna selama inspeksi bulanan tim perawatan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar quick-change. Ruang subbab sebelumnya ("Mekanisme quick-change langkah demi langkah") dan subbab berikutnya ("Penerapan quick-change pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perizinan bangunan pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme quick-change langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan quick-change pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar quick-change dengan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Pelaksanaan Factory Acceptance Test (FAT) yang ketat" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan quick-change pada kasus nyata</h3></summary>
+  <summary><h3>C. Panduan diagnostik gangguan umum pada end-effector dan sel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian pertanyaan terbuka seputar quick-change. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quick-change — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan pendekatan eliminasi berurutan untuk menemukan akar masalah gangguan gripper, vakum, TCP, dan sinyal komunikasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan quick-change pada kasus nyata dalam pertanyaan terbuka seputar quick-change</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Gejala benda jatuh atau selip (tekanan, keausan bantalan, percepatan)</li>
+    <li>Gejala robot berhenti diam menunggu sinyal (periksa layar I/O dan handshake)</li>
+    <li>Gejala posisi melenceng tiba-tiba (jig geser, TCP bengkok, zeroing hilang)</li>
+    <li>Penggunaan mode langkah tunggal untuk isolasi titik gangguan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quick-change sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: trayektori titik-ke-titik lawan linier dan sirkular. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada langkah pemecahan masalah tingkat teknisi perawatan sel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quick-change diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quick-change pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Amati kode alarm dan simpan tangkapan layar sebelum melakukan reset. 2. Periksa kondisi fisik (tekanan udara, selang terlipat, sensor kotor) sebelum mengubah angka program. 3. Uji satu subsistem terisolasi untuk memastikan akar masalah.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quick-change dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan sama dengan jumlah sendi penggerak pada quick-change, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Ketika robot berhenti di atas konveyor tanpa alarm keras, pemeriksaan tabel I/O dalam 10 detik langsung memperlihatkan sinyal Part_Ready belum aktif akibat lensa sensor fotolistrik tertutup debu kardus.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quick-change yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quick-change dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Susun tiga kemungkinan penyebab paling awal yang harus diperiksa secara berurutan bila sebuah gripper vakum tiba-tiba sering gagal mengangkat kardus pada pertengahan shift.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar quick-change. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung quick-change") dan subbab berikutnya ("Salah tafsir yang lazim mengenai quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perbaikan papan sirkuit daya pengontrol servo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quick-change sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada quick-change rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar quick-change. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Instalasi lokasi dan Site Acceptance Test (SAT)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai quick-change</h3></summary>
+  <summary><h3>D. Strategi pemeliharaan preventif dan daftar suku cadang kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian pertanyaan terbuka seputar quick-change. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quick-change dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun jadwal inspeksi harian, mingguan, bulanan, dan tahunan agar keandalan sel tetap terjaga tanpa kejutan downtime panjang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai quick-change dalam pertanyaan terbuka seputar quick-change</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembersihan harian sensor optik, lensa visi, dan filter udara</li>
+    <li>Pemeriksaan bulanan kekencangan baut flensa, dress pack, dan witness mark</li>
+    <li>Jadwal penggantian oli/gemuk gear dan baterai encoder tahunan</li>
+    <li>Penyimpanan suku cadang aus cepat (bantalan jari, mangkuk vakum, kabel fleksibel)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quick-change dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Unsur istilah yang menyusunnya (quick-change) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar quick-change umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas pemeliharaan internal motor servo.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quick-change bertumpu pada pakem kelompok ini: derajat kebebasan sama dengan jumlah sendi penggerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quick-change dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Kelompokkan perawatan berdasarkan periode waktu dan jam operasi pengontrol. 2. Simpan minimal 1 set lengkap barang habis pakai (mangkuk vakum, jari elastomer, sakelar pintu) di gudang lokal.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar quick-change diambil kasus yang memuat quick-change, lalu quick-change dikerjakan mengikuti pakem trayektori titik-ke-titik lawan linier dan sirkular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Penggantian baterai encoder secara preventif sebelum jatuh tempo tahunan mencegah hilangnya data titik nol (mastering/zeroing) yang dapat menghentikan produksi selama satu shift penuh.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quick-change dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quick-change harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Daftar empat suku cadang kritis berbiaya rendah yang wajib selalu tersedia di lemari perawatan sel palletizing vakum.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar quick-change. Ruang subbab sebelumnya ("Penerapan quick-change pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sistem manajemen perawatan CMMS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan quick-change pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar quick-change dengan pakem ISO 10218 mengatur keselamatan robot dan sel robotik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada quick-change, kekeliruan khas pembaca adalah tertukar antara quick-change dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melanjutkan pokok "Panduan diagnostik gangguan umum pada end-effector dan sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait quick-change</h3></summary>
+  <summary><h3>E. Dokumentasi teknis akhir dan serah terima pelatihan operator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian pertanyaan terbuka seputar quick-change. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quick-change dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan tim pabrik mampu mengoperasikan, membersihkan, dan memulihkan sel secara mandiri pasca-proyek selesai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait quick-change dalam pertanyaan terbuka seputar quick-change</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gambar mekanik 2D/3D, skema pneumatik, dan diagram pengkabelan</li>
+    <li>Tabel ICD sinyal dan arsip cadangan program terbaru</li>
+    <li>Prosedur standar operasi (SOP) singkat bergambar di luar pagar</li>
+    <li>Kurikulum pelatihan terpisah untuk operator produksi dan teknisi perawatan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quick-change dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Pembaca dikenalkan pada kosakata pokoknya — quick-change — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar quick-change, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Tidak membahas penyusunan buku panduan keselamatan hukum lintas yurisdiksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quick-change bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quick-change dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tempelkan kartu panduan pemulihan cepat dan lokasi tombol E-Stop tepat di samping panel operator. 2. Berikan latihan praktik langsung pada skenario gangguan umum sebelum tanda tangan berita acara SAT.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar quick-change diambil kasus yang memuat quick-change, lalu quick-change dikerjakan mengikuti pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Sel yang dilengkapi SOP pemulihan visual satu halaman di pintu panel menurunkan waktu rata-rata perbaikan (MTTR) gangguan kecil dari 25 menit menjadi di bawah 5 menit pada shift malam.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quick-change dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quick-change harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan tiga topik pelatihan yang harus diprioritaskan bagi operator produksi dibanding teknisi perawatan listrik/mekanik.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar quick-change. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai quick-change") dan subbab berikutnya ("Sejarah singkat pemahaman tentang quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sertifikasi kompetensi operator tingkat nasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar quick-change dengan pakem ISO 10218 mengatur keselamatan robot dan sel robotik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang quick-change</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian pertanyaan terbuka seputar quick-change. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quick-change tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang quick-change dalam pertanyaan terbuka seputar quick-change</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quick-change, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quick-change.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quick-change, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar quick-change yang memuat quick-change: diketahui dan ditanyakan ditulis lebih dulu, pakem kinematika invers dapat bercabang banyak solusi diterapkan pada quick-change baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quick-change diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quick-change, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar quick-change. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar quick-change untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada quick-change". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem derajat kebebasan sama dengan jumlah sendi penggerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Strategi pemeliharaan preventif dan daftar suku cadang kritis" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada quick-change</h2></summary>
+<summary><h2>Bab 18: Studi Kasus Terpadu — Integrasi Sel Robot Multi-Komponen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian quick-change dan kedudukannya dalam bab ini; Mekanisme quick-change langkah demi langkah; Sejarah singkat pemahaman tentang quick-change; Perbandingan dengan pendekatan lain dalam quick-change. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada quick-change sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Menyatukan seluruh konsep dari Bab 1–17 pada tiga studi kasus industri realistis mulai dari definisi kebutuhan hingga validasi akhir.</p>
 
   <details>
-  <summary><h3>A. Pengertian quick-change dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Studi kasus 1: Sel pick-and-place cepat dengan panduan visi 2D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada quick-change. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quick-change dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang dan memverifikasi satu sel penyortiran komponen logam 2,5 kg dari konveyor menuju palet sortir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian quick-change dalam parameter penentu dan sensitivitasnya pada quick-change</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Spesifikasi kebutuhan target 1.000 pcs/jam</li>
+    <li>Pemilihan gripper paralel pneumatik berdasar gaya 178,10 N</li>
+    <li>Jarak aman tirai cahaya ISO 13855 = 512,0 mm</li>
+    <li>Pencapaian output efektif 1.037,3 pcs/jam pada OEE 85%</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quick-change dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Pembaca dikenalkan pada kosakata pokoknya — quick-change — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada quick-change, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Sintesis perhitungan terpadu lintas bab untuk satu lini hipotetis berdasar standar nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quick-change bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quick-change dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung gaya jepit dan pilih flensa ISO 9409-1. 2. Susun layout berbentuk U sudut sapuan kecil. 3. Validasi jarak tirai cahaya dan waktu siklus 8 segmen sebelum eksekusi FAT.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada quick-change diambil kasus yang memuat quick-change, lalu quick-change dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Kombinasi gripper paralel 2-jari (F_min = 178,10 N), lampu latar visi 2D, blending udara 30 mm, dan tirai cahaya resolusi 30 mm pada jarak 512,0 mm menghasilkan sel ringkas dengan target keluaran 1.037,3 pcs/jam terlampaui aman.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quick-change dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quick-change harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Evaluasi bagaimana perubahan material benda kerja dari baja ke aluminium berlapis oli memengaruhi pilihan lapisan jari dan nilai gaya jepit minimum pada studi kasus ini.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada quick-change dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme quick-change langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pembuatan kode program pengontrol spesifik merek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, quick-change meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada quick-change. Ke depan, hasilnya diteruskan ke "Mekanisme quick-change langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada quick-change dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Dokumentasi teknis akhir dan serah terima pelatihan operator" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S4] [S6] [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme quick-change langkah demi langkah</h3></summary>
+  <summary><h3>B. Studi kasus 2: Sel palletizing kardus dua stasiun otomatis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada quick-change. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quick-change tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis sel akhir lini pengemasan berisi 96 kotak per palet dengan target 7,5 palet/jam menggunakan robot 6-sumbu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme quick-change langkah demi langkah dalam parameter penentu dan sensitivitasnya pada quick-change</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pemilihan 4 mangkuk vakum Ø80 mm berkapasitas 1.206,37 N</li>
+    <li>Pola susunan 12 kotak × 8 lapis dengan slip sheet</li>
+    <li>Tata letak 2 stasiun palet agar pergantian palet tanpa berhenti</li>
+    <li>Perhitungan laju aktual 8,00 palet/jam (768,0 kotak/jam)</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quick-change, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menunjukkan keseimbangan antara keamanan pegangan vakum dan kapasitas kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quick-change.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quick-change, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Verifikasi gaya vakum pada skenario akselerasi horizontal terburuk. 2. Atur konveyor masuk dengan stopper berpasangan dan light curtain bermuting. 3. Simulasikan akses lapisan ke-8 dan uji skenario putus udara.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada quick-change yang memuat quick-change: diketahui dan ditanyakan ditulis lebih dulu, pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda diterapkan pada quick-change baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Dengan kapasitas angkat vakum 1.206,37 N terhadap kebutuhan terberat 427,44 N (benda 12 kg), serta total waktu palet 450,0 s, sel ini memenuhi target 7,5 palet/jam dengan margin aman yang nyaman.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quick-change diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quick-change, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Identifikasi dua modifikasi tata letak atau end-effector yang dapat ditempuh apabila pabrik menaikkan target menjadi 11 palet/jam di masa depan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada quick-change dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian quick-change dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan struktur rak gudang bertingkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian quick-change dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada quick-change ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ISO 10218 mengatur keselamatan robot dan sel robotik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melanjutkan pokok "Studi kasus 1: Sel pick-and-place cepat dengan panduan visi 2D" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S6] [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang quick-change</h3></summary>
+  <summary><h3>C. Studi kasus 3: Sel machine tending dual-gripper melayani dua CNC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada quick-change. Pada akhir subbab, pembaca sanggup membedakan quick-change dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada quick-change.</p>
+  <p>Menilai arsitektur sel pemuatan dua mesin CNC dengan siklus mesin 120 s dan waktu tukar benda 12 s.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang quick-change dalam parameter penentu dan sensitivitasnya pada quick-change</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rasio utilisasi satu CNC 90,9% dan robot 9,1%</li>
+    <li>Pemakaian dual-gripper dengan konfirmasi air blow dan part seating</li>
+    <li>Pagar fisik dengan guard locking selama spindel berputar</li>
+    <li>Integrasi laci stok 6 tingkat untuk operasi tanpa awak 4 jam</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quick-change dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Fokus pada keseimbangan investasi dan keselamatan antarmuka mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quick-change bertumpu pada pakem kelompok ini: kinematika invers dapat bercabang banyak solusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quick-change dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Evaluasi diagram Gantt tumpang tindih dua mesin. 2. Pastikan protokol interlock pintu dan chuck mematuhi prinsip fail-safe. 3. Verifikasi torsi flensa terhadap bobot dua benda ditambah dual-gripper.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada quick-change diambil kasus yang memuat quick-change, lalu quick-change dikerjakan mengikuti pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <h4>Contoh</h4>
+  <p>Dengan satu robot melayani dua mesin CNC bergantian, utilisasi robot meningkat mendekati 18%–22% sementara waktu tunggu kedua mesin tetap rendah, sehingga biaya investasi sel per mesin CNC turun hampir separuh.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quick-change dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quick-change harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung dampak penambahan satu mesin CNC ketiga terhadap risiko tabrakan jadwal apabila waktu bongkar-muat tetap 12 s dan waktu jalan mesin tetap 120 s.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada quick-change. Ruang subbab sebelumnya ("Mekanisme quick-change langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perancangan G-code pemesinan CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme quick-change langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada quick-change dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pokok "Studi kasus 2: Sel palletizing kardus dua stasiun otomatis" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S10] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam quick-change</h3></summary>
+  <summary><h3>D. Perbandingan ketidaksesuaian umum saat integrasi pertama kali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada quick-change. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quick-change dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum lima jebakan desain berulang yang sering terjadi di proyek sel robot perdana beserta cara pencegahannya sejak tahap konsep.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam quick-change dalam parameter penentu dan sensitivitasnya pada quick-change</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Meremehkan torsi dinamis akibat lengan alat terlalu panjang</li>
+    <li>Lupa menyediakan ruang pemeliharaan dan titik LOTO luar pagar</li>
+    <li>Menyalin hasil simulasi OLP tanpa kalibrasi 3-titik jig</li>
+    <li>Mengabaikan kebutuhan udara pembersih dan pelindung percikan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quick-change, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Pembaca dikenalkan pada kosakata pokoknya — quick-change — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada quick-change, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Rangkuman pelajaran praktis lintas industri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quick-change.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quick-change, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan daftar periksa tinjauan desain (Design Review) sebelum pemesanan komponen panjang (lead time lama) untuk menangkap kelima jebakan ini di atas kertas.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada quick-change yang memuat quick-change: diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada quick-change baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Pada banyak proyek perdana, pembengkakan anggaran terbesar bukan terjadi karena harga unit robot naik, melainkan karena revisi bracket alat, pagar sempit, dan penyesuaian ulang kabel dress pack di lokasi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quick-change diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quick-change, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Pilih dua jebakan dari daftar di atas yang paling relevan dengan proyek otomasi pabrik skala menengah dan susun tindakan pencegahannya di fase desain konsep.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada quick-change. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang quick-change") dan subbab berikutnya ("Sintesis sementara mengenai quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sengketa hukum pengadaan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Studi kasus 3: Sel machine tending dual-gripper melayani dua CNC" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S11] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai quick-change</h3></summary>
+  <summary><h3>E. Daftar periksa kesiapan produksi (Production Readiness Checklist)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada quick-change. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quick-change tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyediakan alat evaluasi ringkas untuk memastikan sel benar-benar layak beralih dari proyek integrasi menuju operasi harian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai quick-change dalam parameter penentu dan sensitivitasnya pada quick-change</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kesiapan mekanik, TCP terkalibrasi, dan torsi baut terverifikasi</li>
+    <li>Kesiapan keselamatan (ISO 10218-2, ISO 13855, PL d) tuntas diuji</li>
+    <li>Kesiapan dokumen ICD, cadangan program, dan suku cadang</li>
+    <li>Kesiapan tim operator shift dan teknisi perawatan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quick-change, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Pembaca dikenalkan pada kosakata pokoknya — quick-change — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada quick-change, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Digunakan sebagai gerbang final sebelum penutupan proyek.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quick-change.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quick-change, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tandai setiap item dengan status Lulus/Tunda/Gagal. 2. Pastikan nol item keselamatan berada pada status Tunda sebelum izin operasi komersial diberikan.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada quick-change yang memuat quick-change: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan sama dengan jumlah sendi penggerak diterapkan pada quick-change baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Peninjauan kesiapan produksi yang ketat memisahkan masalah kecil kosmetik dari kekurangan keselamatan kritis sehingga serah terima berjalan tertib dan terukur.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quick-change diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quick-change, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tambahkan tiga kriteria khusus untuk daftar periksa kesiapan produksi apabila sel yang dibangun adalah sel pengecatan di area mudah terbakar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada quick-change. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas audit keuangan akhir proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada quick-change untuk dipakai pada bab berikutnya, "Mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Perbandingan ketidaksesuaian umum saat integrasi pertama kali" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S6] [S7].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</h2></summary>
+<summary><h2>Bab 19: Sintesis, Transisi Standar Baru, dan Arah Lanjutan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor); Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor); Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Menyimpulkan evolusi keselamatan ISO 10218 edisi 2025, tren integrasi digital twin dan robot cerdas, serta peta belajar lanjutan di dalam seri.</p>
 
   <details>
-  <summary><h3>A. Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Evolusi standar keselamatan: ISO 10218-1/2:2011 menuju edisi 2025</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyoroti pembaruan utama edisi terbaru ISO 10218 terkait penggabungan aturan robot kolaboratif, keselamatan siber dasar, dan klasifikasi fungsi keselamatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian offline programming dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penyatuan ketentuan ISO/TS 15066 ke dalam ISO 10218-1 dan 10218-2 edisi 2025</li>
+    <li>Penekanan baru pada proteksi siber jaringan kontroler sel</li>
+    <li>Pembaruan klasifikasi tingkat kinerja fungsi keselamatan</li>
+    <li>Dampak pada dokumentasi penilaian risiko integrator</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah offline programming dan simulasi (RoboDK, simulator vendor), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Ringkasan informatif perubahan standar tanpa memberikan nasihat hukum kepatuhan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks offline programming dan simulasi (RoboDK, simulator vendor).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Periksa edisi standar yang disyaratkan pada kontrak proyek pelanggan dan otoritas setempat. 2. Perbarui templat penilaian risiko dan daftar periksa FAT agar selaras dengan transisi edisi 2025.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) yang memuat offline programming: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan sama dengan jumlah sendi penggerak diterapkan pada offline programming dan simulasi (RoboDK, simulator vendor) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Penerapan ISO 10218:2025 menghilangkan kebingungan pemisahan antara aturan robot industri biasa dan kobod karena seluruh persyaratan gaya kontak PFL kini diselaraskan langsung di dalam satu rangkaian standar.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada offline programming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa penting mencantumkan tahun edisi standar (misalnya 2011 atau 2025) di dalam spesifikasi kebutuhan teknis proyek sel robot baru?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sertifikasi keamanan siber jaringan enterprise penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, offline programming dan simulasi (RoboDK, simulator vendor) meletakkan bekal bagi seluruh rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Daftar periksa kesiapan produksi (Production Readiness Checklist)" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S1] [S2] [S3].</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>B. Digital twin, OLP adaptif, dan pemeliharaan prediktif sel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melihat bagaimana integrasi data arus motor, siklus vakum, dan model 3D membantu mengantisipasi kerusakan sebelum lini berhenti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok hubungan dasar offline programming pada subbab ini</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pemantauan tren waktu bangun vakum untuk mendeteksi keausan bibir mangkuk</li>
+    <li>Pemantauan perubahan arus sumbu untuk mendeteksi gesekan gear</li>
+    <li>Simulasi ulang skenario perubahan produk secara cepat tanpa downtime</li>
+    <li>Batasan ketersediaan data dan biaya sensor tambahan</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (offline programming; simulasi (RoboDK; simulator vendor)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Orientasi tren masa depan praktis tanpa hype pemasaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Mulai dari data yang sudah tersedia di pengontrol (jam jalan, arus, suhu motor, hitungan siklus katup). 2. Tetapkan ambang peringatan tren sebelum membangun sistem analitik kompleks.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Kenaikan bertahap waktu bangun vakum dari 0,15 s menjadi 0,32 s selama dua minggu menjadi indikator awal retak mikro pada bibir mangkuk sehingga penggantian dapat dijadwalkan sebelum terjadi jatuh barang.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan dua parameter sederhana yang sudah tersedia di dalam sel robot standar dan dapat dipakai untuk peringatan dini perawatan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perancangan model kecerdasan buatan mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem derajat kebebasan sama dengan jumlah sendi penggerak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada offline programming dan simulasi (RoboDK, simulator vendor) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan pokok "Evolusi standar keselamatan: ISO 10218-1/2:2011 menuju edisi 2025" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S11] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>C. Integrasi robot bergerak otonom (AMR) dan mobile manipulator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan peluang penggabungan manipulasi tetap dengan transportasi otonom sebagai langkah lanjutan pasca-otomatisasi sel statis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung offline programming pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbedaan kebutuhan tata letak antara sel tetap dan mobile manipulator</li>
+    <li>Tantangan kalibrasi ulang posisi meja setiap kali AMR merapat</li>
+    <li>Koordinasi pengisian daya baterai dan keselamatan ruang bersama</li>
+    <li>Kapan sel tetap tetap jauh lebih ekonomis</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: kinematika invers dapat bercabang banyak solusi. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Sekadar peta perluasan cakupan; tidak membahas navigasi SLAM AMR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan kestabilan posisi docking fisik atau visi penuntun di setiap stasiun. 2. Evaluasi laju produksi; untuk laju tinggi di satu titik, sel tetap selalu unggul kecepatan dan kekakuannya.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <h4>Contoh</h4>
+  <p>Mobile manipulator membantu pabrik dengan puluhan mesin tersebar yang masing-masing hanya butuh diisi ulang satu kali per jam, sehingga biaya satu robot dapat dibagi ke lebih banyak stasiun.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berikan satu alasan teknis mengapa AMR dengan lengan kolaboratif belum mampu menggantikan robot palletizing tetap berpayload 180 kg pada lini minuman cepat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma pemetaan dan lokalisasi SLAM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Digital twin, OLP adaptif, dan pemeliharaan prediktif sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S3] [S11].</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>D. Ringkasan kerangka pengambilan keputusan integrator sel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Pada akhir subbab, pembaca sanggup membedakan offline programming dari simulasi (RoboDK dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor).</p>
+  <p>Menyatukan seluruh rumus dan gerbang verifikasi utama buku ini dalam satu urutan logis desain sel dari awal sampai selesai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait offline programming dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Urutan kerja: Kebutuhan Output → Efektor Akhir → Tata Letak → Pengaman → Antarmuka → Simulasi → Uji FAT/SAT</li>
+    <li>Tujuh angka kunci yang wajib dihitung ulang di setiap proyek</li>
+    <li>Pentingnya menjaga keseimbangan kecepatan, keandalan, dan keamanan</li>
+    <li>Pencatatan asumsi rekayasa pada berkas proyek</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah offline programming dan simulasi (RoboDK, simulator vendor), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Sintesis seluruh bab buku tanpa menambah teori baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks offline programming dan simulasi (RoboDK, simulator vendor).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bekukan data benda kerja dan target takt time. 2. Pilih dan hitung keamanan efektor akhir. 3. Rancang tata letak, jarak aman ISO 13855, dan peta sinyal ICD. 4. Validasi lewat OLP lalu buktikan melalui FAT dan SAT.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) yang memuat offline programming: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 10218 mengatur keselamatan robot dan sel robotik diterapkan pada offline programming dan simulasi (RoboDK, simulator vendor) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Integrasi yang sukses mengikuti urutan disiplin: tidak pernah memilih pagar atau menulis baris program sebelum payload, torsi flensa, gaya pegang aman, dan waktu siklus bottleneck selesai diverifikasi.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada offline programming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Susun satu lembar ringkasan alur keputusan 7 langkah yang siap ditempel di papan kerja tim perancang sel otomasi pabrik.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup topik baru di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pokok "Integrasi robot bergerak otonom (AMR) dan mobile manipulator" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S2] [S4] [S6] [S10] [S11] [S12].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
+  <summary><h3>E. Jembatan ke buku dan rumpun terkait dalam seri Teknik Mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengarahkan pembaca ke buku pendamping yang tepat saat kebutuhan proyek melampaui batas cakupan buku integrasi sel ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang offline programming dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rujukan ke rumpun PLC, SCADA, dan Otomasi Pabrik untuk pemrograman pengendali lini</li>
+    <li>Rujukan ke rumpun Pengelasan dan Penyambungan untuk metalurgi dan parameter las</li>
+    <li>Rujukan ke rumpun Sensor dan Aktuator untuk prinsip transduser tingkat lanjut</li>
+    <li>Penutup dan rekomendasi praktik langsung di proyek nyata</li>
   </ul>
 
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah offline programming dan simulasi (RoboDK, simulator vendor), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <h4>Kedalaman &amp; batas teknis</h4>
+  <p>Menegaskan batas cakupan seri Stepping-Stone agar tidak terjadi tumpang tindih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks offline programming dan simulasi (RoboDK, simulator vendor).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi masalah yang dihadapi (logika lini vs fisika pengelasan vs prinsip sensor). 2. Lanjutkan membaca pada buku pendamping yang sesuai rumpunnya tanpa mencampur tanggung jawab desain.</p>
 
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) yang memuat offline programming: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan sama dengan jumlah sendi penggerak diterapkan pada offline programming dan simulasi (RoboDK, simulator vendor) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <h4>Contoh</h4>
+  <p>Insinyur yang telah menguasai integrasi sel robot ini dapat langsung bekerja sama secara efektif dengan pemrogram PLC (Buku 15–20) dan insinyur pengelasan ketika membangun lini perakitan otomotif terpadu.</p>
+
+  <h4>Latihan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada offline programming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan rumpun buku pendamping mana yang harus dibuka bila tim Anda perlu: (a) menulis fungsi PID di PLC, (b) memilih kawat las baja tahan karat, dan (c) memahami fisika sel beban strain gauge.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas isi teknis dari rumpun buku pendamping tersebut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem ISO 10218 mengatur keselamatan robot dan sel robotik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan offline programming dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: offline programming dan simulasi (RoboDK, simulator vendor) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada offline programming dan simulasi (RoboDK, simulator vendor) bertumpu pada pakem kelompok ini: singularitas membuat kecepatan sendi melonjak tak terkendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal offline programming dan simulasi (RoboDK, simulator vendor) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) diambil kasus yang memuat offline programming, lalu offline programming dan simulasi (RoboDK, simulator vendor) dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data offline programming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga offline programming dan simulasi (RoboDK, simulator vendor) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Sintesis sementara mengenai offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) dengan pakem derajat kebebasan sama dengan jumlah sendi penggerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada offline programming dan simulasi (RoboDK, simulator vendor), kekeliruan khas pembaca adalah tertukar antara offline programming dan simulasi (RoboDK, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai offline programming dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik offline programming dan simulasi (RoboDK, simulator vendor) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pokok "Ringkasan kerangka pengambilan keputusan integrator sel" sebagai bekal teknis sebelum melangkah ke subbab berikutnya dalam rangkaian cabang Kontrol Mekatronika dan Robotika. Rujukan: [S1] [S2] [S11].</p>
 
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 20: Bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini; Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor); Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor); Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok offline programming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian offline programming dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Unsur istilah yang menyusunnya (offline programming; simulasi (RoboDK; simulator vendor)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, offline programming dan simulasi (RoboDK, simulator vendor) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem singularitas membuat kecepatan sendi melonjak tak terkendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai offline programming dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: singularitas membuat kecepatan sendi melonjak tak terkendali; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: offline programming dan simulasi (RoboDK, simulator vendor) dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada offline programming dan simulasi (RoboDK, simulator vendor) bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal offline programming dan simulasi (RoboDK, simulator vendor) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) diambil kasus yang memuat offline programming, lalu offline programming dan simulasi (RoboDK, simulator vendor) dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data offline programming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga offline programming dan simulasi (RoboDK, simulator vendor) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian offline programming dan simulasi (RoboDK, simulator vendor) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) dengan pakem singularitas membuat kecepatan sendi melonjak tak terkendali; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada offline programming dan simulasi (RoboDK, simulator vendor), kekeliruan khas pembaca adalah tertukar antara offline programming dan simulasi (RoboDK, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait offline programming dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem singularitas membuat kecepatan sendi melonjak tak terkendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil offline programming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang offline programming dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; kerangka kerja terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti offline programming dan simulasi (RoboDK, simulator vendor) sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Pembaca dikenalkan pada kosakata pokoknya — offline programming; simulasi (RoboDK; simulator vendor) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur offline programming dan simulasi (RoboDK, simulator vendor) diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi offline programming dan simulasi (RoboDK, simulator vendor) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus offline programming dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada offline programming dan simulasi (RoboDK, simulator vendor), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data offline programming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang offline programming dan simulasi (RoboDK, simulator vendor) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam offline programming dan simulasi (RoboDK, simulator vendor)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil offline programming dan simulasi (RoboDK, simulator vendor) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam offline programming dan simulasi (RoboDK, simulator vendor)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan offline programming dan simulasi (RoboDK, simulator vendor) secara tepat dalam rangkaian bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai offline programming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam offline programming dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor)</li>
-    <li>Pokok simulasi (RoboDK pada subbab ini</li>
-    <li>Pokok simulator vendor) pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah offline programming dan simulasi (RoboDK, simulator vendor), dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Istilah penyusunnya — offline programming; simulasi (RoboDK; simulator vendor) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks offline programming dan simulasi (RoboDK, simulator vendor).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) yang memuat offline programming: diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada offline programming dan simulasi (RoboDK, simulator vendor) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada offline programming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada offline programming dan simulasi (RoboDK, simulator vendor), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang offline programming dan simulasi (RoboDK, simulator vendor)" sebagai bekal masuk; tanpa bekal itu, offline programming dan simulasi (RoboDK, simulator vendor) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai offline programming dan simulasi (RoboDK, simulator vendor) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik". Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem singularitas membuat kecepatan sendi melonjak tak terkendali dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik; Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik; Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian efektor akhir (end-effector): gripper mekanik dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem singularitas membuat kecepatan sendi melonjak tak terkendali diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, efektor akhir (end-effector): gripper mekanik meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem kinematika invers dapat bercabang banyak solusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efektor akhir (end-effector): gripper mekanik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Pokok hubungan dasar efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efektor akhir (end-effector): gripper mekanik dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efektor akhir (end-effector): gripper mekanik bertumpu pada pakem kelompok ini: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efektor akhir (end-effector): gripper mekanik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik diambil kasus yang memuat efektor akhir (end-effector): gripper mekanik, lalu efektor akhir (end-effector): gripper mekanik dikerjakan mengikuti pakem singularitas membuat kecepatan sendi melonjak tak terkendali sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efektor akhir (end-effector): gripper mekanik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efektor akhir (end-effector): gripper mekanik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian efektor akhir (end-effector): gripper mekanik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik dengan pakem trayektori titik-ke-titik lawan linier dan sirkular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada efektor akhir (end-effector): gripper mekanik, kekeliruan khas pembaca adalah tertukar antara efektor akhir (end-effector): gripper mekanik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung efektor akhir (end-effector): gripper mekanik pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kinematika invers dapat bercabang banyak solusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan sama dengan jumlah sendi penggerak diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil efektor akhir (end-effector): gripper mekanik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem kinematika invers dapat bercabang banyak solusi pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Salah tafsir yang lazim mengenai efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efektor akhir (end-effector): gripper mekanik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan sama dengan jumlah sendi penggerak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efektor akhir (end-effector): gripper mekanik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai efektor akhir (end-effector): gripper mekanik dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti efektor akhir (end-effector): gripper mekanik sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — efektor akhir (end-effector): gripper mekanik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur efektor akhir (end-effector): gripper mekanik diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi efektor akhir (end-effector): gripper mekanik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus efektor akhir (end-effector): gripper mekanik dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada efektor akhir (end-effector): gripper mekanik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data efektor akhir (end-effector): gripper mekanik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang efektor akhir (end-effector): gripper mekanik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan efektor akhir (end-effector): gripper mekanik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem singularitas membuat kecepatan sendi melonjak tak terkendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil efektor akhir (end-effector): gripper mekanik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada efektor akhir (end-effector): gripper mekanik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai efektor akhir (end-effector): gripper mekanik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah efektor akhir (end-effector): gripper mekanik, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (efektor akhir (end-effector): gripper mekanik) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks efektor akhir (end-effector): gripper mekanik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik yang memuat efektor akhir (end-effector): gripper mekanik: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi diterapkan pada efektor akhir (end-effector): gripper mekanik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada efektor akhir (end-effector): gripper mekanik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada efektor akhir (end-effector): gripper mekanik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai efektor akhir (end-effector): gripper mekanik") dan subbab berikutnya ("Sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem derajat kebebasan sama dengan jumlah sendi penggerak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan efektor akhir (end-effector): gripper mekanik secara tepat dalam rangkaian salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Pada akhir subbab, pembaca sanggup membedakan efektor akhir (end-effector): gripper mekanik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai efektor akhir (end-effector): gripper mekanik dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik</li>
-    <li>Kerangka: trayektori titik-ke-titik lawan linier dan sirkular; dimensi hitung terkait: gripper mekanik, vakum, dan magnetik untuk benda berbeda</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: efektor akhir (end-effector): gripper mekanik dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — gripper mekanik, vakum, dan magnetik untuk benda berbeda. Unsur istilah yang menyusunnya (efektor akhir (end-effector): gripper mekanik) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada efektor akhir (end-effector): gripper mekanik bertumpu pada pakem kelompok ini: singularitas membuat kecepatan sendi melonjak tak terkendali. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal efektor akhir (end-effector): gripper mekanik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik diambil kasus yang memuat efektor akhir (end-effector): gripper mekanik, lalu efektor akhir (end-effector): gripper mekanik dikerjakan mengikuti pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data efektor akhir (end-effector): gripper mekanik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga efektor akhir (end-effector): gripper mekanik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam efektor akhir (end-effector): gripper mekanik" sebagai bekal masuk; tanpa bekal itu, efektor akhir (end-effector): gripper mekanik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik untuk dipakai pada bab berikutnya, "Bukti dan data mengenai tool center point (TCP) dan kalibrasi". Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang efektor akhir (end-effector): gripper mekanik dengan pakem ISO 10218 mengatur keselamatan robot dan sel robotik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Bukti dan data mengenai tool center point (TCP) dan kalibrasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian tool center point (TCP) dan kalibrasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar tool center point (TCP) dan kalibrasi; Penerapan tool center point (TCP) dan kalibrasi pada kasus nyata; Batas keabsahan dan kegagalan model tool center point (TCP) dan kalibrasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai tool center point (TCP) dan kalibrasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian tool center point (TCP) dan kalibrasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Pada akhir subbab, pembaca sanggup membedakan tool center point (TCP) dari kalibrasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian tool center point (TCP) dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok kalibrasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tool center point (TCP) dan kalibrasi dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — trayektori titik-ke-titik lawan linier dan sirkular. Pembaca dikenalkan pada kosakata pokoknya — tool center point (TCP); kalibrasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai tool center point (TCP) dan kalibrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tool center point (TCP) dan kalibrasi bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tool center point (TCP) dan kalibrasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai tool center point (TCP) dan kalibrasi diambil kasus yang memuat tool center point (TCP), lalu tool center point (TCP) dan kalibrasi dikerjakan mengikuti pakem ISO 10218 mengatur keselamatan robot dan sel robotik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tool center point (TCP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tool center point (TCP) dan kalibrasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai tool center point (TCP) dan kalibrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar tool center point (TCP) dan kalibrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tool center point (TCP) dan kalibrasi meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar tool center point (TCP) dan kalibrasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai tool center point (TCP) dan kalibrasi dengan pakem derajat kebebasan sama dengan jumlah sendi penggerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar tool center point (TCP) dan kalibrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tool center point (TCP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok hubungan dasar tool center point (TCP) pada subbab ini</li>
-    <li>Pokok kalibrasi pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tool center point (TCP) dan kalibrasi sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Pembaca dikenalkan pada kosakata pokoknya — tool center point (TCP); kalibrasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai tool center point (TCP) dan kalibrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tool center point (TCP) dan kalibrasi diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tool center point (TCP) dan kalibrasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tool center point (TCP) dari awal sampai akhir: rumusan soal, penerapan pakem kinematika invers dapat bercabang banyak solusi pada tool center point (TCP) dan kalibrasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tool center point (TCP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tool center point (TCP) dan kalibrasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi. Ruang subbab sebelumnya ("Pengertian tool center point (TCP) dan kalibrasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan tool center point (TCP) dan kalibrasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian tool center point (TCP) dan kalibrasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, tool center point (TCP) dan kalibrasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan tool center point (TCP) dan kalibrasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem singularitas membuat kecepatan sendi melonjak tak terkendali; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tool center point (TCP) dan kalibrasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tool center point (TCP) dan kalibrasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan tool center point (TCP) dan kalibrasi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tool center point (TCP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan tool center point (TCP) dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok kalibrasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: derajat kebebasan sama dengan jumlah sendi penggerak; kerangka kerja terkait: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tool center point (TCP) dan kalibrasi, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (tool center point (TCP); kalibrasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai tool center point (TCP) dan kalibrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tool center point (TCP) dan kalibrasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tool center point (TCP) dan kalibrasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai tool center point (TCP) dan kalibrasi yang memuat tool center point (TCP): diketahui dan ditanyakan ditulis lebih dulu, pakem trayektori titik-ke-titik lawan linier dan sirkular diterapkan pada tool center point (TCP) dan kalibrasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tool center point (TCP) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tool center point (TCP) dan kalibrasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai tool center point (TCP) dan kalibrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar tool center point (TCP) dan kalibrasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model tool center point (TCP) dan kalibrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar tool center point (TCP) dan kalibrasi" sebagai bekal masuk; tanpa bekal itu, tool center point (TCP) dan kalibrasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model tool center point (TCP) dan kalibrasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tool center point (TCP) dan kalibrasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gripper mekanik, vakum, dan magnetik untuk benda berbeda); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model tool center point (TCP) dan kalibrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tool center point (TCP) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok kegagalan model tool center point (TCP) pada subbab ini</li>
-    <li>Pokok kalibrasi pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tool center point (TCP) dan kalibrasi dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — derajat kebebasan sama dengan jumlah sendi penggerak. Unsur istilah yang menyusunnya (tool center point (TCP); kalibrasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai tool center point (TCP) dan kalibrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tool center point (TCP) dan kalibrasi bertumpu pada pakem kelompok ini: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tool center point (TCP) dan kalibrasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai tool center point (TCP) dan kalibrasi diambil kasus yang memuat tool center point (TCP), lalu tool center point (TCP) dan kalibrasi dikerjakan mengikuti pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tool center point (TCP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tool center point (TCP) dan kalibrasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai tool center point (TCP) dan kalibrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan tool center point (TCP) dan kalibrasi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai tool center point (TCP) dan kalibrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan tool center point (TCP) dan kalibrasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, tool center point (TCP) dan kalibrasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai tool center point (TCP) dan kalibrasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai tool center point (TCP) dan kalibrasi dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai tool center point (TCP) dan kalibrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tool center point (TCP) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai tool center point (TCP) dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok kalibrasi pada subbab ini</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dimensi hitung terkait: ISO 10218 mengatur keselamatan robot dan sel robotik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tool center point (TCP) dan kalibrasi dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Unsur istilah yang menyusunnya (tool center point (TCP); kalibrasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai tool center point (TCP) dan kalibrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tool center point (TCP) dan kalibrasi bertumpu pada pakem kelompok ini: derajat kebebasan sama dengan jumlah sendi penggerak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tool center point (TCP) dan kalibrasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai tool center point (TCP) dan kalibrasi diambil kasus yang memuat tool center point (TCP), lalu tool center point (TCP) dan kalibrasi dikerjakan mengikuti pakem trayektori titik-ke-titik lawan linier dan sirkular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tool center point (TCP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tool center point (TCP) dan kalibrasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model tool center point (TCP) dan kalibrasi") dan subbab berikutnya ("Pertanyaan terbuka terkait tool center point (TCP) dan kalibrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model tool center point (TCP) dan kalibrasi" sebagai bekal masuk; tanpa bekal itu, tool center point (TCP) dan kalibrasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait tool center point (TCP) dan kalibrasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai tool center point (TCP) dan kalibrasi dengan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada tool center point (TCP) dan kalibrasi, kekeliruan khas pembaca adalah tertukar antara tool center point (TCP) dan kalibrasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait tool center point (TCP) dan kalibrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tool center point (TCP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait tool center point (TCP) dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok kalibrasi pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tool center point (TCP) dan kalibrasi dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — kinematika invers dapat bercabang banyak solusi. Istilah penyusunnya — tool center point (TCP); kalibrasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tool center point (TCP) dan kalibrasi bertumpu pada pakem kelompok ini: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tool center point (TCP) dan kalibrasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai tool center point (TCP) dan kalibrasi diambil kasus yang memuat tool center point (TCP), lalu tool center point (TCP) dan kalibrasi dikerjakan mengikuti pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tool center point (TCP) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tool center point (TCP) dan kalibrasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai tool center point (TCP) dan kalibrasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan tool center point (TCP) dan kalibrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai tool center point (TCP) dan kalibrasi" sebagai bekal masuk; tanpa bekal itu, tool center point (TCP) dan kalibrasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan tool center point (TCP) dan kalibrasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai tool center point (TCP) dan kalibrasi dengan pakem derajat kebebasan sama dengan jumlah sendi penggerak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan tool center point (TCP) dan kalibrasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tool center point (TCP) dan kalibrasi secara tepat dalam rangkaian bukti dan data mengenai tool center point (TCP) dan kalibrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tool center point (TCP) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan tool center point (TCP) dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi</li>
-    <li>Pokok kalibrasi pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; dimensi hitung terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tool center point (TCP) dan kalibrasi sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Unsur istilah yang menyusunnya (tool center point (TCP); kalibrasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai tool center point (TCP) dan kalibrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tool center point (TCP) dan kalibrasi diringkas oleh pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tool center point (TCP) dan kalibrasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tool center point (TCP) dari awal sampai akhir: rumusan soal, penerapan pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi pada tool center point (TCP) dan kalibrasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tool center point (TCP) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tool center point (TCP) dan kalibrasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai tool center point (TCP) dan kalibrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait tool center point (TCP) dan kalibrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait tool center point (TCP) dan kalibrasi" sebagai bekal masuk; tanpa bekal itu, tool center point (TCP) dan kalibrasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai tool center point (TCP) dan kalibrasi untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada quick-change". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tool center point (TCP) dan kalibrasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tool center point (TCP) dan kalibrasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai tool center point (TCP) dan kalibrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Besaran dan hubungan kunci pada quick-change</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian quick-change dan kedudukannya dalam bab ini; Pertanyaan terbuka terkait quick-change; Sejarah singkat pemahaman tentang quick-change; Teknik pengukuran yang terkait dengan quick-change. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada quick-change sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian quick-change dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian besaran dan hubungan kunci pada quick-change. Pada akhir subbab, pembaca sanggup membedakan quick-change dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada quick-change.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian quick-change dalam besaran dan hubungan kunci pada quick-change</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: kinematika invers dapat bercabang banyak solusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quick-change sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: derajat kebebasan sama dengan jumlah sendi penggerak. Pembaca dikenalkan pada kosakata pokoknya — quick-change — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada quick-change, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quick-change diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quick-change pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quick-change dari awal sampai akhir: rumusan soal, penerapan pakem ISO 10218 mengatur keselamatan robot dan sel robotik pada quick-change, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quick-change yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quick-change dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada quick-change. Ruang subbab berikutnya ("Pertanyaan terbuka terkait quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, quick-change meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada quick-change. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quick-change sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait quick-change</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian besaran dan hubungan kunci pada quick-change. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quick-change dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait quick-change dalam besaran dan hubungan kunci pada quick-change</li>
-    <li>Kerangka: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quick-change sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Pembaca dikenalkan pada kosakata pokoknya — quick-change — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada quick-change, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quick-change diringkas oleh pakem kelompok berikut: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quick-change pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quick-change dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada quick-change, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quick-change yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quick-change dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada quick-change dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian quick-change dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian quick-change dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quick-change sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang quick-change</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian besaran dan hubungan kunci pada quick-change. Pada akhir subbab, pembaca sanggup membedakan quick-change dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada quick-change.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang quick-change dalam besaran dan hubungan kunci pada quick-change</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quick-change sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: trayektori titik-ke-titik lawan linier dan sirkular. Unsur istilah yang menyusunnya (quick-change) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada quick-change umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quick-change diringkas oleh pakem kelompok berikut: singularitas membuat kecepatan sendi melonjak tak terkendali. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quick-change pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quick-change dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada quick-change, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quick-change yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quick-change dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada quick-change. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait quick-change") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quick-change sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan quick-change</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian besaran dan hubungan kunci pada quick-change. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quick-change tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan quick-change dalam besaran dan hubungan kunci pada quick-change</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; kerangka kerja terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quick-change, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: gripper mekanik, vakum, dan magnetik untuk benda berbeda. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan sama dengan jumlah sendi penggerak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quick-change.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quick-change, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada quick-change yang memuat quick-change: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi diterapkan pada quick-change baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quick-change diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quick-change, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada quick-change. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang quick-change") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam quick-change", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada quick-change ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan sama dengan jumlah sendi penggerak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam quick-change</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quick-change secara tepat dalam rangkaian besaran dan hubungan kunci pada quick-change. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quick-change tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam quick-change dalam besaran dan hubungan kunci pada quick-change</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quick-change sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: singularitas membuat kecepatan sendi melonjak tak terkendali. Istilah penyusunnya — quick-change — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada quick-change. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quick-change diringkas oleh pakem kelompok berikut: trayektori titik-ke-titik lawan linier dan sirkular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quick-change pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quick-change dari awal sampai akhir: rumusan soal, penerapan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda pada quick-change, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quick-change yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quick-change dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada quick-change. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan quick-change") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan quick-change" sebagai bekal masuk; tanpa bekal itu, quick-change kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada quick-change untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi". Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quick-change sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 24: Sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi" (Bidang Teknik Mesin, cabang Kontrol Mekatronika dan Robotika, kelompok Robotika dan Sistem Robot Cerdas). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; dimensi hitung terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan sama dengan jumlah sendi penggerak diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem trayektori titik-ke-titik lawan linier dan sirkular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ISO 10218 mengatur keselamatan robot dan sel robotik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; kerangka kerja terkait: parameter Denavit-Hartenberg: a, alfa, d, theta per sendi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kontrol Mekatronika dan Robotika, pokok ini bertumpu pada pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kinematika invers dapat bercabang banyak solusi; dimensi hitung terkait: trayektori titik-ke-titik lawan linier dan sirkular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Robotika dan Sistem Robot Cerdas — repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: ISO 10218 mengatur keselamatan robot dan sel robotik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem parameter Denavit-Hartenberg: a, alfa, d, theta per sendi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kontrol Mekatronika dan Robotika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dengan pakem gripper mekanik, vakum, dan magnetik untuk benda berbeda; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ISO 10218 mengatur keselamatan robot dan sel robotik; kerangka kerja terkait: derajat kebebasan sama dengan jumlah sendi penggerak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: ISO 10218 mengatur keselamatan robot dan sel robotik. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem trayektori titik-ke-titik lawan linier dan sirkular pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem kinematika invers dapat bercabang banyak solusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: gripper mekanik, vakum, dan magnetik untuk benda berbeda; kerangka kerja terkait: singularitas membuat kecepatan sendi melonjak tak terkendali</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Robotika dan Sistem Robot Cerdas: repeatability robot industri ±0,02-0,1 mm; berbeda dari akurasi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: ISO 10218 mengatur keselamatan robot dan sel robotik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem singularitas membuat kecepatan sendi melonjak tak terkendali pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: robot di Lantai Pabrik: End-Effector, Sel Robot, dan Integrasi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Robotika dan Sistem Robot Cerdas. Kedudukan subbab ini pada cabang Kontrol Mekatronika dan Robotika ditopang oleh pakem trayektori titik-ke-titik lawan linier dan sirkular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+
+<ul>
+  <li><strong>[S1]</strong> ISO 10218-1:2011 / ISO 10218-1:2025 — *Robots and robotic devices — Safety requirements for industrial robots — Part 1: Robots*. International Organization for Standardization.</li>
+  <li><strong>[S2]</strong> ISO 10218-2:2011 / ISO 10218-2:2025 — *Robots and robotic devices — Safety requirements for industrial robots — Part 2: Robot systems and integration*. International Organization for Standardization.</li>
+  <li><strong>[S3]</strong> ISO/TS 15066:2016 — *Robots and robotic devices — Collaborative robots*. International Organization for Standardization.</li>
+  <li><strong>[S4]</strong> ISO 9409-1:2004 — *Manipulating industrial robots — Mechanical interfaces — Part 1: Plates*. International Organization for Standardization.</li>
+  <li><strong>[S5]</strong> ISO 9283:1998 — *Manipulating industrial robots — Performance criteria and related test methods*. International Organization for Standardization.</li>
+  <li><strong>[S6]</strong> ISO 13855:2010 / ISO 13855:2024 — *Safety of machinery — Positioning of safeguards with respect to the approach speeds of parts of the human body*. International Organization for Standardization.</li>
+  <li><strong>[S7]</strong> ISO 13849-1:2023 — *Safety of machinery — Safety-related parts of control systems — Part 1: General principles for design*. International Organization for Standardization.</li>
+  <li><strong>[S8]</strong> Craig, J. J. (2018). *Introduction to Robotics: Mechanics and Control* (4th ed.). Pearson.</li>
+  <li><strong>[S9]</strong> Siciliano, B., Sciavicco, L., Villani, L., & Oriolo, G. (2009). *Robotics: Modelling, Planning and Control*. Springer.</li>
+  <li><strong>[S10]</strong> Hesse, S., & Monkman, G. (2007). *Robot Grippers*. Wiley-VCH.</li>
+  <li><strong>[S11]</strong> Nof, S. Y. (Ed.). (1999). *Handbook of Industrial Robotics* (2nd ed.). Wiley.</li>
+  <li><strong>[S12]</strong> RoboDK (2024). *RoboDK Documentation: Robot Calibration, TCP Definition, and Offline Programming*.</li>
+</ul>
