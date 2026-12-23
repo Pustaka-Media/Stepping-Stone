@@ -9,6 +9,7 @@
 <li>Ashby, M. F. (2017). <em>Materials Selection in Mechanical Design</em> (Ed. 5). Butterworth-Heinemann.</li>
 <li>Budynas, R. G., &amp; Nisbett, J. K. (2020). <em>Shigley's Mechanical Engineering Design</em> (Ed. 11). McGraw-Hill.</li>
 <li>Dieter, G. E., &amp; Schmidt, L. C. (2013). <em>Engineering Design</em> (Ed. 5). McGraw-Hill.</li>
+<li>Ulrich, K. T., Eppinger, S. D., &amp; Yang, M. C. (2020). <em>Product Design and Development</em> (Ed. 7). McGraw-Hill.</li>
 </ul>
 
 <h2>Daftar Bab Buku 63</h2>
@@ -447,7 +448,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Familias/Keluarga Material untuk Komponen Panas, Aus, dan Lingkungan Basah Sekilas</h2></summary>
+<summary><h2>Bab 7: Keluarga Material untuk Komponen Panas, Aus, dan Lingkungan Basah Sekilas</h2></summary>
 <p><strong>Catatan:</strong> Mempersempit kandidat material ketika komponen tidak hanya menahan beban mekanis, tetapi juga suhu tinggi, gesekan aus, atau cairan korosif.</p>
   <details>
   <summary><h3>A. Pilihan kelas material untuk suhu operasi tinggi</h3></summary>
@@ -967,7 +968,7 @@
   </details>
   <details>
   <summary><h3>C. Meminimalkan sisa potongan (nesting/yield) dari ukuran lembaran baku</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari ukuran lembaran pelat standar (misal 1.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Menyadari ukuran lembaran pelat standar (misal 1.220 × 2.440 mm) memengaruhi biaya bahan terbuang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyadari ukuran lembaran pelat standar (misal 1.220 × 2.440 mm) memengaruhi biaya bahan terbuang.</p>
   <h4>Poin bahasan</h4><p>Efisiensi bahan = luas produk / luas lembaran dibeli.</p>
