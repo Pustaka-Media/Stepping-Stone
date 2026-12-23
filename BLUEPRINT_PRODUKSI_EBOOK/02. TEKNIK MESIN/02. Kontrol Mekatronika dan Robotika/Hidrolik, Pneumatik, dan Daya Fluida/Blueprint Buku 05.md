@@ -11,9 +11,9 @@
 <p><strong>Catatan:</strong> Menempatkan katup arah, tekanan, dan aliran dalam arsitektur kendali daya fluida industri tanpa mengulang tata cara pembacaan simbol ISO 1219 dari Buku 02.</p>
   <details>
   <summary><h3>A. Peran katup sebagai pengatur energi fluida: arah, tekanan, dan debit</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional peran katup sebagai pengatur energi fluida: arah, tekanan, dan debit.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Tiga sumbu kendali energi hidrolik (jalur aliran, batas tekanan, laju alir) dan relasinya dengan pompa serta aktuator.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa peran katup sebagai pengatur energi fluida: arah, tekanan, dan debit sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Peran katup sebagai pengatur energi fluida: arah, tekanan, dan debit dan mengevaluasi aspek kunci: Tiga sumbu kendali energi hidrolik (jalur aliran, batas tekanan, laju alir) dan relasinya dengan pompa serta aktuator.</p>
   <h4>Poin bahasan</h4><p>Tiga sumbu kendali energi hidrolik (jalur aliran, batas tekanan, laju alir) dan relasinya dengan pompa serta aktuator.</p>
   <h4>Definisi &amp; notasi</h4><p>Daya hidrolik $P = \Delta p \cdot Q$; kelas DCV, PCV, FCV; efisiensi volumetrik $\eta_v$ dan hidromekanis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung daya hidrolik yang dikelola katup pada $\Delta p = 160$ bar dan $Q = 40$ L/min: $P = (160\times 10^5)(40/60000) = 10.67$ kW [S4].</p>
@@ -24,9 +24,9 @@
   </details>
   <details>
   <summary><h3>B. Anatomi dasar katup: spool, poppet, peluru, dan elemen penggeser</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional anatomi dasar katup: spool, poppet, peluru, dan elemen penggeser.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbandingan geometri penutup (spool silindris, poppet kerucut, bola, dan pelat putar) terhadap kebocoran dan gaya aktuasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa anatomi dasar katup: spool, poppet, peluru, dan elemen penggeser sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Anatomi dasar katup: spool, poppet, peluru, dan elemen penggeser dan mengevaluasi aspek kunci: Perbandingan geometri penutup (spool silindris, poppet kerucut, bola, dan pelat putar) terhadap kebocoran dan gaya aktuasi.</p>
   <h4>Poin bahasan</h4><p>Perbandingan geometri penutup (spool silindris, poppet kerucut, bola, dan pelat putar) terhadap kebocoran dan gaya aktuasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Celah radial $c$; sudut dudukan poppet $\alpha$; overlap (positive, zero, negative); seat leakage vs annular leakage.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kebocoran annular konsentris $Q_l = \pi d c^3 \Delta p / (12 \mu L)$: pada $d=16$ mm, $c=5$ &mu;m, $L=12$ mm, $\Delta p=160$ bar, $Q_l = 0.0010$ L/min [S4].</p>
@@ -37,9 +37,9 @@
   </details>
   <details>
   <summary><h3>C. Prinsip kehilangan tekanan dan persamaan orifice pada katup</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional prinsip kehilangan tekanan dan persamaan orifice pada katup.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Penurunan persamaan aliran turbulen melewati celah throttling katup dan faktor koefisien debit $C_d$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa prinsip kehilangan tekanan dan persamaan orifice pada katup sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Prinsip kehilangan tekanan dan persamaan orifice pada katup dan mengevaluasi aspek kunci: Penurunan persamaan aliran turbulen melewati celah throttling katup dan faktor koefisien debit $C_d$.</p>
   <h4>Poin bahasan</h4><p>Penurunan persamaan aliran turbulen melewati celah throttling katup dan faktor koefisien debit $C_d$.</p>
   <h4>Definisi &amp; notasi</h4><p>Debit $Q$, koefisien debit $C_d$, luas orifice $A$, beda tekanan $\Delta p$, massa jenis $\rho$, bilangan Reynolds $Re$.</p>
   <h4>Rumus &amp; prosedur</h4><p>$Q = C_d A \sqrt{2\Delta p/\rho}$; untuk orifice $d=4$ mm ($A=12{,}57$ mm&sup2;), $\Delta p=10$ bar, $C_d=0{,}62$, $\rho=870$ kg/m&sup3; diperoleh $Q = 22.41$ L/min [S4][S6].</p>
@@ -50,9 +50,9 @@
   </details>
   <details>
   <summary><h3>D. Koefisien aliran $K_v$, $C_v$, dan kurva $\Delta p$–$Q$ pabrikan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional koefisien aliran $k_v$, $c_v$, dan kurva $\delta p$–$q$ pabrikan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Konversi satuan $K_v$ (metrik, m&sup3;/h pada 1 bar air) dan $C_v$ (US gpm pada 1 psi air) untuk pemilihan ukuran katup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa koefisien aliran $k_v$, $c_v$, dan kurva $\delta p$–$q$ pabrikan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Koefisien aliran $K_v$, $C_v$, dan kurva $\Delta p$–$Q$ pabrikan dan mengevaluasi aspek kunci: Konversi satuan $K_v$ (metrik, m&sup3;/h pada 1 bar air) dan $C_v$ (US gpm pada 1 psi air) untuk pemilihan ukuran katup.</p>
   <h4>Poin bahasan</h4><p>Konversi satuan $K_v$ (metrik, m&sup3;/h pada 1 bar air) dan $C_v$ (US gpm pada 1 psi air) untuk pemilihan ukuran katup.</p>
   <h4>Definisi &amp; notasi</h4><p>SG (specific gravity = 0,87 untuk ISO VG 46); $K_v = Q_{m^3/h}\sqrt{SG/\Delta p_{bar}}$; hubungan $C_v \approx 1{,}156 K_v$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $Q=30$ L/min dan $\Delta p=2{,}5$ bar dengan $SG=0{,}87$: $K_v = (30\times 0{,}06)\sqrt{0{,}87/2{,}5} = 1.062$ m&sup3;/h [S7].</p>
@@ -63,9 +63,9 @@
   </details>
   <details>
   <summary><h3>E. Standar antarmuka pemasangan dan keselamatan katup dalam seri</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional standar antarmuka pemasangan dan keselamatan katup dalam seri.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Peta singkat penerapan ISO 4401:2005 (DCV), ISO 5781:2016 (PCV/FCV/check), dan ISO 4413:1998 (keselamatan sistem).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa standar antarmuka pemasangan dan keselamatan katup dalam seri sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Standar antarmuka pemasangan dan keselamatan katup dalam seri dan mengevaluasi aspek kunci: Peta singkat penerapan ISO 4401:2005 (DCV), ISO 5781:2016 (PCV/FCV/check), dan ISO 4413:1998 (keselamatan sistem).</p>
   <h4>Poin bahasan</h4><p>Peta singkat penerapan ISO 4401:2005 (DCV), ISO 5781:2016 (PCV/FCV/check), dan ISO 4413:1998 (keselamatan sistem).</p>
   <h4>Definisi &amp; notasi</h4><p>Subplate/manifold; kerataan $0{,}01$ mm per 100 mm; kekasaran $R_a \le 0{,}8\,\mu$m; port P, T, A, B, X, Y, L.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi kesesuaian permukaan pasang: ukur kerataan dengan straightedge/dial indicator, cek kekerasan permukaan dan kelas baut ISO 898-1, lalu konfirmasi ukuran NG [S1][S2][S3].</p>
@@ -81,9 +81,9 @@
 <p><strong>Catatan:</strong> Membedah konfigurasi jalur dan posisi katup arah konvensional dari 2/2 hingga 4/3, termasuk karakteristik transisi spool.</p>
   <details>
   <summary><h3>A. Katup 2/2 dan 3/2: konstruksi, posisi normal, dan aplikasi sirkuit</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional katup 2/2 dan 3/2: konstruksi, posisi normal, dan aplikasi sirkuit.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Fungsi isolasi on/off (2/2) dan pemilihan/venting (3/2) pada silinder kerja tunggal dan sirkuit pilot.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa katup 2/2 dan 3/2: konstruksi, posisi normal, dan aplikasi sirkuit sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Katup 2/2 dan 3/2: konstruksi, posisi normal, dan aplikasi sirkuit dan mengevaluasi aspek kunci: Fungsi isolasi on/off (2/2) dan pemilihan/venting (3/2) pada silinder kerja tunggal dan sirkuit pilot.</p>
   <h4>Poin bahasan</h4><p>Fungsi isolasi on/off (2/2) dan pemilihan/venting (3/2) pada silinder kerja tunggal dan sirkuit pilot.</p>
   <h4>Definisi &amp; notasi</h4><p>Normally Closed (NC), Normally Open (NO); port P (1), A (2), T (3); rating tekanan kerja maksimum.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penentuan posisi gagal-aman (fail-safe): petakan kebutuhan pelepasan tekanan aktuator saat daya hilang, lalu pilih NC atau NO berdasarkan kondisi pegas kembali [S4][S5].</p>
@@ -94,9 +94,9 @@
   </details>
   <details>
   <summary><h3>B. Katup 4/2 dan 4/3: jalur daya ke aktuator kerja ganda</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional katup 4/2 dan 4/3: jalur daya ke aktuator kerja ganda.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pembalikan arah aliran P&rarr;A/B&rarr;T dan P&rarr;B/A&rarr;T serta peran posisi tengah netral pada katup 4/3.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa katup 4/2 dan 4/3: jalur daya ke aktuator kerja ganda sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Katup 4/2 dan 4/3: jalur daya ke aktuator kerja ganda dan mengevaluasi aspek kunci: Pembalikan arah aliran P&rarr;A/B&rarr;T dan P&rarr;B/A&rarr;T serta peran posisi tengah netral pada katup 4/3.</p>
   <h4>Poin bahasan</h4><p>Pembalikan arah aliran P&rarr;A/B&rarr;T dan P&rarr;B/A&rarr;T serta peran posisi tengah netral pada katup 4/3.</p>
   <h4>Definisi &amp; notasi</h4><p>Spool land, undercut, chamber P/T/A/B; tekanan balik maksimum pada port T ($p_{T,\max}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi kecepatan silinder dua arah: $v_{ext}=Q/A_p$ dan $v_{ret}=Q/(A_p-A_r)$, pastikan aliran balik $Q_{ret}=v_{ret}A_p$ tidak melampaui kapasitas port T katup [S4].</p>
@@ -107,9 +107,9 @@
   </details>
   <details>
   <summary><h3>C. Variasi posisi tengah katup 4/3: closed, open, tandem, dan float</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional variasi posisi tengah katup 4/3: closed, open, tandem, dan float.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Analisis hidrolik empat pola tengah populer serta dampaknya terhadap panas, tekanan pompa, dan kestabilan beban.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa variasi posisi tengah katup 4/3: closed, open, tandem, dan float sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Variasi posisi tengah katup 4/3: closed, open, tandem, dan float dan mengevaluasi aspek kunci: Analisis hidrolik empat pola tengah populer serta dampaknya terhadap panas, tekanan pompa, dan kestabilan beban.</p>
   <h4>Poin bahasan</h4><p>Analisis hidrolik empat pola tengah populer serta dampaknya terhadap panas, tekanan pompa, dan kestabilan beban.</p>
   <h4>Definisi &amp; notasi</h4><p>All-ports-blocked (closed), open center, tandem (P&rarr;T, A/B blocked), float (A/B&rarr;T, P blocked).</p>
   <h4>Rumus &amp; prosedur</h4><p>Daya yang hilang bila pompa fixed-displacement 45 L/min tertahan pada relief 180 bar di closed center: $P = 13.50$ kW; bandingkan dengan tandem center pada $\Delta p = 4$ bar: $P = 0.30$ kW [S4].</p>
@@ -120,9 +120,9 @@
   </details>
   <details>
   <summary><h3>D. Kondisi transisi spool: positive overlap, zero overlap, dan negative overlap</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional kondisi transisi spool: positive overlap, zero overlap, dan negative overlap.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengaruh lebar land spool dibanding lebar celah port terhadap lonjakan tekanan (water hammer) dan kebocoran transien.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa kondisi transisi spool: positive overlap, zero overlap, dan negative overlap sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Kondisi transisi spool: positive overlap, zero overlap, dan negative overlap dan mengevaluasi aspek kunci: Pengaruh lebar land spool dibanding lebar celah port terhadap lonjakan tekanan (water hammer) dan kebocoran transien.</p>
   <h4>Poin bahasan</h4><p>Pengaruh lebar land spool dibanding lebar celah port terhadap lonjakan tekanan (water hammer) dan kebocoran transien.</p>
   <h4>Definisi &amp; notasi</h4><p>Overlap $\delta_o$; underlap; crossover transition open vs closed; deadband mekanis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi transisi: cocokkan waktu geser spool (tipikal 20&ndash;60 ms pada solenoid) dengan kebutuhan redaman kejut tekanan pada beban inersia [S6].</p>
@@ -133,9 +133,9 @@
   </details>
   <details>
   <summary><h3>E. Gaya balik, batasan tekanan port tangki (T), dan drainage eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional gaya balik, batasan tekanan port tangki (t), dan drainage eksternal.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Batas mekanis segel batang dorong solenoid pada port T dan kebutuhan jalur drain eksternal (Y).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa gaya balik, batasan tekanan port tangki (t), dan drainage eksternal sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Gaya balik, batasan tekanan port tangki (T), dan drainage eksternal dan mengevaluasi aspek kunci: Batas mekanis segel batang dorong solenoid pada port T dan kebutuhan jalur drain eksternal (Y).</p>
   <h4>Poin bahasan</h4><p>Batas mekanis segel batang dorong solenoid pada port T dan kebutuhan jalur drain eksternal (Y).</p>
   <h4>Definisi &amp; notasi</h4><p>Wet-pin solenoid vs dry-pin; batas tekanan port T (tipikal 160&ndash;210 bar wet-pin, lebih rendah pada versi lama); drain port Y/L.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan keputusan: bila puncak tekanan port T dapat melampaui rating pabrikan akibat aliran balik tinggi atau katup seri, wajib pasang katup check pelindung atau jalur drain terpisah [S1][S3].</p>
@@ -151,9 +151,9 @@
 <p><strong>Catatan:</strong> Membandingkan mekanisme penggerak manual, pegas, solenoid, dan pilot hidrolik beserta gaya aksial fluida yang memengaruhi perpindahan spool.</p>
   <details>
   <summary><h3>A. Aktuasi manual, mekanis (cam/roller), dan pengembalian pegas (spring return vs detent)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional aktuasi manual, mekanis (cam/roller), dan pengembalian pegas (spring return vs detent).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Karakteristik tuas tangan, tombol, roller cam, mekanisme centering pegas, dan pengunci detent pada unit kerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa aktuasi manual, mekanis (cam/roller), dan pengembalian pegas (spring return vs detent) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Aktuasi manual, mekanis (cam/roller), dan pengembalian pegas (spring return vs detent) dan mengevaluasi aspek kunci: Karakteristik tuas tangan, tombol, roller cam, mekanisme centering pegas, dan pengunci detent pada unit kerja.</p>
   <h4>Poin bahasan</h4><p>Karakteristik tuas tangan, tombol, roller cam, mekanisme centering pegas, dan pengunci detent pada unit kerja.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya aktuasi manual $F_m$; konstanta pegas $k_s$; detent notch; spring-centered vs spring-offset.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: pastikan mekanisme spring-centered kembali otomatis ke posisi aman saat operator melepas tuas; gunakan detent hanya bila proses mengizinkan operasi tanpa pengawasan [S3][S4].</p>
@@ -164,9 +164,9 @@
   </details>
   <details>
   <summary><h3>B. Solenoid AC versus DC dan karakteristik wet-pin</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional solenoid ac versus dc dan karakteristik wet-pin.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbedaan arus inrush AC, kejenuhan panas, gaya tarik awal/akhir, dan disipasi kalor oli pada desain wet-pin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa solenoid ac versus dc dan karakteristik wet-pin sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Solenoid AC versus DC dan karakteristik wet-pin dan mengevaluasi aspek kunci: Perbedaan arus inrush AC, kejenuhan panas, gaya tarik awal/akhir, dan disipasi kalor oli pada desain wet-pin.</p>
   <h4>Poin bahasan</h4><p>Perbedaan arus inrush AC, kejenuhan panas, gaya tarik awal/akhir, dan disipasi kalor oli pada desain wet-pin.</p>
   <h4>Definisi &amp; notasi</h4><p>Tegangan 24 VDC / 230 VAC; duty cycle S1 (100%); arus inrush vs holding AC; waktu tanggap $t_{on}/t_{off}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perhitungan arus DC: pada koil 24 VDC dengan daya 30 W, $I = 30/24 = 1{,}25$ A. Pada AC, spool macet mencegah penurunan arus inrush sehingga koil cepat terbakar [S4].</p>
@@ -177,9 +177,9 @@
   </details>
   <details>
   <summary><h3>C. Katup pilot-operated dua tingkat (two-stage): internal vs eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional katup pilot-operated dua tingkat (two-stage): internal vs eksternal.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Prinsip penggunaan katup solenoid kecil (NG6) untuk menggerakkan spool utama besar (NG10/NG16/NG25/NG32).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa katup pilot-operated dua tingkat (two-stage): internal vs eksternal sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Katup pilot-operated dua tingkat (two-stage): internal vs eksternal dan mengevaluasi aspek kunci: Prinsip penggunaan katup solenoid kecil (NG6) untuk menggerakkan spool utama besar (NG10/NG16/NG25/NG32).</p>
   <h4>Poin bahasan</h4><p>Prinsip penggunaan katup solenoid kecil (NG6) untuk menggerakkan spool utama besar (NG10/NG16/NG25/NG32).</p>
   <h4>Definisi &amp; notasi</h4><p>Pilot stage, main stage; tekanan pilot minimum ($p_{pilot,\min} \approx 5$–$10$ bar); port X (pilot supply) dan Y (pilot drain).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan internal vs eksternal: bila pola tengah spool adalah open/tandem/float sehingga $p_P$ dapat turun di bawah $p_{pilot,\min}$, wajib memakai pilot eksternal X [S1][S4].</p>
@@ -190,9 +190,9 @@
   </details>
   <details>
   <summary><h3>D. Gaya Bernoulli (flow force) stabil dan transien pada spool</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional gaya bernoulli (flow force) stabil dan transien pada spool.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Asal fisis gaya aksial fluida yang cenderung menutup celah metering katup dan mengganggu kerja solenoid.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa gaya bernoulli (flow force) stabil dan transien pada spool sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Gaya Bernoulli (flow force) stabil dan transien pada spool dan mengevaluasi aspek kunci: Asal fisis gaya aksial fluida yang cenderung menutup celah metering katup dan mengganggu kerja solenoid.</p>
   <h4>Poin bahasan</h4><p>Asal fisis gaya aksial fluida yang cenderung menutup celah metering katup dan mengganggu kerja solenoid.</p>
   <h4>Definisi &amp; notasi</h4><p>Sudut jet $\theta \approx 69^\circ$; gaya aliran stasioner $F_{flow} = 2 C_d A \Delta p \cos\theta$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $\Delta p = 100$ bar, $A = 12$ mm&sup2;, $C_d = 0{,}62$, $\theta = 69^\circ$: $F_{flow} = 53.33$ N [S6].</p>
@@ -203,9 +203,9 @@
   </details>
   <details>
   <summary><h3>E. Stiction, hydraulic lock, dan alur penyeimbang (balance grooves)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional stiction, hydraulic lock, dan alur penyeimbang (balance grooves).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Fenomena penguncian radial spool akibat ketidaksejajaran geometris (taper) dan peran alur keliling penyeimbang tekanan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa stiction, hydraulic lock, dan alur penyeimbang (balance grooves) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Stiction, hydraulic lock, dan alur penyeimbang (balance grooves) dan mengevaluasi aspek kunci: Fenomena penguncian radial spool akibat ketidaksejajaran geometris (taper) dan peran alur keliling penyeimbang tekanan.</p>
   <h4>Poin bahasan</h4><p>Fenomena penguncian radial spool akibat ketidaksejajaran geometris (taper) dan peran alur keliling penyeimbang tekanan.</p>
   <h4>Definisi &amp; notasi</h4><p>Gaya gesek diam (hydraulic lock); tapered spool; alur melingkar (circumferential relief grooves).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pencegahan: gunakan 2&ndash;4 alur penyeimbang pada land panjang dan jaga kebersihan fluida sesuai target ISO 4406 agar partikel silika tidak mengganjal celah 3&ndash;8 &mu;m [S4][S6].</p>
@@ -221,9 +221,9 @@
 <p><strong>Catatan:</strong> Menerapkan standar mounting ISO 4401:2005, membaca kurva batas daya switching, dan menentukan ukuran nominal (NG/CETOP) yang tepat.</p>
   <details>
   <summary><h3>A. Geometri permukaan pasang ISO 4401:2005 (NG6, NG10, NG16, NG25, NG32)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional geometri permukaan pasang iso 4401:2005 (ng6, ng10, ng16, ng25, ng32).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Kode identifikasi ukuran 02, 03, 05, 07, 08, 10 beserta diameter port maksimum dan toleransi kerataan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa geometri permukaan pasang iso 4401:2005 (ng6, ng10, ng16, ng25, ng32) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Geometri permukaan pasang ISO 4401:2005 (NG6, NG10, NG16, NG25, NG32) dan mengevaluasi aspek kunci: Kode identifikasi ukuran 02, 03, 05, 07, 08, 10 beserta diameter port maksimum dan toleransi kerataan.</p>
   <h4>Poin bahasan</h4><p>Kode identifikasi ukuran 02, 03, 05, 07, 08, 10 beserta diameter port maksimum dan toleransi kerataan.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 4401-03 (NG6 / D03), ISO 4401-05 (NG10 / D05), 07 (NG16), 08 (NG25), 10 (NG32); $R_a \le 0{,}8\,\mu$m; flatness $0{,}01$ mm/100 mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tabel pemeriksaan cepat diameter port maksimum ISO 4401:2005: kode 02 = 4,5 mm; 03 = 7,5 mm; 05 = 11,2 mm; 07 = 17,5 mm; 08 = 25 mm; 10 = 32 mm [S1].</p>
@@ -234,9 +234,9 @@
   </details>
   <details>
   <summary><h3>B. Membaca operating envelope (performance limits) katup solenoid</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional membaca operating envelope (performance limits) katup solenoid.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Interpretasi grafik batas $p$ vs $Q$ yang diizinkan agar spool tetap mampu bergeser dan kembali dengan pegas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa membaca operating envelope (performance limits) katup solenoid sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Membaca operating envelope (performance limits) katup solenoid dan mengevaluasi aspek kunci: Interpretasi grafik batas $p$ vs $Q$ yang diizinkan agar spool tetap mampu bergeser dan kembali dengan pegas.</p>
   <h4>Poin bahasan</h4><p>Interpretasi grafik batas $p$ vs $Q$ yang diizinkan agar spool tetap mampu bergeser dan kembali dengan pegas.</p>
   <h4>Definisi &amp; notasi</h4><p>Operating limit curve; kode simbol spool (mis. E, G, H, J); daya switching maksimum.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi envelope: plot titik operasi $(Q_{maks}, p_{maks})$ pada kurva katalog sesuai tipe spool spesifik dan suhu oli 40&ndash;50 &deg;C, lalu pastikan titik berada di bawah batas aman [S4].</p>
@@ -247,9 +247,9 @@
   </details>
   <details>
   <summary><h3>C. Pemilihan ukuran katup berdasarkan kecepatan aliran dan batas rugi tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pemilihan ukuran katup berdasarkan kecepatan aliran dan batas rugi tekanan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pendekatan perhitungan kecepatan fluida di port katup dan alokasi $\Delta p$ maksimum per komponen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pemilihan ukuran katup berdasarkan kecepatan aliran dan batas rugi tekanan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pemilihan ukuran katup berdasarkan kecepatan aliran dan batas rugi tekanan dan mengevaluasi aspek kunci: Pendekatan perhitungan kecepatan fluida di port katup dan alokasi $\Delta p$ maksimum per komponen.</p>
   <h4>Poin bahasan</h4><p>Pendekatan perhitungan kecepatan fluida di port katup dan alokasi $\Delta p$ maksimum per komponen.</p>
   <h4>Definisi &amp; notasi</h4><p>Kecepatan aliran $v = Q/A$; batas panduan saluran kerja 3&ndash;6 m/s; rugi tekanan target $\Delta p \le 3$–$5$ bar per lintasan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $Q=30$ L/min ($5\times 10^{-4}$ m&sup3;/s) melalui port diameter $d=7{,}5$ mm ($A=44{,}2$ mm&sup2;): $v = 11{,}3$ m/s (cukup tinggi, sehingga NG6 untuk 60 L/min menghasilkan $\Delta p$ signifikan) [S1][S4].</p>
@@ -260,9 +260,9 @@
   </details>
   <details>
   <summary><h3>D. Konfigurasi sandwich / stack modular di atas dudukan ISO 4401</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional konfigurasi sandwich / stack modular di atas dudukan iso 4401.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Konsep susunan vertikal katup pengatur tekanan/aliran modular di antara subplate dan katup arah ISO 4401.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa konfigurasi sandwich / stack modular di atas dudukan iso 4401 sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Konfigurasi sandwich / stack modular di atas dudukan ISO 4401 dan mengevaluasi aspek kunci: Konsep susunan vertikal katup pengatur tekanan/aliran modular di antara subplate dan katup arah ISO 4401.</p>
   <h4>Poin bahasan</h4><p>Konsep susunan vertikal katup pengatur tekanan/aliran modular di antara subplate dan katup arah ISO 4401.</p>
   <h4>Definisi &amp; notasi</h4><p>Sandwich plate; tie-bolt panjang; urutan tumpukan (check &rarr; throttle &rarr; reducing &rarr; DCV).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur urutan tumpukan aman: letakkan komponen yang harus merespons beban sedekat mungkin dengan aktuator (mis. pilot-operated check di bawah DCV) dan verifikasi panjang ulir baut sesuai spesifikasi torsi [S1][S2].</p>
@@ -273,9 +273,9 @@
   </details>
   <details>
   <summary><h3>E. Torsi pengencangan baut, pemilihan O-ring, dan pencegahan kebocoran eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional torsi pengencangan baut, pemilihan o-ring, dan pencegahan kebocoran eksternal.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengaruh kekencangan baut mounting yang tidak merata terhadap distorsi badan katup dan kemacetan spool.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa torsi pengencangan baut, pemilihan o-ring, dan pencegahan kebocoran eksternal sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Torsi pengencangan baut, pemilihan O-ring, dan pencegahan kebocoran eksternal dan mengevaluasi aspek kunci: Pengaruh kekencangan baut mounting yang tidak merata terhadap distorsi badan katup dan kemacetan spool.</p>
   <h4>Poin bahasan</h4><p>Pengaruh kekencangan baut mounting yang tidak merata terhadap distorsi badan katup dan kemacetan spool.</p>
   <h4>Definisi &amp; notasi</h4><p>Torsi pengencangan $M_t$; pola silang (cross-pattern); O-ring NBR/FKM Shore 90; extrusion gap.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemasangan: bersihkan port, lumasi O-ring tipis dengan fluida sistem, kencangkan baut secara bertahap dengan pola silang menggunakan kunci torsi terkalibrasi sesuai lembar data pabrikan [S1][S3].</p>
@@ -286,9 +286,9 @@
   </details>
   <details>
   <summary><h3>F. Studi kasus ringkas: pemilihan katup arah untuk unit press hidrolik 25 ton</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional studi kasus ringkas: pemilihan katup arah untuk unit press hidrolik 25 ton.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Contoh terintegrasi dari kebutuhan gaya/kecepatan press ke spesifikasi katup arah 4/3, pola tengah, dan ukuran NG.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa studi kasus ringkas: pemilihan katup arah untuk unit press hidrolik 25 ton sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Studi kasus ringkas: pemilihan katup arah untuk unit press hidrolik 25 ton dan mengevaluasi aspek kunci: Contoh terintegrasi dari kebutuhan gaya/kecepatan press ke spesifikasi katup arah 4/3, pola tengah, dan ukuran NG.</p>
   <h4>Poin bahasan</h4><p>Contoh terintegrasi dari kebutuhan gaya/kecepatan press ke spesifikasi katup arah 4/3, pola tengah, dan ukuran NG.</p>
   <h4>Definisi &amp; notasi</h4><p>Debit pompa, rasio area silinder, arus balik puncak, margin tekanan kerja.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi: pastikan aliran balik retraksi $Q_{ret}$ masuk dalam kurva operating limit katup terpilih dan pola tengah meminimalkan pemanasan saat idle [S1][S4].</p>
@@ -304,9 +304,9 @@
 <p><strong>Catatan:</strong> Membahas fungsi pengaman utama sistem hidrolik: katup relief kerja langsung (direct-acting) dan kerja pilot (pilot-operated).</p>
   <details>
   <summary><h3>A. Fungsi relief valve sebagai katup pengaman tekanan maksimum sistem</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional fungsi relief valve sebagai katup pengaman tekanan maksimum sistem.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Posisi wajib di antara pompa dan aktuator, batas cracking pressure, dan perlindungan terhadap overpressure.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa fungsi relief valve sebagai katup pengaman tekanan maksimum sistem sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Fungsi relief valve sebagai katup pengaman tekanan maksimum sistem dan mengevaluasi aspek kunci: Posisi wajib di antara pompa dan aktuator, batas cracking pressure, dan perlindungan terhadap overpressure.</p>
   <h4>Poin bahasan</h4><p>Posisi wajib di antara pompa dan aktuator, batas cracking pressure, dan perlindungan terhadap overpressure.</p>
   <h4>Definisi &amp; notasi</h4><p>Cracking pressure $p_{cr}$; full-flow pressure $p_{set}$; override pressure $\Delta p_{ov} = p_{set} - p_{cr}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Margin penyetelan standar: atur $p_{set}$ sebesar 10&ndash;15% di atas tekanan kerja maksimum aktuator agar katup tidak membuka prematur selama operasi normal [S3][S4].</p>
@@ -317,9 +317,9 @@
   </details>
   <details>
   <summary><h3>B. Relief valve direct-acting: gaya pegas, luas efektif, dan override tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional relief valve direct-acting: gaya pegas, luas efektif, dan override tinggi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Keseimbangan gaya hidrostatik $p A$ terhadap gaya pegas $k(x_0 + x)$ serta alasan direct-acting memiliki kurva $p$–$Q$ curam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa relief valve direct-acting: gaya pegas, luas efektif, dan override tinggi sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Relief valve direct-acting: gaya pegas, luas efektif, dan override tinggi dan mengevaluasi aspek kunci: Keseimbangan gaya hidrostatik $p A$ terhadap gaya pegas $k(x_0 + x)$ serta alasan direct-acting memiliki kurva $p$–$Q$ curam.</p>
   <h4>Poin bahasan</h4><p>Keseimbangan gaya hidrostatik $p A$ terhadap gaya pegas $k(x_0 + x)$ serta alasan direct-acting memiliki kurva $p$–$Q$ curam.</p>
   <h4>Definisi &amp; notasi</h4><p>Konstanta pegas $k$; pratekan $x_0$; langkah angkat $x$; hysteresis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dari $p A = k(x_0 + x)$, kenaikan bukaan $x$ otomatis menaikkan tekanan: pada $A=50$ mm&sup2; dan $k=120$ N/mm, langkah 1,5 mm menambah tekanan $\Delta p = (120\times 1{,}5)/(50\times 10^{-6})/10^5 = 36$ bar [S4].</p>
@@ -330,9 +330,9 @@
   </details>
   <details>
   <summary><h3>C. Relief valve pilot-operated (balanced piston): akurasi dan override rendah</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional relief valve pilot-operated (balanced piston): akurasi dan override rendah.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Arsitektur dua tingkat (orifice pengimbang, piston utama berpegas lemah, katup pilot kerucut) yang menjaga tekanan hampir datar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa relief valve pilot-operated (balanced piston): akurasi dan override rendah sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Relief valve pilot-operated (balanced piston): akurasi dan override rendah dan mengevaluasi aspek kunci: Arsitektur dua tingkat (orifice pengimbang, piston utama berpegas lemah, katup pilot kerucut) yang menjaga tekanan hampir datar.</p>
   <h4>Poin bahasan</h4><p>Arsitektur dua tingkat (orifice pengimbang, piston utama berpegas lemah, katup pilot kerucut) yang menjaga tekanan hampir datar.</p>
   <h4>Definisi &amp; notasi</h4><p>Orifice balancing; main poppet; pilot poppet; port vent (remote control).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prinsip keseimbangan: saat pilot tertutup, tekanan atas dan bawah piston utama sama sehingga pegas lemah (2&ndash;5 bar) menahan poppet; saat pilot membuka, beda tekanan melampaui gaya pegas sehingga seluruh debit dialirkan ke tangki [S4][S7].</p>
@@ -343,25 +343,25 @@
   </details>
   <details>
   <summary><h3>D. Remote control dan fungsi unloading melalui port vent</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional remote control dan fungsi unloading melalui port vent.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengendalian tekanan relief jarak jauh menggunakan katup pilot kecil atau pengosongan pompa bertekanan rendah via solenoid.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa remote control dan fungsi unloading melalui port vent sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Remote control dan fungsi unloading melalui port vent dan mengevaluasi aspek kunci: Pengendalian tekanan relief jarak jauh menggunakan katup pilot kecil atau pengosongan pompa bertekanan rendah via solenoid.</p>
   <h4>Poin bahasan</h4><p>Pengendalian tekanan relief jarak jauh menggunakan katup pilot kecil atau pengosongan pompa bertekanan rendah via solenoid.</p>
   <h4>Definisi &amp; notasi</h4><p>Port vent X; katup solenoid 2/2 venting; remote relief setting $p_{remote} \le p_{main}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan penting: tekanan remote hanya dapat diturunkan di bawah setelan pegas pilot lokal katup utama; bila port vent dibuka ke tangki, tekanan sistem turun ke level cracking pegas utama (~2&ndash;5 bar) [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin injeksi plastik memakai beberapa setelan tekanan berbeda dengan satu relief utama; latihan: hitung penghematan daya saat pump idling di-vent ke 4 bar vs tertahan 180 bar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin injeksi plastik memakai beberapa setelan tekanan berbeda dengan satu relief utama; latihan: hitung penghematan daya saat pump idling di-vent ke 4 bar vs tertahan 210 bar.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sistem PLC pengatur urutan siklus.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 5C dengan unloading valve Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Memasang katup remote dengan setelan lebih tinggi dari relief lokal dan berharap tekanan sistem ikut naik.</p>
   </details>
   <details>
   <summary><h3>E. Kehilangan daya termal, kebisingan, dan pencegahan chatter pada relief valve</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional kehilangan daya termal, kebisingan, dan pencegahan chatter pada relief valve.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Transformasi energi hidrolik menjadi panas saat relief membuka kontinu dan diagnosis osilasi mekanis (whistling/chatter).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa kehilangan daya termal, kebisingan, dan pencegahan chatter pada relief valve sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Kehilangan daya termal, kebisingan, dan pencegahan chatter pada relief valve dan mengevaluasi aspek kunci: Transformasi energi hidrolik menjadi panas saat relief membuka kontinu dan diagnosis osilasi mekanis (whistling/chatter).</p>
   <h4>Poin bahasan</h4><p>Transformasi energi hidrolik menjadi panas saat relief membuka kontinu dan diagnosis osilasi mekanis (whistling/chatter).</p>
   <h4>Definisi &amp; notasi</h4><p>Laju pemanasan fluida $\dot{Q}_h = P_{loss}$; frekuensi pribadi pegas; aerasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada 180 bar dan 45 L/min, daya terbuang sebagai panas adalah 13.50 kW — setara pemanas industri besar yang akan mendidihkan oli bila tanpa pendingin [S3][S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada 210 bar dan 60 L/min, daya terbuang sebagai panas adalah 21,00 kW — setara pemanas industri besar yang akan mendidihkan oli bila tanpa pendingin [S3][S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bunyi berderak tajam menandakan chatter akibat debit terlalu kecil dibanding ukuran katup atau resonansi pipa; latihan: periksa apakah ukuran relief sesuai debit minimum katalog.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan kapasitas heat exchanger/oil cooler dibahas pada rumpun Perpindahan Panas/unit daya.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 5; relevan terhadap efisiensi energi Bab 15.</p>
@@ -374,9 +374,9 @@
 <p><strong>Catatan:</strong> Menjelaskan pengaturan tekanan cabang sekunder yang lebih rendah dari saluran utama beserta kebutuhan mutlak jalur drain eksternal.</p>
   <details>
   <summary><h3>A. Perbedaan mendasar relief valve (NC) vs reducing valve (NO)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional perbedaan mendasar relief valve (nc) vs reducing valve (no).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Sensing tekanan hilir (downstream), posisi normal terbuka, dan peran isolasi tekanan tinggi hulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa perbedaan mendasar relief valve (nc) vs reducing valve (no) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Perbedaan mendasar relief valve (NC) vs reducing valve (NO) dan mengevaluasi aspek kunci: Sensing tekanan hilir (downstream), posisi normal terbuka, dan peran isolasi tekanan tinggi hulu.</p>
   <h4>Poin bahasan</h4><p>Sensing tekanan hilir (downstream), posisi normal terbuka, dan peran isolasi tekanan tinggi hulu.</p>
   <h4>Definisi &amp; notasi</h4><p>Normally Open (NO); sensing hilir; port P (inlet), A (reduced outlet), Y/L (external drain).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi fungsi: relief membatasi tekanan hulu dengan membuang debit ke tangki; reducing membatasi tekanan hilir dengan mencekik aliran masuk dari hulu [S2][S4].</p>
@@ -387,9 +387,9 @@
   </details>
   <details>
   <summary><h3>B. Kewajiban mutlak jalur drain eksternal (port Y) dan efek tekanan balik</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional kewajiban mutlak jalur drain eksternal (port y) dan efek tekanan balik.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Alasan fisik mengapa ruang pegas reducing valve tidak boleh dibuang ke port A dan dampaknya bila jalur Y tersumbat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa kewajiban mutlak jalur drain eksternal (port y) dan efek tekanan balik sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Kewajiban mutlak jalur drain eksternal (port Y) dan efek tekanan balik dan mengevaluasi aspek kunci: Alasan fisik mengapa ruang pegas reducing valve tidak boleh dibuang ke port A dan dampaknya bila jalur Y tersumbat.</p>
   <h4>Poin bahasan</h4><p>Alasan fisik mengapa ruang pegas reducing valve tidak boleh dibuang ke port A dan dampaknya bila jalur Y tersumbat.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan drain $p_Y$; luas piston $A$; persamaan kesetimbangan $p_A = p_{spring} + p_Y$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila saluran drain tersumbat sehingga $p_Y$ naik akibat kebocoran internal, maka $p_A$ ikut meningkat tak terkendali hingga sama dengan tekanan hulu $p_P$ [S2][S4].</p>
@@ -400,9 +400,9 @@
   </details>
   <details>
   <summary><h3>C. Tipe 2-way versus 3-way (relieving) pressure-reducing valve</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional tipe 2-way versus 3-way (relieving) pressure-reducing valve.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbedaan kemampuan melepas kenaikan tekanan cabang sekunder akibat gaya balik beban eksternal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa tipe 2-way versus 3-way (relieving) pressure-reducing valve sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Tipe 2-way versus 3-way (relieving) pressure-reducing valve dan mengevaluasi aspek kunci: Perbedaan kemampuan melepas kenaikan tekanan cabang sekunder akibat gaya balik beban eksternal.</p>
   <h4>Poin bahasan</h4><p>Perbedaan kemampuan melepas kenaikan tekanan cabang sekunder akibat gaya balik beban eksternal.</p>
   <h4>Definisi &amp; notasi</h4><p>2-way reducing (tanpa jalur buang); 3-way relieving (port T tambahan ke tangki).</p>
   <h4>Rumus &amp; prosedur</h4><p>Keputusan desain: gunakan tipe 3-way apabila beban eksternal dapat mendorong aktuator kembali dan memampatkan fluida cabang hingga melebihi setelan $p_A$ [S4][S7].</p>
@@ -413,9 +413,9 @@
   </details>
   <details>
   <summary><h3>D. Bypass check valve internal untuk aliran balik bebas</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional bypass check valve internal untuk aliran balik bebas.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Fungsi integral check valve paralel agar aliran dari aktuator kembali ke manifold tanpa mencekik melalui reducing valve.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa bypass check valve internal untuk aliran balik bebas sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Bypass check valve internal untuk aliran balik bebas dan mengevaluasi aspek kunci: Fungsi integral check valve paralel agar aliran dari aktuator kembali ke manifold tanpa mencekik melalui reducing valve.</p>
   <h4>Poin bahasan</h4><p>Fungsi integral check valve paralel agar aliran dari aktuator kembali ke manifold tanpa mencekik melalui reducing valve.</p>
   <h4>Definisi &amp; notasi</h4><p>Integral reverse free-flow check; tekanan retak check ($\approx 0{,}3$–$1{,}0$ bar).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: saat katup 4/3 membalik arah retraksi, periksa bahwa fluida mengalir dari port A ke P melewati check valve internal tanpa kehilangan energi berlebih [S2][S4].</p>
@@ -426,9 +426,9 @@
   </details>
   <details>
   <summary><h3>E. Standar dudukan ISO 5781:2016 dan stabilitas tekanan cabang sekunder</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional standar dudukan iso 5781:2016 dan stabilitas tekanan cabang sekunder.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pola pemasangan modular ISO 5781 untuk katup reducing, rugi daya pencekikan, dan efek fluktuasi tekanan hulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa standar dudukan iso 5781:2016 dan stabilitas tekanan cabang sekunder sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Standar dudukan ISO 5781:2016 dan stabilitas tekanan cabang sekunder dan mengevaluasi aspek kunci: Pola pemasangan modular ISO 5781 untuk katup reducing, rugi daya pencekikan, dan efek fluktuasi tekanan hulu.</p>
   <h4>Poin bahasan</h4><p>Pola pemasangan modular ISO 5781 untuk katup reducing, rugi daya pencekikan, dan efek fluktuasi tekanan hulu.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 5781:2016; daya panas $P = (p_P - p_A) Q_A$; margin tekanan minimum $\Delta p \ge 10$–$15$ bar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $p_P = 200$ bar, $p_A = 60$ bar, $Q_A = 12$ L/min: rugi daya termal adalah $P = 2.80$ kW [S2][S4].</p>
@@ -444,9 +444,9 @@
 <p><strong>Catatan:</strong> Menguraikan mekanisme pengurutan gerak multi-aktuator berdasarkan ambang tekanan dan kebutuhan jalur drain eksternal.</p>
   <details>
   <summary><h3>A. Prinsip kerja sequence valve dalam otomatisasi urutan hidrolik</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional prinsip kerja sequence valve dalam otomatisasi urutan hidrolik.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengalirkan daya ke cabang sekunder hanya setelah tekanan cabang primer mencapai nilai ambang $p_{seq}$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa prinsip kerja sequence valve dalam otomatisasi urutan hidrolik sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Prinsip kerja sequence valve dalam otomatisasi urutan hidrolik dan mengevaluasi aspek kunci: Mengalirkan daya ke cabang sekunder hanya setelah tekanan cabang primer mencapai nilai ambang $p_{seq}$.</p>
   <h4>Poin bahasan</h4><p>Mengalirkan daya ke cabang sekunder hanya setelah tekanan cabang primer mencapai nilai ambang $p_{seq}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Normally Closed (NC); sensing hulu internal; port drain eksternal Y wajib.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan kerja: (1) silinder A bergerak dan menjepit benda kerja hingga tekanan naik mencapai $p_{seq}$; (2) sequence valve membuka; (3) silinder B bergerak melakukan operasi pemboran/pengepresan [S4].</p>
@@ -457,9 +457,9 @@
   </details>
   <details>
   <summary><h3>B. Perbedaan kritis drain eksternal sequence valve vs internal drain relief valve</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional perbedaan kritis drain eksternal sequence valve vs internal drain relief valve.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengapa tekanan di port sekunder sequence valve tidak boleh memasuki ruang pegas dan merusak setelan urutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa perbedaan kritis drain eksternal sequence valve vs internal drain relief valve sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Perbedaan kritis drain eksternal sequence valve vs internal drain relief valve dan mengevaluasi aspek kunci: Mengapa tekanan di port sekunder sequence valve tidak boleh memasuki ruang pegas dan merusak setelan urutan.</p>
   <h4>Poin bahasan</h4><p>Mengapa tekanan di port sekunder sequence valve tidak boleh memasuki ruang pegas dan merusak setelan urutan.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan sekunder $p_B$; persamaan buka $p_A = p_{spring} + p_Y$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila dipakai internal drain, tekanan kerja silinder B menambah beban pegas sehingga katup menutup prematur atau menaikkan tekanan buka ke $p_{spring} + p_B$ [S2][S4].</p>
@@ -470,12 +470,12 @@
   </details>
   <details>
   <summary><h3>C. Margin tekanan antara sequence valve, beban primer, dan relief valve utama</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional margin tekanan antara sequence valve, beban primer, dan relief valve utama.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menentukan jendela tekanan agar klem tetap aman, urutan tidak terlompat, dan relief tidak membuka prematur.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa margin tekanan antara sequence valve, beban primer, dan relief valve utama sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Margin tekanan antara sequence valve, beban primer, dan relief valve utama dan mengevaluasi aspek kunci: Menentukan jendela tekanan agar klem tetap aman, urutan tidak terlompat, dan relief tidak membuka prematur.</p>
   <h4>Poin bahasan</h4><p>Menentukan jendela tekanan agar klem tetap aman, urutan tidak terlompat, dan relief tidak membuka prematur.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan gerak bebas $p_{free}$; tekanan klem $p_{clamp}$; $p_{seq}$; tekanan relief $p_{relief}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Aturan bertingkat: $p_{free} ≤ p_{clamp} ≤ p_{seq} ≤ p_{relief}$ dengan jarak minimal 15&ndash;25 bar antar tingkat untuk mengakomodasi override dan fluktuasi viskositas [S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan bertingkat: $p_{free} \le p_{clamp} - 15\text{ bar}$; $p_{seq} \ge p_{clamp} + 15\text{ bar}$; $p_{relief} \ge p_{seq} + 15\text{ bar}$ dengan jarak minimal 15&ndash;25 bar antar tingkat untuk mengakomodasi override dan fluktuasi viskositas [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: $p_{clamp} = 80$ bar, $p_{seq} = 105$ bar, kerja cabang B maksimum 140 bar, $p_{relief} = 165$ bar; latihan: evaluasi apa yang terjadi bila friksi silinder A melonjak ke 110 bar.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kompensasi suhu oli otomatis.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 5A dan Bab 7A.</p>
@@ -483,9 +483,9 @@
   </details>
   <details>
   <summary><h3>D. Bypass check valve internal untuk urutan balik yang terkendali</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional bypass check valve internal untuk urutan balik yang terkendali.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Memastikan jalur balik fluida tidak terhalang sequence valve serta cara merancang pelepasan urutan mundur.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa bypass check valve internal untuk urutan balik yang terkendali sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Bypass check valve internal untuk urutan balik yang terkendali dan mengevaluasi aspek kunci: Memastikan jalur balik fluida tidak terhalang sequence valve serta cara merancang pelepasan urutan mundur.</p>
   <h4>Poin bahasan</h4><p>Memastikan jalur balik fluida tidak terhalang sequence valve serta cara merancang pelepasan urutan mundur.</p>
   <h4>Definisi &amp; notasi</h4><p>Reverse free-flow check; urutan mundur B dulu lalu A (reverse sequencing).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur dua katup sequence: pasang katup sequence pertama pada jalur maju ke B dan katup sequence kedua pada jalur balik ke A agar alat bor ditarik penuh sebelum klem dilepas [S4].</p>
@@ -496,9 +496,9 @@
   </details>
   <details>
   <summary><h3>E. Keunggulan, keterbatasan, dan perbandingan dengan sensor limit switch elektrik</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional keunggulan, keterbatasan, dan perbandingan dengan sensor limit switch elektrik.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Kapan sequencing hidrolik lebih andal (lingkungan eksplosif, tanpa listrik) dibanding kendali elektro-hidrolik berbasis posisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa keunggulan, keterbatasan, dan perbandingan dengan sensor limit switch elektrik sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Keunggulan, keterbatasan, dan perbandingan dengan sensor limit switch elektrik dan mengevaluasi aspek kunci: Kapan sequencing hidrolik lebih andal (lingkungan eksplosif, tanpa listrik) dibanding kendali elektro-hidrolik berbasis posisi.</p>
   <h4>Poin bahasan</h4><p>Kapan sequencing hidrolik lebih andal (lingkungan eksplosif, tanpa listrik) dibanding kendali elektro-hidrolik berbasis posisi.</p>
   <h4>Definisi &amp; notasi</h4><p>Presisi urutan berbasis tekanan vs berbasis posisi; sensitivitas lonjakan beban mendadak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi risiko: bila silinder A macet sebelum mencapai posisi ujung namun tekanan naik mencapai $p_{seq}$, sequence valve tetap memicu silinder B &mdash; berisiko tabrakan perkakas [S3][S4].</p>
@@ -514,9 +514,9 @@
 <p><strong>Catatan:</strong> Mempelajari teknik penghematan daya dan pencegahan panas pada sistem pompa ganda (Hi-Lo) dan pengisian akumulator melalui unloading valve.</p>
   <details>
   <summary><h3>A. Fungsi unloading valve: membuang debit pompa ke tangki pada tekanan rendah</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional fungsi unloading valve: membuang debit pompa ke tangki pada tekanan rendah.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbedaan mendasar antara memotong daya (unloading) dan mendisipasi daya (relief) saat tidak ada aliran kerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa fungsi unloading valve: membuang debit pompa ke tangki pada tekanan rendah sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Fungsi unloading valve: membuang debit pompa ke tangki pada tekanan rendah dan mengevaluasi aspek kunci: Perbedaan mendasar antara memotong daya (unloading) dan mendisipasi daya (relief) saat tidak ada aliran kerja.</p>
   <h4>Poin bahasan</h4><p>Perbedaan mendasar antara memotong daya (unloading) dan mendisipasi daya (relief) saat tidak ada aliran kerja.</p>
   <h4>Definisi &amp; notasi</h4><p>Remote pilot port X; tekanan unload ($\approx 2$–$5$ bar); efisiensi siklus idle.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pompa 50 L/min pada relief 160 bar membuang 13.33 kW; dengan unloading valve pada 4 bar, daya turun menjadi 0.33 kW (hemat 97.5%) [S4].</p>
@@ -527,22 +527,22 @@
   </details>
   <details>
   <summary><h3>B. Sirkuit pompa ganda Hi-Lo (high-flow low-pressure &amp; low-flow high-pressure)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional sirkuit pompa ganda hi-lo (high-flow low-pressure &amp; low-flow high-pressure).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Arsitektur pompa besar untuk gerakan cepat (approach) dan pompa kecil untuk gaya tekan tinggi (pressing).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa sirkuit pompa ganda hi-lo (high-flow low-pressure &amp; low-flow high-pressure) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Sirkuit pompa ganda Hi-Lo (high-flow low-pressure &amp; low-flow high-pressure) dan mengevaluasi aspek kunci: Arsitektur pompa besar untuk gerakan cepat (approach) dan pompa kecil untuk gaya tekan tinggi (pressing).</p>
   <h4>Poin bahasan</h4><p>Arsitektur pompa besar untuk gerakan cepat (approach) dan pompa kecil untuk gaya tekan tinggi (pressing).</p>
   <h4>Definisi &amp; notasi</h4><p>Pompa volume besar $Q_1$, pompa volume kecil $Q_2$; check valve pemisah; tekanan alih $p_{cut-out}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Saat beban di bawah $p_{cut-out}$, kedua pompa memasok $Q_1 + Q_2$. Saat beban $\ge p_{cut-out}$, unloading valve membuang $Q_1$ ke tangki sementara check valve menutup agar $Q_2$ membangun tekanan kerja hingga $p_{relief}$ [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: press butuh 60 L/min saat mendekat (20 bar) dan 10 L/min saat mengepres (200 bar); daya motor turun drastis dari ~20 kW menjadi ~3,3 kW (setelah mempertimbangkan efisiensi); latihan: hitung daya kedua pompa pada titik peralihan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: press butuh 60 L/min saat mendekat (20 bar) dan 10 L/min saat mengepres (200 bar); daya motor turun drastis dari ~20 kW menjadi ~3,3 kW (daya hidrolik murni; daya poros motor $\approx 3{,}92\text{ kW}$ pada $\eta = 0{,}85$); latihan: hitung daya kedua pompa pada titik peralihan.</p>
   <h4>Batas Cakupan</h4><p>Sizing motor listrik penggerak utama dibahas di buku pompa/unit daya (Buku 03/04).</p>
   <h4>Keterkaitan</h4><p>Dari subbab A; berlanjut ke aplikasi akumulator subbab C.</p>
   <h4>Kesalahan umum</h4><p>Melupakan check valve isolasi antara saluran pompa besar dan kecil sehingga tekanan tinggi bocor balik ke unloading valve.</p>
   </details>
   <details>
   <summary><h3>C. Sirkuit akumulator-unloading: cut-in, cut-out, dan hysteresis diferensial</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional sirkuit akumulator-unloading: cut-in, cut-out, dan hysteresis diferensial.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menjaga tekanan pengisian akumulator dalam pita sempit tanpa siklus on/off (hunting) yang terlalu cepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa sirkuit akumulator-unloading: cut-in, cut-out, dan hysteresis diferensial sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Sirkuit akumulator-unloading: cut-in, cut-out, dan hysteresis diferensial dan mengevaluasi aspek kunci: Menjaga tekanan pengisian akumulator dalam pita sempit tanpa siklus on/off (hunting) yang terlalu cepat.</p>
   <h4>Poin bahasan</h4><p>Menjaga tekanan pengisian akumulator dalam pita sempit tanpa siklus on/off (hunting) yang terlalu cepat.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan cut-out $p_{max}$; cut-in $p_{min}$; rasio diferensial (tipikal 15&ndash;25%); frekuensi siklus.</p>
   <h4>Rumus &amp; prosedur</h4><p>Saat tekanan mencapai $p_{max}$, unloading valve membuka jalur pompa ke tangki sementara check valve menahan tekanan akumulator. Saat konsumsi menurunkan tekanan ke $p_{min}$, katup menutup dan pengisian dimulai lagi [S4][S7].</p>
@@ -553,9 +553,9 @@
   </details>
   <details>
   <summary><h3>D. Remote pilot vs direct unloading dan ketahanan terhadap kebocoran sinyal</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional remote pilot vs direct unloading dan ketahanan terhadap kebocoran sinyal.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Analisis saluran sensing X, efek fluktuasi tekanan sesaat (spike), dan pemasangan orifice peredam (snubber).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa remote pilot vs direct unloading dan ketahanan terhadap kebocoran sinyal sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Remote pilot vs direct unloading dan ketahanan terhadap kebocoran sinyal dan mengevaluasi aspek kunci: Analisis saluran sensing X, efek fluktuasi tekanan sesaat (spike), dan pemasangan orifice peredam (snubber).</p>
   <h4>Poin bahasan</h4><p>Analisis saluran sensing X, efek fluktuasi tekanan sesaat (spike), dan pemasangan orifice peredam (snubber).</p>
   <h4>Definisi &amp; notasi</h4><p>Pilot orifice damping; rasio luas pilot terhadap main spool; waktu respons unloading.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur perlindungan sinyal: tambahkan orifice peredam 0,5&ndash;1,0 mm pada jalur pilot X jika terjadi osilasi akibat lonjakan tekanan transien dari katup arah [S2][S4].</p>
@@ -566,9 +566,9 @@
   </details>
   <details>
   <summary><h3>E. Standar pemasangan ISO 5781:2016 dan keselamatan pengosongan tekanan akumulator</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional standar pemasangan iso 5781:2016 dan keselamatan pengosongan tekanan akumulator.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Prosedur aman saat mematikan unit yang dilengkapi akumulator dan isolasi energi tersimpan sesuai ISO 4413.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa standar pemasangan iso 5781:2016 dan keselamatan pengosongan tekanan akumulator sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Standar pemasangan ISO 5781:2016 dan keselamatan pengosongan tekanan akumulator dan mengevaluasi aspek kunci: Prosedur aman saat mematikan unit yang dilengkapi akumulator dan isolasi energi tersimpan sesuai ISO 4413.</p>
   <h4>Poin bahasan</h4><p>Prosedur aman saat mematikan unit yang dilengkapi akumulator dan isolasi energi tersimpan sesuai ISO 4413.</p>
   <h4>Definisi &amp; notasi</h4><p>Bleed-down valve; lockout/tagout (LOTO); verifikasi tekanan nol (zero energy state).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur keselamatan sebelum perawatan: matikan motor pompa, buka katup unload/bleed-down ke tangki, dan verifikasi pembacaan manometer akumulator tepat 0 bar sebelum melepas fitting [S3].</p>
@@ -579,9 +579,9 @@
   </details>
   <details>
   <summary><h3>F. Latihan analisis komparatif: relief kontinu vs unloading vs pompa kompensasi tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional latihan analisis komparatif: relief kontinu vs unloading vs pompa kompensasi tekanan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Evaluasi untung-rugi efisiensi energi, biaya awal, kompleksitas, dan panas antara tiga strategi pengelolaan tekanan idle.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa latihan analisis komparatif: relief kontinu vs unloading vs pompa kompensasi tekanan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Latihan analisis komparatif: relief kontinu vs unloading vs pompa kompensasi tekanan dan mengevaluasi aspek kunci: Evaluasi untung-rugi efisiensi energi, biaya awal, kompleksitas, dan panas antara tiga strategi pengelolaan tekanan idle.</p>
   <h4>Poin bahasan</h4><p>Evaluasi untung-rugi efisiensi energi, biaya awal, kompleksitas, dan panas antara tiga strategi pengelolaan tekanan idle.</p>
   <h4>Definisi &amp; notasi</h4><p>Siklus kerja (duty cycle), daya rata-rata, CAPEX vs biaya listrik OPEX.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan daya idle pompa 40 L/min: relief 180 bar = 12,0 kW; unloading 4 bar = 0,27 kW; pompa pressure-compensated tetap menghasilkan rugi kebocoran dan gesekan kecil saat deadhead [S4].</p>
@@ -597,9 +597,9 @@
 <p><strong>Catatan:</strong> Membahas pengendalian beban jatuh (overrunning load), perlindungan pecah selang, dan perhitungan rasio pilot untuk mencegah osilasi.</p>
   <details>
   <summary><h3>A. Bahaya beban overrunning dan fungsi ganda counterbalance valve</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional bahaya beban overrunning dan fungsi ganda counterbalance valve.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengapa silinder vertikal atau winch menarik fluida melebihi suplai pompa sehingga menyebabkan kavitasi dan beban jatuh tak terkendali.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa bahaya beban overrunning dan fungsi ganda counterbalance valve sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Bahaya beban overrunning dan fungsi ganda counterbalance valve dan mengevaluasi aspek kunci: Mengapa silinder vertikal atau winch menarik fluida melebihi suplai pompa sehingga menyebabkan kavitasi dan beban jatuh tak terkendali.</p>
   <h4>Poin bahasan</h4><p>Mengapa silinder vertikal atau winch menarik fluida melebihi suplai pompa sehingga menyebabkan kavitasi dan beban jatuh tak terkendali.</p>
   <h4>Definisi &amp; notasi</h4><p>Overrunning load; load-holding; back-pressure control; port P (dari DCV), A (ke aktuator), X (pilot).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prinsip kerja: menahan beban pada tekanan statis melalui pegas tinggi, lalu membuka secara proporsional saat diberi sinyal pilot X dari sisi lawan silinder sehingga kecepatan turun selalu terkendali pompa [S4][S7].</p>
@@ -610,9 +610,9 @@
   </details>
   <details>
   <summary><h3>B. Perhitungan setelan tekanan statis counterbalance</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional perhitungan setelan tekanan statis counterbalance.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menentukan tekanan setting minimum terhadap tekanan maksimum akibat beban agar tidak terjadi drift maupun panas berlebih.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa perhitungan setelan tekanan statis counterbalance sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Perhitungan setelan tekanan statis counterbalance dan mengevaluasi aspek kunci: Menentukan tekanan setting minimum terhadap tekanan maksimum akibat beban agar tidak terjadi drift maupun panas berlebih.</p>
   <h4>Poin bahasan</h4><p>Menentukan tekanan setting minimum terhadap tekanan maksimum akibat beban agar tidak terjadi drift maupun panas berlebih.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan beban maksimum $p_{load} = F_{load} / A_{ann}$; margin setting $1{,}3\times p_{load}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Panduan umum: setel $p_{cb} \approx 1{,}3 \times p_{load,\max}$ (atau 25&ndash;30% di atas beban maksimum) untuk mencegah kebocoran/creep akibat lonjakan beban dinamis tanpa melampaui batas relief [S4].</p>
@@ -623,9 +623,9 @@
   </details>
   <details>
   <summary><h3>C. Rasio pilot (pilot ratio) dan stabilitas penurunan beban</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional rasio pilot (pilot ratio) dan stabilitas penurunan beban.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Keseimbangan tekanan pilot yang diperlukan untuk menurunkan beban secara halus tanpa membebani pompa secara berlebih atau memicu chatter.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa rasio pilot (pilot ratio) dan stabilitas penurunan beban sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Rasio pilot (pilot ratio) dan stabilitas penurunan beban dan mengevaluasi aspek kunci: Keseimbangan tekanan pilot yang diperlukan untuk menurunkan beban secara halus tanpa membebani pompa secara berlebih atau memicu chatter.</p>
   <h4>Poin bahasan</h4><p>Keseimbangan tekanan pilot yang diperlukan untuk menurunkan beban secara halus tanpa membebani pompa secara berlebih atau memicu chatter.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio pilot $R_p = A_{pilot} / A_{load}$ (umum 3:1, 4,5:1, 10:1); tekanan pilot buka $p_{pilot}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Persamaan buka ideal: $p_{pilot} = (p_{cb} - p_{load}) / R_p$ (mengabaikan back-pressure tangki). Pada $p_{cb}=182$ bar, $p_{load}=140$ bar, $R_p=3:1$: $p_{pilot} = (182-140)/3 = 14$ bar [S4].</p>
@@ -636,9 +636,9 @@
   </details>
   <details>
   <summary><h3>D. Counterbalance vs pilot-operated check valve (PO check)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional counterbalance vs pilot-operated check valve (po check).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengapa PO check tidak cocok untuk menurunkan beban overrunning secara halus dibanding counterbalance valve.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa counterbalance vs pilot-operated check valve (po check) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Counterbalance vs pilot-operated check valve (PO check) dan mengevaluasi aspek kunci: Mengapa PO check tidak cocok untuk menurunkan beban overrunning secara halus dibanding counterbalance valve.</p>
   <h4>Poin bahasan</h4><p>Mengapa PO check tidak cocok untuk menurunkan beban overrunning secara halus dibanding counterbalance valve.</p>
   <h4>Definisi &amp; notasi</h4><p>On-off snap open (PO check) vs proportional modulating (counterbalance); efek bounce.</p>
   <h4>Rumus &amp; prosedur</h4><p>Mekanisme kegagalan PO check pada beban vertikal: saat pilot membuka poppet, beban jatuh bebas sesaat, tekanan pilot turun, poppet menutup mendadak (water hammer), dan siklus berulang menjadi getaran hebat [S4].</p>
@@ -649,9 +649,9 @@
   </details>
   <details>
   <summary><h3>E. Pemasangan port-mounted, thermal relief, dan keselamatan ISO 4413</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pemasangan port-mounted, thermal relief, dan keselamatan iso 4413.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Integrasi fisik langsung pada port silinder, perlindungan ekspansi termal fluida terperangkap, dan inspeksi kebocoran berkala.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pemasangan port-mounted, thermal relief, dan keselamatan iso 4413 sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pemasangan port-mounted, thermal relief, dan keselamatan ISO 4413 dan mengevaluasi aspek kunci: Integrasi fisik langsung pada port silinder, perlindungan ekspansi termal fluida terperangkap, dan inspeksi kebocoran berkala.</p>
   <h4>Poin bahasan</h4><p>Integrasi fisik langsung pada port silinder, perlindungan ekspansi termal fluida terperangkap, dan inspeksi kebocoran berkala.</p>
   <h4>Definisi &amp; notasi</h4><p>Bolted-on / manifold-mounted; koefisien ekspansi termal oli $\approx 0{,}0007$ K$^{-1}$; modulus bulk $B \approx 1{,}4$ GPa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila oli terperangkap penuh di dalam silinder tertutup lalu suhunya naik $\Delta T = 10$ K, tekanan termal dapat melampaui beberapa puluh bar bahkan hingga pecah bila tidak ada fungsi relief termal [S3][S4].</p>
@@ -667,9 +667,9 @@
 <p><strong>Catatan:</strong> Menggabungkan seluruh keluarga katup tekanan dalam satu sistem terkoordinasi, metode penyetelan aman di lapangan, dan deteksi interaksi negatif.</p>
   <details>
   <summary><h3>A. Hierarki interaksi antar katup tekanan dalam satu sirkuit</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional hierarki interaksi antar katup tekanan dalam satu sirkuit.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pemetaan interaksi antara relief utama, reducing cabang, sequence, unloading, dan counterbalance agar tidak saling melawan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa hierarki interaksi antar katup tekanan dalam satu sirkuit sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Hierarki interaksi antar katup tekanan dalam satu sirkuit dan mengevaluasi aspek kunci: Pemetaan interaksi antara relief utama, reducing cabang, sequence, unloading, dan counterbalance agar tidak saling melawan.</p>
   <h4>Poin bahasan</h4><p>Pemetaan interaksi antara relief utama, reducing cabang, sequence, unloading, dan counterbalance agar tidak saling melawan.</p>
   <h4>Definisi &amp; notasi</h4><p>Peta tekanan kerja (pressure tree); margin antar setelan $\ge 15$–$25$ bar.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi diagram: tulis semua nilai setelan katup pada skematik, telusuri skenario aliran maksimum dan kondisi stall, lalu pastikan tidak ada dua katup membuka bersamaan secara tidak sengaja [S4].</p>
@@ -680,9 +680,9 @@
   </details>
   <details>
   <summary><h3>B. Prosedur commissioning dan penyetelan tekanan yang aman</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional prosedur commissioning dan penyetelan tekanan yang aman.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Urutan kerja saat menyalakan unit baru: mengendurkan semua pegas, menaikkan tekanan bertahap, dan penguncian mur jam nut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa prosedur commissioning dan penyetelan tekanan yang aman sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Prosedur commissioning dan penyetelan tekanan yang aman dan mengevaluasi aspek kunci: Urutan kerja saat menyalakan unit baru: mengendurkan semua pegas, menaikkan tekanan bertahap, dan penguncian mur jam nut.</p>
   <h4>Poin bahasan</h4><p>Urutan kerja saat menyalakan unit baru: mengendurkan semua pegas, menaikkan tekanan bertahap, dan penguncian mur jam nut.</p>
   <h4>Definisi &amp; notasi</h4><p>Test point (minimess); manometer terkalibrasi; kelas akurasi 1,0; pengunci tamper-proof.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah aman: (1) putar penuh pengatur tekanan berlawanan jarum jam; (2) jalankan pompa dan bleed udara; (3) naikkan setelan perlahan ke target sambil memantau manometer dan suara anomali; (4) kunci jam nut dan catat nilai [S3].</p>
@@ -693,9 +693,9 @@
   </details>
   <details>
   <summary><h3>C. Pengaruh suhu dan viskositas terhadap titik cracking dan drift tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pengaruh suhu dan viskositas terhadap titik cracking dan drift tekanan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbedaan perilaku katup saat startup dingin (viskositas tinggi) dibanding kondisi operasi normal 40&ndash;50 &deg;C.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pengaruh suhu dan viskositas terhadap titik cracking dan drift tekanan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pengaruh suhu dan viskositas terhadap titik cracking dan drift tekanan dan mengevaluasi aspek kunci: Perbedaan perilaku katup saat startup dingin (viskositas tinggi) dibanding kondisi operasi normal 40&ndash;50 &deg;C.</p>
   <h4>Poin bahasan</h4><p>Perbedaan perilaku katup saat startup dingin (viskositas tinggi) dibanding kondisi operasi normal 40&ndash;50 &deg;C.</p>
   <h4>Definisi &amp; notasi</h4><p>Viskositas kinematik $\nu$ (cSt); indeks viskositas (VI); kenaikan $\Delta p$ di jalur drain dan pilot.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada startup dingin, resistansi fluida di orifice balancing dan pipa drain naik sehingga tekanan cracking efektif dapat bergeser naik 5&ndash;15 bar sebelum oli mencapai suhu kerja [S4].</p>
@@ -706,9 +706,9 @@
   </details>
   <details>
   <summary><h3>D. Pemasangan katup tekanan modular ISO 5781:2016 dan kontrol port</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pemasangan katup tekanan modular iso 5781:2016 dan kontrol port.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Tata letak port P, A, B, X, Y pada permukaan ISO 5781 untuk tipe reducing, sequence, dan unloading.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pemasangan katup tekanan modular iso 5781:2016 dan kontrol port sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pemasangan katup tekanan modular ISO 5781:2016 dan kontrol port dan mengevaluasi aspek kunci: Tata letak port P, A, B, X, Y pada permukaan ISO 5781 untuk tipe reducing, sequence, dan unloading.</p>
   <h4>Poin bahasan</h4><p>Tata letak port P, A, B, X, Y pada permukaan ISO 5781 untuk tipe reducing, sequence, dan unloading.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 5781-06, 08, 10; kerataan $0{,}01$ mm/100 mm; $R_a \le 0{,}8\,\mu$m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist pemeriksaan kompatibilitas: cocokkan diameter lubang aliran utama, posisi port drain eksternal, dan tekanan kerja maksimum sebelum mengganti merek katup di manifold [S2].</p>
@@ -719,9 +719,9 @@
   </details>
   <details>
   <summary><h3>E. Keselamatan dan perlindungan penyetelan berlebih (ISO 4413)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional keselamatan dan perlindungan penyetelan berlebih (iso 4413).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Penggunaan segel lead/wire, tutup pelindung tekanan, dan larangan modifikasi pegas tanpa perhitungan rekayasa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa keselamatan dan perlindungan penyetelan berlebih (iso 4413) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Keselamatan dan perlindungan penyetelan berlebih (ISO 4413) dan mengevaluasi aspek kunci: Penggunaan segel lead/wire, tutup pelindung tekanan, dan larangan modifikasi pegas tanpa perhitungan rekayasa.</p>
   <h4>Poin bahasan</h4><p>Penggunaan segel lead/wire, tutup pelindung tekanan, dan larangan modifikasi pegas tanpa perhitungan rekayasa.</p>
   <h4>Definisi &amp; notasi</h4><p>Tamper-resistant cap; maximum allowable working pressure (MAWP); uji tekanan hidrostatis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ketentuan EN ISO 4413: tekanan maksimum yang dapat dicapai tidak boleh melampaui tekanan kerja maksimum komponen terlemah dalam jaringan, termasuk selang dan fitting [S3].</p>
@@ -737,9 +737,9 @@
 <p><strong>Catatan:</strong> Membedah pengendalian kecepatan aktuator melalui orifice tetap/variabel dan kompensasi tekanan agar kecepatan tahan terhadap perubahan beban.</p>
   <details>
   <summary><h3>A. Perbedaan throttle valve (non-compensated) vs flow control (pressure-compensated)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional perbedaan throttle valve (non-compensated) vs flow control (pressure-compensated).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengapa kecepatan pada throttle biasa berubah saat beban berubah dan bagaimana kompensator menjaga $\Delta p$ konstan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa perbedaan throttle valve (non-compensated) vs flow control (pressure-compensated) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Perbedaan throttle valve (non-compensated) vs flow control (pressure-compensated) dan mengevaluasi aspek kunci: Mengapa kecepatan pada throttle biasa berubah saat beban berubah dan bagaimana kompensator menjaga $\Delta p$ konstan.</p>
   <h4>Poin bahasan</h4><p>Mengapa kecepatan pada throttle biasa berubah saat beban berubah dan bagaimana kompensator menjaga $\Delta p$ konstan.</p>
   <h4>Definisi &amp; notasi</h4><p>Beda tekanan kompensator $\Delta p_c$ (konstan, tipikal 5&ndash;10 bar); sensitivitas beban.</p>
   <h4>Rumus &amp; prosedur</h4><p>Throttle biasa $d=4$ mm mengalirkan 22.41 L/min pada $\Delta p=10$ bar tetapi melonjak ke 44.83 L/min saat $\Delta p=40$ bar (naik 2x lipat) [S4].</p>
@@ -750,9 +750,9 @@
   </details>
   <details>
   <summary><h3>B. Topologi meter-in, meter-out, dan bleed-off</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional topologi meter-in, meter-out, dan bleed-off.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbandingan penempatan katup aliran relatif terhadap aktuator serta perilaku terhadap beban tarik (overrunning) dan efisiensi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa topologi meter-in, meter-out, dan bleed-off sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Topologi meter-in, meter-out, dan bleed-off dan mengevaluasi aspek kunci: Perbandingan penempatan katup aliran relatif terhadap aktuator serta perilaku terhadap beban tarik (overrunning) dan efisiensi.</p>
   <h4>Poin bahasan</h4><p>Perbandingan penempatan katup aliran relatif terhadap aktuator serta perilaku terhadap beban tarik (overrunning) dan efisiensi.</p>
   <h4>Definisi &amp; notasi</h4><p>Meter-in (cekik suplai), meter-out (cekik buang), bleed-off (buang kelebihan ke tangki).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan kunci: meter-out menghasilkan kekakuan kolom oli tinggi dan mampu menahan beban overrunning, tetapi berisiko tekanan intensifikasi $p_{rod} = p_P (A_p / A_{ann})$ jika salah ukuran [S4][S7].</p>
@@ -763,9 +763,9 @@
   </details>
   <details>
   <summary><h3>C. Katup flow control 2-way versus 3-way (priority bypass)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional katup flow control 2-way versus 3-way (priority bypass).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengaturan aliran sisa: apakah dibuang lewat relief valve utama (2-way) atau dialirkan langsung pada tekanan beban (3-way).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa katup flow control 2-way versus 3-way (priority bypass) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Katup flow control 2-way versus 3-way (priority bypass) dan mengevaluasi aspek kunci: Pengaturan aliran sisa: apakah dibuang lewat relief valve utama (2-way) atau dialirkan langsung pada tekanan beban (3-way).</p>
   <h4>Poin bahasan</h4><p>Pengaturan aliran sisa: apakah dibuang lewat relief valve utama (2-way) atau dialirkan langsung pada tekanan beban (3-way).</p>
   <h4>Definisi &amp; notasi</h4><p>2-way PCFC (seri dengan beban), 3-way PCFC (memiliki port bypass ke tangki/cabang sekunder).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada 2-way, pompa selalu bekerja pada tekanan relief sehingga membuang panas besar. Pada 3-way, kelebihan debit dialirkan keluar pada tekanan kerja beban $+ \Delta p_c$, menghemat daya secara signifikan [S4].</p>
@@ -776,9 +776,9 @@
   </details>
   <details>
   <summary><h3>D. Kompensasi suhu (temperature-compensated) pada katup aliran presisi</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional kompensasi suhu (temperature-compensated) pada katup aliran presisi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengapa perubahan viskositas fluida masih dapat memengaruhi debit pada orifice panjang dan cara kompensasi termal bekerja.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa kompensasi suhu (temperature-compensated) pada katup aliran presisi sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Kompensasi suhu (temperature-compensated) pada katup aliran presisi dan mengevaluasi aspek kunci: Mengapa perubahan viskositas fluida masih dapat memengaruhi debit pada orifice panjang dan cara kompensasi termal bekerja.</p>
   <h4>Poin bahasan</h4><p>Mengapa perubahan viskositas fluida masih dapat memengaruhi debit pada orifice panjang dan cara kompensasi termal bekerja.</p>
   <h4>Definisi &amp; notasi</h4><p>Sharp-edged orifice (kurang sensitif viskositas) vs capillary/laminar throttle (sangat sensitif $\mu$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Desain sharp-edged orifice menjaga $C_d$ relatif stabil pada $Re$ tinggi, sedangkan elemen ekspansi termal (bimetal/batang invar-kuningan) menyesuaikan celah saat oli memanas untuk menjaga kecepatan sangat stabil [S4][S6].</p>
@@ -789,9 +789,9 @@
   </details>
   <details>
   <summary><h3>E. Standar pemasangan ISO 5781:2016 dan kurva hysteresis penyetelan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional standar pemasangan iso 5781:2016 dan kurva hysteresis penyetelan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Karakteristik putaran kenop/mikrometer pengatur, penguncian setelan, dan keterulangan posisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa standar pemasangan iso 5781:2016 dan kurva hysteresis penyetelan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Standar pemasangan ISO 5781:2016 dan kurva hysteresis penyetelan dan mengevaluasi aspek kunci: Karakteristik putaran kenop/mikrometer pengatur, penguncian setelan, dan keterulangan posisi.</p>
   <h4>Poin bahasan</h4><p>Karakteristik putaran kenop/mikrometer pengatur, penguncian setelan, dan keterulangan posisi.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 5781:2016; resolusi bukaan per putaran; minimum regulated flow.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: jangan mengoperasikan katup kompensator di bawah aliran regulasi minimum katalog (umumnya 0,1&ndash;0,5 L/min) karena kebocoran internal spool dapat mengambil alih kendali [S2][S4].</p>
@@ -807,9 +807,9 @@
 <p><strong>Catatan:</strong> Menguraikan keluarga katup pengarah satu arah dan logika OR hidrolik untuk penguncian beban statis dan perlindungan aliran balik.</p>
   <details>
   <summary><h3>A. Check valve langsung: konstruksi bola/poppet dan cracking pressure</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional check valve langsung: konstruksi bola/poppet dan cracking pressure.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mekanisme penutupan nol-bocor (bubble-tight) pada pompa, isolasi cabang, dan variasi tekanan pegas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa check valve langsung: konstruksi bola/poppet dan cracking pressure sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Check valve langsung: konstruksi bola/poppet dan cracking pressure dan mengevaluasi aspek kunci: Mekanisme penutupan nol-bocor (bubble-tight) pada pompa, isolasi cabang, dan variasi tekanan pegas.</p>
   <h4>Poin bahasan</h4><p>Mekanisme penutupan nol-bocor (bubble-tight) pada pompa, isolasi cabang, dan variasi tekanan pegas.</p>
   <h4>Definisi &amp; notasi</h4><p>Cracking pressure (0,3 bar standar; 2&ndash;5 bar sebagai back-pressure / bypass filter); free-flow area.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan: gunakan $p_{cr} \approx 0{,}3$–$0{,}5$ bar untuk mencegah aliran balik dengan rugi tekan minimal; gunakan $p_{cr} = 3$–$5$ bar bila difungsikan sebagai bypass pengaman filter atau pembangun tekanan pilot [S4].</p>
@@ -820,9 +820,9 @@
   </details>
   <details>
   <summary><h3>B. Check valve sebagai pelindung filter, pendingin, dan pembentuk back-pressure</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional check valve sebagai pelindung filter, pendingin, dan pembentuk back-pressure.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Aplikasi check valve paralel sebagai bypass pengaman lonjakan tekanan saat elemen filter buntu atau oli dingin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa check valve sebagai pelindung filter, pendingin, dan pembentuk back-pressure sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Check valve sebagai pelindung filter, pendingin, dan pembentuk back-pressure dan mengevaluasi aspek kunci: Aplikasi check valve paralel sebagai bypass pengaman lonjakan tekanan saat elemen filter buntu atau oli dingin.</p>
   <h4>Poin bahasan</h4><p>Aplikasi check valve paralel sebagai bypass pengaman lonjakan tekanan saat elemen filter buntu atau oli dingin.</p>
   <h4>Definisi &amp; notasi</h4><p>Bypass cracking pressure; back-pressure check; perlindungan casing pendingin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Penempatan: letakkan check valve 2&ndash;3 bar paralel terhadap oil cooler agar lonjakan arus balik dingin saat startup tidak meledakkan inti pendingin [S3][S4].</p>
@@ -833,9 +833,9 @@
   </details>
   <details>
   <summary><h3>C. Pilot-operated check valve (PO check): penguncian beban statis</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pilot-operated check valve (po check): penguncian beban statis.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Prinsip pembukaan paksa poppet melalui sinyal pilot X untuk memungkinkan aliran balik terkendali pada aktuator horizontal/statis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pilot-operated check valve (po check): penguncian beban statis sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pilot-operated check valve (PO check): penguncian beban statis dan mengevaluasi aspek kunci: Prinsip pembukaan paksa poppet melalui sinyal pilot X untuk memungkinkan aliran balik terkendali pada aktuator horizontal/statis.</p>
   <h4>Poin bahasan</h4><p>Prinsip pembukaan paksa poppet melalui sinyal pilot X untuk memungkinkan aliran balik terkendali pada aktuator horizontal/statis.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio dekompresi/pilot (umum 3:1 hingga 5:1); port A, B, X; dual PO check.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada beban statis menghasilkan $p_B = 150$ bar di sisi terkunci dengan rasio 3:1 dan tekanan sisi lawan nol, tekanan pilot buka adalah $p_X = 150/3 = 50$ bar (belum termasuk gaya pegas kecil) [S4].</p>
@@ -846,9 +846,9 @@
   </details>
   <details>
   <summary><h3>D. Shuttle valve (logika OR hidrolik) dan isolasi sinyal pilot</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional shuttle valve (logika or hidrolik) dan isolasi sinyal pilot.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pemilihan otomatis tekanan tertinggi dari dua jalur masukan untuk melayani rem hidrolik, load-sensing, atau sinyal pilot.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa shuttle valve (logika or hidrolik) dan isolasi sinyal pilot sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Shuttle valve (logika OR hidrolik) dan isolasi sinyal pilot dan mengevaluasi aspek kunci: Pemilihan otomatis tekanan tertinggi dari dua jalur masukan untuk melayani rem hidrolik, load-sensing, atau sinyal pilot.</p>
   <h4>Poin bahasan</h4><p>Pemilihan otomatis tekanan tertinggi dari dua jalur masukan untuk melayani rem hidrolik, load-sensing, atau sinyal pilot.</p>
   <h4>Definisi &amp; notasi</h4><p>Ball/spool shuttle; logika Boolean OR ($P_{out} = \max(P_1, P_2)$); ukuran port kecil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cara kerja: tekanan lebih tinggi mendorong bola/spool menutup port bertekanan lebih rendah sehingga tidak terjadi kebocoran silang antar dua sumber tekanan [S4][S5].</p>
@@ -859,9 +859,9 @@
   </details>
   <details>
   <summary><h3>E. Pemasangan, arah aliran, dan pencegahan kebisingan water hammer check valve</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pemasangan, arah aliran, dan pencegahan kebisingan water hammer check valve.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Kesalahan orientasi, dampak lonjakan arus balik mendadak, dan pemilihan katup tipe in-line vs cartridge/sandwich.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pemasangan, arah aliran, dan pencegahan kebisingan water hammer check valve sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pemasangan, arah aliran, dan pencegahan kebisingan water hammer check valve dan mengevaluasi aspek kunci: Kesalahan orientasi, dampak lonjakan arus balik mendadak, dan pemilihan katup tipe in-line vs cartridge/sandwich.</p>
   <h4>Poin bahasan</h4><p>Kesalahan orientasi, dampak lonjakan arus balik mendadak, dan pemilihan katup tipe in-line vs cartridge/sandwich.</p>
   <h4>Definisi &amp; notasi</h4><p>Tanda panah arah aliran bebas; hydraulic shock; waktu penutupan poppet.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi lapangan: periksa panah aliran pada bodi logam sebelum pengetesan; pada laju aliran tinggi gunakan check valve dengan pegas teredam atau fitur dekompresi untuk mencegah bunyi ketukan tajam [S3][S4].</p>
@@ -877,9 +877,9 @@
 <p><strong>Catatan:</strong> Memperkenalkan transisi dari kendali diskrit on/off ke modulasi kontinu hidrolik menggunakan sinyal analog, tanpa melampaui batas rumpun Teori Sistem Kendali.</p>
   <details>
   <summary><h3>A. Dari katup on/off ke modulasi kontinu: kebutuhan dan arsitektur</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional dari katup on/off ke modulasi kontinu: kebutuhan dan arsitektur.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Peran katup proporsional untuk mengatur percepatan, perlambatan, gaya, dan posisi secara halus tanpa lonjakan tekanan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa dari katup on/off ke modulasi kontinu: kebutuhan dan arsitektur sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Dari katup on/off ke modulasi kontinu: kebutuhan dan arsitektur dan mengevaluasi aspek kunci: Peran katup proporsional untuk mengatur percepatan, perlambatan, gaya, dan posisi secara halus tanpa lonjakan tekanan.</p>
   <h4>Poin bahasan</h4><p>Peran katup proporsional untuk mengatur percepatan, perlambatan, gaya, dan posisi secara halus tanpa lonjakan tekanan.</p>
   <h4>Definisi &amp; notasi</h4><p>Sinyal perintah 0&ndash;10 V atau 4&ndash;20 mA; proportional solenoid; deadband; hysteresis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur dasar: arus perintah menggeser gaya solenoid secara sebanding ($F \propto I$) melawan pegas pembanding sehingga bukaan spool proporsional terhadap besar sinyal input [S4][S6].</p>
@@ -890,9 +890,9 @@
   </details>
   <details>
   <summary><h3>B. Elektronik penggerak (amplifier): PWM, dither, dan ramp generator</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional elektronik penggerak (amplifier): pwm, dither, dan ramp generator.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Fungsi modulasi lebar pulsa (PWM), getaran mikro dither untuk mengurangi gesekan diam, dan ramp naik/turun.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa elektronik penggerak (amplifier): pwm, dither, dan ramp generator sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Elektronik penggerak (amplifier): PWM, dither, dan ramp generator dan mengevaluasi aspek kunci: Fungsi modulasi lebar pulsa (PWM), getaran mikro dither untuk mengurangi gesekan diam, dan ramp naik/turun.</p>
   <h4>Poin bahasan</h4><p>Fungsi modulasi lebar pulsa (PWM), getaran mikro dither untuk mengurangi gesekan diam, dan ramp naik/turun.</p>
   <h4>Definisi &amp; notasi</h4><p>Dither (tipikal 100&ndash;200 Hz); PWM; waktu ramp akselerasi/deselerasi; onboard electronics (OBE).</p>
   <h4>Rumus &amp; prosedur</h4><p>Fungsi dither: superposisi gelombang AC beramplitudo kecil menjaga spool selalu bergetar sangat halus di batas mikro sehingga stiction berubah menjadi gesekan dinamis yang jauh lebih rendah [S4][S6].</p>
@@ -903,9 +903,9 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan konstruksi katup proporsional vs servo valve</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional perbedaan konstruksi katup proporsional vs servo valve.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Bandingkan overlap, resolusi, waktu respons, kebutuhan filtrasi ISO 4406, dan harga antara kedua teknologi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa perbedaan konstruksi katup proporsional vs servo valve sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Perbedaan konstruksi katup proporsional vs servo valve dan mengevaluasi aspek kunci: Bandingkan overlap, resolusi, waktu respons, kebutuhan filtrasi ISO 4406, dan harga antara kedua teknologi.</p>
   <h4>Poin bahasan</h4><p>Bandingkan overlap, resolusi, waktu respons, kebutuhan filtrasi ISO 4406, dan harga antara kedua teknologi.</p>
   <h4>Definisi &amp; notasi</h4><p>Spool overlap (proporsional positif/nol vs servo zero-lap presisi); flapper-nozzle/jet-pipe; respons frekuensi (-3 dB).</p>
   <h4>Rumus &amp; prosedur</h4><p>Klasifikasi praktis: katup proporsional industri umumnya butuh filtrasi ISO 4406 18/16/13&ndash;17/15/12 (respons ~10&ndash;30 Hz), sedangkan servo valve presisi butuh 16/14/11&ndash;15/13/10 (respons &gt;50&ndash;100 Hz) [S4][S6].</p>
@@ -916,9 +916,9 @@
   </details>
   <details>
   <summary><h3>D. Konsep dasar loop tertutup (closed-loop) hidrolik untuk posisi dan tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional konsep dasar loop tertutup (closed-loop) hidrolik untuk posisi dan tekanan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengenalan arsitektur umpan balik LVDT/transduser tekanan menuju amplifier katup untuk mengoreksi kesalahan posisi atau gaya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa konsep dasar loop tertutup (closed-loop) hidrolik untuk posisi dan tekanan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Konsep dasar loop tertutup (closed-loop) hidrolik untuk posisi dan tekanan dan mengevaluasi aspek kunci: Pengenalan arsitektur umpan balik LVDT/transduser tekanan menuju amplifier katup untuk mengoreksi kesalahan posisi atau gaya.</p>
   <h4>Poin bahasan</h4><p>Pengenalan arsitektur umpan balik LVDT/transduser tekanan menuju amplifier katup untuk mengoreksi kesalahan posisi atau gaya.</p>
   <h4>Definisi &amp; notasi</h4><p>LVDT (Linear Variable Differential Transformer); setpoint; feedback; error signal $e = r - y$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur sinyal fisik: (1) setpoint masuk ke kartu kontrol; (2) dibandingkan dengan pembacaan sensor LVDT; (3) amplifier menggerakkan spool proporsional; (4) aliran masuk silinder hingga error mendekati nol [S4].</p>
@@ -929,9 +929,9 @@
   </details>
   <details>
   <summary><h3>E. Karakteristik aliran nonlinear, kompensasi deadband, dan gagal-aman (fail-safe)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional karakteristik aliran nonlinear, kompensasi deadband, dan gagal-aman (fail-safe).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menghadapi zona mati positif overlap dan perilaku spool saat listrik atau sensor umpan balik putus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa karakteristik aliran nonlinear, kompensasi deadband, dan gagal-aman (fail-safe) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Karakteristik aliran nonlinear, kompensasi deadband, dan gagal-aman (fail-safe) dan mengevaluasi aspek kunci: Menghadapi zona mati positif overlap dan perilaku spool saat listrik atau sensor umpan balik putus.</p>
   <h4>Poin bahasan</h4><p>Menghadapi zona mati positif overlap dan perilaku spool saat listrik atau sensor umpan balik putus.</p>
   <h4>Definisi &amp; notasi</h4><p>Deadband compensation (jump); posisi fail-safe pegas tengah; deteksi putus kabel (4&ndash;20 mA &lt; 4 mA).</p>
   <h4>Rumus &amp; prosedur</h4><p>Keunggulan 4&ndash;20 mA dibanding 0&ndash;10 V: kabel putus menghasilkan 0 mA sehingga sistem segera mendeteksi gangguan dan memicu posisi fail-safe, berbeda dari 0 V yang tampak seperti perintah nol normal [S3][S4].</p>
@@ -947,9 +947,9 @@
 <p><strong>Catatan:</strong> Menganalisis kerusakan fisik pada celah sempit katup akibat tekanan jatuh di bawah tekanan uap dan lonjakan tekanan transien.</p>
   <details>
   <summary><h3>A. Mekanisme kavitasi pada celah sempit orifice dan throttling</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional mekanisme kavitasi pada celah sempit orifice dan throttling.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Konversi tekanan menjadi energi kinetik kecepatan tinggi (efek Venturi/Bernoulli) yang memicu gelembung uap dan implosi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa mekanisme kavitasi pada celah sempit orifice dan throttling sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Mekanisme kavitasi pada celah sempit orifice dan throttling dan mengevaluasi aspek kunci: Konversi tekanan menjadi energi kinetik kecepatan tinggi (efek Venturi/Bernoulli) yang memicu gelembung uap dan implosi.</p>
   <h4>Poin bahasan</h4><p>Konversi tekanan menjadi energi kinetik kecepatan tinggi (efek Venturi/Bernoulli) yang memicu gelembung uap dan implosi.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan uap fluida $p_v$; kecepatan jet lokal; erosi pitting permukaan logam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Saat fluida melewati bukaan sempit throttle atau relief valve dengan penurunan tekanan besar, tekanan statis lokal dapat turun di bawah $p_v$, membentuk rongga uap yang meledak saat tekanan pulih di hilir [S4][S6].</p>
@@ -960,9 +960,9 @@
   </details>
   <details>
   <summary><h3>B. Aerasi (udara terlarut/terjebak) dan dampaknya terhadap kekakuan fluida</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional aerasi (udara terlarut/terjebak) dan dampaknya terhadap kekakuan fluida.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbedaan udara bebas (aerasi) dengan uap minyak (kavitasi) serta efeknya terhadap respons lambat dan chatter katup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa aerasi (udara terlarut/terjebak) dan dampaknya terhadap kekakuan fluida sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Aerasi (udara terlarut/terjebak) dan dampaknya terhadap kekakuan fluida dan mengevaluasi aspek kunci: Perbedaan udara bebas (aerasi) dengan uap minyak (kavitasi) serta efeknya terhadap respons lambat dan chatter katup.</p>
   <h4>Poin bahasan</h4><p>Perbedaan udara bebas (aerasi) dengan uap minyak (kavitasi) serta efeknya terhadap respons lambat dan chatter katup.</p>
   <h4>Definisi &amp; notasi</h4><p>Kadar udara terlarut (tipikal 8&ndash;9% volume pada tekanan atmosfer); modulus bulk efektif $B_{eff}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kehadiran gelembung udara 1% volume mampu memangkas kekakuan kolom fluida secara drastis, menurunkan frekuensi alami dan memicu osilasi/chatter pada relief dan counterbalance valve [S4][S6].</p>
@@ -973,9 +973,9 @@
   </details>
   <details>
   <summary><h3>C. Lonjakan tekanan (hydraulic shock / water hammer) saat penutupan katup cepat</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional lonjakan tekanan (hydraulic shock / water hammer) saat penutupan katup cepat.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Gelombang tekanan yang ditimbulkan penghentian mendadak kolom fluida bermassa inersia oleh katup 4/3 atau check valve.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa lonjakan tekanan (hydraulic shock / water hammer) saat penutupan katup cepat sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Lonjakan tekanan (hydraulic shock / water hammer) saat penutupan katup cepat dan mengevaluasi aspek kunci: Gelombang tekanan yang ditimbulkan penghentian mendadak kolom fluida bermassa inersia oleh katup 4/3 atau check valve.</p>
   <h4>Poin bahasan</h4><p>Gelombang tekanan yang ditimbulkan penghentian mendadak kolom fluida bermassa inersia oleh katup 4/3 atau check valve.</p>
   <h4>Definisi &amp; notasi</h4><p>Persamaan Joukowsky $\Delta p = \rho a \Delta v$; cepat rambat gelombang tekanan $a \approx 1000$–$1300$ m/s dalam pipa baja hidrolik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada $\rho=870$ kg/m&sup3;, $a=1200$ m/s, perubahan kecepatan mendadak $\Delta v=2$ m/s: lonjakan $\Delta p = (870)(1200)(2)/10^5 = 20{,}88$ bar tambahan di atas tekanan kerja [S4].</p>
@@ -986,9 +986,9 @@
   </details>
   <details>
   <summary><h3>D. Strategi mitigasi: soft-shifting, dekompresi, dan akumulator peredam</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional strategi mitigasi: soft-shifting, dekompresi, dan akumulator peredam.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pendekatan praktis mengurangi kejut tekanan melalui kontrol laju tutup katup, orifice pilot, dan peredam pulsa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa strategi mitigasi: soft-shifting, dekompresi, dan akumulator peredam sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Strategi mitigasi: soft-shifting, dekompresi, dan akumulator peredam dan mengevaluasi aspek kunci: Pendekatan praktis mengurangi kejut tekanan melalui kontrol laju tutup katup, orifice pilot, dan peredam pulsa.</p>
   <h4>Poin bahasan</h4><p>Pendekatan praktis mengurangi kejut tekanan melalui kontrol laju tutup katup, orifice pilot, dan peredam pulsa.</p>
   <h4>Definisi &amp; notasi</h4><p>Soft-shift solenoid; dekompresi bertahap (pre-decompression); pulsa damper.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur bertahap: pada press bertekanan 250 bar dengan volume silinder besar, lepaskan tekanan melalui jalur orifice kecil selama 0,2&ndash;0,5 detik sebelum katup utama 4/3 berpindah ke arah retract [S3][S4].</p>
@@ -999,9 +999,9 @@
   </details>
   <details>
   <summary><h3>E. Pemilihan material keras dan ketahanan erosi pada dudukan katup</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pemilihan material keras dan ketahanan erosi pada dudukan katup.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengaruh perlakuan panas (hardening), nitriding, dan geometri bertingkat (multi-stage trim) pada area penurunan tekanan ekstrem.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pemilihan material keras dan ketahanan erosi pada dudukan katup sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pemilihan material keras dan ketahanan erosi pada dudukan katup dan mengevaluasi aspek kunci: Pengaruh perlakuan panas (hardening), nitriding, dan geometri bertingkat (multi-stage trim) pada area penurunan tekanan ekstrem.</p>
   <h4>Poin bahasan</h4><p>Pengaruh perlakuan panas (hardening), nitriding, dan geometri bertingkat (multi-stage trim) pada area penurunan tekanan ekstrem.</p>
   <h4>Definisi &amp; notasi</h4><p>Kekerasan Rockwell C (HRC 55&ndash;62 pada spool/poppet); multi-stage pressure drop.</p>
   <h4>Rumus &amp; prosedur</h4><p>Analisis keausan: penurunan tekanan tunggal 250 bar memicu kecepatan jet sangat tinggi; membagi penurunan ke 2&ndash;3 tahap menurunkan kecepatan jet dan energi erosi secara drastis [S4][S6].</p>
@@ -1017,9 +1017,9 @@
 <p><strong>Catatan:</strong> Mengkuantifikasi disipasi daya akibat pencekikan, kebocoran, dan penurunan tekanan parasitik pada jaringan katup.</p>
   <details>
   <summary><h3>A. Neraca daya dan pemanasan fluida akibat rugi tekanan ($\Delta p \cdot Q$)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional neraca daya dan pemanasan fluida akibat rugi tekanan ($\delta p \cdot q$).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengubah seluruh $\Delta p$ melewati katup arah, tekanan, dan aliran menjadi laju pembangkitan panas (kW).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa neraca daya dan pemanasan fluida akibat rugi tekanan ($\delta p \cdot q$) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Neraca daya dan pemanasan fluida akibat rugi tekanan ($\Delta p \cdot Q$) dan mengevaluasi aspek kunci: Mengubah seluruh $\Delta p$ melewati katup arah, tekanan, dan aliran menjadi laju pembangkitan panas (kW).</p>
   <h4>Poin bahasan</h4><p>Mengubah seluruh $\Delta p$ melewati katup arah, tekanan, dan aliran menjadi laju pembangkitan panas (kW).</p>
   <h4>Definisi &amp; notasi</h4><p>Daya hilang $P_{loss} = \Delta p \cdot Q$; laju kenaikan suhu $\Delta T / \Delta t = P_{loss} / (m c_p)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada 10 bar penurunan total melintasi manifold pada 50 L/min: $P_{loss} = 0.83$ kW; bila massa oli 100 kg ($c_p \approx 2{,}0$ kJ/kg&middot;K), laju naik suhu adiabatik $\approx 0.25$ K/min [S4].</p>
@@ -1030,9 +1030,9 @@
   </details>
   <details>
   <summary><h3>B. Perbandingan efisiensi rangkaian: throttling vs unloading vs pump control</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional perbandingan efisiensi rangkaian: throttling vs unloading vs pump control.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Memetakan penghematan energi bersih pada siklus kerja industri nyata antara katup pencekik dan pengosong beban.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa perbandingan efisiensi rangkaian: throttling vs unloading vs pump control sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Perbandingan efisiensi rangkaian: throttling vs unloading vs pump control dan mengevaluasi aspek kunci: Memetakan penghematan energi bersih pada siklus kerja industri nyata antara katup pencekik dan pengosong beban.</p>
   <h4>Poin bahasan</h4><p>Memetakan penghematan energi bersih pada siklus kerja industri nyata antara katup pencekik dan pengosong beban.</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi sistem $\eta_{sys} = P_{out} / P_{in}$; duty cycle.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada press dengan 70% waktu idle, sistem unloading memotong daya buang hingga >90% dibanding sistem relief kontinu [S4].</p>
@@ -1043,9 +1043,9 @@
   </details>
   <details>
   <summary><h3>C. Titik panas lokal (hot spots) di dalam katup dan degradasi oksidasi oli</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional titik panas lokal (hot spots) di dalam katup dan degradasi oksidasi oli.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengapa suhu permukaan lokal pada celah relief atau throttle dapat jauh melampaui suhu tangki bulk.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa titik panas lokal (hot spots) di dalam katup dan degradasi oksidasi oli sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Titik panas lokal (hot spots) di dalam katup dan degradasi oksidasi oli dan mengevaluasi aspek kunci: Mengapa suhu permukaan lokal pada celah relief atau throttle dapat jauh melampaui suhu tangki bulk.</p>
   <h4>Poin bahasan</h4><p>Mengapa suhu permukaan lokal pada celah relief atau throttle dapat jauh melampaui suhu tangki bulk.</p>
   <h4>Definisi &amp; notasi</h4><p>Suhu oli bulk (optimal 40&ndash;55 &deg;C); batas oksidasi (aturan Arrhenius: laju oksidasi berlipat tiap +10 &deg;C di atas 60 &deg;C).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pengukuran diagnostik: gunakan termometer inframerah/kamera termal pada badan katup; suhu badan katup >15 &deg;C di atas suhu tangki menandakan kebocoran internal besar atau relief sedang membuka diam-diam [S3][S4].</p>
@@ -1056,9 +1056,9 @@
   </details>
   <details>
   <summary><h3>D. Strategi menurunkan $\Delta p$ parasitik pada blok manifold</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional strategi menurunkan $\delta p$ parasitik pada blok manifold.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pemilihan ukuran NG, penghindaran tikungan tajam, dan pengurangan tumpukan sandwich plate berlebih.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa strategi menurunkan $\delta p$ parasitik pada blok manifold sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Strategi menurunkan $\Delta p$ parasitik pada blok manifold dan mengevaluasi aspek kunci: Pemilihan ukuran NG, penghindaran tikungan tajam, dan pengurangan tumpukan sandwich plate berlebih.</p>
   <h4>Poin bahasan</h4><p>Pemilihan ukuran NG, penghindaran tikungan tajam, dan pengurangan tumpukan sandwich plate berlebih.</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor rugi lokal $K_L$; kecepatan fluida optimal; ukuran lubang bor manifold.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit desain: targetkan $\Delta p$ total jalur kerja maksimum (pompa &rarr; aktuator &rarr; tangki) tidak melebihi 10&ndash;15 bar pada debit nominal penuh [S4].</p>
@@ -1069,9 +1069,9 @@
   </details>
   <details>
   <summary><h3>E. Pemetaan beban termal sepanjang siklus kerja (thermal balance sheet)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pemetaan beban termal sepanjang siklus kerja (thermal balance sheet).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menyusun tabel sederhana rugi panas tiap fase (maju, tahan, balik, idle) untuk mengetahui apakah pendingin mencukupi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pemetaan beban termal sepanjang siklus kerja (thermal balance sheet) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pemetaan beban termal sepanjang siklus kerja (thermal balance sheet) dan mengevaluasi aspek kunci: Menyusun tabel sederhana rugi panas tiap fase (maju, tahan, balik, idle) untuk mengetahui apakah pendingin mencukupi.</p>
   <h4>Poin bahasan</h4><p>Menyusun tabel sederhana rugi panas tiap fase (maju, tahan, balik, idle) untuk mengetahui apakah pendingin mencukupi.</p>
   <h4>Definisi &amp; notasi</h4><p>Daya panas rata-rata berbobot waktu $\bar{P}_{loss} = \sum (P_i t_i) / \sum t_i$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada siklus 40 s: maju 10 s (4 kW), tahan 20 s (10 kW), balik 5 s (5 kW), idle 5 s (1 kW), rata-rata panas adalah $(40 + 200 + 25 + 5)/40 = 6{,}75$ kW [S4].</p>
@@ -1087,9 +1087,9 @@
 <p><strong>Catatan:</strong> Membahas hukum kubik kebocoran celah spool, mekanisme keausan partikel, dan peran filtrasi dalam menjaga keandalan katup.</p>
   <details>
   <summary><h3>A. Fisika kebocoran laminar annular (hukum kubik celah spool)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional fisika kebocoran laminar annular (hukum kubik celah spool).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Penurunan dan implikasi rekayasa persamaan Hagen-Poiseuille untuk celah melingkar konsentris dan eksentris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa fisika kebocoran laminar annular (hukum kubik celah spool) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Fisika kebocoran laminar annular (hukum kubik celah spool) dan mengevaluasi aspek kunci: Penurunan dan implikasi rekayasa persamaan Hagen-Poiseuille untuk celah melingkar konsentris dan eksentris.</p>
   <h4>Poin bahasan</h4><p>Penurunan dan implikasi rekayasa persamaan Hagen-Poiseuille untuk celah melingkar konsentris dan eksentris.</p>
   <h4>Definisi &amp; notasi</h4><p>Celah radial $c$; panjang land $L$; diameter $d$; faktor eksentrisitas (hingga 2,5x pada spool menempel dinding).</p>
   <h4>Rumus &amp; prosedur</h4><p>$Q_l = \frac{\pi d c^3 \Delta p}{12\mu L}$: saat keausan menggandakan celah dari $c=5$ &mu;m (0.0010 L/min) ke $c=10$ &mu;m (0.0084 L/min), kebocoran melonjak 8 kali lipat [S4][S6].</p>
@@ -1100,12 +1100,12 @@
   </details>
   <details>
   <summary><h3>B. Dampak kebocoran internal terhadap drift aktuator dan hilangnya gaya</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional dampak kebocoran internal terhadap drift aktuator dan hilangnya gaya.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengukuran laju turun/geser (creep) silinder akibat kebocoran spool DCV dibanding kebocoran dudukan poppet.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa dampak kebocoran internal terhadap drift aktuator dan hilangnya gaya sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Dampak kebocoran internal terhadap drift aktuator dan hilangnya gaya dan mengevaluasi aspek kunci: Pengukuran laju turun/geser (creep) silinder akibat kebocoran spool DCV dibanding kebocoran dudukan poppet.</p>
   <h4>Poin bahasan</h4><p>Pengukuran laju turun/geser (creep) silinder akibat kebocoran spool DCV dibanding kebocoran dudukan poppet.</p>
   <h4>Definisi &amp; notasi</h4><p>Kecepatan drift $v_d = Q_l / A$; kompensasi oleh PO check atau counterbalance.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bila kebocoran total katup 4/3 adalah 0,05 L/min pada silinder $d=100$ mm ($A=7854$ mm&sup2;): laju drift mencapai $v_d = (50\text{ cm}^3/\text{min})/(78{,}54\text{ cm}^2) = 0{,}64$ cm/min ($pprox 38$ cm/jam) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila kebocoran total katup 4/3 adalah 0,05 L/min pada silinder $d=100$ mm ($A=7854$ mm&sup2;): laju drift mencapai $v_d = (50\text{ cm}^3/\text{min})/(78{,}54\text{ cm}^2) = 0{,}64$ cm/min ($\approx 38$ cm/jam) [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: alasan mengapa spool DCV standar selalu disertai PO check untuk menahan beban diam; latihan: hitung laju drift untuk silinder berdiameter lebih kecil ($d=63$ mm).</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang kalkulasi seal piston (Buku 06).</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara kuantitatif alasan penggunaan PO check Bab 12C.</p>
@@ -1113,9 +1113,9 @@
   </details>
   <details>
   <summary><h3>C. Kode kebersihan fluida ISO 4406 dan target untuk tiap kelas katup</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional kode kebersihan fluida iso 4406 dan target untuk tiap kelas katup.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Cara membaca tiga angka kode ISO 4406 (&ge;4 &mu;m, &ge;6 &mu;m, &ge;14 &mu;m) dan peta target katup konvensional vs servo.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa kode kebersihan fluida iso 4406 dan target untuk tiap kelas katup sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Kode kebersihan fluida ISO 4406 dan target untuk tiap kelas katup dan mengevaluasi aspek kunci: Cara membaca tiga angka kode ISO 4406 (&ge;4 &mu;m, &ge;6 &mu;m, &ge;14 &mu;m) dan peta target katup konvensional vs servo.</p>
   <h4>Poin bahasan</h4><p>Cara membaca tiga angka kode ISO 4406 (&ge;4 &mu;m, &ge;6 &mu;m, &ge;14 &mu;m) dan peta target katup konvensional vs servo.</p>
   <h4>Definisi &amp; notasi</h4><p>ISO 4406 (contoh 18/16/13); batas partikel per mL fluida; kelas kebersihan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Target umum industri: katup arah/tekanan/aliran konvensional = 19/17/14 hingga 18/16/13; proporsional = 17/15/12; servo valve = 16/14/11 atau lebih bersih [S4].</p>
@@ -1126,9 +1126,9 @@
   </details>
   <details>
   <summary><h3>D. Mekanisme keausan abrasif, erosi, dan silting pada celah 3–15 &mu;m</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional mekanisme keausan abrasif, erosi, dan silting pada celah 3–15 &mu;m.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Bagaimana partikel berukuran sama dengan celah (clearance-sized particles) menjadi penyebab utama spool macet dan bocor.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa mekanisme keausan abrasif, erosi, dan silting pada celah 3–15 &mu;m sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Mekanisme keausan abrasif, erosi, dan silting pada celah 3–15 &mu;m dan mengevaluasi aspek kunci: Bagaimana partikel berukuran sama dengan celah (clearance-sized particles) menjadi penyebab utama spool macet dan bocor.</p>
   <h4>Poin bahasan</h4><p>Bagaimana partikel berukuran sama dengan celah (clearance-sized particles) menjadi penyebab utama spool macet dan bocor.</p>
   <h4>Definisi &amp; notasi</h4><p>Tiga-benda abrasif (three-body abrasion); silting (penyumbatan bertahap oleh partikel halus); scoring.</p>
   <h4>Rumus &amp; prosedur</h4><p>Proses silting: penumpukan partikel di bawah 5 &mu;m di sudut mati celah saat katup lama tidak bergerak menyebabkan kenaikan gaya gesek bertahap hingga spool terkunci di posisi tengah [S4][S6].</p>
@@ -1139,9 +1139,9 @@
   </details>
   <details>
   <summary><h3>E. Strategi penempatan filter (pressure, return, off-line) untuk proteksi katup</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional strategi penempatan filter (pressure, return, off-line) untuk proteksi katup.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Perbandingan filter tekanan tinggi di hulu katup proporsional/servo vs filter balik dan kidney loop.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa strategi penempatan filter (pressure, return, off-line) untuk proteksi katup sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Strategi penempatan filter (pressure, return, off-line) untuk proteksi katup dan mengevaluasi aspek kunci: Perbandingan filter tekanan tinggi di hulu katup proporsional/servo vs filter balik dan kidney loop.</p>
   <h4>Poin bahasan</h4><p>Perbandingan filter tekanan tinggi di hulu katup proporsional/servo vs filter balik dan kidney loop.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio filtrasi $\beta_x \ge 200$; filter pressure-line non-bypass untuk servo; return filter.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prinsip perlindungan: pasang filter tekanan tanpa bypass (berperingkat kolaps tinggi $\Delta p \ge 210$ bar) tepat di hulu servo valve disertai indikator clogging elektrik agar tidak memicu pembukaan bypass berpartikel [S3][S4].</p>
@@ -1152,9 +1152,9 @@
   </details>
   <details>
   <summary><h3>F. Evaluasi kebocoran eksternal, pemilihan seal statis, dan inspeksi visual</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional evaluasi kebocoran eksternal, pemilihan seal statis, dan inspeksi visual.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pengenalan tanda rembesan dini (sweating vs dripping) dan pencegahan masuknya debu serta kelembapan melalui port breather.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa evaluasi kebocoran eksternal, pemilihan seal statis, dan inspeksi visual sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Evaluasi kebocoran eksternal, pemilihan seal statis, dan inspeksi visual dan mengevaluasi aspek kunci: Pengenalan tanda rembesan dini (sweating vs dripping) dan pencegahan masuknya debu serta kelembapan melalui port breather.</p>
   <h4>Poin bahasan</h4><p>Pengenalan tanda rembesan dini (sweating vs dripping) dan pencegahan masuknya debu serta kelembapan melalui port breather.</p>
   <h4>Definisi &amp; notasi</h4><p>Kelas kebocoran (Class 1–4); seal NBR, FKM (Viton), PTFE; kompatibilitas fluida.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan pemeriksaan cepat: tandai semua sambungan setelah pembersihan, operasikan unit hingga suhu kerja penuh, dan periksa dengan kertas penyerap (jangan gunakan tangan telanjang untuk melacak kebocoran bertekanan tinggi!) [S3].</p>
@@ -1170,9 +1170,9 @@
 <p><strong>Catatan:</strong> Menjelaskan prinsip pengujian katup di test bench maupun in-situ menggunakan sensor tekanan, debit, dan suhu.</p>
   <details>
   <summary><h3>A. Konfigurasi dasar test bench katup hidrolik</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional konfigurasi dasar test bench katup hidrolik.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Susunan sumber daya variabel, manometer/transduser, flowmeter, katup beban, dan sistem pendingin uji.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa konfigurasi dasar test bench katup hidrolik sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Konfigurasi dasar test bench katup hidrolik dan mengevaluasi aspek kunci: Susunan sumber daya variabel, manometer/transduser, flowmeter, katup beban, dan sistem pendingin uji.</p>
   <h4>Poin bahasan</h4><p>Susunan sumber daya variabel, manometer/transduser, flowmeter, katup beban, dan sistem pendingin uji.</p>
   <h4>Definisi &amp; notasi</h4><p>Test rig; flowmeter turbin/gear; transduser tekanan; pemanas/pendingin teratur (40 &plusmn; 2 &deg;C).</p>
   <h4>Rumus &amp; prosedur</h4><p>Persyaratan uji konsisten: stabilkan viskositas dan suhu fluida sebelum mencatat kurva $\Delta p$–$Q$ atau cracking pressure agar hasil antar pengujian dapat dibandingkan [S4].</p>
@@ -1183,9 +1183,9 @@
   </details>
   <details>
   <summary><h3>B. Uji cracking pressure, override, dan reseat pada katup tekanan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional uji cracking pressure, override, dan reseat pada katup tekanan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Langkah mengukur titik mulai membuka, tekanan aliran penuh, dan hysteresis saat tekanan diturunkan kembali.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa uji cracking pressure, override, dan reseat pada katup tekanan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Uji cracking pressure, override, dan reseat pada katup tekanan dan mengevaluasi aspek kunci: Langkah mengukur titik mulai membuka, tekanan aliran penuh, dan hysteresis saat tekanan diturunkan kembali.</p>
   <h4>Poin bahasan</h4><p>Langkah mengukur titik mulai membuka, tekanan aliran penuh, dan hysteresis saat tekanan diturunkan kembali.</p>
   <h4>Definisi &amp; notasi</h4><p>Cracking pressure ($Q \approx 0{,}2$–$1$ L/min); reseat pressure; hysteresis band.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: naikkan tekanan perlahan sambil mengamati tetesan/aliran kecil pertama di saluran balik ($p_{cr}$), lanjutkan hingga debit penuh ($p_{full}$), lalu turunkan tekanan hingga aliran berhenti ($p_{reseat}$) [S4].</p>
@@ -1196,9 +1196,9 @@
   </details>
   <details>
   <summary><h3>C. Pengukuran kebocoran internal dan efisiensi perpindahan pada DCV</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pengukuran kebocoran internal dan efisiensi perpindahan pada dcv.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Prosedur dead-heading tiap port kerja (A/B) untuk mengukur aliran keluar di port tangki (T) pada tekanan nominal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pengukuran kebocoran internal dan efisiensi perpindahan pada dcv sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pengukuran kebocoran internal dan efisiensi perpindahan pada DCV dan mengevaluasi aspek kunci: Prosedur dead-heading tiap port kerja (A/B) untuk mengukur aliran keluar di port tangki (T) pada tekanan nominal.</p>
   <h4>Poin bahasan</h4><p>Prosedur dead-heading tiap port kerja (A/B) untuk mengukur aliran keluar di port tangki (T) pada tekanan nominal.</p>
   <h4>Definisi &amp; notasi</h4><p>Internal leakage rate (mL/min atau cm&sup3;/min); shifting force test.</p>
   <h4>Rumus &amp; prosedur</h4><p>Metode uji: pasang penutup (blind plug) pada port A dan B, beri tekanan uji (mis. 150 bar) ke port P, lalu tampung dan ukur debit keluar dari port T selama tepat 1 menit [S4].</p>
@@ -1209,9 +1209,9 @@
   </details>
   <details>
   <summary><h3>D. Pengujian katup aliran dan linearitas katup proporsional</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pengujian katup aliran dan linearitas katup proporsional.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Memverifikasi konsistensi debit pada perubahan tekanan beban 20&ndash;200 bar serta pemetaan kurva $Q$ vs arus perintah (I).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pengujian katup aliran dan linearitas katup proporsional sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pengujian katup aliran dan linearitas katup proporsional dan mengevaluasi aspek kunci: Memverifikasi konsistensi debit pada perubahan tekanan beban 20&ndash;200 bar serta pemetaan kurva $Q$ vs arus perintah (I).</p>
   <h4>Poin bahasan</h4><p>Memverifikasi konsistensi debit pada perubahan tekanan beban 20&ndash;200 bar serta pemetaan kurva $Q$ vs arus perintah (I).</p>
   <h4>Definisi &amp; notasi</h4><p>Regulated flow droop; linearity; deadband; step response.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur uji kompensasi tekanan: tahan bukaan kenop tetap, variasikan katup beban di hilir dari 20 ke 160 bar, dan pastikan penyimpangan debit tetap dalam toleransi katalog (&plusmn;3&ndash;5%) [S4].</p>
@@ -1222,9 +1222,9 @@
   </details>
   <details>
   <summary><h3>E. Pengujian in-situ tanpa membongkar manifold (diagnostic port testing)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional pengujian in-situ tanpa membongkar manifold (diagnostic port testing).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pemanfaatan titik uji cepat (minimess), flowmeter portabel, dan kamera termal untuk melokalisasi masalah di lapangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa pengujian in-situ tanpa membongkar manifold (diagnostic port testing) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Pengujian in-situ tanpa membongkar manifold (diagnostic port testing) dan mengevaluasi aspek kunci: Pemanfaatan titik uji cepat (minimess), flowmeter portabel, dan kamera termal untuk melokalisasi masalah di lapangan.</p>
   <h4>Poin bahasan</h4><p>Pemanfaatan titik uji cepat (minimess), flowmeter portabel, dan kamera termal untuk melokalisasi masalah di lapangan.</p>
   <h4>Definisi &amp; notasi</h4><p>In-line hydraulic tester (flow-pressure-temp); differential temperature check.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah isolasi: ukur debit penuh di saluran keluar pompa tanpa beban, lalu naikkan beban dengan katup jarum tester; penurunan debit tajam (&gt;10&ndash;15%) menunjukkan kebocoran internal di katup/pompa yang diuji [S3][S4].</p>
@@ -1240,9 +1240,9 @@
 <p><strong>Catatan:</strong> Menyediakan pohon keputusan diagnostik sistematis untuk gejala kegagalan katup arah, tekanan, aliran, dan proporsional.</p>
   <details>
   <summary><h3>A. Gejala katup arah: spool tidak bergeser, lambat, atau macet</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional gejala katup arah: spool tidak bergeser, lambat, atau macet.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Urutan pengecekan terstruktur dari sinyal listrik, tegangan koil, tekanan pilot, kontaminasi silting, hingga torsi baut berlebih.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa gejala katup arah: spool tidak bergeser, lambat, atau macet sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Gejala katup arah: spool tidak bergeser, lambat, atau macet dan mengevaluasi aspek kunci: Urutan pengecekan terstruktur dari sinyal listrik, tegangan koil, tekanan pilot, kontaminasi silting, hingga torsi baut berlebih.</p>
   <h4>Poin bahasan</h4><p>Urutan pengecekan terstruktur dari sinyal listrik, tegangan koil, tekanan pilot, kontaminasi silting, hingga torsi baut berlebih.</p>
   <h4>Definisi &amp; notasi</h4><p>Manual override pin; coil continuity/resistance; pilot supply $p_X$; drain back-pressure $p_Y$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pohon cepat: (1) tekan manual override pin &mdash; bila bergeser lancar, masalah ada pada koil/PLC/kabel; (2) bila tetap macet saat ditekan, curigai silting, baut terlalu kencang, atau tekanan pilot kurang [S4][S7].</p>
@@ -1253,9 +1253,9 @@
   </details>
   <details>
   <summary><h3>B. Gejala katup tekanan: tidak tercapai, terlalu tinggi, atau berosilasi/chatter</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional gejala katup tekanan: tidak tercapai, terlalu tinggi, atau berosilasi/chatter.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Diagnosa sumbatan orifice balancing, pegas patah, keausan dudukan pilot, dan tekanan balik di port vent/drain.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa gejala katup tekanan: tidak tercapai, terlalu tinggi, atau berosilasi/chatter sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Gejala katup tekanan: tidak tercapai, terlalu tinggi, atau berosilasi/chatter dan mengevaluasi aspek kunci: Diagnosa sumbatan orifice balancing, pegas patah, keausan dudukan pilot, dan tekanan balik di port vent/drain.</p>
   <h4>Poin bahasan</h4><p>Diagnosa sumbatan orifice balancing, pegas patah, keausan dudukan pilot, dan tekanan balik di port vent/drain.</p>
   <h4>Definisi &amp; notasi</h4><p>Orifice tersumbat; wire drawing seat; pegas lelah; resonansi debit rendah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tabel gejala: (a) tekanan tidak mau naik &rarr; relief terbuka/kotoran di pilot seat/vent terbuka; (b) tekanan meledak tinggi &rarr; orifice balancing buntu/drain tersumbat; (c) suara nyaring bergetar &rarr; udara/aerasi atau ukuran terlalu besar [S4].</p>
@@ -1266,9 +1266,9 @@
   </details>
   <details>
   <summary><h3>C. Gejala katup aliran dan check valve: kecepatan berubah, drift, dan kejut</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional gejala katup aliran dan check valve: kecepatan berubah, drift, dan kejut.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Memetakan kegagalan spool kompensator macet, reverse check bocor, dan pegas check patah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa gejala katup aliran dan check valve: kecepatan berubah, drift, dan kejut sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Gejala katup aliran dan check valve: kecepatan berubah, drift, dan kejut dan mengevaluasi aspek kunci: Memetakan kegagalan spool kompensator macet, reverse check bocor, dan pegas check patah.</p>
   <h4>Poin bahasan</h4><p>Memetakan kegagalan spool kompensator macet, reverse check bocor, dan pegas check patah.</p>
   <h4>Definisi &amp; notasi</h4><p>Kompensator lengket; internal bypass leakage; chatter check valve.</p>
   <h4>Rumus &amp; prosedur</h4><p>Isolasi check valve: bila silinder merosot walau PO check terpasang, pisahkan jalur selang di sisi pilot untuk memastikan tekanan sisa tidak menahan pin pilot tetap terbuka [S4].</p>
@@ -1279,9 +1279,9 @@
   </details>
   <details>
   <summary><h3>D. Gejala katup proporsional dan servo: hunting, offset, dan respons lambat</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional gejala katup proporsional dan servo: hunting, offset, dan respons lambat.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pemeriksaan kualitas daya listrik, sinyal referensi, dither, noise EMI, dan kebersihan oli ISO 4406.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa gejala katup proporsional dan servo: hunting, offset, dan respons lambat sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Gejala katup proporsional dan servo: hunting, offset, dan respons lambat dan mengevaluasi aspek kunci: Pemeriksaan kualitas daya listrik, sinyal referensi, dither, noise EMI, dan kebersihan oli ISO 4406.</p>
   <h4>Poin bahasan</h4><p>Pemeriksaan kualitas daya listrik, sinyal referensi, dither, noise EMI, dan kebersihan oli ISO 4406.</p>
   <h4>Definisi &amp; notasi</h4><p>Cable shielding; ground loop; offset nulling; hysteresis berlebih.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist verifikasi: (1) pastikan tegangan suplai amplifier stabil; (2) periksa arus koil aktual dengan clamp meter; (3) periksa suhu dan kode kebersihan oli; (4) ukur deviasi sensor LVDT [S4][S6].</p>
@@ -1292,9 +1292,9 @@
   </details>
   <details>
   <summary><h3>E. Dokumentasi akar masalah (root cause) dan analisis kegagalan berulang</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional dokumentasi akar masalah (root cause) dan analisis kegagalan berulang.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Pencatatan kronologi gejala, pembacaan parameter uji, inspeksi foto komponen rusak, dan tindakan pencegahan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa dokumentasi akar masalah (root cause) dan analisis kegagalan berulang sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Dokumentasi akar masalah (root cause) dan analisis kegagalan berulang dan mengevaluasi aspek kunci: Pencatatan kronologi gejala, pembacaan parameter uji, inspeksi foto komponen rusak, dan tindakan pencegahan.</p>
   <h4>Poin bahasan</h4><p>Pencatatan kronologi gejala, pembacaan parameter uji, inspeksi foto komponen rusak, dan tindakan pencegahan.</p>
   <h4>Definisi &amp; notasi</h4><p>5-Why analysis; rekaman tekanan/suhu/kode ISO 4406; MTBF.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur penutupan kasus: pastikan setiap penggantian katup disertai catatan penyebab mendasar (kontaminasi, panas, lonjakan tekanan, atau salah pemasangan) dan verifikasi uji ulang sebelum mesin diserahkan ke produksi [S3].</p>
@@ -1310,9 +1310,9 @@
 <p><strong>Catatan:</strong> Menerapkan prinsip keselamatan sistem daya fluida, prosedur pelepasan energi tersimpan, dan jadwal perawatan katup.</p>
   <details>
   <summary><h3>A. Aturan keselamatan dasar sistem katup menurut ISO 4413:1998 / EN ISO 4413</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional aturan keselamatan dasar sistem katup menurut iso 4413:1998 / en iso 4413.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Prinsip pencegahan bahaya energi fluida bertekanan tinggi, pengamanan gagal-aman, dan batas akses pengatur.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa aturan keselamatan dasar sistem katup menurut iso 4413:1998 / en iso 4413 sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Aturan keselamatan dasar sistem katup menurut ISO 4413:1998 / EN ISO 4413 dan mengevaluasi aspek kunci: Prinsip pencegahan bahaya energi fluida bertekanan tinggi, pengamanan gagal-aman, dan batas akses pengatur.</p>
   <h4>Poin bahasan</h4><p>Prinsip pencegahan bahaya energi fluida bertekanan tinggi, pengamanan gagal-aman, dan batas akses pengatur.</p>
   <h4>Definisi &amp; notasi</h4><p>Zero-energy state; fail-safe design; pelindung semprotan (hose bursting guards); penandaan permanen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Persyaratan inti EN ISO 4413: semua sistem wajib memiliki alat pembatas tekanan yang andal, katup penahan beban vertikal yang aman, serta label identifikasi jelas untuk setiap fungsi katup dan arah aliran [S3].</p>
@@ -1323,9 +1323,9 @@
   </details>
   <details>
   <summary><h3>B. Prosedur Lockout/Tagout (LOTO) dan pelepasan energi tersimpan</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional prosedur lockout/tagout (loto) dan pelepasan energi tersimpan.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Langkah aman mengisolasi tekanan pompa, mengosongkan akumulator, dan mengganjal beban mekanis sebelum membuka katup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa prosedur lockout/tagout (loto) dan pelepasan energi tersimpan sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Prosedur Lockout/Tagout (LOTO) dan pelepasan energi tersimpan dan mengevaluasi aspek kunci: Langkah aman mengisolasi tekanan pompa, mengosongkan akumulator, dan mengganjal beban mekanis sebelum membuka katup.</p>
   <h4>Poin bahasan</h4><p>Langkah aman mengisolasi tekanan pompa, mengosongkan akumulator, dan mengganjal beban mekanis sebelum membuka katup.</p>
   <h4>Definisi &amp; notasi</h4><p>LOTO; mechanical prop/block; bleed-down port; verifikasi tekanan nol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan wajib: (1) turunkan atau ganjal beban mekanis ke posisi aman; (2) matikan dan kunci sumber listrik pompa; (3) operasikan katup manual/bleed untuk membuang tekanan terperangkap; (4) baca manometer 0 bar [S3].</p>
@@ -1336,9 +1336,9 @@
   </details>
   <details>
   <summary><h3>C. Program pemeliharaan preventif (PM) dan pemantauan kondisi katup</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional program pemeliharaan preventif (pm) dan pemantauan kondisi katup.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menentukan interval inspeksi visual, uji fungsi manual katup darurat, pengambilan sampel oli, dan pengukuran suhu termal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa program pemeliharaan preventif (pm) dan pemantauan kondisi katup sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Program pemeliharaan preventif (PM) dan pemantauan kondisi katup dan mengevaluasi aspek kunci: Menentukan interval inspeksi visual, uji fungsi manual katup darurat, pengambilan sampel oli, dan pengukuran suhu termal.</p>
   <h4>Poin bahasan</h4><p>Menentukan interval inspeksi visual, uji fungsi manual katup darurat, pengambilan sampel oli, dan pengukuran suhu termal.</p>
   <h4>Definisi &amp; notasi</h4><p>Jadwal harian, bulanan, tahunan; analisis oli periodik; trend kebocoran.</p>
   <h4>Rumus &amp; prosedur</h4><p>Contoh jadwal terstruktur: mingguan = cek suara/suhu badan katup & kebocoran; bulanan = cek indikator filter & uji manual katup standby; 6&ndash;12 bulanan = sampel ISO 4406 dan uji titik tekanan [S3][S4].</p>
@@ -1349,9 +1349,9 @@
   </details>
   <details>
   <summary><h3>D. Rekondisi, penggantian O-ring, dan penyimpanan suku cadang katup</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional rekondisi, penggantian o-ring, dan penyimpanan suku cadang katup.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Kapan katup layak diservis (ganti seal/koil) dibanding diganti baru (keausan land spool/bodi) serta tata cara penyimpanan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa rekondisi, penggantian o-ring, dan penyimpanan suku cadang katup sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Rekondisi, penggantian O-ring, dan penyimpanan suku cadang katup dan mengevaluasi aspek kunci: Kapan katup layak diservis (ganti seal/koil) dibanding diganti baru (keausan land spool/bodi) serta tata cara penyimpanan.</p>
   <h4>Poin bahasan</h4><p>Kapan katup layak diservis (ganti seal/koil) dibanding diganti baru (keausan land spool/bodi) serta tata cara penyimpanan.</p>
   <h4>Definisi &amp; notasi</h4><p>Shelf life elastomer (NBR/FKM); perlindungan korosi VCI; penutup port debu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan keputusan: ganti seluruh katup bila ditemukan keausan alur/scoring pada spool presisi atau wire-drawing parah pada bodi utama karena celah mikro tidak dapat dipulihkan di bengkel standar [S4].</p>
@@ -1362,9 +1362,9 @@
   </details>
   <details>
   <summary><h3>E. Audit kepatuhan keselamatan dan dokumentasi perubahan desain (MOC)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional audit kepatuhan keselamatan dan dokumentasi perubahan desain (moc).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengendalikan perubahan kecil seperti menukar tipe spool, mengubah setelan tekanan, atau mengganti merek katup.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa audit kepatuhan keselamatan dan dokumentasi perubahan desain (moc) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Audit kepatuhan keselamatan dan dokumentasi perubahan desain (MOC) dan mengevaluasi aspek kunci: Mengendalikan perubahan kecil seperti menukar tipe spool, mengubah setelan tekanan, atau mengganti merek katup.</p>
   <h4>Poin bahasan</h4><p>Mengendalikan perubahan kecil seperti menukar tipe spool, mengubah setelan tekanan, atau mengganti merek katup.</p>
   <h4>Definisi &amp; notasi</h4><p>Management of Change (MOC); pembaruan skematik as-built; otorisasi teknik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur MOC: setiap kali tipe spool atau nilai tekanan diubah, perbarui gambar ISO 1219, hitung ulang margin tekanan &amp; arus balik, verifikasi kompatibilitas ISO 4401/5781, dan arsipkan bukti persetujuan [S1][S2][S3].</p>
@@ -1380,9 +1380,9 @@
 <p><strong>Catatan:</strong> Menyatukan seluruh pengetahuan Buku 05 ke dalam alur kerja sistematis dari kebutuhan fungsional hingga daftar komponen (BOM) terverifikasi.</p>
   <details>
   <summary><h3>A. Daftar periksa kebutuhan fungsional dan kondisi operasi</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional daftar periksa kebutuhan fungsional dan kondisi operasi.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Mengumpulkan seluruh parameter masukan: tekanan kerja maksimum/puncak, debit maju/balik, jenis fluida, suhu, siklus kerja, dan lingkungan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa daftar periksa kebutuhan fungsional dan kondisi operasi sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Daftar periksa kebutuhan fungsional dan kondisi operasi dan mengevaluasi aspek kunci: Mengumpulkan seluruh parameter masukan: tekanan kerja maksimum/puncak, debit maju/balik, jenis fluida, suhu, siklus kerja, dan lingkungan.</p>
   <h4>Poin bahasan</h4><p>Mengumpulkan seluruh parameter masukan: tekanan kerja maksimum/puncak, debit maju/balik, jenis fluida, suhu, siklus kerja, dan lingkungan.</p>
   <h4>Definisi &amp; notasi</h4><p>Lembar spesifikasi (Valve Datasheet); $p_{work}$, $p_{peak}$, $Q_{ext}$, $Q_{ret}$, ISO VG, $T_{amb}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: verifikasi rasio luas silinder untuk menghitung $Q_{ret}$, petakan kebutuhan fail-safe saat daya hilang, dan tetapkan target kebersihan ISO 4406 sebelum memilih merek atau model [S3][S4].</p>
@@ -1393,9 +1393,9 @@
   </details>
   <details>
   <summary><h3>B. Alur seleksi terintegrasi: arah, tekanan, aliran, dan modulasi proporsional</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional alur seleksi terintegrasi: arah, tekanan, aliran, dan modulasi proporsional.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Matriks keputusan bertahap memilih keluarga katup paling sederhana yang memenuhi presisi, efisiensi, dan keselamatan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa alur seleksi terintegrasi: arah, tekanan, aliran, dan modulasi proporsional sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Alur seleksi terintegrasi: arah, tekanan, aliran, dan modulasi proporsional dan mengevaluasi aspek kunci: Matriks keputusan bertahap memilih keluarga katup paling sederhana yang memenuhi presisi, efisiensi, dan keselamatan.</p>
   <h4>Poin bahasan</h4><p>Matriks keputusan bertahap memilih keluarga katup paling sederhana yang memenuhi presisi, efisiensi, dan keselamatan.</p>
   <h4>Definisi &amp; notasi</h4><p>Decision matrix; trade-off on/off vs proporsional; sandwich modular vs line-mounted.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan seleksi: (1) tentukan katup arah &amp; pola tengah (Bab 2&ndash;4); (2) tambahkan pengaman tekanan &amp; beban (Bab 5&ndash;10); (3) pilih kontrol kecepatan &amp; check (Bab 11&ndash;12); (4) evaluasi proporsional bila diperlukan (Bab 13) [S4].</p>
@@ -1406,9 +1406,9 @@
   </details>
   <details>
   <summary><h3>C. Verifikasi silang batas kinerja: $\Delta p$, panas, pilot, dan gaya aliran</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional verifikasi silang batas kinerja: $\delta p$, panas, pilot, dan gaya aliran.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Audit akhir terhadap operating envelope, rugi daya panas rata-rata, kecukupan tekanan pilot, dan batas tekanan port T.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa verifikasi silang batas kinerja: $\delta p$, panas, pilot, dan gaya aliran sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Verifikasi silang batas kinerja: $\Delta p$, panas, pilot, dan gaya aliran dan mengevaluasi aspek kunci: Audit akhir terhadap operating envelope, rugi daya panas rata-rata, kecukupan tekanan pilot, dan batas tekanan port T.</p>
   <h4>Poin bahasan</h4><p>Audit akhir terhadap operating envelope, rugi daya panas rata-rata, kecukupan tekanan pilot, dan batas tekanan port T.</p>
   <h4>Definisi &amp; notasi</h4><p>Audit envelope; $\sum P_{loss}$; $p_{pilot,\min}$; $p_{T,\max}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek kuantitatif wajib: hitung $\Delta p$ melewati tiap katup pada aliran puncak, jumlahkan daya panas, cek apakah unloading dibutuhkan, dan verifikasi margin tekanan antar katup tekanan minimal 15&ndash;25 bar [S1][S2][S4].</p>
@@ -1419,9 +1419,9 @@
   </details>
   <details>
   <summary><h3>D. Penyusunan Bill of Materials (BOM) dan spesifikasi pemasangan akhir</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional penyusunan bill of materials (bom) dan spesifikasi pemasangan akhir.</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Menyusun rincian lengkap kode pemesanan, kit seal, baut mounting, koil listrik, serta label identifikasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa penyusunan bill of materials (bom) dan spesifikasi pemasangan akhir sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Penyusunan Bill of Materials (BOM) dan spesifikasi pemasangan akhir dan mengevaluasi aspek kunci: Menyusun rincian lengkap kode pemesanan, kit seal, baut mounting, koil listrik, serta label identifikasi.</p>
   <h4>Poin bahasan</h4><p>Menyusun rincian lengkap kode pemesanan, kit seal, baut mounting, koil listrik, serta label identifikasi.</p>
   <h4>Definisi &amp; notasi</h4><p>BOM; ordering code; tegangan koil; konektor DIN 43650/EN 175301-803; kelas baut ISO 898-1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist BOM: pastikan kode mencakup ukuran NG, tipe spool, jenis aktuasi, tegangan koil, konfigurasi pilot/drain (X/Y), material seal (NBR/FKM), serta kelengkapan baut dan O-ring yang cocok [S1][S2].</p>
@@ -1432,9 +1432,9 @@
   </details>
   <details>
   <summary><h3>E. Proyek penutup dan jembatan ke Buku 06 (Silinder dan Motor Hidrolik)</h3></summary>
-  <p><strong>Catatan:</strong> Pembahasan terfokus pada aspek teknis dan batas operasional proyek penutup dan jembatan ke buku 06 (silinder dan motor hidrolik).</p>
+  <p><strong>Catatan:</strong> Menitikberatkan analisis spesifik pada Studi kasus perancangan paket katup lengkap beserta pemetaan antarmuka menuju perancangan aktuator pada buku berikutnya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menguasai prinsip kerja, parameter teknis, dan penerapan rekayasa proyek penutup dan jembatan ke buku 06 (silinder dan motor hidrolik) sesuai standar daya fluida industri.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan konsep Proyek penutup dan jembatan ke Buku 06 (Silinder dan Motor Hidrolik) dan mengevaluasi aspek kunci: Studi kasus perancangan paket katup lengkap beserta pemetaan antarmuka menuju perancangan aktuator pada buku berikutnya.</p>
   <h4>Poin bahasan</h4><p>Studi kasus perancangan paket katup lengkap beserta pemetaan antarmuka menuju perancangan aktuator pada buku berikutnya.</p>
   <h4>Definisi &amp; notasi</h4><p>Antarmuka manifold-ke-aktuator; spesifikasi port kerja; parameter kontrol kecepatan dan penahan beban.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tugas akhir: rancang paket katup untuk unit pengangkat vertikal 10 ton (maju cepat, tahan aman tanpa drift, turun halus terkendali, hemat energi idle) lengkap dengan daftar setelan tekanan, verifikasi daya panas, dan rencana PM [S1][S2][S3][S4].</p>
@@ -1452,6 +1452,6 @@
 <li>[S3] ISO 4413:1998 (serta padanan EN ISO 4413). <em>Hydraulic fluid power &mdash; General rules and safety requirements for systems and their components</em>. International Organization for Standardization. <a href="https://cdn.standards.iteh.ai/samples/21935/5c15ce3076c746f5b8a252dcbeadfa9b/ISO-4413-1998.pdf">Sampel resmi ISO 4413:1998</a>.</li>
 <li>[S4] Esposito, A. (2009). <em>Fluid Power with Applications</em> (ed. 7). Pearson. ISBN-13: 978-0-13-513690-4. <a href="https://www.pearson.com/en-us/subject-catalog/p/fluid-power-with-applications/P200000001006/9780135136904">Halaman katalog Pearson</a>.</li>
 <li>[S5] ISO 1219-1:2012/Amd.1:2016. <em>Fluid power systems and components &mdash; Graphical symbols and circuit diagrams &mdash; Part 1</em>. International Organization for Standardization.</li>
-<li>[S6] Merritt, H. E. (1967). <em>Hydraulic Control Systems</em>. John Wiley &amp; Sons.</li>
-<li>[S7] Parr, A. (2011). <em>Hydraulics and Pneumatics: A Technician's and Engineer's Guide</em> (ed. 3). Butterworth-Heinemann.</li>
+<li>[S6] Merritt, H. E. (1967). <em>Hydraulic Control Systems</em>. John Wiley &amp; Sons. ISBN-13: 978-0-471-59617-2.</li>
+<li>[S7] Parr, A. (2011). <em>Hydraulics and Pneumatics: A Technician's and Engineer's Guide</em> (ed. 3). Butterworth-Heinemann. ISBN-13: 978-0-08-096674-8.</li>
 </ul>
