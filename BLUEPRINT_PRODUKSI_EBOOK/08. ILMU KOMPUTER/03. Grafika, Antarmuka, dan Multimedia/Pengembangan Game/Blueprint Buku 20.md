@@ -10,28 +10,28 @@
 
 <h2>Daftar Bab Buku 20</h2>
 <ol>
-<li>Bab 1: Bab 1: Arsitektur Unreal Engine 5 dan Lingkungan Editor (6 subbab)</li>
-<li>Bab 2: Bab 2: Blueprint Visual Scripting: Variabel, Fungsi, dan Macro (5 subbab)</li>
-<li>Bab 3: Bab 3: C++ untuk Unreal Engine: Makro Refleksi dan Memori (5 subbab)</li>
-<li>Bab 4: Bab 4: Sinergi Blueprint dan C++ dalam Alur Produksi (5 subbab)</li>
-<li>Bab 5: Bab 5: Gameplay Framework: GameMode, Pawn, Character, dan Controller (5 subbab)</li>
-<li>Bab 6: Bab 6: Enhanced Input System: Action, Context, Modifier, dan Trigger (5 subbab)</li>
-<li>Bab 7: Bab 7: Desain Level, World Partition, dan Aliran Spasial (5 subbab)</li>
-<li>Bab 8: Bab 8: Nanite, Geometri Virtualisasi, dan Optimalisasi Aset 3D (5 subbab)</li>
-<li>Bab 9: Bab 9: Pencahayaan Dinamis, Lumen, dan Virtual Shadow Maps (5 subbab)</li>
-<li>Bab 10: Bab 10: Material Editor, PBR, dan Shader Berbasis Node (5 subbab)</li>
-<li>Bab 11: Bab 11: Animasi Karakter: Persona, Animation Blueprint, dan Control Rig (5 subbab)</li>
-<li>Bab 12: Bab 12: Fisika Chaos, Kolisi, Raycast/Line Trace, dan Destruksi (5 subbab)</li>
-<li>Bab 13: Bab 13: Sistem AI: NavMesh, Behavior Tree, Blackboard, dan EQS (5 subbab)</li>
-<li>Bab 14: Bab 14: Audio MetaSounds dan Efek Visual Niagara (5 subbab)</li>
-<li>Bab 15: Bab 15: Antarmuka UMG, Common UI, dan Visualisasi Arsitektur (5 subbab)</li>
-<li>Bab 16: Bab 16: Replikasi Jaringan Dasar dan Multiplayer Client-Server (5 subbab)</li>
-<li>Bab 17: Bab 17: Profiling Unreal Insights, Debugging, dan Optimasi Kinerja (5 subbab)</li>
-<li>Bab 18: Bab 18: Cooking, Packaging, dan Penerbitan PC serta Konsol (5 subbab)</li>
+<li>Bab 1: Arsitektur Unreal Engine 5 dan Lingkungan Editor (6 subbab)</li>
+<li>Bab 2: Blueprint Visual Scripting: Variabel, Fungsi, dan Macro (5 subbab)</li>
+<li>Bab 3: C++ untuk Unreal Engine: Makro Refleksi dan Memori (5 subbab)</li>
+<li>Bab 4: Sinergi Blueprint dan C++ dalam Alur Produksi (5 subbab)</li>
+<li>Bab 5: Gameplay Framework: GameMode, Pawn, Character, dan Controller (5 subbab)</li>
+<li>Bab 6: Enhanced Input System: Action, Context, Modifier, dan Trigger (5 subbab)</li>
+<li>Bab 7: Desain Level, World Partition, dan Aliran Spasial (5 subbab)</li>
+<li>Bab 8: Nanite, Geometri Virtualisasi, dan Optimalisasi Aset 3D (5 subbab)</li>
+<li>Bab 9: Pencahayaan Dinamis, Lumen, dan Virtual Shadow Maps (5 subbab)</li>
+<li>Bab 10: Material Editor, PBR, dan Shader Berbasis Node (5 subbab)</li>
+<li>Bab 11: Animasi Karakter: Persona, Animation Blueprint, dan Control Rig (5 subbab)</li>
+<li>Bab 12: Fisika Chaos, Kolisi, Raycast/Line Trace, dan Destruksi (5 subbab)</li>
+<li>Bab 13: Sistem AI: NavMesh, Behavior Tree, Blackboard, dan EQS (5 subbab)</li>
+<li>Bab 14: Audio MetaSounds dan Efek Visual Niagara (5 subbab)</li>
+<li>Bab 15: Antarmuka UMG, Common UI, dan Visualisasi Arsitektur (5 subbab)</li>
+<li>Bab 16: Replikasi Jaringan Dasar dan Multiplayer Client-Server (5 subbab)</li>
+<li>Bab 17: Profiling Unreal Insights, Debugging, dan Optimasi Kinerja (5 subbab)</li>
+<li>Bab 18: Cooking, Packaging, dan Penerbitan PC serta Konsol (5 subbab)</li>
 </ol>
 
 <details>
-<summary><h2>Bab 1: Bab 1: Arsitektur Unreal Engine 5 dan Lingkungan Editor</h2></summary>
+<summary><h2>Bab 1: Arsitektur Unreal Engine 5 dan Lingkungan Editor</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memetakan fondasi arsitektur Unreal Engine 5, konvensi satuan sentimeter, struktur proyek, serta alur kerja ruang kerja Editor bagi pengembang gim dan visualisasi arsitektur.</p>
   <details>
   <summary><h3>A. Ekosistem Unreal Engine 5 dan Perbandingan Peran</h3></summary>
@@ -114,7 +114,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 2: Bab 2: Blueprint Visual Scripting: Variabel, Fungsi, dan Macro</h2></summary>
+<summary><h2>Bab 2: Blueprint Visual Scripting: Variabel, Fungsi, dan Macro</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah tata cara pemrograman visual Blueprint di UE5 secara terstruktur agar graf tetap rapi, mudah dirawat, dan bebas kusut kabel logika.</p>
   <details>
   <summary><h3>A. Event Graph, Construction Script, dan Execution Pin</h3></summary>
@@ -184,7 +184,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 3: Bab 3: C++ untuk Unreal Engine: Makro Refleksi dan Memori</h2></summary>
+<summary><h2>Bab 3: C++ untuk Unreal Engine: Makro Refleksi dan Memori</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan dasar C++ modern yang disesuaikan dengan sistem refleksi, makro, manajemen memori otomatis (Garbage Collection), serta kontainer khas Unreal Engine 5.</p>
   <details>
   <summary><h3>A. Hierarki Kelas UObject, AActor, APawn, dan UActorComponent</h3></summary>
@@ -254,7 +254,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 4: Bab 4: Sinergi Blueprint dan C++ dalam Alur Produksi</h2></summary>
+<summary><h2>Bab 4: Sinergi Blueprint dan C++ dalam Alur Produksi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini merumuskan arsitektur hibrida yang menjadi kekuatan utama UE5: menempatkan fondasi sistem dan kinerja di C++ serta iterasi visual dan konten cepat di Blueprint.</p>
   <details>
   <summary><h3>A. Matriks Keputusan: Kapan Menulis C++ vs Blueprint</h3></summary>
@@ -324,7 +324,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 5: Bab 5: Gameplay Framework: GameMode, Pawn, Character, dan Controller</h2></summary>
+<summary><h2>Bab 5: Gameplay Framework: GameMode, Pawn, Character, dan Controller</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah kerangka kerja inti permainan milik Unreal Engine yang memisahkan aturan pertandingan, otak pengendali, tubuh karakter, serta status pemain.</p>
   <details>
   <summary><h3>A. GameMode, GameState, dan Siklus Aturan Pertandingan</h3></summary>
@@ -394,7 +394,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 6: Bab 6: Enhanced Input System: Action, Context, Modifier, dan Trigger</h2></summary>
+<summary><h2>Bab 6: Enhanced Input System: Action, Context, Modifier, dan Trigger</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah sistem masukan resmi UE5 (Enhanced Input) yang menggantikan sistem lama UE4 untuk menangani aksi kompleks, tombol ganda, dan pemetaan ulang kontrol.</p>
   <details>
   <summary><h3>A. Arsitektur Enhanced Input: Empat Pilar Utama</h3></summary>
@@ -464,7 +464,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Bab 7: Desain Level, World Partition, dan Aliran Spasial</h2></summary>
+<summary><h2>Bab 7: Desain Level, World Partition, dan Aliran Spasial</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan teknik merancang peta kecil maupun dunia terbuka skala luas menggunakan World Partition, Data Layers, serta prinsip blockout ruang yang terukur.</p>
   <details>
   <summary><h3>A. Blockout (Greyboxing), Modeling Tools, dan Proporsi</h3></summary>
@@ -534,7 +534,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 8: Bab 8: Nanite, Geometri Virtualisasi, dan Optimalisasi Aset 3D</h2></summary>
+<summary><h2>Bab 8: Nanite, Geometri Virtualisasi, dan Optimalisasi Aset 3D</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah cara kerja teknologi geometri mikropoligon virtualisasi Nanite di UE5, batasan teknisnya, serta panduan menyiapkan aset 3D yang tajam namun tetap hemat disk dan GPU.</p>
   <details>
   <summary><h3>A. Konsep Virtualized Micropolygon Geometry (Nanite)</h3></summary>
@@ -604,7 +604,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 9: Bab 9: Pencahayaan Dinamis, Lumen, dan Virtual Shadow Maps</h2></summary>
+<summary><h2>Bab 9: Pencahayaan Dinamis, Lumen, dan Virtual Shadow Maps</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan revolusi pencahayaan dinamis real-time di UE5 melalui Lumen Global Illumination, Reflections, Virtual Shadow Maps, serta disiplin optimasi pencahayaan.</p>
   <details>
   <summary><h3>A. Arsitektur Lumen: Global Illumination dan Reflections</h3></summary>
@@ -674,7 +674,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 10: Bab 10: Material Editor, PBR, dan Shader Berbasis Node</h2></summary>
+<summary><h2>Bab 10: Material Editor, PBR, dan Shader Berbasis Node</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah penyusunan material berbasis fisika (PBR) menggunakan graf node Material Editor, pengoptimalan Master Material dan Material Instance, serta parameter dinamis runtime.</p>
   <details>
   <summary><h3>A. Prinsip Physically Based Rendering (PBR) di UE5</h3></summary>
@@ -744,7 +744,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 11: Bab 11: Animasi Karakter: Persona, Animation Blueprint, dan Control Rig</h2></summary>
+<summary><h2>Bab 11: Animasi Karakter: Persona, Animation Blueprint, dan Control Rig</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah sistem animasi UE5 mulai dari inspeksi kerangka tulang di Persona, penyusunan Animation Blueprint dan Blend Space, animasi prosedural Control Rig, hingga retargeting.</p>
   <details>
   <summary><h3>A. Ekosistem Persona, Skeletal Mesh, dan Skeleton Asset</h3></summary>
@@ -814,7 +814,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 12: Bab 12: Fisika Chaos, Kolisi, Raycast/Line Trace, dan Destruksi</h2></summary>
+<summary><h2>Bab 12: Fisika Chaos, Kolisi, Raycast/Line Trace, dan Destruksi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah sistem fisika bawaan UE5 (Chaos), pengaturan profil kolisi agar akurat dan ringan, kueri Line Trace untuk deteksi interaksi, serta dasar destruksi terstruktur.</p>
   <details>
   <summary><h3>A. Arsitektur Fisika Chaos dan Collision Primitives</h3></summary>
@@ -884,7 +884,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 13: Bab 13: Sistem AI: NavMesh, Behavior Tree, Blackboard, dan EQS</h2></summary>
+<summary><h2>Bab 13: Sistem AI: NavMesh, Behavior Tree, Blackboard, dan EQS</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan teknik membangun kecerdasan buatan NPC yang mampu mencari rute, mengingat status di Blackboard, mengambil keputusan memakai Behavior Tree, serta mengevaluasi posisi taktis lewat EQS.</p>
   <details>
   <summary><h3>A. NavMeshBoundsVolume dan Navigasi Agen</h3></summary>
@@ -954,7 +954,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 14: Bab 14: Audio MetaSounds dan Efek Visual Niagara</h2></summary>
+<summary><h2>Bab 14: Audio MetaSounds dan Efek Visual Niagara</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membedah pembuatan audio prosedural modern memakai MetaSounds, optimasi Sound Cue dan Attenuation, serta perancangan efek partikel generasi baru Niagara di UE5.</p>
   <details>
   <summary><h3>A. Arsitektur MetaSounds dan Sintesis Audio Prosedural</h3></summary>
@@ -1024,7 +1024,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 15: Bab 15: Antarmuka UMG, Common UI, dan Visualisasi Arsitektur</h2></summary>
+<summary><h2>Bab 15: Antarmuka UMG, Common UI, dan Visualisasi Arsitektur</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan penyusunan antarmuka pengguna dengan Unreal Motion Graphics (UMG), dukungan multi-input Common UI, serta penerapan khusus untuk aplikasi visualisasi arsitektur interaktif.</p>
   <details>
   <summary><h3>A. Widget Blueprint, Canvas Panel, dan Anchor Responsif</h3></summary>
@@ -1094,7 +1094,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 16: Bab 16: Replikasi Jaringan Dasar dan Multiplayer Client-Server</h2></summary>
+<summary><h2>Bab 16: Replikasi Jaringan Dasar dan Multiplayer Client-Server</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mengenalkan arsitektur multiplayer berbasis otoritas server (server-authoritative) di UE5, replikasi properti, RPC, serta perhitungan anggaran lebar pita jaringan.</p>
   <details>
   <summary><h3>A. Arsitektur Client-Server dan Otoritas Server</h3></summary>
@@ -1164,7 +1164,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 17: Bab 17: Profiling Unreal Insights, Debugging, dan Optimasi Kinerja</h2></summary>
+<summary><h2>Bab 17: Profiling Unreal Insights, Debugging, dan Optimasi Kinerja</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membekali pengembang dengan instrumen pengukuran resmi UE5 (Stat Commands, Unreal Insights, GPU Visualizer) untuk menemukan dan menuntaskan titik lambat secara berbasis bukti.</p>
   <details>
   <summary><h3>A. Stat Commands Cepat: Unit, FPS, Memory, dan RHI</h3></summary>
@@ -1234,7 +1234,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 18: Bab 18: Cooking, Packaging, dan Penerbitan PC serta Konsol</h2></summary>
+<summary><h2>Bab 18: Cooking, Packaging, dan Penerbitan PC serta Konsol</h2></summary>
 <p><strong>Catatan:</strong> Bab penutup ini memandu tahap akhir mengubah proyek Unreal Engine 5 menjadi paket rilis siap distribusi pada PC dan konsol melalui proses Build, Cook, Stage, dan Pak.</p>
   <details>
   <summary><h3>A. Pipa Build Unreal: Compile, Cook, Stage, Pak, dan Archive</h3></summary>
