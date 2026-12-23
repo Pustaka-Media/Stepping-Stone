@@ -26,7 +26,7 @@
   <ul>
     <li>Kaitan konseptual Tiga Komponen Utama dan Proporsi Berat Gemuk terhadap komposisi tiga komponen gemuk dan pelepasan minyak dasar.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Base oil (% berat); thickener (% berat); aditif (% berat) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -45,18 +45,18 @@
   </details>
   <details>
   <summary><h3>B. Mekanisme Spons: Pelepasan Minyak (Oil Bleed)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mekanisme Spons: Pelepasan Minyak (Oil Bleed) dalam kerangka komposisi tiga komponen gemuk dan pelepasan minyak dasar, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mekanisme Spons: Pelepasan Minyak (Oil Bleed) dalam kerangka komposisi tiga komponen gemuk dan pelepasan minyak dasar, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Mekanisme Spons: Pelepasan Minyak (Oil Bleed) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Mekanisme Spons: Pelepasan Minyak (Oil Bleed) dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Mekanisme Spons: Pelepasan Minyak (Oil Bleed) dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Oil bleed pelepasan minyak bebas (% berat); gaya kapiler jaringan serat (Bhushan (2013), Bab 2).</p>
+  <p>Oil bleed pelepasan minyak bebas (% berat); gaya kapiler jaringan serat (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Jaringan serat pengental menahan minyak dasar dengan gaya kapiler.</li><li>Beban geser dan panas memeras keluar minyak menuju zona kontak (oil bleed).</li><li>Bila laju bleed terlalu tinggi, gemuk mengeras; bila terlalu rendah, bantalan kering.</li>
@@ -80,7 +80,7 @@
   <ul>
     <li>Karakteristik pembeda Peran Viskositas Minyak Dasar di Dalam Gemuk dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ISO 3448 (1992).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ISO VG viskositas base oil (mm²/s pada 40 °C); NLGI kelas konsistensi (ISO 3448 (1992)).</p>
@@ -134,7 +134,7 @@
   <ul>
     <li>Tinjauan menyeluruh Fungsi Aditif Pelengkap di Dalam Matriks Gemuk sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>MoS₂ molibdenum disulfida; AW anti-aus; EP tekanan ekstrem (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -143,7 +143,7 @@
     <li>Kelompok utama: antioksidan, inhibitor karat, AW/EP, dan pelumas padat (MoS₂/grafit).</li><li>Catat dosis pelumas padat tipikal (1–5% MoS₂ untuk beban kejut lambat).</li><li>Hindari pelumas padat pada bantalan gelinding berkecepatan tinggi.</li>
   </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Gemuk engsel alat berat (NLGI 2 + 3% MoS₂) memberi perlindungan batas saat ayunan lambat berbeban kejut tinggi, tetapi tidak cocok untuk motor listrik 3.000 rpm. <strong>Latihan:</strong> Jelaskan mengapa partikel padat MoS₂ dihindari pada bantalan bola putaran tinggi.</p>
+  <p><strong>Contoh:</strong> Kombinasi khas paket aditif gemuk serbaguna adalah 0,5% antioksidan, 0,5% inhibitor karat, dan 2% aditif AW/EP (total 3% massa di dalam 400 g kartrij = 12 g aditif). <strong>Latihan:</strong> Sebutkan tiga fungsi aditif utama di luar pelumas padat yang menjaga umur gemuk.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail kimia tribofilm cair ZDDP dan EP dibahas lebih dulu pada Buku 74 Bab 6.</p>
   <h4>Keterkaitan</h4>
@@ -167,7 +167,7 @@
   <ul>
     <li>Kaitan konseptual Sabun Litium Sederhana (Lithium 12-Hydroxystearate) terhadap pembandingan empat keluarga pengental gemuk industri.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Lithium 12-OH pengental sabun sederhana; T_kerja batas kontinu (°C) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -186,18 +186,18 @@
   </details>
   <details>
   <summary><h3>B. Pengental Kompleks (Litium, Aluminium, Kalsium Sulfonat)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengental Kompleks (Litium, Aluminium, Kalsium Sulfonat) dalam kerangka pembandingan empat keluarga pengental gemuk industri, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengental Kompleks (Litium, Aluminium, Kalsium Sulfonat) dalam kerangka pembandingan empat keluarga pengental gemuk industri, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Pengental Kompleks (Litium, Aluminium, Kalsium Sulfonat) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pengental Kompleks (Litium, Aluminium, Kalsium Sulfonat) dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Pengental Kompleks (Litium, Aluminium, Kalsium Sulfonat) dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Complex soap sabun ganda dengan asam kompleks; drop point (&gt;250 °C) (Bhushan (2013), Bab 2).</p>
+  <p>Complex soap sabun ganda dengan asam kompleks; drop point (&gt;250 °C) (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Drop point tinggi: &gt;250–260 °C (batas kerja kontinu umumnya 140–160 °C).</li><li>Aluminium kompleks sangat tahan semprotan air; kalsium sulfonat kompleks unggul tahan beban dan korosi air laut.</li><li>Litium kompleks paling luas dipakai sebagai peningkatan langsung dari litium biasa.</li>
@@ -248,7 +248,7 @@
   <ul>
     <li>Analisis praktis Pengental Anorganik Tanah Liat (Bentonite / Organoclay) ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bentonite / organoclay pengental anorganik non-leleh (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -275,7 +275,7 @@
   <ul>
     <li>Tinjauan menyeluruh Memilih Pengental Berdasarkan Peta Beban, Air, dan Suhu sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks seleksi 4 parameter keluarga thickener (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -300,18 +300,18 @@
 
   <details>
   <summary><h3>A. Prosedur Uji Penetrasi Kerja ASTM D217 (60 Stroke)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Prosedur Uji Penetrasi Kerja ASTM D217 (60 Stroke) dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk ASTM D217 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Prosedur Uji Penetrasi Kerja ASTM D217 (60 Stroke) dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk ASTM D217.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan parameter Prosedur Uji Penetrasi Kerja ASTM D217 (60 Stroke) serta memeriksa kewajaran angkanya menurut ASTM D217 (2026).</p>
+  <p>Pembaca mampu menerapkan parameter Prosedur Uji Penetrasi Kerja ASTM D217 (60 Stroke) serta memeriksa kewajaran angkanya menurut ASTM D217.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kaitan konseptual Prosedur Uji Penetrasi Kerja ASTM D217 (60 Stroke) terhadap skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217.</li>
-    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut ASTM D217 (2026).</li>
+    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut ASTM D217.</li>
     <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>dmm tenths of a millimeter (0,1 mm); 60 strokes simulasi geseran kerja awal (ASTM D217 (2026)).</p>
+  <p>dmm tenths of a millimeter (0,1 mm); 60 strokes simulasi geseran kerja awal (ASTM D217; Stachowiak &amp; Batchelor, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Aduk gemuk 60 kali (double strokes) dalam grease worker pada 25 °C.</li><li>Jatuhkan kerucut standar selama 5 detik; ukur kedalaman dalam sepersepuluh milimeter (dmm = 0,1 mm).</li><li>Makin dalam kerucut tenggelam, makin lunak gemuk (angka NLGI makin kecil).</li>
@@ -327,18 +327,18 @@
   </details>
   <details>
   <summary><h3>B. Peta Lengkap Sembilan Kelas NLGI (000 hingga 6)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Peta Lengkap Sembilan Kelas NLGI (000 hingga 6) dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk ASTM D217 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Peta Lengkap Sembilan Kelas NLGI (000 hingga 6) dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk ASTM D217.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Peta Lengkap Sembilan Kelas NLGI (000 hingga 6) dalam praktik pelumasan sesuai ASTM D217 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Peta Lengkap Sembilan Kelas NLGI (000 hingga 6) dalam praktik pelumasan sesuai ASTM D217.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Peta Lengkap Sembilan Kelas NLGI (000 hingga 6) dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D217 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D217.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>NLGI National Lubricating Grease Institute; rentang 30 dmm/kelas (ASTM D217 (2026)).</p>
+  <p>NLGI National Lubricating Grease Institute; rentang 30 dmm/kelas (ASTM D217; Stachowiak &amp; Batchelor, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Tiap kelas memiliki lebar 30 dmm dengan jeda 15 dmm antar-kelas berdekatan.</li><li>Skala semi-cair: 000 (445–475), 00 (400–430), 0 (355–385 dmm).</li><li>Skala standar &amp; padat: 1 (310–340), 2 (265–295), 3 (220–250), 4 (175–205), 5 (130–160), 6 (85–115 dmm).</li>
@@ -362,7 +362,7 @@
   <ul>
     <li>Karakteristik pembeda Peran NLGI 000–0 pada Sistem Terpusat dan Gearbox dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Semi-fluid grease (NLGI 000, 00, 0); sistem pelumasan terpusat (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -381,18 +381,18 @@
   </details>
   <details>
   <summary><h3>D. Dominasi NLGI 2 dan Kapan Naik ke NLGI 3</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Dominasi NLGI 2 dan Kapan Naik ke NLGI 3 dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Dominasi NLGI 2 dan Kapan Naik ke NLGI 3 dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Dominasi NLGI 2 dan Kapan Naik ke NLGI 3 dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Dominasi NLGI 2 dan Kapan Naik ke NLGI 3 dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Analisis praktis Dominasi NLGI 2 dan Kapan Naik ke NLGI 3 ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
-    <li>Integrasi ketentuan Bhushan (2013), Bab 2 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi ketentuan Bhushan (2013) ke dalam prosedur inspeksi harian.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>NLGI 2 (baku umum); NLGI 3 (lebih kaku untuk poros vertikal/panas) (Bhushan (2013), Bab 2).</p>
+  <p>NLGI 2 (baku umum); NLGI 3 (lebih kaku untuk poros vertikal/panas) (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>NLGI 2 (265–295 dmm): cukup kaku untuk bertahan di bantalan dan cukup lunak dipompa pistol gemuk.</li><li>Naikkan ke NLGI 3 pada poros vertikal, suhu hangat, atau bantalan getaran tinggi agar tidak mudah terlempar.</li><li>Pastikan suhu dingin masih mengizinkan distribusi gemuk ke lintasan rol.</li>
@@ -408,18 +408,18 @@
   </details>
   <details>
   <summary><h3>E. NLGI Bukan Ukuran Mutu atau Viskositas</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang NLGI Bukan Ukuran Mutu atau Viskositas dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk ASTM D217 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang NLGI Bukan Ukuran Mutu atau Viskositas dalam kerangka skala konsistensi NLGI 000–6 berdasarkan uji ASTM D217, merujuk ASTM D217.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis NLGI Bukan Ukuran Mutu atau Viskositas dalam praktik pelumasan sesuai ASTM D217 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis NLGI Bukan Ukuran Mutu atau Viskositas dalam praktik pelumasan sesuai ASTM D217.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tinjauan menyeluruh NLGI Bukan Ukuran Mutu atau Viskositas sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
-    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ASTM D217 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ASTM D217.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Spesifikasi 4 data wajib gemuk (NLGI, VG, Thickener, Rentang Suhu) (ASTM D217 (2026)).</p>
+  <p>Spesifikasi 4 data wajib gemuk (NLGI, VG, Thickener, Rentang Suhu) (ASTM D217; Stachowiak &amp; Batchelor, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Tegas pisahkan tiga besaran: NLGI (konsistensi), ISO VG (viskositas base oil), dan EP/AW (proteksi beban).</li><li>Tulis lengkap keempat data pada lembar spesifikasi: NLGI + VG + Thickener + Suhu.</li><li>Tolak perbandingan mutu hanya berbasis angka NLGI.</li>
@@ -441,18 +441,18 @@
 
   <details>
   <summary><h3>A. Perbedaan Uji ASTM D566 (Oil Bath) vs ASTM D2265 (Oven)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perbedaan Uji ASTM D566 (Oil Bath) vs ASTM D2265 (Oven) dalam kerangka titik leleh drop point dan margin batas suhu pemakaian, merujuk ASTM D566 &amp; D2265 (2025).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perbedaan Uji ASTM D566 (Oil Bath) vs ASTM D2265 (Oven) dalam kerangka titik leleh drop point dan margin batas suhu pemakaian, merujuk ASTM D566 &amp; D2265.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Perbedaan Uji ASTM D566 (Oil Bath) vs ASTM D2265 (Oven) dalam praktik pelumasan sesuai ASTM D566 &amp; D2265 (2025).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Perbedaan Uji ASTM D566 (Oil Bath) vs ASTM D2265 (Oven) dalam praktik pelumasan sesuai ASTM D566 &amp; D2265.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kaitan konseptual Perbedaan Uji ASTM D566 (Oil Bath) vs ASTM D2265 (Oven) terhadap titik leleh drop point dan margin batas suhu pemakaian.</li>
-    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut ASTM D566 &amp; D2265 (2025).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut ASTM D566 &amp; D2265.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Drop point (°C) suhu saat tetesan pertama jatuh melalui orifis cawan uji (ASTM D566 &amp; D2265 (2025)).</p>
+  <p>Drop point (°C) suhu saat tetesan pertama jatuh melalui orifis cawan uji (ASTM D566 &amp; D2265; Stachowiak &amp; Batchelor, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>ASTM D566 (penangas oli, orifis 2,8 mm): efektif hingga ~250 °C (metode klasik).</li><li>ASTM D2265 (blok aluminium oven, orifis 3,8 mm): efektif hingga ~330 °C (standar modern).</li><li>Catat metode uji bersama angka derajat agar perbandingan antar-TDS sahih.</li>
@@ -495,18 +495,18 @@
   </details>
   <details>
   <summary><h3>C. Perilaku Pemadatan Gemuk pada Suhu Dingin</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perilaku Pemadatan Gemuk pada Suhu Dingin dalam kerangka titik leleh drop point dan margin batas suhu pemakaian, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Perilaku Pemadatan Gemuk pada Suhu Dingin dalam kerangka titik leleh drop point dan margin batas suhu pemakaian, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Perilaku Pemadatan Gemuk pada Suhu Dingin dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Perilaku Pemadatan Gemuk pada Suhu Dingin dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Perilaku Pemadatan Gemuk pada Suhu Dingin dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013).</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>T_bawah batas suhu rendah (°C); flow pressure (mbar); torque start dingin (N·m) (Bhushan (2013), Bab 2).</p>
+  <p>T_bawah batas suhu rendah (°C); flow pressure (mbar); torque start dingin (N·m) (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Evaluasi torsi putar start dingin (low-temperature torque, batas tipikal ≤15,5 N·m di −40 °C).</li><li>Periksa tekanan alir (flow pressure) DIN 51805 untuk sistem pompa otomatis.</li><li>Pilih base oil PAO/ester bila operasi rutin di bawah −20 °C.</li>
@@ -530,7 +530,7 @@
   <ul>
     <li>Analisis praktis Oksidasi Termal dan Pengerasan Gemuk Akibat Panas ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dry-out pengeringan/pengerasan sisa thickener; interval relubrikasi (jam) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -549,24 +549,24 @@
   </details>
   <details>
   <summary><h3>E. Membaca Rentang Suhu pada Kode DIN 51825</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membaca Rentang Suhu pada Kode DIN 51825 dalam kerangka titik leleh drop point dan margin batas suhu pemakaian, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membaca Rentang Suhu pada Kode DIN 51825 dalam kerangka titik leleh drop point dan margin batas suhu pemakaian, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca terampil membaca Rentang Suhu pada Kode DIN 51825 secara tepat dan terukur merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca terampil membaca Rentang Suhu pada Kode DIN 51825 secara tepat dan terukur merujuk ISO 12924 / DIN 51502.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tinjauan menyeluruh Membaca Rentang Suhu pada Kode DIN 51825 sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
-    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ISO 12924 / DIN 51502 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ISO 12924 / DIN 51502.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>DIN 51825 / DIN 51502 kode huruf batas suhu atas–bawah gemuk (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>DIN 51825 / DIN 51502 kode huruf batas suhu atas–bawah gemuk (ISO 12924 / DIN 51502; Stachowiak &amp; Batchelor (2014)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
-    <li>Pada kode seperti KP2K-30: huruf keempat ('K') menandakan batas atas 120 °C dan ketahanan air (M = 130 °C; N = 140 °C); angka akhir ('-30') menandakan batas bawah −30 °C.</li><li>Bandingkan kode ini langsung dengan suhu minimum dan maksimum mesin.</li><li>Ingat kode ini tidak memuat viskositas base oil atau jenis thickener.</li>
+    <li>Pada kode seperti K2G-20: huruf ketiga ('G') menandakan batas atas 100 °C, sedangkan angka akhir ('-20') menandakan batas bawah −20 °C.</li><li>Bandingkan kode ini langsung dengan suhu minimum dan maksimum mesin.</li><li>Ingat kode ini tidak memuat viskositas base oil atau jenis thickener.</li>
   </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Kode KP2N-20 menandakan bantalan/EP (KP), NLGI 2, batas atas ~140 °C (N) dan batas bawah −20 °C. <strong>Latihan:</strong> Evaluasi apakah gemuk berkode KP2K-30 (batas −30 s.d. 120 °C) cocok untuk bantalan yang beroperasi pada −15 °C hingga 110 °C.</p>
+  <p><strong>Contoh:</strong> Kode KP2N-20 menandakan bantalan/EP (KP), NLGI 2, batas atas ~140 °C (N) dan batas bawah −20 °C. <strong>Latihan:</strong> Evaluasi apakah gemuk berkode K2G-20 (batas −20 s.d. 100 °C) cukup aman untuk bantalan yang beroperasi pada −10 °C hingga 115 °C.</p>
   <h4>Batas Cakupan</h4>
   <p>Tabel lengkap seluruh huruf batas suhu DIN 51825 berada di dokumen standar aslinya.</p>
   <h4>Keterkaitan</h4>
@@ -590,7 +590,7 @@
   <ul>
     <li>Kaitan konseptual Mekanisme Emulsi vs Penolakan Air pada Pengental terhadap ketahanan air, uji washout, dan pencegahan karat bantalan basah.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Water resistance ketahanan terhadap pencucian dan emulsi air (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -636,18 +636,18 @@
   </details>
   <details>
   <summary><h3>C. Uji Ketahanan Air Statis DIN 51807-1</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Uji Ketahanan Air Statis DIN 51807-1 dalam kerangka ketahanan air, uji washout, dan pencegahan karat bantalan basah, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Uji Ketahanan Air Statis DIN 51807-1 dalam kerangka ketahanan air, uji washout, dan pencegahan karat bantalan basah, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Uji Ketahanan Air Statis DIN 51807-1 dalam praktik pelumasan sesuai ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Uji Ketahanan Air Statis DIN 51807-1 dalam praktik pelumasan sesuai ISO 12924 / DIN 51502.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Uji Ketahanan Air Statis DIN 51807-1 dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ISO 12924 / DIN 51502 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ISO 12924 / DIN 51502.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skala DIN 51807-1 (0 paling baik, 3 paling buruk) pada suhu uji (40/90 °C) (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>Skala DIN 51807-1 (0 paling baik, 3 paling buruk) pada suhu uji (40/90 °C) (ISO 12924 / DIN 51502; Stachowiak &amp; Batchelor (2014)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Pelat kaca berlapis gemuk direndam air suling pada 40 °C atau 90 °C selama 3 jam.</li><li>Skala penilaian: 0 (tanpa perubahan) hingga 3 (perubahan kuat/tercuci).</li><li>Cari skor 0-90 atau 1-90 untuk lingkungan uap panas.</li>
@@ -671,7 +671,7 @@
   <ul>
     <li>Analisis praktis Perlindungan Karat (EMCOR Test) di Lingkungan Basah ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan ISO 11007 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>EMCOR rating (0–5) dengan air suling atau larutan NaCl/air laut (ISO 11007; Stachowiak &amp; Batchelor, 2014).</p>
@@ -690,18 +690,18 @@
   </details>
   <details>
   <summary><h3>E. Strategi Relubrikasi Pengusir Air (Purging)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Strategi Relubrikasi Pengusir Air (Purging) dalam kerangka ketahanan air, uji washout, dan pencegahan karat bantalan basah, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Strategi Relubrikasi Pengusir Air (Purging) dalam kerangka ketahanan air, uji washout, dan pencegahan karat bantalan basah, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Strategi Relubrikasi Pengusir Air (Purging) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Strategi Relubrikasi Pengusir Air (Purging) dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tinjauan menyeluruh Strategi Relubrikasi Pengusir Air (Purging) sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
-    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Bhushan (2013).</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Purging pemompaan gemuk baru untuk mendesak keluar air/kotoran (Bhushan (2013), Bab 2).</p>
+  <p>Purging pemompaan gemuk baru untuk mendesak keluar air/kotoran (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Pada lingkungan pencucian berat, beri jeda pengisian lebih sering dengan volume kecil.</li><li>Gemuk baru mendorong keluar emulsi air lewat seal bibir luar (purging).</li><li>Pastikan seal cukup kuat dan tidak meledak oleh tekanan pistol gemuk.</li>
@@ -731,7 +731,7 @@
   <ul>
     <li>Kaitan konseptual Kapan Memilih Gemuk EP dibanding Non-EP terhadap perlindungan beban kejut dengan aditif EP, AW, dan pelumas padat.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>EP Extreme Pressure; AW Anti-Wear; beban kejut kontak Hertz (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -758,7 +758,7 @@
   <ul>
     <li>Peran Membaca Uji Empat Bola (Four-Ball Weld &amp; Wear) dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
     <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D2596 / D2266.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Weld point beban pengelasan bola (kgf); scar diameter bekas aus (mm) (ASTM D2596 / D2266; Stachowiak &amp; Batchelor, 2014).</p>
@@ -777,18 +777,18 @@
   </details>
   <details>
   <summary><h3>C. Peran Pelumas Padat MoS₂ dan Grafit pada Beban Kejut</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Peran Pelumas Padat MoS₂ dan Grafit pada Beban Kejut dalam kerangka perlindungan beban kejut dengan aditif EP, AW, dan pelumas padat, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Peran Pelumas Padat MoS₂ dan Grafit pada Beban Kejut dalam kerangka perlindungan beban kejut dengan aditif EP, AW, dan pelumas padat, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Peran Pelumas Padat MoS₂ dan Grafit pada Beban Kejut dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Peran Pelumas Padat MoS₂ dan Grafit pada Beban Kejut dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Peran Pelumas Padat MoS₂ dan Grafit pada Beban Kejut dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013).</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>MoS₂ molibdenum disulfida (% berat); grafit padat; kontak geser/ayun (Bhushan (2013), Bab 2).</p>
+  <p>MoS₂ molibdenum disulfida (% berat); grafit padat; kontak geser/ayun (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>MoS₂ (1–5%) dan grafit melapisi permukaan logam saat film minyak terperas habis.</li><li>Ideal untuk pin, bushing, fifth wheel, dan kontak berayun lambat.</li><li>Hindari pada bantalan bola kecepatan tinggi karena partikel padat dapat memicu selip/aus.</li>
@@ -812,7 +812,7 @@
   <ul>
     <li>Analisis praktis Kalsium Sulfonat Kompleks dengan Sifat EP Alami ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan SKF (2026), Grease Compatibility ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>CaCO₃ overbased calcium sulfonate; weld point tinggi alami (400+ kgf) (SKF (2026), Grease Compatibility).</p>
@@ -839,7 +839,7 @@
   <ul>
     <li>Tinjauan menyeluruh Batas Suhu Kerja Aditif EP dan Risiko Logam Kuning sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ASTM D4048 skala korosi tembaga gemuk (1a terbaik); cage kuningan (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -872,7 +872,7 @@
   <ul>
     <li>Kaitan konseptual Bantalan Gelinding Tertutup (Sealed/Shielded) terhadap pemilihan gemuk untuk kontak tertutup vs terbuka berdasarkan dn.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>2RS (rubber seal), ZZ (metal shield); sealed-for-life (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -891,18 +891,18 @@
   </details>
   <details>
   <summary><h3>B. Kontak Terbuka: Roda Gigi Terbuka dan Sendi Ayun</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kontak Terbuka: Roda Gigi Terbuka dan Sendi Ayun dalam kerangka pemilihan gemuk untuk kontak tertutup vs terbuka berdasarkan dn, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kontak Terbuka: Roda Gigi Terbuka dan Sendi Ayun dalam kerangka pemilihan gemuk untuk kontak tertutup vs terbuka berdasarkan dn, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Kontak Terbuka: Roda Gigi Terbuka dan Sendi Ayun dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kontak Terbuka: Roda Gigi Terbuka dan Sendi Ayun dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Kontak Terbuka: Roda Gigi Terbuka dan Sendi Ayun dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tackifier aditif perekat; pasta abrasif campuran gemuk + debu (Bhushan (2013), Bab 2).</p>
+  <p>Tackifier aditif perekat; pasta abrasif campuran gemuk + debu (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Prioritas: daya lekat (tackiness) tinggi agar tidak terlempar, tahan debu, dan tahan air.</li><li>Sering mengandung polimer perekat dan pelumas padat (MoS₂/grafit).</li><li>Waspadai penumpukan pasir yang membentuk pasta gerinda bila terlalu lengket.</li>
@@ -926,7 +926,7 @@
   <ul>
     <li>Karakteristik pembeda Perbedaan Pelumasan Rantai vs Bantalan dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pin–bushing clearance celah pelumasan rantai; penetrasi fluida (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -953,7 +953,7 @@
   <ul>
     <li>Analisis praktis Bantalan Luncur (Plain Bearing / Bushing) ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Plain bearing bantalan luncur; grease groove alur distribusi (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1032,18 +1032,18 @@
   </details>
   <details>
   <summary><h3>B. Kalibrasi Keluaran Pistol Gemuk (Grease Gun)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kalibrasi Keluaran Pistol Gemuk (Grease Gun) dalam kerangka perhitungan jumlah pengisian ulang G, interval, dan purge plug, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kalibrasi Keluaran Pistol Gemuk (Grease Gun) dalam kerangka perhitungan jumlah pengisian ulang G, interval, dan purge plug, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Kalibrasi Keluaran Pistol Gemuk (Grease Gun) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kalibrasi Keluaran Pistol Gemuk (Grease Gun) dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Kalibrasi Keluaran Pistol Gemuk (Grease Gun) dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>g/stroke keluaran massa per pompaan pistol gemuk (Bhushan (2013), Bab 2).</p>
+  <p>g/stroke keluaran massa per pompaan pistol gemuk (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Tampung 10 pompaan (stroke) pistol gemuk di atas timbangan digital.</li><li>Bagi massa total dengan 10 untuk memperoleh gram per stroke (g/stroke).</li><li>Tempelkan stiker hasil kalibrasi pada badan pistol gemuk.</li>
@@ -1094,7 +1094,7 @@
   <ul>
     <li>Analisis praktis Jalur Keluar Gemuk Bekas (Grease Relief / Purge Port) ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Purge plug lubang pembuangan gemuk bekas di dasar rumah bantalan (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1154,7 +1154,7 @@
   <ul>
     <li>Kaitan konseptual Membaca Matriks Kompatibilitas Pengental terhadap matriks kompatibilitas pengental SKF dan risiko salah campur.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut SKF (2026), Grease Compatibility.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SKF matriks kompatibilitas: + kompatibel, • perlu uji, − tidak kompatibel (SKF (2026), Grease Compatibility).</p>
@@ -1173,18 +1173,18 @@
   </details>
   <details>
   <summary><h3>B. Gejala Fisik Salah Campur: Mengeras vs Mencair</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Gejala Fisik Salah Campur: Mengeras vs Mencair dalam kerangka matriks kompatibilitas pengental SKF dan risiko salah campur, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Gejala Fisik Salah Campur: Mengeras vs Mencair dalam kerangka matriks kompatibilitas pengental SKF dan risiko salah campur, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Gejala Fisik Salah Campur: Mengeras vs Mencair dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Gejala Fisik Salah Campur: Mengeras vs Mencair dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Gejala Fisik Salah Campur: Mengeras vs Mencair dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Softening (pelunakan/bleed berlebih) vs hardening (pengerasan/pengepakan) (Bhushan (2013), Bab 2).</p>
+  <p>Softening (pelunakan/bleed berlebih) vs hardening (pengerasan/pengepakan) (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Pencampuran tidak cocok dapat memutus ikatan serat sabun → gemuk mencair mengalir keluar (melunak).</li><li>Reaksi lain memicu penggumpalan serat → gemuk mengeras kaku menutup pasokan minyak.</li><li>Pantau kebocoran mendadak di seal atau kenaikan suhu tajam dalam 24–72 jam pasca-pergantian.</li>
@@ -1208,7 +1208,7 @@
   <ul>
     <li>Karakteristik pembeda Ketidakcocokan Minyak Dasar dan Paket Aditif Gemuk dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Triad kompatibilitas: thickener + base oil + paket aditif (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1235,7 +1235,7 @@
   <ul>
     <li>Analisis praktis Prosedur Pergantian Jenis Gemuk (Purging vs Bongkar) ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan SKF (2026), Grease Compatibility ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Re-pack pembersihan dan pengisian ulang manual total (SKF (2026), Grease Compatibility).</p>
@@ -1262,7 +1262,7 @@
   <ul>
     <li>Tinjauan menyeluruh Dampak Kontaminasi Pasir, Debu, dan Air terhadap Umur sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Partikel terperangkap permanen (non-settling contaminant) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1341,18 +1341,18 @@
   </details>
   <details>
   <summary><h3>C. Peran Kekakuan NLGI 2 vs NLGI 3 pada Channeling</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Peran Kekakuan NLGI 2 vs NLGI 3 pada Channeling dalam kerangka pemisahan kebutuhan poros cepat vs beban berat putaran lambat, merujuk ASTM D217 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Peran Kekakuan NLGI 2 vs NLGI 3 pada Channeling dalam kerangka pemisahan kebutuhan poros cepat vs beban berat putaran lambat, merujuk ASTM D217.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Peran Kekakuan NLGI 2 vs NLGI 3 pada Channeling dalam praktik pelumasan sesuai ASTM D217 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Peran Kekakuan NLGI 2 vs NLGI 3 pada Channeling dalam praktik pelumasan sesuai ASTM D217.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Peran Kekakuan NLGI 2 vs NLGI 3 pada Channeling dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D217 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D217.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Churning pengadukan berlebih gemuk lunak yang membuang energi jadi panas (ASTM D217 (2026)).</p>
+  <p>Churning pengadukan berlebih gemuk lunak yang membuang energi jadi panas (ASTM D217; Stachowiak &amp; Batchelor, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Gemuk sedikit lebih kaku (NLGI 3) membentuk dinding tepi stabil (channeling) di putaran cepat.</li><li>Gemuk terlalu lunak (NLGI 0/1) terus teraduk (churning) memicu panas tinggi.</li><li>Pastikan gemuk tetap mampu melepas minyak dasar secukupnya.</li>
@@ -1422,18 +1422,18 @@
   </details>
   <details>
   <summary><h3>F. Mengoreksi Kebiasaan 'Satu Gemuk untuk Seluruh Pabrik'</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mengoreksi Kebiasaan 'Satu Gemuk untuk Seluruh Pabrik' dalam kerangka pemisahan kebutuhan poros cepat vs beban berat putaran lambat, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Mengoreksi Kebiasaan 'Satu Gemuk untuk Seluruh Pabrik' dalam kerangka pemisahan kebutuhan poros cepat vs beban berat putaran lambat, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca terampil mengoreksi Kebiasaan 'Satu Gemuk untuk Seluruh Pabrik' secara tepat dan terukur merujuk Bhushan (2013), Bab 2.</p>
+  <p>Pembaca terampil mengoreksi Kebiasaan 'Satu Gemuk untuk Seluruh Pabrik' secara tepat dan terukur merujuk Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Klarifikasi kekeliruan tafsir paling sering dijumpai pada Mengoreksi Kebiasaan 'Satu Gemuk untuk Seluruh Pabrik'.</li>
-    <li>Kriteria verifikasi objektif berbasis dokumen teknis Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Kriteria verifikasi objektif berbasis dokumen teknis Bhushan (2013).</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsolidasi rasionalisasi stok (2–3 jenis gemuk inti) (Bhushan (2013), Bab 2).</p>
+  <p>Konsolidasi rasionalisasi stok (2–3 jenis gemuk inti) (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Kelompokkan aset menjadi minimal 2–3 profil utama (cepat/motor, berat/crusher, basah/pompa).</li><li>Hitung penghematan umur bantalan vs penghematan konsolidasi stok.</li><li>Beri label kode warna unik tiap profil di gudang.</li>
@@ -1490,7 +1490,7 @@
   <ul>
     <li>Peran Mekanisme Kenaikan Suhu akibat Churning Berlebih dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
     <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Churning kehilangan panas akibat pengadukan gemuk berlebih (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1509,18 +1509,18 @@
   </details>
   <details>
   <summary><h3>C. Kerusakan Seal Karet akibat Tekanan Pistol Gemuk</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kerusakan Seal Karet akibat Tekanan Pistol Gemuk dalam kerangka pencegahan over-greasing, panas churning, dan kerusakan seal, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kerusakan Seal Karet akibat Tekanan Pistol Gemuk dalam kerangka pencegahan over-greasing, panas churning, dan kerusakan seal, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Kerusakan Seal Karet akibat Tekanan Pistol Gemuk dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kerusakan Seal Karet akibat Tekanan Pistol Gemuk dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Kerusakan Seal Karet akibat Tekanan Pistol Gemuk dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013).</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lip seal karet penyekat; tekanan berlebih (over-pressurization) (Bhushan (2013), Bab 2).</p>
+  <p>Lip seal karet penyekat; tekanan berlebih (over-pressurization) (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Tekanan pistol gemuk manual dapat mencapai ratusan bar bila purge plug tertutup.</li><li>Seal bibir karet (lip seal) bisa terbalik atau sobek keluar dudukannya.</li><li>Celah yang sobek justru mengundang debu dan air masuk ke lintasan rol.</li>
@@ -1544,7 +1544,7 @@
   <ul>
     <li>Analisis praktis Penetrasi Gemuk ke Gulungan Stator Motor Listrik ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>End-winding stator gulungan motor; kontaminasi isolasi listrik (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1571,7 +1571,7 @@
   <ul>
     <li>Tinjauan menyeluruh Pemulihan Darurat Setelah Terjadi Over-Greasing sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Prosedur koreksi volume berlebih dan pemantauan suhu stabil (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1604,7 +1604,7 @@
   <ul>
     <li>Kaitan konseptual Pengisian Awal saat Pemasangan Bantalan Baru terhadap batas cakupan pelumasan gemuk terhadap pemasangan bantalan Buku 07.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Initial grease pack pengisian perdana sebelum mesin dioperasikan (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1623,18 +1623,18 @@
   </details>
   <details>
   <summary><h3>B. Pengaruh Celah Internal (C3/CN) terhadap Suhu Gemuk</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengaruh Celah Internal (C3/CN) terhadap Suhu Gemuk dalam kerangka batas cakupan pelumasan gemuk terhadap pemasangan bantalan Buku 07, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pengaruh Celah Internal (C3/CN) terhadap Suhu Gemuk dalam kerangka batas cakupan pelumasan gemuk terhadap pemasangan bantalan Buku 07, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Pengaruh Celah Internal (C3/CN) terhadap Suhu Gemuk dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pengaruh Celah Internal (C3/CN) terhadap Suhu Gemuk dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Pengaruh Celah Internal (C3/CN) terhadap Suhu Gemuk dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>CN celah normal; C3 celah internal lebih longgar untuk ekspansi termal (Bhushan (2013), Bab 2).</p>
+  <p>CN celah normal; C3 celah internal lebih longgar untuk ekspansi termal (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Celah internal terlalu sempit saat panas menyebabkan gesekan ekstra dan kenaikan suhu gemuk.</li><li>Periksa apakah motor listrik suhu tinggi memakai kode C3 sesuai spesifikasi OEM.</li><li>Gunakan termometer inframerah saat running-in 2 jam pertama.</li>
@@ -1658,7 +1658,7 @@
   <ul>
     <li>Karakteristik pembeda Periode Running-In Awal untuk Bantalan Bergemuk dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Running-in periode stabilisasi awal distribusi gemuk (1–4 jam pertama) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1685,7 +1685,7 @@
   <ul>
     <li>Analisis praktis Kesesuaian Jenis Penyekat (Seal/Shield) dengan Jenis Gemuk ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>V-ring, labyrinth seal, radial lip seal (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -1712,7 +1712,7 @@
   <ul>
     <li>Tinjauan menyeluruh Batas Tegas Cakupan Buku 75 terhadap Buku 07 sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pemetaan batas Buku 07 (mekanis pemasangan) vs Buku 75 (tribologi gemuk) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1748,10 +1748,10 @@
     <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Motor listrik 6308, dn = 210.000 mm·rpm, target umur panjang (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
+  <p>Motor listrik 6308, dn = 195.000 mm·rpm (d=40, D=90, dₘ=65 mm, 3.000 rpm), target umur panjang (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
-    <li>Kondisi: putaran cepat (dn ≈ 210.000), beban sedang, kering, suhu kontinu 85–100 °C.</li><li>Rekomendasi: poliurea atau litium kompleks, NLGI 2/3, base oil VG 100, non-EP, tanpa MoS₂.</li><li>Volume pengisian awal 30–40% ruang bebas; purge plug dibuka saat relubrikasi.</li>
+    <li>Kondisi: putaran cepat (dn = 195.000), beban sedang, kering, suhu kontinu 85–100 °C.</li><li>Rekomendasi: poliurea atau litium kompleks, NLGI 2/3, base oil VG 100, non-EP, tanpa MoS₂.</li><li>Volume pengisian awal 30–40% ruang bebas; purge plug dibuka saat relubrikasi.</li>
   </ol>
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh:</strong> Rumah bantalan V_bebas = 80 cm³ diisi 35% (28 cm³ ≈ 25 g); relubrikasi G = 0,005×90×23 = 10,35 g tiap 2.000 jam. <strong>Latihan:</strong> Hitung jumlah stroke yang diperlukan (G = 10,35 g) jika pistol gemuk terkalibrasi 1,3 g/stroke.</p>
@@ -1764,24 +1764,24 @@
   </details>
   <details>
   <summary><h3>B. Profil Sendi Rantai Terbuka dan Konveyor Lambat</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Profil Sendi Rantai Terbuka dan Konveyor Lambat dalam kerangka studi perbandingan motor listrik tertutup vs rantai terbuka, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Profil Sendi Rantai Terbuka dan Konveyor Lambat dalam kerangka studi perbandingan motor listrik tertutup vs rantai terbuka, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Profil Sendi Rantai Terbuka dan Konveyor Lambat dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Profil Sendi Rantai Terbuka dan Konveyor Lambat dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Profil Sendi Rantai Terbuka dan Konveyor Lambat dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rantai konveyor terbuka; penetrasi pin-bushing vs pasta debu (Bhushan (2013), Bab 2).</p>
+  <p>Rantai konveyor terbuka; penetrasi pin-bushing vs pasta debu (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Kondisi: terbuka, berdebu atau lembap, gerak ayun lambat, beban kejut tinggi.</li><li>Utamakan daya penetrasi ke celah pin (oli rantai kental/semi-cair) ketimbang olesan NLGI 2 di luar.</li><li>Bila terpaksa memakai gemuk semprot, pastikan mengandung aditif pengusir air dan anti-karat.</li>
   </ol>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh:</strong> Gemuk NLGI 2 yang dioleskan luar gagal masuk ke celah 0,05 mm pin-bushing dan mengikat pasir; pelumas penetrasi berviskositas VG 220–460 lebih efektif. <strong>Latihan:</strong> Sebutkan dua alasan mengapa gemuk tebal NLGI 2 tidak optimal untuk rantai terbuka berdebu.</p>
+  <p><strong>Contoh:</strong> Pada konveyor debu sedang, oli rantai penetrasi VG 220 bertahan ~240 jam per aplikasi, sedangkan olesan luar berpasir memicu jadwal pembersihan ulang tiap ~80 jam (3× lebih sering). <strong>Latihan:</strong> Hitung berapa kali pelumasan ulang diperlukan dalam 1.200 jam kerja untuk skenario 240 jam vs 80 jam di atas.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan daya tarik rantai berada di buku elemen mesin.</p>
   <h4>Keterkaitan</h4>
@@ -1799,7 +1799,7 @@
   <ul>
     <li>Karakteristik pembeda Matriks Skor Perbandingan Empat Kriteria dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks silang aplikasi vs spesifikasi gemuk (skala 1–5) (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1853,7 +1853,7 @@
   <ul>
     <li>Tinjauan menyeluruh Merancang Kartu Peta Gemuk Satu Halaman Bengkel sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kartu panduan visual 1 halaman area kerja (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1878,18 +1878,18 @@
 
   <details>
   <summary><h3>A. Kasus Bantalan Pompa Air Sentrifugal Lembap</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kasus Bantalan Pompa Air Sentrifugal Lembap dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kasus Bantalan Pompa Air Sentrifugal Lembap dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan parameter Kasus Bantalan Pompa Air Sentrifugal Lembap serta memeriksa kewajaran angkanya menurut ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca mampu menerapkan parameter Kasus Bantalan Pompa Air Sentrifugal Lembap serta memeriksa kewajaran angkanya menurut ISO 12924 / DIN 51502 dan Stachowiak &amp; Batchelor (2014).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kaitan konseptual Kasus Bantalan Pompa Air Sentrifugal Lembap terhadap latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat.</li>
-    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut ISO 12924 / DIN 51502 (2026).</li>
+    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut ISO 12924 / DIN 51502.</li>
     <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pompa air sentrifugal; persyaratan washout &lt;5% dan EMCOR 0/0 (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>Pompa air sentrifugal; persyaratan washout kurang dari 5% dan EMCOR 0/0. Sumber: Stachowiak &amp; Batchelor (2014); ISO 12924 / DIN 51502.</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Kondisi: putaran 1.500 rpm (dn ≈ 120.000), cipratan air konstan, suhu 50–70 °C.</li><li>Pilih pengental tahan air: aluminium kompleks atau kalsium sulfonat kompleks.</li><li>Pilih konsistensi NLGI 2 (cukup stabil dan mudah dipompa), base oil VG 100–150.</li>
@@ -1905,18 +1905,18 @@
   </details>
   <details>
   <summary><h3>B. Kasus Engsel dan Pin Alat Berat Beban Kejut</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kasus Engsel dan Pin Alat Berat Beban Kejut dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kasus Engsel dan Pin Alat Berat Beban Kejut dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Kasus Engsel dan Pin Alat Berat Beban Kejut dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Kasus Engsel dan Pin Alat Berat Beban Kejut dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Kasus Engsel dan Pin Alat Berat Beban Kejut dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pin &amp; bushing boom/bucket; pengisian manual vs sistem otomatis (Bhushan (2013), Bab 2).</p>
+  <p>Pin &amp; bushing boom/bucket; pengisian manual vs sistem otomatis (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Kondisi: gerak ayun lambat (&lt;20 rpm), beban kejut tinggi, paparan lumpur/air hujan.</li><li>Pilih NLGI 2 untuk pengisian manual atau NLGI 1 bila memakai sistem autolube pipa dingin.</li><li>Sertakan aditif EP + 3–5% MoS₂ dengan base oil kental VG 220–460.</li>
@@ -1932,18 +1932,18 @@
   </details>
   <details>
   <summary><h3>C. Penyesuaian NLGI untuk Suhu Lingkungan Dingin vs Panas</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Penyesuaian NLGI untuk Suhu Lingkungan Dingin vs Panas dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk ASTM D217 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Penyesuaian NLGI untuk Suhu Lingkungan Dingin vs Panas dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk ASTM D217.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Penyesuaian NLGI untuk Suhu Lingkungan Dingin vs Panas dalam praktik pelumasan sesuai ASTM D217 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Penyesuaian NLGI untuk Suhu Lingkungan Dingin vs Panas dalam praktik pelumasan sesuai ASTM D217.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Penyesuaian NLGI untuk Suhu Lingkungan Dingin vs Panas dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D217 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D217.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Koreksi NLGI berdasarkan suhu lingkungan (°C) dan posisi poros (ASTM D217 (2026)).</p>
+  <p>Koreksi NLGI berdasarkan suhu lingkungan (°C) dan posisi poros (ASTM D217; Stachowiak &amp; Batchelor, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Jika suhu turun di bawah 0 °C dan sistem memakai pompa terpusat, turunkan satu tingkat (NLGI 2 → 1 atau 0).</li><li>Jika suhu ruang sangat panas (&gt;40 °C) atau poros vertikal, pertimbangkan naik ke NLGI 3.</li><li>Pastikan pompa tetap mampu menyalurkan kelas konsistensi baru tersebut.</li>
@@ -1967,7 +1967,7 @@
   <ul>
     <li>Analisis praktis Verifikasi Kecocokan Pompa Pistol terhadap Nomor NLGI ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pumpability kemampuan alir gemuk melewati saluran dan pompa (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -1986,18 +1986,18 @@
   </details>
   <details>
   <summary><h3>E. Uji Silang 4 Data Wajib Sebelum Memesan Gemuk</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Uji Silang 4 Data Wajib Sebelum Memesan Gemuk dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Uji Silang 4 Data Wajib Sebelum Memesan Gemuk dalam kerangka latihan pemilihan NLGI pompa air sentrifugal dan engsel alat berat, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Uji Silang 4 Data Wajib Sebelum Memesan Gemuk dalam praktik pelumasan sesuai ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Uji Silang 4 Data Wajib Sebelum Memesan Gemuk dalam praktik pelumasan sesuai ISO 12924 / DIN 51502.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tinjauan menyeluruh Uji Silang 4 Data Wajib Sebelum Memesan Gemuk sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
-    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ISO 12924 / DIN 51502 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ISO 12924 / DIN 51502.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Spesifikasi pengadaan lengkap 4 titik wajib (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>Spesifikasi pengadaan lengkap 4 titik wajib (ISO 12924 / DIN 51502; Stachowiak &amp; Batchelor (2014)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Cek empat baris pesanan: (1) NLGI, (2) ISO VG minyak dasar, (3) tipe pengental, (4) rentang suhu &amp; ketahanan air.</li><li>Tolak pesanan apabila hanya menyebut '1 pail gemuk NLGI 2'.</li><li>Lampirkan TDS terbaru dari pemasok.</li>
@@ -2027,7 +2027,7 @@
   <ul>
     <li>Kaitan konseptual Mengapa Warna Gemuk Bukan Penanda Kinerja atau Tipe terhadap pelurusan mitos warna gemuk dan pembacaan kode DIN/ISO.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut SKF (2026), Grease Compatibility.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dye pewarna kosmetik vs identitas kimia pengental (SKF (2026), Grease Compatibility).</p>
@@ -2046,18 +2046,18 @@
   </details>
   <details>
   <summary><h3>B. Membaca Kode DIN 51502 / DIN 51825</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membaca Kode DIN 51502 / DIN 51825 dalam kerangka pelurusan mitos warna gemuk dan pembacaan kode DIN/ISO, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membaca Kode DIN 51502 / DIN 51825 dalam kerangka pelurusan mitos warna gemuk dan pembacaan kode DIN/ISO, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca terampil membaca Kode DIN 51502 / DIN 51825 secara tepat dan terukur merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca terampil membaca Kode DIN 51502 / DIN 51825 secara tepat dan terukur merujuk ISO 12924 / DIN 51502.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Membaca Kode DIN 51502 / DIN 51825 dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ISO 12924 / DIN 51502 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan ISO 12924 / DIN 51502.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>DIN 51502 / DIN 51825 sistem penandaan standar Jerman untuk gemuk (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>DIN 51502 / DIN 51825 sistem penandaan standar Jerman untuk gemuk (ISO 12924 / DIN 51502; Stachowiak &amp; Batchelor (2014)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Format contoh KP2K-30: K (bantalan/plain bearing), P (EP &amp; anti-korosi), 2 (NLGI 2), K (batas atas 120 °C + tahan air; M = 130 °C; N = 140 °C), -30 (batas bawah −30 °C).</li><li>Tambahan huruf F menandakan adanya pelumas padat (mis. MoS₂).</li><li>Catat bahwa jenis pengental dan VG minyak dasar tetap harus dicek di TDS.</li>
@@ -2073,18 +2073,18 @@
   </details>
   <details>
   <summary><h3>C. Membaca Kode Internasional ISO 12924</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membaca Kode Internasional ISO 12924 dalam kerangka pelurusan mitos warna gemuk dan pembacaan kode DIN/ISO, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Membaca Kode Internasional ISO 12924 dalam kerangka pelurusan mitos warna gemuk dan pembacaan kode DIN/ISO, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca terampil membaca Kode Internasional ISO 12924 secara tepat dan terukur merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca terampil membaca Kode Internasional ISO 12924 secara tepat dan terukur merujuk ISO 12924 / DIN 51502.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Membaca Kode Internasional ISO 12924 dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ISO 12924 / DIN 51502 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ISO 12924 / DIN 51502.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>ISO 12924 (ISO 6743-9) kode klasifikasi gemuk internasional (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>ISO 12924 (ISO 6743-9) kode klasifikasi gemuk internasional (ISO 12924 / DIN 51502; Stachowiak &amp; Batchelor (2014)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Format contoh ISO-L-XBDHB2: X (gemuk), B (suhu bawah −20 °C), D (suhu atas 140 °C), H (tahan air &amp; anti-karat), B (mengandung EP), 2 (NLGI 2).</li><li>Cocokkan padanan langsung antara DIN 51502 dan ISO 12924 pada TDS.</li><li>Gunakan keduanya saat membandingkan produk Eropa vs global.</li>
@@ -2135,7 +2135,7 @@
   <ul>
     <li>Tinjauan menyeluruh Audit Empat Titik Sebelum Membuka Kartrij Baru sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Audit label 4 titik sebelum kartrij masuk ke pistol gemuk (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2168,7 +2168,7 @@
   <ul>
     <li>Kaitan konseptual Posisi Simpan Kartrij dan Pengendalian Oil Bleed terhadap penyimpanan kartrij vertikal, pemisahan pistol, dan pembersihan nepel.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Follower plate pelat penekan permukaan pail; oil bleed pemisahan minyak (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2195,7 +2195,7 @@
   <ul>
     <li>Peran Satu Pistol Gemuk Khusus Satu Jenis Gemuk dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
     <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dedicated grease gun pistol khusus satu produk (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2214,18 +2214,18 @@
   </details>
   <details>
   <summary><h3>C. Pembersihan Nepel Gemuk (Zerk Fitting) Lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pembersihan Nepel Gemuk (Zerk Fitting) Lapangan dalam kerangka penyimpanan kartrij vertikal, pemisahan pistol, dan pembersihan nepel, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pembersihan Nepel Gemuk (Zerk Fitting) Lapangan dalam kerangka penyimpanan kartrij vertikal, pemisahan pistol, dan pembersihan nepel, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Pembersihan Nepel Gemuk (Zerk Fitting) Lapangan dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pembersihan Nepel Gemuk (Zerk Fitting) Lapangan dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Pembersihan Nepel Gemuk (Zerk Fitting) Lapangan dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013).</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Zerk fitting / grease nipple katup satu arah pengisian; dust cap (Bhushan (2013), Bab 2).</p>
+  <p>Zerk fitting / grease nipple katup satu arah pengisian; dust cap (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Lap bersih ujung nepel dengan kain bebas serat sebelum menempelkan coupler pistol.</li><li>Pasang tutup debu plastik (dust cap) berkode warna pada setiap nepel.</li><li>Ganti nepel yang macet atau berkarat agar kotoran tidak terdesak masuk.</li>
@@ -2249,7 +2249,7 @@
   <ul>
     <li>Analisis praktis Cara Membuang Kantong Udara (Air Pocket) di Pistol ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bleeding prosedur pembuangan gelembung udara di ruang pompa pistol (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2276,7 +2276,7 @@
   <ul>
     <li>Tinjauan menyeluruh Umur Simpan Kartrij Gemuk dan Rotasi FIFO sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Shelf life umur simpan kartrij (tahun); FIFO rotasi lot tertua (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2301,18 +2301,18 @@
 
   <details>
   <summary><h3>A. Tantangan Gerak Ayun Amplitudo Kecil (False Brinelling)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Tantangan Gerak Ayun Amplitudo Kecil (False Brinelling) dalam kerangka pelumasan sendi kemudi, ball joint, dan kontak berayun, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Tantangan Gerak Ayun Amplitudo Kecil (False Brinelling) dalam kerangka pelumasan sendi kemudi, ball joint, dan kontak berayun, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Tantangan Gerak Ayun Amplitudo Kecil (False Brinelling) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Tantangan Gerak Ayun Amplitudo Kecil (False Brinelling) dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kaitan konseptual Tantangan Gerak Ayun Amplitudo Kecil (False Brinelling) terhadap pelumasan sendi kemudi, ball joint, dan kontak berayun.</li>
-    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Bhushan (2013).</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>False brinelling / fretting corrosion keausan getaran amplitudo kecil (Bhushan (2013), Bab 2).</p>
+  <p>False brinelling / fretting corrosion keausan getaran amplitudo kecil (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Gerak ayun kecil tidak membentuk film hidrodinamik penuh dan mudah memeras gemuk keluar zona beban.</li><li>Rentan terhadap keausan fretting korosi dan cekungan palsu (false brinelling).</li><li>Butuh aditif AW/EP tangguh dan pelepasan minyak (oil bleed) responsif.</li>
@@ -2336,7 +2336,7 @@
   <ul>
     <li>Peran Pemilihan Gemuk GC-LB untuk Sasis dan Ball Joint dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
     <li>Identifikasi indikator dan satuan acuan standar berdasarkan ASTM D4950.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>NLGI GC-LB; dust boot karet penutup ball joint (ASTM D4950; Stachowiak &amp; Batchelor, 2014).</p>
@@ -2363,7 +2363,7 @@
   <ul>
     <li>Karakteristik pembeda Prosedur Pengisian Ulang Tanpa Merobek Boot Karet dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Boot expansion batas aman pemompaan sendi kemudi (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2390,7 +2390,7 @@
   <ul>
     <li>Analisis praktis Pelumasan Fifth Wheel dan Coupling Trailer ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Fifth wheel pelat kopling truk trailer; lapisan film padat (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2417,7 +2417,7 @@
   <ul>
     <li>Tinjauan menyeluruh Penyesuaian Interval Pengisian di Musim Hujan/Berlumpur sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Interval musiman (kering vs basah/lumpur) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2450,7 +2450,7 @@
   <ul>
     <li>Kaitan konseptual Risiko Korosi Air Garam pada Bantalan dan Roda Gigi Dek terhadap gemuk tahan air laut dan korosi klorida untuk peralatan dek.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ion klorida (Cl⁻); EMCOR air laut sintetis; korosi pitting (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2477,7 +2477,7 @@
   <ul>
     <li>Peran Keunggulan Kalsium Sulfonat Kompleks di Lingkungan Laut dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
     <li>Identifikasi indikator dan satuan acuan standar berdasarkan Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kalsium sulfonat kompleks; pengental tahan air laut dan beban tinggi (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2496,18 +2496,18 @@
   </details>
   <details>
   <summary><h3>C. Pelumasan Wire Rope (Kawat Sling) dan Drum Winch</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pelumasan Wire Rope (Kawat Sling) dan Drum Winch dalam kerangka gemuk tahan air laut dan korosi klorida untuk peralatan dek, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pelumasan Wire Rope (Kawat Sling) dan Drum Winch dalam kerangka gemuk tahan air laut dan korosi klorida untuk peralatan dek, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Pelumasan Wire Rope (Kawat Sling) dan Drum Winch dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pelumasan Wire Rope (Kawat Sling) dan Drum Winch dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Karakteristik pembeda Pelumasan Wire Rope (Kawat Sling) dan Drum Winch dibandingkan metode atau tipe gemuk alternatif.</li>
-    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Bhushan (2013).</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Wire rope core inti kawat sling; internal fretting corrosion (Bhushan (2013), Bab 2).</p>
+  <p>Wire rope core inti kawat sling; internal fretting corrosion (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Kawat sling butuh pelumas penetrasi yang meresap sampai ke inti kawat (core) agar tidak berkarat dari dalam.</li><li>Gemuk luar terlalu kental hanya menutup permukaan dan memerangkap air garam di dalam inti.</li><li>Gunakan pelumas wire rope khusus atau gemuk semi-cair tahan air laut.</li>
@@ -2531,7 +2531,7 @@
   <ul>
     <li>Analisis praktis Strategi Pelumasan Berkala Setelah Pencucian Dek ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Stachowiak &amp; Batchelor (2014), Bab 3 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Post-wash purging pengisian ulang segera usai pembilasan (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2550,18 +2550,18 @@
   </details>
   <details>
   <summary><h3>E. Pemilihan Gemuk Dek untuk Iklim Dingin vs Tropis</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pemilihan Gemuk Dek untuk Iklim Dingin vs Tropis dalam kerangka gemuk tahan air laut dan korosi klorida untuk peralatan dek, merujuk ISO 12924 / DIN 51502 (2026).</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Pemilihan Gemuk Dek untuk Iklim Dingin vs Tropis dalam kerangka gemuk tahan air laut dan korosi klorida untuk peralatan dek, merujuk ISO 12924 / DIN 51502.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Pemilihan Gemuk Dek untuk Iklim Dingin vs Tropis dalam praktik pelumasan sesuai ISO 12924 / DIN 51502 (2026).</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Pemilihan Gemuk Dek untuk Iklim Dingin vs Tropis dalam praktik pelumasan sesuai ISO 12924 / DIN 51502.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tinjauan menyeluruh Pemilihan Gemuk Dek untuk Iklim Dingin vs Tropis sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
-    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ISO 12924 / DIN 51502 (2026).</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai ISO 12924 / DIN 51502.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Koreksi iklim laut (tropis panas vs kutub dingin) (ISO 12924 / DIN 51502 (2026)).</p>
+  <p>Koreksi iklim laut (tropis panas vs kutub dingin) (ISO 12924 / DIN 51502; Stachowiak &amp; Batchelor (2014)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Kapal perairan tropis memakai NLGI 2 VG 220–460 agar tidak meleleh di panas matahari dek.</li><li>Kapal perairan arktik/dingin memilih NLGI 1 atau 0 dengan base oil PAO agar tetap lunak.</li><li>Periksa batas suhu bawah kode DIN 51502 (mis. -20 vs -40 °C).</li>
@@ -2591,7 +2591,7 @@
   <ul>
     <li>Kaitan konseptual Sistem Pelumasan Saluran Tunggal (Single-Line) terhadap sistem pelumasan otomatis terpusat dan inspeksi visual gemuk bekas.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Single-line progressive / injector system (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2610,18 +2610,18 @@
   </details>
   <details>
   <summary><h3>B. Sistem Gemuk Otomatis Saluran Ganda (Dual-Line)</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Sistem Gemuk Otomatis Saluran Ganda (Dual-Line) dalam kerangka sistem pelumasan otomatis terpusat dan inspeksi visual gemuk bekas, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Sistem Gemuk Otomatis Saluran Ganda (Dual-Line) dalam kerangka sistem pelumasan otomatis terpusat dan inspeksi visual gemuk bekas, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kriteria teknis Sistem Gemuk Otomatis Saluran Ganda (Dual-Line) dalam praktik pelumasan sesuai Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu mengevaluasi kriteria teknis Sistem Gemuk Otomatis Saluran Ganda (Dual-Line) dalam praktik pelumasan sesuai Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Sistem Gemuk Otomatis Saluran Ganda (Dual-Line) dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dual-line system; ketahanan terhadap sumbatan parsial (Bhushan (2013), Bab 2).</p>
+  <p>Dual-line system; ketahanan terhadap sumbatan parsial (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Memakai dua jalur utama yang diberi tekanan bergantian untuk jarak sangat panjang (&gt;50–100 m).</li><li>Ideal untuk pabrik baja, semen, atau pembangkit besar dengan ratusan titik.</li><li>Satu titik tersumbat tidak menghentikan distribusi ke seluruh titik lainnya.</li>
@@ -2645,7 +2645,7 @@
   <ul>
     <li>Karakteristik pembeda Mencegah Pemisahan Minyak (Oil Separation) di Jalur Pipa dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai ASTM D1742.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Penyesuaian prosedur perawatan rutin agar konsisten dengan panduan pabrikan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>De-oiling pemisahan minyak di bawah tekanan statis pipa; clogging (ASTM D1742; Stachowiak &amp; Batchelor, 2014).</p>
@@ -2672,7 +2672,7 @@
   <ul>
     <li>Analisis praktis Inspeksi Visual Warna dan Bau Gemuk Bekas ketika membaca datasheet maupun kondisi rumah bantalan nyata.</li>
     <li>Integrasi ketentuan Hutchings &amp; Shipway (2017), Bab 4 ke dalam prosedur inspeksi harian.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Pengendalian risiko kegagalan dini melalui inspeksi visual dan pencatatan log.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Inspeksi visual awal (warna, bau, tekstur, serpih) saat pembongkaran (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2699,7 +2699,7 @@
   <ul>
     <li>Tinjauan menyeluruh Inspeksi Tekstur dan Uji Geser Jari Sederhana sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Integrasi parameter ke dalam daftar periksa teknis sebelum pelumasan dilakukan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Texture check deteksi awal pasir, pengerasan, atau pelunakan (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2732,7 +2732,7 @@
   <ul>
     <li>Kaitan konseptual Kapan Suhu Sangat Tinggi Melewati Batas Gemuk terhadap batas suhu/kecepatan ekstrem gemuk menuju oli sirkulasi.</li>
     <li>Parameter operasional utama yang diverifikasi pada lembar data teknis menurut Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Verifikasi kepatuhan spesifikasi lapangan dan pencatatan kondisi awal aset.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas suhu atas gemuk konvensional (~150–180 °C); sistem pendingin oli (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
@@ -2751,18 +2751,18 @@
   </details>
   <details>
   <summary><h3>B. Kapan Putaran Sangat Cepat (dn &gt; 500.000) Harus Beralih ke Oli</h3></summary>
-  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kapan Putaran Sangat Cepat (dn &gt; 500.000) Harus Beralih ke Oli dalam kerangka batas suhu/kecepatan ekstrem gemuk menuju oli sirkulasi, merujuk Bhushan (2013), Bab 2.</p>
+  <p><strong>Catatan:</strong> Bagian ini menguji pemahaman praktis tentang Kapan Putaran Sangat Cepat (dn &gt; 500.000) Harus Beralih ke Oli dalam kerangka batas suhu/kecepatan ekstrem gemuk menuju oli sirkulasi, merujuk Bhushan (2013).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan parameter Kapan Putaran Sangat Cepat (dn &gt; 500.000) Harus Beralih ke Oli serta memeriksa kewajaran angkanya menurut Bhushan (2013), Bab 2.</p>
+  <p>Pembaca mampu menerapkan parameter Kapan Putaran Sangat Cepat (dn &gt; 500.000) Harus Beralih ke Oli serta memeriksa kewajaran angkanya menurut Bhushan (2013).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Peran Kapan Putaran Sangat Cepat (dn &gt; 500.000) Harus Beralih ke Oli dalam menjaga kestabilan kinerja gemuk sepanjang siklus kerja.</li>
-    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013), Bab 2.</li>
+    <li>Identifikasi indikator dan satuan acuan standar berdasarkan Bhushan (2013).</li>
     <li>Uji kewajaran numerik serta pencatatan margin aman saat nilai mendekati batas spesifikasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>dn &gt; 500.000 mm·rpm; batas termal gemuk menuju oil-air / oil-mist (Bhushan (2013), Bab 2).</p>
+  <p>dn &gt; 500.000 mm·rpm; batas termal gemuk menuju oil-air / oil-mist (Bhushan (2013)).</p>
   <h4>Rumus &amp; prosedur</h4>
   <ol>
     <li>Pada dn sangat tinggi, gemuk tidak lagi dapat membuang panas geser secara efektif.</li><li>Opsi industri: pelumasan kabut oli (oil-mist), oli udara (air-oil), atau jet oli berpendingin.</li><li>Pastikan viskositas dasar rendah dan kontrol jumlah aliran ketat.</li>
@@ -2786,7 +2786,7 @@
   <ul>
     <li>Karakteristik pembeda Perbandingan Gemuk vs Oli sebagai Ringkasan Pemilihan dibandingkan metode atau tipe gemuk alternatif.</li>
     <li>Prasyarat kondisi pengujian dan batas interpretasi teknis sesuai Hutchings &amp; Shipway (2017), Bab 4.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Tindakan pencegahan salah aplikasi lintas jenis bantalan atau suhu operasi.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Decision gate: gemuk (penyegelan &amp; kesederhanaan) vs oli (pendinginan &amp; filtrasi) (Hutchings &amp; Shipway (2017), Bab 4).</p>
@@ -2840,7 +2840,7 @@
   <ul>
     <li>Tinjauan menyeluruh Peta Transisi Seri: Dari Gemuk Menuju Film Hidrodinamik (Buku 76) sebagai penguat kendali mutu sebelum beralih ke bab berikutnya.</li>
     <li>Verifikasi batas penerapan standar dan dokumentasi teknis sesuai Stachowiak &amp; Batchelor (2014), Bab 3.</li>
-    <li>Penerapan keputusan lapangan agar sesuai spesifikasi bantalan dan mencegah salah aplikasi.</li>
+    <li>Evaluasi margin keamanan teknis berdasarkan data uji serta batas operasional.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Estafet seri: Buku 73 → 74 → 75 → 76 (Reynolds/EHD) → 78 → 81 (Stachowiak &amp; Batchelor (2014), Bab 3).</p>
