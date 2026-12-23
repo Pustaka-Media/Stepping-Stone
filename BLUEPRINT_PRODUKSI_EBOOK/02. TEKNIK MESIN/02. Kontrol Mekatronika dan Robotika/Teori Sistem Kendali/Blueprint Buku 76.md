@@ -356,7 +356,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>θz, θp sudut vektor dari −zc dan −pc menuju sd (°); garis horizontal melalui sd sebagai referensi bisektris.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tarik garis dari origin ke sd (sudut ψ). 2) Bagi sudut 180°−ψ menjadi dua sama besar (bisektris). 3) Tentukan θz = bisektris + φ/2 dan θp = bisektris − φ/2. 4) Cari perpotongan kedua sinar dengan sumbu nyata negatif untuk memperoleh −zc dan −pc.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sd = −2 + j2,728 (ψ = 126,25°, 180°−ψ = 53,75°, φ = 36,25°): metode bisektris memusatkan sudut pada 90° + (53,75°/2) ... atau praktis letakkan zc = 2 (membatalkan kutub −2) sehingga θz = 90° dan θp = 90°−36,25° = 53,75°, memberi pc = 2 + 2,728/tan(53,75°) = 4,00 rad/s. Latihan: bandingkan nilai α antara zc = 2 dan zc = 1,5.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sd = −2 + j2,728 (ψ = 126,25°, 180°−ψ = 53,75°, φ = 36,25°): sebagai langkah praktis, letakkan zc = 2 (membatalkan kutub −2) sehingga θz = 90° dan θp = 90°−36,25° = 53,75°, memberi pc = 2 + 2,728/tan(53,75°) = 4,00 rad/s. Latihan: bandingkan nilai α antara zc = 2 dan zc = 1,5.</p>
   <h4>Batas Cakupan</h4><p>Jangan membatalkan kutub yang tidak stabil (RHP) atau kutub tepat di s = 0.</p>
   <h4>Keterkaitan</h4><p>Nilai (zc, pc) kemudian dipakai untuk menghitung Kc melalui kriteria magnitudo pada subbab 4D. Rujukan: Ogata (2010), Bab 6-6; Dorf &amp; Bishop (2022), Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memilih zc terlalu jauh di sebelah kiri sd sehingga sudut yang dibutuhkan gagal dicapai atau pc berpindah ke tak hingga.</p>
@@ -412,7 +412,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>β = Kv_target / Kv_uncomp faktor peningkatan konstanta galat.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan titik sd dari kurva root locus tanpa kompensasi. 2) Hitung K_awal dan Kv_awal pada sd. 3) Hitung rasio β = Kv_target / Kv_awal. 4) Pastikan β ≥ 1 (jika β ≤ 1, lag tidak diperlukan).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk G(s)=1/[s(s+1)(s+4)] pada ζ=0,5, root locus memotong ζ=0,5 di sd ≈ −0,39 + j0,67 dengan K ≈ 1,8 dan Kv_awal = 1,8/4 = 0,45 s⁻¹. Untuk target Kv = 4,5 s⁻¹, dibutuhkan β = 4,5/0,45 = 10. Latihan: hitung β jika target Kv adalah 6,75 s⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk G(s)=1/[s(s+1)(s+4)] pada ζ=0,5, root locus memotong ζ=0,5 di sd = −0,400 + j0,693 (|sd| = 0,800) dengan K_awal = 2,688 dan Kv_awal = 2,688/4 = 0,672 s⁻¹. Untuk target Kv = 4,5 s⁻¹, dibutuhkan β = 4,5/0,672 = 6,70. Latihan: hitung β jika target Kv adalah 6,72 s⁻¹.</p>
   <h4>Batas Cakupan</h4><p>Syarat utama: respons transien tanpa kompensasi (ζ dan ωn) sudah memenuhi spesifikasi; jika belum, gunakan lag–lead.</p>
   <h4>Keterkaitan</h4><p>Berpasangan langsung dengan Bab 4 (lead root locus) dan menyiapkan sintesis lag–lead pada Bab 12. Rujukan: Ogata (2010), Bab 6-7; Nise (2019), Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan kompensator lag pada plant yang sudah tidak stabil atau terlalu lambat dengan harapan respons transien ikut membaik.</p>
@@ -430,7 +430,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>dipole pasangan kutub–nol berjarak dekat pada sumbu nyata negatif.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Pilih percobaan awal zc ≈ 0,1·|sd|. 2) Hitung pc = zc/β. 3) Evaluasi sudut ∠((sd+zc)/(sd+pc)). 4) Bila sudut lebih negatif dari −5°, geser zc lebih dekat ke origin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan sd = −0,39 + j0,67 (|sd| ≈ 0,775) dan β = 10: pilih zc = 0,05 rad/s dan pc = 0,005 rad/s. Sudut (sd+0,05)/(sd+0,005) ≈ arctan(0,67/−0,34) − arctan(0,67/−0,385) = 116,9° − 119,9° = −3,0° (di bawah batas 5°). Latihan: hitung sudut jika zc dipilih 0,10 rad/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan sd = −0,400 + j0,693 (|sd| = 0,800) dan β = 6,70: pilih zc = 0,05 rad/s dan pc = 0,05/6,70 = 0,0075 rad/s. Sudut (sd+0,05)/(sd+0,0075) = −2,73° (di bawah batas 5°). Latihan: hitung sudut jika zc dipilih 0,10 rad/s.</p>
   <h4>Batas Cakupan</h4><p>Resolusi angka penempatan harus mempertimbangkan batas ketelitian komponen analog atau kuantisasi koefisien digital.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan geometri bidang-s dengan analisis ekor transien pada Bab 3D dan subbab 5D. Rujukan: Nise (2019), Bab 9; Dorf &amp; Bishop (2022), Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan pc dan zc pada 10⁻⁶ rad/s demi sudut nyaris 0° tanpa menyadari realisasi fisiknya mustahil dan ekor transien menjadi sangat panjang.</p>
@@ -447,7 +447,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>sd' kutub dominan baru setelah kompensasi lag; e_ss_baru galat keadaan tunak akhir.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Geser sedikit titik sepanjang garis ζ konstan sehingga sudut total kembali −180°. 2) Hitung ulang Kc dengan kriteria magnitudo. 3) Hitung Kv_baru = Kc·β·lim(s→0) s·G(s).</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena |sd+0,05|/|sd+0,005| ≈ 0,751/0,772 = 0,973, nilai Kc koreksi berkisar 1,03·K_awal (sekitar 1,85), sehingga Kv_baru = 1,85×10/4 = 4,63 s⁻¹ (melampaui target 4,5 s⁻¹). Latihan: hitung e_ss ramp untuk Kv_baru = 4,63 s⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena |sd+0,05|/|sd+0,0075| = 0,975, nilai Kc koreksi menjadi K_awal/0,975 = 2,76, sehingga Kv_baru = 2,76×6,70/4 = 4,62 s⁻¹ (melampaui target 4,5 s⁻¹). Latihan: hitung e_ss ramp untuk Kv_baru = 4,62 s⁻¹.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan hanya sah untuk umpan balik satuan (H(s) = 1); untuk H(s) ≠ 1, galat tunak harus dihitung dari definisi e(∞).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan verifikasi respons transien pada subbab 5D. Rujukan: Ogata (2010), Bab 6-7; Golnaraghi &amp; Kuo (2017), Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap Kv_baru selalu tepat sama dengan β·Kv_awal tanpa menghitung ulang faktor koreksi magnitudo dan sedikit pergeseran Kc.</p>
@@ -464,7 +464,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>p_lag kutub tertutup nyata yang berada di interval (−zc, −pc).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Cari akar nyata di antara −pc dan −zc. 2) Hitung residu suku e^(p_lag·t) pada respons langkah menggunakan ekspansi pecahan parsial. 3) Jika residu &gt; 2%, perkecil β atau pertimbangkan kompensator lag–lead.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem dengan zc=0,05 dan pc=0,005, kutub tertutup berada sangat dekat dengan −0,048 sehingga residu eksponensial lambatnya hampir ternetralkan oleh nol −0,05, tetapi tetap menghasilkan peluruhan sisa sekitar 1–3% dalam 40–60 detik. Latihan: bandingkan amplitudo residu jika jarak |zc − pc| dipersempit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sistem dengan zc=0,05 dan pc=0,0075, kutub tertutup berada sangat dekat dengan −0,047 sehingga residu eksponensial lambatnya hampir ternetralkan oleh nol −0,05, tetapi tetap menghasilkan peluruhan sisa sekitar 1–3% dalam 40–60 detik. Latihan: bandingkan amplitudo residu jika jarak |zc − pc| dipersempit.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan teknik eliminasi residu berbasis filter pra-kompensasi referensi (dibahas singkat di Bab 14/Buku 79).</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar evaluasi waktu penetapan di contoh desain lengkap Bab 16–17. Rujukan: Franklin et al. (2019), Bab 5; Åström &amp; Murray (2020), Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan verifikasi simulasi jendela waktu panjang karena mengira pembatalan dekat origin membuat residu persis nol.</p>
@@ -503,7 +503,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>PM margin fasa (°); ζ rasio redaman; %OS overshoot persen.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung ζ target dari %OS. 2) Gunakan rumus eksak orde dua untuk memperoleh PM minimum. 3) Tambahkan cadangan 5°–10° untuk mengantisipasi dinamika orde lebih tinggi dan zero kompensator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk ζ = 0,5 (%OS = 16,3%), rumus eksak memberi PM = arctan[1 / √(−0,5 + √2)] = arctan(1/0,956) = 51,8° (aproksimasi ζ ≈ PM/100 memberi 50°). Untuk ζ = 0,707 (%OS = 4,3%), PM eksak adalah 65,5°. Latihan: hitung PM eksak untuk ζ = 0,4.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk ζ = 0,5 (%OS = 16,3%), rumus eksak memberi PM = arctan[1 / √(−0,5 + √1,25)] = arctan(1/0,786) = 51,8° (aproksimasi ζ ≈ PM/100 memberi 50°). Untuk ζ = 0,707 (%OS = 4,3%), PM eksak adalah 65,5°. Latihan: hitung PM eksak untuk ζ = 0,4.</p>
   <h4>Batas Cakupan</h4><p>Rumus eksak hanya berlaku bagi sistem terbuka L(s) = ωn²/[s(s+2ζωn)].</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan PM target pada seluruh bab desain Bode (Bab 7–10, 13). Rujukan: Ogata (2010), Bab 7-7; Nise (2019), Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan aproksimasi linear ζ ≈ PM/100 untuk PM = 85°–90° yang melampaui wilayah validitasnya.</p>
@@ -898,7 +898,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>K_kr penguatan kritis (titik kestabilan marjinal menurut Routh–Hurwitz atau ωpc).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Plot Bode G(jω) untuk K = 1. 2) Temukan |G| pada fasa −180°+PM_target → memberi K_max. 3) Temukan K_min dari konstanta galat. 4) Bandingkan K_min dan K_max.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk G(s) = 1/[(s+1)(s+2)(s+5)], K_kr = 84 (stabil untuk K &lt; 84). Untuk PM ≥ 45°, K_max ≈ 10; sedangkan untuk target e_ss ≤ 0,05 (Kp ≥ 19), dibutuhkan K_min = 190. Karena K_min &gt; K_max, jendela kosong sehingga kompensator mutlak diperlukan. Latihan: cari PM maksimum bila K = 190 dipaksakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk G(s) = 1/[(s+1)(s+2)(s+5)] = 1/(s³+8s²+17s+10), ω² = 17 sehingga K_kr = 8(17)−10 = 126 (stabil untuk K &lt; 126). Untuk PM ≥ 45°, K_max ≈ 10; sedangkan untuk target e_ss ≤ 0,05 (Kp ≥ 19), dibutuhkan K_min = 190. Karena K_min &gt; K_max, jendela kosong sehingga kompensator mutlak diperlukan. Latihan: cari PM maksimum bila K = 190 dipaksakan.</p>
   <h4>Batas Cakupan</h4><p>Hanya mengevaluasi ketidakstabilan linier; tidak mencakup osilasi batas akibat saturasi.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan kriteria Routh–Hurwitz dari Buku 72 dan spesifikasi Bode Bab 6. Rujukan: Dorf &amp; Bishop (2022), Bab 6 &amp; 10; Ogata (2010), Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji keberadaan jendela [K_min, K_max] sehingga salah memilih jenis kompensator.</p>
@@ -1075,7 +1075,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>z1 = 1/τ1; p1 = 1/(ατ1); Kv_lead konstanta galat setelah tahap lead saja.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan sd dari %OS dan ts. 2) Hitung sudut φ yang diperlukan. 3) Pilih z1 dan p1 (bisektris atau pembatalan kutub lambat). 4) Hitung Kc1 dan Kv_lead = Kc1·α·lim(s→0) s·G(s).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk G(s) = 1/[s(s+1)(s+4)] dengan sd = −1,5 + j2,0 (ζ = 0,6, ts ≈ 2,67 s), bagian lead dipilih membatalkan kutub −1 (z1 = 1) sehingga dibutuhkan sudut θp ≈ 48° → p1 ≈ 3,3 rad/s. Kriteria magnitudo memberi Kc1 ≈ 18, sehingga Kv_lead = 18×(1/3,3)/4 ≈ 1,36 s⁻¹. Latihan: hitung galat sudut jika ditambahkan cadangan +4° untuk lag.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk G(s) = 1/[s(s+1)(s+4)] dengan sd = −1,5 + j2,0 (ζ = 0,6, ts ≈ 2,67 s), ∠G(sd) = −269,57° (defisiensi φ = 89,57°). Dengan pembatalan kutub −1 (z1 = 1, θz = 104,04°), sudut kutub lead yang dibutuhkan adalah θp = 104,04°−89,57° = 14,47° sehingga p1 = 1,5 + 2,0/tan(14,47°) = 9.25 rad/s. Kriteria magnitudo memberi Kc1 = |sd|·|sd+4|·|sd+9.25| = 64.06, sehingga Kv_lead = 64.06×(1/9.25)/4 = 1.73 s⁻¹. Latihan: bandingkan sudut θp bila z1 digeser ke 0,5 rad/s.</p>
   <h4>Batas Cakupan</h4><p>Jangan melakukan tahap lag terlebih dahulu pada root locus karena nilai Kv_lead sangat menentukan berapa besar β yang diperlukan.</p>
   <h4>Keterkaitan</h4><p>Menjadi masukan langsung untuk perhitungan rasio β pada subbab 12C. Rujukan: Nise (2019), Bab 9; Ogata (2010), Bab 6-8.</p>
   <h4>Kesalahan umum</h4><p>Lupa memperhitungkan nilai α pada Kv_lead sehingga salah memperkirakan rasio β tahap kedua.</p>
@@ -1094,7 +1094,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>β rasio tambahan yang harus disumbangkan oleh bagian lag.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung β = Kv_target / Kv_lead. 2) Pastikan β &gt; 1 (jika ≤ 1, lead saja sudah cukup!). 3) Pilih z2 dekat origin. 4) Hitung p2 = z2/β. 5) Verifikasi kontribusi sudut negatif lag di sd &lt; 5°.</p>
-  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh dengan Kv_lead = 1,36 s⁻¹ dan target Kv = 10 s⁻¹, didapat β = 10/1,36 ≈ 7,35. Untuk |sd| = 2,5, pilih z2 = 0,15 rad/s dan p2 = 0,15/7,35 ≈ 0,0204 rad/s. Cek sudut: ∠((sd+0,15)/(sd+0,0204)) ≈ −2,2°, sangat aman! Latihan: hitung p2 dan sudut lag bila z2 digeser menjadi 0,25 rad/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh dengan Kv_lead = 1.73 s⁻¹ dan target Kv = 10 s⁻¹, didapat β = 10/1.73 = 5.78. Untuk |sd| = 2,5, pilih z2 = 0,15 rad/s dan p2 = 0,15/5.78 = 0.0260 rad/s. Cek sudut: ∠((sd+0,15)/(sd+0.0260)) = -2.37°, sangat aman! Latihan: hitung p2 dan sudut lag bila z2 digeser menjadi 0,25 rad/s.</p>
   <h4>Batas Cakupan</h4><p>Jika β &gt; 15–20, pertimbangkan apakah aksi integral (PI/PID) lebih sederhana secara implementasi.</p>
   <h4>Keterkaitan</h4><p>Nilai (z1, p1, z2, p2) dirakit dan diverifikasi ulang pada subbab 12D. Rujukan: Ogata (2010), Bab 6-8; Dorf &amp; Bishop (2022), Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan β = Kv_target / Kv_uncomp (lupa membagi dengan peningkatan yang sudah diberikan bagian lead) sehingga terjadi over-compensation.</p>
@@ -1111,7 +1111,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>p_dom pasangan kutub dominan; p_lag kutub tertutup dekat origin; p_hi kutub tertutup cepat.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung ulang seluruh akar persamaan karakteristik lup tertutup. 2) Pastikan p_dom masih berada dekat sd. 3) Cek jarak p_hi ≥ 4·σ. 4) Simulasikan respons langkah penuh untuk memastikan ekor lag tidak merusak ts.</p>
-  <h4>Contoh &amp; latihan</h4><p>Koreksi magnitudo akibat dipole (0,15 / 0,0204) menaikkan Kc sedikit dari 18 ke 18,4 sehingga Kv aktual menjadi 10,2 s⁻¹. Ekor lag meluruh di sekitar −0,14 rad/s dengan amplitudo awal sangat kecil (&lt; 2%). Latihan: bandingkan waktu penetapan 2% vs 5% saat residu lag sebesar 2,5%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Koreksi magnitudo akibat dipole (0,15 / 0.0260) menaikkan Kc dari 64.06 menjadi 65.96 (faktor 1/0.971) sehingga Kv aktual menjadi 10.30 s⁻¹. Ekor lag meluruh di sekitar −0,14 rad/s dengan amplitudo awal sangat kecil (&lt; 2%). Latihan: bandingkan waktu penetapan 2% vs 5% saat residu lag sebesar 2,5%.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan numerik dilakukan untuk model LTI; saturasi aktuator tetap harus diuji di simulasi non-linear.</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan perbandingan langsung dengan metode desain lag–lead via Bode pada Bab 13. Rujukan: Nise (2019), Bab 9; Franklin et al. (2019), Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji simulasi domain waktu hanya karena keempat kriteria matematis di titik sd tampak sudah terpenuhi.</p>
@@ -1201,7 +1201,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>θ_lag kehilangan fasa negatif dari bagian lag di ωgc' (°); θ_aman cadangan kecil 2°–5°.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Hitung kekurangan fasa di ωgc' termasuk |θ_lag|. 2) Pastikan φm ≤ 60°–65°. 3) Hitung α, z1, dan p1. 4) Cek magnitudo lead di ωgc' sebesar 1/√α.</p>
-  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh di ωgc' = 1,5 rad/s (∠L1 = −183,2°, |θ_lag| = 5,5°, PM_target = 50°, θ_aman = 3°): φm = 50° − (−3,2°) + 5,5° + 3° = 61,7°! Itu memberi α = (1−sin 61,7°)/(1+sin 61,7°) = 0,0636, √α = 0,252, z1 = 1,5×0,252 = 0,378 rad/s, dan p1 = 1,5/0,252 = 5,95 rad/s. Latihan: hitung ulang β = |L1(j1,5)| / √α (tunggu: jika Gc_lead(0)=1 maka gain di ωm = 1/√α, sehingga β = |L1(j1,5)| · 1/√α).</p>
+  <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh di ωgc' = 1,5 rad/s (∠L1 = −183,2°, |θ_lag| = 5,5°, PM_target = 50°, θ_aman = 3°): φm = 50° − (−3,2°) + 5,5° + 3° = 61,7°! Itu memberi α = (1−sin 61,7°)/(1+sin 61,7°) = 0,0636, √α = 0,252, z1 = 1,5×0,252 = 0,378 rad/s, dan p1 = 1,5/0,252 = 5,95 rad/s. Latihan: hitung ulang β = |L1(j1,5)| · (1/√α) dengan normalisasi Gc_lead(0) = 1.</p>
   <h4>Batas Cakupan</h4><p>Jika φm &gt; 65°, turunkan ωgc' sedikit ke kiri (tempat fasa plant belum jatuh tajam) atau pakai dua tahap lead.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan kedua tahap dalam satu persamaan utuh pada subbab 13D. Rujukan: Nise (2019), Bab 11; Ogata (2010), Bab 7-13.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan fasa lag saat menghitung φm sehingga PM aktual kurang 5°–6° dari target.</p>
