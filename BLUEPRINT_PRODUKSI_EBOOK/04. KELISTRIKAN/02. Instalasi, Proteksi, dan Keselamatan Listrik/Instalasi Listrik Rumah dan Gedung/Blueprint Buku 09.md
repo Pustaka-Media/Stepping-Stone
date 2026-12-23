@@ -4,5364 +4,2449 @@
 
 <p><strong>Batas Cakupan:</strong> Stopkontak 2P+E 16A; sakelar single/staircase; fitting lampu E27/E14; ketinggian pemasangan; PUIL 2011. TIDAK membahas smart switch (dibahas di Buku 15, rumpun Instalasi Listrik Rumah dan Gedung)</p>
 
+<p><strong>Struktur Blueprint:</strong> 21 bab, 111 subbab (variasi 5–6 subbab per bab). Disusun berdasarkan standar resmi: SNI 0225:2011 (PUIL 2011), SNI IEC 60884-1:2014, SNI IEC 60669-1:2013, IEC 60238:2016+AMD1:2017+AMD2:2020 CSV, dan Permen ESDM No. 7 Tahun 2021.</p>
+
+<p><strong>Daftar Sumber Utama:</strong></p>
+<ul>
+<li>SNI 0225:2011 (PUIL 2011): <a href="https://atlas.awh.co.id/awhp003/sgt/29/uploads/media_upload_1660019527c1d8baa9667b2a68d878ed2ae19d9027.pdf">Dokumen PUIL 2011 (BSN)</a></li>
+<li>SNI IEC 60884-1:2014 (Tusuk Kontak dan Kotak Kontak 2P+E 16A 250V): <a href="https://assets.legrand.com/pim/Certif/LGTMLOAFXJ.PDF">Sertifikat SNI IEC 60884-1:2014</a> / <a href="https://www.homex.co.id/news/583">Ulasan Permen ESDM 7/2021 &amp; Pasal 510.4.4 PUIL 2011</a></li>
+<li>SNI IEC 60669-1:2013 (Sakelar Instalasi Magun Rumah Tangga): <a href="https://snipanelsurya.com/sni-iec-60669-12013/">Rujukan SNI IEC 60669-1:2013</a></li>
+<li>IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw Lampholders E14/E27/E40): <a href="https://webstore.iec.ch/en/publication/66437">IEC Webstore Publication 66437</a></li>
+<li>Keselamatan dan Pemasangan Instalasi Listrik Voltase Rendah (Ditjen Gatrik ESDM): <a href="https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/c0cdc-buku-puil-keselamatan-dan-pemasangan-instalasi-listrik-voltase-rendah.pdf">Buku Panduan Gatrik ESDM</a></li>
+</ul>
+
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Fondasi regulasi PUIL 2011 untuk peranti akhir instalasi rumah tangga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan kedudukan PUIL 2011 (SNI 0225:2011) serta kewajiban tanda SNI berdasarkan Permen ESDM No. 7 Tahun 2021 untuk stopkontak, sakelar, dan fitting lampu.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kedudukan SNI 0225:2011 sebagai rujukan wajib instalasi voltase rendah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kedudukan sni 0225:2011 sebagai rujukan wajib instalasi voltase rendah dalam konteks fondasi regulasi puil 2011 untuk peranti akhir instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memahami peran PUIL 2011 dalam menjamin keselamatan manusia dan harta benda pada titik pemakaian akhir.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Penerapan SNI 0225:2011 menggantikan PUIL 2000; cakupan tegangan rendah sampai 1.000 V AC; keterkaitan dengan kewajiban SNI produk. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>PUIL 2011 (SNI 0225:2011); tegangan nominal U_0/U = 230/400 V AC, f = 50 Hz.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Inventarisasi semua komponen akhir (stopkontak, sakelar, fitting) lalu cocokkan dengan pasal pemasangan PUIL 2011 dan standar produk SNI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sebuah rumah daya 2.200 VA memiliki 12 titik lampu, 4 sakelar, dan 8 stopkontak sehingga seluruh 24 aksesori wajib bertanda SNI sebelum penyalaan. Latihan 1.A: Hitung ulang besaran teknis pada skenario kedudukan sni 0225:2011 sebagai rujukan wajib instalasi voltase rendah jika beban atau jumlah unit dinaikkan sebesar 22% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membahas aksesori tegangan rendah rumah tangga; tidak membahas smart switch nirkabel (Buku 15).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem beban berkesinambungan dibatasi 80% rating MCB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi payung regulasi bagi Bab 2 hingga Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pisahkan grup lampu dan stop kontak sejak panel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan produk impor tanpa tanda SNI meski bertegangan 250 V.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kewajiban SNI produk berdasarkan Permen ESDM No. 7 Tahun 2021</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kewajiban sni produk berdasarkan permen esdm no. 7 tahun 2021 dalam konteks fondasi regulasi puil 2011 untuk peranti akhir instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengidentifikasi standar wajib untuk tusuk kontak, kotak kontak, dan sakelar rumah tangga di Indonesia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>SNI IEC 60884-1:2014 untuk stopkontak (di atas 50 V sampai 440 V, maksimal 32 A) dan SNI IEC 60669-1:2013 untuk sakelar magun. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — pisahkan grup lampu dan stop kontak sejak panel. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tanda SNI; batas arus pengenal kotak kontak domestik 16 A; tegangan pengenal 250 V~.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa label cetakan pada bodi komponen: logo SNI, arus pengenal (A), tegangan pengenal (V~), dan kode pabrikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sebuah kotak kontak 16 A 250 V dapat menanggung daya kontinu maksimal 16 × 230 = 3.680 VA pada faktor daya 1,0. Latihan 1.B: Hitung ulang besaran teknis pada skenario kewajiban sni produk berdasarkan permen esdm no. 7 tahun 2021 jika beban atau jumlah unit dinaikkan sebesar 27% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku untuk aksesori listrik rumah tangga pasif dan mekanis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem arus = daya/tegangan pada 220 V satu fasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi syarat pengadaan material pada Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membeli stopkontak berlabel 10 A untuk beban pemanas air atau setrika 2.200 W.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Prinsip pemisahan sirkuit penerangan dan sirkuit kotak kontak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas prinsip pemisahan sirkuit penerangan dan sirkuit kotak kontak dalam konteks fondasi regulasi puil 2011 untuk peranti akhir instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merancang pembagian grup MCB agar gangguan lampu tidak memadamkan stopkontak dan sebaliknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pemisahan sirkit akhir lampu (NYM 1,5 mm²) dan sirkit akhir kotak kontak (NYM 2,5 mm²); koordinasi MCB 6 A/10 A dan 16 A. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>I_n = arus pengenal MCB (A); A = luas penampang penghantar (mm²).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kelompokkan lampu ke MCB 6 A atau 10 A dengan kabel 1,5 mm² dan stopkontak ke MCB 16 A dengan kabel 2,5 mm².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ELCB/RCD memutus kebocoran arus ke tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika 10 lampu LED 15 W terpasang pada satu grup (total 150 W), arus beban adalah 150 / 230 = 0,65 A sehingga jauh di bawah batas MCB 6 A. Latihan 1.C: Hitung ulang besaran teknis pada skenario prinsip pemisahan sirkuit penerangan dan sirkuit kotak kontak jika beban atau jumlah unit dinaikkan sebesar 32% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan perancangan diagram satu garis lengkap di Buku 08.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem arus = daya/tegangan pada 220 V satu fasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem arus = daya/tegangan pada 220 V satu fasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem sirkuit khusus untuk AC, pemanas air, dan pompa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait langsung dengan pemetaan kabel di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyambung lampu dan mesin cuci ke satu MCB 10 A yang sama sehingga sering trip.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Klasifikasi ruang kering, ruang lembap, dan ruang luar rumah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas klasifikasi ruang kering, ruang lembap, dan ruang luar rumah dalam konteks fondasi regulasi puil 2011 untuk peranti akhir instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan kelas perlindungan aksesori berdasarkan kondisi lingkungan tempat pemasangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbedaan syarat IP untuk ruang tamu kering, kamar mandi lembap, dan teras luar rumah; pencegahan genangan air. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kode IP (Ingress Protection): IP20 (kering), IP44 (percikan air), IP55/IP65 (luar ruangan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan kode IP minimum setiap titik sebelum memilih casing stopkontak, sakelar, atau kap lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem arus = daya/tegangan pada 220 V satu fasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk teras luar terkena hujan miring, dipilih stopkontak bertutup dengan rating IP55 dibandingkan tipe dalam ruang IP20. Latihan 1.D: Hitung ulang besaran teknis pada skenario klasifikasi ruang kering, ruang lembap, dan ruang luar rumah jika beban atau jumlah unit dinaikkan sebesar 37% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan detail zona kamar mandi difokuskan kembali di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem sirkuit khusus untuk AC, pemanas air, dan pompa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menentukan pilihan komponen di Bab 3, Bab 7, dan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang stopkontak terbuka IP20 pada dinding teras terbuka yang rawan cipratan hujan.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Peran pemutusan fase dan keamanan sentuh pada peranti akhir</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas peran pemutusan fase dan keamanan sentuh pada peranti akhir dalam konteks fondasi regulasi puil 2011 untuk peranti akhir instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan seluruh sakelar dan kontak pusat fitting lampu berada pada sisi penghantar fase (L).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Konsep aman saat pemeliharaan: tidak ada tegangan berpotensi kejut di ulir luar fitting atau saat sakelar posisi OFF. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>L = Line/Fase; N = Netral; PE = Protective Earth (pembumian).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji polaritas setiap kotak kontak dan dudukan lampu dengan tespen atau multimeter terhadap PE sebelum serah terima.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada sistem 230 V, saat sakelar berada di jalur L dan dimatikan, tegangan di terminal fitting terhadap bumi terukur mendekati 0 V. Latihan 1.E: Hitung ulang besaran teknis pada skenario peran pemutusan fase dan keamanan sentuh pada peranti akhir jika beban atau jumlah unit dinaikkan sebesar 16% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pengujian tahanan pentanahan elektroda utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL untuk dipakai pada bab berikutnya, "Keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi acuan verifikasi polaritas di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memutus kabel netral di sakelar sehingga lampu mati namun fitting tetap bertegangan 230 V.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian ketinggian pemasangan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ketinggian pemasangan; Bukti, data, dan contoh pendukung ketinggian pemasangan; Pertanyaan terbuka terkait ketinggian pemasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Arsitektur, rating, dan keamanan stopkontak 2P+E 16A</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengupas konstruksi internal, pembacaan label 16 A 250 V 2P+E, tipe Schuko, serta batasan daya peranti sesuai SNI IEC 60884-1:2014.</p>
   <details>
-  <summary><h3>A. Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Arti kode 2P+E, 16 A, 250 V~, dan tipe Schuko</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas arti kode 2p+e, 16 a, 250 v~, dan tipe schuko dalam konteks arsitektur, rating, dan keamanan stopkontak 2p+e 16a.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menafsirkan setiap penandaan teknis pada kotak kontak rumah tangga modern di Indonesia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ketinggian pemasangan dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Dua kutub aktif (fase dan netral), klip arde samping (Schuko), batas arus kontinu 16 A, tegangan pengenal 250 V~. Sumber: SNI IEC 60884-1:2014 & Permen ESDM No. 7 Tahun 2021.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>2P+E = Two Poles + Earth; I_max = 16 A; U_r = 250 V~.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung daya maksimum aman pada tegangan jala 230 V menggunakan P_max = U × I_max × cos φ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem pisahkan grup lampu dan stop kontak sejak panel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk beban resistif murni (cos φ = 1,0) pada 230 V, stopkontak 16 A mendukung beban maksimum 230 × 16 = 3.680 W. Latihan 2.A: Hitung ulang besaran teknis pada skenario arti kode 2p+e, 16 a, 250 v~, dan tipe schuko jika beban atau jumlah unit dinaikkan sebesar 29% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas stopkontak industri 3P+N+E 32 A/63 A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketinggian pemasangan meletakkan bekal bagi seluruh rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar ketinggian pemasangan pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem beban berkesinambungan dibatasi 80% rating MCB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan batasan pemakaian peranti di Pasal 510.4.1.6 PUIL 2011.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketinggian pemasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pisahkan grup lampu dan stop kontak sejak panel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan rating 250 V sebagai daya 250 W sehingga salah menghitung kapasitas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ketinggian pemasangan</h3></summary>
-
+  <summary><h3>B. Batas daya 2 kW dan arus 16 A pada Pasal 510.4.1.6 PUIL 2011</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas daya 2 kw dan arus 16 a pada pasal 510.4.1.6 puil 2011 dalam konteks arsitektur, rating, dan keamanan stopkontak 2p+e 16a.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan ketinggian pemasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini.</p>
-
+  <p>Mencegah penggunaan stopkontak biasa untuk menghidupkan dan mematikan beban mesin berat secara langsung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ketinggian pemasangan pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Larangan memakai tusuk kontak sebagai sakelar beban portabel di atas 2 kW dan di atas 16 A; perbedaan KKB dan KKK. Sumber: SNI IEC 60884-1:2014 & Permen ESDM No. 7 Tahun 2021.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>KKB = Kotak Kontak Biasa; KKK = Kotak Kontak Khusus; P_batas = 2 kW.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa daya peranti tetap atau portabel; jika daya melampaui 2.000 W atau arus lebih dari 16 A, gunakan sakelar isolasi tetap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pemanas air 3.500 W pada 230 V menarik arus 3.500 / 230 = 15,22 A dan melebihi 2 kW sehingga wajib memakai sakelar kutub ganda tersendiri. Latihan 2.B: Hitung ulang besaran teknis pada skenario batas daya 2 kw dan arus 16 a pada pasal 510.4.1.6 puil 2011 jika beban atau jumlah unit dinaikkan sebesar 34% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ketinggian pemasangan") dan subbab berikutnya ("Pertanyaan terbuka terkait ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku untuk instalasi domestik 1 fasa 230 V.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketinggian pemasangan dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (ketinggian pemasangan) diurai lebih dulu, sebab kekeliruan pada keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ketinggian pemasangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ketinggian pemasangan dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketinggian pemasangan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem arus = daya/tegangan pada 220 V satu fasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ketinggian pemasangan dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") dan subbab berikutnya ("Sintesis sementara mengenai ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi dasar pemisahan sirkit beban besar di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ELCB/RCD memutus kebocoran arus ke tanah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan colokan rumah tangga biasa untuk mematikan water heater 3 kW setiap hari.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai ketinggian pemasangan</h3></summary>
-
+  <summary><h3>C. Konstruksi terminal jepit, baut, dan pegas kontak kuningan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas konstruksi terminal jepit, baut, dan pegas kontak kuningan dalam konteks arsitektur, rating, dan keamanan stopkontak 2p+e 16a.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan kualitas mekanis terminal kabel dan kekuatan jepitan pin steker agar tidak memicu panas berlebih.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ketinggian pemasangan dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Terminal baut berpelat tekan vs terminal pegas (screwless); ketahanan kontak kuningan/fosfor perunggu terhadap oksidasi. Sumber: SNI IEC 60884-1:2014 & Permen ESDM No. 7 Tahun 2021.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — arus = daya/tegangan pada 220 V satu fasa. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>R_k = resistansi kontak (mΩ); P_rugi = I² × R_k.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: beban berkesinambungan dibatasi 80% rating MCB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung disipasi panas terminal longgar akibat peningkatan resistansi kontak pada arus beban penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika terminal longgar memiliki resistansi kontak 25 mΩ pada arus 12 A, daya panas lokalnya mencapai 12² × 0,025 = 3,6 W yang cukup melelehkan plastik. Latihan 2.C: Hitung ulang besaran teknis pada skenario konstruksi terminal jepit, baut, dan pegas kontak kuningan jika beban atau jumlah unit dinaikkan sebesar 39% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada stopkontak 16 A pasangan dinding dan permukaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Bukti dan data mengenai stopkontak 2P+E 16A". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan ketinggian pemasangan dengan bahasan lain di buku ini dengan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berkaitan dengan prosedur pengencangan torsi di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelipkan tembaga serabut langsung ke baut tanpa ferrule sehingga jepitan kendur.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Rana pengaman (child shutter) dan penutup pegas (flap)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas rana pengaman (child shutter) dan penutup pegas (flap) dalam konteks arsitektur, rating, dan keamanan stopkontak 2p+e 16a.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilih fitur pengaman mekanis untuk mencegah masuknya benda asing dan percikan air.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mekanisme shutter dua pin serentak; fungsi tutup berpegas pada stopkontak rendah di bawah 1,25 m. Sumber: SNI IEC 60884-1:2014 & Permen ESDM No. 7 Tahun 2021.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Shutter = penutup lubang kontak otomatis; Flap = tutup pelindung luar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kekuatan pegas shutter dengan memasukkan satu benda tumpul secara tidak serentak—lubang harus tetap tertutup rapat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ruang bermain anak, penggunaan stopkontak shutter menurunkan risiko kontak tidak sengaja pada ketinggian 0,30 m dari lantai. Latihan 2.D: Hitung ulang besaran teknis pada skenario rana pengaman (child shutter) dan penutup pegas (flap) jika beban atau jumlah unit dinaikkan sebesar 18% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penutup kedap ledak area berbahaya (Buku 07).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung pengecualian ketinggian Pasal 510.4.4 PUIL 2011 di Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merusak atau melepas rana pengaman karena merasa sulit memasukkan steker lama.</p>
+  </details>
+  <details>
+  <summary><h3>E. Perbedaan stopkontak 1 gang, multi-gang, dan aturan satu tusuk kontak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perbedaan stopkontak 1 gang, multi-gang, dan aturan satu tusuk kontak dalam konteks arsitektur, rating, dan keamanan stopkontak 2p+e 16a.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghindari penumpukan beban melalui adaptor cabang atau steker bertumpuk.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pasal 510.4.1.9.3 PUIL 2011: satu tusuk kontak hanya untuk satu kabel portabel; batas daya total pada stopkontak multi-gang. Sumber: SNI IEC 60884-1:2014 & Permen ESDM No. 7 Tahun 2021.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I_total = jumlah arus semua cabang pada satu grup multi-gang (A).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan seluruh arus beban yang dicolokkan ke blok multi-gang dan pastikan tidak melampaui 16 A atau batas kabel feeder.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pemakaian microwave 1.200 W (5,22 A), ketel listrik 1.800 W (7,83 A), dan pemanggang 900 W (3,91 A) secara bersamaan menghasilkan 16,96 A (overload). Latihan 2.E: Hitung ulang besaran teknis pada skenario perbedaan stopkontak 1 gang, multi-gang, dan aturan satu tusuk kontak jika beban atau jumlah unit dinaikkan sebesar 23% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas instalasi permanen dinding; bukan panduan reparasi rol kabel pabrikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi rujukan tata letak jumlah titik dapur di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk tiga cabang adaptor T pada satu lubang stopkontak 16 A.</p>
+  </details>
+  <details>
+  <summary><h3>F. Pengecekan kompatibilitas steker terhadap stopkontak sesuai Pasal 510.4.1.4.2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengecekan kompatibilitas steker terhadap stopkontak sesuai pasal 510.4.1.4.2 dalam konteks arsitektur, rating, dan keamanan stopkontak 2p+e 16a.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjamin steker berarus lebih besar tidak dipaksakan ke stopkontak berarus lebih kecil.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penyesuaian ukuran pin dan rumah steker; aturan kompatibilitas hingga 16 A pada instalasi rumah tinggal. Sumber: SNI IEC 60884-1:2014 & Permen ESDM No. 7 Tahun 2021.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I_steker ≤ I_stopkontak (untuk keamanan termal).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan arus pengenal steker alat dengan label arus pengenal kotak kontak yang tersedia.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Alat bersteker 16 A Schuko tidak boleh disambung via konverter tipis 6 A karena pada arus 14 A konverter dapat memanas melebihi batas isolasi. Latihan 2.F: Hitung ulang besaran teknis pada skenario pengecekan kompatibilitas steker terhadap stopkontak sesuai pasal 510.4.1.4.2 jika beban atau jumlah unit dinaikkan sebesar 28% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada tegangan 220–230 V rumah tangga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang inspeksi keselamatan serah terima di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai adaptor murah tanpa arde untuk menghubungkan mesin cuci atau kulkas.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai stopkontak 2P+E 16A</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui besaran penentu dan hubungan dasar stopkontak 2P+E 16A; Mekanisme stopkontak 2P+E 16A langkah demi langkah; Bukti, data, dan contoh pendukung stopkontak 2P+E 16A; Penerapan stopkontak 2P+E 16A pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai stopkontak 2P+E 16A sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Jenis dan metode pemasangan stopkontak dinding serta lantai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan stopkontak inbow (tanam), outbow (permukaan), serta kotak lantai (floor box) sesuai lokasi dan struktur bangunan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>A. Pemasangan stopkontak inbow (flush-mounted) pada dinding bata</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan stopkontak inbow (flush-mounted) pada dinding bata dalam konteks jenis dan metode pemasangan stopkontak dinding serta lantai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguasai tata cara pemasangan kotak tanam (inbow doos) rata permukaan acian dinding.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Pokok hubungan dasar stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kedalaman bobokan dinding, perataan waterpass, jarak bibir kotak terhadap plester, dan penguncian cakar/sekrup. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — arus = daya/tegangan pada 220 V satu fasa. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Inbow = pemasangan terbenam dalam dinding; kedalaman box standar ≈ 45–50 mm.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ukur tinggi as kotak dari elevasi lantai jadi (FFL), buat bobokan sedalam 55 mm, pasang inbow doos, lalu adukan semen rata bibir dinding.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem pisahkan grup lampu dan stop kontak sejak panel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk dinding bata tebal 150 mm dengan plesteran 20 mm di kedua sisi, bobokan 55 mm menyisakan 95 mm struktur bata utuh. Latihan 3.A: Hitung ulang besaran teknis pada skenario pemasangan stopkontak inbow (flush-mounted) pada dinding bata jika beban atau jumlah unit dinaikkan sebesar 36% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme stopkontak 2P+E 16A langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik cor beton pracetak bertulang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, stopkontak 2P+E 16A meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Ke depan, hasilnya diteruskan ke "Mekanisme stopkontak 2P+E 16A langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai stopkontak 2P+E 16A dengan pakem beban berkesinambungan dibatasi 80% rating MCB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berlanjut ke manajemen kotak sambung di Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada stopkontak 2P+E 16A, kekeliruan khas pembaca adalah tertukar antara stopkontak 2P+E 16A dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menanam inbow doos terlalu dalam sehingga sekrup modul tidak menjangkau lubang ulir.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme stopkontak 2P+E 16A langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pemasangan stopkontak outbow (surface-mounted) pada dinding jadi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan stopkontak outbow (surface-mounted) pada dinding jadi dalam konteks jenis dan metode pemasangan stopkontak dinding serta lantai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan kapan dan bagaimana stopkontak permukaan dipasang dengan rapi dan aman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme stopkontak 2P+E 16A langkah demi langkah dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; dimensi hitung terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penggunaan kotak outbow, pemasangan di atas permukaan kayu/beton ekspos, dan masuknya pipa konduit lewat knockout. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Outbow = pemasangan menempel pada permukaan dinding.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tentukan titik baut fischer, sejajarkan dengan waterpass, masukkan kabel dalam pipa atau trunking PVC tanpa celah terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem arus = daya/tegangan pada 220 V satu fasa pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Stopkontak outbow IP55 di garasi dipasang menggunakan 4 baut fischer ukuran 6 mm dengan jarak antar-baut horizontal 56 mm. Latihan 3.B: Hitung ulang besaran teknis pada skenario pemasangan stopkontak outbow (surface-mounted) pada dinding jadi jika beban atau jumlah unit dinaikkan sebesar 15% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar stopkontak 2P+E 16A") dan subbab berikutnya ("Bukti, data, dan contoh pendukung stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada bangunan rumah tinggal dan ruko kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem pisahkan grup lampu dan stop kontak sejak panel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Menunjang pemasangan di dinding partisi dan bengkel rumah di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada stopkontak 2P+E 16A rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai stopkontak 2P+E 16A. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Meninggalkan bagian belakang kotak terbuka langsung menempel pada panel kayu mudah terbakar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>C. Pemasangan stopkontak lantai (floor box) sesuai Pasal 510.4.2.4</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan stopkontak lantai (floor box) sesuai pasal 510.4.2.4 dalam konteks jenis dan metode pemasangan stopkontak dinding serta lantai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merencanakan stopkontak lantai ruang kerja atau ruang tamu tanpa bahaya air pel dan beban injak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Persyaratan kotak lantai khusus tahan injak dan cipratan, pemasangan gasket tutup, serta jalur pipa tanam di pelat lantai. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Floor box = kotak stopkontak terbenam lantai dengan tutup pengaman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Letakkan floor box minimal 20 cm dari jalur genangan, pasang gasket karet keliling, dan gunakan pipa konduit tahan tekan di bawah keramik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada ruang keluarga seluas 48 m², penempatan 1 unit floor box berkapasitas 2 stopkontak mengurangi panjang kabel ekstensi lantai dari 6 m menjadi 1,5 m. Latihan 3.C: Hitung ulang besaran teknis pada skenario pemasangan stopkontak lantai (floor box) sesuai pasal 510.4.2.4 jika beban atau jumlah unit dinaikkan sebesar 20% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme stopkontak 2P+E 16A langkah demi langkah") dan subbab berikutnya ("Penerapan stopkontak 2P+E 16A pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku untuk area kamar mandi atau teras terbuka tergenang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme stopkontak 2P+E 16A langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan stopkontak 2P+E 16A pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem beban berkesinambungan dibatasi 80% rating MCB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan stopkontak 2P+E 16A pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai stopkontak 2P+E 16A.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan stopkontak 2P+E 16A pada kasus nyata dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung stopkontak 2P+E 16A") dan subbab berikutnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Selaras dengan tata letak estetika dan keamanan di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada stopkontak 2P+E 16A ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (beban berkesinambungan dibatasi 80% rating MCB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasang inbow doos dinding biasa di lantai keramik tanpa pelindung air.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>D. Pemasangan stopkontak luar ruangan sesuai Pasal 510.4.2.2.5</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan stopkontak luar ruangan sesuai pasal 510.4.2.2.5 dalam konteks jenis dan metode pemasangan stopkontak dinding serta lantai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai stopkontak 2P+E 16A.</p>
-
+  <p>Menempatkan kotak kontak di taman, carport, atau balkon agar tidak pernah terendam genangan air.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Pokok kegagalan model stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Penggunaan enclosure bertutup IP55/IP65, drip loop kabel masuk dari bawah, dan ketinggian aman dari cipratan tanah. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Drip loop = lengkungan kabel ke bawah sebelum masuk gland untuk mencegah air merambat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Masukkan kabel suplai dari lubang bawah box menggunakan cable gland karet, lalu uji rapat tutup pegas saat tidak digunakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Stopkontak taman dipasang 0,60 m di atas permukaan tanah berumput dengan drip loop sedalam 8 cm di bawah entry gland. Latihan 3.D: Hitung ulang besaran teknis pada skenario pemasangan stopkontak luar ruangan sesuai pasal 510.4.2.2.5 jika beban atau jumlah unit dinaikkan sebesar 25% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan stopkontak 2P+E 16A pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup instalasi lampu kolam renang tegangan ekstra rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan stopkontak 2P+E 16A pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai stopkontak 2P+E 16A dengan pakem arus = daya/tegangan pada 220 V satu fasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan stopkontak 2P+E 16A dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem sirkuit khusus untuk AC, pemanas air, dan pompa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Terkait proteksi RCD 30 mA di Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada stopkontak 2P+E 16A rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai stopkontak 2P+E 16A. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang lubang masuk pipa konduit di bagian atas box sehingga air hujan masuk meresap.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>E. Stopkontak multi-bingkai dan keseragaman orientasi modul</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas stopkontak multi-bingkai dan keseragaman orientasi modul dalam konteks jenis dan metode pemasangan stopkontak dinding serta lantai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian bukti dan data mengenai stopkontak 2P+E 16A. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjaga kerapian instalasi berdampingan antara stopkontak, sakelar, dan modul komunikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A dalam bukti dan data mengenai stopkontak 2P+E 16A</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jarak antar-pusat (center-to-center) standar 71 mm pada frame seri Eropa; pemisahan sekat antara daya 230 V dan kabel data. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Modular pitch = 71 mm; tegangan isolasi sekat ≥ 230 V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan kotak inbow gandeng berpengait atau sekat pemisah bila menempatkan kabel daya berdampingan dengan kabel LAN/TV.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Tiga unit stopkontak dalam satu bingkai membutuhkan lebar celah pemasangan sekitar 3 × 71 = 213 mm antar-as ujung ke ujung ditambah toleransi tepi. Latihan 3.E: Hitung ulang besaran teknis pada skenario stopkontak multi-bingkai dan keseragaman orientasi modul jika beban atau jumlah unit dinaikkan sebesar 30% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas instalasi kabel serat optik FTTH secara teknis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai stopkontak 2P+E 16A untuk dipakai pada bab berikutnya, "Mekanisme di balik stopkontak 2P+E 16A". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem beban berkesinambungan dibatasi 80% rating MCB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berlaku pada penataan dinding dapur dan meja kerja di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan kabel data LAN satu pipa tanpa sekat dengan kabel stopkontak 230 V.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Mekanisme di balik stopkontak 2P+E 16A</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui besaran penentu dan hubungan dasar stopkontak 2P+E 16A; Batas keabsahan dan kegagalan model stopkontak 2P+E 16A; Pertanyaan terbuka terkait stopkontak 2P+E 16A; Sejarah singkat pemahaman tentang stopkontak 2P+E 16A. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik stopkontak 2P+E 16A sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Pengkabelan, polaritas, dan pembumian stopkontak 2P+E</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan kode warna kabel PUIL 2011, aturan penempatan fase-netral-arde, serta teknik penyambungan seri (daisy chain) yang aman.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>A. Kode warna kabel PUIL 2011: fase, netral, dan arde</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kode warna kabel puil 2011: fase, netral, dan arde dalam konteks pengkabelan, polaritas, dan pembumian stopkontak 2p+e.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian mekanisme di balik stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggunakan warna isolasi standar agar instalasi mudah dikenali dan aman diperiksa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik stopkontak 2P+E 16A</li>
-    <li>Pokok hubungan dasar stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penghantar fase (hitam/cokelat/abu-abu), netral (biru), dan penghantar proteksi arde (kuning-hijau loreng). Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>L = Fase; N = Netral (biru); PE = Protective Earth (hijau-kuning).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan tidak ada penukaran fungsi warna di sepanjang jalur dari PHB hingga ke terminal belakang stopkontak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dalam satu tarikan pipa ke stopkontak 1 fasa, digunakan 3 urat kabel NYA 2,5 mm²: 1 hitam (L), 1 biru (N), dan 1 kuning-hijau (PE). Latihan 4.A: Hitung ulang besaran teknis pada skenario kode warna kabel puil 2011: fase, netral, dan arde jika beban atau jumlah unit dinaikkan sebesar 17% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada sistem 1 fasa rumah tangga.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, stopkontak 2P+E 16A meletakkan bekal bagi seluruh rangkaian mekanisme di balik stopkontak 2P+E 16A. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi syarat wajib sebelum inspeksi di Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada stopkontak 2P+E 16A ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirkuit khusus untuk AC, pemanas air, dan pompa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai kabel biru untuk fase atau memakai kabel kuning-hijau sebagai kabel netral.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>B. Konvensi posisi fase (L), netral (N), dan pembumian (PE) pada terminal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas konvensi posisi fase (l), netral (n), dan pembumian (pe) pada terminal dalam konteks pengkabelan, polaritas, dan pembumian stopkontak 2p+e.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian mekanisme di balik stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik stopkontak 2P+E 16A.</p>
-
+  <p>Menerapkan konsistensi letak terminal untuk seluruh stopkontak dalam satu bangunan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik stopkontak 2P+E 16A</li>
-    <li>Pokok kegagalan model stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Penghantar netral ditempatkan konsisten di sisi kiri atau bawah menghadap depan; arde di klip tengah/samping Schuko. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Polaritas konsisten L-N-PE sesuai praktik PUIL dan buku panduan instalasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tandai setiap titik kabel sebelum mengencangkan terminal; gunakan penguji polaritas 3-lampu setelah tegangan masuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem arus = daya/tegangan pada 220 V satu fasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada inspeksi 16 titik stopkontak di satu rumah, seluruh 16 titik harus membaca N di kiri, L di kanan, dan tegangan L-PE ≈ 230 V. Latihan 4.B: Hitung ulang besaran teknis pada skenario konvensi posisi fase (l), netral (n), dan pembumian (pe) pada terminal jika beban atau jumlah unit dinaikkan sebesar 22% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar stopkontak 2P+E 16A") dan subbab berikutnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tipe Schuko bersifat simetris terhadap pin steker, tetapi konsistensi instalasi tetap diutamakan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan mekanisme di balik stopkontak 2P+E 16A dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait verifikasi polaritas di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang netral dan fase terbalik secara acak antar-ruang sehingga membingungkan teknisi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>C. Penampang minimum kabel stopkontak (2,5 mm²) dan KHA</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas penampang minimum kabel stopkontak (2,5 mm²) dan kha dalam konteks pengkabelan, polaritas, dan pembumian stopkontak 2p+e.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian mekanisme di balik stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik stopkontak 2P+E 16A.</p>
-
+  <p>Memilih luas penampang penghantar yang mampu menanggung arus beban penuh 16 A tanpa panas berlebih.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait stopkontak 2P+E 16A dalam mekanisme di balik stopkontak 2P+E 16A</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kabel NYM/NYA 2,5 mm² untuk sirkit stopkontak; pengaruh metode pemasangan dalam pipa terhadap penurunan KHA. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>KHA = Kuat Hantar Arus (A); ΔU = jatuh tegangan (V).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung jatuh tegangan kabel stopkontak terjauh menggunakan ΔU = 2 × L × I × ρ / A dengan ρ_Cu = 0,0178 Ω·mm²/m.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk jarak 20 m, arus 10 A, dan kabel tembaga 2,5 mm², ΔU = 2 × 20 × 10 × 0,0178 / 2,5 = 2,85 V (1,24% dari 230 V, masih aman). Latihan 4.C: Hitung ulang besaran teknis pada skenario penampang minimum kabel stopkontak (2,5 mm²) dan kha jika beban atau jumlah unit dinaikkan sebesar 27% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") dan subbab berikutnya ("Sejarah singkat pemahaman tentang stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada sirkit akhir cabang dari PHB rumah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan Bab 12 tentang pembagian jalur.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kabel 1,5 mm² untuk stopkontak 16 A yang melayani beban AC atau setrika.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>D. Teknik penyambungan cabang (daisy chain vs T-doos)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas teknik penyambungan cabang (daisy chain vs t-doos) dalam konteks pengkabelan, polaritas, dan pembumian stopkontak 2p+e.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian mekanisme di balik stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan sambungan listrik antar-stopkontak tidak merusak kontinuitas kabel pembumian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang stopkontak 2P+E 16A dalam mekanisme di balik stopkontak 2P+E 16A</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sambungan pigtail di dalam T-doos atau konektor tekan dibandingkan looping langsung di terminal stopkontak. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Looping = penyambungan paralel dari satu terminal stopkontak ke stopkontak berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Utamakan metode pigtail atau konektor tahan arus 16 A agar pelepasan satu stopkontak tidak memutus arde titik berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem ELCB/RCD memutus kebocoran arus ke tanah diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika 4 stopkontak dirangkai dengan pigtail di T-doos menggunakan konektor 32 A, melepas unit ke-2 tetap menjaga kontinuitas PE pada unit ke-3 dan ke-4. Latihan 4.D: Hitung ulang besaran teknis pada skenario teknik penyambungan cabang (daisy chain vs t-doos) jika beban atau jumlah unit dinaikkan sebesar 32% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") dan subbab berikutnya ("Sintesis sementara mengenai stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sambungan bawah tanah dengan resin cor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait erat dengan Bab 13 (manajemen T-doos).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memutus kabel arde di tengah jalur ketika mengganti stopkontak yang rusak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>E. Uji kontinuitas arde pada setiap stopkontak 2P+E</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas uji kontinuitas arde pada setiap stopkontak 2p+e dalam konteks pengkabelan, polaritas, dan pembumian stopkontak 2p+e.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian mekanisme di balik stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik stopkontak 2P+E 16A.</p>
-
+  <p>Membuktikan secara terukur bahwa klip arde stopkontak benar-benar terhubung ke sistem pembumian utama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai stopkontak 2P+E 16A dalam mekanisme di balik stopkontak 2P+E 16A</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pengukuran resistansi kontinuitas PE dari busbar PHB ke klip Schuko; batas aman dan indikasi putus. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>R_PE = resistansi jalur penghantar proteksi (Ω); umumnya diharapkan jauh di bawah 1 Ω untuk jalur rumah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: sirkuit khusus untuk AC, pemanas air, dan pompa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan ohmmeter berarus uji atau multifunction tester untuk mengukur resistansi antara busbar PE di panel dan klip arde stopkontak terjauh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kabel tembaga 2,5 mm² sepanjang 25 m memiliki resistansi teoretis 25 × 0,0178 / 2,5 = 0,178 Ω; bila terukur 20 Ω berarti ada sambungan kendor. Latihan 4.E: Hitung ulang besaran teknis pada skenario uji kontinuitas arde pada setiap stopkontak 2p+e jika beban atau jumlah unit dinaikkan sebesar 37% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pengganti pengukuran tahanan tanah elektroda (Earth Tester).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik stopkontak 2P+E 16A untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang sakelar single/staircase". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan mekanisme di balik stopkontak 2P+E 16A dengan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi bagian wajib dari daftar periksa serah terima di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan terminal arde kosong (floating) karena merasa listrik sudah menyala normal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang sakelar single/staircase</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui besaran penentu dan hubungan dasar sakelar single/staircase; Bukti, data, dan contoh pendukung sakelar single/staircase; Batas keabsahan dan kegagalan model sakelar single/staircase; Pertanyaan terbuka terkait sakelar single/staircase. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang sakelar single/staircase sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Arsitektur dan mekanisme sakelar instalasi rumah tangga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas konstruksi internal sakelar mekanis, rating arus beban resistif dan induktif, serta klasifikasi SNI IEC 60669-1:2013.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sakelar single/staircase</h3></summary>
-
+  <summary><h3>A. Klasifikasi dan rating sakelar berdasarkan SNI IEC 60669-1:2013</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas klasifikasi dan rating sakelar berdasarkan sni iec 60669-1:2013 dalam konteks arsitektur dan mekanisme sakelar instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Pada akhir subbab, pembaca sanggup membedakan sakelar single/staircase dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang sakelar single/staircase.</p>
-
+  <p>Memahami arti penandaan 10 AX / 16 AX 250 V~ pada sakelar dinding rumah tangga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang sakelar single/staircase</li>
-    <li>Pokok hubungan dasar sakelar single/staircase pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan kode A (beban resistif) dan AX (beban lampu fluoresen/induktif); persyaratan ketahanan siklus mekanis. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sakelar single/staircase sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sakelar single/staircase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>10 AX = rating arus 10 A untuk beban lampu induktif/kapasitif; U_r = 250 V~.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sakelar single/staircase diringkas oleh pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sakelar single/staircase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung arus total semua lampu dalam satu sakelar lalu bandingkan dengan batas 10 AX (terutama lonjakan arus inrush driver LED).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sakelar single/staircase dari awal sampai akhir: rumusan soal, penerapan pakem beban berkesinambungan dibatasi 80% rating MCB pada sakelar single/staircase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sakelar single/staircase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sakelar single/staircase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Delapan unit lampu TL/LED driver berdaya total 400 W memiliki arus tunak 400 / 230 = 1,74 A, namun arus inrush sesaat bisa mencapai 10–15 A sehingga tipe 10 AX lebih awet. Latihan 5.A: Hitung ulang besaran teknis pada skenario klasifikasi dan rating sakelar berdasarkan sni iec 60669-1:2013 jika beban atau jumlah unit dinaikkan sebesar 24% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang sakelar single/staircase. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sakelar sentuh pintar / smart switch Wi-Fi (Buku 15).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sakelar single/staircase meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem sirkuit khusus untuk AC, pemanas air, dan pompa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sakelar single/staircase sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar pemilihan sakelar di Bab 6 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sakelar single/staircase rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang sakelar single/staircase. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan sakelar 6 A murah untuk memutus beban motor pompa air atau LED driver daya besar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sakelar single/staircase</h3></summary>
-
+  <summary><h3>B. Prinsip sakelar tunggal (single pole) dan pemutusan jalur fase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas prinsip sakelar tunggal (single pole) dan pemutusan jalur fase dalam konteks arsitektur dan mekanisme sakelar instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memasang sakelar 1 arah satu kutub untuk mengendalikan satu titik atau satu kelompok lampu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang sakelar single/staircase</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sakelar single/staircase pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Skema sambungan terminal L (input fase) dan terminal beban (switched live); arah posisi tuas saat ON dan OFF. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sakelar single/staircase sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Istilah penyusunnya — sakelar single/staircase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang sakelar single/staircase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>SPST = Single Pole Single Throw; L = input fase; 1 = keluaran ke lampu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sakelar single/staircase diringkas oleh pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sakelar single/staircase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Masukkan kabel fase langsung dari sumber ke terminal L, lalu tarik kabel keluaran (switched live) ke kontak dasar fitting lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sakelar single/staircase dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada sakelar single/staircase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sakelar single/staircase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sakelar single/staircase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk ruangan dengan 3 lampu LED 12 W paralel, arus kerja sakelar tunggal adalah 36 / 230 = 0,16 A dengan tegangan buka penuh 230 V. Latihan 5.B: Hitung ulang besaran teknis pada skenario prinsip sakelar tunggal (single pole) dan pemutusan jalur fase jika beban atau jumlah unit dinaikkan sebesar 29% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sakelar single/staircase. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sakelar single/staircase") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membahas sakelar manual mekanis; bukan dimmer elektronik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem sirkuit khusus untuk AC, pemanas air, dan pompa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sakelar single/staircase sebagai bahan mentahnya.</p>
-
+  <p>Berlanjut ke sakelar ganda dan multi-gang di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan kabel netral (biru) ke sakelar tunggal sehingga fitting tetap bertegangan ketika mati.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sakelar single/staircase</h3></summary>
-
+  <summary><h3>C. Keseragaman arah tuas sakelar sesuai praktik PUIL 2011</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas keseragaman arah tuas sakelar sesuai praktik puil 2011 dalam konteks arsitektur dan mekanisme sakelar instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan konsistensi arah tombol sakelar agar intuitif dan mudah dikenali saat keadaan darurat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang sakelar single/staircase</li>
-    <li>Pokok kegagalan model sakelar single/staircase pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pasal 6.11.2 / 134.1.10.3 PUIL 2011: arah posisi kontak/tuas sakelar harus seragam bila dipasang lebih dari satu. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sakelar single/staircase dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konvensi umum: menekan bagian bawah atau arah yang sama untuk posisi menyala (ON).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sakelar single/staircase bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sakelar single/staircase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasang seluruh rangka sakelar pada orientasi tanda panah atau tulisan 'TOP' menghadap ke atas sebelum mengunci sekrup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang sakelar single/staircase diambil kasus yang memuat sakelar single/staircase, lalu sakelar single/staircase dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sakelar single/staircase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sakelar single/staircase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada deretan 4 sakelar di ruang tamu, seluruh 4 tombol harus berada di posisi atas ketika semua lampu dalam keadaan padam (OFF). Latihan 5.C: Hitung ulang besaran teknis pada skenario keseragaman arah tuas sakelar sesuai praktik puil 2011 jika beban atau jumlah unit dinaikkan sebesar 34% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang sakelar single/staircase. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sakelar single/staircase") dan subbab berikutnya ("Pertanyaan terbuka terkait sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku untuk sakelar tukar (staircase) yang posisi tuasnya berubah tergantung sakelar pasangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang sakelar single/staircase dengan pakem beban berkesinambungan dibatasi 80% rating MCB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjang inspeksi estetika dan ergonomi di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang satu sakelar terbalik dari deretan di sebelahnya karena lupa membaca tanda TOP.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sakelar single/staircase</h3></summary>
-
+  <summary><h3>D. Mekanisme kontak snap-action dan peredaman busur listrik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas mekanisme kontak snap-action dan peredaman busur listrik dalam konteks arsitektur dan mekanisme sakelar instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami mengapa sakelar harus bergerak cepat saat memutus arus agar tidak memicu percikan api.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sakelar single/staircase dalam salah tafsir yang lazim tentang sakelar single/staircase</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pegas snap-action perak paduan, pemisahan kontak cepat, dan pengaruh umur kontak terhadap keausan mekanis. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Arc energy E_arc berkaitan dengan lama waktu bukaan kontak saat berbeban.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan sakelar berpegas sehat; segera ganti sakelar yang terasa lembek, macet di tengah, atau mengeluarkan bunyi desis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang sakelar single/staircase yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika kontak sakelar yang kotor menimbulkan percikan berulang dengan daya hilang rata-rata 1,2 W selama 4 jam sehari, energi panas kumulatifnya 4,8 Wh per hari. Latihan 5.D: Hitung ulang besaran teknis pada skenario mekanisme kontak snap-action dan peredaman busur listrik jika beban atau jumlah unit dinaikkan sebesar 39% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang sakelar single/staircase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sakelar single/staircase") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada pemeliharaan dan pemilihan kualitas produk.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem ELCB/RCD memutus kebocoran arus ke tanah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait dengan deteksi gangguan di Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menekan tuas sakelar secara sangat perlahan sehingga memicu busur api berkepanjangan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sakelar single/staircase</h3></summary>
-
+  <summary><h3>E. Batas mekanis sakelar kutub ganda (DPST) untuk beban tertentu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas mekanis sakelar kutub ganda (dpst) untuk beban tertentu dalam konteks arsitektur dan mekanisme sakelar instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenal penggunaan sakelar pemutus fase dan netral sekaligus untuk keamanan ekstra di ruang basah atau pemanas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sakelar single/staircase dalam salah tafsir yang lazim tentang sakelar single/staircase</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pemutusan serentak L dan N pada pemanas air atau exhaust kamar mandi; indikator lampu neon internal. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sakelar single/staircase dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — beban berkesinambungan dibatasi 80% rating MCB. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>DPST = Double Pole Single Throw (memutus kedua kutub aktif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sakelar single/staircase bertumpu pada pakem kelompok ini: arus = daya/tegangan pada 220 V satu fasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sakelar single/staircase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hubungkan L dan N suplai ke terminal IN (1/3) serta L dan N beban ke terminal OUT (2/4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang sakelar single/staircase diambil kasus yang memuat sakelar single/staircase, lalu sakelar single/staircase dikerjakan mengikuti pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sakelar single/staircase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sakelar single/staircase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk pemanas air 1.500 W (6,52 A), dipilih sakelar DPST 20 A lengkap dengan lampu indikator neon agar status isolasi jelas terlihat. Latihan 5.E: Hitung ulang besaran teknis pada skenario batas mekanis sakelar kutub ganda (dpst) untuk beban tertentu jika beban atau jumlah unit dinaikkan sebesar 18% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang sakelar single/staircase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sakelar single/staircase") dan subbab berikutnya ("Sintesis sementara mengenai sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pengganti MCB atau RCD untuk proteksi arus lebih dan bocor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang sakelar single/staircase dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait proteksi area basah di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar posisi IN dan OUT pada sakelar DPST berlampu indikator sehingga indikator menyala terus.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai sakelar single/staircase</h3></summary>
-
+  <summary><h3>F. Perbedaan sakelar inbow, outbow, dan sakelar tarik (pull cord)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perbedaan sakelar inbow, outbow, dan sakelar tarik (pull cord) dalam konteks arsitektur dan mekanisme sakelar instalasi rumah tangga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian salah tafsir yang lazim tentang sakelar single/staircase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sakelar single/staircase dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan tipe fisik sakelar sesuai kebutuhan ruangan termasuk kamar mandi lembap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sakelar single/staircase dalam salah tafsir yang lazim tentang sakelar single/staircase</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Sakelar dinding standar, sakelar luar dinding untuk partisi kayu, serta sakelar tarik untuk menghindari sentuhan tangan basah. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sakelar single/staircase sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: sirkuit khusus untuk AC, pemanas air, dan pompa. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang sakelar single/staircase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pull-cord switch = sakelar plafon bertali isolator.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sakelar single/staircase diringkas oleh pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sakelar single/staircase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang sakelar tarik di plafon kamar mandi dengan tali non-konduktif sepanjang jangkauan tangan tanpa menyentuh area semprotan shower.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sakelar single/staircase dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada sakelar single/staircase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sakelar single/staircase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sakelar single/staircase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Di kamar mandi seluas 2 × 2,5 m dengan plafon 2,7 m, tali sakelar tarik dipasang hingga tinggi 1,45 m dari lantai agar mudah diraih. Latihan 5.F: Hitung ulang besaran teknis pada skenario perbedaan sakelar inbow, outbow, dan sakelar tarik (pull cord) jika beban atau jumlah unit dinaikkan sebesar 23% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang sakelar single/staircase. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sakelar sensor gerak inframerah (PIR).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang sakelar single/staircase untuk dipakai pada bab berikutnya, "Bukti dan data mengenai fitting lampu E27/E14". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem pisahkan grup lampu dan stop kontak sejak panel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sakelar single/staircase sebagai bahan mentahnya.</p>
-
+  <p>Berhubungan dengan instalasi zona basah di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sakelar dinding biasa tepat di samping kepala pancuran tanpa pelindung IP.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Bukti dan data mengenai fitting lampu E27/E14</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian fitting lampu E27/E14 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fitting lampu E27/E14; Mekanisme fitting lampu E27/E14 langkah demi langkah; Bukti, data, dan contoh pendukung fitting lampu E27/E14. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai fitting lampu E27/E14 sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Sakelar seri (ganda), tripel, dan pengelompokan beban lampu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara kerja serta pengkabelan sakelar multi-tombol untuk mengatur beberapa zona penerangan dari satu titik dinding.</p>
   <details>
-  <summary><h3>A. Pengertian fitting lampu E27/E14 dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengkabelan sakelar seri (2 tombol) dengan satu kabel fase masuk</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengkabelan sakelar seri (2 tombol) dengan satu kabel fase masuk dalam konteks sakelar seri (ganda), tripel, dan pengelompokan beban lampu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Pada akhir subbab, pembaca sanggup membedakan fitting lampu E27/E14 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai fitting lampu E27/E14.</p>
-
+  <p>Menghubungkan dua kelompok lampu secara independen menggunakan satu suplai fase bersama (jumper internal).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fitting lampu E27/E14 dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Terminal masuk tunggal atau jumper tembaga antara terminal L1 dan L2; dua kabel keluaran terpisah menuju lampu A dan B. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fitting lampu E27/E14 dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — pisahkan grup lampu dan stop kontak sejak panel. Unsur istilah yang menyusunnya (fitting lampu E27/E14) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fitting lampu E27/E14 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sakelar seri = dua sakelar tunggal dalam satu rumah modul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fitting lampu E27/E14 bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fitting lampu E27/E14 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tarik 1 kabel fase (L) ke input utama, pasang jembatan ke input kedua bila tidak terhubung internal, lalu keluarkan 2 kabel fasa lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fitting lampu E27/E14 diambil kasus yang memuat fitting lampu E27/E14, lalu fitting lampu E27/E14 dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fitting lampu E27/E14 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fitting lampu E27/E14 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sakelar seri ruang keluarga mengatur Grup A (4 lampu LED 9 W = 36 W) dan Grup B (2 lampu aksen 7 W = 14 W) dengan arus gabungan 0,22 A. Latihan 6.A: Hitung ulang besaran teknis pada skenario pengkabelan sakelar seri (2 tombol) dengan satu kabel fase masuk jika beban atau jumlah unit dinaikkan sebesar 31% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fitting lampu E27/E14") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku untuk pengendalian dua lokasi berbeda (sakelar tukar).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fitting lampu E27/E14 meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai fitting lampu E27/E14. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fitting lampu E27/E14", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fitting lampu E27/E14 dengan pakem ELCB/RCD memutus kebocoran arus ke tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fitting lampu E27/E14</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fitting lampu E27/E14 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Pokok hubungan dasar fitting lampu E27/E14 pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fitting lampu E27/E14, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Unsur istilah yang menyusunnya (fitting lampu E27/E14) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fitting lampu E27/E14 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fitting lampu E27/E14.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fitting lampu E27/E14, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fitting lampu E27/E14 yang memuat fitting lampu E27/E14: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada fitting lampu E27/E14 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fitting lampu E27/E14 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fitting lampu E27/E14, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab sebelumnya ("Pengertian fitting lampu E27/E14 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme fitting lampu E27/E14 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fitting lampu E27/E14 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fitting lampu E27/E14 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme fitting lampu E27/E14 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Diterapkan pada perancangan pencahayaan bertahap di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fitting lampu E27/E14 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menarik dua kabel fase terpisah dari sumber yang berbeda (beda MCB) ke satu sakelar seri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme fitting lampu E27/E14 langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Sakelar tripel dan empat tombol pada ruang terbuka luas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas sakelar tripel dan empat tombol pada ruang terbuka luas dalam konteks sakelar seri (ganda), tripel, dan pengelompokan beban lampu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fitting lampu E27/E14 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengatur hingga empat kelompok lampu pada ruang tamu-makan terbuka tanpa memenuhi dinding.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fitting lampu E27/E14 langkah demi langkah dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Identifikasi label terminal 1-2-3-4; tata letak kabel dalam inbow doos agar tidak terjepit. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fitting lampu E27/E14, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — fitting lampu E27/E14 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fitting lampu E27/E14, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah minimum urat kabel dalam pipa sakelar 3 tombol = 1 fase masuk + 3 keluaran = 4 urat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fitting lampu E27/E14.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fitting lampu E27/E14, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan label nomor pada ujung kabel keluaran di belakang sakelar dan di T-doos plafon untuk memudahkan perawatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fitting lampu E27/E14 yang memuat fitting lampu E27/E14: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada fitting lampu E27/E14 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fitting lampu E27/E14 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fitting lampu E27/E14, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk sakelar 3 tombol dengan 4 urat kabel NYA 1,5 mm² (diameter luar ±3,0 mm), luas penampang total kabel ≈ 28,3 mm² sehingga pipa konduit 20 mm masih sangat lega. Latihan 6.B: Hitung ulang besaran teknis pada skenario sakelar tripel dan empat tombol pada ruang terbuka luas jika beban atau jumlah unit dinaikkan sebesar 36% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fitting lampu E27/E14") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fitting lampu E27/E14") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sistem panel otomasi pencahayaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fitting lampu E27/E14" sebagai bekal masuk; tanpa bekal itu, fitting lampu E27/E14 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fitting lampu E27/E14", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait perhitungan fill factor konduit di Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fitting lampu E27/E14 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pisahkan grup lampu dan stop kontak sejak panel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjejalkan terlalu banyak sambungan kabel di dalam satu kotak inbow kecil sehingga panas dan terjepit.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung fitting lampu E27/E14</h3></summary>
-
+  <summary><h3>C. Koordinasi sakelar kombinasi (sakelar + stopkontak dalam satu pelat)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas koordinasi sakelar kombinasi (sakelar + stopkontak dalam satu pelat) dalam konteks sakelar seri (ganda), tripel, dan pengelompokan beban lampu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fitting lampu E27/E14 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memisahkan dengan benar kabel 1,5 mm² penerangan dan 2,5 mm² stopkontak pada modul kombinasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fitting lampu E27/E14 pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Aturan tidak mencampur arus stopkontak ke beban lampu bila berasal dari MCB yang berbeda; pemakaian sekat internal. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fitting lampu E27/E14, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Pembaca dikenalkan pada kosakata pokoknya — fitting lampu E27/E14 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fitting lampu E27/E14, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>I_stopkontak ≠ I_lampu; pastikan batas arus total dan asal grup MCB jelas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fitting lampu E27/E14.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fitting lampu E27/E14, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Apabila modul kombinasi disuplai dua grup berbeda, beri label peringatan di belakang bingkai dan pastikan jembatan (jumper) dilepas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fitting lampu E27/E14 yang memuat fitting lampu E27/E14: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada fitting lampu E27/E14 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fitting lampu E27/E14 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fitting lampu E27/E14, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Unit kombinasi 1 sakelar (lampu 20 W = 0,09 A) dan 1 stopkontak (setrika 1.200 W = 5,22 A) idealnya memakai suplai 2,5 mm² berproteksi RCD jika satu grup. Latihan 6.C: Hitung ulang besaran teknis pada skenario koordinasi sakelar kombinasi (sakelar + stopkontak dalam satu pelat) jika beban atau jumlah unit dinaikkan sebesar 15% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab sebelumnya ("Mekanisme fitting lampu E27/E14 langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fitting lampu E27/E14") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk kebutuhan rumah tangga sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fitting lampu E27/E14 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fitting lampu E27/E14 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fitting lampu E27/E14", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem ELCB/RCD memutus kebocoran arus ke tanah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fitting lampu E27/E14</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fitting lampu E27/E14 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fitting lampu E27/E14 dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fitting lampu E27/E14 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — fitting lampu E27/E14 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fitting lampu E27/E14. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fitting lampu E27/E14 diringkas oleh pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fitting lampu E27/E14 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fitting lampu E27/E14 dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada fitting lampu E27/E14, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fitting lampu E27/E14 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fitting lampu E27/E14 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fitting lampu E27/E14") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fitting lampu E27/E14") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fitting lampu E27/E14" sebagai bekal masuk; tanpa bekal itu, fitting lampu E27/E14 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fitting lampu E27/E14", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem sirkuit khusus untuk AC, pemanas air, dan pompa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fitting lampu E27/E14 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan fitting lampu E27/E14</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Pada akhir subbab, pembaca sanggup membedakan fitting lampu E27/E14 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai fitting lampu E27/E14.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fitting lampu E27/E14 dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fitting lampu E27/E14 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Pembaca dikenalkan pada kosakata pokoknya — fitting lampu E27/E14 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fitting lampu E27/E14, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fitting lampu E27/E14 diringkas oleh pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fitting lampu E27/E14 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fitting lampu E27/E14 dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada fitting lampu E27/E14, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fitting lampu E27/E14 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fitting lampu E27/E14 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fitting lampu E27/E14") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fitting lampu E27/E14") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fitting lampu E27/E14" sebagai bekal masuk; tanpa bekal itu, fitting lampu E27/E14 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fitting lampu E27/E14", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fitting lampu E27/E14 sebagai bahan mentahnya.</p>
-
+  <p>Berkaitan dengan pemisahan sirkit di Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fitting lampu E27/E14 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai fitting lampu E27/E14. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumper langsung fase dari sakelar lampu 1,5 mm² menuju stopkontak 16 A.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam fitting lampu E27/E14</h3></summary>
-
+  <summary><h3>D. Pengaturan zonasi lampu untuk efisiensi daya harian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengaturan zonasi lampu untuk efisiensi daya harian dalam konteks sakelar seri (ganda), tripel, dan pengelompokan beban lampu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fitting lampu E27/E14 secara tepat dalam rangkaian bukti dan data mengenai fitting lampu E27/E14. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fitting lampu E27/E14 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengelompokkan titik lampu menurut aktivitas agar penghuni tidak menyalakan seluruh ruangan sekaligus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fitting lampu E27/E14 dalam bukti dan data mengenai fitting lampu E27/E14</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Zonasi penerangan umum (ambient), tugas (task), dan aksen (accent) pada satu sakelar seri. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fitting lampu E27/E14, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Unsur istilah yang menyusunnya (fitting lampu E27/E14) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fitting lampu E27/E14 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penghematan energi ΔE = (P_total − P_aktif) × t.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fitting lampu E27/E14.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fitting lampu E27/E14, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kelompokkan lampu kerja di atas meja dan lampu tengah secara terpisah pada tombol sakelar yang berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fitting lampu E27/E14 yang memuat fitting lampu E27/E14: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada fitting lampu E27/E14 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fitting lampu E27/E14 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fitting lampu E27/E14, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika ruang belajar punya 60 W lampu total namun malam santai hanya butuh 15 W selama 4 jam, penghematannya mencapai (60 − 15) × 4 = 180 Wh/hari (5,4 kWh/bulan). Latihan 6.D: Hitung ulang besaran teknis pada skenario pengaturan zonasi lampu untuk efisiensi daya harian jika beban atau jumlah unit dinaikkan sebesar 20% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fitting lampu E27/E14. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fitting lampu E27/E14") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pendekatan desain praktis, bukan sistem peredup elektronik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fitting lampu E27/E14" sebagai bekal masuk; tanpa bekal itu, fitting lampu E27/E14 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai fitting lampu E27/E14 untuk dipakai pada bab berikutnya, "Studi kasus: ketinggian pemasangan pada sistem nyata". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Relevan dengan tata letak ruangan di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan semua 8 titik lampu plafon ke dalam satu tombol sakelar tunggal.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengujian fungsi dan identifikasi kabel keluaran sakelar seri</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengujian fungsi dan identifikasi kabel keluaran sakelar seri dalam konteks sakelar seri (ganda), tripel, dan pengelompokan beban lampu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan setiap tombol mengaktifkan zona lampu yang urutannya logis dari pintu ke bagian dalam ruangan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Urutan logis kiri-ke-kanan: tombol terdekat pintu menyalakan zona terdekat pintu; penandaan menggunakan selotip warna/nomor. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prosedur uji coba urutan switching sebelum pemasangan frame akhir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aktifkan MCB, tekan tiap tombol satu per satu, cocokkan zona lampu yang menyala, lalu rapikan urutan bila tertukar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada koridor menuju dapur, tombol 1 menyalakan lampu ruang makan (24 W) dan tombol 2 menyalakan lampu dapur (36 W) secara berurutan. Latihan 6.E: Hitung ulang besaran teknis pada skenario pengujian fungsi dan identifikasi kabel keluaran sakelar seri jika beban atau jumlah unit dinaikkan sebesar 25% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penamaan sirkuit SCADA gedung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang commissioning di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang tombol tanpa mengecek urutan sehingga pengguna harus menekan semua tombol setiap kali masuk.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Studi kasus: ketinggian pemasangan pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian ketinggian pemasangan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung ketinggian pemasangan; Pertanyaan terbuka terkait ketinggian pemasangan; Perbandingan dengan pendekatan lain dalam ketinggian pemasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: ketinggian pemasangan pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Sakelar tukar (staircase / two-way) dan sakelar silang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengupas rangkaian kendali lampu dari dua lokasi (sakelar tukar/hotel) dan tiga lokasi atau lebih (sakelar silang/intermediate).</p>
   <details>
-  <summary><h3>A. Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip kerja sakelar tukar (SPDT / two-way / staircase)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas prinsip kerja sakelar tukar (spdt / two-way / staircase) dalam konteks sakelar tukar (staircase / two-way) dan sakelar silang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian studi kasus: ketinggian pemasangan pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami mekanisme pengalihan dua jalur kabel traveler agar lampu dapat dihidup-matikan dari dua ujung tangga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ketinggian pemasangan dalam studi kasus: ketinggian pemasangan pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Terminal umum (COM/L) dan dua terminal penghubung (L1/L2 atau 1/2 traveler); logika status dua sakelar. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ketinggian pemasangan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SPDT = Single Pole Double Throw; dua kabel penghubung disebut traveler.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hubungkan fase (L) ke COM sakelar pertama, sambungkan L1–L1 dan L2–L2 antar-kedua sakelar, lalu tarik COM sakelar kedua ke kontak dasar fitting lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ketinggian pemasangan pada sistem nyata diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Lampu tangga 18 W yang dikendalikan dua sakelar tukar berjarak 12 m memerlukan 2 kabel traveler NYA 1,5 mm² sepanjang total 2 × 12 = 24 m. Latihan 7.A: Hitung ulang besaran teknis pada skenario prinsip kerja sakelar tukar (spdt / two-way / staircase) jika beban atau jumlah unit dinaikkan sebesar 38% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: ketinggian pemasangan pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rangkaian mekanis murni tanpa modul relay pintar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketinggian pemasangan meletakkan bekal bagi seluruh rangkaian studi kasus: ketinggian pemasangan pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: ketinggian pemasangan pada sistem nyata dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berlanjut ke sakelar silang di subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung kabel netral ke salah satu terminal traveler sehingga memicu hubung singkat saat tombol ditekan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung ketinggian pemasangan</h3></summary>
-
+  <summary><h3>B. Sakelar silang (intermediate) untuk kendali tiga lokasi atau lebih</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas sakelar silang (intermediate) untuk kendali tiga lokasi atau lebih dalam konteks sakelar tukar (staircase / two-way) dan sakelar silang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian studi kasus: ketinggian pemasangan pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memperluas kendali lampu tangga tiga lantai atau kamar tidur dengan satu pintu dan dua meja nakas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: ketinggian pemasangan pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ketinggian pemasangan pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Konstruksi 4 terminal (2 masuk, 2 keluar) yang bekerja menyilang atau lurus; posisi selalu di antara dua sakelar tukar. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ketinggian pemasangan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sakelar silang = DPDT terkonfigurasi pembalik jalur (crossover switch).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tempatkan sakelar tukar di ujung awal dan akhir, lalu sisipkan satu atau lebih sakelar silang di tengah kedua kabel traveler.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pengendalian 1 lampu koridor dari 4 titik pintu membutuhkan 2 unit sakelar tukar di ujung dan 2 unit sakelar silang di bagian tengah. Latihan 7.B: Hitung ulang besaran teknis pada skenario sakelar silang (intermediate) untuk kendali tiga lokasi atau lebih jika beban atau jumlah unit dinaikkan sebesar 17% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ketinggian pemasangan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sistem impulse relay atau PLC rumah pintar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan tata letak kamar tidur dan tangga di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sakelar silang di ujung awal menggantikan sakelar tukar sehingga jalur fase terputus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait ketinggian pemasangan</h3></summary>
-
+  <summary><h3>C. Larangan metode penyambungan 'California/Carter' berisiko tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas larangan metode penyambungan 'california/carter' berisiko tinggi dalam konteks sakelar tukar (staircase / two-way) dan sakelar silang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian studi kasus: ketinggian pemasangan pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghindari skema sakelar tukar tidak standar yang menukar posisi fase dan netral pada fitting lampu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketinggian pemasangan dalam studi kasus: ketinggian pemasangan pada sistem nyata</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bahaya metode lama yang menyambung fase dan netral ke kedua traveler; ketidaksesuaian dengan PUIL 2011. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: sirkuit khusus untuk AC, pemanas air, dan pompa. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ketinggian pemasangan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada metode salah, fitting lampu bisa bertegangan penuh 230 V terhadap bumi saat lampu padam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan kedua kabel traveler hanya membawa potensial fase yang dialihkan, bukan netral langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: ketinggian pemasangan pada sistem nyata yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem ELCB/RCD memutus kebocoran arus ke tanah diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika terjadi kekeliruan metode Carter, saat lampu padam tespen tetap menyala di kedua terminal fitting dengan beda potensial 230 V ke bumi. Latihan 7.C: Hitung ulang besaran teknis pada skenario larangan metode penyambungan 'california/carter' berisiko tinggi jika beban atau jumlah unit dinaikkan sebesar 22% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ketinggian pemasangan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ketinggian pemasangan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada keselamatan instalasi rumah tinggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjang standar inspeksi polaritas di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan skema lama untuk menghemat satu urat kabel melintasi plafon.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam ketinggian pemasangan</h3></summary>
-
+  <summary><h3>D. Identifikasi warna kabel traveler dan kabel fase keluaran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas identifikasi warna kabel traveler dan kabel fase keluaran dalam konteks sakelar tukar (staircase / two-way) dan sakelar silang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian studi kasus: ketinggian pemasangan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan urat traveler dengan kabel netral agar teknisi selanjutnya tidak salah mengira warna biru sebagai netral.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ketinggian pemasangan dalam studi kasus: ketinggian pemasangan pada sistem nyata</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Penggunaan warna hitam, cokelat, abu-abu, atau penanda selongsong panas (heat-shrink) pada kedua ujung kabel traveler. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — arus = daya/tegangan pada 220 V satu fasa. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ketinggian pemasangan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Biru khusus untuk Netral (N); kuning-hijau khusus untuk PE.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: beban berkesinambungan dibatasi 80% rating MCB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan dua kabel cokelat/abu-abu atau beri pita penanda angka 'T1' dan 'T2' di kedua ujung kotak sakelar tukar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ketinggian pemasangan pada sistem nyata diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem pisahkan grup lampu dan stop kontak sejak panel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada pipa sepanjang 10 m antar-lantai, identifikasi T1 dan T2 memangkas waktu pelacakan gangguan dari 30 menit menjadi kurang dari 3 menit. Latihan 7.D: Hitung ulang besaran teknis pada skenario identifikasi warna kabel traveler dan kabel fase keluaran jika beban atau jumlah unit dinaikkan sebesar 27% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ketinggian pemasangan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketinggian pemasangan") dan subbab berikutnya ("Sintesis sementara mengenai ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyesuaikan dengan konvensi warna PUIL 2011.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: ketinggian pemasangan pada sistem nyata dengan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait dengan dokumentasi akhir di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kabel warna biru sebagai traveler sehingga disangka kabel netral saat renovasi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai ketinggian pemasangan</h3></summary>
-
+  <summary><h3>E. Perhitungan kebutuhan kabel dan konduit untuk tangga bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perhitungan kebutuhan kabel dan konduit untuk tangga bertingkat dalam konteks sakelar tukar (staircase / two-way) dan sakelar silang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian studi kasus: ketinggian pemasangan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan ketinggian pemasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: ketinggian pemasangan pada sistem nyata.</p>
-
+  <p>Menentukan panjang total kabel serta diameter pipa konduit untuk instalasi staircase rumah 2–3 lantai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ketinggian pemasangan dalam studi kasus: ketinggian pemasangan pada sistem nyata</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Estimasi rute vertikal-horizontal, allowance tekukan dan sambungan 10–15%, serta batas isi konduit. Sumber: SNI IEC 60669-1:2013 (Sakelar Instalasi Rumah Tangga).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ketinggian pemasangan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>L_total = (L_vertikal + L_horizontal) × 1,15 untuk faktor cadangan potong.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: sirkuit khusus untuk AC, pemanas air, dan pompa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rinci jumlah urat per segmen pipa (segmen sumber, segmen antar-sakelar, segmen ke lampu) lalu hitung total panjang tiap warna.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ketinggian pemasangan pada sistem nyata diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika jarak jalur sakelar lantai 1 ke lantai 2 adalah 3,2 m vertikal + 4,8 m horizontal = 8 m, maka kebutuhan 2 kabel traveler adalah 2 × 8 × 1,15 = 18,4 m. Latihan 7.E: Hitung ulang besaran teknis pada skenario perhitungan kebutuhan kabel dan konduit untuk tangga bertingkat jika beban atau jumlah unit dinaikkan sebesar 32% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: ketinggian pemasangan pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan khusus penerangan tangga rumah tinggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: ketinggian pemasangan pada sistem nyata untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar sakelar single/staircase". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: ketinggian pemasangan pada sistem nyata dengan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berlanjut ke estimasi RAB material di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung jarak garis lurus tanpa menambahkan jarak naik-turun dinding ke plafon.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertanyaan terbuka seputar sakelar single/staircase</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui mekanisme sakelar single/staircase langkah demi langkah; Penerapan sakelar single/staircase pada kasus nyata; Pertanyaan terbuka terkait sakelar single/staircase; Sejarah singkat pemahaman tentang sakelar single/staircase. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar sakelar single/staircase sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Standar fitting lampu E27 dan E14 (IEC 60238)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas konstruksi, dimensi ulir, batas arus/tegangan, dan persyaratan keselamatan fitting lampu ulir Edison E27 dan E14.</p>
   <details>
-  <summary><h3>A. Mekanisme sakelar single/staircase langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Dimensi ulir, batas tegangan, dan daya fitting E27 vs E14</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas dimensi ulir, batas tegangan, dan daya fitting e27 vs e14 dalam konteks standar fitting lampu e27 dan e14 (iec 60238).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian pertanyaan terbuka seputar sakelar single/staircase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sakelar single/staircase dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan spesifikasi mekanis dan elektris fitting Edison standar (E27) dan mini/candle (E14).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sakelar single/staircase langkah demi langkah dalam pertanyaan terbuka seputar sakelar single/staircase</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Diameter nominal ulir luar 27 mm (E27) dan 14 mm (E14); rating tegangan tipikal 250 V dan arus 4 A (E27) / 2 A (E14). Sumber: IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw E14/E27).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sakelar single/staircase sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>E27: Ø ≈ 27 mm, P_rating tipikal ≤ 100 W pijar/maks 4 A; E14: Ø ≈ 14 mm, P_rating tipikal ≤ 40–60 W/maks 2 A.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sakelar single/staircase diringkas oleh pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sakelar single/staircase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pastikan daya lampu yang dipasang tidak melampaui rating panas dan arus tertulis pada badan fitting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sakelar single/staircase dari awal sampai akhir: rumusan soal, penerapan pakem pisahkan grup lampu dan stop kontak sejak panel pada sakelar single/staircase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sakelar single/staircase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sakelar single/staircase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Fitting E14 berating 2 A pada 230 V secara elektris menanggung 460 VA, namun batas termal plastik biasanya membatasi lampu pijar hingga maksimal 40 W (atau LED setara ≤ 12 W). Latihan 8.A: Hitung ulang besaran teknis pada skenario dimensi ulir, batas tegangan, dan daya fitting e27 vs e14 jika beban atau jumlah unit dinaikkan sebesar 19% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sakelar single/staircase. Ruang subbab berikutnya ("Penerapan sakelar single/staircase pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fitting industri E40 atau soket bayonet B22.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sakelar single/staircase meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar sakelar single/staircase. Ke depan, hasilnya diteruskan ke "Penerapan sakelar single/staircase pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sakelar single/staircase sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan pemasangan lampu hias dan plafon di Bab 9 dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sakelar single/staircase rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar sakelar single/staircase. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang bohlam halogen berdaya panas tinggi ke dalam fitting E14 plastik tipis hingga meleleh.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan sakelar single/staircase pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Aturan wajib polaritas fitting ulir: fase di kontak dasar, netral di ulir luar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas aturan wajib polaritas fitting ulir: fase di kontak dasar, netral di ulir luar dalam konteks standar fitting lampu e27 dan e14 (iec 60238).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian pertanyaan terbuka seputar sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mencegah risiko sengatan listrik saat jari pengguna tidak sengaja menyentuh leher logam lampu ketika mengganti bohlam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sakelar single/staircase pada kasus nyata dalam pertanyaan terbuka seputar sakelar single/staircase</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kabel fase dari sakelar wajib ke pin kontak tengah dasar; kabel netral (biru) wajib ke selongsong ulir samping. Sumber: IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw E14/E27).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sakelar single/staircase dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — sirkuit khusus untuk AC, pemanas air, dan pompa. Istilah penyusunnya — sakelar single/staircase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sakelar single/staircase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Center contact = L (Switched Live); Screw shell = N (Neutral).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sakelar single/staircase bertumpu pada pakem kelompok ini: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sakelar single/staircase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Buka penutup fitting, identifikasi terminal tengah vs terminal samping, pasang fase ke tengah dan netral ke samping, lalu uji dengan tespen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar sakelar single/staircase diambil kasus yang memuat sakelar single/staircase, lalu sakelar single/staircase dikerjakan mengikuti pakem pisahkan grup lampu dan stop kontak sejak panel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sakelar single/staircase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sakelar single/staircase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Saat sakelar mati dan lampu terpasang benar, menyentuh selongsong ulir samping yang terhubung netral menghasilkan tegangan terukur mendekati 0 V terhadap bumi. Latihan 8.B: Hitung ulang besaran teknis pada skenario aturan wajib polaritas fitting ulir: fase di kontak dasar, netral di ulir luar jika beban atau jumlah unit dinaikkan sebesar 24% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sakelar single/staircase. Ruang subbab sebelumnya ("Mekanisme sakelar single/staircase langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku mutlak untuk seluruh fitting ulir E14, E27, dan E40 sesuai PUIL.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sakelar single/staircase langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar sakelar single/staircase dengan pakem arus = daya/tegangan pada 220 V satu fasa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi poin pemeriksaan kritis pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sakelar single/staircase, kekeliruan khas pembaca adalah tertukar antara sakelar single/staircase dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar sambungan netral dan fase di fitting sehingga seluruh ulir lampu luar bertegangan 230 V.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait sakelar single/staircase</h3></summary>
-
+  <summary><h3>C. Material bodi fitting: bakelit/thermoset, keramik (porselen), dan termoplastik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas material bodi fitting: bakelit/thermoset, keramik (porselen), dan termoplastik dalam konteks standar fitting lampu e27 dan e14 (iec 60238).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian pertanyaan terbuka seputar sakelar single/staircase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sakelar single/staircase — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memilih bahan fitting yang sesuai dengan suhu kerja bohlam dan lingkungan pemasangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sakelar single/staircase dalam pertanyaan terbuka seputar sakelar single/staircase</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Keunggulan keramik/porselen tahan panas tinggi dibanding termoplastik ekonomis; retak mekanis akibat pengencangan berlebih. Sumber: IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw E14/E27).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sakelar single/staircase sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kelas suhu kerja fitting (T120, T180, T210 dalam °C).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sakelar single/staircase diringkas oleh pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sakelar single/staircase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih fitting keramik/porselen untuk armatur tertutup rapat atau lampu halogen, serta termoplastik tahan api (glow-wire) untuk LED plafon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sakelar single/staircase dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada sakelar single/staircase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sakelar single/staircase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sakelar single/staircase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Lampu dalam kap tertutup rapat dapat menaikkan suhu udara lokal 35–45 °C di atas suhu ruang 30 °C (total 65–75 °C), sehingga fitting berlabel T120 wajib dipilih. Latihan 8.C: Hitung ulang besaran teknis pada skenario material bodi fitting: bakelit/thermoset, keramik (porselen), dan termoplastik jika beban atau jumlah unit dinaikkan sebesar 29% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar sakelar single/staircase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sakelar single/staircase pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada aplikasi penerangan hunian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sakelar single/staircase pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sakelar single/staircase sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sakelar single/staircase</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian pertanyaan terbuka seputar sakelar single/staircase. Pada akhir subbab, pembaca sanggup membedakan sakelar single/staircase dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar sakelar single/staircase.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sakelar single/staircase dalam pertanyaan terbuka seputar sakelar single/staircase</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sakelar single/staircase yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sakelar single/staircase. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sakelar single/staircase") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sakelar single/staircase</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian pertanyaan terbuka seputar sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sakelar single/staircase dalam pertanyaan terbuka seputar sakelar single/staircase</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Istilah penyusunnya — sakelar single/staircase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sakelar single/staircase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sakelar single/staircase yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem ELCB/RCD memutus kebocoran arus ke tanah diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sakelar single/staircase. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar sakelar single/staircase untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang stopkontak 2P+E 16A". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem beban berkesinambungan dibatasi 80% rating MCB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung pemilihan luminer di Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sakelar single/staircase ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan fitting plastik murah tanpa sertifikasi panas untuk lampu sorot halogen di plafon tertutup.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Mekanisme pegas kontak tengah dan cegah kelonggaran ulir</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas mekanisme pegas kontak tengah dan cegah kelonggaran ulir dalam konteks standar fitting lampu e27 dan e14 (iec 60238).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjaga tekanan kontak stabil antara ujung lampu dan pin fitting agar tidak timbul percikan panas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pegas kuningan pada center pin, oksidasi ulir akibat kelembapan, dan batas torsi memutar bohlam. Sumber: IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw E14/E27).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gaya kontak pegas menjaga resistansi rendah dan mencegah busur api.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan daya mati sebelum membersihkan oksidasi ringan; periksa keelastisan pin tengah dan ganti fitting jika pegas sudah melesak permanen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ulir E27 yang longgar dengan resistansi kontak 0,8 Ω pada lampu pijar 100 W (I = 0,43 A) menghasilkan panas lokal tambahan 0,43² × 0,8 = 0,15 W yang mempercepat karbonisasi. Latihan 8.D: Hitung ulang besaran teknis pada skenario mekanisme pegas kontak tengah dan cegah kelonggaran ulir jika beban atau jumlah unit dinaikkan sebesar 34% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fitting tahan ledak Ex.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan dengan pemeliharaan dan troubleshooting di Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencungkil pin tengah dengan obeng saat listrik masih menyala.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kabel penghubung internal fitting dan pelindung tarik (strain relief)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kabel penghubung internal fitting dan pelindung tarik (strain relief) dalam konteks standar fitting lampu e27 dan e14 (iec 60238).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjamin sambungan kabel plafon ke fitting gantung tidak menahan beban gravitasi lampu hanya dengan tembaga.</p>
+  <h4>Poin bahasan</h4>
+  <p>Klem penahan tarik (cord grip), tali gantungan terpisah untuk lampu gantung berat, serta kabel fleksibel tahan panas. Sumber: IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw E14/E27).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>F_tarik ditanggung klem/rantai penggantung, bukan terminal baut kabel.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu pasang pengait gantungan khusus di rangka plafon untuk lampu hias berbobot lebih dari 1 kg.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lampu gantung ruang makan seberat 3,5 kg menimbulkan gaya gravitasi 3,5 × 9,81 = 34,3 N yang wajib ditopang rantai baja, bukan kabel NYMHY 2×0,75 mm². Latihan 8.E: Hitung ulang besaran teknis pada skenario kabel penghubung internal fitting dan pelindung tarik (strain relief) jika beban atau jumlah unit dinaikkan sebesar 39% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas standar pemasangan aman di rumah tinggal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung dengan Bab 9 (fitting plafon dan gantung).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggantung lampu kristal hanya menggunakan lilitan isolasi kabel listrik.</p>
+  </details>
+  <details>
+  <summary><h3>F. Adaptasi penggunaan lampu LED modern pada fitting E27/E14 lama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas adaptasi penggunaan lampu led modern pada fitting e27/e14 lama dalam konteks standar fitting lampu e27 dan e14 (iec 60238).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi kompatibilitas panas, berat bohlam, dan arus driver LED saat meretrofit fitting lama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penurunan arus kerja namun adanya panas di base driver LED; berat bohlam LED watt besar pada fitting gantung. Sumber: IEC 60238:2016+AMD1:2017+AMD2:2020 CSV (Edison Screw E14/E27).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I_LED = P_LED / (U × PF) dengan PF driver non-koreksi sekitar 0,5–0,7.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung arus nyata menggunakan faktor daya terukur lampu LED, bukan sekadar membagi watt dengan 230 V.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bohlam LED 18 W dengan faktor daya 0,55 pada 230 V menarik arus 18 / (230 × 0,55) = 0,14 A, jauh di atas arus teoretis PF=1 sebesar 0,078 A. Latihan 8.F: Hitung ulang besaran teknis pada skenario adaptasi penggunaan lampu led modern pada fitting e27/e14 lama jika beban atau jumlah unit dinaikkan sebesar 18% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas driver LED arus konstan terpisah (DC).</p>
+  <h4>Keterkaitan</h4>
+  <p>Relevan dengan efisiensi daya dan audit sakelar di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang bohlam LED tabung 50 W berat ke dalam fitting plafon plastik retak tanpa rangka penahan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Batas keabsahan uraian tentang stopkontak 2P+E 16A</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar stopkontak 2P+E 16A; Bukti, data, dan contoh pendukung stopkontak 2P+E 16A; Penerapan stopkontak 2P+E 16A pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang stopkontak 2P+E 16A sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Pemasangan fitting plafon, gantung, dinding, dan downlight</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas teknik pemasangan fisik berbagai jenis dudukan lampu rumah tinggal agar kokoh, lurus, dan aman panas.</p>
   <details>
-  <summary><h3>A. Pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemasangan fitting plafon (surface rosette) pada gypsum dan dak beton</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan fitting plafon (surface rosette) pada gypsum dan dak beton dalam konteks pemasangan fitting plafon, gantung, dinding, dan downlight.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menentukan metode fiksasi sesuai jenis material plafon agar fitting tidak merosot atau miring.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian stopkontak 2P+E 16A dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sekrup gypsum + fisher kupu-kupu untuk plafon gypsum vs fischer nylon S6 untuk dak beton; penyembunyian sambungan dalam rosette. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Beban tarik sekrup pada gypsum 9 mm dibatasi menggunakan hollow anchor atau rangka hollow.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cari rangka besi hollow plafon bila tersedia; jika di bidang kosong, gunakan fisher toggle/kupu-kupu dan tutup sambungan di dalam mangkuk rosette.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Fitting plafon E27 keramik berdiameter 100 mm dipasang dengan 2 sekrup berjarak 64 mm tepat di atas lubang kabel plafon diameter 20 mm. Latihan 9.A: Hitung ulang besaran teknis pada skenario pemasangan fitting plafon (surface rosette) pada gypsum dan dak beton jika beban atau jumlah unit dinaikkan sebesar 26% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemasangan lampu gantung tinggi void aula.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, stopkontak 2P+E 16A meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar stopkontak 2P+E 16A</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Pokok hubungan dasar stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem arus = daya/tegangan pada 220 V satu fasa diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem beban berkesinambungan dibatasi 80% rating MCB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berlanjut ke metode gantung dan dinding di subbab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada stopkontak 2P+E 16A ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (KHA kabel harus di atas arus beban; MCB tidak melebihi KHA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyekrup fitting langsung ke papan gypsum tanpa fisher sehingga lepas tertarik berat kap.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>B. Pemasangan fitting gantung (pendant) dan aturan jarak aman kepala</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan fitting gantung (pendant) dan aturan jarak aman kepala dalam konteks pemasangan fitting plafon, gantung, dinding, dan downlight.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menentukan tinggi gantung ideal lampu meja makan dan ruang tamu agar tidak mengganggu lintasan orang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Jarak bebas minimum di jalur lalu-lalang (≥ 2,1 m) dan ketinggian ideal di atas meja makan (0,75–0,90 m dari permukaan meja). Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>H_bebas = tinggi lantai ke titik terbawah kap lampu (m).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Potong kabel fleksibel gantung setelah mengukur elevasi akhir, pasang cord grip di kap plafon dan di leher fitting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem arus = daya/tegangan pada 220 V satu fasa diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk plafon 3,0 m dan meja makan setinggi 0,75 m, tinggi kap bawah lampu gantung idealnya 0,75 + 0,80 = 1,55 m dari lantai sehingga panjang turun kabel sekitar 1,45 m. Latihan 9.B: Hitung ulang besaran teknis pada skenario pemasangan fitting gantung (pendant) dan aturan jarak aman kepala jika beban atau jumlah unit dinaikkan sebesar 31% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar stopkontak 2P+E 16A") dan subbab berikutnya ("Penerapan stopkontak 2P+E 16A pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku untuk lampu gantung ruang kering rumah tinggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan stopkontak 2P+E 16A pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan stopkontak 2P+E 16A pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil stopkontak 2P+E 16A dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan stopkontak 2P+E 16A pada kasus nyata dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung stopkontak 2P+E 16A") dan subbab berikutnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Terkait dengan desain tata letak ruang di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada stopkontak 2P+E 16A rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirkuit khusus untuk AC, pemanas air, dan pompa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang lampu gantung di lorong tangga lebih rendah dari 2,0 m sehingga tersenggol kepala.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>C. Pemasangan lampu dinding (wall sconce) dan manajemen kabel tanam</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan lampu dinding (wall sconce) dan manajemen kabel tanam dalam konteks pemasangan fitting plafon, gantung, dinding, dan downlight.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang stopkontak 2P+E 16A.</p>
-
+  <p>Menempatkan titik keluar kabel dinding presisi di belakang braket lampu hias atau cermin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait stopkontak 2P+E 16A dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tinggi pemasangan lampu dinding (1,6–1,8 m di samping pintu atau sejajar cermin); penyegelan lubang keluar kabel luar ruangan. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Braket pemasangan harus menutupi penuh lubang pipa konduit dinding.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tarik pipa hingga ke braket dengan sisa kabel 15–20 cm, pasang sealant silikon di sekeliling braket bila berada di dinding luar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua buah lampu dinding pengapit cermin rias lebar 80 cm dipasang simetris pada jarak 10 cm dari tepi cermin dengan elevasi pusat 1,65 m dari lantai. Latihan 9.C: Hitung ulang besaran teknis pada skenario pemasangan lampu dinding (wall sconce) dan manajemen kabel tanam jika beban atau jumlah unit dinaikkan sebesar 36% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Penerapan stopkontak 2P+E 16A pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas lampu sorot fasad tegangan tinggi gedung bertingkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan stopkontak 2P+E 16A pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan Bab 11 tentang ketinggian pemasangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan kabel tanpa pipa di dalam plester dinding basah sehingga cepat teroksidasi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>D. Pemasangan rumah lampu downlight E27 dan jarak aman isolasi plafon</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan rumah lampu downlight e27 dan jarak aman isolasi plafon dalam konteks pemasangan fitting plafon, gantung, dinding, dan downlight.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil stopkontak 2P+E 16A dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjaga sirkulasi udara panas di atas plafon gypsum agar driver atau bohlam tidak cepat rusak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang stopkontak 2P+E 16A dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pembuatan lubang hole saw presisi, jarak bebas dari kayu/busa insulasi plafon, dan penjepitan klip pegas. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>IC-rated vs Non-IC-rated (jarak aman bahan mudah terbakar di atas plafon).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ukur diameter cut-out di kotak produk, potong gypsum dengan hole saw, sambung terminal di kotak junction terisolasi, lalu jepit pegas perlahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem pisahkan grup lampu dan stop kontak sejak panel diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Rumah downlight 4 inci memiliki cut-out Ø 105 mm dan membutuhkan ruang kosong vertikal minimal 140 mm di atas permukaan plafon untuk sirkulasi panas. Latihan 9.D: Hitung ulang besaran teknis pada skenario pemasangan rumah lampu downlight e27 dan jarak aman isolasi plafon jika beban atau jumlah unit dinaikkan sebesar 15% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") dan subbab berikutnya ("Sintesis sementara mengenai stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada downlight rumah berfitting E27.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait dengan manajemen sambungan plafon di Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menimbun bagian belakang rumah downlight Non-IC dengan busa peredam panas hingga berisiko terbakar.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>E. Pemasangan lampu luar atap (teras/kanopi) dan perlindungan serangga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemasangan lampu luar atap (teras/kanopi) dan perlindungan serangga dalam konteks pemasangan fitting plafon, gantung, dinding, dan downlight.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian batas keabsahan uraian tentang stopkontak 2P+E 16A. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil stopkontak 2P+E 16A dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memilih gasket dan penutup agar kelembapan malam serta serangga tidak menyebabkan korsleting.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai stopkontak 2P+E 16A dalam batas keabsahan uraian tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penggunaan rumah lampu tertutup IP44/IP54, gasket karet silikon, dan sekrup tahan karat stainless steel. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — pisahkan grup lampu dan stop kontak sejak panel. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Gasket perimeter mencegah masuknya embun dan serangga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasang kabel masuk dengan loop bawah bila ada kemungkinan embun mengalir di dalam pipa atap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem ELCB/RCD memutus kebocoran arus ke tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk teras terbuka 3 × 5 m, tiga lampu plafon tertutup IP44 E27 dipasang berjarak 1,5 m satu sama lain dengan bohlam LED 10 W warm white. Latihan 9.E: Hitung ulang besaran teknis pada skenario pemasangan lampu luar atap (teras/kanopi) dan perlindungan serangga jika beban atau jumlah unit dinaikkan sebesar 20% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup lampu jalan raya tiang tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang stopkontak 2P+E 16A untuk dipakai pada bab berikutnya, "Studi kasus: sakelar single/staircase pada sistem nyata". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang stopkontak 2P+E 16A dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung keamanan area lembap di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang fitting terbuka biasa di bawah kanopi luar sehingga sarang serangga memicu korsleting.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: sakelar single/staircase pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui salah tafsir yang lazim mengenai sakelar single/staircase; Pertanyaan terbuka terkait sakelar single/staircase; Sejarah singkat pemahaman tentang sakelar single/staircase; Teknik pengukuran yang terkait dengan sakelar single/staircase. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: sakelar single/staircase pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Pemilihan dan koordinasi luminer serta lampu hemat energi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memberikan dasar praktis memilih daya lampu, lumen, suhu warna, dan indeks IP agar sesuai dengan fungsi tiap ruang.</p>
   <details>
-  <summary><h3>A. Salah tafsir yang lazim mengenai sakelar single/staircase</h3></summary>
-
+  <summary><h3>A. Perhitungan praktis kebutuhan lumen dan jumlah titik lampu E27/E14</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perhitungan praktis kebutuhan lumen dan jumlah titik lampu e27/e14 dalam konteks pemilihan dan koordinasi luminer serta lampu hemat energi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian studi kasus: sakelar single/staircase pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan sakelar single/staircase dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: sakelar single/staircase pada sistem nyata.</p>
-
+  <p>Menentukan jumlah titik lampu ruang tinggal dari target pencahayaan (lux) dan luas ruangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sakelar single/staircase dalam studi kasus: sakelar single/staircase pada sistem nyata</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Rumus metode lumen sederhana: N = (E × A) / (Φ × UF × MF) dengan estimasi UF dan MF untuk rumah tinggal. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Istilah penyusunnya — sakelar single/staircase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sakelar single/staircase pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>E = kuat pencahayaan (lux); A = luas lantai (m²); Φ = lumen per lampu (lm); UF = faktor pemanfaatan; MF = faktor perawatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tetapkan target lux sesuai fungsi ruang (ruang tamu 150 lux, kamar tidur 100 lux, dapur/belajar 250–300 lux), lalu hitung jumlah lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sakelar single/staircase pada sistem nyata yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kamar kerja seluas 12 m² dengan target 250 lux memakai lampu LED E27 1.000 lm (UF=0,6; MF=0,8) membutuhkan N = (250 × 12) / (1.000 × 0,6 × 0,8) = 6,25 (dibulatkan 6 titik). Latihan 10.A: Hitung ulang besaran teknis pada skenario perhitungan praktis kebutuhan lumen dan jumlah titik lampu e27/e14 jika beban atau jumlah unit dinaikkan sebesar 33% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: sakelar single/staircase pada sistem nyata. Ruang subbab berikutnya ("Pertanyaan terbuka terkait sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan awal untuk tata letak hunian, bukan audit pencahayaan stadion.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sakelar single/staircase meletakkan bekal bagi seluruh rangkaian studi kasus: sakelar single/staircase pada sistem nyata. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem beban berkesinambungan dibatasi 80% rating MCB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai langsung pada perencanaan ruang di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sakelar single/staircase ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (KHA kabel harus di atas arus beban; MCB tidak melebihi KHA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menentukan jumlah lampu semata-mata dari angka watt tanpa mempertimbangkan efisiensi lumen/watt.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait sakelar single/staircase</h3></summary>
-
+  <summary><h3>B. Suhu warna (Kelvin) dan indeks renderasi warna (CRI) untuk hunian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas suhu warna (kelvin) dan indeks renderasi warna (cri) untuk hunian dalam konteks pemilihan dan koordinasi luminer serta lampu hemat energi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian studi kasus: sakelar single/staircase pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memilih nuansa warna cahaya yang nyaman untuk istirahat, memasak, dan membaca.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sakelar single/staircase dalam studi kasus: sakelar single/staircase pada sistem nyata</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Warm white (2.700–3.000 K), neutral white (4.000 K), cool daylight (6.000–6.500 K); CRI ≥ 80. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Istilah penyusunnya — sakelar single/staircase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: sakelar single/staircase pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>CCT dalam Kelvin (K); CRI (Ra) skala 0–100.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan 2.700–3.000 K di kamar tidur, 4.000 K di dapur/ruang makan, dan 4.000–5.000 K di meja belajar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sakelar single/staircase pada sistem nyata yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem ELCB/RCD memutus kebocoran arus ke tanah diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sebuah lampu meja belajar E14 dengan CCT 4.000 K dan CRI 85 menghasilkan reproduksi warna buku dan catatan jauh lebih nyaman daripada 6.500 K CRI 70. Latihan 10.B: Hitung ulang besaran teknis pada skenario suhu warna (kelvin) dan indeks renderasi warna (cri) untuk hunian jika beban atau jumlah unit dinaikkan sebesar 38% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: sakelar single/staircase pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sakelar single/staircase") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyesuaikan dengan preferensi desain interior penghuni.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang sakelar single/staircase</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian studi kasus: sakelar single/staircase pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sakelar single/staircase dalam studi kasus: sakelar single/staircase pada sistem nyata</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada studi kasus: sakelar single/staircase pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sakelar single/staircase pada sistem nyata yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: sakelar single/staircase pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sakelar single/staircase") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem ELCB/RCD memutus kebocoran arus ke tanah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sakelar single/staircase</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian studi kasus: sakelar single/staircase pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan sakelar single/staircase dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: sakelar single/staircase pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sakelar single/staircase dalam studi kasus: sakelar single/staircase pada sistem nyata</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada studi kasus: sakelar single/staircase pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sakelar single/staircase pada sistem nyata yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: sakelar single/staircase pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sakelar single/staircase") dan subbab berikutnya ("Sintesis sementara mengenai sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung penentuan lampu pada fitting E27/E14 di Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sakelar single/staircase ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (KHA kabel harus di atas arus beban; MCB tidak melebihi KHA); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasang lampu 6.500 K terlalu terang tepat di atas kepala tempat tidur.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai sakelar single/staircase</h3></summary>
-
+  <summary><h3>C. Kode IP luminer dan aksesori berdasarkan risiko debu dan air</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kode ip luminer dan aksesori berdasarkan risiko debu dan air dalam konteks pemilihan dan koordinasi luminer serta lampu hemat energi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian studi kasus: sakelar single/staircase pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sakelar single/staircase — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membaca angka pertama (padat/debu) dan angka kedua (cair/air) pada rating IP produk.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sakelar single/staircase dalam studi kasus: sakelar single/staircase pada sistem nyata</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>IP20 (ruang kering), IP44 (cipratan segala arah/kamar mandi luar zona basah), IP65 (semprotan air/taman). Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: sakelar single/staircase pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>IP X_1 X_2: digit 1 = benda padat (0–6), digit 2 = cairan (0–9).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cocokkan posisi fisik titik lampu/stopkontak dengan tabel proteksi IP minimum yang relevan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: sakelar single/staircase pada sistem nyata yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem pisahkan grup lampu dan stop kontak sejak panel diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kap lampu luar taman terkena semprotan selang wajib menggunakan minimal IP65, berbeda dari plafon kamar tamu yang cukup IP20. Latihan 10.C: Hitung ulang besaran teknis pada skenario kode ip luminer dan aksesori berdasarkan risiko debu dan air jika beban atau jumlah unit dinaikkan sebesar 17% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: sakelar single/staircase pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas area atmosfer eksplosif (Buku 07).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: sakelar single/staircase pada sistem nyata untuk dipakai pada bab berikutnya, "Teknik analisis terkait ketinggian pemasangan". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait erat dengan aturan kamar mandi Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan produk bertanda 'weatherproof' tanpa angka IP pasti tahan hujan lebat.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Batas beban termal armatur tertutup untuk bohlam LED</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas beban termal armatur tertutup untuk bohlam led dalam konteks pemilihan dan koordinasi luminer serta lampu hemat energi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mencegah kerusakan dini kapasitor driver LED akibat panas terperangkap dalam kap kaca rapat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Suhu operasi maksimum pada lampu berlabel 'not suitable for enclosed fixtures'; ventilasi belakang armatur. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peningkatan suhu 10 °C pada elektrolitik driver dapat memangkas umur pakai mendekati setengahnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih bohlam yang memang diizinkan untuk kap tertutup atau gunakan armatur berventilasi atas-bawah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam kap kaca bola tertutup rapat dengan bohlam 15 W, suhu base dapat naik hingga 95 °C dibandingkan 62 °C pada kap terbuka. Latihan 10.D: Hitung ulang besaran teknis pada skenario batas beban termal armatur tertutup untuk bohlam led jika beban atau jumlah unit dinaikkan sebesar 22% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada aplikasi fitting E27 dan E14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang troubleshooting lampu cepat putus di Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang bohlam LED watt tinggi non-enclosed ke dalam lampu dinding kaca kedap udara.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pengaturan arus lonjakan (inrush) lampu LED terhadap sakelar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengaturan arus lonjakan (inrush) lampu led terhadap sakelar dalam konteks pemilihan dan koordinasi luminer serta lampu hemat energi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan satu tombol sakelar tidak menanggung terlalu banyak driver LED berkapasitas besar sekaligus.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapasitor input driver LED menghasilkan puncak arus sesaat saat sakelar ditutup; batas pengelompokan. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>I_inrush sesaat dapat mencapai 20–40 kali arus nominal untuk beberapa mikrodetik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batasi jumlah driver LED berdaya besar pada satu sakelar 10 AX atau pecah ke dua tombol pada sakelar seri.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika 12 lampu sorot LED masing-masing memiliki arus inrush puncak 5 A, penyalaan serentak bisa memicu arus kejut 60 A yang berisiko melas kontak sakelar murah. Latihan 10.E: Hitung ulang besaran teknis pada skenario pengaturan arus lonjakan (inrush) lampu led terhadap sakelar jika beban atau jumlah unit dinaikkan sebesar 27% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Alternatif kendali kontaktor besar berada di luar lingkup rumah sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 5 dengan pemilihan armatur modern.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan 20 lampu LED downlight ke dalam satu tombol sakelar 6 A tipis.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait ketinggian pemasangan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian ketinggian pemasangan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ketinggian pemasangan; Penerapan ketinggian pemasangan pada kasus nyata; Salah tafsir yang lazim mengenai ketinggian pemasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait ketinggian pemasangan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Aturan ketinggian pemasangan stopkontak, sakelar, dan lampu menurut PUIL 2011</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merinci aturan ketinggian pemasangan dari permukaan lantai jadi (FFL) beserta pengecualian untuk stopkontak bertutup dan ergonomi pengguna.</p>
   <details>
-  <summary><h3>A. Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tinggi minimum stopkontak dinding 1,25 m (Pasal 510.4.4 PUIL 2011)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tinggi minimum stopkontak dinding 1,25 m (pasal 510.4.4 puil 2011) dalam konteks aturan ketinggian pemasangan stopkontak, sakelar, dan lampu menurut puil 2011.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian teknik analisis terkait ketinggian pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan syarat ketinggian standar kotak kontak dinding dan memahami pengecualian model bertutup.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ketinggian pemasangan dalam teknik analisis terkait ketinggian pemasangan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Stopkontak dinding rumah tangga wajib dipasang sekurang-kurangnya 1,25 m dari lantai, kecuali jenis putar atau bertutup/ber-shutter. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>H_KKB ≥ 1,25 m dari lantai jadi (FFL) untuk tipe terbuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tentukan tipe stopkontak terlebih dahulu: jika desain interior meminta tinggi 0,30 m, wajib gunakan model bertutup/shutter pengaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ketinggian pemasangan diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada kamar tidur dengan stopkontak samping nakas di ketinggian 0,60 m (di bawah 1,25 m), dipasang unit 2P+E 16 A dengan penutup rana pengaman. Latihan 11.A: Hitung ulang besaran teknis pada skenario tinggi minimum stopkontak dinding 1,25 m (pasal 510.4.4 puil 2011) jika beban atau jumlah unit dinaikkan sebesar 40% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait ketinggian pemasangan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku untuk instalasi rumah tangga tegangan rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketinggian pemasangan meletakkan bekal bagi seluruh rangkaian teknik analisis terkait ketinggian pemasangan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ketinggian pemasangan dengan pakem sirkuit khusus untuk AC, pemanas air, dan pompa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian teknik analisis terkait ketinggian pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait ketinggian pemasangan</li>
-    <li>Pokok hubungan dasar ketinggian pemasangan pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — arus = daya/tegangan pada 220 V satu fasa. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: ELCB/RCD memutus kebocoran arus ke tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ketinggian pemasangan diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem pisahkan grup lampu dan stop kontak sejak panel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait ketinggian pemasangan. Ruang subbab sebelumnya ("Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan ketinggian pemasangan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ketinggian pemasangan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ketinggian pemasangan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ketinggian pemasangan dengan pakem beban berkesinambungan dibatasi 80% rating MCB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi rujukan verifikasi lapangan di Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ketinggian pemasangan, kekeliruan khas pembaca adalah tertukar antara ketinggian pemasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang stopkontak terbuka tanpa tutup/shutter pada ketinggian 0,25 m di dekat lantai.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan ketinggian pemasangan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Tinggi pemasangan sakelar dinding (1,25 m hingga 1,50 m)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tinggi pemasangan sakelar dinding (1,25 m hingga 1,50 m) dalam konteks aturan ketinggian pemasangan stopkontak, sakelar, dan lampu menurut puil 2011.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian teknik analisis terkait ketinggian pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menempatkan sakelar pada zona jangkauan tangan dewasa yang ergonomis dan seragam di seluruh rumah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ketinggian pemasangan pada kasus nyata dalam teknik analisis terkait ketinggian pemasangan</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Praktik umum PUIL 2011 menempatkan sakelar pada ±1,25 m sampai 1,50 m dari lantai jadi, dekat kusen pintu sisi bukaan. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (ketinggian pemasangan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait ketinggian pemasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>H_sakelar tipikal = 1,25–1,50 m; jarak dari tepi kusen pintu ≈ 0,15–0,20 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tentukan satu elevasi seragam (misal 1,35 m) untuk semua sakelar ruangan sebelum pekerjaan pembobokan dimulai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika pintu dibuka ke dalam ke arah kanan, sakelar dipasang di dinding sebelah kiri pintu pada jarak 0,18 m dari kusen dan tinggi 1,35 m dari lantai. Latihan 11.B: Hitung ulang besaran teknis pada skenario tinggi pemasangan sakelar dinding (1,25 m hingga 1,50 m) jika beban atau jumlah unit dinaikkan sebesar 19% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait ketinggian pemasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ketinggian pemasangan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengecualian untuk aksesibilitas kursi roda dapat menurunkan sakelar ke kisaran 0,90–1,10 m.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Diterapkan pada tata letak tiap ruangan di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (beban berkesinambungan dibatasi 80% rating MCB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasang sakelar tepat di balik daun pintu yang terbuka sehingga harus menutup pintu dulu untuk menyalakan lampu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ketinggian pemasangan</h3></summary>
-
+  <summary><h3>C. Elevasi stopkontak khusus dapur, meja kerja, dan kulkas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas elevasi stopkontak khusus dapur, meja kerja, dan kulkas dalam konteks aturan ketinggian pemasangan stopkontak, sakelar, dan lampu menurut puil 2011.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian teknik analisis terkait ketinggian pemasangan. Pada akhir subbab, pembaca sanggup membedakan ketinggian pemasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait ketinggian pemasangan.</p>
-
+  <p>Menyesuaikan tinggi stopkontak agar aman dari cipratan meja basah sekaligus mudah dijangkau.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ketinggian pemasangan dalam teknik analisis terkait ketinggian pemasangan</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Stopkontak di atas meja dapur (0,15–0,30 m di atas permukaan meja atau 1,05–1,20 m dari lantai); kulkas di 0,60–1,25 m. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — sirkuit khusus untuk AC, pemanas air, dan pompa. Unsur istilah yang menyusunnya (ketinggian pemasangan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait ketinggian pemasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Meja dapur standar H_meja ≈ 0,85–0,90 m dari lantai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Geser stopkontak meja dapur minimal 0,50 m secara horizontal dari tepi bak cuci piring (sink).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait ketinggian pemasangan diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem arus = daya/tegangan pada 220 V satu fasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk meja dapur setinggi 0,85 m, stopkontak dipasang di dinding backsplash pada elevasi 0,85 + 0,25 = 1,10 m dari lantai jadi. Latihan 11.C: Hitung ulang besaran teknis pada skenario elevasi stopkontak khusus dapur, meja kerja, dan kulkas jika beban atau jumlah unit dinaikkan sebesar 24% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait ketinggian pemasangan. Ruang subbab sebelumnya ("Penerapan ketinggian pemasangan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail proteksi zona lembap diulas pada Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ketinggian pemasangan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait ketinggian pemasangan dengan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Selaras dengan denah beban dapur Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ketinggian pemasangan, kekeliruan khas pembaca adalah tertukar antara ketinggian pemasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang stopkontak blender tepat di belakang kran air bak cuci piring.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ketinggian pemasangan</h3></summary>
-
+  <summary><h3>D. Elevasi pemasangan stopkontak AC, water heater, dan exhaust fan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas elevasi pemasangan stopkontak ac, water heater, dan exhaust fan dalam konteks aturan ketinggian pemasangan stopkontak, sakelar, dan lampu menurut puil 2011.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian teknik analisis terkait ketinggian pemasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghindari kabel steker menjuntai panjang dengan menyesuaikan titik listrik pada posisi peranti tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ketinggian pemasangan dalam teknik analisis terkait ketinggian pemasangan</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Stopkontak AC di kisaran 2,0–2,3 m dekat unit indoor; stopkontak pemanas air/exhaust menyesuaikan tinggi plafon dan IP. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>H_AC ≈ 2,10 m (di bawah elevasi unit indoor sekitar 2,30 m atau tersembunyi di samping).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Koordinasikan gambar kerja teknisi AC sebelum pembobokan agar posisi stopkontak tidak tertutup bodi unit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Unit indoor AC dipasang pada elevasi bawah 2,20 m dari lantai, sedangkan stopkontak 16 A khusus AC ditempatkan 15 cm di sebelah kanannya pada tinggi 2,15 m. Latihan 11.D: Hitung ulang besaran teknis pada skenario elevasi pemasangan stopkontak ac, water heater, dan exhaust fan jika beban atau jumlah unit dinaikkan sebesar 29% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait ketinggian pemasangan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ketinggian pemasangan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemanas air &gt; 2 kW tetap wajib menggunakan sakelar isolasi tetap sesuai Bab 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian teknik analisis terkait ketinggian pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ketinggian pemasangan dalam teknik analisis terkait ketinggian pemasangan</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait ketinggian pemasangan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait ketinggian pemasangan untuk dipakai pada bab berikutnya, "Keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan Bab 12 tentang sirkit beban tetap.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketinggian pemasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait ketinggian pemasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sirkuit khusus untuk AC, pemanas air, dan pompa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang stopkontak AC terlalu rendah (1,25 m) sehingga kabel putih terlihat melintang panjang di dinding.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengukuran elevasi terhadap Finished Floor Level (FFL) saat konstruksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengukuran elevasi terhadap finished floor level (ffl) saat konstruksi dalam konteks aturan ketinggian pemasangan stopkontak, sakelar, dan lampu menurut puil 2011.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mencegah perbedaan tinggi aksesori akibat tebal pasangan keramik dan plester lantai yang belum jadi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan patokan garis meteran (benang pinjaman +1,00 m FFL) sebelum pemasangan keramik. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tebal spesi + keramik umumnya 4–6 cm di atas lantai beton kasar (SFL).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tarik garis referensi waterpass +1,00 m FFL di semua dinding ruangan, lalu ukur seluruh tinggi sakelar dan stopkontak dari garis tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika lantai beton kasar (SFL) masih kurang keramik 5 cm, target tinggi sakelar 1,35 m FFL diukur setinggi 1,40 m dari lantai kasar SFL. Latihan 11.E: Hitung ulang besaran teknis pada skenario pengukuran elevasi terhadap finished floor level (ffl) saat konstruksi jika beban atau jumlah unit dinaikkan sebesar 34% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada pekerjaan instalasi bangunan baru dan renovasi total.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi syarat kerapian fisik pada daftar periksa Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur langsung dari tanah/screed kasar sehingga hasil akhir sakelar menjadi terlalu rendah setelah keramik terpasang.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar stopkontak 2P+E 16A; Mekanisme stopkontak 2P+E 16A langkah demi langkah; Batas keabsahan dan kegagalan model stopkontak 2P+E 16A. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pembagian jalur kabel, ukuran konduktor, dan proteksi MCB/RCD</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaitkan stopkontak, sakelar, dan titik lampu ke ukuran kabel NYM/NYA, proteksi MCB, dan koordinasi RCD 30 mA.</p>
   <details>
-  <summary><h3>A. Pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemisahan grup MCB lampu (1,5 mm²) dan stopkontak (2,5 mm²)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemisahan grup mcb lampu (1,5 mm²) dan stopkontak (2,5 mm²) dalam konteks pembagian jalur kabel, ukuran konduktor, dan proteksi mcb/rcd.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan arus pengenal MCB yang cocok dengan kapasitas hantar arus (KHA) masing-masing kabel cabang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian stopkontak 2P+E 16A dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kabel 1,5 mm² dengan MCB 6 A atau 10 A untuk lampu; kabel 2,5 mm² dengan MCB 16 A untuk stopkontak. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>I_b ≤ I_n ≤ I_z (arus beban ≤ arus MCB ≤ KHA kabel).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: beban berkesinambungan dibatasi 80% rating MCB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan tidak ada MCB lebih besar daripada KHA efektif kabel pada suhu ruang dan metode pemasangan di dalam pipa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem ELCB/RCD memutus kebocoran arus ke tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Satu grup penerangan dengan 12 lampu LED 12 W memiliki I_b = 144 / 230 = 0,63 A sehingga aman dilindungi MCB 6 A dan kabel NYM 1,5 mm². Latihan 12.A: Hitung ulang besaran teknis pada skenario pemisahan grup mcb lampu (1,5 mm²) dan stopkontak (2,5 mm²) jika beban atau jumlah unit dinaikkan sebesar 21% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan kalkulasi koordinasi selektivitas panel utama (Buku 08).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, stopkontak 2P+E 16A meletakkan bekal bagi seluruh rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini dengan pakem sirkuit khusus untuk AC, pemanas air, dan pompa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar stopkontak 2P+E 16A</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem pisahkan grup lampu dan stop kontak sejak panel pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme stopkontak 2P+E 16A langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian stopkontak 2P+E 16A dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme stopkontak 2P+E 16A langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem sirkuit khusus untuk AC, pemanas air, dan pompa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Menunjang Bab 1 dan Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada stopkontak 2P+E 16A rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ELCB/RCD memutus kebocoran arus ke tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang MCB 20 A untuk melindungi grup stopkontak berkabel NYA 1,5 mm².</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme stopkontak 2P+E 16A langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Batas jumlah titik lampu dan stopkontak per sirkit akhir</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas jumlah titik lampu dan stopkontak per sirkit akhir dalam konteks pembagian jalur kabel, ukuran konduktor, dan proteksi mcb/rcd.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini.</p>
-
+  <p>Menjaga beban tiap grup tetap seimbang dan membatasi dampak pemadaman bila satu MCB trip.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme stopkontak 2P+E 16A langkah demi langkah dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Praktik baik rumah tangga: 8–12 titik lampu per grup; 4–8 stopkontak umum per grup (bukan beban besar tetap). Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>S_grup = jumlah daya estimasi tiap titik pada satu sirkit akhir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alokasikan 100–200 VA per stopkontak umum untuk estimasi beban serentak dan 10–25 W per titik lampu LED modern.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika 6 stopkontak umum masing-masing diasumsikan beban rata-rata 200 VA, daya grup adalah 1.200 VA (5,22 A) sehingga masih memberi ruang aman pada MCB 16 A (3.680 VA). Latihan 12.B: Hitung ulang besaran teknis pada skenario batas jumlah titik lampu dan stopkontak per sirkit akhir jika beban atau jumlah unit dinaikkan sebesar 26% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar stopkontak 2P+E 16A") dan subbab berikutnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Stopkontak AC, pompa air, dan pemanas air wajib memiliki sirkit tersendiri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Digunakan dalam perancangan ruang di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada stopkontak 2P+E 16A ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ELCB/RCD memutus kebocoran arus ke tanah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menempatkan seluruh 22 stopkontak rumah dua lantai dalam satu MCB 16 A.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>C. Jalur khusus (dedicated circuit) untuk beban berat di atas 1.000 W</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas jalur khusus (dedicated circuit) untuk beban berat di atas 1.000 w dalam konteks pembagian jalur kabel, ukuran konduktor, dan proteksi mcb/rcd.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghindari jatuh tegangan dan tripping berulang ketika peralatan berdaya besar bekerja bersamaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sirkit terpisah untuk AC, mesin cuci, microwave/oven dapur, pompa air, dan pemanas air listrik. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kabel 2,5 mm² atau 4 mm² sesuai daya dan panjang lintasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tarik kabel langsung dari MCB khusus di PHB menuju titik stopkontak atau sakelar isolasi beban besar tanpa cabang ke lampu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem arus = daya/tegangan pada 220 V satu fasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sebuah oven listrik 2.400 W menarik arus 2.400 / 230 = 10,43 A sehingga wajib memakai sirkit terdedikasi kabel NYM 3×2,5 mm² dengan MCB 16 A. Latihan 12.C: Hitung ulang besaran teknis pada skenario jalur khusus (dedicated circuit) untuk beban berat di atas 1.000 w jika beban atau jumlah unit dinaikkan sebesar 31% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme stopkontak 2P+E 16A langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas instalasi kompor induksi 3 fasa industri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme stopkontak 2P+E 16A langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini dengan pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghindari kelebihan beban pada Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung kulkas, dispenser, dan microwave ke satu cabang kabel yang sama.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>D. Perhitungan jatuh tegangan cabang untuk titik lampu dan stopkontak terjauh</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perhitungan jatuh tegangan cabang untuk titik lampu dan stopkontak terjauh dalam konteks pembagian jalur kabel, ukuran konduktor, dan proteksi mcb/rcd.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memastikan tegangan di titik paling jauh masih dalam toleransi sehingga lampu tidak redup dan motor aman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait stopkontak 2P+E 16A dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Batas praktis jatuh tegangan sirkit akhir sekitar 2–3% (≈ 4,6–6,9 V pada 230 V nominal). Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>ΔU = (2 × L × I × ρ) / A, dengan ρ_Cu ≈ 0,0178 Ω·mm²/m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung jatuh tegangan dari PHB ke titik terjauh saat arus beban maksimum diperkirakan mengalir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada stopkontak garasi berjarak 32 m dengan arus beban 12 A memakai kabel 2,5 mm², ΔU = 2 × 32 × 12 × 0,0178 / 2,5 = 5,47 V (2,38%, masih di bawah 3%). Latihan 12.D: Hitung ulang besaran teknis pada skenario perhitungan jatuh tegangan cabang untuk titik lampu dan stopkontak terjauh jika beban atau jumlah unit dinaikkan sebesar 36% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan untuk sistem 1 fasa arus searah/beban resistif pendekatan awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Berkaitan dengan pemilihan ukuran kabel Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan panjang kabel sehingga motor pompa air ujung halaman kesulitan start.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>E. Penempatan RCD/ELCB 30 mA untuk melindungi sirkit stopkontak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas penempatan rcd/elcb 30 ma untuk melindungi sirkit stopkontak dalam konteks pembagian jalur kabel, ukuran konduktor, dan proteksi mcb/rcd.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini.</p>
-
+  <p>Memberikan perlindungan manusia dari bahaya kejut listrik sentuh langsung maupun tidak langsung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Penggunaan GPAS/RCD sensitivitas I_Δn = 30 mA pada seluruh stopkontak rumah tangga dan area lembap. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — pisahkan grup lampu dan stop kontak sejak panel. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>I_Δn = 30 mA; waktu trip sangat cepat untuk mencegah fibrilasi jantung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasang RCD tipe A/AC 30 mA (atau RCBO per sirkit) di PHB untuk mengamankan stopkontak kamar mandi, dapur, dan luar ruang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Apabila bocor arus ke tanah mencapai 40 mA pada casing mesin cuci, RCD 30 mA harus trip memutus suplai dalam waktu kurang dari 300 ms. Latihan 12.E: Hitung ulang besaran teknis pada skenario penempatan rcd/elcb 30 ma untuk melindungi sirkit stopkontak jika beban atau jumlah unit dinaikkan sebesar 15% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail pemilihan tipe RCD A vs F vs B dibahas di buku proteksi terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Studi kasus: PUIL 2011 pada sistem nyata". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan stopkontak 2P+E 16A dengan bahasan lain di buku ini dengan pakem beban berkesinambungan dibatasi 80% rating MCB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait langsung dengan Bab 15 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira MCB 16 A biasa dapat mencegah sengatan listrik fatal akibat kebocoran ke tubuh manusia.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Dokumentasi pengelompokan warna dan pelabelan pada PHB</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas dokumentasi pengelompokan warna dan pelabelan pada phb dalam konteks pembagian jalur kabel, ukuran konduktor, dan proteksi mcb/rcd.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan setiap sakelar MCB terlabel jelas agar saat perbaikan tidak salah mematikan jalur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penomoran grup G1, G2, dst. sesuai denah dan daftar beban pada pintu dalam PHB. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Label permanen tahan lama (bukan coretan spidol pudar).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan setiap MCB dengan menyalakan-mematikan secara langsung, lalu tempel stiker tercetak nama ruang dan beban.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Daftar label memuat: MCB 1 (6 A) Lampu Lt.1, MCB 2 (16 A) Stopkontak Ruang Tamu/Kamar, MCB 3 (16 A) Dapur, MCB 4 (16 A) AC Kamar Utama. Latihan 12.F: Hitung ulang besaran teknis pada skenario dokumentasi pengelompokan warna dan pelabelan pada phb jika beban atau jumlah unit dinaikkan sebesar 20% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Terbatas pada sisi akhir PHB rumah tinggal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang serah terima di Bab 18 dan Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan semua MCB tanpa keterangan sehingga teknisi terpaksa mematikan kWh meter utama.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi kasus: PUIL 2011 pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian PUIL 2011 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar PUIL 2011; Mekanisme PUIL 2011 langkah demi langkah; Pertanyaan terbuka terkait PUIL 2011. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: PUIL 2011 pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Pipa konduit, kotak sambung (T-doos), dan metode sambungan kabel</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan perlindungan mekanis kabel di balik dinding dan plafon menggunakan pipa konduit PVC, kotak cabang, serta teknik penyambungan aman.</p>
   <details>
-  <summary><h3>A. Pengertian PUIL 2011 dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemilihan pipa konduit PVC high-impact dan batas pengisian kabel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemilihan pipa konduit pvc high-impact dan batas pengisian kabel dalam konteks pipa konduit, kotak sambung (t-doos), dan metode sambungan kabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan PUIL 2011 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: PUIL 2011 pada sistem nyata.</p>
-
+  <p>Melindungi isolasi kabel NYA dari adukan semen, gigitan tikus, serta memudahkan penarikan ulang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian PUIL 2011 dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Ukuran konduit umum 20 mm dan 25 mm; aturan ruang bebas pengisian kabel (fill factor) ≤ 40% untuk 3 urat lebih. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PUIL 2011 dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — sirkuit khusus untuk AC, pemanas air, dan pompa. Istilah penyusunnya — PUIL 2011 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: PUIL 2011 pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>F_fill = (jumlah luas penampang luar kabel) / (luas penampang dalam pipa).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PUIL 2011 bertumpu pada pakem kelompok ini: beban berkesinambungan dibatasi 80% rating MCB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PUIL 2011 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung luas penampang luar seluruh kabel lalu bagi dengan luas dalam pipa; jangan melebihi 40% agar kabel tidak macet dan panas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: PUIL 2011 pada sistem nyata diambil kasus yang memuat PUIL 2011, lalu PUIL 2011 dikerjakan mengikuti pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PUIL 2011 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PUIL 2011 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pipa 20 mm (diameter dalam ≈ 16,5 mm, luas 213,8 mm²) menampung 4 urat NYA 2,5 mm² (Ø luar ≈ 3,6 mm, luas total 40,7 mm²) dengan fill factor 19,0%. Latihan 13.A: Hitung ulang besaran teknis pada skenario pemilihan pipa konduit pvc high-impact dan batas pengisian kabel jika beban atau jumlah unit dinaikkan sebesar 28% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PUIL 2011 pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada konduit PVC instalasi hunian; bukan conduit galvanis Ex.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PUIL 2011 meletakkan bekal bagi seluruh rangkaian studi kasus: PUIL 2011 pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: PUIL 2011 pada sistem nyata dengan pakem ELCB/RCD memutus kebocoran arus ke tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar PUIL 2011</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PUIL 2011 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Pokok hubungan dasar PUIL 2011 pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PUIL 2011, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PUIL 2011 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PUIL 2011.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PUIL 2011, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: PUIL 2011 pada sistem nyata yang memuat PUIL 2011: diketahui dan ditanyakan ditulis lebih dulu, pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak diterapkan pada PUIL 2011 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PUIL 2011 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PUIL 2011, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PUIL 2011 pada sistem nyata. Ruang subbab sebelumnya ("Pengertian PUIL 2011 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme PUIL 2011 langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PUIL 2011 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme PUIL 2011 langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem ELCB/RCD memutus kebocoran arus ke tanah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjang instalasi sakelar seri/tukar di Bab 6 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PUIL 2011 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (arus = daya/tegangan pada 220 V satu fasa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan 10 kabel ke dalam satu pipa sempit 20 mm sampai isolasinya terkelupas saat ditarik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme PUIL 2011 langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fungsi dan tata letak kotak cabang (T-doos / cross-doos)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas fungsi dan tata letak kotak cabang (t-doos / cross-doos) dalam konteks pipa konduit, kotak sambung (t-doos), dan metode sambungan kabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan PUIL 2011 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: PUIL 2011 pada sistem nyata.</p>
-
+  <p>Menjamin semua sambungan percabangan berada di dalam kotak tertutup yang dapat diakses kembali.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme PUIL 2011 langkah demi langkah dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Larangan menyambung kabel di dalam pipa tanpa kotak; penempatan T-doos di atas plafon yang mudah dijangkau. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PUIL 2011 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PUIL 2011 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>T-doos 3 cabang, X-doos 4 cabang, dan tutup doos wajib terpasang rapat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PUIL 2011 diringkas oleh pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PUIL 2011 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Posisikan seluruh sambungan di dalam T-doos bertutup dan ikat pipa konduit dengan klem jarak teratur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PUIL 2011 dari awal sampai akhir: rumusan soal, penerapan pakem ELCB/RCD memutus kebocoran arus ke tanah pada PUIL 2011, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PUIL 2011 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PUIL 2011 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada percabangan plafon ruang tamu, 1 buah cross-doos menampung masuknya 1 jalur feeder dari PHB dan membagi ke 3 arah: sakelar, lampu tengah, dan lampu teras. Latihan 13.B: Hitung ulang besaran teknis pada skenario fungsi dan tata letak kotak cabang (t-doos / cross-doos) jika beban atau jumlah unit dinaikkan sebesar 33% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: PUIL 2011 pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PUIL 2011") dan subbab berikutnya ("Pertanyaan terbuka terkait PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku untuk kotak bawah tanah tahan air IP68.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PUIL 2011 sebagai bahan mentahnya.</p>
-
+  <p>Terkait teknik penyambungan di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PUIL 2011 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: PUIL 2011 pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem beban berkesinambungan dibatasi 80% rating MCB, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyembunyikan sambungan lakban telanjang di dalam dinding plester tanpa kotak cabang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait PUIL 2011</h3></summary>
-
+  <summary><h3>C. Teknik penyambungan kabel: lasdop, konektor tekan, dan isolasi ganda</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas teknik penyambungan kabel: lasdop, konektor tekan, dan isolasi ganda dalam konteks pipa konduit, kotak sambung (t-doos), dan metode sambungan kabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan PUIL 2011 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: PUIL 2011 pada sistem nyata.</p>
-
+  <p>Memilih metode sambungan tahan lama dan beresistansi rendah untuk kabel NYA/NYM.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait PUIL 2011 dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbandingan puntiran ekor babi + lasdop, konektor tuas (lever connector) 32 A, dan larangan hanya melilit lakban listrik tipis. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PUIL 2011 dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Unsur istilah yang menyusunnya (PUIL 2011) diurai lebih dulu, sebab kekeliruan pada studi kasus: PUIL 2011 pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Suhu kerja sambungan harus aman di bawah rating isolasi PVC (70 °C).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PUIL 2011 bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PUIL 2011 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kupas isolasi sepanjang 10–12 mm sesuai strip panduan konektor, masukkan hingga kandas, lalu tarik ringan untuk uji jepitan mekanis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: PUIL 2011 pada sistem nyata diambil kasus yang memuat PUIL 2011, lalu PUIL 2011 dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PUIL 2011 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PUIL 2011 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sambungan menggunakan konektor tuas berating 450 V / 32 A menjaga suhu stabil pada beban 16 A lebih konsisten dibanding lilitan manual longgar. Latihan 13.C: Hitung ulang besaran teknis pada skenario teknik penyambungan kabel: lasdop, konektor tekan, dan isolasi ganda jika beban atau jumlah unit dinaikkan sebesar 38% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: PUIL 2011 pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme PUIL 2011 langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada kawat tembaga tunggal (solid) dan serabut ber-ferrule.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PUIL 2011 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: PUIL 2011 pada sistem nyata dengan pakem ELCB/RCD memutus kebocoran arus ke tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang PUIL 2011</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PUIL 2011 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PUIL 2011 dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PUIL 2011, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PUIL 2011 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PUIL 2011.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PUIL 2011, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: PUIL 2011 pada sistem nyata yang memuat PUIL 2011: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada PUIL 2011 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PUIL 2011 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PUIL 2011, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PUIL 2011 pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PUIL 2011") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan PUIL 2011</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PUIL 2011 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan PUIL 2011 dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PUIL 2011, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PUIL 2011 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PUIL 2011.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PUIL 2011, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: PUIL 2011 pada sistem nyata yang memuat PUIL 2011: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada PUIL 2011 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PUIL 2011 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PUIL 2011, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: PUIL 2011 pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PUIL 2011") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjang pencegahan kebakaran di Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PUIL 2011 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pisahkan grup lampu dan stop kontak sejak panel); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan isolasi kertas/lakban bening kantor untuk menutup sambungan kawat tembaga.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam PUIL 2011</h3></summary>
-
+  <summary><h3>D. Kabel NYM vs NYA: kapan wajib memakai pipa konduit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kabel nym vs nya: kapan wajib memakai pipa konduit dalam konteks pipa konduit, kotak sambung (t-doos), dan metode sambungan kabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian studi kasus: PUIL 2011 pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan PUIL 2011 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: PUIL 2011 pada sistem nyata.</p>
-
+  <p>Menentukan penggunaan jenis kabel sesuai lingkungan terbuka di atas plafon vs terbenam di dinding.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam PUIL 2011 dalam studi kasus: PUIL 2011 pada sistem nyata</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kabel NYA berisolasi tunggal wajib dipasang di dalam pipa konduit; kabel NYM berisolasi ganda dapat diklem atau di dalam pipa. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PUIL 2011 dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — pisahkan grup lampu dan stop kontak sejak panel. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: PUIL 2011 pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>NYA = Cu/PVC; NYM = Cu/PVC/PVC (selubung ganda).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PUIL 2011 bertumpu pada pakem kelompok ini: arus = daya/tegangan pada 220 V satu fasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PUIL 2011 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan NYA dalam konduit untuk jalur tertanam dinding, dan NYM berklem jarak 50–80 cm untuk jalur terstruktur di atas dak atau rangka plafon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: PUIL 2011 pada sistem nyata diambil kasus yang memuat PUIL 2011, lalu PUIL 2011 dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PUIL 2011 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PUIL 2011 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk bentangan plafon sepanjang 6 m, kabel NYM 3×1,5 mm² diikat dengan klem tiap 0,6 m memerlukan 11 titik klem rapi tanpa melengkung. Latihan 13.D: Hitung ulang besaran teknis pada skenario kabel nym vs nya: kapan wajib memakai pipa konduit jika beban atau jumlah unit dinaikkan sebesar 17% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: PUIL 2011 pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kabel NYY tanam tanah langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: PUIL 2011 pada sistem nyata untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar PUIL 2011". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: PUIL 2011 pada sistem nyata dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung dengan Bab 12 dan Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membentangkan kabel NYA isolasi tunggal secara telanjang di atas kayu rangka plafon tanpa pipa.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Radius tekukan minimum pipa konduit dan penarikan kabel (fish tape)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas radius tekukan minimum pipa konduit dan penarikan kabel (fish tape) dalam konteks pipa konduit, kotak sambung (t-doos), dan metode sambungan kabel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mencegah retaknya isolasi kabel dan tersangkutnya tarikan saat melewati belokan pipa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Radius tekukan minimum ≥ 4–6 kali diameter luar pipa; pembatasan maksimal 2–3 tekukan 90° di antara dua kotak tarik. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>R_bend ≈ 4 × D_luar (untuk pipa PVC 20 mm, radius ≥ 80 mm).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan per bending (spring bender) untuk menekuk pipa perlahan; sisipkan kotak tarik jika lintasan memiliki lebih dari 3 belokan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pipa konduit 20 mm ditekuk dengan radius 100 mm memungkinkan kawat pancing (fish tape) melewati sudut dinding-plafon dengan mulus tanpa menjepit kabel. Latihan 13.E: Hitung ulang besaran teknis pada skenario radius tekukan minimum pipa konduit dan penarikan kabel (fish tape) jika beban atau jumlah unit dinaikkan sebesar 22% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada konduit PVC ringan-sedang instalasi rumah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kerusakan tersembunyi sebelum pengujian tahanan isolasi Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menekuk pipa PVC dengan api korek sampai penyok dan menyempitkan diameter dalamnya.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Pertanyaan terbuka seputar PUIL 2011</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui mekanisme PUIL 2011 langkah demi langkah; Penerapan PUIL 2011 pada kasus nyata; Batas keabsahan dan kegagalan model PUIL 2011; Pertanyaan terbuka terkait PUIL 2011. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar PUIL 2011 sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Penerapan tata letak tiap ruangan rumah tinggal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memberikan panduan praktis penempatan stopkontak, sakelar, dan fitting lampu pada ruang tamu, kamar tidur, dapur, garasi, dan tangga.</p>
   <details>
-  <summary><h3>A. Mekanisme PUIL 2011 langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Tata letak ruang tamu dan ruang keluarga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tata letak ruang tamu dan ruang keluarga dalam konteks penerapan tata letak tiap ruangan rumah tinggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian pertanyaan terbuka seputar PUIL 2011. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PUIL 2011 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyusun titik lampu berlapis, sakelar di akses pintu utama, dan stopkontak terdistribusi di keliling dinding.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme PUIL 2011 langkah demi langkah dalam pertanyaan terbuka seputar PUIL 2011</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Penempatan stopkontak TV/hiburan, stopkontak cadangan penyedot debu, dan sakelar seri untuk pencahayaan umum + aksen. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PUIL 2011 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Istilah penyusunnya — PUIL 2011 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar PUIL 2011. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Estimasi praktis: 1 stopkontak tiap 3–4 m panjang dinding aktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PUIL 2011 diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PUIL 2011 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gambar dulu posisi sofa dan kabinet TV agar stopkontak tidak tertutup furnitur berat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PUIL 2011 dari awal sampai akhir: rumusan soal, penerapan pakem beban berkesinambungan dibatasi 80% rating MCB pada PUIL 2011, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PUIL 2011 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PUIL 2011 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Ruang tamu ukuran 4 × 5 m (keliling 18 m) dilengkapi 4 titik lampu E27 downlight (10 W), 1 lampu gantung tengah (12 W), 1 sakelar seri, dan 5 stopkontak 2P+E 16 A. Latihan 14.A: Hitung ulang besaran teknis pada skenario tata letak ruang tamu dan ruang keluarga jika beban atau jumlah unit dinaikkan sebesar 35% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PUIL 2011. Ruang subbab berikutnya ("Penerapan PUIL 2011 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain rumah tinggal tipe menengah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PUIL 2011 meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar PUIL 2011. Ke depan, hasilnya diteruskan ke "Penerapan PUIL 2011 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem arus = daya/tegangan pada 220 V satu fasa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PUIL 2011 sebagai bahan mentahnya.</p>
-
+  <p>Menggunakan standar ketinggian Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PUIL 2011 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar PUIL 2011. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ELCB/RCD memutus kebocoran arus ke tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menaruh satu stopkontak di balik lemari besar sehingga penghuni menarik kabel ekstensi melintang lantai.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan PUIL 2011 pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Tata letak kamar tidur: sakelar tukar pintu dan meja nakas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tata letak kamar tidur: sakelar tukar pintu dan meja nakas dalam konteks penerapan tata letak tiap ruangan rumah tinggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian pertanyaan terbuka seputar PUIL 2011. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil PUIL 2011 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menciptakan kenyamanan menyalakan-mematikan lampu tanpa harus turun dari tempat tidur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan PUIL 2011 pada kasus nyata dalam pertanyaan terbuka seputar PUIL 2011</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kombinasi sakelar tukar di pintu masuk dan di samping kepala ranjang; stopkontak pengisi daya di kiri-kanan nakas. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PUIL 2011 dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PUIL 2011, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak antar-nakas standar kasur queen/king: 1,6–1,8 m + celah 0,5 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PUIL 2011 bertumpu pada pakem kelompok ini: sirkuit khusus untuk AC, pemanas air, dan pompa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PUIL 2011 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Posisikan stopkontak nakas dan sakelar tukar di tinggi 0,60–0,70 m (menggunakan unit ber-shutter/tertutup sesuai pengecualian PUIL 2011).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar PUIL 2011 diambil kasus yang memuat PUIL 2011, lalu PUIL 2011 dikerjakan mengikuti pakem ELCB/RCD memutus kebocoran arus ke tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PUIL 2011 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PUIL 2011 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kamar tidur 3,5 × 4 m memiliki 2 lampu E27 plafon (9 W), 2 lampu dinding baca E14 (5 W), 2 sakelar tukar, dan 4 stopkontak 2P+E 16 A (2 nakas, 1 meja rias, 1 AC). Latihan 14.B: Hitung ulang besaran teknis pada skenario tata letak kamar tidur: sakelar tukar pintu dan meja nakas jika beban atau jumlah unit dinaikkan sebesar 40% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar PUIL 2011 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme PUIL 2011 langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup instalasi lampu tidur pintar otomatis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PUIL 2011 langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar PUIL 2011 dengan pakem pisahkan grup lampu dan stop kontak sejak panel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan Bab 7 (sakelar tukar).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada PUIL 2011, kekeliruan khas pembaca adalah tertukar antara PUIL 2011 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang sakelar hanya di pintu masuk sehingga lampu harus dimatikan dari jauh sebelum tidur.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model PUIL 2011</h3></summary>
-
+  <summary><h3>C. Tata letak dapur dan ruang makan: beban berat dan zona aman</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tata letak dapur dan ruang makan: beban berat dan zona aman dalam konteks penerapan tata letak tiap ruangan rumah tinggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian pertanyaan terbuka seputar PUIL 2011. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PUIL 2011 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengakomodasi peralatan dapur berdaya tinggi sekaligus menjauhkan titik listrik dari sumber air dan panas kompor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar PUIL 2011</li>
-    <li>Pokok kegagalan model PUIL 2011 pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pemisahan sirkit stopkontak meja kerja (rice cooker, blender, ketel) dari kulkas dan oven; jarak aman dari bak cuci dan kompor. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PUIL 2011 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PUIL 2011, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak horizontal aman dari tepi sink atau kompor ≥ 0,50 m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PUIL 2011 diringkas oleh pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PUIL 2011 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sediakan titik stopkontak khusus kulkas agar tetap menyala saat pemeliharaan peralatan kecil, dan titik terpisah untuk oven/microwave.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PUIL 2011 dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada PUIL 2011, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PUIL 2011 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PUIL 2011 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dapur ukuran 3 × 3 m memerlukan 2 lampu LED E27 neutral white (15 W), 1 stopkontak khusus kulkas (200 W), 1 khusus microwave (1.200 W), dan 2 titik meja dapur. Latihan 14.C: Hitung ulang besaran teknis pada skenario tata letak dapur dan ruang makan: beban berat dan zona aman jika beban atau jumlah unit dinaikkan sebesar 19% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PUIL 2011. Ruang subbab sebelumnya ("Penerapan PUIL 2011 pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas instalasi gas dapur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan PUIL 2011 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PUIL 2011 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait PUIL 2011</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian pertanyaan terbuka seputar PUIL 2011. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PUIL 2011 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait PUIL 2011 dalam pertanyaan terbuka seputar PUIL 2011</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PUIL 2011 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PUIL 2011, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PUIL 2011 diringkas oleh pakem kelompok berikut: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PUIL 2011 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PUIL 2011 dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada PUIL 2011, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PUIL 2011 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PUIL 2011 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PUIL 2011. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PUIL 2011") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem pisahkan grup lampu dan stop kontak sejak panel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PUIL 2011 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan PUIL 2011</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian pertanyaan terbuka seputar PUIL 2011. Pada akhir subbab, pembaca sanggup membedakan PUIL 2011 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar PUIL 2011.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan PUIL 2011 dalam pertanyaan terbuka seputar PUIL 2011</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PUIL 2011 dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — beban berkesinambungan dibatasi 80% rating MCB. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PUIL 2011, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PUIL 2011 bertumpu pada pakem kelompok ini: ELCB/RCD memutus kebocoran arus ke tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PUIL 2011 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar PUIL 2011 diambil kasus yang memuat PUIL 2011, lalu PUIL 2011 dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PUIL 2011 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PUIL 2011 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PUIL 2011. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PUIL 2011") dan subbab berikutnya ("Sintesis sementara mengenai PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PUIL 2011", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar PUIL 2011 dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyelaraskan Bab 11 dan Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada PUIL 2011, kekeliruan khas pembaca adalah tertukar antara PUIL 2011 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang stopkontak plastik biasa tepat di dinding belakang tungku api kompor gas.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai PUIL 2011</h3></summary>
-
+  <summary><h3>D. Tata letak koridor, tangga, dan foyer pintu masuk</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tata letak koridor, tangga, dan foyer pintu masuk dalam konteks penerapan tata letak tiap ruangan rumah tinggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PUIL 2011 secara tepat dalam rangkaian pertanyaan terbuka seputar PUIL 2011. Pada akhir subbab, pembaca sanggup membedakan PUIL 2011 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar PUIL 2011.</p>
-
+  <p>Memastikan visibilitas aman di jalur sirkulasi vertikal dan area penerimaan tamu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai PUIL 2011 dalam pertanyaan terbuka seputar PUIL 2011</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penerangan tangga tanpa bayangan gelap, sakelar tukar lantai bawah-atas, serta lampu teras yang dikontrol dari dalam pintu. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PUIL 2011 sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — PUIL 2011 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PUIL 2011, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Target pencahayaan jalur tangga aman minimal 100–150 lux.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PUIL 2011 diringkas oleh pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PUIL 2011 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang titik lampu dinding di atas anak tangga atau plafon bordes agar tiap pijakan terlihat jelas kontrasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PUIL 2011 dari awal sampai akhir: rumusan soal, penerapan pakem beban berkesinambungan dibatasi 80% rating MCB pada PUIL 2011, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PUIL 2011 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PUIL 2011 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Tangga rumah 2 lantai sepanjang 4,5 m dilengkapi 2 lampu dinding E14 (7 W), 1 lampu plafon bordes E27 (12 W), dan sepasang sakelar tukar 10 AX di ujung bawah-atas. Latihan 14.D: Hitung ulang besaran teknis pada skenario tata letak koridor, tangga, dan foyer pintu masuk jika beban atau jumlah unit dinaikkan sebesar 24% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PUIL 2011. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan PUIL 2011") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada rumah tinggal 2–3 lantai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan PUIL 2011" sebagai bekal masuk; tanpa bekal itu, PUIL 2011 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar PUIL 2011 untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada ketinggian pemasangan". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PUIL 2011 sebagai bahan mentahnya.</p>
-
+  <p>Mengaplikasikan Bab 7 secara langsung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan sakelar lampu teras di luar rumah sehingga orang lain bisa memadamkannya dari luar.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Tata letak garasi, gudang, dan teras luar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tata letak garasi, gudang, dan teras luar dalam konteks penerapan tata letak tiap ruangan rumah tinggal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilih komponen tahan debu dan air untuk area semi-terbuka dan area peralatan hobi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Stopkontak IP55 untuk alat cuci motor/bor tangan, sakelar dinding terproteksi, dan lampu plafon tertutup IP44. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tinggi pemasangan stopkontak garasi dianjurkan 1,25–1,40 m untuk mencegah cipratan air cucian lantai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan jalur pipa outbow rapi di dinding bata ekspos dan pastikan seluruh titik terhubung ke RCD 30 mA.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Garasi 3,5 × 5,5 m menggunakan 2 lampu plafon E27 IP44 (15 W), 1 sakelar seri (dalam + teras), dan 2 stopkontak outbow IP55 16 A. Latihan 14.E: Hitung ulang besaran teknis pada skenario tata letak garasi, gudang, dan teras luar jika beban atau jumlah unit dinaikkan sebesar 29% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pengisi daya mobil listrik EVSE (membutuhkan standar terpisah).</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait dengan kode IP di Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang stopkontak terbuka 0,30 m di lantai garasi yang sering disemprot air.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Besaran dan hubungan kunci pada ketinggian pemasangan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui besaran penentu dan hubungan dasar ketinggian pemasangan; Mekanisme ketinggian pemasangan langkah demi langkah; Penerapan ketinggian pemasangan pada kasus nyata; Salah tafsir yang lazim mengenai ketinggian pemasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada ketinggian pemasangan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Pemasangan aman di kamar mandi dan zona lembap (IP & RCD)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan zonasi bahaya kamar mandi, kode IP wajib, penempatan sakelar, serta perlindungan RCD 30 mA terhadap risiko kejut tinggi.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ketinggian pemasangan</h3></summary>
-
+  <summary><h3>A. Konsep zona basah kamar mandi (Zona 0, 1, 2, dan 3)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas konsep zona basah kamar mandi (zona 0, 1, 2, dan 3) dalam konteks pemasangan aman di kamar mandi dan zona lembap (ip & rcd).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami batasan jarak dari bak mandi/pancuran (shower) tempat peralatan listrik boleh atau dilarang dipasang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada ketinggian pemasangan</li>
-    <li>Pokok hubungan dasar ketinggian pemasangan pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Zona 0 (dalam bak/genangan), Zona 1 (tepat di atas bak/shower sampai 2,25 m), Zona 2 (radius 0,6 m luar Zona 1), dan luar zona. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak horizontal Zona 2 = 0,60 m; batas vertikal Zona 1/2 = 2,25 m dari lantai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: ELCB/RCD memutus kebocoran arus ke tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tandai secara visual batas 0,60 m dari tepi pancuran pada gambar kerja sebelum menentukan titik lampu, exhaust, dan sakelar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ketinggian pemasangan diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kamar mandi sempit 1,8 × 2,0 m dengan area shower 0,9 × 0,9 m menyisakan hanya sebagian kecil dinding luar Zona 2 sehingga stopkontak umum dilarang dipasang di dalam. Latihan 15.A: Hitung ulang besaran teknis pada skenario konsep zona basah kamar mandi (zona 0, 1, 2, dan 3) jika beban atau jumlah unit dinaikkan sebesar 16% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ketinggian pemasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme ketinggian pemasangan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas instalasi sauna atau kolam renang umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketinggian pemasangan meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Ke depan, hasilnya diteruskan ke "Mekanisme ketinggian pemasangan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ketinggian pemasangan dengan pakem pisahkan grup lampu dan stop kontak sejak panel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait dengan Bab 1 dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ketinggian pemasangan, kekeliruan khas pembaca adalah tertukar antara ketinggian pemasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menempatkan stopkontak pengering rambut tepat di dinding sebelah kran shower.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme ketinggian pemasangan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Aturan larangan dan syarat penempatan sakelar kamar mandi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas aturan larangan dan syarat penempatan sakelar kamar mandi dalam konteks pemasangan aman di kamar mandi dan zona lembap (ip & rcd).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memastikan tangan basah penghuni tidak menyentuh sakelar biasa yang berpotensi bocor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ketinggian pemasangan langkah demi langkah dalam besaran dan hubungan kunci pada ketinggian pemasangan</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sakelar dinding dipasang di luar pintu kamar mandi; opsi sakelar tarik (pull-cord) bila diletakkan di dalam. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Unsur istilah yang menyusunnya (ketinggian pemasangan) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada ketinggian pemasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sakelar dinding di dalam hanya diperkenankan bila berada di luar Zona 2 dengan rating IP sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pindahkan seluruh sakelar lampu dan exhaust ke dinding koridor luar tepat di sebelah pintu masuk kamar mandi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem pisahkan grup lampu dan stop kontak sejak panel diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk kamar mandi berukuran 1,5 × 2 m, menempatkan sakelar seri 2 tombol (lampu + exhaust) di luar pintu tinggi 1,35 m menghilangkan risiko sentuhan tangan basah. Latihan 15.B: Hitung ulang besaran teknis pada skenario aturan larangan dan syarat penempatan sakelar kamar mandi jika beban atau jumlah unit dinaikkan sebesar 21% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada ketinggian pemasangan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ketinggian pemasangan") dan subbab berikutnya ("Penerapan ketinggian pemasangan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjaga kepatuhan terhadap prinsip keselamatan PUIL 2011.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ketinggian pemasangan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem beban berkesinambungan dibatasi 80% rating MCB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 5 tentang pull-cord switch.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasang sakelar biasa IP20 tepat di samping wastafel yang sering terciprat air.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan ketinggian pemasangan pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Rating IP lampu plafon dan lampu cermin wastafel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas rating ip lampu plafon dan lampu cermin wastafel dalam konteks pemasangan aman di kamar mandi dan zona lembap (ip & rcd).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memilih rumah lampu kedap uap dan cipratan agar tidak memicu korosi dan arus bocor.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ketinggian pemasangan pada kasus nyata dalam besaran dan hubungan kunci pada ketinggian pemasangan</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penggunaan IPX4/IP44 minimum untuk Zona 2 dan plafon dekat uap air panas; gasket karet utuh pada kaca lampu. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: beban berkesinambungan dibatasi 80% rating MCB. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>IP44 tahan benda ≥ 1 mm dan cipratan air segala arah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan baut pengunci kaca penutup dilengkapi ring silikon dan tidak ada celah terbuka di bagian belakang plafon.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Lampu plafon kamar mandi dengan tinggi plafon 2,6 m berada di atas batas 2,25 m namun tetap terpapar uap panas sehingga digunakan unit tertutup E27 IP44. Latihan 15.C: Hitung ulang besaran teknis pada skenario rating ip lampu plafon dan lampu cermin wastafel jika beban atau jumlah unit dinaikkan sebesar 26% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ketinggian pemasangan. Ruang subbab sebelumnya ("Mekanisme ketinggian pemasangan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada luminer rumah tinggal tegangan 230 V.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ketinggian pemasangan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem arus = daya/tegangan pada 220 V satu fasa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait Bab 9 dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasang downlight terbuka berlubang ventilasi langsung di atas area uap pancuran air panas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ketinggian pemasangan</h3></summary>
-
+  <summary><h3>D. Kewajiban proteksi RCD 30 mA untuk seluruh beban kamar mandi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kewajiban proteksi rcd 30 ma untuk seluruh beban kamar mandi dalam konteks pemasangan aman di kamar mandi dan zona lembap (ip & rcd).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjamin waktu pemutusan sangat cepat bila kelembapan tinggi menurunkan resistansi tubuh manusia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ketinggian pemasangan dalam besaran dan hubungan kunci pada ketinggian pemasangan</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Seluruh sirkuit listrik yang memasuki atau melayani kamar mandi wajib dilindungi GPAS/RCD 30 mA. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (ketinggian pemasangan) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada ketinggian pemasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Resistansi kulit basah turun drastis (dari puluhan kΩ ke kisaran 1 kΩ atau kurang).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hubungkan pemanas air, exhaust fan, dan lampu kamar mandi di bawah RCD 30 mA (ideal RCBO terpisah agar tidak memadamkan seluruh rumah saat trip).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem ELCB/RCD memutus kebocoran arus ke tanah diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan resistansi tubuh basah 1.000 Ω pada tegangan 230 V, arus kejut berpotensi mencapai 230 / 1.000 = 230 mA yang mematikan tanpa RCD 30 mA. Latihan 15.D: Hitung ulang besaran teknis pada skenario kewajiban proteksi rcd 30 ma untuk seluruh beban kamar mandi jika beban atau jumlah unit dinaikkan sebesar 31% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ketinggian pemasangan. Ruang subbab sebelumnya ("Penerapan ketinggian pemasangan pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan persyaratan penyamaan potensial tambahan (equipotential bonding) pada pipa logam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ketinggian pemasangan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berkaitan dengan Bab 12 dan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirkuit khusus untuk AC, pemanas air, dan pompa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan uji tombol 'T' (test) berkala pada RCD setelah pemasangan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ketinggian pemasangan</h3></summary>
-
+  <summary><h3>E. Instalasi sakelar isolasi water heater dan exhaust fan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas instalasi sakelar isolasi water heater dan exhaust fan dalam konteks pemasangan aman di kamar mandi dan zona lembap (ip & rcd).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengisolasi kutub fase dan netral pemanas air saat perawatan serta menunda waktu nyala exhaust fan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketinggian pemasangan dalam besaran dan hubungan kunci pada ketinggian pemasangan</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pemakaian sakelar kutub ganda (DPST) di luar kamar mandi untuk water heater; kabel arde terhubung kuat ke rangka logam. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>DPST ≥ 20 A untuk pemanas air 1.500–3.500 W.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Letakkan sakelar DPST berlampu indikator di luar kamar mandi setinggi 1,35 m sehingga status aktif water heater mudah dipantau.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sirkuit khusus untuk AC, pemanas air, dan pompa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pemanas air 2.400 W menarik arus 10,43 A, dihubungkan melalui sakelar DPST 20 A dan kabel NYM 3×2,5 mm² terlindung RCBO 16 A / 30 mA. Latihan 15.E: Hitung ulang besaran teknis pada skenario instalasi sakelar isolasi water heater dan exhaust fan jika beban atau jumlah unit dinaikkan sebesar 36% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ketinggian pemasangan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ketinggian pemasangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemanas air instan berdaya di atas 4.000 W membutuhkan evaluasi ulang ukuran kabel.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berlanjut ke Bab 17 (keselamatan kebakaran dan kejut).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang steker plastik biasa di dalam kamar mandi untuk menyambung pemanas air.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian besaran dan hubungan kunci pada ketinggian pemasangan. Pada akhir subbab, pembaca sanggup membedakan ketinggian pemasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada ketinggian pemasangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ketinggian pemasangan dalam besaran dan hubungan kunci pada ketinggian pemasangan</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketinggian pemasangan dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketinggian pemasangan bertumpu pada pakem kelompok ini: ELCB/RCD memutus kebocoran arus ke tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketinggian pemasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ketinggian pemasangan diambil kasus yang memuat ketinggian pemasangan, lalu ketinggian pemasangan dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketinggian pemasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketinggian pemasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ketinggian pemasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada ketinggian pemasangan untuk dipakai pada bab berikutnya, "Bukti dan data mengenai ketinggian pemasangan". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ketinggian pemasangan dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Bukti dan data mengenai ketinggian pemasangan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui besaran penentu dan hubungan dasar ketinggian pemasangan; Mekanisme ketinggian pemasangan langkah demi langkah; Salah tafsir yang lazim mengenai ketinggian pemasangan; Pertanyaan terbuka terkait ketinggian pemasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai ketinggian pemasangan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Prosedur pemasangan lapangan langkah demi langkah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun alur kerja praktis dari pembacaan gambar, marking dinding, bobokan, penarikan kabel, hingga pemasangan trim akhir (finishing).</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ketinggian pemasangan</h3></summary>
-
+  <summary><h3>A. Tahap persiapan, alat kerja, dan APD teknisi instalasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tahap persiapan, alat kerja, dan apd teknisi instalasi dalam konteks prosedur pemasangan lapangan langkah demi langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyiapkan peralatan standar berisolasi 1.000 V dan alat pelindung diri sebelum memulai pekerjaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Pokok hubungan dasar ketinggian pemasangan pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Obeng VDE 1.000 V, tang potong/kupas, tespen/multimeter, waterpass, bor SDS, dan sepatu karet isolator. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>VDE/IEC 60900: rating isolasi perkakas tangan hingga 1.000 V AC.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa kondisi isolasi gagang obeng dan kabel alat bor; pastikan tidak ada robekan tembaga terbuka sebelum digunakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Satu set peralatan teknisi rumah tinggal mencakup 1 pasang sarung tangan kulit/kerja, kacamata pelindung debu bobokan, dan tespen indikator 100–500 V. Latihan 16.A: Hitung ulang besaran teknis pada skenario tahap persiapan, alat kerja, dan apd teknisi instalasi jika beban atau jumlah unit dinaikkan sebesar 23% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ketinggian pemasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme ketinggian pemasangan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada keselamatan kerja instalasi tegangan rendah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketinggian pemasangan meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai ketinggian pemasangan. Ke depan, hasilnya diteruskan ke "Mekanisme ketinggian pemasangan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berlaku pada seluruh tahapan Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ELCB/RCD memutus kebocoran arus ke tanah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan tang besi biasa tanpa gagang isolasi atau memotong kabel saat sumber masih hidup.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme ketinggian pemasangan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Tahap marking elevasi, jalur pipa, dan pembobokan dinding</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tahap marking elevasi, jalur pipa, dan pembobokan dinding dalam konteks prosedur pemasangan lapangan langkah demi langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Pada akhir subbab, pembaca sanggup membedakan ketinggian pemasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai ketinggian pemasangan.</p>
-
+  <p>Mentransfer gambar kerja ke permukaan dinding secara rapi dan lurus vertikal-horizontal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ketinggian pemasangan langkah demi langkah dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penarikan garis sipatan vertikal dari plafon ke kotak; kedalaman bobokan cukup untuk pipa 20 mm + ketebalan adukan penutup. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jalur pipa wajib tegak lurus (horizontal/vertikal), tidak diagonal memotong dinding.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan gerinda potong ganda (wall chaser) untuk celah lurus rapi sebelum dipahat, hindari memotong tulangan kolom beton.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem ELCB/RCD memutus kebocoran arus ke tanah diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Bobokan untuk 1 jalur pipa konduit 20 mm dibuat selebar 30 mm dan sedalam 30 mm agar tertutup adukan plester minimal 10 mm di atas permukaan pipa. Latihan 16.B: Hitung ulang besaran teknis pada skenario tahap marking elevasi, jalur pipa, dan pembobokan dinding jika beban atau jumlah unit dinaikkan sebesar 28% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ketinggian pemasangan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ketinggian pemasangan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Koordinasi struktur penting untuk dinding pemikul beban.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memanfaatkan acuan FFL Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (arus = daya/tegangan pada 220 V satu fasa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membobok dinding secara miring/diagonal sehingga rawan terbor paku saat pemilik memasang bingkai foto.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ketinggian pemasangan</h3></summary>
-
+  <summary><h3>C. Tahap pemasangan pipa, inbow doos, dan penutupan plester</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tahap pemasangan pipa, inbow doos, dan penutupan plester dalam konteks prosedur pemasangan lapangan langkah demi langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan kotak tanam duduk kuat, rata bibir plester, dan bebas adukan semen di dalamnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ketinggian pemasangan dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengisian sementara kotak inbow dengan kertas/busa pelindung, pengujian kerataan waterpass, dan penyiraman dinding sebelum plester. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: ELCB/RCD memutus kebocoran arus ke tanah. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bibir depan inbow doos rata (0–2 mm) dengan permukaan dinding jadi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: arus = daya/tegangan pada 220 V satu fasa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pegang tegak kotak memakai waterpass sumbu X-Y saat menempel adukan semen cepat kering agar sekrup modul tidak miring.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem beban berkesinambungan dibatasi 80% rating MCB pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua inbow doos sakelar-stopkontak ganda dipasang terhubung klem samping pada jarak as 71 mm sehingga bingkai ganda menutup presisi tanpa celah. Latihan 16.C: Hitung ulang besaran teknis pada skenario tahap pemasangan pipa, inbow doos, dan penutupan plester jika beban atau jumlah unit dinaikkan sebesar 33% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ketinggian pemasangan. Ruang subbab sebelumnya ("Mekanisme ketinggian pemasangan langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selesai sebelum pekerjaan pengecatan dinding dimulai.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ketinggian pemasangan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 3 dan Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketinggian pemasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai ketinggian pemasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem arus = daya/tegangan pada 220 V satu fasa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasang kotak terlalu dalam 15 mm sehingga bingkai aksesori menggantung dan sekrup tidak cukup panjang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ketinggian pemasangan</h3></summary>
-
+  <summary><h3>D. Tahap penarikan kabel (pulling) dan pengelompokan sambungan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tahap penarikan kabel (pulling) dan pengelompokan sambungan dalam konteks prosedur pemasangan lapangan langkah demi langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketinggian pemasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menarik kabel NYA tanpa melukai isolasi serta merapikan sambungan di dalam T-doos plafon.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketinggian pemasangan dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menggunakan pelumas penarik netral bila diperlukan, penyisihan panjang ekor (tail) 15–20 cm di kotak, dan pelabelan tiap urat. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — ketinggian pemasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ketinggian pemasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tail kabel minimum 15 cm di dalam kotak untuk memudahkan pemotongan ulang dan koneksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ikat kuat ujung kabel ke kawat pancing (fish tape), tarik bertahap berdua (satu mengulur, satu menarik), lalu rapikan sambungan T-doos.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dengan panjang tail 18 cm di tiap 8 stopkontak, kebutuhan tambahan kabel cadangan adalah 8 × 3 urat × 0,18 m = 4,32 m per warna (total sekitar 13 m). Latihan 16.D: Hitung ulang besaran teknis pada skenario tahap penarikan kabel (pulling) dan pengelompokan sambungan jika beban atau jumlah unit dinaikkan sebesar 38% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ketinggian pemasangan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ketinggian pemasangan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan kabel dalam keadaan tanpa tegangan selama seluruh proses penarikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem pisahkan grup lampu dan stop kontak sejak panel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketinggian pemasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ketinggian pemasangan dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ketinggian pemasangan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketinggian pemasangan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan ketinggian pemasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ketinggian pemasangan dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: beban berkesinambungan dibatasi 80% rating MCB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketinggian pemasangan, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sirkuit khusus untuk AC, pemanas air, dan pompa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketinggian pemasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketinggian pemasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ketinggian pemasangan yang memuat ketinggian pemasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem arus = daya/tegangan pada 220 V satu fasa diterapkan pada ketinggian pemasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketinggian pemasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketinggian pemasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ketinggian pemasangan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ketinggian pemasangan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ketinggian pemasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem pisahkan grup lampu dan stop kontak sejak panel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan tahap terminasi subbab berikut.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketinggian pemasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sirkuit khusus untuk AC, pemanas air, dan pompa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memotong kabel terlalu pendek rata dinding sehingga menyulitkan penggantian modul di kemudian hari.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam ketinggian pemasangan</h3></summary>
-
+  <summary><h3>E. Tahap terminasi akhir, pengencangan torsi, dan pemasangan frame</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tahap terminasi akhir, pengencangan torsi, dan pemasangan frame dalam konteks prosedur pemasangan lapangan langkah demi langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketinggian pemasangan secara tepat dalam rangkaian bukti dan data mengenai ketinggian pemasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketinggian pemasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan kabel ke terminal stopkontak, sakelar, dan fitting dengan pengencangan tepat dan rapi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ketinggian pemasangan dalam bukti dan data mengenai ketinggian pemasangan</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pengupasan presisi tanpa melukai tembaga, torsi baut sesuai rekomendasi (sekitar 0,5–0,8 Nm untuk modul kecil), dan tes tarik ringan. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketinggian pemasangan sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: sirkuit khusus untuk AC, pemanas air, dan pompa. Pembaca dikenalkan pada kosakata pokoknya — ketinggian pemasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ketinggian pemasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Torsi terlalu lemah menyebabkan panas; torsi terlalu kuat mematahkan ulir kuningan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketinggian pemasangan diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketinggian pemasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lipat kabel sisa berbentuk huruf S rapi di belakang bodi modul agar tidak menekan terminal, kencangkan sekrup cakar/baut, lalu pasang pelat penutup.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketinggian pemasangan dari awal sampai akhir: rumusan soal, penerapan pakem arus = daya/tegangan pada 220 V satu fasa pada ketinggian pemasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketinggian pemasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketinggian pemasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Setelah seluruh 12 modul terpasang, dilakukan uji tarik perlahan gaya sekitar 20 N pada masing-masing urat kabel sebelum menutup ke dalam kotak. Latihan 16.E: Hitung ulang besaran teknis pada skenario tahap terminasi akhir, pengencangan torsi, dan pemasangan frame jika beban atau jumlah unit dinaikkan sebesar 17% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ketinggian pemasangan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ketinggian pemasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lakukan pemasangan frame penutup luar setelah cat dinding mengering sempurna.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ketinggian pemasangan" sebagai bekal masuk; tanpa bekal itu, ketinggian pemasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai ketinggian pemasangan untuk dipakai pada bab berikutnya, "Bukti dan data mengenai sakelar single/staircase". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem beban berkesinambungan dibatasi 80% rating MCB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketinggian pemasangan sebagai bahan mentahnya.</p>
-
+  <p>Menuju tahap inspeksi dan pengujian akhir di Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjepit isolasi PVC di bawah baut terminal alih-alih tembaga polos sehingga sambungan tidak tersambung.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Pembersihan area kerja dan perlindungan aksesori dari cat/debu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pembersihan area kerja dan perlindungan aksesori dari cat/debu dalam konteks prosedur pemasangan lapangan langkah demi langkah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjaga estetika dan fungsi kontak mekanis agar tidak kemasukan debu semen atau cairan cat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pelepasan penutup plastik pelindung paling akhir; pembersihan lubang stopkontak dengan kuas kering/vakum. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cat emulsi atau debu semen di lubang kontak dapat meningkatkan resistansi dan menghambat pegas shutter.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lepas bingkai luar bila tukang cat bekerja di dekat titik listrik atau tutupi menggunakan selotip kertas tanpa lem kuat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Waktu pembersihan dan pengecekan visual 24 titik aksesori memakan waktu sekitar 20–30 menit sebelum fase penyalaan perdana. Latihan 16.F: Hitung ulang besaran teknis pada skenario pembersihan area kerja dan perlindungan aksesori dari cat/debu jika beban atau jumlah unit dinaikkan sebesar 22% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur akhir pengerjaan lapangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berlanjut ke Bab 18 (inspeksi dan pengujian).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengecat langsung di atas pelat sakelar dan tombol sehingga tuas lengket dan sulit ditekan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Bukti dan data mengenai sakelar single/staircase</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui besaran penentu dan hubungan dasar sakelar single/staircase; Bukti, data, dan contoh pendukung sakelar single/staircase; Batas keabsahan dan kegagalan model sakelar single/staircase; Pertanyaan terbuka terkait sakelar single/staircase. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai sakelar single/staircase sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Keselamatan listrik, bahaya panas berlebih, dan pencegahan kebakaran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas mekanisme kegagalan berbahaya pada titik akhir instalasi (sambungan longgar, beban lebih, arde putus) dan cara mencegahnya.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sakelar single/staircase</h3></summary>
-
+  <summary><h3>A. Fisika pemanasan lokal (hotspot) pada sambungan terminal longgar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas fisika pemanasan lokal (hotspot) pada sambungan terminal longgar dalam konteks keselamatan listrik, bahaya panas berlebih, dan pencegahan kebakaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian bukti dan data mengenai sakelar single/staircase. Pada akhir subbab, pembaca sanggup membedakan sakelar single/staircase dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai sakelar single/staircase.</p>
-
+  <p>Memahami bagaimana resistansi kontak tinggi menimbulkan panas lokal meskipun arus masih di bawah rating MCB.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai sakelar single/staircase</li>
-    <li>Pokok hubungan dasar sakelar single/staircase pada subbab ini</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Efek Joule P = I²R pada terminal baut kendur; mengapa MCB 16 A tidak trip pada gangguan seri berdaya panas ratusan watt. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sakelar single/staircase sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sakelar single/staircase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>P_hotspot = I² × R_kontak (W); MCB hanya bereaksi terhadap arus lebih, bukan resistansi seri tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sakelar single/staircase diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sakelar single/staircase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan pemeriksaan suhu (atau penciuman bau plastik terbakar / tanda gosong cokelat) pada stopkontak yang sering melayani beban besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sakelar single/staircase dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada sakelar single/staircase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sakelar single/staircase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sakelar single/staircase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Terminal longgar dengan R_kontak = 0,4 Ω pada arus setrika 6 A tetap tampak normal bagi MCB 16 A, namun menghasilkan panas 6² × 0,4 = 14,4 W di satu titik kecil. Latihan 17.A: Hitung ulang besaran teknis pada skenario fisika pemanasan lokal (hotspot) pada sambungan terminal longgar jika beban atau jumlah unit dinaikkan sebesar 30% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai sakelar single/staircase dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proteksi busur api AFDD industri secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sakelar single/staircase meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai sakelar single/staircase. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sakelar single/staircase sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat pentingnya torsi di Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sakelar single/staircase rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai sakelar single/staircase. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ELCB/RCD memutus kebocoran arus ke tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya mengganti steker yang meleleh tanpa memeriksa dan mengganti terminal stopkontak dinding yang sudah menghitam.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sakelar single/staircase</h3></summary>
-
+  <summary><h3>B. Bahaya beban lebih kumulatif dan penggunaan kabel rol tergulung</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas bahaya beban lebih kumulatif dan penggunaan kabel rol tergulung dalam konteks keselamatan listrik, bahaya panas berlebih, dan pencegahan kebakaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian bukti dan data mengenai sakelar single/staircase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sakelar single/staircase dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan dampak panas terperangkap ketika stopkontak ekstensi digunakan dalam kondisi gulungan penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai sakelar single/staircase</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sakelar single/staircase pada subbab ini</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penurunan KHA drastis akibat kumparan tergulung rapat; perbedaan beban kontinu vs beban sesaat. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sakelar single/staircase dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — ELCB/RCD memutus kebocoran arus ke tanah. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sakelar single/staircase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kabel rol tergulung bisa turun kapasitasnya hingga 30–50% dibanding kondisi terulur penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sakelar single/staircase bertumpu pada pakem kelompok ini: arus = daya/tegangan pada 220 V satu fasa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sakelar single/staircase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selalu ulur penuh kabel ekstensi ketika melayani beban di atas 1.000 W dan batasi daya total di bawah rating terendah sepanjang jalur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai sakelar single/staircase diambil kasus yang memuat sakelar single/staircase, lalu sakelar single/staircase dikerjakan mengikuti pakem sirkuit khusus untuk AC, pemanas air, dan pompa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sakelar single/staircase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sakelar single/staircase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kabel rol berlabel 16 A terulur (3.680 W) sering kali hanya mampu menanggung 1.200–1.500 W saat masih tergulung rapat karena panas tidak terbuang. Latihan 17.B: Hitung ulang besaran teknis pada skenario bahaya beban lebih kumulatif dan penggunaan kabel rol tergulung jika beban atau jumlah unit dinaikkan sebesar 35% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sakelar single/staircase. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sakelar single/staircase") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sebagai panduan edukasi bagi penghuni rumah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai sakelar single/staircase dengan pakem pisahkan grup lampu dan stop kontak sejak panel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait dengan Bab 2 tentang aturan satu tusuk kontak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rol kabel tergulung untuk mengoperasikan mesin las atau pemanas air portabel.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sakelar single/staircase</h3></summary>
-
+  <summary><h3>C. Bahaya listrik tanpa pembumian (floating ground) pada peranti logam</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas bahaya listrik tanpa pembumian (floating ground) pada peranti logam dalam konteks keselamatan listrik, bahaya panas berlebih, dan pencegahan kebakaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian bukti dan data mengenai sakelar single/staircase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sakelar single/staircase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan jalur aliran arus gangguan yang menembus tubuh manusia saat isolasi peralatan rusak dan arde tidak terpasang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai sakelar single/staircase</li>
-    <li>Pokok kegagalan model sakelar single/staircase pada subbab ini</li>
-    <li>Kerangka: ELCB/RCD memutus kebocoran arus ke tanah; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Perbandingan skenario bodi kulkas bertegangan dengan PE tersambung (RCD/MCB trip) vs tanpa PE (bodi diam-diam menyengat). Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sakelar single/staircase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Arus kejut I_b = U_sentuh / (R_tubuh + R_lantai).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan setiap stopkontak 2P+E benar-benar tersambung kabel kuning-hijau hingga ke terminal PE panel dan elektroda tanah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai sakelar single/staircase yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem beban berkesinambungan dibatasi 80% rating MCB diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika bodi logam mesin cuci terhubung fase tanpa arde dan seseorang berdiri di lantai lembap (R_total = 1.500 Ω), arus kejutnya mencapai 230 / 1.500 = 153 mA. Latihan 17.C: Hitung ulang besaran teknis pada skenario bahaya listrik tanpa pembumian (floating ground) pada peranti logam jika beban atau jumlah unit dinaikkan sebesar 40% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sakelar single/staircase. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sakelar single/staircase") dan subbab berikutnya ("Pertanyaan terbuka terkait sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada kesadaran keselamatan rumah tangga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjang uji kontinuitas PE di Bab 4 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan terminal arde (PE) langsung ke terminal netral (N) di dalam stopkontak (bootleg ground berbahaya).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sakelar single/staircase</h3></summary>
-
+  <summary><h3>D. Tanda peringatan dini gangguan listrik pada aksesori dinding</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tanda peringatan dini gangguan listrik pada aksesori dinding dalam konteks keselamatan listrik, bahaya panas berlebih, dan pencegahan kebakaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian bukti dan data mengenai sakelar single/staircase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sakelar single/staircase dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengenali gejala visual, suara, dan bau sebelum kerusakan berubah menjadi kebakaran rumah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sakelar single/staircase dalam bukti dan data mengenai sakelar single/staircase</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bunyi mendesis/berderak di sakelar, lampu berkedip saat peralatan besar dinyalakan, warna plastik menguning/gosong, steker terasa sangat panas. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sakelar single/staircase dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (sakelar single/staircase) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai sakelar single/staircase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Daftar gejala inspeksi indra (lihat, dengar, cium, ukur suhu).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sakelar single/staircase bertumpu pada pakem kelompok ini: beban berkesinambungan dibatasi 80% rating MCB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sakelar single/staircase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Segera matikan MCB grup terkait bila menemukan bunyi desis, bau hangus, atau lelehan ringan pada stopkontak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai sakelar single/staircase diambil kasus yang memuat sakelar single/staircase, lalu sakelar single/staircase dikerjakan mengikuti pakem ELCB/RCD memutus kebocoran arus ke tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sakelar single/staircase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sakelar single/staircase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Permukaan luar stopkontak normal umumnya di bawah 40 °C; bila terasa di atas 60 °C (sakit disentuh terus) menandakan sambungan bermasalah atau overload. Latihan 17.D: Hitung ulang besaran teknis pada skenario tanda peringatan dini gangguan listrik pada aksesori dinding jika beban atau jumlah unit dinaikkan sebesar 19% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai sakelar single/staircase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sakelar single/staircase") dan subbab berikutnya ("Sintesis sementara mengenai sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tindakan darurat sementara sebelum teknisi memeriksa secara menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sakelar single/staircase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai sakelar single/staircase dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berlanjut ke troubleshooting di Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan stopkontak yang sudah mengeluarkan bau gosong asalkan alat masih menyala.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai sakelar single/staircase</h3></summary>
-
+  <summary><h3>E. Prosedur isolasi aman (Lockout/Tagout sederhana rumah tangga)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas prosedur isolasi aman (lockout/tagout sederhana rumah tangga) dalam konteks keselamatan listrik, bahaya panas berlebih, dan pencegahan kebakaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sakelar single/staircase secara tepat dalam rangkaian bukti dan data mengenai sakelar single/staircase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sakelar single/staircase — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan sumber listrik tidak dinyalakan kembali secara tidak sengaja oleh anggota keluarga selama perbaikan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sakelar single/staircase dalam bukti dan data mengenai sakelar single/staircase</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; dimensi hitung terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Mematikan MCB grup terkait, memasang penanda/selotip larangan naik, dan memverifikasi nol tegangan dengan tespen/multimeter. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sakelar single/staircase, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: sirkuit khusus untuk AC, pemanas air, dan pompa. Pembaca dikenalkan pada kosakata pokoknya — sakelar single/staircase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai sakelar single/staircase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prinsip 3 langkah: Matikan (Isolate) — Kunci/Tandai (Lock/Tag) — Pastikan Nol Tegangan (Test).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sakelar single/staircase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sakelar single/staircase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji alat ukur Anda pada sumber hidup dulu (prove), ukur titik kerja (dead), lalu uji ulang alat ukur (re-prove) sebelum menyentuh kabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai sakelar single/staircase yang memuat sakelar single/staircase: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada sakelar single/staircase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sakelar single/staircase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sakelar single/staircase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dalam perbaikan 1 stopkontak kamar tidur, memutus MCB grup 2 dan memasang label kertas peringatan mencegah penghuni lain menghidupkannya saat tidak terlihat. Latihan 17.E: Hitung ulang besaran teknis pada skenario prosedur isolasi aman (lockout/tagout sederhana rumah tangga) jika beban atau jumlah unit dinaikkan sebesar 24% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai sakelar single/staircase. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sakelar single/staircase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Adaptasi praktis LOTO untuk skala hunian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sakelar single/staircase" sebagai bekal masuk; tanpa bekal itu, sakelar single/staircase kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai sakelar single/staircase untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang stopkontak 2P+E 16A". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem beban berkesinambungan dibatasi 80% rating MCB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Wajib diterapkan saat penggantian maupun inspeksi Bab 18 dan Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mematikan sakelar lampu saat akan mengganti fitting tanpa menurunkan MCB.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang stopkontak 2P+E 16A</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui mekanisme stopkontak 2P+E 16A langkah demi langkah; Batas keabsahan dan kegagalan model stopkontak 2P+E 16A; Salah tafsir yang lazim mengenai stopkontak 2P+E 16A; Pertanyaan terbuka terkait stopkontak 2P+E 16A. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang stopkontak 2P+E 16A sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Inspeksi visual, pengujian listrik, dan serah terima (commissioning)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merinci checklist pemeriksaan wajib sesuai PUIL 2011 sebelum instalasi stopkontak, sakelar, dan lampu dinyatakan aman dan siap digunakan.</p>
   <details>
-  <summary><h3>A. Mekanisme stopkontak 2P+E 16A langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Checklist inspeksi visual tanpa tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas checklist inspeksi visual tanpa tegangan dalam konteks inspeksi visual, pengujian listrik, dan serah terima (commissioning).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memverifikasi kepatuhan fisik pemasangan terhadap aturan PUIL 2011 sebelum menyalakan listrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme stopkontak 2P+E 16A langkah demi langkah dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pemeriksaan tanda SNI, ketinggian pemasangan, kode warna kabel, polaritas visual, penutup T-doos, dan kekencangan fisik kotak. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pemeriksaan visual wajib dilakukan lebih dahulu sebelum uji elektris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Telusuri satu per satu setiap ruangan dengan lembar ceklis dan tandai ketidaksesuaian agar segera diperbaiki.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dalam audit instalasi rumah tipe 70 (36 titik total), ditemukan 2 stopkontak di ketinggian 0,40 m belum bertutup shutter sehingga dicatat untuk diganti sebelum penyalaan. Latihan 18.A: Hitung ulang besaran teknis pada skenario checklist inspeksi visual tanpa tegangan jika beban atau jumlah unit dinaikkan sebesar 37% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan aksesori titik akhir rumah tinggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, stopkontak 2P+E 16A meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan aturan Bab 1–17 dalam satu daftar cek.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada stopkontak 2P+E 16A ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (beban berkesinambungan dibatasi 80% rating MCB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung menaikkan semua MCB setelah pemasangan selesai tanpa inspeksi visual.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>B. Pengujian tahanan isolasi (megger test) jalur lampu dan stopkontak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengujian tahanan isolasi (megger test) jalur lampu dan stopkontak dalam konteks inspeksi visual, pengujian listrik, dan serah terima (commissioning).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil stopkontak 2P+E 16A dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan tidak ada isolasi kabel yang tergores atau terjepit di dalam pipa dan T-doos.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Pokok kegagalan model stopkontak 2P+E 16A pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uji dengan insulation tester 500 V DC antara L–N, L–PE, dan N–PE; nilai minimum PUIL 2011 untuk sistem 230/400 V ≥ 1 MΩ (umumnya lebih dari  50 MΩ baru). Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — arus = daya/tegangan pada 220 V satu fasa. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>R_insulasi ≥ 1,0 MΩ (batas lulus standar tegangan uji 500 V DC).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lepas semua lampu dan cabut seluruh alat dari stopkontak, posisikan sakelar ON, matikan MCB utama, lalu ukur tahanan isolasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Hasil uji megger jalur stopkontak ruang keluarga menunjukkan 120 MΩ (L–N), 145 MΩ (L–PE), dan 110 MΩ (N–PE) sehingga dinyatakan lulus jauh di atas 1 MΩ. Latihan 18.B: Hitung ulang besaran teknis pada skenario pengujian tahanan isolasi (megger test) jalur lampu dan stopkontak jika beban atau jumlah unit dinaikkan sebesar 16% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Mekanisme stopkontak 2P+E 16A langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Peralatan elektronik sensitif (charger, LED, dimmer) wajib dilepas agar tidak rusak tegangan uji 500 V DC.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme stopkontak 2P+E 16A langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang stopkontak 2P+E 16A dengan pakem ELCB/RCD memutus kebocoran arus ke tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai stopkontak 2P+E 16A</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai stopkontak 2P+E 16A dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; kerangka kerja terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: beban berkesinambungan dibatasi 80% rating MCB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model stopkontak 2P+E 16A") dan subbab berikutnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Menjamin tidak ada bahaya hubung singkat tersembunyi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada stopkontak 2P+E 16A rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem beban berkesinambungan dibatasi 80% rating MCB, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menguji megger 500 V saat lampu LED masih terpasang di fitting sehingga merusak driver.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>C. Pengujian polaritas stopkontak, sakelar, dan fitting lampu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengujian polaritas stopkontak, sakelar, dan fitting lampu dalam konteks inspeksi visual, pengujian listrik, dan serah terima (commissioning).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Pada akhir subbab, pembaca sanggup membedakan stopkontak 2P+E 16A dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A.</p>
-
+  <p>Memastikan fase hanya berada di pin yang benar pada 100% titik pemakaian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait stopkontak 2P+E 16A dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Verifikasi soket tester 3 lampu (wiring OK, open ground, reversed polarity); verifikasi pin tengah fitting = L. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: stopkontak 2P+E 16A dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — pisahkan grup lampu dan stop kontak sejak panel. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Polarity OK: L-N = 230 V ±10%, L-PE ≈ 230 V, N-PE ≈ 0–2 V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada stopkontak 2P+E 16A bertumpu pada pakem kelompok ini: ELCB/RCD memutus kebocoran arus ke tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal stopkontak 2P+E 16A dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Colokkan socket tester di setiap stopkontak dan uji tiap sakelar lampu apakah benar memutus fase pada kontak tengah fitting.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang stopkontak 2P+E 16A diambil kasus yang memuat stopkontak 2P+E 16A, lalu stopkontak 2P+E 16A dikerjakan mengikuti pakem arus = daya/tegangan pada 220 V satu fasa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data stopkontak 2P+E 16A dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga stopkontak 2P+E 16A harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dari pengujian 14 titik stopkontak, 13 titik membaca 'Correct' dan 1 titik terbaca 'Open Ground'; pelacakan segera menemukan kabel PE lepas di T-doos terdekat. Latihan 18.C: Hitung ulang besaran teknis pada skenario pengujian polaritas stopkontak, sakelar, dan fitting lampu jika beban atau jumlah unit dinaikkan sebesar 21% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang stopkontak 2P+E 16A dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai stopkontak 2P+E 16A") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lakukan uji setelah tegangan suplai dinyatakan aman oleh uji megger.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang stopkontak 2P+E 16A dengan pakem beban berkesinambungan dibatasi 80% rating MCB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai stopkontak 2P+E 16A — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan stopkontak 2P+E 16A dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: sirkuit khusus untuk AC, pemanas air, dan pompa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — stopkontak 2P+E 16A — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait stopkontak 2P+E 16A") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem beban berkesinambungan dibatasi 80% rating MCB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Mengonfirmasi kepatuhan Bab 4 dan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada stopkontak 2P+E 16A rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ELCB/RCD memutus kebocoran arus ke tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menguji satu stopkontak perwakilan di ruang tamu dan menganggap titik lainnya pasti benar.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>D. Uji kontinuitas arde dan uji trip tombol RCD 30 mA</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas uji kontinuitas arde dan uji trip tombol rcd 30 ma dalam konteks inspeksi visual, pengujian listrik, dan serah terima (commissioning).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok stopkontak 2P+E 16A tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memverifikasi sistem proteksi sentuh tidak langsung bekerja saat terjadi gangguan simulasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; dimensi hitung terkait: pisahkan grup lampu dan stop kontak sejak panel</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pengukuran R_PE dari PHB ke klip Schuko terjauh; penekanan tombol 'T' RCD dan uji instrumen arus bocor bila tersedia. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti stopkontak 2P+E 16A sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Unsur istilah yang menyusunnya (stopkontak 2P+E 16A) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang stopkontak 2P+E 16A umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>RCD harus trip dalam waktu ≤ 300 ms pada arus uji I_Δn = 30 mA.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur stopkontak 2P+E 16A diringkas oleh pakem kelompok berikut: ELCB/RCD memutus kebocoran arus ke tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi stopkontak 2P+E 16A pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Catat resistansi kontinuitas PE tiap stopkontak dan pastikan tombol T pada RCD langsung memutuskan suplai dengan tegas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus stopkontak 2P+E 16A dari awal sampai akhir: rumusan soal, penerapan pakem arus = daya/tegangan pada 220 V satu fasa pada stopkontak 2P+E 16A, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data stopkontak 2P+E 16A yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang stopkontak 2P+E 16A dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Uji instrumen RCD pada stopkontak dapur menunjukkan trip pada arus 24 mA dalam waktu 28 ms (lulus standar). Latihan 18.D: Hitung ulang besaran teknis pada skenario uji kontinuitas arde dan uji trip tombol rcd 30 ma jika beban atau jumlah unit dinaikkan sebesar 26% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A") dan subbab berikutnya ("Sintesis sementara mengenai stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan uji tahanan pembumian tanah elektroda eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai stopkontak 2P+E 16A", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem pisahkan grup lampu dan stop kontak sejak panel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil stopkontak 2P+E 16A sebagai bahan mentahnya.</p>
-
+  <p>Menjamin keselamatan Bab 15 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewati uji RCD saat serah terima karena mengira unit baru pabrik pasti berfungsi.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai stopkontak 2P+E 16A</h3></summary>
-
+  <summary><h3>E. Uji fungsi menyeluruh dan penyusunan berita acara serah terima</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas uji fungsi menyeluruh dan penyusunan berita acara serah terima dalam konteks inspeksi visual, pengujian listrik, dan serah terima (commissioning).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan stopkontak 2P+E 16A secara tepat dalam rangkaian salah tafsir yang lazim tentang stopkontak 2P+E 16A. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil stopkontak 2P+E 16A dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menutup proyek pemasangan dengan dokumentasi terukur dan pengujian nyata seluruh sakelar/lampu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai stopkontak 2P+E 16A dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A</li>
-    <li>Kerangka: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Penyalaan bertahap tiap MCB, pengujian sakelar tunggal/seri/tukar/silang, pengukuran tegangan akhir saat berbeban. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah stopkontak 2P+E 16A, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: arus = daya/tegangan pada 220 V satu fasa. Pembaca dikenalkan pada kosakata pokoknya — stopkontak 2P+E 16A — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang stopkontak 2P+E 16A, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Format BA memuat daftar ruangan, jumlah titik, hasil uji megger, polaritas, R_PE, dan tanggal uji.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks stopkontak 2P+E 16A.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada stopkontak 2P+E 16A, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Simpan salinan berita acara bersama denah akhir di dekat PHB untuk memudahkan pemeliharaan jangka panjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang stopkontak 2P+E 16A yang memuat stopkontak 2P+E 16A: diketahui dan ditanyakan ditulis lebih dulu, pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA diterapkan pada stopkontak 2P+E 16A baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada stopkontak 2P+E 16A diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada stopkontak 2P+E 16A, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Setelah beban simulasi lampu 100% menyala (total 260 W), tegangan di ujung terjauh terukur 227,5 V dibanding 228,8 V di PHB (jatuh tegangan 1,3 V atau 0,57%). Latihan 18.E: Hitung ulang besaran teknis pada skenario uji fungsi menyeluruh dan penyusunan berita acara serah terima jika beban atau jumlah unit dinaikkan sebesar 31% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang stopkontak 2P+E 16A. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Prosedur akhir instalasi rumah tinggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam stopkontak 2P+E 16A" sebagai bekal masuk; tanpa bekal itu, stopkontak 2P+E 16A kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang stopkontak 2P+E 16A untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung dengan Bab 19 (dokumentasi dan RAB).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan instalasi tanpa berkas catatan ukuran kabel dan peta grup MCB.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Instalasi Listrik Rumah dan Gedung). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 19: Estimasi kebutuhan material (BoQ), RAB, dan dokumen as-built</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membantu menghitung volume stopkontak, sakelar, fitting, kabel, konduit, serta menyusun anggaran yang realistis tanpa salah beli.</p>
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menyusun daftar kebutuhan titik (take-off) dari denah instalasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menyusun daftar kebutuhan titik (take-off) dari denah instalasi dalam konteks estimasi kebutuhan material (boq), rab, dan dokumen as-built.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung jumlah eksak stopkontak, sakelar tunggal/seri/tukar/silang, dan fitting per ruangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Rekapitulasi berbasis tabel ruangan agar tidak ada titik yang terlewat atau terhitung ganda. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Total titik = penjumlahan titik lampu + stopkontak + sakelar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung satu ruangan sampai tuntas lalu beri tanda centang berwarna pada denah sebelum pindah ke ruangan berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem beban berkesinambungan dibatasi 80% rating MCB pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Rekap rumah 1 lantai tipe 60 menghasilkan: 14 fitting E27, 4 fitting E14, 4 sakelar tunggal, 3 sakelar seri, 2 sakelar tukar, dan 12 stopkontak 2P+E 16 A. Latihan 19.A: Hitung ulang besaran teknis pada skenario menyusun daftar kebutuhan titik (take-off) dari denah instalasi jika beban atau jumlah unit dinaikkan sebesar 18% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada material titik akhir.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem ELCB/RCD memutus kebocoran arus ke tanah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; dimensi hitung terkait: ELCB/RCD memutus kebocoran arus ke tanah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem beban berkesinambungan dibatasi 80% rating MCB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar perhitungan kabel dan pipa pada subbab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung sakelar tukar hanya 1 buah padahal selalu dibutuhkan sepasang (2 buah) untuk dua lokasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>B. Menghitung panjang kabel NYM/NYA, pipa konduit, dan aksesori bantu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menghitung panjang kabel nym/nya, pipa konduit, dan aksesori bantu dalam konteks estimasi kebutuhan material (boq), rab, dan dokumen as-built.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL.</p>
-
+  <p>Menambahkan faktor cadangan (waste/allowance) untuk tekukan, vertikal dinding, dan tail kotak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pisahkan grup lampu dan stop kontak sejak panel; kerangka kerja terkait: arus = daya/tegangan pada 220 V satu fasa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pipa konduit per batang (umumnya 2,9–3,0 m), kabel per rol (50/100 m), klem, inbow doos, T-doos, dan konektor. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kebutuhan beli = (panjang denah + jalur vertikal) × 1,10 sampai 1,15.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pisahkan pembelian kabel berdasarkan ukuran dan warna (biru, kuning-hijau, hitam/cokelat) agar mudah dibedakan di lapangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem beban berkesinambungan dibatasi 80% rating MCB pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika jalur horizontal 80 m dan total vertikal naik-turun 35 m, panjang dasar adalah 115 m; ditambah allowance 12% menjadi 128,8 m sehingga dibeli 2 rol @100 m atau 1 rol + potongan. Latihan 19.B: Hitung ulang besaran teknis pada skenario menghitung panjang kabel nym/nya, pipa konduit, dan aksesori bantu jika beban atau jumlah unit dinaikkan sebesar 23% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi praktis skala hunian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem sirkuit khusus untuk AC, pemanas air, dan pompa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: arus = daya/tegangan pada 220 V satu fasa; kerangka kerja terkait: KHA kabel harus di atas arus beban; MCB tidak melebihi KHA</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Instalasi Listrik Rumah dan Gedung: pisahkan grup lampu dan stop kontak sejak panel. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem sirkuit khusus untuk AC, pemanas air, dan pompa pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem beban berkesinambungan dibatasi 80% rating MCB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: beban berkesinambungan dibatasi 80% rating MCB; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Instalasi Listrik Rumah dan Gedung — NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pisahkan grup lampu dan stop kontak sejak panel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ELCB/RCD memutus kebocoran arus ke tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dengan pakem KHA kabel harus di atas arus beban; MCB tidak melebihi KHA; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berkaitan dengan Bab 7 dan Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membeli kabel hanya pas dengan panjang denah datar tanpa menghitung turun ke tiap sakelar dan stopkontak.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>C. Perhitungan biaya material, jasa pemasangan, dan cadangan tak terduga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perhitungan biaya material, jasa pemasangan, dan cadangan tak terduga dalam konteks estimasi kebutuhan material (boq), rab, dan dokumen as-built.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL.</p>
-
+  <p>Menyusun struktur Rencana Anggaran Biaya (RAB) per titik atau per item lengkap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: sirkuit khusus untuk AC, pemanas air, dan pompa; dimensi hitung terkait: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Membandingkan estimasi borongan per titik vs rincian satuan material + ongkos kerja harian/borongan jasa. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Instalasi Listrik Rumah dan Gedung: NYM 1,5 mm2 untuk lampu; 2,5 mm2 untuk stop kontak. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>RAB_total = Biaya Material + Biaya Jasa + Cadangan (5–10%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pisahkan grup lampu dan stop kontak sejak panel. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Masukkan biaya material wajib SNI (sakelar, stopkontak, kabel) tanpa memangkas kualitas ke produk tiruan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem arus = daya/tegangan pada 220 V satu fasa diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Contoh simulasi: 36 titik dengan rata-rata material + jasa terukur Rp185.000/titik menghasilkan Rp6.660.000, ditambah cadangan 10% (Rp666.000) menjadi Rp7.326.000. Latihan 19.C: Hitung ulang besaran teknis pada skenario perhitungan biaya material, jasa pemasangan, dan cadangan tak terduga jika beban atau jumlah unit dinaikkan sebesar 28% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: stopkontak, Sakelar, dan Lampu: Pemasangan Sesuai PUIL dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka biaya bersifat ilustratif; harga aktual mengikuti kota dan merek SNI.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Instalasi Listrik Rumah dan Gedung. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem sirkuit khusus untuk AC, pemanas air, dan pompa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi rujukan perencanaan pengadaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih kabel dan stopkontak termurah non-SNI demi mengejar penghematan kecil yang berisiko besar.</p>
   </details>
+  <details>
+  <summary><h3>D. Menyusun catatan perbedaan material terpasang (as-built drawing)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menyusun catatan perbedaan material terpasang (as-built drawing) dalam konteks estimasi kebutuhan material (boq), rab, dan dokumen as-built.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperbarui denah jika posisi sakelar atau stopkontak bergeser saat pengerjaan konstruksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pencatatan letak aktual jalur pipa tanam di balik dinding serta penomoran grup MCB terbaru. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>As-built = gambar rekaman kondisi akhir yang benar-benar terpasang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Foto jalur pipa tanam di setiap dinding sebelum ditutup adukan semen sebagai arsip visual rumah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Arsip 12 foto jalur pipa sebelum plester memudahkan pemilik mengetahui letak pipa vertikal saat memasang rak dinding 3 tahun kemudian. Latihan 19.D: Hitung ulang besaran teknis pada skenario menyusun catatan perbedaan material terpasang (as-built drawing) jika beban atau jumlah unit dinaikkan sebesar 33% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dokumentasi sederhana namun berdampak jangka panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi berita acara Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan gambar rencana awal meski di lapangan beberapa titik telah digeser jauh.</p>
+  </details>
+  <details>
+  <summary><h3>E. Seleksi mutu produk di toko: ciri barang SNI asli vs tiruan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas seleksi mutu produk di toko: ciri barang sni asli vs tiruan dalam konteks estimasi kebutuhan material (boq), rab, dan dokumen as-built.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghindari peredaran aksesori listrik palsu yang mudah meleleh atau berbahan kuningan tipis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cek cetakan embos SNI dan nomor LSPro, bobot produk, kerapian ulir tembaga/kuningan, dan kelengkapan brosur spesifikasi. Sumber: SNI 0225:2011 (PUIL 2011, Bagian 5 & Pasal 510).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pastikan label resmi 16 A 250 V~ (stopkontak) atau 10 AX 250 V~ (sakelar) tercetak permanen bukan stiker lepas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beli dari distributor resmi merek terdaftar SNI; bandingkan ketebalan pelat kontak internal jika ragu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kotak kontak asli SNI IEC 60884-1 memiliki pelat kontak tembaga/kuningan tebal yang tidak berubah bentuk setelah 10 kali uji tancap-cabut steker. Latihan 19.E: Hitung ulang besaran teknis pada skenario seleksi mutu produk di toko: ciri barang sni asli vs tiruan jika beban atau jumlah unit dinaikkan sebesar 38% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Edukasi pembelian aman konsumen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kembali menguatkan regulasi Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tergiur harga setengah pasaran tanpa memeriksa bobot, tanda SNI, dan sertifikasi.</p>
+  </details>
+</details>
 
+<details>
+<summary><h2>Bab 20: Troubleshooting gangguan umum stopkontak, sakelar, dan lampu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan panduan pelacakan sistematis atas kerusakan yang paling sering ditemui di instalasi rumah tinggal.</p>
+  <details>
+  <summary><h3>A. Stopkontak mati total padahal MCB grup dalam posisi ON</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas stopkontak mati total padahal mcb grup dalam posisi on dalam konteks troubleshooting gangguan umum stopkontak, sakelar, dan lampu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melacak titik putus jalur suplai dari PHB hingga ke terminal belakang stopkontak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemeriksaan berurutan: tegangan keluar MCB, sambungan T-doos, looping stopkontak sebelumnya, dan terminal netral/fase. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode bagi dua (half-split) mempercepat pelacakan gangguan berantai.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Matikan beban, ukur L-N pada stopkontak sebelumnya yang masih menyala, lalu buka T-doos atau stopkontak mati untuk cek kawat putus/lepas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada deretan 5 stopkontak, jika titik 1–2 hidup dan 3–5 mati, maka lokasi kerusakan hampir pasti berada di terminal keluar titik 2 atau terminal masuk titik 3. Latihan 20.A: Hitung ulang besaran teknis pada skenario stopkontak mati total padahal mcb grup dalam posisi on jika beban atau jumlah unit dinaikkan sebesar 25% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pastikan prosedur aman dan isolasi sebelum menyentuh bagian bertegangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait teknik sambungan Bab 4 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membongkar PHB padahal titik lain dalam satu MCB masih hidup normal.</p>
+  </details>
+  <details>
+  <summary><h3>B. Lampu berkedip (flicker) atau redup saat sakelar posisi ON</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas lampu berkedip (flicker) atau redup saat sakelar posisi on dalam konteks troubleshooting gangguan umum stopkontak, sakelar, dan lampu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan penyebab listrik (kontak kendor/tegangan jatuh) dari penyebab komponen lampu (driver LED rusak).</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji silang dengan bohlam baru yang sehat; pemeriksaan pin tengah fitting teroksidasi atau kontak sakelar mulai gosong. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kedip pada banyak lampu sekaligus cenderung masalah sambungan netral/grup; kedip 1 titik cenderung fitting/bohlam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ganti sementara bohlam yang berkedip ke fitting lain yang normal untuk mengisolasi apakah masalah di bohlam atau di instalasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila tegangan terukur di terminal fitting goyang antara 185–228 V saat lampu berkedip, artinya terdapat kontak longgar di sakelar atau sambungan T-doos. Latihan 20.B: Hitung ulang besaran teknis pada skenario lampu berkedip (flicker) atau redup saat sakelar posisi on jika beban atau jumlah unit dinaikkan sebesar 30% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kedipan akibat dimmer elektronik tidak kompatibel.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berkaitan dengan Bab 8 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berulang kali membeli bohlam baru padahal pin tengah fitting sudah hangus dan longgar.</p>
+  </details>
+  <details>
+  <summary><h3>C. Lampu LED tetap menyala redup (ghosting) saat sakelar OFF</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas lampu led tetap menyala redup (ghosting) saat sakelar off dalam konteks troubleshooting gangguan umum stopkontak, sakelar, dan lampu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengatasi fenomena cahaya samar yang sering terjadi pada instalasi lampu LED sensitif.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penyebab utama: sakelar memutus netral (bukan fase), induksi kapasitif kabel panjang paralel (terutama staircase), atau lampu neon indikator sakelar. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arus bocor sangat kecil (&lt; 1 mA) mampu mengisi kapasitor driver LED hingga berkedip samar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan sakelar benar memutus fase (L); jika kabel traveler sangat panjang menyebabkan induksi, pertimbangkan pemasangan kapasitor snubber resmi sesuai standar atau ganti tipe sakelar tanpa lampu indikator seri.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada rangkaian sakelar yang tidak sengaja memutus netral, bohlam LED 9 W masih menerima potensial fase terus-menerus sehingga berpotensi menyala redup di ruangan gelap. Latihan 20.C: Hitung ulang besaran teknis pada skenario lampu led tetap menyala redup (ghosting) saat sakelar off jika beban atau jumlah unit dinaikkan sebesar 35% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada bohlam LED tertentu; bukan kerusakan fatal selama polaritas sudah diperbaiki.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait Bab 1 (pemutusan fase) dan Bab 7 (staircase).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ghosting sebagai hal mistis tanpa mengecek polaritas sakelar.</p>
+  </details>
+  <details>
+  <summary><h3>D. RCD/ELCB trip seketika saat lampu atau stopkontak tertentu diaktifkan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas rcd/elcb trip seketika saat lampu atau stopkontak tertentu diaktifkan dalam konteks troubleshooting gangguan umum stopkontak, sakelar, dan lampu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menemukan adanya arus bocor ke tanah atau kabel netral yang terhubung ke grup berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan beban satu per satu, pemeriksaan kelembapan di lampu luar/kamar mandi, dan verifikasi netral tidak tertukar antar-RCD. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bocor tanah &gt; 15–30 mA menyebabkan trip seketika.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Matikan seluruh sakelar lampu dan cabut semua steker pada grup RCD tersebut, naikkan RCD, lalu aktifkan satu per satu hingga titik penyebab ditemukan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika RCD trip tepat saat sakelar lampu teras dinyalakan usai hujan deras, kemungkinan besar air masuk ke rumah lampu luar dan menjembatani fase ke bodi logam/arde. Latihan 20.D: Hitung ulang besaran teknis pada skenario rcd/elcb trip seketika saat lampu atau stopkontak tertentu diaktifkan jika beban atau jumlah unit dinaikkan sebesar 40% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jangan pernah mem-bypass RCD sebagai 'solusi'.</p>
+  <h4>Keterkaitan</h4>
+  <p>Selaras dengan Bab 15 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menahan tuas RCD agar tetap ON secara paksa saat terjadi gangguan bocor tanah.</p>
+  </details>
+  <details>
+  <summary><h3>E. Sakelar tukar tidak sinkron atau lampu hanya menyala di satu kombinasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas sakelar tukar tidak sinkron atau lampu hanya menyala di satu kombinasi dalam konteks troubleshooting gangguan umum stopkontak, sakelar, dan lampu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperbaiki kesalahan posisi kabel COM vs L1/L2 saat pemasangan atau penggantian sakelar tukar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Identifikasi kabel sumber/beban (COM) dengan multimeter kontinuitas tanpa tegangan; penataan ulang terminal traveler. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap sakelar tukar harus menaruh COM tepat pada pin umum (L/C).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Matikan MCB, lepas kedua sakelar tukar, cari dua urat kabel yang terhubung ujung ke ujung (traveler) memakai ohmmeter, lalu pasang ke L1 dan L2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika sakelar 1 menukar kabel COM dan L1 secara tidak sengaja, lampu hanya menyala saat sakelar 2 berada di posisi tertentu dan mati permanen di posisi sebaliknya. Latihan 20.E: Hitung ulang besaran teknis pada skenario sakelar tukar tidak sinkron atau lampu hanya menyala di satu kombinasi jika beban atau jumlah unit dinaikkan sebesar 19% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lakukan uji kontinuitas hanya dalam kondisi instalasi padam total.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan ulang Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kabel traveler sembarangan sampai harus menebak-nebak kombinasi tombol.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 21: Pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum jadwal inspeksi rutin penghuni, strategi aman meremajakan rumah berusia lebih dari 15 tahun, serta audit kesiapan akhir.</p>
+  <details>
+  <summary><h3>A. Jadwal pemeliharaan berkala aksesori rumah tinggal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas jadwal pemeliharaan berkala aksesori rumah tinggal dalam konteks pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun kebiasaan pemeriksaan sederhana agar keandalan dan keselamatan terjaga bertahun-tahun.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji tombol T RCD bulanan/3 bulanan, pemeriksaan visual stopkontak panas/gosong tahunan, dan pengecekan kekencangan ulang berkala. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Frekuensi inspeksi menyeluruh oleh teknisi listrik disarankan setiap 5–10 tahun.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat tanggal uji tombol RCD dan pembersihan debu pada pintu dalam PHB sebagai pengingat rutin.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menekan tombol T pada RCD setiap 3 bulan sekali (4 kali setahun) hanya memerlukan waktu 10 detik namun memastikan pegas mekanis tidak macet akibat debu. Latihan 21.A: Hitung ulang besaran teknis pada skenario jadwal pemeliharaan berkala aksesori rumah tinggal jika beban atau jumlah unit dinaikkan sebesar 32% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk rumah tinggal berpenghuni.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus operasional setelah commissioning Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak pernah menyentuh atau menguji panel listrik selama 15 tahun sampai terjadi kegagalan.</p>
+  </details>
+  <details>
+  <summary><h3>B. Tanda instalasi rumah lama yang wajib diremajakan (rewiring)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tanda instalasi rumah lama yang wajib diremajakan (rewiring) dalam konteks pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi instalasi tua yang sudah tidak mampu memenuhi kebutuhan daya dan standar modern.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kabel isolasi getas/retak, stopkontak 2 lubang tanpa arde (non-2P+E), tidak adanya RCD, atau kerap tripping saat beban normal. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Umur pakai ekonomis isolasi kabel PVC rumah tangga umumnya berkisar 20–30 tahun tergantung suhu kerja.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prioritaskan penggantian jalur stopkontak dapur dan kamar mandi ke kabel 2,5 mm² lengkap dengan arde dan RCD terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah rumah tahun 1995 yang hanya memiliki 1 grup MCB 10 A tanpa arde kini menanggung tambahan beban modern 2.800 W (12,17 A) sehingga sangat mendesak untuk diremajakan. Latihan 21.B: Hitung ulang besaran teknis pada skenario tanda instalasi rumah lama yang wajib diremajakan (rewiring) jika beban atau jumlah unit dinaikkan sebesar 37% (atau menjadi 5 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Evaluasi dilakukan bertahap atau menyeluruh sesuai kondisi dinding.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kembali merujuk standar Bab 1–4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengganti tampilan pelat stopkontak luar menjadi 2P+E tanpa menarik kabel arde baru di dalamnya.</p>
+  </details>
+  <details>
+  <summary><h3>C. Prosedur aman retrofit stopkontak 2 lubang lama ke 2P+E</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas prosedur aman retrofit stopkontak 2 lubang lama ke 2p+e dalam konteks pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melakukan peningkatan keselamatan ke stopkontak arde tanpa merusak struktur ruangan secara berlebihan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penambahan jalur kabel kuning-hijau dalam pipa konduit (jika masih muat ≤ 40%) dan koneksi ke elektroda pembumian baru di PHB. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat utama: jalur PE harus menerus utuh ke sistem pembumian utama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek ruang kosong pipa konduit eksisting dengan fish tape; jika pipa tersumbat, gunakan trunking PVC permukaan yang rapi untuk menarik kabel PE tambahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika pipa 20 mm lama berisi 2 urat NYA 2,5 mm² (fill factor 9,5%), masih sangat lega menambah 1 urat kabel PE 2,5 mm² (fill factor naik menjadi 14,3%). Latihan 21.C: Hitung ulang besaran teknis pada skenario prosedur aman retrofit stopkontak 2 lubang lama ke 2p+e jika beban atau jumlah unit dinaikkan sebesar 16% (atau menjadi 2 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak diizinkan melakukan jumper lokal N ke PE.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 4 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung terminal arde ke besi paku dinding biasa yang tidak memiliki koneksi grounding nyata.</p>
+  </details>
+  <details>
+  <summary><h3>D. Transisi pengetahuan dari instalasi mekanis menuju kesiapan smart home</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas transisi pengetahuan dari instalasi mekanis menuju kesiapan smart home dalam konteks pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyiapkan ruang fisik (kedalaman inbow doos dan ketersediaan kabel netral) bila pemilik kelak ingin meningkatkan instalasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Memilih inbow doos yang cukup dalam (≥ 50 mm) serta menarik kabel netral ke kotak sakelar sebagai kesiapan masa depan tanpa membahas smart switch. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas buku ini berhenti pada kesiapan fisik konduit/netral; pemasangan smart switch dibahas lengkap di Buku 15.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat merenovasi total, gunakan inbow doos dalam 50 mm agar nanti bila diperlukan penambahan modul tidak perlu membobok ulang tembok.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Penambahan 1 urat kabel netral biru 1,5 mm² di dalam pipa sakelar tunggal hanya menambah sekitar 7 mm² luas penampang kabel dan siap digunakan di masa depan. Latihan 21.D: Hitung ulang besaran teknis pada skenario transisi pengetahuan dari instalasi mekanis menuju kesiapan smart home jika beban atau jumlah unit dinaikkan sebesar 21% (atau menjadi 4 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konfigurasi jaringan, protokol nirkabel, atau pemrograman smart switch (Buku 15).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pembaca ke Buku 15 dalam rumpun yang sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membongkar batas cakupan dengan menambahkan tutorial instalasi smart switch di buku dasar PUIL.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar cek kepatuhan akhir PUIL 2011 sebelum rumah dihuni</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas daftar cek kepatuhan akhir puil 2011 sebelum rumah dihuni dalam konteks pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum syarat mutlak lulus audit keamanan seluruh stopkontak, sakelar, dan fitting lampu.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kepatuhan SNI produk, ketinggian 1,25 m/tutup shutter, pemisahan fase-netral-arde, uji isolasi ≥ 1 MΩ, RCD 30 mA aktif, serta arsip denah. Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>100% titik harus lulus uji polaritas, arde, dan mekanis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan tinjauan final bersama pemilik rumah sambil mempraktikkan cara mematikan MCB saat darurat dan menguji tombol RCD.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari total 111 standar pemeriksaan dan poin teknis buku ini, satu saja pelanggaran kritis (misalnya ulir luar fitting bertegangan fase) wajib ditunda serah terimanya hingga tuntas. Latihan 21.E: Hitung ulang besaran teknis pada skenario daftar cek kepatuhan akhir puil 2011 sebelum rumah dihuni jika beban atau jumlah unit dinaikkan sebesar 26% (atau menjadi 6 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup komprehensif untuk seluruh rangkaian Buku 09.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup perjalanan dari Bab 1 hingga Bab 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meluluskan serah terima proyek hanya berdasarkan lampu yang menyala terang.</p>
+  </details>
+  <details>
+  <summary><h3>F. Indeks cepat rujukan standar dan nilai kunci PUIL 2011</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas indeks cepat rujukan standar dan nilai kunci puil 2011 dalam konteks pemeliharaan berkala, peremajaan instalasi lama, dan ringkasan kepatuhan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyediakan lembar ringkasan praktis angka dan rujukan standar utama bagi teknisi lapangan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Stopkontak 2P+E 16 A 250 V (SNI IEC 60884-1:2014), sakelar 10 AX (SNI IEC 60669-1:2013), fitting E27/E14 (IEC 60238), tinggi 1,25 m (Pasal 510.4.4). Sumber: SNI 0225:2011 (PUIL 2011) & Panduan Ditjen Gatrik ESDM.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ringkasan penampang: lampu 1,5 mm² (MCB 6–10 A), stopkontak 2,5 mm² (MCB 16 A), RCD 30 mA.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cetak satu halaman ringkasan nilai kunci ini dan laminating untuk ditempel di dekat lemari peralatan atau PHB rumah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dengan mengacu lembar kunci, verifikasi cepat satu kamar (1,5 mm² lampu, 2,5 mm² stopkontak, 1,25 m tinggi, 230 V polaritas benar, R_insulasi ≥ 1 MΩ) selesai dalam 5 menit. Latihan 21.F: Hitung ulang besaran teknis pada skenario indeks cepat rujukan standar dan nilai kunci puil 2011 jika beban atau jumlah unit dinaikkan sebesar 31% (atau menjadi 3 kelompok terpisah), lalu tentukan apakah komponen pengaman masih berada dalam batas aman PUIL 2011.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan sintesis rujukan praktis dari standar resmi yang tercantum di awal dokumen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Rujukan kilat harian bagi teknisi maupun pembaca.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan hafalan angka lama PUIL 2000 tanpa mencocokkan pembaruan standar produk Permen ESDM 7/2021.</p>
+  </details>
 </details>
