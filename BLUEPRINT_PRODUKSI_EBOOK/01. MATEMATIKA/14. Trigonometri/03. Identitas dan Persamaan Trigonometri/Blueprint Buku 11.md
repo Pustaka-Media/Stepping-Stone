@@ -205,7 +205,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mula-mula evaluasi sudut 45° beserta 30°, lalu masukkan ke identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), dan pastikan kewajaran di 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(45°+30°) = (0,7071)(0,8660) + (0,7071)(0,5000) ≈ 0,9659, cocok dengan sin 75° ≈ 0,9659. Latihan: hitung nilai cos(45°+30°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 75°. Jawab latihan: cos 75° ≈ 0,2588.</p>
+  <p>Contoh: sin(45°+30°) = (√2/2)(√3/2) + (√2/2)(1/2) = (√6+√2)/4 ≈ 0,9659. Latihan: bandingkan hasil eksak ini terhadap pembagian (2,4495+1,4142)/4. Jawab latihan: ≈ 0,9659 (cocok empat desimal).</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 2B dibatasi khusus pada perhitungan nilai eksak sinus 75° memakai sudut istimewa kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -335,7 +335,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kerja: kumpulkan data sudut 45° maupun 30°, hitung identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), kemudian uji tanda sudut 15° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(45°−30°) = (0,7071)(0,8660) − (0,7071)(0,5000) ≈ 0,2588, cocok dengan sin 15° ≈ 0,2588. Latihan: tentukan nilai sin(30°−45°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(-15°) ≈ -0,2588.</p>
+  <p>Contoh: sin(45°−30°) = (√2/2)(√3/2) − (√2/2)(1/2) = (√6−√2)/4 ≈ 0,2588. Latihan: cek bentuk desimal dari (2,4495−1,4142)/4. Jawab latihan: ≈ 0,2588 (positif di kuadran I).</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 3B dibatasi khusus pada penentuan bentuk akar eksak sinus 15° menggunakan dua sudut istimewa kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -385,7 +385,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mula-mula evaluasi sudut 35° beserta 70°, lalu masukkan ke identitas sinus selisih (sin(α−β) = sin α cos β − cos α sin β), dan pastikan kewajaran di -35° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(35°−70°) = (0,5736)(0,3420) − (0,8192)(0,9397) ≈ -0,5736, cocok dengan sin -35° ≈ -0,5736. Latihan: tentukan nilai sin(70°−35°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(35°) ≈ 0,5736.</p>
+  <p>Contoh: sin(35°−70°) = (0,5736)(0,3420) − (0,8192)(0,9397) ≈ -0,5736, cocok dengan sin(−35°) ≈ -0,5736. Latihan: tentukan nilai sin(70°−35°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(35°) ≈ 0,5736.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 3D dibatasi khusus pada uji perubahan tanda ketika urutan kedua sudut pada sinus selisih dibalik; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -435,7 +435,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pertama siapkan rasio sudut 24° serta 66°. Kedua substitusikan sin(α−β) = sin α cos β − cos α sin β (identitas sinus selisih). Ketiga cocokkan tanda kuadran -42° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(24°−66°) = (0,4067)(0,4067) − (0,9135)(0,9135) ≈ -0,6691, cocok dengan sin -42° ≈ -0,6691. Latihan: tentukan nilai sin(66°−24°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(42°) ≈ 0,6691.</p>
+  <p>Contoh: sin(24°−66°) = (0,4067)(0,4067) − (0,9135)(0,9135) ≈ -0,6691, cocok dengan sin(−42°) ≈ -0,6691. Latihan: tentukan nilai sin(66°−24°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(42°) ≈ 0,6691.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 3F dibatasi khusus pada analisis tanda sinus selisih untuk sudut negatif satu putaran awal; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -490,7 +490,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tahap awal ambil komponen 30°–45°; tahap inti operasikan identitas kosinus jumlah yakni cos(α+β) = cos α cos β − sin α sin β; tahap penutup validasi di 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(30°+45°) = (0,8660)(0,7071) − (0,5000)(0,7071) ≈ 0,2588, cocok dengan cos 75° ≈ 0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²75° + cos²75°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
+  <p>Contoh: cos(30°+45°) = (√3/2)(√2/2) − (1/2)(√2/2) = (√6−√2)/4 ≈ 0,2588. Latihan: mengapa hasil ini persis sama dengan sin 15°? Jawab latihan: karena 75° dan 15° saling berkomplemen (90°).</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 4B dibatasi khusus pada evaluasi bentuk akar eksak kosinus 75° memakai penjumlahan 30° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -515,7 +515,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pertama siapkan rasio sudut 60° serta 45°. Kedua substitusikan cos(α+β) = cos α cos β − sin α sin β (identitas kosinus jumlah). Ketiga cocokkan tanda kuadran 105° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(60°+45°) = (0,5000)(0,7071) − (0,8660)(0,7071) ≈ -0,2588, cocok dengan cos 105° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²105° + cos²105°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
+  <p>Contoh: cos(60°+45°) = (1/2)(√2/2) − (√3/2)(√2/2) = (√2−√6)/4 ≈ −0,2588 (negatif di kuadran II). Latihan: sebutkan nilai sin 105° dari bentuk akar yang sama. Jawab latihan: (√6+√2)/4 ≈ 0,9659.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 4C dibatasi khusus pada penentuan nilai eksak kosinus 105° dari jumlah sudut 60° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -645,7 +645,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mula-mula evaluasi sudut 45° beserta 30°, lalu masukkan ke identitas kosinus selisih (cos(α−β) = cos α cos β + sin α sin β), dan pastikan kewajaran di 15° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(45°−30°) = (0,7071)(0,8660) + (0,7071)(0,5000) ≈ 0,9659, cocok dengan cos 15° ≈ 0,9659. Latihan: hitung pula nilai cos(45°+30°) dengan ketelitian empat desimal. Jawab latihan: cos 75° ≈ 0,2588.</p>
+  <p>Contoh: cos(45°−30°) = (√2/2)(√3/2) + (√2/2)(1/2) = (√6+√2)/4 ≈ 0,9659. Latihan: verifikasi identitas sin²15° + cos²15° memakai bentuk akar eksak. Jawab latihan: [(8−4√3)+(8+4√3)]/16 = 16/16 = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 5C dibatasi khusus pada perhitungan eksak kosinus 15° melalui pengurangan 45° dan 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -670,7 +670,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tahap awal ambil komponen 0°–52°; tahap inti operasikan identitas kosinus selisih yakni cos(α−β) = cos α cos β + sin α sin β; tahap penutup validasi di -52° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(0°−52°) = (1,0000)(0,6157) + (0,0000)(0,7880) ≈ 0,6157, cocok dengan cos -52° ≈ 0,6157. Latihan: hitung pula nilai cos(0°+52°) dengan ketelitian empat desimal. Jawab latihan: cos 52° ≈ 0,6157.</p>
+  <p>Contoh: cos(0°−52°) = (1,0000)(0,6157) + (0,0000)(0,7880) ≈ 0,6157, cocok dengan cos(−52°) ≈ 0,6157. Latihan: hitung pula nilai cos(0°+52°) dengan ketelitian empat desimal. Jawab latihan: cos 52° ≈ 0,6157.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 5D dibatasi khusus pada penurunan sifat genap fungsi kosinus langsung dari rumus kosinus selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -720,7 +720,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung nilai fungsi dasar di 112° dan 22°. 2. Terapkan identitas kosinus selisih (cos(α−β) = cos α cos β + sin α sin β). 3. Periksa tanda akhir pada sudut 90° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(112°−22°) = (-0,3746)(0,9272) + (0,9272)(0,3746) ≈ -0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: hitung pula nilai cos(112°+22°) dengan ketelitian empat desimal. Jawab latihan: cos 134° ≈ -0,6947.</p>
+  <p>Contoh: cos(112°−22°) = (-0,3746)(0,9272) + (0,9272)(0,3746) ≈ 0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: hitung pula nilai cos(112°+22°) dengan ketelitian empat desimal. Jawab latihan: cos 134° ≈ -0,6947.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 5F dibatasi khusus pada pembacaan mundur identitas kosinus selisih untuk menyederhanakan ekspresi; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -775,7 +775,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung nilai fungsi dasar di 45° dan 30°. 2. Terapkan identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)). 3. Periksa tanda akhir pada sudut 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(45°+30°) = (1,0000 + 0,5774)/(1 − 1,0000·0,5774) ≈ 3,7321, cocok dengan tan 75° ≈ 3,7321. Latihan: tentukan nilai kebalikannya cot 75° dalam empat angka desimal. Jawab latihan: cot 75° ≈ 0,2679.</p>
+  <p>Contoh: tan(45°+30°) = (1 + 1/√3)/(1 − 1/√3) = (√3+1)/(√3−1) = [(√3+1)²]/2 = 2 + √3 ≈ 3,7321. Latihan: periksa hasil kali tan 75°·tan 15° dalam bentuk eksak. Jawab latihan: (2+√3)(2−√3) = 4−3 = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 6B dibatasi khusus pada perhitungan eksak dan rasionalisasi penyebut nilai tangen 75°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -905,7 +905,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tahap awal ambil komponen 45°–30°; tahap inti operasikan identitas tangen selisih yakni tan(α−β) = (tan α−tan β)/(1+tan α tan β); tahap penutup validasi di 15° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(45°−30°) = (1,0000 − 0,5774)/(1 + 1,0000·0,5774) ≈ 0,2679, cocok dengan tan 15° ≈ 0,2679. Latihan: hitung nilai tan(30°−45°) dan periksa sifat ganjilnya. Jawab latihan: tan(-15°) ≈ -0,2679.</p>
+  <p>Contoh: tan(45°−30°) = (1 − 1/√3)/(1 + 1/√3) = (√3−1)/(√3+1) = [(√3−1)²]/2 = 2 − √3 ≈ 0,2679. Latihan: hitung cot 15° secara eksak. Jawab latihan: 1/(2−√3) = 2 + √3 ≈ 3,7321.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 7B dibatasi khusus pada perhitungan eksak tangen 15° melalui pengurangan 45° dan 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -955,7 +955,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung nilai fungsi dasar di 29° dan 54°. 2. Terapkan identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)). 3. Periksa tanda akhir pada sudut -25° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(29°−54°) = (0,5543 − 1,3764)/(1 + 0,5543·1,3764) ≈ -0,4663, cocok dengan tan -25° ≈ -0,4663. Latihan: hitung nilai tan(54°−29°) dan periksa sifat ganjilnya. Jawab latihan: tan(25°) ≈ 0,4663.</p>
+  <p>Contoh: tan(29°−54°) = (0,5543 − 1,3764)/(1 + 0,5543·1,3764) ≈ -0,4663, cocok dengan tan(−25°) ≈ -0,4663. Latihan: hitung nilai tan(54°−29°) dan periksa sifat ganjilnya. Jawab latihan: tan(25°) ≈ 0,4663.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 7D dibatasi khusus pada pemeriksaan sifat antisimetri tangen selisih terhadap urutan kedua sudut; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -995,14 +995,14 @@
 
   <details>
   <summary><h3>A. Konstruksi dua segitiga siku-siku bersusun (α di bawah β)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab 8A membahas menyusun dua segitiga bersudut lancip saling menempel dengan sisi miring sepuluh satuan (rujukan Gelfand & Saul, 2001, Bab 5).</p>
+  <p><strong>Catatan:</strong> Subbab 8A membahas dua segitiga siku-siku bersusun saling menempel dengan hipotenusa satu satuan (r = 1) untuk sudut bawah 32° dan sudut atas 24° (rujukan Gelfand & Saul, 2001, Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Setelah mempelajari 8A, pembaca mampu memverifikasi tanda dan besaran konstruksi dua segitiga siku-siku bersusun (α di bawah β) (32°, 24°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Fokus utama: menyusun dua segitiga bersudut lancip saling menempel dengan sisi miring sepuluh satuan</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 32° dan 24° (Gelfand & Saul, 2001, Bab 5)</li>
+        <li>Fokus utama: menyusun dua segitiga bersudut lancip saling menempel dengan sisi miring satu satuan (r = 1)</li>
+    <li>Proyeksi vertikal alas cos 24° dan tinggi sin 24° terhadap sudut dasar 32° (Gelfand & Saul, 2001, Bab 5)</li>
     <li>Pencegahan kesalahan umum berupa menganggap kedua sisi tegak segitiga bertumpuk sejajar sumbu koordinat yang sama</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1081,11 +1081,11 @@
     <li>Pencegahan kesalahan umum berupa melupakan faktor setengah pada salah satu ruas persamaan luas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua sudut uji ditetapkan α=41° dan β=23° pada lingkaran satuan; syarat: segitiga dengan dua sisi apit 10 satuan.</p>
+  <p>Segitiga ABC terbagi oleh garis tinggi AD = h = 10 satuan menjadi dua segitiga siku-siku dengan sudut puncak α = 41° dan β = 23° (sisi apit r₁ = 10/cos 41° dan r₂ = 10/cos 23°).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mula-mula evaluasi sudut 41° beserta 23°, lalu masukkan ke rumus luas segitiga gabungan (L = ½·r₁·r₂·sin(α+β)), dan pastikan kewajaran di 64° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung luas total L = ½ r₁ r₂ sin(41°+23°). 2. Hitung luas dua segitiga bagian L₁ = ½(h tan 41°)h dan L₂ = ½(h tan 23°)h. 3. Samakan L = L₁ + L₂ lalu bagi kedua ruas oleh ½ r₁ r₂ untuk membuktikan sin(α+β) = sin α cos β + cos α sin β (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: L = ½·10·10·sin(41°+23°) = 50·0,8988 ≈ 44,9397 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 64° ≈ 16,1783 satuan luas.</p>
+  <p>Contoh: r₁ ≈ 13,2501, r₂ ≈ 10,8636, L₁ ≈ 43,4643, dan L₂ ≈ 21,2237, sehingga L₁ + L₂ ≈ 64,6881 satuan luas, cocok dengan L = ½ r₁ r₂ sin 64° ≈ 64,6881. Latihan: bagi L₁/(½ r₁ r₂) untuk memverifikasi suku sin 41° cos 23°. Jawab latihan: ≈ 0,6039.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 8D dibatasi khusus pada penurunan identitas sinus jumlah dengan metode kesamaan luas dua bagian; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1190,7 +1190,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pertama siapkan rasio sudut 135° serta 30°. Kedua substitusikan sin(α+β) = sin α cos β + cos α sin β (identitas sinus jumlah). Ketiga cocokkan tanda kuadran 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(135°+30°) = (0,7071)(0,8660) + (-0,7071)(0,5000) ≈ 0,2588, cocok dengan sin 165° ≈ 0,2588. Latihan: hitung nilai cos(135°+30°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 165°. Jawab latihan: cos 165° ≈ -0,9659.</p>
+  <p>Contoh: sin(135°+30°) = (√2/2)(√3/2) + (−√2/2)(1/2) = (√6−√2)/4 ≈ 0,2588 (positif di kuadran II). Latihan: hitung cos 165° dari pasangan yang sama. Jawab latihan: −(√6+√2)/4 ≈ −0,9659.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 9B dibatasi khusus pada evaluasi bentuk akar eksak sinus 165° lewat penjumlahan 135° dan 30°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1215,7 +1215,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung nilai fungsi dasar di 210° dan 45°. 2. Terapkan identitas kosinus jumlah (cos(α+β) = cos α cos β − sin α sin β). 3. Periksa tanda akhir pada sudut 255° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(210°+45°) = (-0,8660)(0,7071) − (-0,5000)(0,7071) ≈ -0,2588, cocok dengan cos 255° ≈ -0,2588. Latihan: verifikasi konsistensi hasil dengan menghitung sin²255° + cos²255°. Jawab latihan: jumlah kuadratnya tepat 1,0000.</p>
+  <p>Contoh: cos(210°+45°) = (−√3/2)(√2/2) − (−1/2)(√2/2) = (√2−√6)/4 ≈ −0,2588 (negatif di kuadran III). Latihan: tentukan tanda sin 255°. Jawab latihan: negatif, −(√6+√2)/4 ≈ −0,9659.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 9C dibatasi khusus pada evaluasi nilai eksak kosinus 255° dari penjumlahan 210° dan 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1240,7 +1240,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kerja: kumpulkan data sudut 120° maupun 45°, hitung identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)), kemudian uji tanda sudut 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(120°+45°) = (-1,7321 + 1,0000)/(1 − -1,7321·1,0000) ≈ -0,2679, cocok dengan tan 165° ≈ -0,2679. Latihan: tentukan nilai kebalikannya cot 165° dalam empat angka desimal. Jawab latihan: cot 165° ≈ -3,7321.</p>
+  <p>Contoh: tan(120°+45°) = (−√3 + 1)/(1 − (−√3)(1)) = (1−√3)/(1+√3) = √3 − 2 ≈ −0,2679. Latihan: cek apakah tan 165° = −tan 15°. Jawab latihan: ya, −(2−√3) = √3 − 2 ≈ −0,2679.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 9D dibatasi khusus pada perhitungan bentuk akar eksak tangen 165° melalui 120° ditambah 45°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1370,7 +1370,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pertama siapkan rasio sudut 360° serta 15°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 345° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(360°−15°) = (1,0000)(0,9659) + (-0,0000)(0,2588) ≈ 0,9659, cocok dengan cos 345° ≈ 0,9659. Latihan: hitung pula nilai cos(360°+15°) dengan ketelitian empat desimal. Jawab latihan: cos 375° ≈ 0,9659.</p>
+  <p>Contoh: cos(360°−15°) = (1,0000)(0,9659) + (0,0000)(0,2588) ≈ 0,9659, cocok dengan cos 345° ≈ 0,9659. Latihan: hitung pula nilai cos(360°+15°) dengan ketelitian empat desimal. Jawab latihan: cos 375° ≈ 0,9659.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 10D dibatasi khusus pada pengisian baris sudut kuadran IV untuk melengkapi tabel 0°–360°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1421,11 +1421,11 @@
     <li>Pencegahan kesalahan umum berupa mengira garis tinggi selalu membagi dua sudut puncak sama besar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi memakai ukuran derajat α (28°) serta β (37°); ketentuan domain: segitiga dengan dua sisi apit 10 satuan.</p>
+  <p>Segitiga terbelah oleh garis tinggi t = 10 m menjadi dua sudut puncak lancip α = 28° dan β = 37° (sudut total 65°).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung nilai fungsi dasar di 28° dan 37°. 2. Terapkan rumus luas segitiga gabungan (L = ½·r₁·r₂·sin(α+β)). 3. Periksa tanda akhir pada sudut 65° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung segmen alas kiri x₁ = t·tan 28°. 2. Hitung segmen alas kanan x₂ = t·tan 37°. 3. Jumlahkan alas total x = x₁ + x₂ dan periksa terhadap identitas tangen jumlah (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: L = ½·10·10·sin(28°+37°) = 50·0,9063 ≈ 45,3154 satuan luas. Latihan: hitung luas segitiga tersebut bila kedua sisi apit diperkecil menjadi 6 satuan. Jawab latihan: L = 18·sin 65° ≈ 16,3135 satuan luas.</p>
+  <p>Contoh: x₁ = 10·tan 28° ≈ 5,3171 m dan x₂ = 10·tan 37° ≈ 7,5355 m, sehingga alas total x ≈ 12,8526 m. Latihan: hitung perbandingan tan(28°+37°) terhadap (x₁+x₂)/10. Jawab latihan: tan 65° ≈ 2,1445, sedangkan (x₁+x₂)/10 ≈ 1,2853.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 11A dibatasi khusus pada analisis geometri segitiga sembarang yang dipecah garis tinggi menjadi dua bagian; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1521,11 +1521,11 @@
     <li>Pencegahan kesalahan umum berupa menjumlahkan langsung nilai tangen tanpa penyebut 1 − tan α tan β</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi memakai ukuran derajat α (25°) serta β (35°); ketentuan domain: cos α ≠ 0, cos β ≠ 0, dan 1 − tan α tan β ≠ 0.</p>
+  <p>Tinggi tegak tiang h = 10 m dengan sudut bawah α = 25° dan sudut tambahan β = 35° (sudut total 60°).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahap awal ambil komponen 25°–35°; tahap inti operasikan identitas tangen jumlah yakni tan(α+β) = (tan α+tan β)/(1−tan α tan β); tahap penutup validasi di 60° (Gelfand & Saul, 2001, Bab 5).</p>
+  <p>1. Hitung tan(25°+35°) = tan 60° memakai rumus tangen jumlah. 2. Kalikan dengan tinggi h = 10 m untuk memperoleh alas total x = h·tan 60°. 3. Kurangi segmen awal x₁ = h·tan 25° untuk mendapatkan segmen selisih (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(25°+35°) = (0,4663 + 0,7002)/(1 − 0,4663·0,7002) ≈ 1,7321, cocok dengan tan 60° ≈ 1,7321. Latihan: tentukan nilai kebalikannya cot 60° dalam empat angka desimal. Jawab latihan: cot 60° ≈ 0,5774.</p>
+  <p>Contoh: x_total = 10·tan 60° ≈ 17,3205 m dan x₁ = 10·tan 25° ≈ 4,6631 m, sehingga segmen alas tambahan Δx ≈ 12,6574 m. Latihan: berapa alas total bila tinggi tiang diubah menjadi h = 5 m? Jawab latihan: ≈ 8,6603 m.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 11E dibatasi khusus pada perhitungan alas segitiga majemuk dengan rumus tangen jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1698,7 +1698,7 @@
   <p><strong>Catatan:</strong> Subbab 13A membahas memperlihatkan seberapa besar galat distribusi linear saat jumlah sudut mencapai 90° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari 13A, pembaca mampu memverifikasi tanda dan besaran salah kaprah linearitas sin(α+β) = sin α + sin β (42°, 48°).</p>
+  <p>Pembelajar mampu mendeteksi dan mengoreksi kesalahan linearitas sin(α+β) = sin α + sin β dengan uji galat absolut maupun relatif.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: memperlihatkan seberapa besar galat distribusi linear saat jumlah sudut mencapai 90°</li>
@@ -1710,7 +1710,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kerja: kumpulkan data sudut 42° maupun 48°, hitung uji galat linearisasi (Δ = |sin(α+β) − (sin α + sin β)|), kemudian uji tanda sudut 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nilai benar sin 90° ≈ 1,0000, sedangkan tebakan linear sin 42° + sin 48° ≈ 1,4123 dengan galat ≈ 0,4123. Latihan: jelaskan mengapa nilai sinus sudut real tidak pernah melebihi satu. Jawab latihan: karena koordinat y titik pada lingkaran satuan selalu berada di selang [−1, 1].</p>
+  <p>Contoh: pada α=42°, β=48°, nilai benar sin 90° = 1,0000 sedangkan tebakan linear sin 42° + sin 48° ≈ 1,4123 (galat absolut ≈ 0,4123). Latihan: hitung galat relatif persentase terhadap nilai benar 1,0000. Jawab latihan: ≈ 41,2275%.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 13A dibatasi khusus pada audit kesalahan linearisasi paling umum pada perhitungan sinus jumlah; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1723,7 +1723,7 @@
   <p><strong>Catatan:</strong> Subbab 13B membahas membuktikan perbedaan tanda negatif dan positif pada evaluasi cos 90° (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar sanggup menerapkan tertukarnya tanda tengah pada cos(α+β) untuk sudut 51° dan 39° pada subbab 13B.</p>
+  <p>Pembelajar mampu mengidentifikasi dan memperbaiki tertukarnya tanda tengah pada rumus cos(α+β).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: membuktikan perbedaan tanda negatif dan positif pada evaluasi cos 90°</li>
@@ -1748,7 +1748,7 @@
   <p><strong>Catatan:</strong> Subbab 13C membahas menegaskan bahwa pada 90° fungsi tangen tidak terdefinisi bukan bernilai nol (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari 13C, pembaca mampu memverifikasi tanda dan besaran salah menganggap tan(60°+30°) bernilai nol (60°, 30°).</p>
+  <p>Pembelajar mampu mendeteksi dan menjelaskan mengapa tan(60°+30°) tidak terdefinisi, bukan bernilai nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: menegaskan bahwa pada 90° fungsi tangen tidak terdefinisi bukan bernilai nol</li>
@@ -1773,7 +1773,7 @@
   <p><strong>Catatan:</strong> Subbab 13D membahas menunjukkan bahwa menukar posisi cos α sin β dan sin α cos β membalik tanda akhir (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembelajar sanggup menerapkan kesalahan urutan suku saat mengurangkan sin(α−β) untuk sudut 27° dan 57° pada subbab 13D.</p>
+  <p>Pembelajar mampu menemukan dan mengoreksi kesalahan urutan suku saat mengurangkan rumus sin(α−β).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: menunjukkan bahwa menukar posisi cos α sin β dan sin α cos β membalik tanda akhir</li>
@@ -1785,7 +1785,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tahap awal ambil komponen 27°–57°; tahap inti operasikan identitas sinus selisih yakni sin(α−β) = sin α cos β − cos α sin β; tahap penutup validasi di -30° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(27°−57°) = (0,4540)(0,5446) − (0,8910)(0,8387) ≈ -0,5000, cocok dengan sin -30° ≈ -0,5000. Latihan: tentukan nilai sin(57°−27°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(30°) ≈ 0,5000.</p>
+  <p>Contoh: sin(27°−57°) = (0,4540)(0,5446) − (0,8910)(0,8387) ≈ -0,5000, cocok dengan sin(−30°) ≈ -0,5000. Latihan: tentukan nilai sin(57°−27°) dan bandingkan tandanya terhadap hasil pertama. Jawab latihan: sin(30°) ≈ 0,5000.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 13D dibatasi khusus pada audit urutan pengurangan suku pada identitas sinus selisih; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -1798,7 +1798,7 @@
   <p><strong>Catatan:</strong> Subbab 13E membahas memeriksa nilai negatif cos 130° sebelum menyubstitusikannya ke rumus selisih (rujukan Stewart et al., 2016, Bab 7.2).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari 13E, pembaca mampu memverifikasi tanda dan besaran mengabaikan tanda kuadran ketika sudut α tumpul (130°, 40°).</p>
+  <p>Pembelajar mampu mengaudit dan memperbaiki pengabaian tanda negatif kuadran II ketika sudut α tumpul.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fokus utama: memeriksa nilai negatif cos 130° sebelum menyubstitusikannya ke rumus selisih</li>
@@ -1810,7 +1810,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah pertama siapkan rasio sudut 130° serta 40°. Kedua substitusikan cos(α−β) = cos α cos β + sin α sin β (identitas kosinus selisih). Ketiga cocokkan tanda kuadran 90° (Stewart et al., 2016, Bab 7.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cos(130°−40°) = (-0,6428)(0,7660) + (0,7660)(0,6428) ≈ -0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: hitung pula nilai cos(130°+40°) dengan ketelitian empat desimal. Jawab latihan: cos 170° ≈ -0,9848.</p>
+  <p>Contoh: cos(130°−40°) = (-0,6428)(0,7660) + (0,7660)(0,6428) ≈ 0,0000, cocok dengan cos 90° ≈ 0,0000. Latihan: hitung pula nilai cos(130°+40°) dengan ketelitian empat desimal. Jawab latihan: cos 170° ≈ -0,9848.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 13E dibatasi khusus pada penanganan tanda kuadran II pada perhitungan selisih sudut tumpul; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -2061,8 +2061,8 @@
   <p>Setelah mempelajari 15D, pembaca mampu memverifikasi tanda dan besaran menyederhanakan bentuk cos(x+30°)+cos(x−30°) (46°, 29°).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Fokus utama: memperhatikan suku sinus saling meniadakan sehingga tersisa dua kali kosinus</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 46° dan 29° (Stewart et al., 2016, Bab 7.2)</li>
+        <li>Fokus utama: memperhatikan suku sinus saling meniadakan sehingga tersisa dua kali kosinus</li>
+    <li>Penerapan penyederhanaan cos(x+30°) + cos(x−30°) untuk sudut uji x = 46° dan sudut geser 30° (Stewart et al., 2016, Bab 7.2)</li>
     <li>Pencegahan kesalahan umum berupa tidak menyederhanakan tanda minus pada penjumlahan dua ekspresi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2125,7 +2125,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung nilai fungsi dasar di 135° dan 30°. 2. Terapkan identitas tangen jumlah (tan(α+β) = (tan α+tan β)/(1−tan α tan β)). 3. Periksa tanda akhir pada sudut 165° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(135°+30°) = (-1,0000 + 0,5774)/(1 − -1,0000·0,5774) ≈ -0,2679, cocok dengan tan 165° ≈ -0,2679. Latihan: tentukan nilai kebalikannya cot 165° dalam empat angka desimal. Jawab latihan: cot 165° ≈ -3,7321.</p>
+  <p>Contoh: tan(135°+30°) = (−1 + 1/√3)/(1 − (−1)(1/√3)) = (1−√3)/(1+√3) = √3 − 2 ≈ −0,2679. Latihan: rasionalkan bentuk (−1+√3)/(1+√3). Jawab latihan: 2 − √3 ≈ 0,2679.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 16A dibatasi khusus pada latihan rasionalisasi tangen jumlah dengan salah satu sudut di kuadran II; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -2150,7 +2150,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur kerja: kumpulkan data sudut 135° maupun 60°, hitung identitas tangen selisih (tan(α−β) = (tan α−tan β)/(1+tan α tan β)), kemudian uji tanda sudut 75° (Abramson, 2015, Bab 9.2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tan(135°−60°) = (-1,0000 − 1,7321)/(1 + -1,0000·1,7321) ≈ 3,7321, cocok dengan tan 75° ≈ 3,7321. Latihan: hitung nilai tan(60°−135°) dan periksa sifat ganjilnya. Jawab latihan: tan(-75°) ≈ -3,7321.</p>
+  <p>Contoh: tan(135°−60°) = (−1 − √3)/(1 + (−1)(√3)) = −(√3+1)/(1−√3) = 2 + √3 ≈ 3,7321. Latihan: periksa apakah tan(60°−135°) = −tan 75°. Jawab latihan: ya, −2 − √3 ≈ −3,7321.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 16B dibatasi khusus pada verifikasi tangen 75° dari selisih sudut kuadran II dan kuadran I; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
@@ -2426,9 +2426,9 @@
   <p>Pembelajar sanggup menerapkan menghitung galat absolut bila akar dibulatkan 2 desimal untuk sudut 46° dan 29° pada subbab 18B.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Fokus utama: mengukur selisih pembulatan kasar terhadap nilai presisi empat desimal</li>
-    <li>Penerapan langkah berurutan dan verifikasi empat desimal untuk sudut 46° dan 29° (Gelfand & Saul, 2001, Bab 5)</li>
-    <li>Pencegahan kesalahan umum berupa mengabaikan efek propagasi galat pada pengurangan dua bilangan berdekatan</li>
+        <li>Fokus utama: mengukur selisih pembulatan akar 2 desimal (√6 ≈ 2,45 dan √2 ≈ 1,41) terhadap nilai presisi 4 desimal</li>
+    <li>Penerapan galat absolut untuk nilai eksak sin 15° dan sin 75° (Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pencegahan kesalahan umum berupa mengabaikan propagasi galat pada pengurangan dua bilangan berdekatan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bentuk eksak sin 15° = (√6 − √2)/4 dibandingkan dengan taksiran pembulatan akar 2 desimal (√6 ≈ 2,45 dan √2 ≈ 1,41).</p>
@@ -2615,7 +2615,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mula-mula evaluasi sudut 270° beserta 33°, lalu masukkan ke identitas sinus jumlah (sin(α+β) = sin α cos β + cos α sin β), dan pastikan kewajaran di 303° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sin(270°+33°) = (-1,0000)(0,8387) + (-0,0000)(0,5446) ≈ -0,8387, cocok dengan sin 303° ≈ -0,8387. Latihan: hitung nilai cos(270°+33°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 303°. Jawab latihan: cos 303° ≈ 0,5446.</p>
+  <p>Contoh: sin(270°+33°) = (-1,0000)(0,8387) + (0,0000)(0,5446) ≈ -0,8387, cocok dengan sin 303° ≈ -0,8387. Latihan: hitung nilai cos(270°+33°) memakai identitas kosinus jumlah, lalu periksa tandanya di kuadran sudut 303°. Jawab latihan: cos 303° ≈ 0,5446.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab 19D dibatasi khusus pada verifikasi identitas rotasi tiga perempat putaran pada sudut uji 33°; identitas sudut ganda dibahas terpisah pada Buku 12.</p>
   <h4>Keterkaitan</h4>
