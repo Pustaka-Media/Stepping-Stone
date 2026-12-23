@@ -140,7 +140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>V_clamping_MOV dipilih sekitar 1,4 hingga 1,6 kali tegangan puncak nominal AC.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk solenoid 230 VAC (puncak 325 V), digunakan RC snubber terintegrasi di konektor DIN 43650 guna menghilangkan gangguan EMI pada sensor sekitar. Latihan: sebutkan gejala interferensi solenoid AC tanpa snubber terhadap jalur sensor.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada proteksi konektor katup lokal; desain filter EMI panel utama di luar cakupan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi subbab 2.3 untuk aplikasi tegangan AC.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab C untuk aplikasi tegangan AC.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan rating arus bocor kecil RC snubber yang kadang menahan input PLC AC tetap menyala.</p>
   </details>
   <details>
@@ -150,7 +150,7 @@
   <h4>Tujuan</h4><p>Menetapkan standar pemasangan konektor tahan percikan air dan fungsi tombol uji mekanis pada bodi katup.</p>
   <h4>Poin bahasan</h4><p>Konektor solenoid standar dilengkapi gasket karet untuk mencapai kelas proteksi debu dan air IP65. Indikator LED bawaan serta tombol manual override mempercepat verifikasi saat listrik panel dimatikan.</p>
   <h4>Definisi &amp; notasi</h4><p>Kode IP65 menyatakan kedap debu penuh (6) dan tahan semprotan air bertekanan rendah dari segala arah (5) (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutan uji cepat: periksa LED konektor → jika padam cek tegangan listrik; jika nyala tetapi tak gerak tekan manual override.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Spesifikasi pasang konektor: bersihkan bidang gasket IP65, kencangkan sekrup tengah DIN 43650 secara merata, dan pastikan manual override berada di posisi lepas (0).</p>
   <h4>Contoh &amp; latihan</h4><p>Bila LED pada konektor 1M1 menyala terang tetapi silinder diam, tekan manual override; jika silinder bergerak maka koil putus atau inti macet. Latihan: jelaskan risiko meninggalkan tombol manual override tipe kunci dalam posisi aktif.</p>
   <h4>Batas Cakupan</h4><p>Standar konektor mekanis dan elektrikal katup industri.</p>
   <h4>Keterkaitan</h4><p>Mendukung troubleshooting terstruktur di Bab 17.</p>
@@ -240,7 +240,7 @@
   <h4>Definisi &amp; notasi</h4><p>Jatuh tegangan internal sensor reed ber-LED umumnya sekitar 2 V hingga 3,5 V akibat dioda indikator seri (Prede &amp; Scholz, 2002).</p>
   <h4>Rumus &amp; prosedur</h4><p>V_beban = V_suplai - V_drop_reed.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika tiga sensor reed ber-LED (drop 3 V tiap unit) dipasang seri pada 24 VDC, tegangan sisa bagi koil relay turun menjadi 15 V sehingga relay gagal menarik! Latihan: hitung tegangan sisa bila dua reed ber-LED seri pada 24 VDC.</p>
-  <h4>Batas Cakupan</h4><p>Membahas sensor magnet silinder; perbandingan dengan solid-state Hall diuraikan di subbab berikut.</p>
+  <h4>Batas Cakupan</h4><p>Membahas sensor magnet silinder; perbandingan dengan solid-state Hall diuraikan di Subbab B.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pembahasan magnet piston Buku 10.</p>
   <h4>Kesalahan umum</h4><p>Merangkai seri beberapa sensor reed ber-LED tanpa memeriksa batas tegangan kerja minimum relay.</p>
   </details>
@@ -323,7 +323,7 @@
   <h4>Definisi &amp; notasi</h4><p>Sensor PNP memakai transistor PNP untuk menyalurkan tegangan positif (+V) ke beban yang bermuara di 0 V (Prede &amp; Scholz, 2002).</p>
   <h4>Rumus &amp; prosedur</h4><p>Rangkaian PNP: Beban (relay/input PLC) dihubungkan antara kabel Hitam dan 0 VDC (Biru).</p>
   <h4>Contoh &amp; latihan</h4><p>Ketika target logam terdeteksi, voltmeter antara kabel Hitam dan Biru terbaca mendekati +24 VDC. Latihan: tentukan tegangan di terminal beban jika sensor PNP dalam kondisi tidak aktif.</p>
-  <h4>Batas Cakupan</h4><p>Membahas wiring PNP standar; perbandingan NPN di subbab 5.3.</p>
+  <h4>Batas Cakupan</h4><p>Membahas wiring PNP standar; perbandingan NPN di Subbab C.</p>
   <h4>Keterkaitan</h4><p>Dipasangkan dengan input PLC sink di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan kabel hitam sensor PNP langsung ke +24 VDC untuk menguji sehingga transistor rusak.</p>
   </details>
@@ -350,7 +350,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Syarat aman: I_leak_sensor kurang dari I_lepas_minimum_beban.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika sensor 2-kawat memiliki arus bocor 1,2 mA dan terhubung ke input PLC impedansi tinggi yang menyala pada 1 mA, input akan terbaca ON terus. Latihan: sebutkan solusi resistor beban paralel (bleed resistor) sederhana bila terjadi masalah ini.</p>
   <h4>Batas Cakupan</h4><p>Penerapan praktis sensor 2-kawat DC.</p>
-  <h4>Keterkaitan</h4><p>Bandingkan dengan sensor 3-kawat pada subbab 5.2 dan 5.3.</p>
+  <h4>Keterkaitan</h4><p>Bandingkan dengan sensor 3-kawat pada Subbab B dan C.</p>
   <h4>Kesalahan umum</h4><p>Memasang sensor 2-kawat secara paralel untuk fungsi OR yang menggandakan arus bocor.</p>
   </details>
   <details>
@@ -464,7 +464,7 @@
   <h4>Rumus &amp; prosedur</h4><p>S1 = 1 dan S2 = 1 → K1 = 1 (Start mengalahkan Stop).</p>
   <h4>Contoh &amp; latihan</h4><p>Dominan-Set kadang hanya dipakai pada indikator alarm penguncian listrik ringan, tidak untuk silinder press atau motor. Latihan: mengapa standar keselamatan mesin mewajibkan pola dominan-Reset untuk aktuator?</p>
   <h4>Batas Cakupan</h4><p>Analisis keamanan logika memori dasar.</p>
-  <h4>Keterkaitan</h4><p>Membandingkan secara langsung dengan subbab 7.1.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan secara langsung dengan Subbab A.</p>
   <h4>Kesalahan umum</h4><p>Salah memasang tombol Reset di sisi dalam cabang Start tanpa sengaja menciptakan dominan-Set.</p>
   </details>
   <details>
@@ -591,7 +591,7 @@
   <h4>Rumus &amp; prosedur</h4><p>S1 (NO) → 1M1 (katup 3/2 NC pegas kembali).</p>
   <h4>Contoh &amp; latihan</h4><p>Rangkaian penekan stempel kecil ini hemat komponen dan aman saat listrik pabrik padam. Latihan: apa modifikasi minimal agar silinder tetap maju sampai tombol kedua Stop ditekan?</p>
   <h4>Batas Cakupan</h4><p>Aplikasi paling dasar elektro-pneumatik.</p>
-  <h4>Keterkaitan</h4><p>Dasar menuju kontrol tak langsung di subbab 9.2.</p>
+  <h4>Keterkaitan</h4><p>Dasar menuju kontrol tak langsung di Subbab B.</p>
   <h4>Kesalahan umum</h4><p>Memakai katup 3/2 bistabil padahal silinder harus otomatis kembali saat tombol dilepas.</p>
   </details>
   <details>
@@ -604,7 +604,7 @@
   <h4>Rumus &amp; prosedur</h4><p>K1 = Stop_NC · (Start_NO + K1_NO); 1M1 = K1_NO.</p>
   <h4>Contoh &amp; latihan</h4><p>Apabila aliran listrik putus tiba-tiba saat silinder sedang menjepit, pegas mengembalikan katup sehingga beban lepas (periksa keamanan benda kerja sebelum memilih monostabil). Latihan: bandingkan perilaku saat listrik padam dengan katup 5/2 bistabil.</p>
   <h4>Batas Cakupan</h4><p>Rangkaian kontrol satu silinder dasar.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke metode bistabil pada subbab 9.3.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke metode bistabil pada Subbab C.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan tombol Start sesaat langsung ke koil 5/2 monostabil sehingga silinder hanya menyentak sedikit lalu balik.</p>
   </details>
   <details>
@@ -757,7 +757,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sensor akhir grup 1 memicu perpindahan ke Bus II; sensor akhir grup 2 memicu ke Bus III; sensor akhir grup 3 mereset siklus.</p>
   <h4>Contoh &amp; latihan</h4><p>Siklus A+ B+ B− C+ C− A− membutuhkan tiga bus elektrik tetapi hanya memerlukan dua buah relay soket murah di dalam panel. Latihan: hitung penghematan biaya komponen dibanding memakai tiga katup kaskade pneumatik.</p>
   <h4>Batas Cakupan</h4><p>Membahas 3 grup dasar; logika lebih panjang memakai metode step-chain.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke metode relay step-chain di subbab 11.4.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke metode relay step-chain di Subbab D.</p>
   <h4>Kesalahan umum</h4><p>Memakai relay dengan rating kontak terlalu kecil sehingga melengkung saat menanggung beberapa koil solenoid sekaligus.</p>
   </details>
   <details>
@@ -853,7 +853,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Format baris: Alamat | Tag | Komponen | Tipe Sinyal | Fungsi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh baris: I0.0 | B_1S1 | Reed Silinder A | PNP NO | Deteksi posisi A mundur; Q0.0 | Y_1M1 | Solenoid 5/2 | 24 VDC | Perintah A maju. Latihan: tuliskan entri tabel untuk sensor maju silinder B dan solenoid mundurnya.</p>
   <h4>Batas Cakupan</h4><p>Tahap dokumentasi antarmuka; penulisan kode LD/FBD ada di rumpun PLC.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke pemeriksaan uji titik I/O pada subbab 12.5.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke pemeriksaan uji titik I/O pada Subbab E.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan kabel terlebih dahulu lalu membuat pemetaan alamat setelah mesin selesai dirakit.</p>
   </details>
   <details>
@@ -964,7 +964,7 @@
   <h4>Tujuan</h4><p>Menggunakan konfirmasi hisap vakum (vacuum switch) sebelum lengan pemindah mulai mengangkat beban.</p>
   <h4>Poin bahasan</h4><p>Dalam pemindahan pelat kaca atau karton memakai suction cup, perintah gerak naik hanya aman dijalankan bila vakum sudah benar-benar terbentuk. Vacuum switch membaca tekanan negatif (mis. −0,6 bar) lalu mengirim sinyal konfirmasi ke relay atau PLC.</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan vakum terukur dinyatakan dalam nilai negatif relatif terhadap atmosfer (mis. −60 kPa) (Esposito, 2014).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat aman angkat = Output_Vacuum_Switch (−60 kPa tercapai).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat aman angkat = Output_Vacuum_Switch (−60 kPa tercapai); gaya hisap teoritis F = |P_vakum| · (π/4) · d^2.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika suction cup terlepas atau kardus sobek, tekanan tetap di sekitar 0 bar sehingga vacuum switch tidak aktif dan siklus langsung berhenti menyalakan alarm. Latihan: hitung gaya angkat teoritis suction cup berdiameter 50 mm pada vakum −60 kPa.</p>
   <h4>Batas Cakupan</h4><p>Penggunaan sensor vakum dasar; perancangan ejektor Venturi mendalam ada di buku vakum.</p>
   <h4>Keterkaitan</h4><p>Contoh nyata konversi sinyal pneumatik ke listrik pada otomasi.</p>
@@ -1035,7 +1035,7 @@
   <h4>Poin bahasan</h4><p>Silinder A dan B memakai magnet piston dan reed/solid-state sensor di kedua ujungnya. Sensor induktif M12 flush dipasang di rel pemandu untuk membedakan benda logam aluminium maupun baja.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemilihan sensor mempertimbangkan faktor koreksi material target non-feromagnetik (Parr, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Daftar inti: 1 sensor induktif PNP, 4 sensor posisi magnet, 2 katup 5/2 bistabil 24 VDC, 1 dump valve 3/2 NC.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengingat target logam campuran memuat aluminium (k_m 0,4), dipilih sensor S_n = 8 mm agar jarak deteksi 3 mm tetap tercapai stabil. Latihan: sebutkan mengapa katup 5/2 monostabil dipilih untuk katup dump suplai 3/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengingat target logam campuran memuat aluminium (k_m 0,4), dipilih sensor S_n = 8 mm agar jarak deteksi 3 mm tetap tercapai stabil. Latihan: sebutkan mengapa tipe 3/2 NC monostabil (pegas kembali) wajib dipilih untuk katup dump suplai udara dibanding tipe bistabil.</p>
   <h4>Batas Cakupan</h4><p>Penyusunan BOM fungsional; tidak membahas estimasi harga pasar.</p>
   <h4>Keterkaitan</h4><p>Mempraktikkan pemilihan sensor Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Memakai sensor induktif S_n = 2 mm untuk mendeteksi benda aluminium pada jarak celah 2 mm.</p>
@@ -1133,7 +1133,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lebar zona deteksi ideal menempatkan posisi piston tepat di tengah antara titik nyala dan titik padam.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika LED sensor 1S2 hanya berkedip saat piston memantul di stopper, geser sensor 2 mm mundur dan setel ulang baut bantalan ujung silinder. Latihan: sebutkan penyebab sinyal sensor tidak stabil meski posisinya sudah tepat.</p>
   <h4>Batas Cakupan</h4><p>Prosedur penyetelan lapangan.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke dokumentasi serah terima Bab 16.5.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke dokumentasi serah terima Subbab E.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan kedipan LED sejenak saat tes manual lambat sebagai tanda aman operasi cepat.</p>
   </details>
   <details>
