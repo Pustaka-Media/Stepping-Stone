@@ -107,7 +107,7 @@
   <h4>Tujuan</h4><p>Menetapkan titik kontak fisik tempat dua komponen saling mentransfer gaya, daya, atau sinyal.</p>
   <h4>Poin bahasan</h4><p>Antarmuka mekanis (poros/flensa/baut), listrik (konektor/tegangan), termal, fluida.</p>
   <h4>Definisi &amp; notasi</h4><p>Sebagian besar masalah perakitan dan kegagalan produk terjadi tepat di perbatasan antarmuka antar-komponen, bukan di tengah komponen itu sendiri (Pahl et al., 2007, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buat tabel singkat semua pasangan blok yang bersentuhan dan tulis besaran transfernya (misal torsi 25 N·m, arus 5 A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi dan tandai jenis geometri kontak fisik tiap pasangan blok (flensa, poros, konektor, paking) sebelum mengisi tabel besaran angka pada Subbab 2.F.</p>
   <h4>Contoh &amp; latihan</h4><p>Antarmuka antara gearbox dan kepala pengaduk mixer mentransfer torsi puncak 12 N·m, putaran 180 rpm, serta menuntut penguncian cepat satu gerakan tanpa alat. Latihan: Sebutkan 2 antarmuka kritis antara tangki air dan pompa pada mesin cuci.</p>
   <h4>Batas Cakupan</h4><p>Definisi antarmuka tingkat layout.</p>
   <h4>Keterkaitan</h4><p>Terkait dengan antarmuka campuran Bab 22 dan tumpukan toleransi Bab 18.</p>
@@ -268,7 +268,7 @@
   </details>
   <details>
   <summary><h3>C. Memperhitungkan pengaruh volume produksi terhadap pilihan kelas proses</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan strategi manufaktur untuk 50 unit (rendah), 1.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Membedakan strategi manufaktur untuk 50 unit (rendah), 1.000 unit (sedang), dan 50.000 unit (tinggi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan strategi manufaktur untuk 50 unit (rendah), 1.000 unit (sedang), dan 50.000 unit (tinggi).</p>
   <h4>Poin bahasan</h4><p>Volume kecil: hindari cetakan mahal; Volume tinggi: investasi cetakan agar biaya per unit anjlok.</p>
@@ -881,7 +881,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi Penutup: Layout Bor Tangan dan Gearbox Satu Tingkat Sekilas Produk Bermotor Kecil</h2></summary>
+<summary><h2>Bab 13: Studi Penutup: Layout Bor Tangan dan Gearbox Satu Tingkat pada Produk Bermotor Kecil</h2></summary>
 <p><strong>Catatan:</strong> Membedah tata letak nyata bor tangan nirkabel dan gearbox reduksi kecil dari kacamata embodiment design.</p>
   <details>
   <summary><h3>A. Susunan blok utama bor tangan nirkabel</h3></summary>
@@ -1230,7 +1230,7 @@
   </details>
   <details>
   <summary><h3>E. Mencatat status berat awal di setiap rapat tinjauan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melacak pertumbuhan berat (weight creep) dari revisi layout v1.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan: Melacak pertumbuhan berat (weight creep) dari revisi layout v1.0 ke v2.0.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melacak pertumbuhan berat (weight creep) dari revisi layout v1.0 ke v2.0.</p>
   <h4>Poin bahasan</h4><p>Grafik/tabel sederhana: Target | v1.0 | v1.5 | v2.0.</p>
@@ -1244,7 +1244,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 18: Tumpukan Toleransi Antarmuka pada Layout sebelum Gambar Detail Dimulai Sekilas</h2></summary>
+<summary><h2>Bab 18: Tumpukan Toleransi Antarmuka pada Layout sebelum Gambar Detail Dimulai</h2></summary>
 <p><strong>Catatan:</strong> Memahami secara intuitif bahwa variasi ukuran kecil dari beberapa komponen berurutan dapat menumpuk dan membuat rakitan gagal masuk.</p>
   <details>
   <summary><h3>A. Konsep tumpukan toleransi (stack-up) satu dimensi secara sederhana</h3></summary>
@@ -1467,7 +1467,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 21: Titik Berat dan Titik Angkat Produk pada Gambar Layout Awal Sekilas</h2></summary>
+<summary><h2>Bab 21: Titik Berat dan Titik Angkat Produk pada Gambar Layout Awal</h2></summary>
 <p><strong>Catatan:</strong> Menentukan pusat massa kasar produk agar stabil saat berdiri, nyaman dijinjing, dan aman diangkat tanpa miring.</p>
   <details>
   <summary><h3>A. Menghitung pusat massa gabungan dari BOM kasar</h3></summary>
@@ -1537,7 +1537,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 22: Antarmuka Listrik dan Fluida dalam Layout Produk Campuran Sekilas</h2></summary>
+<summary><h2>Bab 22: Antarmuka Listrik dan Fluida dalam Layout Produk Campuran</h2></summary>
 <p><strong>Catatan:</strong> Menata jalur sambungan non-mekanis (kabel, selang, pipa, katup) agar tidak saling mengganggu dengan komponen mekanis.</p>
   <details>
   <summary><h3>A. Mengenal titik potong berisiko pada produk mekatronik campuran</h3></summary>
@@ -1677,7 +1677,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 24: Batas Embodiment untuk Produk dengan Elektronika Tertanam Sekilas</h2></summary>
+<summary><h2>Bab 24: Batas Embodiment untuk Produk dengan Elektronika Tertanam</h2></summary>
 <p><strong>Catatan:</strong> Menutup Buku 62 dengan memahami kebutuhan khusus tata letak mekanis bila produk memuat PCB, sensor, dan baterai tertanam.</p>
   <details>
   <summary><h3>A. Perbedaan sifat layout murni mekanis vs produk ber-elektronika</h3></summary>
