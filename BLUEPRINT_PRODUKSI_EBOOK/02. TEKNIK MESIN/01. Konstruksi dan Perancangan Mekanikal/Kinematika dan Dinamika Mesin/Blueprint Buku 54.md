@@ -2,6318 +2,1288 @@
 
 <h2>Daftar Bab Buku 54</h2>
 
-<p><strong>Batas Cakupan:</strong> Ketidakseimbangan massa berputar: statik dan dinamis; kondisi keseimbangan statik dan dinamis; metode balancing pada satu dan dua bidang; prosedur balancing lapangan, termasuk pengukuran fase dan amplitudo serta koreksi massa (penambahan/pengurangan); aplikasi pada rotor turbin, kompresor, pompa, dan roda gila; hubungan getaran 1x RPM. TIDAK membahas pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan).</p>
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN | <strong>Cabang:</strong> 01. Konstruksi dan Perancangan Mekanikal | <strong>Rumpun:</strong> Kinematika dan Dinamika Mesin | <strong>Buku:</strong> 54</p>
+
+<p><strong>Batas Cakupan Buku:</strong> Buku ini membahas ketidakseimbangan massa berputar pada rotor kaku (statik, kopel, quasi-statik, dan dinamis), syarat keseimbangan satu dan dua bidang, metode analitik serta poligon vektor, standar kelas mutu ISO 21940-11 (e_per dan U_per), konvensi fase dan tanda acuan, prosedur balancing lapangan dengan metode koefisien pengaruh satu dan dua bidang, teknik koreksi massa (penambahan, pengeboran, weight splitting), desain rotor ramah balancing, mesin balancing bengkel, serta aplikasi pada turbin, pompa, kompresor, roda gila, dan kipas industri. Buku ini secara tegas <strong>tidak</strong> membahas pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33), tidak membahas balancing modal rotor fleksibel penuh (ISO 21940-12), dan tidak membahas analisis kegagalan/lelah rotor (milik rumpun Kekuatan Material dan Teori Kegagalan).</p>
+
+<p><strong>Daftar Rujukan Utama:</strong></p>
+<ul>
+<li>Norton, R. L. (2020). <em>Design of Machinery: An Introduction to the Synthesis and Analysis of Mechanisms and Machines</em> (ed. ke-6). McGraw-Hill Education. (Bab 12).</li>
+<li>Uicker, J. J., Pennock, G. R., &amp; Shigley, J. E. (2016). <em>Theory of Machines and Mechanisms</em> (ed. ke-5). Oxford University Press. (Bab 14).</li>
+<li>ISO 21940-11:2016 (dengan Amd. 1:2022). <em>Mechanical vibration - Rotor balancing - Part 11: Procedures and tolerances for rotors with rigid behaviour</em>.</li>
+<li>Beer, F. P., Johnston, E. R., Cornwell, P. J., Self, B. P., &amp; Sanghi, S. (2020). <em>Vector Mechanics for Engineers: Dynamics</em> (ed. ke-12, SI Units). McGraw-Hill. (Bab 16 &amp; 18).</li>
+</ul>
+
 
 <details>
-<summary><h2>Bab 1: Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar; Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar; Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar; Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Dasar Ketidakseimbangan Massa Berputar</h2></summary>
+<p><strong>Catatan:</strong> Membangun definisi fisis ketidakseimbangan rotor, perbedaan pusat massa dan sumbu putar, serta dampak gaya sentrifugal terhadap bantalan.</p>
   <details>
-  <summary><h3>A. Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Pengertian Ketidakseimbangan dan Eksentrisitas Rotor</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan konsep eksentrisitas massa sebagai sumber utama gaya berputar tak seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketidakseimbangan Statik Rotor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk ketidakseimbangan Statik Rotor</li>
-    <li>Pokok pergeseran Pusat Massanya dari Sumbu Putar pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: syarat diterima atau ditolak, batas defleksi fungsional, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (ketidakseimbangan Statik Rotor; pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar diambil kasus yang memuat ketidakseimbangan Statik Rotor, lalu ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketidakseimbangan Statik Rotor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan ketidakseimbangan massa berputar dan eksentrisitas pusat massa secara kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Sumber ketidakseimbangan (cacat cor, ketidaksamaan pemesinan, keausan, endapan); hubungan eksentrisitas e terhadap sumbu geometris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketidakseimbangan U = m_r * e dalam g.mm atau kg.m; eksentrisitas spesifik e = U / m_r dalam mikrometer atau mm; kecepatan sudut omega dalam rad/s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan massa rotor m_r. Langkah 2: ukur atau hitung jarak e dari sumbu putar ke pusat massa. Langkah 3: hitung U = m_r * e.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor bermassa 50 kg memiliki eksentrisitas e = 0,040 mm; U = 50 * 40 = 2.000 g.mm. Latihan: bila m_r = 25 kg dan U = 750 g.mm, tentukan e (kunci: 30 mikrometer).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas evaluasi zona getaran mesin terpasang ISO 20816 (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Dasar bagi seluruh bab balancing. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pusat massa selalu berimpit dengan sumbu geometris pada benda cor atau las tanpa pengukuran eksentrisitas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Gaya Sentrifugal dan Hubungan Kuadratik terhadap Putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana gaya tak seimbang tumbuh sebanding dengan kuadrat kecepatan sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidakseimbangan Statik Rotor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk ketidakseimbangan Statik Rotor</li>
-    <li>Pokok pergeseran Pusat Massanya dari Sumbu Putar pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: panas berlebih, perubahan warna permukaan, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (ketidakseimbangan Statik Rotor; pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar yang memuat ketidakseimbangan Statik Rotor: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidakseimbangan Statik Rotor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung besar gaya sentrifugal akibat ketidakseimbangan massa pada berbagai putaran kerja.</p>
+  <h4>Poin bahasan</h4><p>Persamaan gaya sentrifugal F = m e omega^2; konversi rpm ke rad/s; dampak kenaikan putaran dua kali lipat.</p>
+  <h4>Definisi &amp; notasi</h4><p>omega = 2 pi n / 60 (rad/s); F = U omega^2 (N) dengan U dalam kg.m; rasio gaya F2/F1 = (n2/n1)^2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: konversi n (rpm) ke omega (rad/s). Langkah 2: ubah U ke kg.m. Langkah 3: hitung F = U omega^2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: massa tak seimbang 25 g pada jari-jari 120 mm (U = 0,003 kg.m) di n = 1.500 rpm menghasilkan F = 74,0 N; di n = 3.000 rpm naik empat kali menjadi 296,1 N. Latihan: hitung gaya bila U = 0,002 kg.m di 1.800 rpm (kunci: 71,1 N).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan umur lelah bantalan (milik Buku 02).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 1.A tentang magnitudo gaya. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rpm langsung di dalam rumus omega^2 tanpa mengonversinya dulu ke rad/s.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Rotor Kaku vs. Rotor Fleksibel dalam Konteks Balancing</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas keberlakuan metode penyeimbangan rotor kaku pada buku ini.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidakseimbangan Statik Rotor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk ketidakseimbangan Statik Rotor</li>
-    <li>Pokok pergeseran Pusat Massanya dari Sumbu Putar pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (ketidakseimbangan Statik Rotor; pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar yang memuat ketidakseimbangan Statik Rotor: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidakseimbangan Statik Rotor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan perilaku rotor kaku dan rotor fleksibel terhadap kecepatan kritis lentur pertamanya.</p>
+  <h4>Poin bahasan</h4><p>Definisi kecepatan kritis pertama omega_cr1; lendutan elastis poros; kriteria kerja jauh di bawah omega_cr1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rotor kaku: n_kerja < 0,7 n_cr1 sehingga deformasi lentur dapat diabaikan; keseimbangan dipertahankan di seluruh rentang kerja kaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bandingkan putaran operasi terhadap n_cr1. Langkah 2: bila n_kerja < 0,7 n_cr1, gunakan balancing dua bidang rotor kaku. Langkah 3: bila mendekati atau di atas n_cr1, catat kebutuhan balancing modal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan n_cr1 = 4.200 rpm beroperasi di 1.500 rpm (rasio 0,36 < 0,70), sah diseimbangkan sebagai rotor kaku. Latihan: klasifikasikan turbin dengan n_cr1 = 2.800 rpm yang bekerja di 3.000 rpm (kunci: rotor fleksibel).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas balancing modal rotor fleksibel ISO 21940-12 secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat validitas metode Bab 3 sampai Bab 10. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus balancing dua bidang rotor kaku pada poros turbin yang bekerja di atas kecepatan kritis lenturnya.</p>
   </details>
-
   <details>
-  <summary><h3>D. Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Hubungan Ketidakseimbangan dengan Sinyal Getaran 1x RPM</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan gaya sentrifugal berputar dengan frekuensi dasar getaran sinkron.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidakseimbangan Statik Rotor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk ketidakseimbangan Statik Rotor</li>
-    <li>Pokok pergeseran Pusat Massanya dari Sumbu Putar pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, sumber selisih utama, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — ketidakseimbangan Statik Rotor; pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar diambil kasus yang memuat ketidakseimbangan Statik Rotor, lalu ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketidakseimbangan Statik Rotor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara ketidakseimbangan Statik Rotor dan pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa ketidakseimbangan massa menghasilkan respons getaran dominan pada frekuensi 1x RPM.</p>
+  <h4>Poin bahasan</h4><p>Proyeksi gaya berputar F cos(omega t) dan F sin(omega t); beda fasa 90 derajat antara arah horizontal dan vertikal; identifikasi singkat sinyal 1x.</p>
+  <h4>Definisi &amp; notasi</h4><p>f_1x = n / 60 (Hz); gaya arah X dan Y bersifat sinusoidal murni dengan periode T = 60 / n (detik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung frekuensi dasar f_1x = n / 60. Langkah 2: amati komponen spektrum dominan pada f_1x. Langkah 3: verifikasi kestabilan fase sebelum koreksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor pada 1.500 rpm menghasilkan eksitasi sinkron f_1x = 25 Hz (periode 0,040 s). Latihan: tentukan f_1x untuk motor 2.940 rpm (kunci: 49 Hz).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas diagnosis cacat non-unbalance maupun batas zona ISO 20816 (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori dinamika dengan pengukuran lapangan Bab 8. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan frekuensi 1x RPM (Hz) dengan rpm tanpa membaginya dengan 60.</p>
   </details>
-
   <details>
-  <summary><h3>E. Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Dampak Gaya Tak Seimbang terhadap Bantalan dan Rangka</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsekuensi mekanis gaya berputar pada sistem penyangga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidakseimbangan Statik Rotor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk ketidakseimbangan Statik Rotor</li>
-    <li>Pokok pergeseran Pusat Massanya dari Sumbu Putar pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: daftar periksa satu halaman, pembacaan alat ukur, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Pembaca dikenalkan pada kosakata pokoknya — ketidakseimbangan Statik Rotor; pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar yang memuat ketidakseimbangan Statik Rotor: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidakseimbangan Statik Rotor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar untuk dipakai pada bab berikutnya, "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketidakseimbangan Statik Rotor dan Pergeseran Pusat Massanya dari Sumbu Putar: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pembagian beban radial dinamis dari gaya sentrifugal ke dua tumpuan bantalan.</p>
+  <h4>Poin bahasan</h4><p>Reaksi tumpuan R_A dan R_B; efek posisi aksial bidang ketidakseimbangan terhadap rasio beban bantalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk ketidakseimbangan pada jarak z dari bantalan A dan rentang tumpuan L: R_B = F (z/L), R_A = F (1 - z/L).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung F = U omega^2. Langkah 2: tentukan jarak z dan bentang L. Langkah 3: hitung R_A dan R_B dari kesetimbangan momen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika F = 400 N bekerja pada z = 0,15 m dari A dengan L = 0,60 m, maka R_B = 100 N dan R_A = 300 N. Latihan: jika z = 0,30 m dan F = 500 N, hitung R_A dan R_B (kunci: 250 N masing-masing).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemilihan jenis atau ukuran bantalan (milik Buku 02).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani analisis gaya dengan desain elemen mesin. Sumber: Beer, Johnston, Cornwell, Self, & Sanghi (2020), Vector Mechanics for Engineers: Dynamics, ed. ke-12, Bab 16 & 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan beban bantalan selalu terbagi rata 50/50 padahal posisi aksial bidang unbalance asimetris.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Peta Urutan Belajar dan Istilah Baku Balancing</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan peta navigasi 18 bab serta standar notasi yang konsisten di seluruh buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Memahami alur belajar dari ketidakseimbangan statik menuju balancing dinamis, lapangan, dan aplikasi industri.</p>
+  <h4>Poin bahasan</h4><p>Tiga fase buku: teori dasar (Bab 1-6), standar dan prosedur lapangan (Bab 7-11), latihan serta studi kasus industri (Bab 12-18).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi konsisten: U untuk ketidakseimbangan, m_c untuk massa koreksi, r_c untuk jari-jari koreksi, theta untuk sudut fase dari tanda acuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pelajari keseimbangan statik dan kopel. Langkah 2: kuasai persamaan dua bidang. Langkah 3: terapkan ISO 21940-11 dan metode koefisien pengaruh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sebuah kipas sentrifugal 1.450 rpm, alur buku dimulai dari penentuan grade G6,3, perhitungan U_per, hingga verifikasi massa koreksi. Latihan: sebutkan dua buku batas luar yang tidak dibahas di sini (kunci: ISO 20816 di Buku 33 dan kegagalan rotor di rumpun Kekuatan Material).</p>
+  <h4>Batas Cakupan</h4><p>Peta konseptual buku; tidak memuat penurunan rumus baru.</p>
+  <h4>Keterkaitan</h4><p>Membuka rangkaian keseluruhan materi Buku 54. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Langsung melompat ke koefisien pengaruh lapangan tanpa menguasai perbedaan balancing statik dan kopel terlebih dahulu.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang; Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang; Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang; Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Ketidakseimbangan Statik dan Syarat Keseimbangan Satu Bidang</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis kondisi pusat massa bergeser sejajar sumbu putar pada rotor tipis atau cakram sempit.</p>
   <details>
-  <summary><h3>A. Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Definisi Ketidakseimbangan Statik dan Uji Rol Pisau</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan ciri fisis ketidakseimbangan statik pada rotor diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketidakseimbangan Dinamis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk ketidakseimbangan Dinamis</li>
-    <li>Pokok kopel Tak Seimbang pada Rotor Panjang pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: rumus perkiraan kasar, data ukur lapangan, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — ketidakseimbangan Dinamis; kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketidakseimbangan Dinamis dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketidakseimbangan Dinamis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan kondisi keseimbangan statik serta prinsip kerja pengujian gravitasi di atas rel pisau sejajar.</p>
+  <h4>Poin bahasan</h4><p>Titik berat selalu berhenti di posisi terendah; kesetimbangan gaya resultan sama dengan nol; keterbatasan uji statik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat keseimbangan statik: jumlah vektor m_i r_i = 0, sehingga R_G = 0 terhadap sumbu putar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: letakkan poros rotor pada rel mendatar berfriksi sangat kecil. Langkah 2: biarkan berputar hingga diam; titik terberat ada di bawah. Langkah 3: tambahkan atau kurangi massa pada sisi berlawanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gila diameternya besar dan tipis diletakkan pada rel pisau; bila diam di sudut sembarang, pusat massa telah berimpit dengan sumbu putar. Latihan: mengapa uji statik gagal mendeteksi kopel murni (kunci: resultan gaya nol sehingga tidak ada torsi gravitasi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ketidakseimbangan kopel dua bidang (Bab 4).</p>
+  <h4>Keterkaitan</h4><p>Pondasi keseimbangan satu bidang. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan rotor bebas ketidakseimbangan kopel hanya karena diam seimbang di atas rel pisau statik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Penjumlahan Vektor Ketidakseimbangan pada Satu Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah beberapa massa eksentrik sebidang menjadi satu vektor resultan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketidakseimbangan Dinamis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk ketidakseimbangan Dinamis</li>
-    <li>Pokok kopel Tak Seimbang pada Rotor Panjang pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, baris tabel bergeser, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — ketidakseimbangan Dinamis; kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketidakseimbangan Dinamis dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketidakseimbangan Dinamis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung besar dan arah ketidakseimbangan resultan serta massa koreksi satu bidang secara analitik.</p>
+  <h4>Poin bahasan</h4><p>Penguraian komponen x dan y; aturan tanda sudut; sudut koreksi 180 derajat berlawanan dari resultan.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_x = sum(m_i r_i cos theta_i); U_y = sum(m_i r_i sin theta_i); U_R = hypot(U_x, U_y); theta_c = atan2(U_y, U_x) + 180 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: buat tabel m_i, r_i, theta_i. Langkah 2: hitung m_i r_i cos theta_i dan sin theta_i. Langkah 3: jumlahkan untuk memperoleh U_R dan sudut lawan theta_c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: m1 = 80 g (r = 150 mm, 30 deg) dan m2 = 60 g (r = 120 mm, 140 deg) menghasilkan U_R = 11,69 g.m pada 65,4 deg; koreksi di r_c = 180 mm butuh m_c = 65,0 g pada 245,4 deg. Latihan: verifikasi apakah U_x + m_c r_c cos theta_c mendekati nol (kunci: ya, sekitar 0).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk massa yang terletak pada satu bidang transversal atau cakram sangat tipis.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan metode komponen pada satu bidang. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda kuadran atan2 sehingga sudut koreksi meleset 180 deg ke sisi berat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Metode Poligon Vektor untuk Tiga Massa atau Lebih</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan alternatif grafis cepat untuk memeriksa perhitungan analitik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidakseimbangan Dinamis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk ketidakseimbangan Dinamis</li>
-    <li>Pokok kopel Tak Seimbang pada Rotor Panjang pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: margin keamanan terpilih, tanggal serta pemberi persetujuan, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — ketidakseimbangan Dinamis; kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang diambil kasus yang memuat ketidakseimbangan Dinamis, lalu ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketidakseimbangan Dinamis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan balancing satu bidang dengan tiga massa tak seimbang menggunakan poligon vektor tertutup.</p>
+  <h4>Poin bahasan</h4><p>Penyusunan vektor ujung ke pangkal; vektor penutup sebagai koreksi; pengecekan konsistensi sudut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat poligon tertutup: U_A + U_B + U_C + U_K = 0, sehingga U_K = -(U_A + U_B + U_C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gambar U_A, U_B, dan U_C sesuai skala dan arah. Langkah 2: hubungkan pangkal U_A ke ujung U_C untuk resultan. Langkah 3: balik arah vektor tersebut sebagai koreksi U_K.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga massa A (2,0 kg, 0,10 m, 0 deg), B (1,5 kg, 0,12 m, 110 deg), dan C (2,2 kg, 0,08 m, 230 deg) menghasilkan resultan U_R = 0,043 kg.m pada 53,6 deg; koreksi pada 233,6 deg. Latihan: hitung m_K jika r_K = 0,15 m (kunci: 0,28 kg).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan ketelitian analitik untuk toleransi ISO presisi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Pengecekan silang visual bagi Subbab 2.B. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar vektor ketiga dari pusat polar alih-alih ujung ke pangkal saat menyusun poligon tertutup.</p>
   </details>
-
   <details>
-  <summary><h3>D. Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Kriteria Rasio Diameter terhadap Lebar (D/b) untuk Satu Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan aturan praktis kapan balancing statik saja masih memadai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Pada akhir subbab, pembaca sanggup membedakan ketidakseimbangan Dinamis dari kopel Tak Seimbang pada Rotor Panjang: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk ketidakseimbangan Dinamis</li>
-    <li>Pokok kopel Tak Seimbang pada Rotor Panjang pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), jari-jari fillet (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — ketidakseimbangan Dinamis; kopel Tak Seimbang pada Rotor Panjang: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang yang memuat ketidakseimbangan Dinamis: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidakseimbangan Dinamis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memutuskan apakah suatu rotor cukup diseimbangkan satu bidang atau wajib dua bidang.</p>
+  <h4>Poin bahasan</h4><p>Rasio geometri D/b; pengaruh lengan aksial terhadap kopel tak seimbang; aturan praktis kecepatan kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria umum industri: balancing satu bidang umumnya memadai bila D/b >= 6 dan putaran kerja rendah hingga sedang (sekitar <= 1.000 rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur diameter luar D dan lebar aksial b rotor. Langkah 2: hitung rasio D/b. Langkah 3: bila D/b < 6 atau putaran tinggi, beralih ke balancing dinamis dua bidang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gila berdiameter D = 600 mm dan tebal b = 70 mm memiliki D/b = 8,57 >= 6 pada 750 rpm sehingga balancing satu bidang cukup. Latihan: nilai drum konveyor D = 300 mm, b = 900 mm (kunci: D/b = 0,33 < 6, wajib dua bidang).</p>
+  <h4>Batas Cakupan</h4><p>Aturan praktis ini tidak berlaku bagi rotor berkecepatan tinggi kelas G2,5 atau G1,0.</p>
+  <h4>Keterkaitan</h4><p>Panduan transisi menuju Bab 3. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memakai balancing satu bidang pada drum panjang yang memiliki rasio D/b jauh di bawah 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Balancing Statik dan Pengecekan Kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengikat kembali konsep satu bidang sebelum beralih ke ketidakseimbangan kopel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketidakseimbangan Dinamis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk ketidakseimbangan Dinamis</li>
-    <li>Pokok kopel Tak Seimbang pada Rotor Panjang pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, pengaruh beban kejut, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — ketidakseimbangan Dinamis; kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang yang memuat ketidakseimbangan Dinamis: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidakseimbangan Dinamis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi hasil koreksi statik dengan memeriksa kembali residu gaya pada sumbu X dan Y.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi dua arah ortogonal; perhitungan sisa eksentrisitas pasca-koreksi; pencatatan sudut acuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Residu U_res = hypot(sum U_x + m_c r_c cos theta_c, sum U_y + m_c r_c sin theta_c); dinyatakan lulus bila U_res <= U_per.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: masukkan kembali massa koreksi ke tabel awal. Langkah 2: hitung residu X dan Y. Langkah 3: bandingkan U_res terhadap batas U_per.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika U_per = 120 g.mm dan pembulatan lubang koreksi menyisakan U_res = 65 g.mm, rotor lulus uji statik. Latihan: hitung persen margin aman untuk kasus tersebut (kunci: 45,8%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pengujian momen kopel dinamis.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian keseimbangan satu bidang. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan rotor lulus uji statik tanpa menghitung ulang residu vektor U_res setelah pembulatan gram.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Pada akhir subbab, pembaca sanggup membedakan ketidakseimbangan Dinamis dari kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk ketidakseimbangan Dinamis</li>
-    <li>Pokok kopel Tak Seimbang pada Rotor Panjang pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — ketidakseimbangan Dinamis; kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang diambil kasus yang memuat ketidakseimbangan Dinamis, lalu ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketidakseimbangan Dinamis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang untuk dipakai pada bab berikutnya, "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada ketidakseimbangan Dinamis dan Kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara ketidakseimbangan Dinamis dan kopel Tak Seimbang pada Rotor Panjang: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku; Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku; Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku; Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Ketidakseimbangan Kopel dan Dinamis</h2></summary>
+<p><strong>Catatan:</strong> Memperluas analisis dari satu bidang ke efek aksial yang menimbulkan momen goyang pada bantalan.</p>
   <details>
-  <summary><h3>A. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Konsep Ketidakseimbangan Kopel Murni</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kondisi dua massa sama besar berlawanan arah yang terpisah jarak aksial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Pada akhir subbab, pembaca sanggup membedakan syarat Keseimbangan Statik dari dinamis untuk Rotor Kaku: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: putaran poros (rpm), sudut tekan (derajat), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Istilah penyusunnya — syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku diambil kasus yang memuat syarat Keseimbangan Statik, lalu syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data syarat Keseimbangan Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Ke depan, hasilnya diteruskan ke "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung momen kopel tak seimbang dan reaksi berlawanan fase pada dua bantalan.</p>
+  <h4>Poin bahasan</h4><p>Resultan gaya sama dengan nol namun resultan momen tidak nol; sifat goyang (wobble) saat berputar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua massa m sama besar di jari-jari r, beda fase 180 deg, jarak aksial d: M_c = m r d omega^2; reaksi bantalan R = M_c / L.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan jumlah gaya statik nol. Langkah 2: hitung kopel M_c = m r d omega^2. Langkah 3: bagi dengan bentang bantalan L untuk reaksi R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua massa 50 g pada r = 100 mm berjarak aksial d = 0,50 m (beda fase 180 deg) di 3.000 rpm menghasilkan M_c = 246,7 N.m; pada bantalan L = 0,80 m muncul R = 308,4 N berlawanan fase. Latihan: hitung M_c jika d diubah menjadi 0,25 m (kunci: 123,4 N.m).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas rotor kaku; lendutan poros akibat kopel berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Dasar perbedaan statik dan dinamis. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan faktor jarak aksial d saat menghitung momen kopel atau salah membagi L untuk reaksi bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Ketidakseimbangan Quasi-Statik</h3></summary>
+  <p><strong>Catatan:</strong> Menggambarkan kasus khusus gabungan statik dan kopel yang dapat diatasi satu massa bila posisinya tepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat Keseimbangan Statik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: distribusi beban tidak merata, rentang putaran operasi, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus syarat Keseimbangan Statik dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data syarat Keseimbangan Statik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kondisi quasi-statik ketika sumbu utama inersia memotong sumbu putar bukan di pusat massa.</p>
+  <h4>Poin bahasan</h4><p>Geometri sumbu utama inersia miring; perpotongan pada salah satu bidang ujung; bedanya dengan ketidakseimbangan dinamis umum.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada quasi-statik, satu massa koreksi pada bidang yang memotong sumbu putar sekaligus menghilangkan gaya dan momen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek lokasi bidang perpotongan sumbu utama inersia dan sumbu putar. Langkah 2: bila perpotongan tepat di pusat massa, ia statik murni; bila di tempat lain, ia quasi-statik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas gantung (overhung) bermassa tak seimbang di satu bidang ujung sering mendekati quasi-statik bila ketidakseimbangan terkonsentrasi di cakram impeler. Latihan: jelaskan mengapa dua bidang tetap dipakai bila cakram tebal (kunci: ada distribusi massa sepanjang sumbu aksial).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan konseptual dan pemodelan awal rotor gantung.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi klasifikasi empat tipe ketidakseimbangan. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka semua ketidakseimbangan kipas gantung dapat diselesaikan selamanya hanya dengan satu bidang koreksi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Ketidakseimbangan Dinamis Umum dan Sumbu Utama Inersia</h3></summary>
+  <p><strong>Catatan:</strong> Memadukan pergeseran paralel dan kemiringan sumbu utama inersia secara bersamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai syarat Keseimbangan Statik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, ukuran akhir siap gambar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus syarat Keseimbangan Statik dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data syarat Keseimbangan Statik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan syarat perlu dan cukup keseimbangan dinamis penuh suatu benda kaku berputar.</p>
+  <h4>Poin bahasan</h4><p>Gaya resultan tak nol plus momen kopel tak nol; kedua syarat sum F = 0 dan sum M = 0; tensor inersia dan produk inersia I_xz, I_yz.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keseimbangan dinamis penuh tercapai bila I_xz = 0, I_yz = 0, dan pusat massa terletak tepat pada sumbu putar (x_G = y_G = 0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa apakah sumbu putar melalui pusat massa (sum m r = 0). Langkah 2: periksa apakah sum m r z = 0. Langkah 3: koreksi pada dua bidang berbeda untuk memenuhi keduanya sekaligus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros silinder berlubang tidak simetris memiliki I_xz tak nol meski pusat massanya di sumbu; saat berputar muncul gaya goyang 1x RPM. Latihan: sebutkan dua syarat skalar agar rotor kaku seimbang dinamis (kunci: jumlah gaya = 0 dan jumlah momen = 0).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan lengkap tensor inersia 3D umum di luar sumbu putar tetap.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan matematis Bab 4. Sumber: Beer, Johnston, Cornwell, Self, & Sanghi (2020), Vector Mechanics for Engineers: Dynamics, ed. ke-12, Bab 16 & 18.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan syarat sum F = 0 sebagai bukti cukup bahwa produk inersia I_xz dan I_yz sudah nol.</p>
   </details>
-
   <details>
-  <summary><h3>D. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Perbandingan Empat Jenis Ketidakseimbangan Rotor</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum beda gejala, fase bantalan, dan jumlah bidang koreksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat Keseimbangan Statik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus syarat Keseimbangan Statik dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data syarat Keseimbangan Statik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan ketidakseimbangan statik, kopel, quasi-statik, dan dinamis dari perilaku fase antar-bantalan.</p>
+  <h4>Poin bahasan</h4><p>Statik: sefase (0 deg) di dua bantalan. Kopel: berlawanan fase (180 deg). Dinamis: beda fase sembarang antara 0 dan 180 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_statik = U_A + U_B; U_kopel = (U_A - U_B) / 2 pada rotor simetris.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur amplitudo dan fase getaran 1x di bantalan kiri dan kanan. Langkah 2: hitung selisih fase. Langkah 3: klasifikasikan tipe ketidakseimbangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila bantalan kiri 4 mm/s @ 30 deg dan kanan 4 mm/s @ 210 deg (selisih 180 deg), dominan kopel murni. Latihan: klasifikasikan pembacaan kiri 3 mm/s @ 60 deg dan kanan 3 mm/s @ 60 deg (kunci: statik murni).</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi sederhana untuk rotor simetris di antara dua tumpuan.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju diagnostik lapangan. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Membaca beda fase 180 deg antar-bantalan sebagai ketidakseimbangan statik murni.</p>
   </details>
-
   <details>
-  <summary><h3>E. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Mengapa Keseimbangan Statik Tidak Menjamin Keseimbangan Dinamis</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kasus industri ketika rotor lolos uji statik tetapi tetap bergetar hebat saat diputar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat Keseimbangan Statik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, pencatatan angka penentu, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku diambil kasus yang memuat syarat Keseimbangan Statik, lalu syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data syarat Keseimbangan Statik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan secara matematis bahwa sum F = 0 masih memungkinkan reaksi bantalan besar.</p>
+  <h4>Poin bahasan</h4><p>Lengan momen aksial z pada drum panjang; ketergantungan M terhadap omega^2; konsekuensi pada turbin dan rol kertas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika U_1 = -U_2 pada jarak d != 0, maka U_1 + U_2 = 0 tetapi reaksi bantalan R = |U_1| d omega^2 / L != 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek rasio D/b dan putaran kerja. Langkah 2: hitung momen kopel potensial dari toleransi penempatan massa. Langkah 3: terapkan balancing dua bidang untuk menolkan kopel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor 80 kg dengan U_sisa 40 g pada 50 mm (2,0 g.m) di n = 1.800 rpm menimbulkan gaya F = 71,1 N bila tidak dikoreksi. Latihan: hitung gaya bila putaran turun separuh ke 900 rpm (kunci: 17,8 N).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas resonansi struktural rumah bantalan.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan perlunya Bab 4 (dua bidang). Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira keseimbangan statik otomatis menghilangkan gaya goyang ketika putaran dinaikkan dua kali lipat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil syarat Keseimbangan Statik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, pola kegagalan tipikal, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus syarat Keseimbangan Statik dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data syarat Keseimbangan Statik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Pada akhir subbab, pembaca sanggup membedakan syarat Keseimbangan Statik dari dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk syarat Keseimbangan Statik</li>
-    <li>Pokok dinamis untuk Rotor Kaku pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kelas toleransi komponen, ukuran pasang dan suaian, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — syarat Keseimbangan Statik; dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku yang memuat syarat Keseimbangan Statik: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada syarat Keseimbangan Statik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal syarat Keseimbangan Statik dan Dinamis untuk Rotor Kaku untuk dipakai pada bab berikutnya, "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi; Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi; Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi; Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Metode Balancing Dinamis Dua Bidang</h2></summary>
+<p><strong>Catatan:</strong> Menyajikan prosedur analitik dan grafis untuk menyeimbangkan rotor kaku pada dua bidang koreksi sembarang.</p>
   <details>
-  <summary><h3>A. Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Pemilihan Dua Bidang Koreksi dan Bidang Acuan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan sistem koordinat silinder dan titik acuan momen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: kurva faktor koreksi, nomor tabel dan edisi standar, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Ke depan, hasilnya diteruskan ke "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih lokasi aksial dua bidang koreksi yang aman secara mekanis dan memaksimalkan lengan pemisah.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan aksial L_AB yang cukup besar agar massa koreksi kecil; penentuan bidang acuan di A (z = 0); tanda positif sumbu z.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sensitivitas koreksi berbanding terbalik dengan jarak L_AB: semakin kecil L_AB, semakin besar massa koreksi yang dibutuhkan untuk menolkan kopel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan bidang koreksi A sebagai z = 0. Langkah 2: ukur jarak z_i setiap massa tak seimbang dan jarak L_AB ke bidang B. Langkah 3: pilih jari-jari koreksi r_A dan r_B yang bebas benturan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada rotor generator panjang 1,2 m, pemilihan bidang koreksi terpisah 0,80 m membutuhkan setengah massa koreksi dibanding pemisahan 0,40 m. Latihan: mengapa kedua bidang koreksi tidak boleh berimpit (kunci: L_AB = 0 menyebabkan pembagian nol, kopel tak dapat dinetralkan).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perancangan geometris flensa atau cincin koreksi.</p>
+  <h4>Keterkaitan</h4><p>Persiapan wajib sebelum menyusun persamaan dua bidang. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih dua bidang koreksi terlalu berdekatan sehingga lengan L_AB kecil dan massa koreksi membengkak tajam.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Persamaan Kesetimbangan Gaya dan Momen Dua Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan sistem dua persamaan vektor linear untuk U_A dan U_B.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, batas defleksi fungsional, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi diambil kasus yang memuat penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman, lalu penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan besar dan sudut vektor koreksi U_A dan U_B secara analitik dari data beberapa massa tak seimbang.</p>
+  <h4>Poin bahasan</h4><p>Persamaan momen terhadap bidang A untuk mengeliminasi U_A; persamaan gaya untuk mencari U_A; penguraian x dan y.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_B = -(1 / L_AB) sum(U_i z_i); U_A = -sum(U_i) - U_B; massa koreksi m_A = |U_A| / r_A dan m_B = |U_B| / r_B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: susun tabel m_i, r_i, z_i, theta_i, serta hasil kali U_i z_i. Langkah 2: hitung komponen x dan y dari momen untuk mencari U_B. Langkah 3: substitusi balik ke persamaan gaya untuk U_A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: u1 = 100 g at 150 mm, z=0,10 m, 20 deg dan u2 = 120 g at 120 mm, z=0,30 m, 150 deg dengan L_AB = 0,40 m menghasilkan U_B = 8,87 g.m @ 311,1 deg (m_B = 59,1 g di r=150 mm) dan U_A = 9,35 g.m @ 217,2 deg (m_A = 62,3 g di r=150 mm). Latihan: verifikasi bahwa momen di B terhadap semua vektor sama dengan nol (kunci: selisih pembulatan ~0).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku bagi rotor kaku dengan kecepatan jauh di bawah frekuensi kritis.</p>
+  <h4>Keterkaitan</h4><p>Inti matematis balancing dua bidang. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan U_i z_i tanpa memperhatikan tanda positif/negatif koordinat aksial z terhadap bidang acuan A.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Metode Grafis Poligon Momen dan Gaya (Dalby)</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan penyelesaian dua bidang menggunakan diagram kopel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, perubahan warna permukaan, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi yang memuat penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi hasil analitik dua bidang dengan konstruksi poligon momen dan poligon gaya.</p>
+  <h4>Poin bahasan</h4><p>Poligon momen di bidang acuan A; aturan vektor positif/negatif untuk z negatif; penutupan poligon gaya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang setiap sisi poligon momen sebanding dengan U_i z_i (kg.m^2); vektor penutupnya mewakili U_B L_AB.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gambarkan poligon momen terhadap A menurut skala. Langkah 2: ukur vektor penutup untuk menentukan U_B dan sudutnya. Langkah 3: gambarkan poligon gaya termasuk U_B untuk menemukan U_A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus Subbab 4.B, vektor penutup poligon momen memiliki panjang proporsional dengan 3,547 g.m^2 pada arah 311,1 deg. Latihan: bagaimana arah momen bila suatu massa terletak di kiri bidang acuan A (z < 0) (kunci: arah vektor momen dibalik 180 deg).</p>
+  <h4>Batas Cakupan</h4><p>Metode grafis kini lebih tepat untuk pengecekan cepat terhadap hitungan komputer.</p>
+  <h4>Keterkaitan</h4><p>Pengecekan silang visual bagi Subbab 4.B. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pembalikan arah 180 deg pada vektor momen untuk massa yang terletak di belakang bidang acuan (z < 0).</p>
   </details>
-
   <details>
-  <summary><h3>D. Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Bentuk Matriks untuk Perhitungan Spreadsheet dan Python</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun persamaan dua bidang agar mudah diotomatisasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, kapasitas beban dinamis, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi diambil kasus yang memuat penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan, lalu penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan sistem kesetimbangan dua bidang ke dalam persamaan matriks 2x2 komponen x dan y.</p>
+  <h4>Poin bahasan</h4><p>Format matriks A x = b untuk koordinat x dan y terpisah; pengecekan determinan L_AB tak nol; validasi balik.</p>
+  <h4>Definisi &amp; notasi</h4><p>[1, 1; 0, L_AB] [U_Ax; U_Bx] = [-sum U_ix; -sum U_ix z_i], dan identik untuk komponen y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: masukkan daftar massa dalam array atau tabel. Langkah 2: bentuk vektor ruas kanan. Langkah 3: selesaikan matriks dan konversi kembali ke bentuk polar (m, theta).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan matriks 2x2 di atas, jika z_A = 0,05 m dan z_B = 0,45 m (tidak mulai dari nol), baris kedua menjadi [z_A, z_B]. Latihan: hitung determinan matriks umum untuk bidang di z_A dan z_B (kunci: z_B - z_A).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas antarmuka perangkat lunak mesin balancing komersial tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori dengan otomasi hitung. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar baris dan kolom saat menyusun matriks 2x2 komponen x dan y untuk koordinat bidang yang tidak mulai dari nol.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Ringkasan Kasus Rotor Gantung (Overhung)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kasus ketika kedua massa atau bidang koreksi berada di luar rentang tumpuan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Pada akhir subbab, pembaca sanggup membedakan penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, sumber selisih utama, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi yang memuat penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi untuk dipakai pada bab berikutnya, "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penyeimbangan Satu Bidang dengan Massa Koreksi pada Jari-Jari Koreksi: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan tanda positif dan negatif koordinat aksial z dengan benar pada rotor gantung.</p>
+  <h4>Poin bahasan</h4><p>Koordinat z negatif di sisi luar bidang acuan; pembesaran reaksi bantalan akibat efek tuas; kewaspadaan tanda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila bidang koreksi di luar bantalan, rasio (z / L) > 1 sehingga beban bantalan terdekat lebih besar daripada gaya ketidakseimbangan sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan arah +z secara tegas. Langkah 2: beri tanda negatif pada semua posisi di belakang bidang acuan. Langkah 3: jalankan persamaan Subbab 4.B tanpa mengubah rumus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: impeler kipas gantung berada 0,20 m di luar bantalan kanan sementara jarak antar-bantalan 0,50 m; gaya F = 300 N di impeler menghasilkan reaksi 420 N di bantalan kanan dan 120 N arah balik di bantalan kiri. Latihan: periksa apakah 420 - 120 = 300 N (kunci: ya, seimbang).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi poros dan tumpuan tetap kaku.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi variasi geometri rotor industri. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan reaksi bantalan rotor gantung selalu lebih kecil dari gaya ketidakseimbangan tanpa memeriksa rasio z/L.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang; Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang; Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang; Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Standar Kualitas Balancing ISO 21940-11</h2></summary>
+<p><strong>Catatan:</strong> Menerjemahkan kode mutu G menjadi batas ketidakseimbangan residu yang diizinkan (U_per) dalam satuan g.mm.</p>
   <details>
-  <summary><h3>A. Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Arti Fisis Kelas Mutu G (G0,4 hingga G4000)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep kecepatan eksentrisitas pusat massa e_per omega.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyeimbangan Dua Bidang dengan Persamaan Gaya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penyeimbangan Dua Bidang dengan Persamaan Gaya</li>
-    <li>Pokok kopel Tak Seimbang pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, batas putaran katalog, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Dua Bidang dengan Persamaan Gaya; kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang yang memuat penyeimbangan Dua Bidang dengan Persamaan Gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Dua Bidang dengan Persamaan Gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Ke depan, hasilnya diteruskan ke "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menginterpretasikan nilai G dalam ISO 21940-11 dan membedakannya dari kecepatan getaran casing ISO 20816.</p>
+  <h4>Poin bahasan</h4><p>Skala logaritmik rasio 2,5 per tingkat; makna fisis mm/s sebagai kecepatan orbit titik berat; pembaruan dari ISO 1940-1.</p>
+  <h4>Definisi &amp; notasi</h4><p>G = e_per * omega (mm/s), dengan e_per dalam mm dan omega dalam rad/s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi jenis mesin dan putaran kerja maksimum. Langkah 2: pilih grade G yang disarankan standar. Langkah 3: catat bahwa G bersifat konstan untuk jenis mesin serupa tanpa bergantung ukuran rotor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: grade G6,3 berarti batas kecepatan pusat massa adalah 6,3 mm/s, sekitar 2,5 kali lebih longgar dari G2,5. Latihan: sebutkan mengapa menuntut G1,0 untuk penghancur batu G16 tidak ekonomis (kunci: biaya dan waktu presisi meningkat tajam tanpa manfaat operasional nyata).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas batas getaran rumah bantalan ISO 20816 (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Standar penerimaan hasil balancing rotor kaku. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan grade G (mm/s kecepatan titik berat) dengan batas getaran casing RMS pada ISO 20816.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Menghitung e_per dan U_per dari Massa dan Putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan rumus utama konversi grade G ke toleransi praktis g.mm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Dua Bidang dengan Persamaan Gaya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penyeimbangan Dua Bidang dengan Persamaan Gaya</li>
-    <li>Pokok kopel Tak Seimbang pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, toleransi selisih persen, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Dua Bidang dengan Persamaan Gaya; kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Dua Bidang dengan Persamaan Gaya dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Dua Bidang dengan Persamaan Gaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung eksentrisitas spesifik izin e_per dan ketidakseimbangan residu izin U_per secara presisi.</p>
+  <h4>Poin bahasan</h4><p>Konstanta konversi 60.000 / (2 pi) = 9.549,3 (sering dibulatkan 9.550); satuan mikrometer dan g.mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>e_per (mikrometer) = (G * 9.549,3) / n (rpm); U_per (g.mm) = e_per * m_kg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung e_per dari G dan n_maks. Langkah 2: kalikan dengan massa total rotor m_kg untuk U_per total. Langkah 3: bagi ke bidang koreksi sesuai geometri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa 45 kg pada 1.500 rpm (G6,3) memiliki e_per = 40,11 mikrometer dan U_per = 1.804,8 g.mm. Turbin 120 kg pada 3.000 rpm (G2,5) memiliki e_per = 7,96 mikrometer dan U_per = 954,9 g.mm. Latihan: hitung U_per untuk penghancur 200 kg pada 600 rpm, G16 (kunci: 50.930 g.mm).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk rotor kaku; rotor fleksibel mengacu ke ISO 21940-12.</p>
+  <h4>Keterkaitan</h4><p>Perhitungan wajib pada setiap laporan balancing. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memasukkan putaran kerja maksimum n_maks sehingga toleransi U_per terlalu longgar atau terlalu ketat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Pemilihan Grade G Berdasarkan Jenis Mesin Industri</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan aplikasi umum ke kelas mutu yang sesuai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Pada akhir subbab, pembaca sanggup membedakan penyeimbangan Dua Bidang dengan Persamaan Gaya dari kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penyeimbangan Dua Bidang dengan Persamaan Gaya</li>
-    <li>Pokok kopel Tak Seimbang pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: baris tabel bergeser, baris tabel bergeser, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Dua Bidang dengan Persamaan Gaya; kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Dua Bidang dengan Persamaan Gaya dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Dua Bidang dengan Persamaan Gaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih grade ISO 21940-11 yang tepat untuk pompa, kipas, motor listrik, turbin, dan spindel presisi.</p>
+  <h4>Poin bahasan</h4><p>G16: penghancur dan poros kardanan; G6,3: pompa, kipas, motor umum; G2,5: turbin gas/uap, kompresor; G1,0/G0,4: spindel presisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan; pemilihan mengikuti tabel rekomendasi jenis rotor ISO 21940-11.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: klasifikasikan jenis mesin. Langkah 2: periksa apakah ada spesifikasi pabrikan OEM yang lebih ketat (mis. API 610). Langkah 3: tetapkan grade G pada gambar teknik lengkap dengan n_maks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: spindel mesin perkakas 5 kg pada 6.000 rpm (G1,0) hanya mengizinkan e_per = 1,59 mikrometer dan U_per = 7,96 g.mm. Latihan: grade apa yang lazim untuk kipas sentrifugal komersial (kunci: G6,3).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan ketentuan kontrak khusus industri migas (API 610/612).</p>
+  <h4>Keterkaitan</h4><p>Panduan praktis spesifikasi gambar teknik. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menuntut kelas presisi G1,0 pada mesin kasar kelas G16 tanpa alasan teknis yang sepadan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Alokasi U_per ke Dua Bidang Koreksi</h3></summary>
+  <p><strong>Catatan:</strong> Membagi toleransi total secara proporsional terhadap lokasi pusat massa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Dua Bidang dengan Persamaan Gaya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penyeimbangan Dua Bidang dengan Persamaan Gaya</li>
-    <li>Pokok kopel Tak Seimbang pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: biaya dan ketersediaan, angka terpilih untuk gambar kerja, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Dua Bidang dengan Persamaan Gaya; kopel Tak Seimbang: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang yang memuat penyeimbangan Dua Bidang dengan Persamaan Gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Dua Bidang dengan Persamaan Gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas ketidakseimbangan residu per bidang pada rotor simetris maupun asimetris.</p>
+  <h4>Poin bahasan</h4><p>Pembagian 50/50 untuk rotor simetris; pembagian proporsional untuk rotor asimetris berdasarkan jarak ke masing-masing bidang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk bidang A dan B dengan jarak masing-masing d_A dan d_B dari pusat massa: U_per,A = U_per * (d_B / L_AB), U_per,B = U_per * (d_A / L_AB).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung U_per total. Langkah 2: ukur posisi pusat massa terhadap bidang koreksi. Langkah 3: terapkan proporsi lengan terbalik agar toleransi tetap adil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kipas 28 kg, 1.450 rpm (G6,3), U_per total = 1.161,7 g.mm; bila simetris, masing-masing bidang memperoleh 580,9 g.mm. Latihan: jika pusat massa lebih dekat ke A (d_A = 0,2 m, d_B = 0,6 m), hitung persen U_per untuk bidang A (kunci: 75%).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada rotor kaku dua bidang di antara tumpuan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 5.B untuk implementasi dua bidang. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Membagi U_per selalu 50/50 pada rotor asimetris yang pusat massanya jauh lebih dekat ke salah satu bidang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Mengubah U_per Menjadi Batas Massa pada Jari-Jari Koreksi</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan target timbangan kerja bagi teknisi bengkel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Dua Bidang dengan Persamaan Gaya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penyeimbangan Dua Bidang dengan Persamaan Gaya</li>
-    <li>Pokok kopel Tak Seimbang pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), modul atau diametral pitch, gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Dua Bidang dengan Persamaan Gaya; kopel Tak Seimbang: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang diambil kasus yang memuat penyeimbangan Dua Bidang dengan Persamaan Gaya, lalu penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Dua Bidang dengan Persamaan Gaya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung massa berat sisa maksimum yang diizinkan pada radius koreksi r_c tertentu.</p>
+  <h4>Poin bahasan</h4><p>Hubungan m_per = U_per / r_c; dampak jari-jari besar pada kemudahan pencapaian toleransi.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_per (gram) = U_per (g.mm) / r_c (mm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ambil U_per per bidang. Langkah 2: ukur radius koreksi r_c sebenarnya. Langkah 3: bagi U_per dengan r_c untuk memperoleh gram batas atas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pompa G6,3 dengan U_per per bidang = 902,4 g.mm dan r_c = 120 mm, batas massa residu adalah 7,52 g. Latihan: berapa batas massa bila r_c diperbesar menjadi 240 mm (kunci: 3,76 g).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik pengikatan bobot sementara atau permanen (Bab 9).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani standar ISO dengan eksekusi bengkel. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memakai radius nominal luar rotor saat menghitung m_per padahal lubang koreksi berada di radius lebih kecil.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Dua Bidang dengan Persamaan Gaya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penyeimbangan Dua Bidang dengan Persamaan Gaya</li>
-    <li>Pokok kopel Tak Seimbang pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, rentang putaran operasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Dua Bidang dengan Persamaan Gaya; kopel Tak Seimbang: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Dua Bidang dengan Persamaan Gaya dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Dua Bidang dengan Persamaan Gaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang untuk dipakai pada bab berikutnya, "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Dua Bidang dengan Persamaan Gaya dan Kopel Tak Seimbang: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba; Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba; Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba; Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Pengukuran Fase, Amplitudo, dan Referensi Sudut</h2></summary>
+<p><strong>Catatan:</strong> Memastikan konvensi pengukuran sudut fase yang konsisten sebelum memulai balancing lapangan.</p>
   <details>
-  <summary><h3>A. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Pengertian Sudut Fase dan Tanda Acuan (Tachometer/Keyphasor)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan hubungan waktu antara pulsa satu kali per putaran dan puncak getaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prosedur Penyeimbangan Lapangan: Ukur Fasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: perbandingan antar-kandidat, angka terpilih untuk gambar kerja, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Keputusan Desain Akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba diambil kasus yang memuat prosedur Penyeimbangan Lapangan: Ukur Fasa, lalu prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prosedur Penyeimbangan Lapangan: Ukur Fasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Ke depan, hasilnya diteruskan ke "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara prosedur Penyeimbangan Lapangan: Ukur Fasa dan amplitudo, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membaca dan memplot sudut fase getaran 1x RPM secara konsisten pada diagram polar.</p>
+  <h4>Poin bahasan</h4><p>Sinyal 1x referensi (pita reflektif atau alur pasak); arah putaran rotor; perbedaan konvensi phase lag dan phase lead.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut fase phi adalah selisih waktu delta_t antara pulsa referensi dan puncak gelombang 1x dikalikan 360/T derajat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pasang pita reflektif pada poros. Langkah 2: catat arah putaran dari sisi pandang tetap. Langkah 3: tetapkan satu konvensi sudut (selalu berlawanan arah putaran untuk pelacak berat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika periode putaran 40 ms dan puncak getaran tertinggal 10 ms setelah pulsa, sudut lag adalah 90 deg. Latihan: berapa sudut lag jika keterlambatan 5 ms pada 1.500 rpm (kunci: 45 deg).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail instalasi perangkat keras sensor akselerometer.</p>
+  <h4>Keterkaitan</h4><p>Kunci mencegah kesalahan pemasangan bobot koreksi. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memindahkan posisi pita reflektif atau sudut pandang pengamat di tengah-tengah rangkaian run uji.</p>
   </details>
-
   <details>
-  <summary><h3>B. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Konvensi Sudut Berlawanan Arah Putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari pembalikan lokasi koreksi 180 derajat atau pencerminan sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prosedur Penyeimbangan Lapangan: Ukur Fasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: diameter nominal (mm), tegangan izin (MPa), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Notasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prosedur Penyeimbangan Lapangan: Ukur Fasa dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prosedur Penyeimbangan Lapangan: Ukur Fasa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan posisi sudut fisik pada rotor berdasarkan pembacaan alat ukur fase lag.</p>
+  <h4>Poin bahasan</h4><p>Aturan tangan dan pandang satu arah (mis. dari sisi penggerak ke yang digerakkan); penomoran sudut 0, 90, 180, 270 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada konvensi phase lag, angka sudut pada rotor bertambah berlawanan arah putaran dari pita reflektif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: beri tanda 0 deg di pita reflektif. Langkah 2: tandai kelipatan 45 atau 90 deg berlawanan arah putar. Langkah 3: jaga posisi pengamat tetap sama sepanjang uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor berputar searah jarum jam saat dilihat dari depan; tanda 90 deg berada 90 deg berlawanan jarum jam dari titik 0 deg. Latihan: ke mana arah penomoran bila rotor berputar berlawanan jarum jam (kunci: searah jarum jam).</p>
+  <h4>Batas Cakupan</h4><p>Konvensi dapat berbeda antar merek alat, wajib dicek manual masing-masing.</p>
+  <h4>Keterkaitan</h4><p>Menghilangkan galat paling sering di lapangan. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menandai sudut rotor searah putaran padahal alat ukur memakai konvensi phase lag berlawanan arah putaran.</p>
   </details>
-
   <details>
-  <summary><h3>C. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Filter Sinkron 1x RPM dan Syarat Kestabilan Sinyal</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan data amplitudo dan fase benar-benar berasal dari ketidakseimbangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prosedur Penyeimbangan Lapangan: Ukur Fasa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: beban kerja terukur, beban kerja terukur, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Persamaan Kerja) diurai lebih dulu, sebab kekeliruan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba diambil kasus yang memuat prosedur Penyeimbangan Lapangan: Ukur Fasa, lalu prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prosedur Penyeimbangan Lapangan: Ukur Fasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara prosedur Penyeimbangan Lapangan: Ukur Fasa dan amplitudo, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menilai kapan pembacaan getaran layak dipakai untuk menghitung massa uji dan koreksi.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan komponen 1x dari derau harmonik lain; syarat kestabilan fase (+/- 5 deg) dan pengulangan amplitudo.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kualitas data baik jika fluktuasi fase kecil selama beberapa siklus rata-rata dan kecepatan putar konstan (variasi < 1%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tunggu suhu dan putaran mesin stabil. Langkah 2: ambil rata-rata beberapa siklus pada filter 1x. Langkah 3: bila fase melompat-lompat liar, hentikan balancing dan periksa kelonggaran mekanis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan 6,2; 6,3; dan 6,2 mm/s dengan fase 41, 40, dan 42 deg dinyatakan stabil. Latihan: bolehkah balancing diteruskan bila fase berubah dari 30 deg ke 140 deg tanpa mengubah bobot (kunci: tidak, periksa kelonggaran atau resonansi).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis diagnosis kerusakan bantalan atau misalignment (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Gerbang mutu data sebelum masuk Bab 7. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mencatat data fase ketika kecepatan putar masih berubah-ubah atau terdapat kelonggaran mekanis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Hubungan Heavy Spot dan High Spot</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan posisi massa berat aktual dari posisi simpangan getaran puncak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prosedur Penyeimbangan Lapangan: Ukur Fasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pemeriksaan satuan tiap langkah, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba yang memuat prosedur Penyeimbangan Lapangan: Ukur Fasa: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prosedur Penyeimbangan Lapangan: Ukur Fasa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa fase lag bergeser saat putaran mendekati atau melewati kecepatan kritis.</p>
+  <h4>Poin bahasan</h4><p>Heavy spot (massa berat); high spot (puncak getaran sensor); pengaruh rasio frekuensi omega/omega_n dan redaman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jauh di bawah kritis: lag mendekati 0 deg; tepat di kritis: lag sekitar 90 deg; jauh di atas kritis: lag mendekati 180 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ketahui apakah mesin di bawah atau di atas kecepatan kritis. Langkah 2: gunakan bobot uji (trial weight) untuk mengukur sudut lag aktual sistem tanpa menebak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa kaku berkerja jauh di bawah kritis biasanya memiliki sudut lag kecil antara heavy spot dan high spot akibat redaman struktur. Latihan: mengapa kita tetap wajib melakukan trial run meski teori memprediksi lag 0 deg (kunci: redaman dan elastisitas fondasi selalu menggeser fase sistem nyata).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan fungsi transfer getaran orde dua secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Dasar fisis metode koefisien pengaruh. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menebak sudut koreksi langsung 180 deg dari high spot tanpa memperhitungkan pergeseran fase akibat redaman.</p>
   </details>
-
   <details>
-  <summary><h3>E. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Pengaruh Kopling, Pasak, dan Setengah Pasak (Half-Key)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga konsistensi massa saat rotor dilepas dan dipasang kembali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prosedur Penyeimbangan Lapangan: Ukur Fasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba diambil kasus yang memuat prosedur Penyeimbangan Lapangan: Ukur Fasa, lalu prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prosedur Penyeimbangan Lapangan: Ukur Fasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara prosedur Penyeimbangan Lapangan: Ukur Fasa dan amplitudo, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan konvensi setengah pasak ISO 21940-32 saat menyeimbangkan rotor berpasak di bengkel.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan full-key, no-key, dan half-key; menghindari ketidakseimbangan baru akibat kesalahan pasak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Massa setengah pasak kira-kira mengisi tepat separuh tinggi alur pasak di poros tanpa menonjol ke hub.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek dokumen rotor apakah diseimbangkan dengan half-key (standar ISO). Langkah 2: gunakan kunci setengah terukur selama spin di mesin balancing. Langkah 3: catat konvensi pasak pada laporan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pasak baja 10x8x50 mm bermassa sekitar 31 g; bila rotor diseimbangkan tanpa pasak lalu dipasang pasak penuh, muncul ketidakseimbangan baru ~15 g di radius poros. Latihan: mengapa sebagian besar pabrik modern memilih half-key (kunci: agar poros dan hub dapat dipertukarkan secara independen).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan praktis mekanis tanpa uji kekuatan pasak.</p>
+  <h4>Keterkaitan</h4><p>Mencegah ketidakseimbangan rakitan di lokasi. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menyeimbangkan poros dengan pasak penuh padahal kopling terpasang dirancang untuk konvensi setengah pasak.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prosedur Penyeimbangan Lapangan: Ukur Fasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, batas defleksi fungsional, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Kriteria Batas Aman — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prosedur Penyeimbangan Lapangan: Ukur Fasa dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prosedur Penyeimbangan Lapangan: Ukur Fasa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem syarat Grashof menentukan batang yang dapat berputar penuh, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prosedur Penyeimbangan Lapangan: Ukur Fasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk prosedur Penyeimbangan Lapangan: Ukur Fasa</li>
-    <li>Pokok amplitudo pada subbab ini</li>
-    <li>Pokok pasang Massa Coba pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, keausan berlebih, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — prosedur Penyeimbangan Lapangan: Ukur Fasa; amplitudo; pasang Massa Coba: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba yang memuat prosedur Penyeimbangan Lapangan: Ukur Fasa: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prosedur Penyeimbangan Lapangan: Ukur Fasa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba untuk dipakai pada bab berikutnya, "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prosedur Penyeimbangan Lapangan: Ukur Fasa dan Amplitudo, Pasang Massa Coba: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui koreksi Massa dengan Penambahan dan Pengurangan Material Rotor; Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor; Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor; Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Balancing Lapangan Satu Bidang: Metode Koefisien Pengaruh</h2></summary>
+<p><strong>Catatan:</strong> Melakukan penyeimbangan langsung pada mesin terpasang menggunakan vektor kompleks dan bobot uji.</p>
   <details>
-  <summary><h3>A. Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Pemilihan Besar dan Lokasi Massa Uji (Trial Weight)</h3></summary>
+  <p><strong>Catatan:</strong> Memilih massa uji yang cukup mengubah getaran tanpa membahayakan mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi Massa dengan Penambahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk koreksi Massa dengan Penambahan</li>
-    <li>Pokok pengurangan Material Rotor pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pencatatan hasil antara, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (koreksi Massa dengan Penambahan; pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koreksi Massa dengan Penambahan dan Pengurangan Material Rotor diambil kasus yang memuat koreksi Massa dengan Penambahan, lalu koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi Massa dengan Penambahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini koreksi Massa dengan Penambahan dan Pengurangan Material Rotor hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Ke depan, hasilnya diteruskan ke "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara koreksi Massa dengan Penambahan dan pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan perkiraan massa uji awal yang aman dan efektif menghasilkan pergeseran vektor minimal 30 persen.</p>
+  <h4>Poin bahasan</h4><p>Aturan 30% perubahan amplitudo atau 30 deg perubahan fase; perkiraan dari gaya 0,1 kali berat rotor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perkiraan praktis aman: m_T (gram) <= (0,1 * W_rotor * g) / (r_c * omega^2) yang menghasilkan gaya uji <= 10% berat rotor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur berat rotor dan radius koreksi. Langkah 2: hitung batas aman gaya uji (5-10% berat rotor). Langkah 3: pastikan pemasangan mekanis kuat sebelum menghidupkan mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kipas ringan 30 kg pada 1.500 rpm (omega = 157,1 rad/s) dan r = 0,20 m, batas 10% berat (29,4 N) memberi m_T maks sekitar 6 g. Latihan: apa akibatnya jika m_T terlalu kecil (kunci: perubahan vektor tenggelam oleh derau pengukuran).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan pemeriksaan keselamatan penguncian bobot putar.</p>
+  <h4>Keterkaitan</h4><p>Langkah kritis sebelum eksekusi run kedua. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasang massa uji terlalu besar hingga gaya uji membahayakan bantalan, atau terlalu kecil hingga tertutup derau.</p>
   </details>
-
   <details>
-  <summary><h3>B. Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Penurunan Koefisien Pengaruh Kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan hubungan linear antara massa pada rotor dan getaran di bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi Massa dengan Penambahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk koreksi Massa dengan Penambahan</li>
-    <li>Pokok pengurangan Material Rotor pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: nomor tabel dan edisi standar, kolom putaran atau ukuran, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — koreksi Massa dengan Penambahan; pengurangan Material Rotor: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koreksi Massa dengan Penambahan dan Pengurangan Material Rotor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koreksi Massa dengan Penambahan dan Pengurangan Material Rotor yang memuat koreksi Massa dengan Penambahan: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi Massa dengan Penambahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung vektor koefisien pengaruh alpha dan vektor koreksi W dari data run awal dan run uji.</p>
+  <h4>Poin bahasan</h4><p>Vektor awal O, vektor gabungan O+T, vektor efek T = (O+T) - O; persamaan linear kompleks.</p>
+  <h4>Definisi &amp; notasi</h4><p>alpha = ((O+T) - O) / T; W = -O / alpha = -O * T / ((O+T) - O).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: rekam vektor O (amplitudo dan fase awal). Langkah 2: pasang bobot uji T dan rekam O+T pada kecepatan sama. Langkah 3: hitung efek T_eff = (O+T) - O, lalu bagi -O oleh alpha.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: O = 8,0 mm/s @ 40 deg, T = 12 g @ 0 deg, dan O+T = 10,5 mm/s @ 95 deg memberi W = 10,88 g pada sudut 77,1 deg. Latihan: bila arah rotasi pengukuran sama, apakah bobot uji dilepas sebelum memasang W (kunci: ya, bila W dihitung terhadap kondisi awal tanpa T).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi sistem linear dan berulang pada kecepatan uji tetap.</p>
+  <h4>Keterkaitan</h4><p>Algoritma inti balancing lapangan satu bidang. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Lupa melepas bobot uji T sebelum memasang bobot koreksi W yang dihitung terhadap baseline awal O.</p>
   </details>
-
   <details>
-  <summary><h3>C. Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Penyelesaian Grafis Lingkaran dan Segitiga Vektor</h3></summary>
+  <p><strong>Catatan:</strong> Memberi pemahaman visual untuk verifikasi hitungan bilangan kompleks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi Massa dengan Penambahan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk koreksi Massa dengan Penambahan</li>
-    <li>Pokok pengurangan Material Rotor pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: syarat diterima atau ditolak, tegangan kerja terbesar, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (koreksi Massa dengan Penambahan; pengurangan Material Rotor: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koreksi Massa dengan Penambahan dan Pengurangan Material Rotor diambil kasus yang memuat koreksi Massa dengan Penambahan, lalu koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi Massa dengan Penambahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memecahkan koreksi satu bidang di kertas polar tanpa kalkulator bilangan kompleks.</p>
+  <h4>Poin bahasan</h4><p>Plot vektor O dan O+T dari titik asal; tarik vektor T_eff; skala rasio panjang dan putar sudut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio massa |W| / |T| = |O| / |T_eff|; sudut geser beta adalah sudut dari vektor T_eff menuju vektor -O.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: gambar O dan O+T dari pusat polar. Langkah 2: tarik garis dari ujung O ke ujung O+T (itulah T_eff). Langkah 3: ukur panjang dan sudut putarnya terhadap -O untuk menentukan W.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari data Subbab 7.B, panjang O adalah 8,0, rasio |O|/|T_eff| dikali 12 g memberi 10,88 g. Latihan: mengapa vektor koreksi diputar searah sudut dari T_eff ke -O (kunci: agar pengaruh massa koreksi tepat meniadakan vektor O).</p>
+  <h4>Batas Cakupan</h4><p>Ketelitian terbatas oleh skala gambar manual.</p>
+  <h4>Keterkaitan</h4><p>Pengecekan cepat terhadap galat tanda kalkulator. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengukur arah sudut putar antara vektor efek T_eff dan vektor lawan -O pada diagram polar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Run Pemangkasan (Trim Run) dan Verifikasi Akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menangani residu kecil akibat non-linearitas atau pembulatan massa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Pada akhir subbab, pembaca sanggup membedakan koreksi Massa dengan Penambahan dari pengurangan Material Rotor: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam koreksi Massa dengan Penambahan dan Pengurangan Material Rotor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk koreksi Massa dengan Penambahan</li>
-    <li>Pokok pengurangan Material Rotor pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: perubahan warna permukaan, perubahan warna permukaan, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (koreksi Massa dengan Penambahan; pengurangan Material Rotor: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koreksi Massa dengan Penambahan dan Pengurangan Material Rotor diambil kasus yang memuat koreksi Massa dengan Penambahan, lalu koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koreksi Massa dengan Penambahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung koreksi lanjutan (trim) bila getaran pasca-koreksi pertama masih sedikit di atas target.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan ulang koefisien pengaruh alpha yang sudah diketahui; penjumlahan massa akhir; kriteria berhenti.</p>
+  <h4>Definisi &amp; notasi</h4><p>W_trim = -O_residu / alpha; massa akhir merupakan jumlah vektor W_1 + W_trim.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: jalankan mesin dengan W_1 terpasang dan rekam O_residu. Langkah 2: jika sudah cukup rendah, selesai. Langkah 3: jika belum, hitung W_trim dengan alpha sebelumnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan data O2 = 6,0 @ 120 deg, T2 = 15 g @ 30 deg, dan O2+T2 = 4,5 @ 175 deg diperoleh W2 = 17,90 g @ 77,2 deg. Latihan: berapa putaran ekstra dibutuhkan bila koefisien pengaruh sudah tersimpan (kunci: cukup 1 trim run tambahan).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kriteria zona getaran penerimaan ISO 20816 (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Prosedur penyempurnaan di lapangan. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan trim run dengan mengubah RPM uji sehingga koefisien pengaruh alpha lama menjadi tidak sah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Pemecahan Masalah Data Run Uji yang Buruk</h3></summary>
+  <p><strong>Catatan:</strong> Mendiagnosis mengapa hasil koreksi justru memperbesar getaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian koreksi Massa dengan Penambahan dan Pengurangan Material Rotor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koreksi Massa dengan Penambahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk koreksi Massa dengan Penambahan</li>
-    <li>Pokok pengurangan Material Rotor pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: syarat pelumasan awal, syarat pelumasan awal, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — koreksi Massa dengan Penambahan; pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koreksi Massa dengan Penambahan dan Pengurangan Material Rotor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koreksi Massa dengan Penambahan dan Pengurangan Material Rotor yang memuat koreksi Massa dengan Penambahan: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi Massa dengan Penambahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini koreksi Massa dengan Penambahan dan Pengurangan Material Rotor hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, koreksi Massa dengan Penambahan dan Pengurangan Material Rotor: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koreksi Massa dengan Penambahan dan Pengurangan Material Rotor untuk dipakai pada bab berikutnya, "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenali penyebab kegagalan metode koefisien pengaruh seperti salah tanda sudut atau kelonggaran.</p>
+  <h4>Poin bahasan</h4><p>Tanda fase terbalik; bobot uji terlalu kecil; perubahan kecepatan antar-run; pengaruh termal poros melengkung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika getaran justru naik dengan sudut berlawanan, periksa apakah sudut koreksi dipasang 180 deg terbalik atau arah putar terbalik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa konsistensi RPM di semua run. Langkah 2: cek ulang tanda sudut dan posisi pita reflektif. Langkah 3: pastikan tidak ada benda lepas atau baut fondasi kendor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas yang dibersihkan setengah bagian menempel debu kembali selama uji akan membuat O berubah sendiri. Latihan: sebutkan dua syarat wajib sebelum percaya hasil perhitungan alpha (kunci: perubahan amplitudo/fase signifikan dan putaran tetap stabil).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup analisis getaran non-linear kompleks.</p>
+  <h4>Keterkaitan</h4><p>Pencegahan kegagalan operasional di lapangan. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Terus menambah iterasi koreksi padahal fase run awal melompat liar akibat baut fondasi kendor.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila; Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila; Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila; Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Balancing Lapangan Dua Bidang: Matriks Koefisien Pengaruh</h2></summary>
+<p><strong>Catatan:</strong> Memperluas metode koefisien pengaruh ke rotor panjang dengan efek silang (cross-effect) antar-bidang.</p>
   <details>
-  <summary><h3>A. Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Konsep Pengaruh Langsung dan Pengaruh Silang</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa bobot di bidang 1 turut mengubah getaran di bantalan 2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Pada akhir subbab, pembaca sanggup membedakan aplikasi Penyeimbangan pada Rotor Turbin dari kompresor dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk aplikasi Penyeimbangan pada Rotor Turbin</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Pokok pompa pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: pola kegagalan tipikal, umur pakai tersisa, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — aplikasi Penyeimbangan pada Rotor Turbin; kompresor; pompa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Penyeimbangan pada Rotor Turbin dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Penyeimbangan pada Rotor Turbin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Ke depan, hasilnya diteruskan ke "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun model linear 2x2 yang menghubungkan dua vektor massa koreksi dengan dua pembacaan bantalan.</p>
+  <h4>Poin bahasan</h4><p>Koefisien pengaruh langsung (alpha_11, alpha_22) dan silang (alpha_12, alpha_21); tiga kali putaran pengukuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Vektor hasil: V_1 = O_1 + alpha_11 W_1 + alpha_12 W_2; V_2 = O_2 + alpha_21 W_1 + alpha_22 W_2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ukur O_1 dan O_2 secara simultan. Langkah 2: pasang bobot uji T_1 di bidang 1, ukur V_1A dan V_2A. Langkah 3: lepas T_1, pasang T_2 di bidang 2, ukur V_1B dan V_2B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika memasang T_1 di kiri membuat getaran kiri berubah 3 mm/s dan kanan berubah 1,2 mm/s, terdapat efek silang 40% yang wajib dimasukkan matriks. Latihan: berapa kali minimal mesin dijalankan untuk balancing dua bidang koefisien pengaruh penuh (kunci: 3 run uji plus 1 run verifikasi).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku bila respons kedua bantalan linear dan stabil.</p>
+  <h4>Keterkaitan</h4><p>Fondasi balancing rotor panjang di lokasi. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengaruh silang (cross-effect) antar-bantalan pada rotor panjang dengan dua bidang terpisah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Menghitung Keempat Elemen Matriks [alpha]</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus eksplisit tiap elemen koefisien pengaruh kompleks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Pada akhir subbab, pembaca sanggup membedakan aplikasi Penyeimbangan pada Rotor Turbin dari kompresor dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk aplikasi Penyeimbangan pada Rotor Turbin</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Pokok pompa pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kelas toleransi komponen, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Penyeimbangan pada Rotor Turbin; kompresor; pompa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila yang memuat aplikasi Penyeimbangan pada Rotor Turbin: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Penyeimbangan pada Rotor Turbin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung alpha_11, alpha_21, alpha_12, dan alpha_22 dari tiga set pembacaan getaran lapangan.</p>
+  <h4>Poin bahasan</h4><p>Selisih vektor terhadap kondisi awal O_1 dan O_2; konversi ke satuan (mm/s)/g pada sudut tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>alpha_11 = (V_1A - O_1)/T_1; alpha_21 = (V_2A - O_2)/T_1; alpha_12 = (V_1B - O_1)/T_2; alpha_22 = (V_2B - O_2)/T_2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: kurangkan O_1 dan O_2 dari data uji 1 lalu bagi dengan T_1. Langkah 2: kurangkan O_1 dan O_2 dari data uji 2 lalu bagi dengan T_2. Langkah 3: susun ke dalam matriks kompleks 2x2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila T_1 = 20 g @ 0 deg mengubah bantalan 1 sebesar 4,0 @ 60 deg, maka alpha_11 = 0,20 (mm/s)/g @ 60 deg. Latihan: mengapa T_1 harus dilepas sebelum memasang T_2 pada prosedur standar ini (kunci: agar efek T_2 terisolasi langsung terhadap baseline awal).</p>
+  <h4>Batas Cakupan</h4><p>Prosedur penjumlahan bobot (tanpa melepas T_1) memakai rumus modifikasi selisih run berurutan.</p>
+  <h4>Keterkaitan</h4><p>Langkah komputasi inti dua bidang lapangan. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan T_1 terpasang saat mengukur uji T_2 ketika memakai rumus selisih langsung terhadap baseline awal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Inversi Matriks 2x2 untuk Menemukan W_1 dan W_2</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan sistem linear kompleks dengan aturan Cramer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi Penyeimbangan pada Rotor Turbin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk aplikasi Penyeimbangan pada Rotor Turbin</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Pokok pompa pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: catatan pada lembar hitung, pembanding dua kriteria, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (aplikasi Penyeimbangan pada Rotor Turbin; kompresor; pompa) diurai lebih dulu, sebab kekeliruan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Penyeimbangan pada Rotor Turbin dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Penyeimbangan pada Rotor Turbin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung bobot koreksi W_1 dan W_2 yang menolkan V_1 dan V_2 secara simultan.</p>
+  <h4>Poin bahasan</h4><p>Determinan kompleks D = alpha_11 alpha_22 - alpha_12 alpha_21; kondisi pengkondisian matriks.</p>
+  <h4>Definisi &amp; notasi</h4><p>W_1 = (alpha_12 O_2 - alpha_22 O_1) / D; W_2 = (alpha_21 O_1 - alpha_11 O_2) / D.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung determinan D. Langkah 2: pastikan |D| tidak mendekati nol (tidak singular). Langkah 3: hitung W_1 dan W_2 lalu ubah ke bentuk polar (gram dan derajat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada matriks diagonal (alpha_12 = alpha_21 = 0), rumus di atas otomatis tereduksi menjadi W_1 = -O_1/alpha_11 dan W_2 = -O_2/alpha_22. Latihan: apa artinya bila determinan D mendekati nol (kunci: kedua bidang koreksi tidak saling bebas secara efektif atau lokasi sensor buruk).</p>
+  <h4>Batas Cakupan</h4><p>Pemecahan lebih dari dua bidang (rotor fleksibel) berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan solusi tertutup siap pakai di spreadsheet. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Tetap menggunakan inversi matriks ketika nilai determinan D mendekati nol akibat lokasi sensor buruk.</p>
   </details>
-
   <details>
-  <summary><h3>D. Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Strategi Dekomposisi Statik-Kopel di Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi iterasi pada rotor simetris dengan memisahkan mode sefase dan berlawanan fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi Penyeimbangan pada Rotor Turbin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk aplikasi Penyeimbangan pada Rotor Turbin</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Pokok pompa pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: pembacaan alat ukur, arah beban terbalik, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (aplikasi Penyeimbangan pada Rotor Turbin; kompresor; pompa) diurai lebih dulu, sebab kekeliruan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Penyeimbangan pada Rotor Turbin dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Penyeimbangan pada Rotor Turbin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan keuntungan pendekatan vektor rata-rata (statik) dan vektor selisih (kopel) pada dua bantalan.</p>
+  <h4>Poin bahasan</h4><p>Vektor statik S = (V_1 + V_2)/2; vektor kopel K = (V_1 - V_2)/2; koreksi terpisah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk rotor simetris: koreksi statik dipasang sefase di kedua bidang, koreksi kopel dipasang 180 deg berlawanan di kedua bidang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pisahkan pembacaan awal menjadi S dan K. Langkah 2: selesaikan komponen dominan lebih dulu dengan sepasang bobot uji. Langkah 3: rapikan komponen tersisa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika kiri 6 @ 0 deg dan kanan 6 @ 180 deg, maka S = 0 dan K = 6 @ 0 deg sehingga cukup uji kopel. Latihan: hitung S dan K untuk kiri 4 @ 0 deg dan kanan 2 @ 0 deg (kunci: S = 3 @ 0 deg, K = 1 @ 0 deg).</p>
+  <h4>Batas Cakupan</h4><p>Paling efektif pada rotor yang bentuk dan penyangganya simetris.</p>
+  <h4>Keterkaitan</h4><p>Alternatif praktis di lapangan selain matriks penuh. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan dekomposisi statik-kopel simetris pada rotor dengan kekakuan penyangga kiri-kanan sangat timpang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Ringkasan Verifikasi dan Pencatatan Dua Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Menutup prosedur lapangan dengan standar dokumentasi yang dapat diaudit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi Penyeimbangan pada Rotor Turbin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk aplikasi Penyeimbangan pada Rotor Turbin</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Pokok pompa pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: penentu akhir suku cadang, angka terpilih untuk gambar kerja, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — aplikasi Penyeimbangan pada Rotor Turbin; kompresor; pompa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila yang memuat aplikasi Penyeimbangan pada Rotor Turbin: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Penyeimbangan pada Rotor Turbin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun catatan laporan balancing dua bidang mencakup data mentah, matriks koefisien, dan hasil akhir.</p>
+  <h4>Poin bahasan</h4><p>Perekaman data RPM, suhu, beban, tanda sudut, bobot terpasang, serta residu akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpan nilai matriks [alpha] mesin tersebut; pada perawatan berikutnya koreksi dapat dihitung hanya dengan satu run awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: catat nilai O, T, V akhir, dan RPM. Langkah 2: foto atau sketsa posisi sudut bobot permanen. Langkah 3: arsipkan matriks [alpha] di log pemeliharaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: arsip matriks [alpha] kipas ID fan memangkas waktu henti (downtime) balancing tahunan dari 4 jam menjadi di bawah 1 jam. Latihan: sebutkan satu syarat agar matriks arsip tetap sah dipakai (kunci: struktur penyangga dan kekakuan bantalan tidak berubah).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pelaporan zona ISO 20816 (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Praktik terbaik teknik perawatan mesin. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Tidak mencatat apakah koefisien pengaruh tersimpan diukur pada kondisi suhu dan putaran beban penuh.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi Penyeimbangan pada Rotor Turbin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk aplikasi Penyeimbangan pada Rotor Turbin</li>
-    <li>Pokok kompresor pada subbab ini</li>
-    <li>Pokok pompa pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: torsi terpasang (N·m), kekasaran permukaan Ra (µm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Penyeimbangan pada Rotor Turbin; kompresor; pompa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi Penyeimbangan pada Rotor Turbin dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi Penyeimbangan pada Rotor Turbin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila untuk dipakai pada bab berikutnya, "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi Penyeimbangan pada Rotor Turbin, Kompresor, Pompa, dan Roda Gila: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35; Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35; Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35; Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Teknik Koreksi Massa: Penambahan, Pengurangan, dan Pemecahan Sudut</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan hasil hitungan vektor ke modifikasi fisik rotor secara aman dan akurat.</p>
   <details>
-  <summary><h3>A. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Pemecahan Vektor Koreksi ke Dua Sudut Tetap (Weight Splitting)</h3></summary>
+  <p><strong>Catatan:</strong> Membagi satu bobot target pada sudut sembarang ke dua lubang baut atau bilah terdekat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, diameter dalam dan luar tertukar, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 diambil kasus yang memuat hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Ke depan, hasilnya diteruskan ke "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung komponen massa w_1 dan w_2 pada dua sudut tetap yang mengapit sudut target.</p>
+  <h4>Poin bahasan</h4><p>Kasus sudu kipas, lubang flensa, atau pelat berindeks; aturan sinus dan komponen x-y.</p>
+  <h4>Definisi &amp; notasi</h4><p>w_1 cos theta_1 + w_2 cos theta_2 = W cos theta_t; w_1 sin theta_1 + w_2 sin theta_2 = W sin theta_t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pilih dua posisi tetap terdekat yang mengapit sudut target theta_t. Langkah 2: selesaikan persamaan komponen 2x2. Langkah 3: pastikan w_1 dan w_2 bernilai positif (atau kurangi jika negatif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target 30 g.cm @ 45 deg dipecah ke sudu 0 deg dan 120 deg memberi w_1 = 33,46 g.cm dan w_2 = 24,49 g.cm. Latihan: cek apakah sudut target wajib berada di antara theta_1 dan theta_2 agar kedua bobot positif (kunci: ya, dengan rentang kurang dari 180 deg).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan kekuatan las atau ulir baut koreksi (milik Buku 06/07).</p>
+  <h4>Keterkaitan</h4><p>Sangat sering dipakai pada kipas dan motor listrik. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memilih dua sudut pengapit yang berjarak >= 180 deg sehingga salah satu massa hasil pemecahan bernilai negatif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Koreksi dengan Pengurangan Massa (Pengeboran dan Gerinda)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kedalaman lubang bor untuk menghilangkan massa tertentu pada sisi berat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, margin keamanan terpilih, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 diambil kasus yang memuat hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir, lalu hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kedalaman pengeboran pada baja atau aluminium untuk mencapai pengurangan massa yang tepat.</p>
+  <h4>Poin bahasan</h4><p>Sudut pengurangan = sudut heavy spot (berlawanan 180 deg dari lokasi penambahan); volume silinder lubang bor.</p>
+  <h4>Definisi &amp; notasi</h4><p>h = m_kurang / (rho * pi * d^2 / 4); perhatikan koreksi volume ujung mata bor kerucut bila lubang dangkal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan massa yang perlu dibuang pada posisi berat. Langkah 2: pilih diameter bor aman tanpa melemahkan penampang. Langkah 3: hitung kedalaman h dan periksa terhadap ketebalan dinding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membuang 15 g dari cakram baja (rho = 7,85 g/cm^3) memakai bor diameter 10 mm membutuhkan kedalaman h = 24,3 mm. Latihan: berapa kedalaman jika memakai dua lubang 10 mm berdekatan (kunci: 12,2 mm tiap lubang).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas faktor konsentrasi tegangan akibat lubang (milik Kekuatan Material).</p>
+  <h4>Keterkaitan</h4><p>Teknik permanen standar pada roda gila dan cakram rotor. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengebor pada sudut koreksi penambahan (bukan sudut heavy spot 180 deg berlawanan) ketika mengurangi massa.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Koreksi dengan Penambahan Massa Permanen</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin keandalan jangka panjang penempatan bobot tambah pada putaran tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: sudut tekan (derajat), gaya tangensial (N), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilih metode penambahan massa (baut, las titik, penjepit, atau dempul epoksi khusus) sesuai jenis rotor.</p>
+  <h4>Poin bahasan</h4><p>Gaya sentrifugal pada bobot koreksi sendiri; pentingnya penimbangan pasca-las; distribusi radius.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika radius berubah dari r_1 ke r_2, massa koreksi disesuaikan m_2 = m_1 * (r_1 / r_2) agar nilai m r tetap sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan permukaan bersih dan bebas kerak. Langkah 2: hitung gaya sentrifugal bobot m_c r_c omega^2 untuk memastikan keamanan ikatan. Langkah 3: verifikasi kembali setelah pengelasan atau pengencangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bobot 10 g pada r = 200 mm di 3.000 rpm mengalami gaya sentrifugal 197 N (~20 kgf) sehingga wajib terikat kuat. Latihan: jika lokasi pindah ke r = 250 mm, berapa massa penggantinya (kunci: 8 g).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail prosedur pengelasan struktural (milik Teknik Produksi).</p>
+  <h4>Keterkaitan</h4><p>Menjaga keselamatan operasi setelah balancing selesai. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan gaya sentrifugal bobot tambah saat memilih jenis perekat atau baut pengunci pada RPM tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Koreksi Radius dan Toleransi Sudut Pemasangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur sensitivitas residu terhadap kesalahan penempatan sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Pada akhir subbab, pembaca sanggup membedakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: faktor beban aplikasi, sifat material pada suhu kerja, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 yang memuat hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung besar ketidakseimbangan residu yang timbul akibat selisih sudut pemasangan bobot delta_theta.</p>
+  <h4>Poin bahasan</h4><p>Rumus jarak tali busur antara vektor target dan vektor aktual; syarat ketelitian busur.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_residu = 2 U sin(delta_theta / 2), atau mendekati U * delta_theta (radian) untuk sudut kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bandingkan toleransi residu U_per dengan massa koreksi U. Langkah 2: hitung sudut izin delta_theta_maks = 2 arcsin(U_per / (2 U)). Langkah 3: tandai lokasi dengan akurasi lebih ketat dari batas itu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika U = 1.000 g.mm meleset 6 deg (0,1047 rad), muncul residu 104,7 g.mm. Latihan: berapa derajat kesalahan sudut maksimum agar residu <= 50 g.mm untuk U = 1.000 g.mm (kunci: 2,86 deg).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk kesalahan sudut murni dengan magnitudo massa tepat.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan mengapa ketelitian protraktor penting pada G2,5. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur lokasi bobot koreksi secara kira-kira tanpa menghitung batas kesalahan sudut delta_theta izin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Keselamatan Fisik Koreksi Rotor</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum pemeriksaan wajib sebelum rotor dikembalikan ke operasi penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 diambil kasus yang memuat hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah, lalu hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tidak ada bahaya mekanis akibat modifikasi massa pada rotor.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan jarak bebas (clearance); penguncian baut; keseimbangan termal; pembersihan geram bor dan percikan las.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus tambahan; checklist bersifat biner lulus/tahan sebelum start-up.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: lepas semua bobot uji sementara. Langkah 2: verifikasi torsi baut koreksi dan bersihkan area kerja. Langkah 3: lakukan putaran manual satu siklus penuh untuk cek bebas gesekan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah klip uji sementara yang tertinggal di belakang sudu akan menggandakan getaran setelah start-up. Latihan: sebutkan satu alasan mekanis mengapa bor tidak boleh diletakkan terlalu dekat alur pasak (kunci: dapat memicu retak dan melemahkan kekuatan penampang).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan SOP keselamatan pabrik (LOTO).</p>
+  <h4>Keterkaitan</h4><p>Penutup praktik modifikasi fisik rotor. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Meninggalkan klip bobot uji sementara atau geram pengeboran di permukaan rotor sebelum start-up.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, baris beban terdekat, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: tegangan kerja terbesar, batas defleksi fungsional, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 diambil kasus yang memuat hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman, lalu hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 untuk dipakai pada bab berikutnya, "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Ketidakseimbangan dengan Getaran Satu Kali RPM Buku 35 dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas; Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas; Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas; Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tabel Ringkasan dan Katalog Kesalahan Umum</h2></summary>
+<p><strong>Catatan:</strong> Merangkum rumus inti, perbandingan metode, dan kesalahan klasik sebagai acuan cepat.</p>
   <details>
-  <summary><h3>A. Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Tabel Perbandingan Balancing Statik vs. Dinamis</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan syarat, jumlah bidang, dan aplikasi kedua pendekatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok toleransi Sisa Ketidakseimbangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk toleransi Sisa Ketidakseimbangan</li>
-    <li>Pokok kelas Kualitas Penyeimbangan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: kondisi tumpuan ujung, distribusi beban tidak merata, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (toleransi Sisa Ketidakseimbangan; kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas yang memuat toleransi Sisa Ketidakseimbangan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada toleransi Sisa Ketidakseimbangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Ke depan, hasilnya diteruskan ke "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih metode balancing secara cepat berdasarkan geometri, kecepatan, dan toleransi rotor.</p>
+  <h4>Poin bahasan</h4><p>Ringkasan D/b, jumlah bidang, sensitivitas kopel, biaya mesin, dan tipikal grade G.</p>
+  <h4>Definisi &amp; notasi</h4><p>Statik: sum F = 0, satu bidang, D/b >= 6. Dinamis: sum F = 0 dan sum M = 0, dua bidang, D/b < 6 atau putaran tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: baca nilai D/b dan n_maks. Langkah 2: cocokkan dengan kelas G ISO. Langkah 3: tentukan apakah satu bidang atau dua bidang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gila motor pemotong lambat (D/b = 9, 600 rpm) cukup statik; rotor motor induksi 3.000 rpm (D/b = 0,8) wajib dinamis. Latihan: kategorikan impeller pompa bertingkat (kunci: dinamis dua bidang, bahkan fleksibel bila di atas kritis).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membandingkan metode rotor kaku.</p>
+  <h4>Keterkaitan</h4><p>Referensi ringkas Bab 2 hingga Bab 5. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memilih balancing statik pada rotor lebar berkecepatan tinggi hanya demi menghemat biaya bengkel.</p>
   </details>
-
   <details>
-  <summary><h3>B. Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Lembar Rumus Inti Balancing Satu dan Dua Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan semua persamaan operasional pada satu tempat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Pada akhir subbab, pembaca sanggup membedakan toleransi Sisa Ketidakseimbangan dari kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk toleransi Sisa Ketidakseimbangan</li>
-    <li>Pokok kelas Kualitas Penyeimbangan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemeriksaan defleksi atau kekakuan, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — toleransi Sisa Ketidakseimbangan; kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas yang memuat toleransi Sisa Ketidakseimbangan: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada toleransi Sisa Ketidakseimbangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengakses rumus gaya, ISO 21940-11, koefisien pengaruh, dan weight splitting tanpa salah satuan.</p>
+  <h4>Poin bahasan</h4><p>Rekapitulasi satuan wajib: rpm ke rad/s, g.mm ke kg.m, mikrometer ke mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>F = U omega^2; e_per = (G * 9549,3)/n; U_per = e_per * m_kg; alpha = ((O+T)-O)/T; W = -O/alpha.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa konsistensi satuan sebelum memasukkan angka. Langkah 2: pilih rumus sesuai konteks bengkel atau lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh cepat: U_per untuk 45 kg pada 1.500 rpm G6,3 langsung terverifikasi 1.804,8 g.mm. Latihan: sebutkan konstanta konversi dari mm/s dan rpm ke mikrometer (kunci: 9.549,3).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memuat rumus balancing fleksibel modal.</p>
+  <h4>Keterkaitan</h4><p>Ringkasan operasional lintas bab. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur satuan cm dan mm dalam rumus e_per = (G * 9549,3)/n sehingga hasil meleset satu orde magnitudo.</p>
   </details>
-
   <details>
-  <summary><h3>C. Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Kesalahan Klasik: Tertukarnya Satuan g.mm, g.cm, dan kg.m</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah galat faktor sepuluh hingga satu juta pada hitungan gaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai toleransi Sisa Ketidakseimbangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk toleransi Sisa Ketidakseimbangan</li>
-    <li>Pokok kelas Kualitas Penyeimbangan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, interpolasi antarbaris, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (toleransi Sisa Ketidakseimbangan; kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus toleransi Sisa Ketidakseimbangan dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data toleransi Sisa Ketidakseimbangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mendeteksi dan memperbaiki kesalahan satuan sebelum memasang bobot koreksi.</p>
+  <h4>Poin bahasan</h4><p>1 kg.m = 1.000.000 g.mm; 1 g.cm = 10 g.mm; 1 mikrometer = 1 g.mm/kg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu gunakan SI murni (kg, m, rad/s) untuk gaya dalam newton, dan gunakan g.mm untuk toleransi ISO 21940-11.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: beri label satuan pada setiap angka. Langkah 2: lakukan cek dimensi sebelum hasil akhir. Langkah 3: konversi kembali hanya pada tahap pelaporan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memasukkan 2.000 g.mm sebagai 2.000 kg.m akan membesar satu juta kali. Latihan: konversi 0,0045 kg.m ke satuan g.mm (kunci: 4.500 g.mm).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pencegahan galat numerik.</p>
+  <h4>Keterkaitan</h4><p>Katalog kesalahan utama. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai U dalam g.mm langsung ke rumus gaya newton F = U omega^2 tanpa dibagi 1.000.000.</p>
   </details>
-
   <details>
-  <summary><h3>D. Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Kesalahan Klasik: Arah Sudut dan Lupa Melepas Bobot Uji</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas dua sumber kesalahan paling sering terjadi pada teknisi pemula.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok toleransi Sisa Ketidakseimbangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk toleransi Sisa Ketidakseimbangan</li>
-    <li>Pokok kelas Kualitas Penyeimbangan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: tegangan kerja terbesar, kriteria kekakuan, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — toleransi Sisa Ketidakseimbangan; kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas diambil kasus yang memuat toleransi Sisa Ketidakseimbangan, lalu toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data toleransi Sisa Ketidakseimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi gejala bila bobot uji masih tertinggal atau arah sudut terbalik.</p>
+  <h4>Poin bahasan</h4><p>Arah searah vs berlawanan putaran; tanda 180 deg pada pembuangan vs penambahan massa; pencampuran konvensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika bobot uji T dibiarkan terpasang sementara rumus berasumsi dilepas, vektor hasil akan memiliki galat sebesar -T.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: beri tanda warna berbeda antara bobot uji dan permanen. Langkah 2: buat catatan eksplisit di lembar kerja apakah T dilepas atau dipertahankan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pemasangan bobot koreksi pada sisi berat (bukan 180 deg berlawanan) menggandakan amplitudo getaran 1x RPM. Latihan: bila ingin membuang massa di sisi berat, apakah sudutnya sama atau berlawanan dengan sisi penambahan (kunci: berlawanan 180 deg).</p>
+  <h4>Batas Cakupan</h4><p>Pencegahan prosedur lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menghindari iterasi sia-sia. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengira penambahan getaran setelah koreksi berarti bobot kurang besar, padahal sudut pemasangan terbalik 180 deg.</p>
   </details>
-
   <details>
-  <summary><h3>E. Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Kesalahan Klasik: Mengira Semua Getaran 1x Berasal dari Unbalance</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari balancing berulang yang tidak menyentuh akar masalah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Pada akhir subbab, pembaca sanggup membedakan toleransi Sisa Ketidakseimbangan dari kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk toleransi Sisa Ketidakseimbangan</li>
-    <li>Pokok kelas Kualitas Penyeimbangan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, panas berlebih, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — toleransi Sisa Ketidakseimbangan; kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus toleransi Sisa Ketidakseimbangan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data toleransi Sisa Ketidakseimbangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas untuk dipakai pada bab berikutnya, "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil toleransi Sisa Ketidakseimbangan dan Kelas Kualitas Penyeimbangan Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyebutkan gejala non-unbalance yang juga memunculkan komponen frekuensi 1x RPM.</p>
+  <h4>Poin bahasan</h4><p>Poros bengkok, eksentrisitas puli/kopling, kelonggaran struktural, resonansi pada kecepatan kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Balancing hanya dapat menghilangkan ketidakseimbangan massa m e; tidak dapat meluruskan poros bengkok atau mengencangkan baut fondasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa runout poros dan keselarasan kopling sebelum balancing lapangan. Langkah 2: pastikan fondasi kokoh. Langkah 3: baru jalankan prosedur uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pompa dengan runout poros 0,15 mm akan terus bergetar 1x RPM meski diseimbangkan di mesin bengkel. Latihan: sebutkan satu pemeriksaan cepat sebelum balancing lapangan (kunci: periksa kekencangan baut fondasi dan kelonggaran mekanis).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur koreksi alignment atau perbaikan poros bengkok (milik Buku 33).</p>
+  <h4>Keterkaitan</h4><p>Penutup katalog kesalahan umum. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan balancing ulang pada pompa yang bergetar 1x RPM akibat poros bengkok atau kopling miring.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo; Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo; Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo; Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Aplikasi pada Rotor Turbin</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan prinsip balancing dinamis presisi tinggi pada rotor turbin uap dan gas.</p>
   <details>
-  <summary><h3>A. Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Karakteristik Rotor Turbin dan Kelas Mutu G2,5</h3></summary>
+  <p><strong>Catatan:</strong> Memahami tuntutan presisi tinggi pada turbin berkecepatan putar 3.000 hingga 3.600 rpm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: tegangan kerja terbesar, syarat diterima atau ditolak, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo diambil kasus yang memuat kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman, lalu kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Ke depan, hasilnya diteruskan ke "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung toleransi residu rotor turbin kaku dan batas eksentrisitas mikron.</p>
+  <h4>Poin bahasan</h4><p>Massa besar, putaran tinggi, sensitivitas gaya kuadratik; tuntutan G2,5 ISO 21940-11.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_per = (2,5 * 9.549,3 * m_kg) / n_rpm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan massa rotor dan putaran kerja maksimum. Langkah 2: hitung e_per dan U_per dengan G2,5. Langkah 3: bagi ke bidang koreksi ujung depan dan belakang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor turbin uap 1.200 kg pada 3.000 rpm (G2,5) memiliki e_per = 7,96 mikrometer dan U_per = 9.549 g.mm total. Latihan: hitung U_per bila turbin bekerja di 3.600 rpm (kunci: 7.958 g.mm).</p>
+  <h4>Batas Cakupan</h4><p>Rotor turbin panjang fleksibel yang melewati kritis merujuk ke ISO 21940-12.</p>
+  <h4>Keterkaitan</h4><p>Studi aplikasi energi. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan toleransi G6,3 pompa umum pada rotor turbin uap/gas kecepatan tinggi kelas G2,5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Penempatan Bidang Koreksi pada Cincin Akhir dan Cakram</h3></summary>
+  <p><strong>Catatan:</strong> Memilih lokasi modifikasi yang tidak mengganggu profil aerodinamis sudu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: pola kegagalan tipikal, pola kegagalan tipikal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pembagian massa koreksi pada alur cincin keseimbangan standar turbin.</p>
+  <h4>Poin bahasan</h4><p>Alur T-slot pada cincin ujung; menghindari pengurangan massa pada akar sudu; simetri termal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Weight splitting berlaku sepanjang alur cincin atau deretan baut cakram sesuai Subbab 9.A.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi alur cincin penyeimbang resmi OEM. Langkah 2: hitung bobot pada alur tanpa menyentuh sudu kerja. Langkah 3: pastikan bobot terpasang terkunci mekanis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: alur cincin berjari-jari 400 mm untuk koreksi 4.000 g.mm hanya membutuhkan massa 10 g. Latihan: mengapa modifikasi sudu langsung dilarang (kunci: merusak geometri aliran fluida dan kekuatan akar sudu).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis aliran termodinamika turbin.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi praktis industri pembangkit. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengebor atau menggerinda langsung permukaan sudu turbin sehingga merusak profil aerodinamis dan kekuatan akar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Pengaruh Ekspansi Termal dan Busur Termal Rotor</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pergeseran vektor 1x seiring kenaikan temperatur operasi turbin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, alasan kandidat gugur, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo yang memuat kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa run uji turbin wajib dilakukan pada kondisi stabil termal (heat-soaked).</p>
+  <h4>Poin bahasan</h4><p>Pemanasan tidak merata (thermal bow); perubahan sementara vektor O; stabilisasi suhu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Balancing dingin di bengkel perlu dikonfirmasi trim-balance saat panas bila muncul selisih termal terukur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: lakukan pemanasan perlahan dan seragam sebelum mencatat O. Langkah 2: ulangi pembacaan tiap 15 menit hingga vektor 1x berhenti bergeser. Langkah 3: mulai uji koreksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor turbin yang diam lama dalam posisi melengkung sementara membutuhkan putaran lambat (turning gear) agar lurus sebelum diuji. Latihan: apa akibat balancing saat rotor belum stabil termal (kunci: bobot koreksi melawan lengkungan sementara, bukan unbalance permanen).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis tegangan termal rotor (milik Kekuatan Material).</p>
+  <h4>Keterkaitan</h4><p>Faktor operasional khas mesin bersuhu tinggi. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil data run uji turbin saat poros masih melengkung sementara (thermal bow) sebelum stabil suhu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Perubahan Kondisi Setelah Overhaul dan Pergantian Sudu</h3></summary>
+  <p><strong>Catatan:</strong> Mempertahankan keseimbangan saat komponen berputar diservis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: kondisi batas idealisasi, kondisi batas idealisasi, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merencanakan penimbangan pasangan sudu (moment weighing) sebelum pemasangan ulang.</p>
+  <h4>Poin bahasan</h4><p>Distribusi berat sudu secara diametral berlawanan; pencatatan momen m*r tiap sudu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangkan dua sudu dengan momen m r terdekat tepat 180 deg berlawanan untuk meminimalkan ketidakseimbangan awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: timbang momen setiap sudu pengganti. Langkah 2: urutkan dan distribusikan pasangan berlawanan di cakram. Langkah 3: lanjutkan dengan balancing dua bidang dinamis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua sudu selisih massa 4 g pada r = 500 mm menimbulkan ketidakseimbangan awal 2.000 g.mm bila tak dipasangkan. Latihan: apakah moment weighing menggantikan spin balancing akhir (kunci: tidak, tetap diperlukan verifikasi dinamis akhir).</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup aspek massa dan momen putar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan perawatan dengan balancing dinamis. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sudu pengganti secara acak tanpa menimbang momen m*r untuk distribusi pasangan berlawanan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Ringkasan Verifikasi Penerimaan Rotor Turbin</h3></summary>
+  <p><strong>Catatan:</strong> Menutup kasus turbin dengan verifikasi residual terhadap batas G2,5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: satuan tertukar, daftar periksa satu halaman, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo yang memuat kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan seluruh residu di tiap bidang koreksi memenuhi spesifikasi pabrikan dan ISO.</p>
+  <h4>Poin bahasan</h4><p>Pengecekan residu terhadap U_per; pencatatan indeks putaran 180 deg pada mandrel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lulus apabila U_res,A <= U_per,A dan U_res,B <= U_per,B pada putaran referensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: verifikasi hasil akhir. Langkah 2: uji putar balik bila memakai mandrel uji. Langkah 3: arsipkan sertifikat keseimbangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika U_per per bidang turbin 1.200 kg adalah 4.775 g.mm dan residu A = 2.100 g.mm serta B = 1.950 g.mm, rotor lulus dengan margin aman > 55%. Latihan: hitung margin aman bidang A (kunci: 56,0%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas uji overspeed struktur rotor.</p>
+  <h4>Keterkaitan</h4><p>Penutup studi kasus turbin. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pemeriksaan margin residu terhadap U_per masing-masing bidang sebelum menutup rumah turbin.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Pada akhir subbab, pembaca sanggup membedakan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: perbandingan antar-kandidat, rekaman alasan teknis, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo diambil kasus yang memuat kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir, lalu kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo untuk dipakai pada bab berikutnya, "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Melepas Massa Coba sebelum Mencatat Pengaruhnya pada Amplitudo dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur; Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur; Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur; Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Aplikasi pada Kompresor dan Pompa Sentrifugal</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan penyeimbangan satu dan dua bidang pada rotor fluida industri.</p>
   <details>
-  <summary><h3>A. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Pemilihan Grade G6,3 vs. G2,5 pada Impeler Pompa</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kebutuhan toleransi pompa air komersial dan pompa proses kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, catatan pada lembar hitung, pemeriksaan orde besaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur yang memuat hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Ke depan, hasilnya diteruskan ke "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (derajat kebebasan mekanisme dihitung dari link dan joint); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan grade G dan U_per impeler pompa berdasarkan putaran dan aplikasi.</p>
+  <h4>Poin bahasan</h4><p>Standar ISO 21940-11 (G6,3 untuk pompa standar, G2,5 untuk proses kimia cepat/API 610).</p>
+  <h4>Definisi &amp; notasi</h4><p>U_per = (G * 9.549,3 * m_kg) / n_rpm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan massa impeler dan kecepatan nominal. Langkah 2: pilih G6,3 atau G2,5. Langkah 3: tentukan apakah cukup satu bidang (D/b >= 6) atau dua bidang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: impeler baja 18 kg pada 2.950 rpm (G2,5) memiliki U_per = 145,7 g.mm total. Latihan: berapa U_per bila dipakai G6,3 (kunci: 367,1 g.mm).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain kavitasi atau profil hidraulik sudu pompa.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi industri utilitas dan proses. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memakai grade G2,5 pada pompa lumpur komersial yang secara operasional cepat aus dan cukup G6,3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Penyeimbangan Impeler Berpunggung Tertutup (Shrouded)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan teknik pembuangan massa yang aman tanpa merusak aliran fluida.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, pemeriksaan sebelum rakit, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan penggerindaan kontur lebar pada selubung belakang impeler.</p>
+  <h4>Poin bahasan</h4><p>Menghindari lubang bor tajam yang memicu erosi; menjaga ketebalan dinding minimum selubung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Massa terbuang = rho * luas * tebal rata-rata lapisan gerinda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tandai busur sisi berat pada back shroud luar. Langkah 2: gerinda merata sepanjang busur sesuai massa target. Langkah 3: cek ulang di mesin balancing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membuang 8 g baja pada busur 100 mm x 20 mm membutuhkan kedalaman gerinda rata-rata ~0,51 mm. Latihan: mengapa gerinda kontur lebih baik daripada lubang bor dalam pada pompa lumpur (kunci: menghindari pusaran erosi lokal).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis erosi fluida atau kekuatan struktur shroud.</p>
+  <h4>Keterkaitan</h4><p>Teknik bengkel khusus pompa. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Membuat lubang bor dalam pada selubung impeler yang memicu erosi pusaran fluida lokal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Ketidakseimbangan Akibat Endapan dan Erosi Impeler</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pergeseran bertahap kondisi keseimbangan pompa selama masa pakai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: penentu akhir suku cadang, syarat pembatal keputusan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur diambil kasus yang memuat hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir, lalu hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi kebutuhan pembersihan penuh sebelum melakukan balancing ulang di lapangan.</p>
+  <h4>Poin bahasan</h4><p>Kerak garam, endapan padat, erosi tidak simetris; risiko balancing di atas kotoran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila endapan tidak merata rontok sesudah balancing, bobot koreksi justru menciptakan ketidakseimbangan baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: bersihkan seluruh kerak dan endapan dari saluran sudu. Langkah 2: periksa keausan fisik dinding. Langkah 3: baru jalankan proses penyeimbangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: endapan 30 g di satu kantong sudu berjari-jari 150 mm menghasilkan 4.500 g.mm, sering kali jauh melampaui U_per. Latihan: apa tindakan pertama bila pompa limbah tiba-tiba bergetar 1x RPM setelah servis (kunci: periksa dan bersihkan sumbatan pada impeler).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemeliharaan pelapisan tahan korosi.</p>
+  <h4>Keterkaitan</h4><p>Pelajaran penting bagi teknisi operasi pabrik. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan balancing di atas kerak atau endapan lumpur yang sewaktu-waktu dapat terlepas saat operasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Kompresor Sentrifugal Bertingkat pada Mandrel Uji</h3></summary>
+  <p><strong>Catatan:</strong> Menangani toleransi rakitan dan runout mandrel pada rotor majemuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: jari-jari fillet (mm), kekasaran permukaan Ra (µm), gaya tangensial (N)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengurangi galat mandrel uji menggunakan pemeriksaan indeks 180 derajat.</p>
+  <h4>Poin bahasan</h4><p>Aturan runout mandrel <= 0,013 mm; pencabutan dan pemutaran rotor 180 deg di mandrel untuk memisahkan unbalance mandrel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Vektor rotor murni = (V_0 - V_180) / 2; vektor mandrel = (V_0 + V_180) / 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: uji rotor pada posisi 0 deg di mandrel, catat V_0. Langkah 2: lepas dan putar rotor 180 deg pada mandrel, catat V_180. Langkah 3: pisahkan vektor rotor asli dari galat mandrel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika V_0 = 50 @ 0 deg dan V_180 = 30 @ 0 deg (efek balik), galat mandrel adalah 40 g.mm dan unbalance rotor asli 10 g.mm. Latihan: bagaimana cara membuktikan mandrel sendiri sudah seimbang (kunci: V_0 tepat berlawanan 180 deg dengan V_180).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur pengujian aerodinamika kompresor.</p>
+  <h4>Keterkaitan</h4><p>Teknik kontrol kualitas bengkel presisi tinggi. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Tidak melakukan indeks putaran 180 deg pada mandrel sehingga kesalahan mandrel ikut terkompensasi ke impeler.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Verifikasi Balancing Rotor Fluida</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum cek akhir sebelum pompa atau kompresor dipasang kembali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: sifat material pada suhu kerja, beban kerja terukur, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan batas residu dan konsistensi pemasangan kopling serta pasak.</p>
+  <h4>Poin bahasan</h4><p>Pengecekan U_res terhadap ISO 21940-11, half-key ISO 21940-32, dan kelonggaran lubang pasak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan rasio clearence hub terhadap poros tidak menyebabkan pergeseran eksentrisitas melebihi e_per.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek ukuran lubang dan poros terhadap e_per. Langkah 2: konfirmasi konvensi pasak. Langkah 3: catat sertifikat akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada pompa G2,5 dengan e_per = 8 mikrometer, celah radial poros longgar 0,05 mm langsung menyumbang 25 mikrometer eksentrisitas rakitan (> 3 kali batas). Latihan: bagaimana mencegah pergeseran eksentrisitas saat pemasangan hub (kunci: gunakan toleransi suaian pas seperti H7/h6 atau selubung tirus konsentris).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas toleransi gambar teknik umum (milik CAD/Gambar Teknik).</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus pompa dan kompresor. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan celah suaian longgar poros-hub yang dapat menciptakan eksentrisitas melebihi e_per pasca-rakitan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pencatatan hasil antara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gaya inersia dinamik lahir dari percepatan tiap batang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: catatan kaki tabel, skala sumbu grafik, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur diambil kasus yang memuat hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel, lalu hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur untuk dipakai pada bab berikutnya, "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Penyeimbangan dengan Evaluasi Zona Getaran Buku 33 sebagai Rujukan Ukur dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan; Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan; Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan; Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Aplikasi pada Roda Gila dan Kipas Industri</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan penyeimbangan satu dan dua bidang pada rotor berdiameter besar dan inersia tinggi.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Karakteristik Roda Gila dan Balancing Statik</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan rasio D/b besar pada roda gila tipis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Kipas Blower dari rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Kipas Blower</li>
-    <li>Pokok rotor Motor Listrik dalam Satu Prosedur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), tegangan izin (MPa), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — studi Penutup: Kipas Blower; rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan diambil kasus yang memuat studi Penutup: Kipas Blower, lalu studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Kipas Blower dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Ke depan, hasilnya diteruskan ke "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya, kekeliruan khas pembaca adalah tertukar antara studi Penutup: Kipas Blower dan rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung toleransi dan kedalaman pengeboran koreksi pada roda gila besi cor.</p>
+  <h4>Poin bahasan</h4><p>Kepadatan besi cor kelabu ~7,2 g/cm^3; penentuan apakah satu bidang memadai.</p>
+  <h4>Definisi &amp; notasi</h4><p>h = m_kurang / (rho_cast_iron * pi * d^2 / 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung D/b dan putaran maksimum. Langkah 2: tentukan U_per sesuai grade G6,3 atau G16. Langkah 3: hitung jumlah dan kedalaman lubang bor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roda gila 40 kg, D = 500 mm, b = 60 mm (D/b = 8,3) pada 1.000 rpm G6,3 memiliki U_per = 2.406 g.mm; di radius 220 mm batas massa adalah 10,9 g. Latihan: berapa kedalaman bor 12 mm pada besi cor (7,2 g/cm^3) untuk membuang 12 g (kunci: ~14,7 mm).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kapasitas energi kinetik roda gila (milik Buku 57).</p>
+  <h4>Keterkaitan</h4><p>Aplikasi klasik balancing satu bidang. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kerapatan baja (7,85 g/cm^3) untuk menghitung kedalaman bor roda gila besi cor (7,2 g/cm^3).</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Balancing Kipas Blower Dua Bidang dengan Celah Lebar</h3></summary>
+  <p><strong>Catatan:</strong> Menangani impeler blower lebar dengan rasio b/D >= 0,20.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Kipas Blower tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Kipas Blower</li>
-    <li>Pokok rotor Motor Listrik dalam Satu Prosedur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, faktor beban aplikasi, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Kipas Blower; rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan yang memuat studi Penutup: Kipas Blower: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Kipas Blower diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kebutuhan dua bidang dan pembagian koreksi di pelat depan dan belakang.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan dua cincin ujung atau pelat samping; penentuan berat uji kecil yang aman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan matriks koefisien pengaruh 2x2 (Bab 8) karena kedua sisi kipas memiliki pengaruh silang kuat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi rasio lebar b/D. Langkah 2: siapkan titik pasang bobot di pelat belakang dan depan. Langkah 3: jalankan tiga run lapangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas blower berdiameter 1.000 mm dan lebar 450 mm (D/b = 2,22 < 6) wajib diseimbangkan dua bidang dinamis. Latihan: bila kipas sudah di-balancing di pabrik tetapi bergetar saat dipasang di poros motor, periksa apa terlebih dulu (kunci: konsentrisitas hub/bore dan kekencangan set-screw).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan aerodinamika kipas.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi HVAC dan exhaust industri. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menyeimbangkan impeler blower lebar hanya di satu pelat samping tanpa mengoreksi komponen kopelnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Weight Splitting pada Bilah Kipas Berjumlah Ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Memecahkan koreksi pada jumlah bilah seperti 7, 9, atau 11 bilah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Kipas Blower tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Kipas Blower</li>
-    <li>Pokok rotor Motor Listrik dalam Satu Prosedur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemeriksaan defleksi atau kekakuan, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — studi Penutup: Kipas Blower; rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan yang memuat studi Penutup: Kipas Blower: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Kipas Blower diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung posisi dan massa koreksi pada bilah terdekat untuk sudut antar-bilah bukan pembagi bulat 360 derajat.</p>
+  <h4>Poin bahasan</h4><p>Sudut antar-bilah 360/N; aplikasi sistem komponen dua sudut terdekat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk N = 9 bilah, jarak antar-bilah tepat 40 deg; setiap target sudut selalu diapit oleh selisih sudut <= 40 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: beri nomor 1 sampai N berlawanan arah putar. Langkah 2: cari dua bilah pengapit sudut target. Langkah 3: hitung bobot w_1 dan w_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas 9 bilah dengan target koreksi 25 g @ 60 deg diapit bilah 2 (40 deg) dan bilah 3 (80 deg), memberi distribusi simetris w_1 = w_2 = 13,3 g. Latihan: cek jumlah 13,3 cos(-20) + 13,3 cos(20) (kunci: 25,0 g tepat).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku bila radius pasang koreksi di setiap bilah seragam.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 9.A pada kipas nyata. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Membagi bobot koreksi rata ke dua bilah pengapit tanpa mempertimbangkan jarak sudut target ke masing-masing bilah.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Pertimbangan Kekuatan dan Keselamatan Kipas Putar Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah terlepasnya bobot koreksi akibat gaya sentrifugal tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Kipas Blower — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Kipas Blower</li>
-    <li>Pokok rotor Motor Listrik dalam Satu Prosedur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, satuan kepala kolom, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Kipas Blower; rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Kipas Blower dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Kipas Blower yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung gaya radial pada bobot tambah las atau klip penjepit di kipas industri.</p>
+  <h4>Poin bahasan</h4><p>F_c = m_c r_c omega^2; bahaya korosi pada klip pegas kipas luar ruangan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan faktor keamanan pengikat terhadap gaya sentrifugal jauh di atas beban puncak operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung F_c bobot koreksi pada kecepatan maksimum (termasuk overspeed). Langkah 2: pilih pengelasan penuh atau baut pengunci positif. Langkah 3: lindungi las dari karat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bobot 40 g di radius 450 mm pada 1.500 rpm mengalami gaya sentrifugal 444 N (~45 kgf). Latihan: berapa gaya bila kecepatan kipas naik 20% saat uji (kunci: 640 N, naik 44%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan perhitungan las struktural AWS.</p>
+  <h4>Keterkaitan</h4><p>Keselamatan operasi kipas besar. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menentukan kekuatan klip bobot koreksi kipas hanya dari berat statisnya tanpa gaya sentrifugal overspeed.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Ringkasan Praktik Perawatan Kipas dan Roda Gila</h3></summary>
+  <p><strong>Catatan:</strong> Menutup bab aplikasi rotor berdiameter besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Kipas Blower tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Kipas Blower</li>
-    <li>Pokok rotor Motor Listrik dalam Satu Prosedur Lapangan pada subbab ini</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, faktor keamanan akibat gagal, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — studi Penutup: Kipas Blower; rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Kipas Blower dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Kipas Blower yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan untuk dipakai pada bab berikutnya, "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Kipas Blower dan Rotor Motor Listrik dalam Satu Prosedur Lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi tanda perlunya balancing ulang berkala pada kipas berdebu.</p>
+  <h4>Poin bahasan</h4><p>Jadwal inspeksi kebersihan sudu; pencegahan ketidakseimbangan mendadak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lakukan pembersihan merata seluruh sudu sebelum memutuskan penambahan bobot koreksi baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: inspeksi visual endapan. Langkah 2: bersihkan bila tak merata. Langkah 3: uji ulang amplitudo 1x sebelum modifikasi massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembersihan rutin bulanan kipas semen menghemat banyak pekerjaan balancing ulang di lapangan. Latihan: mengapa membersihkan hanya separuh bilah berbahaya (kunci: menciptakan ketidakseimbangan besar seketika).</p>
+  <h4>Batas Cakupan</h4><p>Panduan perawatan dasar non-spesifik merek.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus Bab 13. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Membersihkan debu hanya pada sisi yang mudah dijangkau sehingga menciptakan ketidakseimbangan baru yang besar.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang; Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang; Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang; Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Bank Soal Terbimbing: Statik dan ISO 21940-11</h2></summary>
+<p><strong>Catatan:</strong> Melatih perhitungan tangan secara berjenjang untuk keseimbangan satu bidang dan toleransi ISO.</p>
   <details>
-  <summary><h3>A. Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Soal 1: Resultan Ketidakseimbangan Tiga Massa</h3></summary>
+  <p><strong>Catatan:</strong> Latihan analitik penjumlahan vektor sebidang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, kolom putaran atau ukuran, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang yang memuat latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem penyeimbangan (balancing) menekan gaya gemetar mesin dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung U_R, sudut heavy spot, dan massa koreksi pada radius tertentu.</p>
+  <h4>Poin bahasan</h4><p>Penguraian komponen x dan y, penjumlahan, atan2 kuadran penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_x = sum(m r cos theta); U_y = sum(m r sin theta); theta_koreksi = atan2(U_y, U_x) + 180 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung komponen tiap massa. Langkah 2: jumlahkan. Langkah 3: konversi ke magnitudo dan sudut koreksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: m1 = 50 g (r=100 mm, 0 deg), m2 = 40 g (r=120 mm, 90 deg), m3 = 30 g (r=100 mm, 210 deg). Jawab: U_x = 5.000 + 0 - 2.598 = 2.402 g.mm; U_y = 0 + 4.800 - 1.500 = 3.300 g.mm; U_R = 4.082 g.mm @ 53,9 deg. Koreksi di r = 160 mm: 25,5 g @ 233,9 deg.</p>
+  <h4>Batas Cakupan</h4><p>Satu bidang rotor kaku saja.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 2. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menjumlahkan nilai magnitudo m*r tanpa menguraikannya ke komponen x dan y terlebih dahulu.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Soal 2: Evaluasi Gaya Sentrifugal Sebelum dan Sesudah Koreksi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan beban radial bantalan akibat ketidakseimbangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: batas suhu operasi, tegangan luluh material, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Unsur istilah yang menyusunnya (latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung penurunan gaya radial setelah residu turun di bawah U_per.</p>
+  <h4>Poin bahasan</h4><p>F = U omega^2 dengan satuan SI konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persen penurunan gaya sama dengan persen penurunan ketidakseimbangan pada putaran tetap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung F_awal. Langkah 2: hitung F_akhir dari U_residu. Langkah 3: hitung persen reduksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: cakram dengan U_awal = 4.000 g.mm diseimbangkan menjadi U_residu = 250 g.mm pada 2.400 rpm (omega = 251,3 rad/s). Jawab: F_awal = 0,004 * 251,3^2 = 252,6 N; F_akhir = 15,8 N; reduksi gaya 93,8%.</p>
+  <h4>Batas Cakupan</h4><p>Abaikan gaya berat statik rotor.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 1 dan 2. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung persen reduksi gaya menggunakan rasio kecepatan yang berbeda antara kondisi awal dan akhir.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Soal 3: Penentuan U_per ISO 21940-11 untuk Motor Listrik</h3></summary>
+  <p><strong>Catatan:</strong> Latihan cepat konversi grade G ke gram di radius koreksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: umur pakai tersisa, pola kegagalan tipikal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung e_per, U_per total, U_per per bidang, dan batas massa pada radius kerja.</p>
+  <h4>Poin bahasan</h4><p>ISO 21940-11 grade G2,5 untuk motor listrik >= 950 rpm.</p>
+  <h4>Definisi &amp; notasi</h4><p>e_per = (G * 9549,3) / n; U_per = e_per * m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung e_per. Langkah 2: hitung U_per. Langkah 3: bagi dua untuk dua bidang simetris dan bagi dengan r_c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: rotor motor 60 kg, 2.950 rpm, G2,5, dua bidang simetris, r_c = 95 mm. Jawab: e_per = 8,09 mikrometer; U_per = 485,6 g.mm total (242,8 g.mm/bidang); batas massa per bidang = 2,56 g.</p>
+  <h4>Batas Cakupan</h4><p>Rotor kaku.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 5. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi U_per total dengan dua saat menentukan batas toleransi per bidang pada rotor motor simetris.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Soal 4: Pengecekan Galat Sudut Pemasangan Bobot</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung batas kesalahan sudut pemasangan agar tetap lulus ISO.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, syarat pelumasan awal, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang yang memuat latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mekanisme empat batang dianalisis lewat persamaan loop tertutup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan toleransi posisi busur saat memasang bobot koreksi.</p>
+  <h4>Poin bahasan</h4><p>U_res = 2 U sin(delta_theta / 2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan jarak tali busur atau pendekatan radian untuk sudut kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: substitusi U dan U_per. Langkah 2: pecahkan delta_theta. Langkah 3: ubah ke mm busur pada radius r_c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: koreksi 30 g pada r_c = 150 mm (U = 4.500 g.mm) memiliki batas residu U_per = 300 g.mm. Jawab: sin(dt/2) = 300/9000 = 0,0333; dt = 3,82 deg; panjang busur toleransi = 10,0 mm.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi massa tepat 30 g tanpa galat timbangan.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 9.D. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai sudut derajat langsung dalam pendekatan U_res = U * delta_theta tanpa mengubahnya ke radian.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Soal 5: Kedalaman Bor Koreksi pada Material Aluminium</h3></summary>
+  <p><strong>Catatan:</strong> Latihan konversi massa koreksi ke dimensi lubang bor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: data ukur lapangan, pemeriksaan orde besaran, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kedalaman bor pada cakram aluminium (rho = 2,70 g/cm^3).</p>
+  <h4>Poin bahasan</h4><p>Volume silinder V = pi d^2 h / 4.</p>
+  <h4>Definisi &amp; notasi</h4><p>h = m / (rho * A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung luas lingkaran dalam cm^2. Langkah 2: hitung h dalam cm lalu ubah ke mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: membuang 9,0 g pada rotor aluminium dengan bor diameter 12 mm. Jawab: A = pi * 0,6^2 = 1,131 cm^2; h = 9,0 / (2,70 * 1,131) = 2,95 cm = 29,5 mm.</p>
+  <h4>Batas Cakupan</h4><p>Lubang buta standar; abaikan ujung kerucut bor.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 9.B. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan diameter bor dalam milimeter ke rumus luas penampang ketika massa jenis memakai satuan g/cm^3.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang untuk dipakai pada bab berikutnya, "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem penyeimbangan (balancing) menekan gaya gemetar mesin; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Massa Koreksi dari Vektor Ketidakseimbangan Satu Bidang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pusat sesaat mempercepat analisis kecepatan mekanisme, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya; Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya; Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya; Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Bank Soal Terbimbing: Dinamis Dua Bidang dan Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Melatih perhitungan kesetimbangan momen dua bidang serta vektor kompleks lapangan.</p>
   <details>
-  <summary><h3>A. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Soal 1: Balancing Dua Bidang dengan Dua Massa Eksentrik</h3></summary>
+  <p><strong>Catatan:</strong> Latihan penuh tabel U_i dan U_i z_i.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, alternatif merek setara, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menemukan U_A, U_B, dan massa koreksi pada bidang A dan B.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan acuan z = 0 di bidang A.</p>
+  <h4>Definisi &amp; notasi</h4><p>U_B = -(1/L_AB) sum(U_i z_i); U_A = -sum(U_i) - U_B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung komponen U_i z_i. Langkah 2: dapatkan U_B. Langkah 3: dapatkan U_A dari persamaan gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: L_AB = 0,50 m; m1 = 0,20 kg (r=0,10 m, z=0,10 m, 0 deg); m2 = 0,15 kg (r=0,12 m, z=0,35 m, 90 deg). Jawab: U_Bx = -0,004 kg.m, U_By = -0,0126 kg.m -> U_B = 0,0132 kg.m @ 252,4 deg. U_Ax = -0,016 kg.m, U_Ay = -0,0054 kg.m -> U_A = 0,0169 kg.m @ 198,6 deg.</p>
+  <h4>Batas Cakupan</h4><p>Rotor kaku.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 4. Sumber: Uicker, Pennock, & Shigley (2016), Theory of Machines and Mechanisms, ed. ke-5, Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda minus pada ruas kanan persamaan kesetimbangan momen terhadap bidang acuan A.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Soal 2: Reaksi Bantalan dari Kopel Murni</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung beban dinamis berlawanan fase pada dua bantalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, keputusan terima atau hitung ulang, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Unsur istilah yang menyusunnya (penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan besar dan beda fase gaya reaksi akibat pasangan massa berlawanan.</p>
+  <h4>Poin bahasan</h4><p>M_c = m r d omega^2; R = M_c / L.</p>
+  <h4>Definisi &amp; notasi</h4><p>Reaksi bantalan selalu sama besar dan berlawanan fase 180 deg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung omega. Langkah 2: hitung kopel M_c. Langkah 3: bagi dengan jarak bantalan L.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: dua massa 40 g pada r = 150 mm terpisah d = 0,30 m pada 1.800 rpm (omega = 188,5 rad/s), jarak bantalan L = 0,75 m. Jawab: M_c = 0,04 * 0,15 * 0,30 * 188,5^2 = 63,96 N.m; R_A = R_B = 85,3 N (beda fase 180 deg).</p>
+  <h4>Batas Cakupan</h4><p>Abaikan massa poros sendiri.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 3.A. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung reaksi bantalan hanya dari satu massa kopel tanpa jarak pemisah aksial d.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Soal 3: Koefisien Pengaruh Satu Bidang</h3></summary>
+  <p><strong>Catatan:</strong> Latihan bilangan kompleks lapangan lengkap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, arah beban terbalik, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya diambil kasus yang memuat penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung alpha dan vektor koreksi W dari dua kali pengukuran getaran.</p>
+  <h4>Poin bahasan</h4><p>O, T, O+T -> alpha = ((O+T)-O)/T -> W = -O/alpha.</p>
+  <h4>Definisi &amp; notasi</h4><p>Operasi pembagian bilangan kompleks dalam bentuk polar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ubah O dan O+T ke bentuk Kartesius. Langkah 2: kurangkan untuk T_eff. Langkah 3: bagi -O oleh alpha.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: O = 10 @ 30 deg, T = 20 g @ 90 deg, O+T = 12 @ 75 deg. Jawab: T_eff = (3,11-8,66) + j(11,59-5,00) = -5,55 + j6,59 = 8,62 @ 130,1 deg; alpha = 0,431 @ 40,1 deg; W = 23,2 g @ 169,9 deg.</p>
+  <h4>Batas Cakupan</h4><p>Satu bidang kecepatan konstan.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 7. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan magnitudo O+T dengan O secara skalar tanpa menguraikannya sebagai vektor kompleks.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Soal 4: Weight Splitting pada Enam Lubang Flensa</h3></summary>
+  <p><strong>Catatan:</strong> Membagi koreksi ke lubang baut berindeks 60 derajat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Pada akhir subbab, pembaca sanggup membedakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: alasan kandidat gugur, tanggal serta pemberi persetujuan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya yang memuat penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan massa baut koreksi di dua lubang terdekat.</p>
+  <h4>Poin bahasan</h4><p>Lubang berjarak 60 deg: 0, 60, 120, 180, 240, 300 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem persamaan komponen dua sudut pengapit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: identifikasi lubang pengapit sudut target. Langkah 2: hitung w_1 dan w_2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: target W = 20 g @ 20 deg di antara lubang 0 deg dan 60 deg. Jawab: w_2 = 20 sin(20)/sin(60) = 7,90 g; w_1 = 20 cos(20) - 7,90 cos(60) = 14,84 g.</p>
+  <h4>Batas Cakupan</h4><p>Radius semua lubang sama.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 9.A. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil dua lubang flensa yang tidak mengapit sudut target sehingga memerlukan pengurangan massa di salah satu lubang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Soal 5: Dekomposisi Vektor Statik dan Kopel Bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis sumber getaran utama pada rotor simetris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Pada akhir subbab, pembaca sanggup membedakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: lebar muka (mm), diameter nominal (mm), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya yang memuat penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan komponen statik (S) dan kopel (K) dari pembacaan kiri-kanan.</p>
+  <h4>Poin bahasan</h4><p>S = (V_1 + V_2)/2; K = (V_1 - V_2)/2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Operasi penjumlahan dan pengurangan vektor dua bantalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: ubah V_1 dan V_2 ke komponen x-y. Langkah 2: hitung S dan K. Langkah 3: bandingkan magnitudonya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Soal: V_1 = 5,0 @ 0 deg dan V_2 = 3,0 @ 180 deg. Jawab: S = (5 - 3)/2 = 1,0 @ 0 deg; K = (5 - (-3))/2 = 4,0 @ 0 deg; ketidakseimbangan didominasi kopel (4:1).</p>
+  <h4>Batas Cakupan</h4><p>Rotor simetris di antara dua tumpuan.</p>
+  <h4>Keterkaitan</h4><p>Penguatan Bab 8.D. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan dominansi ketidakseimbangan statik padahal komponen kopel (V_1 - V_2)/2 jauh lebih besar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: faktor beban aplikasi, sifat material pada suhu kerja, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: pusat sesaat mempercepat analisis kecepatan mekanisme. Istilah penyusunnya — penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya yang memuat penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: ukuran akhir siap gambar, pencatatan hasil antara, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya diambil kasus yang memuat penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah, lalu penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya untuk dipakai pada bab berikutnya, "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara penyeimbangan Rotor Lentur Sekilas di Atas Kecepatan Kritis Pertamanya: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin; Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin; Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin; Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Desain Rotor Awal untuk Meminimalkan Ketidakseimbangan</h2></summary>
+<p><strong>Catatan:</strong> Merancang geometri, toleransi pemesinan, dan fitur koreksi sejak tahap gambar teknik.</p>
   <details>
-  <summary><h3>A. Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Pengaruh Toleransi Konsentrisitas dan Runout Hub</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan gambar teknik mekanis dengan batas e_per ISO.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penandaan Sudut Referensi Fasa pada Rotor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penandaan Sudut Referensi Fasa pada Rotor</li>
-    <li>Pokok rumah Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, rekaman alasan teknis, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penandaan Sudut Referensi Fasa pada Rotor; rumah Mesin: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin diambil kasus yang memuat penandaan Sudut Referensi Fasa pada Rotor, lalu penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penandaan Sudut Referensi Fasa pada Rotor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Ke depan, hasilnya diteruskan ke "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin dengan pakem syarat Grashof menentukan batang yang dapat berputar penuh; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas eksentrisitas geometris maksimum agar perakitan tidak melanggar G-grade.</p>
+  <h4>Poin bahasan</h4><p>Radial clearance vs eksentrisitas pusat massa; nilai TIR (Total Indicator Reading).</p>
+  <h4>Definisi &amp; notasi</h4><p>TIR maksimum sekitar 2 kali eksentrisitas pusat massa e_maks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung e_per dari G dan n_maks. Langkah 2: tetapkan alokasi sebagian e_per untuk suaian poros-hub. Langkah 3: tentukan toleransi H7/h6 atau selubung tirus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila e_per = 15 mikrometer, celah radial poros 0,04 mm dapat menghabiskan seluruh anggaran toleransi tanpa ada unbalance rotor sendiri. Latihan: mengapa TIR lebih mudah diukur di bengkel dibanding e (kunci: dapat dibaca langsung dengan dial indicator).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas GD&T menyeluruh (milik Gambar Teknik).</p>
+  <h4>Keterkaitan</h4><p>Menghindari masalah balancing dari hulu desain. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menulis spesifikasi balancing hanya 'G2.5' pada gambar teknik tanpa mencantumkan putaran kerja maksimum.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Simetri Geometris dan Pemrosesan Pemesinan</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi ketidakseimbangan bawaan dari bahan mentah cor atau tempa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penandaan Sudut Referensi Fasa pada Rotor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penandaan Sudut Referensi Fasa pada Rotor</li>
-    <li>Pokok rumah Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penandaan Sudut Referensi Fasa pada Rotor; rumah Mesin: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin yang memuat penandaan Sudut Referensi Fasa pada Rotor: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penandaan Sudut Referensi Fasa pada Rotor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi permukaan yang wajib dibubut penuh (fully machined) pada rotor cepat.</p>
+  <h4>Poin bahasan</h4><p>Poros berlubang pasak ganda, sirip pendingin genap/simetris, pemusatan pusat berat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap fitur asimetris yang tidak terhindarkan harus diimbangi fitur lawan atau kantong koreksi terencana.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: periksa semua fitur yang tidak simetri putar pada model CAD. Langkah 2: tambahkan pembubutan penuh bila putaran tinggi. Langkah 3: cek pusat massa model 3D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: permukaan luar roda gila coran yang tidak dibubut dapat menyimpan ketebalan dinding beda 2 mm, menyumbang ribuan g.mm ketidakseimbangan awal. Latihan: sebutkan satu cara menekan unbalance bawaan pada puli cor (kunci: bubut penuh diameter luar dan muka samping).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur CAD pemodelan 3D.</p>
+  <h4>Keterkaitan</h4><p>Best practice manufaktur rotor. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan permukaan luar coran roda gila kecepatan tinggi tidak dibubut sehingga menyimpan ketebalan dinding timpang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Penyediaan Kantong atau Flensa Koreksi Sejak Awal</h3></summary>
+  <p><strong>Catatan:</strong> Memudahkan penyeimbangan di bengkel maupun di lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penandaan Sudut Referensi Fasa pada Rotor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penandaan Sudut Referensi Fasa pada Rotor</li>
-    <li>Pokok rumah Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, distribusi beban tidak merata, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (penandaan Sudut Referensi Fasa pada Rotor; rumah Mesin: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin diambil kasus yang memuat penandaan Sudut Referensi Fasa pada Rotor, lalu penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penandaan Sudut Referensi Fasa pada Rotor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merancang bos, cincin, atau bidang bor khusus yang aman untuk koreksi massa.</p>
+  <h4>Poin bahasan</h4><p>Penentuan jari-jari koreksi besar untuk mengurangi massa bobot; akses mudah tanpa membongkar rumah mesin.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_c berbanding terbalik dengan r_c; semakin besar r_c yang dirancang, semakin kecil massa koreksi yang dibutuhkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: sediakan bidang rata dengan ketebalan ekstra untuk pengeboran atau alur baut. Langkah 2: beri tanda referensi sudut 0 deg permanen. Langkah 3: cantumkan spesifikasi G dan n_maks di blok judul gambar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menambahkan alur baut terindeks 12 lubang di sekeliling impeler memotong waktu balancing lapangan lebih dari setengah. Latihan: mengapa keterangan grade G saja di gambar teknik tanpa RPM tidak lengkap (kunci: karena U_per tidak dapat dihitung tanpa n_maks).</p>
+  <h4>Batas Cakupan</h4><p>Aspek geometri fungsional dasar saja.</p>
+  <h4>Keterkaitan</h4><p>Desain ramah perawatan (Design for Maintainability). Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menempatkan kantong koreksi terlalu dekat sumbu putar sehingga membutuhkan massa bobot tambah yang sangat besar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Menyeimbangkan Komponen Secara Terpisah vs. Terakit</h3></summary>
+  <p><strong>Catatan:</strong> Memilih strategi balancing pada rangkaian poros, kopling, dan impeler.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penandaan Sudut Referensi Fasa pada Rotor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penandaan Sudut Referensi Fasa pada Rotor</li>
-    <li>Pokok rumah Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pencatatan hasil antara, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penandaan Sudut Referensi Fasa pada Rotor; rumah Mesin: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin yang memuat penandaan Sudut Referensi Fasa pada Rotor: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penandaan Sudut Referensi Fasa pada Rotor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (syarat Grashof menentukan batang yang dapat berputar penuh); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kapan komponen diseimbangkan sendiri dan kapan wajib dirakit penuh (assembly balance).</p>
+  <h4>Poin bahasan</h4><p>Balancing komponen individual memakai half-key; trim balancing akhir pada rakitan penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap toleransi komponen menjumlah secara vektor (sering diperkirakan RSS) pada rakitan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: seimbangkan tiap komponen besar secara terpisah dengan standar half-key. Langkah 2: rakit dengan perhatian penuh pada posisi pasak. Langkah 3: lakukan verifikasi atau trim balance pada putaran kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kopling fleksibel G6,3 dan rotor motor G2,5 yang masing-masing bagus tetap dapat menimbulkan getaran bila baut kopling dipasang tidak seragam. Latihan: apa tujuan balancing assembly setelah overhaul penuh (kunci: mengoreksi akumulasi celah rakitan dan pasak).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain kopling fleksibel.</p>
+  <h4>Keterkaitan</h4><p>Strategi manufaktur mesin berputar. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memasang komponen yang diseimbangkan terpisah tanpa menjaga posisi alur pasak setengah (half-key) seragam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Ringkasan Spesifikasi Gambar Teknik untuk Balancing</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan format penulisan standar di blok catatan gambar teknik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penandaan Sudut Referensi Fasa pada Rotor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penandaan Sudut Referensi Fasa pada Rotor</li>
-    <li>Pokok rumah Mesin pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penandaan Sudut Referensi Fasa pada Rotor; rumah Mesin: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin diambil kasus yang memuat penandaan Sudut Referensi Fasa pada Rotor, lalu penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penandaan Sudut Referensi Fasa pada Rotor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin untuk dipakai pada bab berikutnya, "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penandaan Sudut Referensi Fasa pada Rotor dan Rumah Mesin dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan persyaratan balancing lengkap tanpa menimbulkan ambiguitas bagi vendor.</p>
+  <h4>Poin bahasan</h4><p>Empat unsur wajib: standar (ISO 21940-11), kelas mutu (G), putaran kerja (n_maks), dan metode (satu/dua bidang + half-key).</p>
+  <h4>Definisi &amp; notasi</h4><p>Format ringkas: Dynamic Balance per ISO 21940-11, Grade G6.3 at n_max = 1500 rpm, two-plane, half-key convention.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pilih grade G. Langkah 2: cantumkan n_maks. Langkah 3: sebutkan satu atau dua bidang dan lokasi bidang koreksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: spesifikasi di atas langsung memungkinkan vendor menghitung U_per = 6.015 g.mm untuk rotor 150 kg tanpa bolak-balik bertanya. Latihan: unsur wajib apa yang sering lupa dicantumkan pada gambar (kunci: kecepatan kerja maksimum n_maks).</p>
+  <h4>Batas Cakupan</h4><p>Standar penulisan catatan produksi saja.</p>
+  <h4>Keterkaitan</h4><p>Menutup aspek perancangan rotor. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pencantuman jumlah bidang koreksi pada blok judul sehingga vendor menebak sendiri.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir; Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir; Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir; Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Mesin Balancing Bengkel: Hard-Bearing vs. Soft-Bearing</h2></summary>
+<p><strong>Catatan:</strong> Memahami prinsip kerja dan pemilihan mesin penyeimbang stasioner di bengkel.</p>
   <details>
-  <summary><h3>A. Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Prinsip Kerja Mesin Soft-Bearing (Sub-Kritis)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penumpu fleksibel dengan frekuensi natural jauh di bawah putaran uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Ulang setelah Koreksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemeriksaan Ulang setelah Koreksi</li>
-    <li>Pokok pencatatan Sisa Getaran Akhir pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, data beban dan putaran, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (pemeriksaan Ulang setelah Koreksi; pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir yang memuat pemeriksaan Ulang setelah Koreksi: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Ulang setelah Koreksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Ke depan, hasilnya diteruskan ke "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyeimbangan (balancing) menekan gaya gemetar mesin); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa mesin soft-bearing mengukur simpangan getaran secara langsung di atas frekuensi kritis.</p>
+  <h4>Poin bahasan</h4><p>Rasio putaran uji terhadap frekuensi natural penumpu > 3; sensitivitas tinggi; perlu kalibrasi per jenis rotor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Di atas resonansi, gaya tak seimbang berbanding lurus dengan simpangan x dan massa rotor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: setel kecepatan uji di atas tiga kali frekuensi natural suspensi. Langkah 2: lakukan kalibrasi uji bila bentuk rotor baru. Langkah 3: baca langsung amplitudo dan fase.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penumpu berfrekuensi natural 3 Hz diuji pada 1.200 rpm (20 Hz), memberi rasio 6,7 > 3 sehingga respon fase stabil. Latihan: sebutkan satu keunggulan mesin soft-bearing (kunci: tahan terhadap derau lantai karena suspensi lunak).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian elektronika instrumen internal.</p>
+  <h4>Keterkaitan</h4><p>Gambaran umum perangkat keras bengkel. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengoperasikan mesin soft-bearing di sekitar frekuensi natural suspensinya sehingga fase menjadi tidak stabil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Prinsip Kerja Mesin Hard-Bearing (Super-Kritis)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan penumpu kaku yang mengukur gaya sentrifugal secara langsung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Ulang setelah Koreksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemeriksaan Ulang setelah Koreksi</li>
-    <li>Pokok pencatatan Sisa Getaran Akhir pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: catatan kaki tabel, nomor tabel dan edisi standar, kolom putaran atau ukuran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (pemeriksaan Ulang setelah Koreksi; pencatatan Sisa Getaran Akhir: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir diambil kasus yang memuat pemeriksaan Ulang setelah Koreksi, lalu pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Ulang setelah Koreksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami keunggulan kalibrasi permanen mesin hard-bearing untuk produksi beragam rotor.</p>
+  <h4>Poin bahasan</h4><p>Frekuensi natural penumpu jauh di atas putaran uji; sensor gaya piezoelektrik atau strain gauge; cukup input dimensi geometri.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya terukur F = U omega^2 berbanding lurus dengan ketidakseimbangan U tanpa dipengaruhi berat rotor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: masukkan dimensi A, B, C (jarak bidang koreksi dan bantalan) serta radius koreksi. Langkah 2: putar pada kecepatan uji rendah yang aman. Langkah 3: baca langsung massa koreksi dalam gram.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor 50 kg dan rotor 500 kg dapat diseimbangkan bergantian tanpa melakukan trial run kalibrasi ulang. Latihan: mengapa mesin hard-bearing sangat populer di bengkel servis multi-ukuran (kunci: kalibrasi permanen hanya bergantung pada geometri jarak).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur kalibrasi internal pabrikan mesin.</p>
+  <h4>Keterkaitan</h4><p>Pembanding utama terhadap mesin soft-bearing. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan dimensi jarak A, B, C yang keliru pada mesin hard-bearing sehingga pembacaan gram per bidang meleset.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Pemilihan Kecepatan Uji dan Penggerak Sabuk (Belt Drive)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kecepatan putar uji yang aman dan presisi di bengkel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Ulang setelah Koreksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemeriksaan Ulang setelah Koreksi</li>
-    <li>Pokok pencatatan Sisa Getaran Akhir pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: kriteria kekakuan, tegangan kerja terbesar, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Ulang setelah Koreksi; pencatatan Sisa Getaran Akhir: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir yang memuat pemeriksaan Ulang setelah Koreksi: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Ulang setelah Koreksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan penggerak sabuk atau poros kardanan tidak menyuntikkan gaya tak seimbang palsu.</p>
+  <h4>Poin bahasan</h4><p>Posisi sabuk datar pada diameter silinder bersih; menghindari celah pasak di bawah sabuk; putaran uji lebih rendah dari n_maks.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika U terukur benar di kecepatan uji rendah n_uji, ketidakseimbangan tetap sama di n_maks selama rotor masih kaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: pastikan tegangan sabuk sedang dan stabil. Langkah 2: jalankan uji pada kecepatan konstan di rentang mesin. Langkah 3: periksa pengulangan pembacaan dua kali berturut-turut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rotor kaku 3.000 rpm sah diseimbangkan pada 600 rpm di mesin hard-bearing selama resolusi sensor mencukupi U_per. Latihan: mengapa sabuk penggerak sebaiknya tidak menempel tepat di atas alur pasak (kunci: memicu getaran palsu berulang per putaran).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku khusus bagi rotor kaku.</p>
+  <h4>Keterkaitan</h4><p>Praktik standar operasi bengkel balancing. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sabuk penggerak melintasi alur pasak yang menimbulkan getaran palsu sinkron 1x RPM.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Validasi Kalibrasi dengan Massa Uji Standar (Proving Rotor)</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin keakuratan mesin balancing sebelum mengeluarkan sertifikat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Ulang setelah Koreksi dari pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemeriksaan Ulang setelah Koreksi</li>
-    <li>Pokok pencatatan Sisa Getaran Akhir pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, deformasi permanen, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (pemeriksaan Ulang setelah Koreksi; pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Ulang setelah Koreksi dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Ulang setelah Koreksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melakukan pemeriksaan rasio reduksi ketidakseimbangan (URR) menggunakan uji standar.</p>
+  <h4>Poin bahasan</h4><p>Uji penambahan massa diketahui pada rotor uji; verifikasi akurasi sudut (+/- 5 deg) dan pembacaan massa (+/- 10%).</p>
+  <h4>Definisi &amp; notasi</h4><p>URR = (U_awal - U_akhir) / U_awal * 100%; digunakan sebagai indikator kinerja mesin balancing.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: baca baseline rotor uji. Langkah 2: pasang massa kalibrasi yang diketahui tepat di 0 deg. Langkah 3: periksa apakah mesin membaca magnitudo dan sudut dalam batas toleransi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika massa uji 10 g @ 0 deg terbaca 9,6 g @ 3 deg (selisih massa 4%, sudut 3 deg), mesin memenuhi uji verifikasi harian. Latihan: mengapa uji kalibrasi rutin penting sebelum menerima rotor klien (kunci: menjamin hasil bebas dari pergeseran sensor).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan kalibrasi tahunan resmi ISO 21940-21.</p>
+  <h4>Keterkaitan</h4><p>Kendali mutu fasilitas bengkel. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Mengeluarkan sertifikat balancing tanpa memverifikasi akurasi mesin dengan massa uji standar harian.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ringkasan Pemilihan Mesin Bengkel vs. Balancing Lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Memutuskan kapan rotor perlu dibongkar ke bengkel atau cukup dikerjakan di lokasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Ulang setelah Koreksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemeriksaan Ulang setelah Koreksi</li>
-    <li>Pokok pencatatan Sisa Getaran Akhir pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ketersediaan suku cadang, alasan kandidat gugur, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — pemeriksaan Ulang setelah Koreksi; pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir yang memuat pemeriksaan Ulang setelah Koreksi: diketahui dan ditanyakan ditulis lebih dulu, pakem penyeimbangan (balancing) menekan gaya gemetar mesin diterapkan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Ulang setelah Koreksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan efisiensi waktu, biaya, dan ketelitian kedua pendekatan.</p>
+  <h4>Poin bahasan</h4><p>Bengkel: cocok untuk overhaul, presisi G1,0/G2,5, dan akses bor aman. Lapangan: cepat untuk kipas/pompa terpasang dengan akses bobot mudah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tidak ada rumus; keputusan berbasis faktor teknis dan operasional.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek akses bidang koreksi di lokasi. Langkah 2: periksa apakah rotor baru dioverhaul atau sekadar bergeser kecil. Langkah 3: pilih lokasi terbaik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas rooftop yang masih lurus hanya mengalami pergeseran kecil cocok dikerjakan trim balancing lapangan dalam 2 jam tanpa bongkar. Latihan: sebutkan satu keunggulan balancing di lokasi (kunci: memperhitungkan kondisi rakitan kopling dan fondasi aktual).</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi praktis tanpa analisis biaya rinci.</p>
+  <h4>Keterkaitan</h4><p>Penutup pembahasan perangkat balancing. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Membongkar rotor besar ke bengkel padahal masalah hanya memerlukan trim balancing ringan di lapangan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Ulang setelah Koreksi dari pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemeriksaan Ulang setelah Koreksi</li>
-    <li>Pokok pencatatan Sisa Getaran Akhir pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, toleransi selisih persen, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — pemeriksaan Ulang setelah Koreksi; pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir diambil kasus yang memuat pemeriksaan Ulang setelah Koreksi, lalu pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem penyeimbangan (balancing) menekan gaya gemetar mesin sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Ulang setelah Koreksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir untuk dipakai pada bab berikutnya, "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan Ulang setelah Koreksi dan Pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pemeriksaan Ulang setelah Koreksi dan pencatatan Sisa Getaran Akhir: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek; Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek; Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek; Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Studi Kasus Terpadu: Balancing Dua Bidang Rotor Generator</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh materi buku dalam satu alur penyelesaian lengkap dari standar ISO hingga verifikasi akhir.</p>
   <details>
-  <summary><h3>A. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Spesifikasi Kasus dan Penetapan Toleransi ISO 21940-11</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan data awal rotor generator 300 kg yang bekerja di 1.500 rpm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyeimbangan Roda Gerinda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, perubahan warna permukaan, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek yang memuat penyeimbangan Roda Gerinda: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Roda Gerinda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Ke depan, hasilnya diteruskan ke "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung e_per, U_per total, dan alokasi toleransi ke dua bidang koreksi simetris.</p>
+  <h4>Poin bahasan</h4><p>Data kasus: m = 300 kg, n = 1.500 rpm, G2,5, jarak bidang koreksi L_AB = 0,90 m, radius koreksi r_c = 200 mm.</p>
+  <h4>Definisi &amp; notasi</h4><p>e_per = (2,5 * 9.549,3) / 1.500 = 15,92 mikrometer; U_per = 15,92 * 300 = 4.775 g.mm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung e_per dan U_per total. Langkah 2: bagi merata ke bidang A dan B (2.387,5 g.mm per bidang). Langkah 3: konversi ke gram pada r_c = 200 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kasus: diperoleh batas massa residu per bidang 2.387,5 / 200 = 11,94 g pada masing-masing cincin koreksi. Latihan: hitung gaya sentrifugal residu maksimum per bidang pada 1.500 rpm (kunci: 0,0023875 * 157,08^2 = 58,9 N).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi rotor kaku di bawah kecepatan kritis pertamanya.</p>
+  <h4>Keterkaitan</h4><p>Tahap 1 studi kasus terpadu. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memakai radius nominal luar rotor generator untuk membagi U_per alih-alih radius cincin lubang baut sebenarnya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Analisis Data Run Awal dan Penentuan Massa Uji</h3></summary>
+  <p><strong>Catatan:</strong> Memilih massa uji aman berdasarkan berat rotor dan kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyeimbangan Roda Gerinda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ketersediaan suku cadang, kapasitas beban dinamis, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Roda Gerinda dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Roda Gerinda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan m_T yang menghasilkan perubahan vektor jelas namun jauh di bawah 10% berat rotor.</p>
+  <h4>Poin bahasan</h4><p>Berat rotor W_g = 300 * 9,81 = 2.943 N; batas 5% = 147 N; r_c = 0,20 m; omega = 157,08 rad/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>m_T maks (5%) = 147 / (0,20 * 157,08^2) = 0,0298 kg = 29,8 g.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tetapkan target 5% berat agar sangat aman. Langkah 2: pilih bobot uji bulat 25 g di kedua bidang secara bergantian. Langkah 3: pastikan kunci pengikat tahan gaya ~123 N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kasus: dipilih T_1 = 25 g @ 0 deg (bidang A) dan T_2 = 25 g @ 0 deg (bidang B); data awal terukur O_1 = 6,4 mm/s @ 30 deg dan O_2 = 5,8 mm/s @ 140 deg. Latihan: periksa apakah 25 g memenuhi batas 5% berat (kunci: ya, gaya uji 123,4 N < 147 N).</p>
+  <h4>Batas Cakupan</h4><p>Keputusan konservatif untuk mesin besar.</p>
+  <h4>Keterkaitan</h4><p>Tahap 2 studi kasus terpadu. Sumber: Norton (2020), Design of Machinery, ed. ke-6, Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih massa uji di luar batas aman 5-10% berat rotor sehingga membebani bantalan selama run uji.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Pembentukan Matriks Koefisien Pengaruh dan Solusi W_1, W_2</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan matriks 2x2 dari hasil tiga kali run lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Roda Gerinda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: sumber selisih utama, nama pemeriksa dan tanggal, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Roda Gerinda dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Roda Gerinda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung keempat elemen matriks pengaruh dan massa koreksi akhir di bidang A dan B.</p>
+  <h4>Poin bahasan</h4><p>Prosedur matriks lengkap Bab 8.B dan 8.C.</p>
+  <h4>Definisi &amp; notasi</h4><p>W_1 = (alpha_12 O_2 - alpha_22 O_1) / D; W_2 = (alpha_21 O_1 - alpha_11 O_2) / D.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: hitung selisih run uji terhadap O_1 dan O_2. Langkah 2: bagi dengan T_1 dan T_2. Langkah 3: selesaikan inversi 2x2 dan ubah ke koordinat polar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kasus: hasil simulasi linear bersih menghasilkan target koreksi bidang A sebesar W_1 = 36,2 g @ 205 deg dan bidang B sebesar W_2 = 28,4 g @ 315 deg. Latihan: bila kedua massa ini diubah ke satuan g.mm pada r_c = 200 mm, berapa nilainya (kunci: A = 7.240 g.mm, B = 5.680 g.mm).</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan langkah numerik utama.</p>
+  <h4>Keterkaitan</h4><p>Tahap 3 studi kasus terpadu. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menukar indeks alpha_12 dan alpha_21 saat menyusun matriks 2x2 koefisien pengaruh kedua bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Weight Splitting ke Cincin 12 Lubang dan Pemasangan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan hasil sudut sembarang ke lubang baut riil tiap 30 derajat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Roda Gerinda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: satuan tertukar, satuan tertukar, baris tabel bergeser</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek yang memuat penyeimbangan Roda Gerinda: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penyeimbangan Roda Gerinda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem syarat Grashof menentukan batang yang dapat berputar penuh dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memecah W_1 dan W_2 ke pasangan lubang baut terdekat pada kedua cincin generator.</p>
+  <h4>Poin bahasan</h4><p>Lubang berindeks 0, 30, 60, ..., 330 deg; jarak antar-lubang 30 deg.</p>
+  <h4>Definisi &amp; notasi</h4><p>w_kiri = W sin(theta_kanan - theta_t) / sin(30 deg); w_kanan = W sin(theta_t - theta_kiri) / sin(30 deg).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: untuk W_1 = 36,2 g @ 205 deg, apit antara 180 deg dan 210 deg. Langkah 2: untuk W_2 = 28,4 g @ 315 deg, apit antara 300 deg dan 330 deg. Langkah 3: pasang bobot permanen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kasus: W_1 terbagi menjadi 6,31 g @ 180 deg dan 30,60 g @ 210 deg; W_2 terbagi menjadi 14,70 g @ 300 deg dan 14,70 g @ 330 deg. Latihan: verifikasi penjumlahan komponen W_2 (kunci: kedua sisi sama besar karena 315 deg tepat di tengah).</p>
+  <h4>Batas Cakupan</h4><p>Radius lubang seragam 200 mm.</p>
+  <h4>Keterkaitan</h4><p>Tahap 4 studi kasus terpadu. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Memasang bobot hasil pemecahan ke lubang yang berjarak lebih jauh dari sudut target yang seharusnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Verifikasi Akhir dan Evaluasi Keberhasilan Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Menutup seluruh rangkaian studi kasus dengan audit hasil akhir.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Roda Gerinda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: perbandingan antar-kandidat, angka terpilih untuk gambar kerja, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Roda Gerinda dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Roda Gerinda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan getaran turun drastis dan seluruh prosedur terdokumentasi rapi.</p>
+  <h4>Poin bahasan</h4><p>Pelepasan semua bobot uji sementara; pengukuran ulang V_akhir; perbandingan terhadap syarat awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penurunan amplitudo = (O_awal - V_akhir) / O_awal * 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: lepas T_1 dan T_2. Langkah 2: jalankan pada 1.500 rpm stabil dan catat residu. Langkah 3: arsipkan matriks [alpha] beserta lokasi baut permanen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kasus: getaran pasca-koreksi turun menjadi V_1 = 0,7 mm/s dan V_2 = 0,6 mm/s (penurunan 89,1% di bidang A dan 89,7% di bidang B). Latihan: sebutkan dua standar yang tidak dicampuradukkan dalam laporan akhir ini (kunci: ISO 21940-11 untuk residu g.mm dan ISO 20816 di Buku 33 untuk zona getaran casing).</p>
+  <h4>Batas Cakupan</h4><p>Menutup seluruh bahasan Buku 54.</p>
+  <h4>Keterkaitan</h4><p>Penutup studi kasus terpadu. Sumber: ISO 21940-11:2016 (Amd. 1:2022), Mechanical vibration: Rotor balancing.</p>
+  <h4>Kesalahan umum</h4><p>Menutup laporan tanpa melepas bobot uji sementara serta tanpa mencantumkan pemisahan standar ISO 21940-11 dan ISO 20816.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Roda Gerinda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), diameter nominal (mm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek diambil kasus yang memuat penyeimbangan Roda Gerinda, lalu penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Roda Gerinda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Pada akhir subbab, pembaca sanggup membedakan penyeimbangan Roda Gerinda dari roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penyeimbangan Roda Gerinda</li>
-    <li>Pokok roda Poles Bengkel Sekelas Rotor Pendek pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, asumsi beban statis ekivalen, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Roda Gerinda; roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek diambil kasus yang memuat penyeimbangan Roda Gerinda, lalu penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Roda Gerinda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek untuk dipakai pada bab berikutnya, "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Roda Gerinda dan Roda Poles Bengkel Sekelas Rotor Pendek dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran; Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran; Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran; Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tanda Referensi Nol Derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk tanda Referensi Nol Derajat</li>
-    <li>Pokok konsistensi Arah Baca Fasa antar Pengukuran pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: pembacaan alat ukur, pembacaan alat ukur, pembacaan alat ukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (tanda Referensi Nol Derajat; konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran diambil kasus yang memuat tanda Referensi Nol Derajat, lalu tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanda Referensi Nol Derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Ke depan, hasilnya diteruskan ke "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara tanda Referensi Nol Derajat dan konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tanda Referensi Nol Derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tanda Referensi Nol Derajat</li>
-    <li>Pokok konsistensi Arah Baca Fasa antar Pengukuran pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: rekaman alasan teknis, syarat pembatal keputusan, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Unsur istilah yang menyusunnya (tanda Referensi Nol Derajat; konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran diambil kasus yang memuat tanda Referensi Nol Derajat, lalu tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanda Referensi Nol Derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran dengan pakem penyeimbangan (balancing) menekan gaya gemetar mesin; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tanda Referensi Nol Derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tanda Referensi Nol Derajat</li>
-    <li>Pokok konsistensi Arah Baca Fasa antar Pengukuran pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), kekasaran permukaan Ra (µm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — tanda Referensi Nol Derajat; konsistensi Arah Baca Fasa antar Pengukuran: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tanda Referensi Nol Derajat dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tanda Referensi Nol Derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Pada akhir subbab, pembaca sanggup membedakan tanda Referensi Nol Derajat dari konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk tanda Referensi Nol Derajat</li>
-    <li>Pokok konsistensi Arah Baca Fasa antar Pengukuran pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, beban kerja terukur, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Pembaca dikenalkan pada kosakata pokoknya — tanda Referensi Nol Derajat; konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran diambil kasus yang memuat tanda Referensi Nol Derajat, lalu tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanda Referensi Nol Derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Pada akhir subbab, pembaca sanggup membedakan tanda Referensi Nol Derajat dari konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk tanda Referensi Nol Derajat</li>
-    <li>Pokok konsistensi Arah Baca Fasa antar Pengukuran pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: margin terhadap batas izin, margin terhadap batas izin, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — derajat kebebasan mekanisme dihitung dari link dan joint. Istilah penyusunnya — tanda Referensi Nol Derajat; konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran diambil kasus yang memuat tanda Referensi Nol Derajat, lalu tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tanda Referensi Nol Derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran untuk dipakai pada bab berikutnya, "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada tanda Referensi Nol Derajat dan Konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara tanda Referensi Nol Derajat dan konsistensi Arah Baca Fasa antar Pengukuran: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya; Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya; Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya; Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, rentang putaran operasi, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Ke depan, hasilnya diteruskan ke "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem derajat kebebasan mekanisme dihitung dari link dan joint; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Pada akhir subbab, pembaca sanggup membedakan mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: ukuran akhir siap gambar, pembulatan ukuran ke standar, ukuran akhir siap gambar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya diambil kasus yang memuat mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah, lalu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, syarat diterima atau ditolak, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, jadwal pemeriksaan berkala, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya yang memuat mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kode seri katalog, batas putaran katalog, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya diambil kasus yang memuat mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan, lalu mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya untuk dipakai pada bab berikutnya, "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan mesin Penyeimbang Bengkel (Balancing Machine) Sekilas Cara Kerjanya dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel; Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel; Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel; Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisa Ketidakseimbangan Izin menurut Massa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, tegangan luluh material, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: syarat Grashof menentukan batang yang dapat berputar penuh. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel yang memuat sisa Ketidakseimbangan Izin menurut Massa: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisa Ketidakseimbangan Izin menurut Massa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Ke depan, hasilnya diteruskan ke "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem gaya inersia dinamik lahir dari percepatan tiap batang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sisa Ketidakseimbangan Izin menurut Massa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: umur pakai tersisa, pitting atau skor, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Istilah penyusunnya — sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: pusat sesaat mempercepat analisis kecepatan mekanisme. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel diambil kasus yang memuat sisa Ketidakseimbangan Izin menurut Massa, lalu sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sisa Ketidakseimbangan Izin menurut Massa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Pada akhir subbab, pembaca sanggup membedakan sisa Ketidakseimbangan Izin menurut Massa dari putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: kapasitas beban dinamis, ukuran pasang dan suaian, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel yang memuat sisa Ketidakseimbangan Izin menurut Massa: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya inersia dinamik lahir dari percepatan tiap batang diterapkan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisa Ketidakseimbangan Izin menurut Massa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisa Ketidakseimbangan Izin menurut Massa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: pemeriksaan orde besaran, data ukur lapangan, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel yang memuat sisa Ketidakseimbangan Izin menurut Massa: diketahui dan ditanyakan ditulis lebih dulu, pakem derajat kebebasan mekanisme dihitung dari link dan joint diterapkan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisa Ketidakseimbangan Izin menurut Massa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisa Ketidakseimbangan Izin menurut Massa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: koreksi setempat yang sah, daftar periksa satu halaman, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: syarat Grashof menentukan batang yang dapat berputar penuh. Unsur istilah yang menyusunnya (sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sisa Ketidakseimbangan Izin menurut Massa dari awal sampai akhir: rumusan soal, penerapan pakem derajat kebebasan mekanisme dihitung dari link dan joint pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sisa Ketidakseimbangan Izin menurut Massa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyeimbangan (balancing) menekan gaya gemetar mesin, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Pada akhir subbab, pembaca sanggup membedakan sisa Ketidakseimbangan Izin menurut Massa dari putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: rekaman alasan teknis, rekaman alasan teknis, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — syarat Grashof menentukan batang yang dapat berputar penuh. Pembaca dikenalkan pada kosakata pokoknya — sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: gaya inersia dinamik lahir dari percepatan tiap batang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel diambil kasus yang memuat sisa Ketidakseimbangan Izin menurut Massa, lalu sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem pusat sesaat mempercepat analisis kecepatan mekanisme sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sisa Ketidakseimbangan Izin menurut Massa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sisa Ketidakseimbangan Izin menurut Massa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk sisa Ketidakseimbangan Izin menurut Massa</li>
-    <li>Pokok putaran Rotor Sekilas Tabel pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: gaya inersia dinamik lahir dari percepatan tiap batang. Istilah penyusunnya — sisa Ketidakseimbangan Izin menurut Massa; putaran Rotor Sekilas Tabel: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel yang memuat sisa Ketidakseimbangan Izin menurut Massa: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sisa Ketidakseimbangan Izin menurut Massa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sisa Ketidakseimbangan Izin menurut Massa dan Putaran Rotor Sekilas Tabel untuk dipakai pada bab berikutnya, "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem pusat sesaat mempercepat analisis kecepatan mekanisme dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan; Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan; Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan; Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Kipas Plafon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk penyeimbangan Kipas Plafon</li>
-    <li>Pokok blower Atap sebagai Latihan Lapangan Ringan pada subbab ini</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: data ukur lapangan, sumber selisih utama, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Kipas Plafon; blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan diambil kasus yang memuat penyeimbangan Kipas Plafon, lalu penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem gaya inersia dinamik lahir dari percepatan tiap batang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Kipas Plafon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Ke depan, hasilnya diteruskan ke "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan dengan pakem derajat kebebasan mekanisme dihitung dari link dan joint; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara penyeimbangan Kipas Plafon dan blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penyeimbangan Kipas Plafon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk penyeimbangan Kipas Plafon</li>
-    <li>Pokok blower Atap sebagai Latihan Lapangan Ringan pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, koreksi setempat yang sah, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Kipas Plafon; blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Kipas Plafon dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Kipas Plafon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem derajat kebebasan mekanisme dihitung dari link dan joint, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penyeimbangan Kipas Plafon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk penyeimbangan Kipas Plafon</li>
-    <li>Pokok blower Atap sebagai Latihan Lapangan Ringan pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, kemudahan pasang dan ganti, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (penyeimbangan Kipas Plafon; blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: pusat sesaat mempercepat analisis kecepatan mekanisme. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penyeimbangan Kipas Plafon dari awal sampai akhir: rumusan soal, penerapan pakem syarat Grashof menentukan batang yang dapat berputar penuh pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penyeimbangan Kipas Plafon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem gaya inersia dinamik lahir dari percepatan tiap batang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Pada akhir subbab, pembaca sanggup membedakan penyeimbangan Kipas Plafon dari blower Atap sebagai Latihan Lapangan Ringan: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk penyeimbangan Kipas Plafon</li>
-    <li>Pokok blower Atap sebagai Latihan Lapangan Ringan pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Kipas Plafon; blower Atap sebagai Latihan Lapangan Ringan: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: syarat Grashof menentukan batang yang dapat berputar penuh. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan diambil kasus yang memuat penyeimbangan Kipas Plafon, lalu penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Kipas Plafon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan dengan pakem gaya inersia dinamik lahir dari percepatan tiap batang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penyeimbangan Kipas Plafon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penyeimbangan Kipas Plafon</li>
-    <li>Pokok blower Atap sebagai Latihan Lapangan Ringan pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: kondisi tumpuan ujung, sifat material pada suhu kerja, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — mekanisme empat batang dianalisis lewat persamaan loop tertutup. Pembaca dikenalkan pada kosakata pokoknya — penyeimbangan Kipas Plafon; blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: penyeimbangan (balancing) menekan gaya gemetar mesin. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan diambil kasus yang memuat penyeimbangan Kipas Plafon, lalu penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem derajat kebebasan mekanisme dihitung dari link dan joint sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penyeimbangan Kipas Plafon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan untuk dipakai pada bab berikutnya, "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penyeimbangan Kipas Plafon dan Blower Atap sebagai Latihan Lapangan Ringan dengan pakem pusat sesaat mempercepat analisis kecepatan mekanisme; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Balancing Massa Berputar: Statik dan Dinamis" (rumpun Kinematika dan Dinamika Mesin). Isi bab bergerak melalui batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif; Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif; Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif; Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyeimbangan massa berputar sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: diameter nominal (mm), sudut tekan (derajat), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kinematika dan Dinamika Mesin — penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: derajat kebebasan mekanisme dihitung dari link dan joint. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif diambil kasus yang memuat batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, lalu batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem syarat Grashof menentukan batang yang dapat berputar penuh sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Ke depan, hasilnya diteruskan ke "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif dengan pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, asumsi beban statis ekivalen, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Unsur istilah yang menyusunnya (batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: penyeimbangan (balancing) menekan gaya gemetar mesin. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem gaya inersia dinamik lahir dari percepatan tiap batang pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem pusat sesaat mempercepat analisis kecepatan mekanisme; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif yang memuat batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup diterapkan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem derajat kebebasan mekanisme dihitung dari link dan joint dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya inersia dinamik lahir dari percepatan tiap batang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, interpolasi antarbaris, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Unsur istilah yang menyusunnya (batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: mekanisme empat batang dianalisis lewat persamaan loop tertutup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem pusat sesaat mempercepat analisis kecepatan mekanisme pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem syarat Grashof menentukan batang yang dapat berputar penuh; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: syarat diterima atau ditolak, tegangan kerja terbesar, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Istilah penyusunnya — batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: gaya inersia dinamik lahir dari percepatan tiap batang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif yang memuat batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem syarat Grashof menentukan batang yang dapat berputar penuh diterapkan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Pada akhir subbab, pembaca sanggup membedakan batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: pitting atau skor, keausan berlebih, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kinematika dan Dinamika Mesin: penyeimbangan (balancing) menekan gaya gemetar mesin. Pembaca dikenalkan pada kosakata pokoknya — batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: derajat kebebasan mekanisme dihitung dari link dan joint. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif yang memuat batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem pusat sesaat mempercepat analisis kecepatan mekanisme diterapkan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif. Hal-hal di luar itu, termasuk perluasan ke pengukuran getaran lapangan dan evaluasi zona ISO 20816 (milik Buku 33 (Konstruksi dan Perancangan Mekanikal)), dan tidak membahas kegagalan rotor (milik rumpun Kekuatan Material dan Teori Kegagalan), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Penyeimbangan Lapangan untuk Rotor dengan Kerusakan Bantalan Aktif: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kinematika dan Dinamika Mesin. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem mekanisme empat batang dianalisis lewat persamaan loop tertutup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
